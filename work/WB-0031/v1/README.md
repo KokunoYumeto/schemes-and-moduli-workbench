@@ -1,0 +1,7 @@
+# Formal smoothness of power-series rings, after Grothendieck
+
+WB-0031, version 1: [hexagon:2611.01477](https://hexagonmath.org/2611.01477), deposited 30 November 2026.
+
+Grothendieck asked whether adic formal smoothness of a complete local algebra persists when its topology is made discrete. His notes isolate power-series rings and suggest different answers in the two characteristics. Tanimoto subsequently classified formal smoothness of a power-series ring over its coefficient ring. We deduce the formulation for an arbitrary coefficient-field extension and give explicit obstructions in the ordinary module of differentials. In characteristic zero this module is never projective in positive dimension. In positive characteristic, discrete formal smoothness is equivalent to separability of the coefficient-field extension and finite absolute p-degree. Grothendieck's finite-support argument also proves that infinitely many coefficient differentials prevent a splitting of the coefficient map; we state and prove this separately from nonprojectivity.
+
+Files: the paper (`formal_smoothness_of_power_series_rings_after_grothendieck.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); the writing run's own records for the paper in `checks/` (its check, statement and source tables, its build and record programs, page review and reconstruction records, and the paper's Stacks-format units).

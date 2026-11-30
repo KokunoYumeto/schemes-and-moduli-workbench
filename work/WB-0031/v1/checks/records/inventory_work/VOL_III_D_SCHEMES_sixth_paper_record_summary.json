@@ -1,0 +1,30 @@
+{
+  "paper": "paper/VOL_III_D_SCHEMES_06_power_series.tex",
+  "source_sha256": "b9b9219ee40244a01c82cd721e3936f485412301a4e8dbe16713b09aa025c05f",
+  "units": 14,
+  "source_identities": 32,
+  "qualified_note_occurrences": 2,
+  "exclusions": 13,
+  "whole_same_links": 7,
+  "stronger_statement_links": 4,
+  "stacks_comparisons": 8,
+  "original_placement_rows_decided": 8,
+  "current_check_events": 76,
+  "imported_ega_events": 17,
+  "imported_blind_events": 2,
+  "unit_records_total": 81,
+  "inventory_rows": 7527,
+  "unit_build": {
+    "paper": "verify_paper06_units.tex",
+    "command": "latexmk -pdf -interaction=nonstopmode -halt-on-error -g verify_paper06_units.tex",
+    "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+    "task_local_cache_repair": true,
+    "exit_code": 0,
+    "pdf_exists": true,
+    "overfull_pt": [],
+    "overfull_above_2pt": 0,
+    "unresolved_references_or_citations": false
+  },
+  "central_integration": "complete",
+  "gate": "root publication gate 2026-11-29 18:23:55 UTC; integrated after checkpoint04 release"
+}

@@ -1,0 +1,50 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{proposition}
+\label{proposition-infinite-coefficient-differentials}
+All rings are commutative and unital, with the discrete topology.
+An $R$-algebra $S$ is formally smooth if every $R$-algebra map
+$S\to C/J$ with $J^2=0$ lifts to $S\to C$.
+The module $\Omega_{S/R}$ is the ordinary module of K\"ahler
+differentials, not its separated quotient or completion.
+
+Let $k\subset K$ be fields of any characteristic, let $n\geq1$, and put
+$A=K[[t_1,\ldots,t_n]]$. If $\dim_K\Omega_{K/k}$ is infinite,
+then $\Omega_{A/k}$ is not projective.
+\end{proposition}
+
+\begin{proof}
+Use the direct-summand characterization of projective modules
+in \cite[Tag~05CF]{Stacks}.
+
+Suppose it is projective, and choose a split injection
+$[external-host-path] M=A^{(J)}$. Set
+$\mathfrak m=(t_1,\ldots,t_n)$ and $t=t_1$.
+The coefficient inclusion $K\to A$ and augmentation $A\to K$
+show that
+\[
+ \Omega_{K/k}\longrightarrow\Omega_{A/k}\otimes_A K
+\]
+is split injective: the map back induced by augmentation sends
+each $da$ to itself. The split injection $j$ stays injective after
+tensoring with $K$. Consequently the images of $j(da)$ modulo
+$\mathfrak mM$, for $a\in K$, span an infinite-dimensional
+subspace of $M/\mathfrak mM$.
+
+For $q\in J$, let $D_q:A\to A$ be the $q$th coordinate of
+$j\circ d$. Recursively choose $a_i\in K$ and distinct $q_i\in J$
+outside the supports of $j(dt),j(da_1),\ldots,j(da_{i-1})$, with
+$D_{q_i}(a_i)\notin\mathfrak m$. The infinite-dimensional subspace
+just identified cannot be contained in any finite set of
+coordinates, so each step is possible.
+
+Each $D_{q_i}$ kills $t$. For $f=\sum_{i\geq1}a_it^i$, the finite
+product rule applied to its truncation through order $i$ gives
+\[
+ D_{q_i}(f)\equiv t^iD_{q_i}(a_i)\pmod{t^{i+1}A}.
+\]
+The factor $D_{q_i}(a_i)$ is a unit in $A$, so this coordinate is
+nonzero. There are infinitely many such coordinates, contradicting
+$j(df)\in A^{(J)}$.
+Only derivations with target $A$ were used in the truncation argument;
+no continuity of derivations into arbitrary modules was assumed.
+\end{proof}

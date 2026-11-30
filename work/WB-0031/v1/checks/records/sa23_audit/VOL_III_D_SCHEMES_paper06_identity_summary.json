@@ -1,0 +1,19 @@
+{
+  "identities": 32,
+  "core_research_identities": 9,
+  "exclusions": 13,
+  "qualified_note_occurrences": 2,
+  "manuscript_sha256": "b9b9219ee40244a01c82cd721e3936f485412301a4e8dbe16713b09aa025c05f",
+  "current_status": "complete: accepted final source, fourteen checked and compiled standalone units, central integration and consistency validation passed",
+  "whole_same_candidates": [
+    "SA23-A-02",
+    "SA23-A-03",
+    "SA23-A-04",
+    "SA23-A-06",
+    "SA23-A-07",
+    "SA23-A-09",
+    "SA23-141 (contextual completion example)"
+  ],
+  "date": "2026-11-29",
+  "central_integration_record": "checks/records/inventory_work/VOL_III_D_SCHEMES_sixth_paper_record_summary.json"
+}

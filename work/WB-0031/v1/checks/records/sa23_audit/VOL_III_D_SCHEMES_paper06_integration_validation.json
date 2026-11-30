@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "paper": "paper/VOL_III_D_SCHEMES_06_power_series.tex",
+  "source_sha256": "b9b9219ee40244a01c82cd721e3936f485412301a4e8dbe16713b09aa025c05f",
+  "new_units": 14,
+  "paper_crosswalk_rows": 14,
+  "current_paper_events": 76,
+  "all_unit_records": 81,
+  "all_check_events": 498,
+  "inventory_rows": 7527,
+  "whole_same_links": 7,
+  "stronger_form_links": 4,
+  "imported_ega_events": 17,
+  "imported_statement_only_reproof_events": 2,
+  "failures": []
+}

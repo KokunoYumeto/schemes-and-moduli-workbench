@@ -1,0 +1,29 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{lemma}
+\label{lemma-coefficient-field-lift-adjustment}
+All rings are commutative and unital, with the discrete topology.
+An $R$-algebra $S$ is formally smooth if every $R$-algebra map
+$S\to C/J$ with $J^2=0$ lifts to $S\to C$.
+The module $\Omega_{S/R}$ is the ordinary module of K\"ahler
+differentials, not its separated quotient or completion.
+
+Let $k\subset K$ be fields and $A$ a $K$-algebra. Suppose that
+$A/k$ is formally smooth and that
+$A\otimes_K\Omega_{K/k}\to\Omega_{A/k}$ has an $A$-linear left
+inverse. Then $A/K$ is formally smooth.
+\end{lemma}
+
+\begin{proof}
+Let $C$ be a $K$-algebra, $J^2=0$, and $h:A\to C/J$ a
+$K$-algebra map. A $k$-algebra lift $\widetilde h:A\to C$ exists.
+Write $\sigma:K\to C$ for the given coefficient map.
+The difference $\delta=\sigma-\widetilde h|_K:K\to J$ is a
+$k$-derivation: the product of any two differences belongs to
+$J^2=0$. Here $J$ has its $A$-module structure through $h$.
+The left inverse extends the corresponding map
+$A\otimes_K\Omega_{K/k}\to J$ to an $A$-linear map
+$\Omega_{A/k}\to J$, hence extends $\delta$ to a derivation
+$D:A\to J$. The map $\widetilde h+D$ is a ring homomorphism,
+because $J^2=0$, agrees with $\sigma$ on $K$, and reduces to $h$.
+It is the required $K$-algebra lift.
+\end{proof}

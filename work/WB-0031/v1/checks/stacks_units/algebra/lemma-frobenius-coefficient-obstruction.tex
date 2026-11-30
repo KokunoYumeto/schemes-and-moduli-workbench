@@ -1,0 +1,55 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{lemma}
+\label{lemma-frobenius-coefficient-obstruction}
+All rings are commutative and unital, with the discrete topology.
+An $R$-algebra $S$ is formally smooth if every $R$-algebra map
+$S\to C/J$ with $J^2=0$ lifts to $S\to C$.
+The module $\Omega_{S/R}$ is the ordinary module of K\"ahler
+differentials, not its separated quotient or completion.
+
+Let $k\subset K$ be fields of characteristic $p>0$ and assume
+$[kK^p:K^p]$ is infinite. Then
+$\Omega_{K[[t]]/k}$ contains a nonzero element in
+$\bigcap_{N\geq0}t^N\Omega_{K[[t]]/k}$.
+\end{lemma}
+
+\begin{proof}
+For a characteristic-$p$ field extension $F/k$, the field
+$p$-basis theorem \cite[Tag~07P2]{Stacks} gives
+$\ker(d:F\to\Omega_{F/k})=kF^p$.
+Indeed, expand in the monomials of a relative $p$-basis over
+$kF^p$; all partial derivations vanish simultaneously precisely
+on the constant-monomial component.
+
+The $K^p$-linear span of $k$ in $K$ is the field $kK^p$.
+It is a subring, and if $a\ne0$ belongs to it, then
+$a^{-1}=a^{p-1}/a^p$ belongs to it because $a^p\in K^p$.
+Choose $a_i\in k$, $i\geq1$, linearly independent over $K^p$,
+and put
+\[
+ f=\sum_{i\geq1}a_it^{pi},\qquad \eta=df.
+\]
+Subtracting any finite initial sum leaves a multiple of $t^{pN}$.
+All its subtracted coefficients have zero differential, as do
+$p$th powers of $t$, so $\eta\in t^{pN}\Omega_{K[[t]]/k}$
+for every $N$.
+
+Let $F=K((t))$. One has $F^p=K^p((t^p))$ and
+\[
+ KF^p=\bigcup_{E_0}E_0((t^p)),
+\]
+where $E_0$ ranges over the intermediate fields
+$K^p\subset E_0\subset K$ finite over $K^p$.
+Every element of the compositum uses only finitely many constants
+from $K$, and these generate a finite extension of $K^p$ because
+each has its $p$th power in $K^p$. This proves one containment.
+Conversely, expanding coefficients in a finite $K^p$-basis of $E_0$
+expresses each series in $E_0((t^p))$ as a finite linear combination
+of series in $K^p((t^p))$. This proves the other containment.
+
+The coefficients $a_i$ cannot all belong to any finite-dimensional
+$E_0$, so $f\notin KF^p$, and hence $f\notin kF^p$.
+The kernel formula shows that
+$df$ has nonzero image in $\Omega_{F/k}$. It is therefore already
+nonzero in $\Omega_{K[[t]]/k}$.
+\end{proof}

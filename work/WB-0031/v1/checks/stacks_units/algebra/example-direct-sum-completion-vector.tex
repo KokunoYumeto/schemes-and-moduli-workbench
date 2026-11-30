@@ -1,0 +1,20 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{example}
+\label{example-direct-sum-completion-vector}
+Let $K$ be a field. For $A=K[[t_1,\ldots,t_n]]$, $n\geq1$, and $t=t_1$, the
+sequence
+$(t,t^2,t^3,\ldots)$ defines an element of the $t$-adic completion
+of $A^{(\mathbf N_{>0})}$ which does not belong to that direct sum. Here
+$A^{(\mathbf N_{>0})}$ is the direct sum of
+countably many copies of $A$, and its $t$-adic completion is
+$\varprojlim_N A^{(\mathbf N_{>0})}/t^N A^{(\mathbf N_{>0})}$.
+\end{example}
+
+\begin{proof}
+Its finite partial sums are $t$-adically Cauchy, whereas each element
+of the direct sum has finite support. The coefficient sequence
+therefore lies in the completion and not in the original module.
+This is the power-series instance of the noncompleteness mechanism
+in \cite[Lemma~3.31]{DattaOlander2025}; it also explains the
+direct-sum obstruction in Grothendieck's scan~025 \cite{Grothendieck22}.
+\end{proof}
