@@ -1,0 +1,30 @@
+{
+  "sealed_at_utc": "2026-11-30T09:21:00.304438+00:00",
+  "candidate": "V2",
+  "changes_from_v1": [
+    "Affine torsors represented by schemes affine over their base.",
+    "First-use definitions of alpha_p and BG.",
+    "Name the coproduct and counit of B.",
+    "Explicit unital R-algebra coaction and R-algebra canonical isomorphism.",
+    "Explain H1_fppf as torsor isomorphism classes.",
+    "Known-input table wording describes the groupoid without suggesting priority."
+  ],
+  "changes_to_proof_arguments": 0,
+  "artifacts": [
+    {
+      "file": "VOL_III_D_SCHEMES_20_quotients_torsors.tex",
+      "sha256": "036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd",
+      "bytes": 39848
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_20_references.bib",
+      "sha256": "b7af4c7a85379ca56ffe26cb9682db5386c98992e81641d46abc700ab19cffac",
+      "bytes": 4051
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_20_quotients_torsors.pdf",
+      "sha256": "51ed35ce1060c34b1e2b397bcf279aba70026c870dd5fe3dac81249979090db5",
+      "bytes": 343186
+    }
+  ]
+}

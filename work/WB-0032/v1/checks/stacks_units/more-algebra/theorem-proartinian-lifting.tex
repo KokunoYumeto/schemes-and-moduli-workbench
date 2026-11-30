@@ -1,0 +1,44 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{theorem}
+\label{theorem-proartinian-lifting}
+Let $A$ be a commutative topological ring and $B$ a commutative formally smooth
+topological
+$A$-algebra. Assume that $V^2$ is open in $B$ for every open ideal $V$ of $B$.
+Here formal smoothness means the following lifting property: for every
+discrete topological $A$-algebra $T$ and every ideal $I\subset T$ with
+$I^2=0$, every continuous $A$-algebra homomorphism $B\to T/I$ has a
+continuous $A$-algebra lift $B\to T$.
+All algebra structure maps are continuous, and quotients have the
+quotient topology.
+Let $C$ be a commutative topological $A$-algebra with a directed fundamental
+system of
+open ideals $(U_\lambda)_{\lambda\in\Lambda}$ such that every
+$C_\lambda=C/U_\lambda$ is Artinian and the natural map
+\[
+ C\longrightarrow\varprojlim_{\lambda\in\Lambda} C_\lambda
+\]
+is an isomorphism of topological rings. Let $J\subset C$ be a closed ideal
+whose image in every $C_\lambda$ is nilpotent. Then every continuous
+$A$-algebra homomorphism $u:B\to C/J$ admits a continuous $A$-algebra
+homomorphism $v:B\to C$ whose composite with $C\to C/J$ is $u$.
+\end{theorem}
+
+\begin{proof}
+Set $J_n=\overline{J^n}$. By
+Lemma~\ref{lemma-closed-proartinian-quotient}, each $C/J_n$ is a
+complete inverse limit of Artinian rings. By
+Lemma~\ref{lemma-closed-power-tower}, the continuous quotient map
+$C/J_{n+1}\to C/J_n$ has square-zero kernel $J_n/J_{n+1}$.
+This kernel is closed: its preimage under $C\to C/J_{n+1}$ is the
+closed ideal $J_n$.
+
+Start with $u_1=u:B\to C/J_1$. Applying
+Proposition~\ref{proposition-square-zero-proartinian} to the target
+$C/J_{n+1}$ and its closed square-zero ideal $J_n/J_{n+1}$ produces
+a continuous lift $u_{n+1}$ of $u_n$. The topology on the further
+quotient is exactly that on $C/J_n$, since successive quotient
+topologies agree. Induction gives a compatible sequence $(u_n)$.
+Its inverse limit, followed by the topological isomorphism of
+Lemma~\ref{lemma-closed-power-tower}, is a continuous $A$-algebra map
+$v:B\to C$. The coordinate at $n=1$ is $u$, as required.
+\end{proof}

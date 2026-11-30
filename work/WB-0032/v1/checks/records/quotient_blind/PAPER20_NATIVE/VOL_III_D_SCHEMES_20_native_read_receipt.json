@@ -1,0 +1,220 @@
+{
+  "worker": "/root/quotient_blind",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed",
+  "receipt_started_utc": "2026-11-30T09:35:48.318605+00:00",
+  "format_and_existing_conventions_read_before_first_unit_write": true,
+  "reads": [
+    {
+      "path": "source/format/STACKS_FORMAT.md",
+      "sha256": "7d360b69d1f6ca4624787dd73d573593a5ff7839574fcf46ad78c3491773611d",
+      "read_scope": "complete, 74 lines"
+    },
+    {
+      "path": "source/format/ITEM_FORMAT.md",
+      "sha256": "16342bcef69448c355699c152213f9ea9cb72b708b78404d7f9f787b092ef78e",
+      "read_scope": "complete, 107 lines"
+    },
+    {
+      "path": "source/stacks/source/documentation/rules",
+      "sha256": "db30861bdb5b600bf23bffb3191ff4e666a552f0fe557c9381fdb6440b62268e",
+      "read_scope": "complete"
+    },
+    {
+      "path": "checks/stacks_units/groupoids/theorem-categorical-natural-bundles.tex",
+      "sha256": "5962be914ba0ab46fca5083b0532020482d17aadc9ec547176fc101996658df0",
+      "read_scope": "complete existing native convention"
+    },
+    {
+      "path": "checks/stacks_units/groupoids/lemma-truncated-coordinate-frames.tex",
+      "sha256": "0e71205a44defdca51e70d9f6b5c048efd82e1c8a63f740f13fefa06cfbf225b",
+      "read_scope": "complete existing native convention"
+    },
+    {
+      "path": "checks/stacks_units/more-morphisms/proposition-henselian-flat-local-properness.tex",
+      "sha256": "a719fa2205dbf5de1889d12cc36f9b9abf670386a69517e708ec388556d6cec1",
+      "read_scope": "complete existing native convention"
+    },
+    {
+      "path": "checks/stacks_units/groupoids/groupoids.bib",
+      "sha256": "d4823b942bd6e4aa3dab1b72914da5575b58e3b25ebf4ea8aa5f0321af2c3452",
+      "read_scope": "complete existing chapter bibliography"
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_v2/VOL_III_D_SCHEMES_20_references.bib",
+      "sha256": "b7af4c7a85379ca56ffe26cb9682db5386c98992e81641d46abc700ab19cffac",
+      "read_scope": "complete final paper bibliography"
+    },
+    {
+      "path": "source/stacks/source/bootstrap.tex",
+      "sha256": "60fad3487e66719495bde8b109570376e73a5e1629ce50af11b4b491e262d423",
+      "read_scope": "06PH complete statement/proof, lines 1984–2024; observed base typo in printed proof not copied"
+    },
+    {
+      "path": "source/stacks/source/criteria.tex",
+      "sha256": "2c8413705fe7b1db22a0851c7d9fe37bdb28519c502f8a8379dc55c4a728da26",
+      "read_scope": "06FI lines 3027–3045; 06PL lines 3214–3255, complete statements/proofs"
+    },
+    {
+      "path": "source/stacks/source/descent.tex",
+      "sha256": "0450e50f96ece0b3acad28fb02ca1bf8a91d62eefd5f0652f4e1c04de6f33b54",
+      "read_scope": "05B2 lines 2004–2021; 0245 lines 9147–9204, complete statements/proofs"
+    },
+    {
+      "path": "source/stacks/source/groupoids.tex",
+      "sha256": "296814154b529894700567c426241a65b79e3bc4334a9bb55684fa50c8870fc4",
+      "read_scope": "action/torsor definitions, lemmas and remark, lines 2025–2231"
+    },
+    {
+      "path": "source/stacks/source/sites-cohomology.tex",
+      "sha256": "aacf806e8f5a576b0b157003b5ce804f643e57db0eff1e690c59aabfeb8487fa",
+      "read_scope": "torsor definitions and introductory facts lines 239–288; 03AJ complete statement/proof lines 290–361"
+    },
+    {
+      "path": "source/stacks/source/etale-cohomology.tex",
+      "sha256": "015f27b1d332cc096b1f323daeeb855b299bb5a08f43c05131f196d4c183e7bf",
+      "read_scope": "03P2 complete statement/proof lines 2279–2375"
+    },
+    {
+      "path": "source/stacks/source/coherent.tex",
+      "sha256": "d18d3d9a08988d3094be0b36bf7e4db743f86f9b808d08cf500d0e74c13fb407",
+      "read_scope": "01XB complete statement/proof lines 145–174"
+    },
+    {
+      "path": "source/stacks/source/tags/tags",
+      "sha256": "c5c7017fb5c50b60295b30801ca1b5bab8f5b379f61b084d8219441938125fcf",
+      "read_scope": "exact tag-to-long-label mappings for used results"
+    },
+    {
+      "path": "research_cache/HallRydh2019/tannakian.tex",
+      "sha256": "843d15b50c3a6696d5487cdf6012925a4d9b4bb81bfcc51a92a29397c553deae",
+      "read_scope": "Theorem 1.2 complete statement lines 216–229 and complete supplied proof lines 1944–2011; surrounding lines 200–235 and 1938–2014 read."
+    },
+    {
+      "path": "research_cache/paper20/HallRydh2019_published.pdf",
+      "sha256": "2af11b09de37148f2a2469a03a5beb5ebc84d49fca46c7350dacc4b085760669",
+      "read_scope": "Complete published printed page 1634 (PDF page 4) directly read and matched to Theorem 1.2; initial PDF page 2 was blank. Text search also emitted incidental pages 1637,1642,1661; no whole-paper or recursive-dependency verification claimed."
+    },
+    {
+      "path": "research_cache/paper20/HeinlothSchmitt2010_published.pdf",
+      "sha256": "6f3de783fc68bb0155ee55bcea0344428f3bdc2cab2ae1874f1fef0ddc811f99",
+      "read_scope": "Complete printed page 426 (PDF page 4), including all standing assumptions and Proposition 2.1.1, directly read; Behrend original thesis proof not opened."
+    },
+    {
+      "path": "research_cache/paper20/HeinlothSchmitt2010_published.txt",
+      "sha256": "5eb6eea09098d07d707cf1d5b1eb9f91dda038a57177ac95af55a7e91623bd44",
+      "read_scope": "Section 2.1 matched to PDF; search additionally emitted incidental later snippets and Behrend bibliography entry, not used as additional theorem verification."
+    },
+    {
+      "path": "research_cache/F01_OpenMaths_quotients_and_torsors.md",
+      "sha256": "c1ee0f78b524bbd0547007f526423b05cc934bbe8deccfaa6c573028bee64f05",
+      "read_scope": "Complete cited Sections 6/7 passage lines 470–535, including Proposition 6.2 and Theorem 7.1 with their supplied proofs; matching right-action and fppf conventions read."
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_unit_outline_v2.tsv",
+      "sha256": "262e0ef7e63c678304572efe32940ea4eb6bfe06d45106f7459035097f39fe02",
+      "read_scope": "All 12 metadata rows read in complete compact form after an initial verbose output truncated; full V2 mathematical statements were already read in the accepted later comparison."
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_stacks_homes_proposed_v2.tsv",
+      "sha256": "551cbcbd97b5ea6da9eb2a9b2cb9e0b9dcd8f6a6c0f20955ad3ce0a3a638214a",
+      "read_scope": "All 12 consolidation, relation, chapter and credit rows read; only metadata transferred, no replacement of root adjudications."
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_read.json",
+      "sha256": "91da54abc53d8278991bea65bd4cb087c3152358278494d9d1f7a1e1f6a95641",
+      "read_scope": "Complete root acceptance or exact bounded metadata addendum read before final binding; native event table also read in full compact event/statement/date/type form. One combined display truncated at the event-table boundary; the bounded credit addendum and complete compact event bindings were reread without truncation."
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_events.tsv",
+      "sha256": "1e895661ff45ccf446c2aaa4e8cce0e7be7ae674a1e1c542ebed7aaa204350f2",
+      "read_scope": "Complete root acceptance or exact bounded metadata addendum read before final binding; native event table also read in full compact event/statement/date/type form. One combined display truncated at the event-table boundary; the bounded credit addendum and complete compact event bindings were reread without truncation."
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_rigidity_metadata_addendum.json",
+      "sha256": "a220437d89e9e24bce805039f5d258f6a54656a3afdfbf341e6c9b7a6f0051e7",
+      "read_scope": "Complete root acceptance or exact bounded metadata addendum read before final binding; native event table also read in full compact event/statement/date/type form. One combined display truncated at the event-table boundary; the bounded credit addendum and complete compact event bindings were reread without truncation."
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_mapping_root_successor.json",
+      "sha256": "b2763ab6178abdc914c862fe3ae87f6663e1c94c001b169abf0ff96104c811d3",
+      "read_scope": "Complete root acceptance or exact bounded metadata addendum read before final binding; native event table also read in full compact event/statement/date/type form. One combined display truncated at the event-table boundary; the bounded credit addendum and complete compact event bindings were reread without truncation."
+    }
+  ],
+  "external_native_citations_pending_source_read": [],
+  "central_files_modified": false,
+  "all_cited_external_sources_read_before_cited_unit_write": true,
+  "native_tex_root_accepted": true,
+  "root_cocycle_revision_sha256": "39ed14e65641315c6d0b9a591ff0a62c86900fb5503e0001a43b09971a766309",
+  "all_native_tex_complete_writer_transfer_read": true,
+  "no_original_or_later_seal_modified": true,
+  "updated_utc": "2026-11-30T10:00:40.199886+00:00",
+  "root_native_check_events_bound": [
+    "CE-VOL-III-D-20-native-01-root",
+    "CE-VOL-III-D-20-native-02-root",
+    "CE-VOL-III-D-20-native-03-root",
+    "CE-VOL-III-D-20-native-04-root",
+    "CE-VOL-III-D-20-native-05-root",
+    "CE-VOL-III-D-20-native-06-root",
+    "CE-VOL-III-D-20-native-07-root",
+    "CE-VOL-III-D-20-native-08-root",
+    "CE-VOL-III-D-20-native-09-root",
+    "CE-VOL-III-D-20-native-10-root",
+    "CE-VOL-III-D-20-native-11-root",
+    "CE-VOL-III-D-20-native-12-root"
+  ],
+  "root_native_read_receipt": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_read.json",
+  "root_native_read_receipt_sha256": "91da54abc53d8278991bea65bd4cb087c3152358278494d9d1f7a1e1f6a95641",
+  "root_native_event_table_sha256": "1e895661ff45ccf446c2aaa4e8cce0e7be7ae674a1e1c542ebed7aaa204350f2",
+  "metadata_only_rigidity_credit_addendum_applied": true,
+  "rigidity_credit_exact_new_string": "Formal consequence of stack descent axioms, stated for a general site. Earlier RESEARCH_SA23 geo-Ka’s general-site clause is retained. The precise finite-Galois Aut_L=1 supplement is weaker than universal sheaf triviality; no comparison from geometric-field-only automorphism data is asserted for arbitrary fppf stacks.",
+  "prior_sealed_artifacts_reverified": [
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_original_reconstruction.md",
+      "sha256": "c6ee5429c6ece47d1dff6a7abe55ab166ebcb85d81614de5f4cc482b7f3efd50",
+      "mode": "0444"
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_exposure_log.md",
+      "sha256": "59eb01318c9f53476df24cc700f8b465d7ea259e5e866e9d695d3863428b01b8",
+      "mode": "0444"
+    },
+    {
+      "path": "records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_input_hashes.sha256",
+      "sha256": "3c45e82a96f004894244f5947348545b5e89470fbaf60ea293ef1c56dac06586",
+      "mode": "0444"
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_seal_manifest.md",
+      "sha256": "8e88617e165108643cd7e1c5eedac34a818966f34d9b8f49ebc8cf31556a2acb",
+      "mode": "0444"
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_later_comparison.md",
+      "sha256": "4236004610ddfd2c1c0faee347dc592f89ec12d78f29eb3bf0fd459389f3692b",
+      "mode": "0444"
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_later_exposure_log.md",
+      "sha256": "74fd949579fe1a77a904e602329fc055716a1323d827b261c162b4f2d80e3924",
+      "mode": "0444"
+    },
+    {
+      "path": "records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_v1_v2_exact.diff",
+      "sha256": "f61d68afb326a3aa33e73fa5a4a8bb5589d70e3d10ec9d6667039185c0cfac76",
+      "mode": "0444"
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_later_comparison_receipt.json",
+      "sha256": "12dbe12611ff103dd98557a085f1bff510229fd50e68bc4bfdbac653e22c14a5",
+      "mode": "0444"
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_later_seal_manifest.md",
+      "sha256": "58d9f6faecabc75c21fd32d0942b017b9bb0139e55ebf253ea5887bb1dde3c4e",
+      "mode": "0444"
+    }
+  ],
+  "writer_native_check_events_created": 0,
+  "upstream_build_executed": false,
+  "all_twelve_mathematical_units_root_accepted_hashes_match": true
+}

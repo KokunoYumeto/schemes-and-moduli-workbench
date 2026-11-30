@@ -1,0 +1,109 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{theorem}
+\label{theorem-positive-characteristic-power-series-criterion}
+For a field $F$ of characteristic $p$, write $F^p$ for its
+subfield of $p$th powers. An absolute $p$-basis has monomials of
+finite support and exponents less than $p$ forming a basis over
+$F^p$. For $k\subset F$, a relative $p$-basis uses the compositum
+$kF^p$ in place of $F^p$. A field extension is separable when
+each finitely generated subextension is separably generated.
+For a $k$-algebra $B$ of characteristic $p$, a relative $p$-basis
+means that these monomials form a basis of $B$ over $kB^p$.
+
+All rings are commutative and unital, with the discrete topology.
+An $R$-algebra $S$ is formally smooth if every $R$-algebra map
+$S\to C/J$ with $J^2=0$ lifts to $S\to C$.
+The module $\Omega_{S/R}$ is the ordinary module of K\"ahler
+differentials, not its separated quotient or completion.
+
+Let $k\subset K$ be fields of characteristic $p>0$, let $n\geq1$,
+and put $A=K[[t_1,\ldots,t_n]]$. Then
+\[
+ A\text{ is formally smooth over }k
+ \quad\Longleftrightarrow\quad
+ K/k\text{ is separable and }[K:K^p]<\infty.
+\]
+If these conditions hold, an absolute $p$-basis
+$c_1,\ldots,c_r$ of $k$ extends to an absolute $p$-basis
+$c_1,\ldots,c_r,b_1,\ldots,b_s$ of $K$, and
+\[
+ \Omega_{A/k}
+   =\bigoplus_{j=1}^s A\,db_j\ \oplus\
+       \bigoplus_{i=1}^n A\,dt_i.
+\]
+\end{theorem}
+
+\begin{proof}
+We use Cohen's field theorem
+\cite[$0_{\mathrm{IV}}$, 19.6.1]{EGAIVone}, equivalently
+\cite[Tags~0321--0322]{Stacks}, and the known same-ring criterion
+of \cite[Theorem~3.2, pp.~170--171]{Tanimoto1984}.
+Tanimoto's smoothness means discrete formal smoothness, without
+a finite-presentation assumption. For a field $K$ of positive
+characteristic his theorem says that $K[[t_1,\ldots,t_n]]/K$,
+$n\geq1$, is formally smooth exactly when $[K:K^p]<\infty$.
+The theorem itself treats arbitrary Noetherian coefficient rings.
+
+The known $p$-basis differential criterion is
+\cite[$0_{\mathrm{IV}}$, 21.2.5]{EGAIVone}.
+Its formal-smoothness counterpart, for a reduced $k$-algebra $B$
+with injective multiplication map $k\otimes_{k^p}B^p\to B$
+and a relative $p$-basis over $kB^p$, is
+\cite[$0_{\mathrm{IV}}$, 21.2.7, pp.~159--160]{EGAIVone}.
+
+Suppose first that $A/k$ is formally smooth. Its coefficient field
+$K$ is a $k$-algebra retract, so
+Lemma~\ref{lemma-formal-smoothness-retract} and Cohen's field theorem
+imply that $K/k$ is separable.
+Projectivity of $\Omega_{A/k}$ by \cite[Tag~031J]{Stacks} and
+Proposition~\ref{proposition-infinite-coefficient-differentials}
+force $\dim_K\Omega_{K/k}<\infty$.
+Proposition~\ref{proposition-coefficient-map-nonsplitting} supplies
+a left inverse for the coefficient map. By
+Lemma~\ref{lemma-coefficient-field-lift-adjustment}, $A/K$ is
+formally smooth. Tanimoto's Theorem~3.2, applied to the coefficient
+field $K$, therefore gives $[K:K^p]<\infty$.
+
+Conversely, if $K/k$ is separable and $[K:K^p]<\infty$, Cohen's
+theorem makes $K/k$ formally smooth and Tanimoto's Theorem~3.2
+makes $A/K$ formally smooth. Their composition is formally smooth
+by EGA 19.3.5(ii). This proves the relative classification as a
+deduction from the published same-ring theorem.
+
+For the asserted basis, we check explicitly the coefficient assembly
+which also verifies the hypotheses of EGA's $p$-basis criterion.
+Separability gives an injection
+\[
+ K\otimes_k\Omega_{k/\mathbf F_p}\longrightarrow\Omega_{K/\mathbf F_p}
+ \quad\text{\cite[Tag~0322]{Stacks}}.
+\]
+By \cite[Tag~07P2]{Stacks}, a $p$-basis of $k$ remains $p$-independent in $K$.
+It is finite, since $K$ has finite absolute $p$-degree, and extends
+to a finite absolute $p$-basis
+$c_1,\ldots,c_r,b_1,\ldots,b_s$ of $K$.
+
+Every $f\in A$ has a unique expression
+\[
+ f=\sum_{\substack{0\leq\alpha_j,\beta_l,\gamma_i<p}}
+        c^\alpha b^\beta t^\gamma
+        g_{\alpha\beta\gamma}(t)^p,
+ \qquad g_{\alpha\beta\gamma}\in A.
+\]
+To construct it, write the coefficient of each monomial of $f$ in
+the $K^p$-basis $c^\alpha b^\beta$ and separate the variable
+exponents modulo $p$. The remaining coefficient has a unique
+$p$th root in $K$. Assemble those roots into
+$g_{\alpha\beta\gamma}$. There are only finitely many triples
+$(\alpha,\beta,\gamma)$, which is why the assembly gives a finite
+sum of power series. Independence follows by reversing the
+coefficient comparison. Thus $c,b,t$ is an absolute $p$-basis of $A$.
+
+The $c$-monomials form a $k^p$-basis of $k$ and are independent over
+$A^p$ by this same expansion. Therefore
+$k\otimes_{k^p}A^p\to A$ is injective. Its image is $R=kA^p$,
+and the $b,t$-monomials form an $R$-basis of $A$.
+EGA 21.2.7 now gives formal smoothness of $A/k$.
+EGA 21.2.5 gives the asserted free basis of $\Omega_{A/k}$.
+This applies the known lifting theorem; no additional hypothesis
+on the test algebra or its square-zero ideal has been introduced.
+\end{proof}

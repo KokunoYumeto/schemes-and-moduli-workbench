@@ -1,0 +1,100 @@
+{
+  "review_recorded_at_utc": "2026-11-30T10:31:23.028502+00:00",
+  "snapshot": "proposed-222-dbe9635896a3-45ab6e99",
+  "pdf_sha256": "fee2e2aa31c8ae8d395123da552becf1c80ca7edb86258ad5f8ea74f3ee8ee90",
+  "pdf_pages": 188,
+  "rendering": "Poppler pdftoppm, PNG, 110 dpi; pages displayed singly through view_image",
+  "actual_visual_pages": [
+    180,
+    183,
+    184,
+    187,
+    188
+  ],
+  "visual_page_count": 5,
+  "unviewed_page_count": 183,
+  "whole_pdf_visual_review": false,
+  "whole_pdf_text_read": false,
+  "scope": "Read the three newly displayed Reference paragraphs, their three bibliography entries, and the displayed page-boundary layout; no mathematical re-proof or whole-chapter visual claim.",
+  "displayed_references": [
+    {
+      "native_label": "proposition-torsor-cocycles",
+      "displayed_page": 180,
+      "printed_number": "1.218",
+      "bibitem_number": 51,
+      "bibliography_page": 188,
+      "result": "Visible, readable credit paragraph including Proposition 6.2 and Theorem 7.1; cited entry visible."
+    },
+    {
+      "native_label": "proposition-proper-bundle-stack",
+      "displayed_page": 184,
+      "printed_number": "1.221",
+      "bibitem_number": 37,
+      "bibliography_page": 187,
+      "result": "Visible, readable Hall–Rydh credit including Theorem 1.2, page 1634 and part (iii); cited entry visible."
+    },
+    {
+      "native_label": "proposition-curve-bundle-stack",
+      "displayed_page": 184,
+      "printed_number": "1.222",
+      "bibitem_number": 41,
+      "bibliography_page": 187,
+      "result": "Visible, readable Heinloth–Schmitt/Behrend credit including Proposition 2.1.1, page 426 and the stated Behrend locators; cited entry visible."
+    }
+  ],
+  "observed_layout": "No clipping, overlap, missing text or illegible glyph was observed on these five displayed pages. The smaller roman Reference paragraphs are visibly distinct from italic proposition statements.",
+  "anchor_qualification": {
+    "label": "proposition-proper-bundle-stack",
+    "auxiliary_page": 183,
+    "printed_heading_page": 184,
+    "inspected_boundary_pages": [
+      183,
+      184
+    ],
+    "observation": "The auxiliary page label precedes the displayed heading/reference by one page. Both pages were inspected; the preceding proof ends normally and the new proposition begins intact. No anchor correction was attempted, and no all-anchor navigation audit is claimed.",
+    "initial_trial_auxiliary_label": [
+      "\\newlabel{proposition-proper-bundle-stack}{{1.221}{183}{}{subsection.689}{}}"
+    ]
+  },
+  "images": [
+    {
+      "page": 180,
+      "scratch_path": "work/native_assembly/proposed222_visible_refs/proposed-222-dbe9635896a3-45ab6e99/visual/page-180.png",
+      "sha256": "414f76e741b11e8e708bb5fa4fa85c85dee93104612fbd7ef068c60927e12a10",
+      "bytes": 269364,
+      "actually_displayed_and_read": true
+    },
+    {
+      "page": 183,
+      "scratch_path": "work/native_assembly/proposed222_visible_refs/proposed-222-dbe9635896a3-45ab6e99/visual/page-183.png",
+      "sha256": "3a3af96d97e1aaa2b076a4977b5b771769876a86acfd13e315813d590c696c52",
+      "bytes": 268484,
+      "actually_displayed_and_read": true
+    },
+    {
+      "page": 184,
+      "scratch_path": "work/native_assembly/proposed222_visible_refs/proposed-222-dbe9635896a3-45ab6e99/visual/page-184.png",
+      "sha256": "eb72d6515eb442fb90bb3b84ec651f373c859a6e592b34e1f58be48cbda00b41",
+      "bytes": 269437,
+      "actually_displayed_and_read": true
+    },
+    {
+      "page": 187,
+      "scratch_path": "work/native_assembly/proposed222_visible_refs/proposed-222-dbe9635896a3-45ab6e99/visual/page-187.png",
+      "sha256": "590c105085b7d49685346e0af2a43d308a63cde4811530169039cf73254d798b",
+      "bytes": 347068,
+      "actually_displayed_and_read": true
+    },
+    {
+      "page": 188,
+      "scratch_path": "work/native_assembly/proposed222_visible_refs/proposed-222-dbe9635896a3-45ab6e99/visual/page-188.png",
+      "sha256": "9140febfb9a5f2324daf8901c8d7e1013c82417b970525b4ae3da3b2f33b7116",
+      "bytes": 166026,
+      "actually_displayed_and_read": true
+    }
+  ],
+  "scratch_only_pdf_and_images": true,
+  "mathematical_proof_events_added": 0,
+  "human_review_claimed": false,
+  "current_worker": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed by runtime; 29–30 November2026"
+}

@@ -1,0 +1,69 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{theorem}
+\label{theorem-relative-discriminant}
+All rings are commutative with identity. We use the quotient
+convention $\mathbf P(E)=\operatorname{Proj}(\operatorname{Sym}E)$,
+with $\pi^*E\to\mathcal{O}_{\mathbf P(E)}(1)$. Negative tensor powers
+of an invertible sheaf mean powers of its dual.
+
+For integers $N\geq1$ and $d\geq2$, put
+\[
+a_{N,d}=\frac{(d-1)^N-(-1)^N}{d},\qquad
+D=N(d-1)^{N-1},\qquad w=d(d-1)^{N-1}.
+\]
+
+The symbol $\operatorname{Disc}$ denotes the integral divided
+discriminant of Theorem~\ref{theorem-integral-discriminant},
+with resultant normalized by
+$\operatorname{Res}(X_1^{e_1},\ldots,X_N^{e_N})=1$.
+Division by the positive integer content is performed in the universal
+integer coefficient ring before specialization to any base ring.
+
+Let $S$ be a scheme, $E$ a locally free sheaf of constant rank
+$N\geq1$, $M$ an invertible sheaf, and
+$\varphi:M\to\operatorname{Sym}^dE$ a morphism, with $d\geq2$.
+Let $X\subset\mathbf P(E)$ be its equation locus. There is a
+canonical section
+\[
+ \delta_\varphi\in
+ \Gamma\bigl(S,M^{-D}\otimes(\det E)^w\bigr),
+\]
+whose scalar in local frames of $M$ and $E$ is the divided
+discriminant of the representing form. Its formation commutes
+with arbitrary base change.
+
+If $\varphi$ is an invertible subbundle inclusion, then $X\to S$
+is smooth if and only if $\delta_\varphi$ generates its line
+bundle at every point. Here subbundle means a locally split
+inclusion, equivalently that the form in every residue fibre
+is nonzero. No Noetherian hypothesis or inversion of $d$ is
+required.
+\end{theorem}
+
+\begin{proof}
+Definition and Proposition6.2.7(1) of \cite{Mordant2024} applies to a
+section of $\operatorname{Sym}^d(E_0^\vee)\otimes M_0$ and gives a section
+of $M_0^D\otimes(\det E_0)^{-w}$. Set
+$E_0=E^\vee$ and $M_0=M^{-1}$. The section is exactly
+$\varphi$, and the resulting line is
+$M^{-D}\otimes(\det E)^w$ as claimed. Its prescribed local
+coefficient polynomial is the integral polynomial in
+the integral normalization identity; polynomial evaluation gives
+arbitrary base-change compatibility.
+
+Suppose now that $\varphi$ is a subbundle. Its nonzero equation
+on each projective-space fibre is a nonzerodivisor wherever
+it vanishes. The fibrewise Cartier criterion therefore makes
+$X$ a relative effective Cartier divisor
+(Divisors, Lemma~\ref{divisors-lemma-fibre-Cartier}(3)). For $N\geq2$,
+trivialize
+$E$ and $M$ over an affine open of $S$ and apply
+\cite[Proposition 2.3]{Saito2011}: the local divided
+discriminant is a unit exactly when the equation defines a
+smooth divisor. This proves the asserted equivalence locally
+on $S$. When $N=1$, the subbundle map
+$M\to E^d$ is an isomorphism, so its equation locus in
+$\mathbf P(E)=S$ is empty. \cite[\S5, Example3]{Demazure2012} gives
+$\operatorname{Disc}(cX^d)=c$, a unit in each such frame, proving this
+remaining case.
+\end{proof}

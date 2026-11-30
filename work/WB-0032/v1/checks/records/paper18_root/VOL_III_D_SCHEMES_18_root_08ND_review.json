@@ -1,0 +1,22 @@
+{
+  "recorded_at": "2026-11-30T04:54:28.869422+00:00",
+  "reader": "/root",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort unavailable",
+  "pinned_source": "source/stacks/source/simplicial.tex",
+  "pinned_sha256": "62bfddf6957739afe668d3b81a82ab2e66193b6fdb0d348aa88060d3c8f2a4fa",
+  "read_scope": "All lines6613\u20136775, including setup, standard simplicial construction, full08NC proof and full08ND statement/proof",
+  "official_url": "https://stacks.math.columbia.edu/tag/08ND",
+  "official_source_ref": "turn997666688view0",
+  "official_read_scope": "Full displayed theorem and proof, browser-source lines24\u201337; no unseen dependency proof claimed",
+  "finding": "Confirm two composition-order typing errors in08ND: each homotopy comparison must use section after augmentation on the resolved simplicial object. Augmentation after section has the base object as both source and target, so cannot have the displayed type.",
+  "pinned_occurrences": [
+    "simplicial.tex6753\u20136754",
+    "simplicial.tex6769\u20136770"
+  ],
+  "corrections": [
+    "h composed with (1_V star epsilon)",
+    "h composed with (epsilon star 1_U)"
+  ],
+  "scope_limit": "The theorem remains valid. This is a local proof-notation correction, not a theorem refutation or a fresh independent reconstruction.",
+  "central_errata_status": "Confirmed for the forthcoming XVIII integration; no central row written at this checkpoint."
+}

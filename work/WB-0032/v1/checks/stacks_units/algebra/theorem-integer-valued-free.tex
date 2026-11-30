@@ -1,0 +1,46 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{theorem}
+\label{theorem-integer-valued-free}
+For a domain $E$, write
+$\operatorname{Int}(E)=\{f\in\operatorname{Frac}(E)[X]:f(E)\subseteq E\}$.
+
+Let $V$ be a discrete valuation ring with uniformizer $\pi$, fraction
+field $K$, and finite residue field. Let $R\subseteq V$ be a subring
+with the same identity. Suppose that $\pi^mV\subseteq R$ for some
+integer $m\geq1$. Then $R$ is a one-dimensional Noetherian local domain,
+$\operatorname{Frac}(R)=K$, and $\operatorname{Int}(R)$ is a free $R$-module of
+countably infinite rank.
+\end{theorem}
+
+\begin{proof}
+Put $J=\pi^mV$, $T=V/J$, $S=R/J$,
+$A=\operatorname{Int}(R)$ and
+$B=\{f\in K[X]:f(R)\subseteq V\}$.
+For $N\geq1$, let $E_N$ be the image of $R$ in $V/\pi^NV$.
+For a coefficient ring $E$, let $\mathcal F(R,E)$ be the ring of
+functions $R\to E$ factoring through some $E_N$.
+
+Lemma~\ref{lemma-conductor-ring} gives all the assertions about $R$.
+Use Lemma~\ref{lemma-newton-basis} to identify $B$ with $V^{(I)}$,
+where $I$ is countably infinite. By
+Lemmas~\ref{lemma-polynomial-indicators} and
+\ref{lemma-congruence-function-basis},
+\[
+ C=\mathcal F(R,S)\simeq S^{(I)},\qquad
+ C\otimes_S T\simeq\mathcal F(R,T)\simeq B/JB.
+\]
+In these bases the last isomorphism is represented by an automorphism
+$\alpha$ of $T^{(I)}$. The polynomials of $A$ are exactly the
+polynomials of $B$ whose reduction belongs to $C$. Since $S\hookrightarrow T$
+is injective, the map sending a polynomial to itself and its reduced
+function identifies $A$ with $M_\alpha$ for the conductor square
+$R=V\times_T S$.
+
+Lemma~\ref{lemma-infinite-free-patching} makes $A$ projective. A projective
+module over a local ring is free by Kaplansky's theorem, with no
+finite-generation hypothesis (Algebra,
+Theorem~\ref{algebra-theorem-projective-free-over-local-ring}). Finally
+$R[X]\subseteq A\subseteq K[X]$ gives
+$K\otimes_R A=K[X]$. This vector space has countably infinite dimension.
+The free $R$-module $A$ therefore has countably infinite rank.
+\end{proof}

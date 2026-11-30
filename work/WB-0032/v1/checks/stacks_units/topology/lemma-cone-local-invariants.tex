@@ -1,0 +1,66 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{lemma}
+\label{lemma-cone-local-invariants}
+All homology and ordinary cohomology are singular theories with
+integral coefficients. For a closed subset $Y\subseteq X$, write
+$\mathcal H^i_Y(\mathbf Z_X)$ for the sheaf of local cohomology with
+support in $Y$. For the conical pairs below, use
+$\pi_i^Y(X,y)=\varprojlim_{U\ni y}\pi_{i-1}(U\setminus Y)$
+for $i\geq2$, with compatible radial basepoints. Write
+$\operatorname{hd}_Y(X)\geq n$ if each $y\in Y$ has a fundamental
+system of neighbourhoods $U$ for which $(U,U\setminus Y)$ is
+$(n-1)$-connected. A pair is $k$-connected when every path component
+of the first space meets the second and its relative homotopy
+sets or groups vanish in degrees $1,\ldots,k$. For a nonempty
+polyhedron $L$, put $cL=(L\times[0,1])/(L\times\{0\})$ and
+call the collapsed point its vertex.
+
+Let $L$ be a nonempty connected finite polyhedron, $X=cL$, and
+$Y=\{v\}$. Then
+\[
+ \mathcal H^0_Y(\mathbf Z_X)=0,\qquad
+ \mathcal H^i_Y(\mathbf Z_X)_v\cong\widetilde H^{i-1}(L;\mathbf Z)
+ \quad(i\geq1),
+\]
+and these sheaves vanish away from $v$. For $i\geq2$,
+\[
+ \pi_i^Y(X,v)\cong\pi_{i-1}(L).
+\]
+Consequently $\operatorname{hd}_Y(X)\geq n$, for $n\geq3$, if and only if
+$L$ is $(n-2)$-connected.
+\end{lemma}
+
+\begin{proof}
+For $0<\epsilon<1$, let $U_\epsilon$ be the image of
+$L\times[0,\epsilon)$ in $cL$. Compactness of $L$ shows that these
+open cones form a neighbourhood basis at $v$: the preimage of an
+open neighbourhood of $v$ contains a product neighbourhood of each
+point of $L\times\{0\}$, and a finite subcover gives a uniform
+positive $\epsilon$.
+
+Each $U_\epsilon$ is contractible, and
+$U_\epsilon\setminus\{v\}=L\times(0,\epsilon)$ retracts onto $L$.
+Restriction between two such punctured cones is a homotopy
+equivalence. Their constant-sheaf cohomology is singular cohomology
+by \cite[Theorem~1.2]{Petersen2022}, since these spaces are locally
+contractible. The long exact cohomology sequence
+with support in $\{v\}$ therefore gives
+\[
+ H^i_{\{v\}}(U_\epsilon,\mathbf Z)
+       \cong \widetilde H^{i-1}(L;\mathbf Z)\quad(i\geq1).
+\]
+The degree-zero support group is zero: a locally constant function on
+the connected cone which vanishes off the vertex is zero. Taking
+the direct limit over $\epsilon$ gives the claimed stalks, and an
+open set disjoint from $Y$ has no supported cohomology.
+
+Fix a point of $L$ and use its radial segment to make compatible
+basepoint choices. All punctured-neighbourhood transition maps
+induce isomorphisms on homotopy groups, giving the displayed inverse
+limit. Equivalently, the homotopy sequence of
+$(U_\epsilon,U_\epsilon\setminus\{v\})$ identifies its relative
+homotopy in degree $i\geq2$ with $\pi_{i-1}(L)$.
+The pair is one-connected because both spaces are path connected
+and the cone is simply connected. Its relative groups below degree
+$n$ vanish exactly when $\pi_j(L)=0$ for $1\leq j\leq n-2$.
+\end{proof}

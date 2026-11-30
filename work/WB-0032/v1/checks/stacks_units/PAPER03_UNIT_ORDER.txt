@@ -1,0 +1,13 @@
+checks/stacks_units/algebra/lemma-conductor-ring.tex
+checks/stacks_units/algebra/lemma-newton-basis.tex
+checks/stacks_units/algebra/lemma-polynomial-indicators.tex
+checks/stacks_units/algebra/proposition-residue-indicator-alternative.tex
+checks/stacks_units/algebra/lemma-congruence-function-basis.tex
+checks/stacks_units/more-algebra/lemma-infinite-free-patching.tex
+checks/stacks_units/algebra/theorem-integer-valued-free.tex
+checks/stacks_units/algebra/proposition-integer-valued-finite-local-normalization.tex
+checks/stacks_units/algebra/example-elliott-residue-extension.tex
+checks/stacks_units/algebra/example-elliott-cusp.tex
+checks/stacks_units/algebra/proposition-integer-valued-analytic-freeness.tex
+checks/stacks_units/algebra/proposition-integer-valued-tensor-biring-plethory.tex
+checks/stacks_units/algebra/proposition-two-branches-free.tex

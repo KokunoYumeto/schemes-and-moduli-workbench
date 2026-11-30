@@ -1,0 +1,8 @@
+checks/stacks_units/topology/lemma-cone-local-invariants.tex
+checks/stacks_units/topology/lemma-six-vertex-torsion-complex.tex
+checks/stacks_units/topology/theorem-finite-local-hurewicz-counterexample.tex
+checks/stacks_units/topology/theorem-finite-conical-depth-criterion.tex
+checks/stacks_units/topology/theorem-known-eyral-local-global.tex
+checks/stacks_units/local-cohomology/proposition-polynomial-hartshorne-obstruction.tex
+checks/stacks_units/divisors/proposition-known-factorial-parafactorial-boundary.tex
+checks/stacks_units/divisors/theorem-known-complete-intersection-parafactoriality.tex

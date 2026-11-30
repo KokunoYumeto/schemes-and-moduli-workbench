@@ -1,0 +1,18 @@
+{
+  "sealed_at_utc": "2026-11-30T09:26:15.761282+00:00",
+  "scope": "Fresh complete V2 PDF-text newcomer reading; no V2 visual claim or proof event",
+  "artifacts": [
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V2_RECEIPT.json",
+      "bytes": 5955,
+      "sha256": "f0016252e8baf370c3ebc8efb14112bf11bb38c2e79938c5e2e075d2bab49f3c",
+      "mode": "0o644"
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V2_REVIEW.md",
+      "bytes": 5257,
+      "sha256": "0d135d43b85432012036680e2cd9b6ec2cd8954f5098851105064aa02c145d28",
+      "mode": "0o644"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{proposition}
+\label{proposition-known-koszul-quasi}
+All rings are commutative with identity. A finite module means a
+finitely generated module. For $f=(f_1,\ldots,f_r)$ in $R$,
+$K_R(f)$ is the exterior algebra on $R^r$ in homological degree
+one, with $d(e_i)=f_i$ and the differential extended as a graded
+derivation. The sequence is $M$-Koszul-regular if
+$H_q(K_R(f)\otimes_R M)=0$ for all $q>0$. It is ordinary
+$M$-regular if each $f_i$ acts injectively on
+$M/(f_1,\ldots,f_{i-1})M$ and $M/(f)M\ne0$.
+
+For $I=(f)$, put
+$\operatorname{gr}_I M=\bigoplus_{n\geq0}I^nM/I^{n+1}M$.
+The sequence is $M$-quasi-regular if the canonical map
+$(M/IM)[T_1,\ldots,T_r]\to\operatorname{gr}_I M$, with
+$T_i$ acting through $f_i$, is an isomorphism. The polynomial
+module is the direct sum of copies of $M/IM$ indexed by monomials.
+An $M$-$H_1$-regular sequence means one with
+$H_1(K_R(f)\otimes_R M)=0$.
+
+Let $R$ be a ring, $M$ an arbitrary $R$-module, and
+$I=(f_1,\ldots,f_r)$. An ordinary $M$-regular sequence is
+$M$-Koszul-regular. If merely $H_1(K_R(f)\otimes_R M)=0$,
+then $f$ is $M$-quasi-regular. In particular, for $M=R$,
+$I/I^2$ is free on the displayed generators over $R/I$ and
+$\operatorname{Sym}_{R/I}(I/I^2)\to\operatorname{gr}_I R$ is an isomorphism.
+For a finite nonzero module over a Noetherian local ring and
+a sequence in the maximal ideal, ordinary, Koszul,
+$H_1$-, and quasi-regularity are equivalent.
+\end{proposition}
+
+\begin{proof}
+The assertions are More on Algebra,
+Lemmas~\ref{more-algebra-lemma-regular-koszul-regular},
+\ref{more-algebra-lemma-H1-regular-quasi-regular} and
+\ref{more-algebra-lemma-noetherian-finite-all-equivalent}.
+The ring quasi-regularity implication is also
+\cite[VII, Proposition~1.3, p.~418]{SGA6VII}.
+\end{proof}

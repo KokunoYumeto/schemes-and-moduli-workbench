@@ -1,0 +1,140 @@
+{
+  "published_at_utc": "2026-11-30T09:31:54.345428+00:00",
+  "scope": "Owned proposed Paper XX BUILD/deposit/eight-opening-box apparatus only; root review required before paper/integration placement",
+  "parent_hold_released": "Checkpoint24 saved 2026-11-30T09:29:29.779+00:00; explicit release received before publication",
+  "worker_disclosure": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed by runtime; 29–30 November2026",
+  "current_paper_inputs": [
+    {
+      "path": "paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex",
+      "bytes": 39848,
+      "sha256": "036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd",
+      "mode": "0o644"
+    },
+    {
+      "path": "paper/VOL_III_D_SCHEMES_20_references.bib",
+      "bytes": 4051,
+      "sha256": "b7af4c7a85379ca56ffe26cb9682db5386c98992e81641d46abc700ab19cffac",
+      "mode": "0o644"
+    },
+    {
+      "path": "paper/VOL_III_D_SCHEMES_20_quotients_torsors.pdf",
+      "bytes": 343186,
+      "sha256": "51ed35ce1060c34b1e2b397bcf279aba70026c870dd5fe3dac81249979090db5",
+      "mode": "0o644"
+    },
+    {
+      "path": "paper/VOL_III_D_SCHEMES_20_quotients_torsors_build.json",
+      "bytes": 418,
+      "sha256": "1c122797e0bb849d01d0117aaaf4279f4fb6d64927a9d15ea4638c535b5e0f33",
+      "mode": "0o644"
+    },
+    {
+      "path": "papers/20_quotients_torsors/VOL_III_D_SCHEMES_20_quotients_torsors_build.log",
+      "bytes": 17205,
+      "sha256": "7dfd2ccf8bd2740f499243340203408dedc07e6e0f1380a1c05a773ebb4d1212",
+      "mode": "0o644"
+    }
+  ],
+  "parent_visual_receipt": {
+    "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_v2_visual_read.json",
+    "bytes": 2398,
+    "sha256": "c71cf5b72353b0830658cddd9b239d72c22fbc468c459838ade1c249d31937c7",
+    "mode": "0o444"
+  },
+  "proposed_artifacts": [
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_BUILD_PROPOSED.md",
+      "bytes": 4352,
+      "sha256": "2afa58235e88a47165b8f192b899526fe70369ff3dc71ae75c41ec7e12bdace7",
+      "mode": "0o444"
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_DEPOSIT_PROPOSED.md",
+      "bytes": 8076,
+      "sha256": "b1d57f2eb434273308361785d48d68c79bf61c9c6882dd23bf45e87b729bc6e5",
+      "mode": "0o444"
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_OPENING_REQUIREMENTS.tsv",
+      "bytes": 1811,
+      "sha256": "70790bcd0e7aca250ffef320f6ff87699d508d413ec9d748ddc2e7d4b4b713b9",
+      "mode": "0o444"
+    }
+  ],
+  "printed_units": 12,
+  "printed_kinds": {
+    "maintheorem": 4,
+    "lemma": 1,
+    "corollary": 1,
+    "example": 3,
+    "proposition": 3
+  },
+  "opening_requirements": 8,
+  "current_paper_files_changed": 0,
+  "central_files_changed": 0,
+  "new_build_runs": 0,
+  "new_finite_arithmetic_runs": 0,
+  "new_mathematical_check_events": 0,
+  "previous_newcomer_artifacts_preserved": [
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V1_RECEIPT.json",
+      "bytes": 8148,
+      "sha256": "0ec4cc5a789bfbf397e36380abd603e1097a36a198abf168c3210d7beb3bb66b",
+      "mode": "0o444"
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V1_SHA256SUMS.txt",
+      "bytes": 442,
+      "sha256": "832ec081b4bd6f89882439202a15e38f7022215d8473a2108d908e8b1af23eb1",
+      "mode": "0o444"
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V2_REVIEW.md",
+      "bytes": 5257,
+      "sha256": "0d135d43b85432012036680e2cd9b6ec2cd8954f5098851105064aa02c145d28",
+      "mode": "0o444"
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V2_RECEIPT.json",
+      "bytes": 5955,
+      "sha256": "f0016252e8baf370c3ebc8efb14112bf11bb38c2e79938c5e2e075d2bab49f3c",
+      "mode": "0o444"
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V2_SHA256SUMS.txt",
+      "bytes": 330,
+      "sha256": "f9c45d47aa2dc060881e0a625cf5d37cf92082d011119eb276490e7d65aa7170",
+      "mode": "0o444"
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V1_REVIEW.md",
+      "bytes": 10513,
+      "sha256": "6f8a774f010941d4bcada1a300dbbb8001326235f0358d41d7e38036558306f6",
+      "mode": "0o444"
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V2_SEAL.json",
+      "bytes": 681,
+      "sha256": "cab8cf3eabb77e343185c6047e4c81349b339f3356a9ad64762b57ec5bd4a5a5",
+      "mode": "0o444"
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V1_SEAL.json",
+      "bytes": 952,
+      "sha256": "c539f6722bdef37328f7d492d0a78700c7d5d427fb02c5382ca78cd42dbbb532",
+      "mode": "0o444"
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V1_FINDINGS.tsv",
+      "bytes": 964,
+      "sha256": "9021fb8f9eb150f9f133e38c0a5c2eb01fba65f5315845cf8138cd94908a3b83",
+      "mode": "0o444"
+    }
+  ],
+  "mode_note": "This final wrapper records post-sealing readonly modes. Earlier authored-output metadata was sampled before chmod; those historical bytes are preserved. Source-input modes were independently checked as recorded.",
+  "pending_separate_gates": [
+    "root acceptance and placement of this proposed metadata",
+    "native export and exact identity/Stacks integration",
+    "any new upstream Stacks assembly including Paper XX"
+  ]
+}

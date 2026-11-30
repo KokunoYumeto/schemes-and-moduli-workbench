@@ -1,0 +1,59 @@
+% Original mathematical exposition; CC0-1.0. Known inputs are cited.
+\begin{theorem}
+\label{theorem-homogeneous-flatness}
+Let $S$ be a scheme, let $n\geq1$, and let
+$G\hookrightarrow H=\mathrm{GL}_{n,S}$ be a closed subgroup
+scheme of finite presentation over $S$. Let $Q=H/G$ denote
+the fppf sheafification of right cosets. Then $Q$ is an
+algebraic space if and only if $G\to S$ is flat. When these
+conditions hold, $H\to Q$ is a right $G$-torsor and is
+faithfully flat and locally of finite presentation.
+
+In particular, for
+$$
+A=\mathbf F_2[\epsilon]/(\epsilon^2),\qquad
+B=A[x]/(\epsilon x,x^2),
+$$
+the primitive coproduct on $x$ defines a finite commutative
+closed subgroup $G=\Spec(B)$ of $\mathrm{GL}_{2,A}$. It is
+not flat, and its homogeneous fppf quotient is not an
+algebraic space. A torsor here is a sheaf fppf locally
+equivariantly isomorphic to its group; this definition alone
+does not assert flatness of a represented projection.
+\end{theorem}
+
+\begin{proof}
+Right multiplication by $G$ on $H$ is free: cancellation in
+$H(T)$ gives trivial stabilizers for every test scheme $T$.
+If $G$ is flat, it is flat and locally of finite presentation.
+Bootstrap, Lemma \ref{bootstrap-lemma-quotient-free-action}
+therefore gives the asserted algebraic-space quotient and
+the faithfully flat, locally finitely presented torsor map.
+The cited left-action convention is converted to the right
+action by inversion, without changing the orbit sheaf.
+
+Conversely suppose that $Q$ is an algebraic space. Give $Q$
+the left action induced by left multiplication in $H$. The
+group $H$ is flat and of finite presentation over $S$. For
+example, on $\Spec(R)\subset S$ its algebra is
+$R[x_{ij},v]/(v\det(x_{ij})-1)$, a localization of a polynomial
+algebra. The source and target maps in its action groupoid
+are flat and locally of finite presentation. Criteria for
+Representability, Theorem
+\ref{criteria-theorem-flat-groupoid-gives-algebraic-stack}
+implies that $[Q/H]$ is algebraic. Lemma
+\ref{lemma-homogeneous-classifying} identifies this stack
+with $BG$ by induction and reduction of structure group for
+sheaf torsors. This construction does not assume flatness
+of $G$ or of $H\to Q$. Criteria for Representability, Lemma
+\ref{criteria-lemma-BG-algebraic} now implies that $G$ is
+flat and locally of finite presentation over $S$.
+
+Example \ref{example-nonflat-finite-subgroup} proves directly
+that the displayed algebra is a finite, finitely presented
+Hopf algebra, that its group embeds as asserted, and that it
+is not flat. Applying the reverse implication already proved
+to this subgroup
+shows that its homogeneous fppf quotient is not an algebraic
+space, as claimed.
+\end{proof}

@@ -1,0 +1,199 @@
+% AI-produced original exposition; CC0-1.0.
+% Stacks statements and proofs are cited, not copied.
+\begin{lemma}
+\label{lemma-equivariant-slice-mates}
+All topoi are Grothendieck topoi in a fixed universe. Rings are unital
+and may be noncommutative; modules are left modules. Let $\Delta$ have
+objects $[n]=\{0,\ldots,n\}$, $n\geq0$, and weakly increasing maps.
+A simplicial topos $X$ has geometric morphisms
+$X(\alpha):X_n\to X_m$ for $\alpha:[m]\to[n]$.
+Write $v_i:[0]\to[n]$ for vertex $i$, $e_{ij}:[1]\to[n]$ for the
+edge $(i,j)$, and $d_i=X(\delta^i):X_n\to X_{n-1}$ for omission of
+vertex $i$. Edges with $i=j$ are allowed. Put
+$s=X(v_0):X_1\to X_0$ and $t=X(v_1):X_1\to X_0$; the identity
+degeneracy is $\sigma:X_0\to X_1$.
+
+Fix a ring $\mathcal O_0$ on $X_0$ with an invertible equivariant ring
+structure $s^*\mathcal O_0\simeq t^*\mathcal O_0$. Its unit and cocycle
+identities identify the vertex pullbacks on $X_n$ with a cartesian
+ring $\mathcal O_n$. Set $\mathcal{A}_n=\operatorname{Mod}(\mathcal O_n)$. Thus
+every
+$X(\alpha)^*:\mathcal{A}_m\to\mathcal{A}_n$ is exact inverse image with these
+ring
+identifications. There is no separate, potentially nonflat change of
+scalars in this notation. Coherent inverse-image isomorphisms are understood.
+
+The \emph{one-sided pseudo-category axiom} is that, for $n\geq1$, the
+canonical base-change transformation
+\begin{equation}
+\label{equation-equivariant-slice-mates-one-sided}
+ v_n^*s_*\longrightarrow d_{n+1*}e_{n,n+1}^*
+ \qquad(\mathcal{A}_1\longrightarrow\mathcal{A}_n)
+\end{equation}
+is invertible, as is its counterpart on sheaves of sets. Here and below
+$v_i^*$ abbreviates $X(v_i)^*$. The adjoint of this transformation is
+the pulled-back counit of $s^*\dashv s_*$. Specifying the canonical
+transformation is essential: an unrelated isomorphism of functors is
+not this axiom. The additional, \emph{two-sided} axiom would require
+\begin{equation}
+\label{equation-equivariant-slice-mates-two-sided}
+ t^*v_{0*}\longrightarrow e_{01*}d_0^*
+ \qquad(\mathcal{A}_n\longrightarrow\mathcal{A}_1)
+\end{equation}
+to be invertible for all $n\geq1$, and likewise on sets; the maps on
+the right come from $X_{n+1}$. The two-sided condition is not part of the
+one-sided condition.
+
+An equivariant module $M$ is a module $UM\in\mathcal{A}_0$ with an action
+$a^M:s^*UM\to t^*UM$ satisfying the unit and cocycle identities.
+The action need not be invertible. Denote its category by $\mathcal{A}$.
+For $0\leq i\leq j\leq n$ put
+\[
+ M_i^{(n)}=v_i^*UM,\qquad a^M_{ij}=e_{ij}^*a^M.
+\]
+Repeated vertices are included in the identities
+\begin{equation}
+\label{equation-equivariant-slice-mates-action}
+ a^M_{ii}=1,\qquad a^M_{jk}a^M_{ij}=a^M_{ik},\qquad
+ X(\alpha)^*a^M_{ij}=a^M_{\alpha(i),\alpha(j)}.
+\end{equation}
+
+The topos $X$ is \emph{good} if every transition inverse image on sets
+has a left adjoint. The corresponding module inverse images then have
+left adjoints as well. For good $X$, let $\mathcal{B}$ and
+$\mathcal{B}^{\mathrm o}$ be
+the module categories of the first and second total topoi. An object
+of $\mathcal{B}$ has levels $B_n\in\mathcal{A}_n$ and maps
+$X(\alpha)^*B_m\to B_n$; an object of $\mathcal{B}^{\mathrm o}$ has maps
+$B_n\to X(\alpha)^*B_m$. In both cases the composition identities
+are imposed, exactness is levelwise, and there are enough injectives.
+The two nerve functors are
+\begin{align}
+ (NM)_n&=M_n^{(n)}, & (NM)_\alpha&=a^M_{\alpha(m),n},
+\label{equation-equivariant-slice-mates-nerves}
+\\
+ (N^{\mathrm o}M)_n&=M_0^{(n)}, &
+ (N^{\mathrm o}M)_\alpha&=a^M_{0,\alpha(0)}.\notag
+\end{align}
+The maps have the required directions after the cartesian ring
+identifications. Define condition \textup{(I)} by
+\begin{equation}
+\label{equation-equivariant-slice-mates-I}
+ v_n^*:\mathcal{A}_0\longrightarrow\mathcal{A}_n\text{ preserves injectives for
+}n\geq1.
+\end{equation}
+
+For $M,F\in\mathcal{A}$, define a cosimplicial abelian group by
+\begin{align}
+ C^n(M,F)&=\operatorname{Hom}_{\mathcal{A}_n}(M_0^{(n)},F_n^{(n)}),
+\label{equation-equivariant-slice-mates-C}
+\\
+ C(\alpha)(\varphi)&=
+ a^F_{\alpha(m),n}X(\alpha)^*\varphi\,a^M_{0,\alpha(0)}.
+\label{equation-equivariant-slice-mates-C-action}
+\end{align}
+Its differential is the alternating sum of cofaces. The augmentation
+from $\operatorname{Hom}_{\mathcal{A}}(M,F)$ forgets the action.
+
+Complexes are cohomological. We write
+\begin{align}
+ \operatorname{Hom}^r(E,F)&=\prod_p\operatorname{Hom}(E^p,F^{p+r}),&
+ (d\varphi)^p&=d_F\varphi^p-(-1)^r\varphi^{p+1}d_E,
+\label{equation-equivariant-slice-mates-Hom-sign}
+\\
+ E[1]^r&=E^{r+1},&d_{E[1]}&=-d_E.\notag
+\end{align}
+For $f:E\to F$ our cone is
+\begin{equation}
+\label{equation-equivariant-slice-mates-cone}
+ \operatorname{Cone}(f)^r=F^r\oplus E^{r+1},\qquad
+ d(y,x)=(d_Fy+f x,-d_Ex).
+\end{equation}
+The symbols $D$, $D^+$, $D^-$ and $D^b$ denote the derived category
+and its subcategories with, respectively, bounded-below, bounded-above
+and bounded cohomology. Derived Hom is an object of $D(\mathbf{Ab})$.
+
+Let $C_\bullet$ be the nerve of an internal category in a
+Grothendieck topos $\mathcal{T}$. With $X_n=\mathcal{T}/C_n$ and with a
+ring pulled back from $\mathcal{T}$, all transition topoi are good
+and all transition module inverse images have exact
+left adjoints. Both \eqref{equation-equivariant-slice-mates-one-sided} and
+\eqref{equation-equivariant-slice-mates-two-sided} are invertible, on sets and
+modules.
+\end{lemma}
+\begin{proof}
+For a map $f:U\to V$ of objects of $\mathcal{T}$, localization
+inverse image $f^*:\mathcal{T}/V\to\mathcal{T}/U$ is pullback.
+On sets its left adjoint sends an object over $U$
+to its composite over $V$. Thus every such
+geometric morphism is essential. On modules
+over the restrictions of a fixed ring, its
+left adjoint is the dependent direct sum;
+its existence and exactness are precisely
+Modules on Sites, Lemmas~\ref{sites-modules-lemma-extension-by-zero}
+and~\ref{sites-modules-lemma-extension-by-zero-exact}. This is a statement
+about module sheaves on slices and has no
+scheme-flatness hypothesis. Applying it to
+every simplicial map gives goodness and
+the claimed module exactness.
+
+An $n$-simplex of an internal category is
+a string of $n$ composable arrows. Its
+last vertex is the target of its last
+arrow. Appending an arrow whose source
+is that vertex determines exactly one
+$(n+1)$-simplex, by the definition of
+the nerve. Thus the last-edge square
+expresses the internal isomorphism
+\begin{equation}
+\label{equation-equivariant-slice-mates-last-Segal}
+ C_{n+1}\simeq C_n\times_{C_0,s}C_1,
+\end{equation}
+where the other map to $C_0$ is the
+last vertex of $C_n$. Prepending an
+arrow similarly gives
+\begin{equation}
+\label{equation-equivariant-slice-mates-first-Segal}
+ C_{n+1}\simeq C_1\times_{t,C_0}C_n,
+\end{equation}
+using the first vertex of $C_n$.
+These are isomorphisms in $\mathcal{T}$;
+the reasoning concerns the defining
+fiber products and does not assume
+that $\mathcal{T}$ has enough points.
+
+For a cartesian square of objects
+of $\mathcal{T}$, inverse image commutes
+with the dependent product along
+the other side. To see that this
+is the canonical mate, describe
+the dependent product internally:
+over $v\in V$, it is the object
+of sections indexed by the fiber
+$\{u:f(u)=v\}$. Pulling back to
+$v'\in V'$ replaces $v$ by its
+image. The cartesian square
+identifies this same indexing
+fiber with the fiber over $v'$
+of the pulled-back map. Restriction
+of sections and its inverse are
+therefore inverse maps, and
+evaluation of a section is the
+counit. Their adjoint is exactly
+the pulled-back counit, so the
+isomorphism is the base-change
+mate, not an arbitrary choice.
+For modules the same dependent
+product carries the pointwise
+module operations over the
+restricted ring; this argument
+therefore applies without change.
+
+Apply this cartesian base change
+to \eqref{equation-equivariant-slice-mates-last-Segal}. It is
+\eqref{equation-equivariant-slice-mates-one-sided}. Applied
+to \eqref{equation-equivariant-slice-mates-first-Segal}, it
+is \eqref{equation-equivariant-slice-mates-two-sided}.
+Both are consequently invertible
+on sets and on modules.
+\end{proof}

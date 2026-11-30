@@ -1,0 +1,25 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{example}
+\label{example-global-regular-nonpermutation}
+All rings are commutative with identity. A finite module means a
+finitely generated module. For $f=(f_1,\ldots,f_r)$ in $R$,
+$K_R(f)$ is the exterior algebra on $R^r$ in homological degree
+one, with $d(e_i)=f_i$ and the differential extended as a graded
+derivation. The sequence is $M$-Koszul-regular if
+$H_q(K_R(f)\otimes_R M)=0$ for all $q>0$. It is ordinary
+$M$-regular if each $f_i$ acts injectively on
+$M/(f_1,\ldots,f_{i-1})M$ and $M/(f)M\ne0$.
+
+Let $k$ be any field. In the Noetherian ring $R=k[x,y]\times k[x,y]$, put
+$a=(x,1)$ and $b=(y,0)$. Then $(a,b)$ is ordinary regular,
+with final quotient $k$, whereas $(b,a)$ is not.
+\end{example}
+
+\begin{proof}
+Multiplication by $a$ is injective on both factors. Its image
+ideal is $(x)\times k[x,y]$, so $R/aR\simeq k[y]$; there $b$
+acts as $y$, injectively, with quotient $k$. In the reverse order,
+$b(0,1)=0$ with $(0,1)\ne0$. Thus the finite local equivalence
+cannot be turned into an assertion about ordinary sequences over
+an arbitrary Noetherian ring.
+\end{proof}

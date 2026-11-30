@@ -1,0 +1,79 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{lemma}
+\label{lemma-polynomial-indicators}
+Let $V$ be a discrete valuation ring with uniformizer $\pi$,
+fraction field $K$ and finite residue field of cardinality $q$.
+Let $v$ be its normalized valuation.
+Let $R\subseteq V$ be a subring with the same identity and suppose
+$\pi^mV\subseteq R$ for an integer $m\geq1$. Put
+$J=\pi^mV$, $T=V/J$ and $S=R/J$.
+Put $A=\{f\in K[X]:f(R)\subseteq R\}$ and
+$B=\operatorname{Int}(R,V)=\{f\in K[X]:f(R)\subseteq V\}$.
+For $N\geq1$, let $E_N$ be the image of $R$ in $V/\pi^NV$.
+For a coefficient ring $E$, let $\mathcal F(R,E)$ be the ring of
+functions $R\to E$ factoring through some $E_N$.
+
+The ideal $JB=\pi^mB$ is contained in $A$, and evaluation induces
+ring isomorphisms
+\[
+ B/JB\simeq\mathcal F(R,T),\qquad A/JB\simeq\mathcal F(R,S).
+\]
+\end{lemma}
+
+\begin{proof}
+A polynomial in $JB$ takes its values in $J\subseteq R$, proving the
+first assertion. If all coefficients of $f\in B$ have valuation at
+least $-h$, with $h\geq0$, then
+\[
+ v(f(x)-f(y))\geq v(x-y)-h\qquad(x,y\in R).
+\]
+Indeed, $x-y$ divides $x^j-y^j$ in $V$ for every $j\geq1$.
+Thus reduction of $f$ modulo $J$ factors through $E_{m+h}$.
+Its kernel consists exactly of the $f$ for which $\pi^{-m}f\in B$,
+and is $JB$.
+
+We construct the indicators needed for surjectivity. Set
+$\delta(X)=(X^q-X)/\pi$, also used by
+\cite[Proposition~5.4, p.~15]{Elliott2011Bases}.
+This maps $V$ to $V$. If
+$v(x-y)=r\geq1$, then
+\[
+ \delta(x)-\delta(y)=\frac{x-y}{\pi}
+ \left(\sum_{i=0}^{q-1}x^{q-1-i}y^i-1\right).
+\]
+The parenthesis is congruent to $-1$ modulo $\pi$, since $x$ and $y$
+have the same residue and $q$ is zero in the residue field. Hence
+$v(\delta(x)-\delta(y))=r-1$. It follows that
+\[
+ x\equiv y\pmod{\pi^N}
+ \quad\Longleftrightarrow\quad
+ \delta^{\circ j}(x)\equiv\delta^{\circ j}(y)\pmod\pi
+ \quad(0\leq j<N).
+\]
+For the reverse implication, if $v(x-y)=r<N$, the successive differences
+have valuations $r,r-1,\ldots,0$ up to the $r$th iterate; if $r=0$
+the zeroth iterate already separates the residues.
+
+For $c\in E_N$, choose $x_c\in R$ in that class and put
+\[
+ H_c(X)=\prod_{0\leq j<N}
+ \left(1-(\delta^{\circ j}(X)-\delta^{\circ j}(x_c))^{q-1}\right).
+\]
+This polynomial is $V$-valued on $V$. Modulo $\pi$, its value is $1$
+on the class $c$ and $0$ on every other class modulo $\pi^N$.
+The polynomial $H_c^{q^m}$ has the same indicator values modulo
+$\pi^m$. For a value in $\pi V$, its $q^m$th power has valuation
+at least $q^m\geq m$. For a value $1+w$, $v(w)\geq1$, each successive
+$p$th power, where $p$ is the residue characteristic, increases the
+valuation of its difference from $1$ by at least one. This follows from
+the binomial expansion: intermediate binomial coefficients are divisible
+by $p$, and $v(w^p)\geq v(w)+1$. Since $q^m$ involves at least $m$
+successive $p$th powers, the assertion follows in both equal and mixed
+characteristic.
+
+If a function to $T$ factors through $E_N$, lift each of its values to
+$d_c\in V$. Then $\sum_c d_cH_c^{q^m}\in B$ represents the function.
+This proves surjectivity for $B/JB$. A polynomial in $B$ belongs to
+$A$ exactly when every reduced value belongs to $S$, because the inverse
+image of $S$ in $V$ is $R$. This gives the second isomorphism.
+\end{proof}

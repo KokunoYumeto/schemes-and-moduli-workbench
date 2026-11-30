@@ -1,0 +1,38 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{proposition}
+\label{proposition-finite-presentation-openness-repairs}
+For a ring map $A\to B$, its flat locus consists of the primes
+$\mathfrak q$ of $B$ for which $B_{\mathfrak q}$ is flat over
+$A_{\mathfrak p}$, where $\mathfrak p$ is the inverse image
+of $\mathfrak q$. This is equivalent to flatness over $A$
+by \cite[Tag~00HT]{Stacks}.
+
+A local $k$-algebra $(T,\mathfrak n)$ is formally smooth for
+its maximal-ideal topology if every continuous $k$-algebra map
+$T\to C/K$, with $C$ discrete and $K^2=0$, has a continuous
+$k$-algebra lift to $C$. Discrete formal smoothness tests all
+algebra maps without a continuity restriction.
+
+Let $A\to B$ be a ring map of finite presentation.
+Its flat locus in $\operatorname{Spec} B$ is open. If in addition $B$
+is flat over $A$, then the locus of geometrically regular
+fibre points is the smooth locus and is open. Equivalently,
+the locus of maximal-adically formally smooth local fibre
+rings is open.
+\end{proposition}
+
+\begin{proof}
+For $\mathfrak p=\mathfrak q\cap A$, the local fibre ring is
+$B_{\mathfrak q}/\mathfrak pB_{\mathfrak q}$. It is Noetherian
+because the fibre is of finite type over the residue field
+$\kappa(\mathfrak p)$, even if $A$ and $B$ are not Noetherian.
+The first assertion is Tag~00RC with the finitely presented
+$B$-module $B$. For the second, geometric regularity of a
+point on a finite-type scheme over a field is equivalent
+to smoothness there, Tag~038X; the local flatness and
+smooth-fibre criterion is Tag~00TF. The local-field
+formal-smoothness formulation is Tags~07EL and~038U
+\cite{Stacks}. These cited theorems give the assertions
+with their exact hypotheses. No new proof of these general
+openness theorems is needed here.
+\end{proof}

@@ -1,0 +1,285 @@
+{
+  "source_catalog_sha256": "b2094d3d82c52ff1e586fa210fdf985c2365c3fd0d9830211043fff4059fa5c3",
+  "selected_associations": 34,
+  "events_to_add_to_INDEX": 34,
+  "events_to_add_to_current_CHECK_EVENTS": 0,
+  "scope_disambiguations": 2,
+  "normalizations": [
+    {
+      "source_catalog_row": 5249,
+      "eid": "E:DOSSIER_EGA_SGA:C-SA23-ega-086",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/CHECK_EVENTS.tsv:165-165",
+      "original_row_sha256": "30f304d4ae9cf29de4c4c892686c129a27f5e5179a00e0784e71269872aecaae",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 5252,
+      "eid": "E:DOSSIER_EGA_SGA:C-SA23-ega-089",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/CHECK_EVENTS.tsv:168-168",
+      "original_row_sha256": "e855f008dc14525671f312004083833be414d0a57330049bb423a6f00fd39964",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 5253,
+      "eid": "E:DOSSIER_EGA_SGA:C-SA23-ega-090",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/CHECK_EVENTS.tsv:169-169",
+      "original_row_sha256": "1d298bb1dc23a268181384540dccb688517b66e502b8c93b1b4c161667a12d3b",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 5255,
+      "eid": "E:DOSSIER_EGA_SGA:C-SA23-ega-092",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/CHECK_EVENTS.tsv:171-171",
+      "original_row_sha256": "5c75e7c3812fe469966070e2ef20aeb66e1db9193ec4008d5f461a60a971650f",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 5256,
+      "eid": "E:DOSSIER_EGA_SGA:C-SA23-ega-093",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/CHECK_EVENTS.tsv:172-172",
+      "original_row_sha256": "4915c2fd9ee97938fbbc4b94215b33ba76ed738c6aeda0319250c2c6e977e02a",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 5260,
+      "eid": "E:DOSSIER_EGA_SGA:C-SA23-ega-089",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/CHECK_EVENTS.tsv:176-176",
+      "original_row_sha256": "89a0da3f672777203b6b6c6edc086000d4bc8ab210aa751904afa1e4b7bdb474",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 5261,
+      "eid": "E:DOSSIER_EGA_SGA:C-SA23-ega-093",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/CHECK_EVENTS.tsv:177-177",
+      "original_row_sha256": "f53dd6193036abea15c5e6c40ad73996d475bdcd62f34bd7ec500fa82b6b53bd",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 7119,
+      "eid": "E:DOSSIER_EGA_SGA:SA23-1311",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/CHECK_EVENTS.tsv:2035-2035",
+      "original_row_sha256": "241ce76187c4b55365d6421e782826780e6ee13c9cbe15ddaf56b798e839fe55",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 7122,
+      "eid": "E:DOSSIER_EGA_SGA:SA23-1314",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/CHECK_EVENTS.tsv:2038-2038",
+      "original_row_sha256": "61d68d92d390b215f1a1397cd54a3b83084a58e03e25cb3d5ec171ddf0206cb0",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 7123,
+      "eid": "E:DOSSIER_EGA_SGA:SA23-1315",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/CHECK_EVENTS.tsv:2039-2039",
+      "original_row_sha256": "4073ec646d5144a672896c0eaf66a7c41cd687579bf6154d2f60d7d88c7c5aec",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 7125,
+      "eid": "E:DOSSIER_EGA_SGA:SA23-1317",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/CHECK_EVENTS.tsv:2041-2041",
+      "original_row_sha256": "a9c8bb6843110353b02369b750e79d3edb73951504c36b0ec94e9b0a8a073cef",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 7185,
+      "eid": "E:DOSSIER_EGA_SGA:MP-SA23-053",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/CHECK_EVENTS.tsv:2101-2101",
+      "original_row_sha256": "d7618f41ddc4629021e69da08cc26f975583253ed15cbae28bdf98d1a69c60a6",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 7188,
+      "eid": "E:DOSSIER_EGA_SGA:MP-SA23-056",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/CHECK_EVENTS.tsv:2104-2104",
+      "original_row_sha256": "3390bca277a11a94ab8396988185274e7a7395b60f41c06eb9a8f7f2bd85d366",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 7189,
+      "eid": "E:DOSSIER_EGA_SGA:MP-SA23-057",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/CHECK_EVENTS.tsv:2105-2105",
+      "original_row_sha256": "a24268e8a3fd744650de320b260030f571cc18dc59528088bfbd36a4bd8e1789",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 7191,
+      "eid": "E:DOSSIER_EGA_SGA:MP-SA23-059",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/CHECK_EVENTS.tsv:2107-2107",
+      "original_row_sha256": "7abc036701b8b66e13396e8d39fdc718d6fffcdf30b518f3ff86c59b8502c29e",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 7192,
+      "eid": "E:DOSSIER_EGA_SGA:MP-SA23-060",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/CHECK_EVENTS.tsv:2108-2108",
+      "original_row_sha256": "1c5e082a4e36daecd3c78cffb5e44abaa4f2f49e9c506f93dba2d28af0c2c238",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 7199,
+      "eid": "E:RESEARCH_SA23:geo-Kg",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/CHECK_EVENTS.tsv:2115-2115",
+      "original_row_sha256": "ee71aeec4cf903f41053df41af939cf7092da6ac5abf543c895aa6a2be3281e0",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 104873,
+      "eid": "E:RESEARCH_SA23:geo-Kc",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA23_final_20261120T0511Z_unzipped/RESEARCH_SA23/CHECK_EVENTS.tsv:216",
+      "original_row_sha256": "9302099936ed9a011a5ff26fd69b967156df4b900b25ba624ba38adf63acc83b",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 104923,
+      "eid": "E:RESEARCH_SA23:geo-Ka",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA23_final_20261120T0511Z_unzipped/RESEARCH_SA23/CHECK_EVENTS.tsv:266",
+      "original_row_sha256": "392ae69697be7c97d12ba533ac5ea37ef25e390a979c970f36eafec0bbf1cad6",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 104926,
+      "eid": "E:RESEARCH_SA23:geo-Kc",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA23_final_20261120T0511Z_unzipped/RESEARCH_SA23/CHECK_EVENTS.tsv:269",
+      "original_row_sha256": "45303927ed3b95ec1c9da447044592223cf7eff7fb2ba84b938b7b02db61617e",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 104927,
+      "eid": "E:RESEARCH_SA23:geo-Kd",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA23_final_20261120T0511Z_unzipped/RESEARCH_SA23/CHECK_EVENTS.tsv:270",
+      "original_row_sha256": "afab6a9851bebd49cfda7039cb9ea7ffd687453594261f39751a58f0b929a87b",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 104930,
+      "eid": "E:RESEARCH_SA23:geo-Kf",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA23_final_20261120T0511Z_unzipped/RESEARCH_SA23/CHECK_EVENTS.tsv:273",
+      "original_row_sha256": "9156c27ac7fe19b539f9c67f65f67c04efeea12ed88274a29e8c5b47fe1fca33",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 104931,
+      "eid": "E:RESEARCH_SA23:geo-Kg",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA23_final_20261120T0511Z_unzipped/RESEARCH_SA23/CHECK_EVENTS.tsv:274",
+      "original_row_sha256": "cfe641c31513218dae8b8193311b4cda0f087e6eb43bd3107169aba5a46ed656",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 104944,
+      "eid": "E:RESEARCH_SA23:geo-Kc",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA23_final_20261120T0511Z_unzipped/RESEARCH_SA23/CHECK_EVENTS.tsv:287",
+      "original_row_sha256": "99a194a0c243ad3c89c9de43702ea2438c0a2c5fcfa97003ba7b9e1fc5667ecc",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 104949,
+      "eid": "E:RESEARCH_SA23:geo-Kc",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA23_final_20261120T0511Z_unzipped/RESEARCH_SA23/CHECK_EVENTS.tsv:292",
+      "original_row_sha256": "9b45966968a5a18ef13763ebbb8d46e5cee4c6b449b4c918e833d9346b824350",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 104960,
+      "eid": "E:RESEARCH_SA23:geo-Kc",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA23_final_20261120T0511Z_unzipped/RESEARCH_SA23/CHECK_EVENTS.tsv:304",
+      "original_row_sha256": "81ea0d897fa0d29e9acb5daa3e24996876ff8149e5136f9ecc479f1c1c0aec4c",
+      "scope_disambiguated": true,
+      "transformation": "Original source locator appended solely to distinguish a historical scope collision."
+    },
+    {
+      "source_catalog_row": 104972,
+      "eid": "E:RESEARCH_SA23:geo-Kg",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA23_final_20261120T0511Z_unzipped/RESEARCH_SA23/CHECK_EVENTS.tsv:316",
+      "original_row_sha256": "3a869fcc5033f6960ece8aa155bd2e0f79823161baeced92e45b6810959decc6",
+      "scope_disambiguated": true,
+      "transformation": "Original source locator appended solely to distinguish a historical scope collision."
+    },
+    {
+      "source_catalog_row": 104975,
+      "eid": "E:RESEARCH_SA23:geo-Kg",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA23_final_20261120T0511Z_unzipped/RESEARCH_SA23/CHECK_EVENTS.tsv:331",
+      "original_row_sha256": "e08e95914d38f413724a7bd4e4fab601cda756cac76d6724fee2b9ca6eb1d92f",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 104980,
+      "eid": "E:RESEARCH_SA23:geo-Kg",
+      "original_record_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA23_final_20261120T0511Z_unzipped/RESEARCH_SA23/CHECK_EVENTS.tsv:336",
+      "original_row_sha256": "54bf614368c720f2ead354f6f45f21e24f38b585d99ae6dc6c52136d83dbbe42",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 127382,
+      "eid": "E:RESEARCH_SA23:geo-Kc",
+      "original_record_at": "results_register/horizontal/sweep3/SA23/INTAKE_RESEARCH_SA23_20261120_CHECK_EVENTS.tsv:36",
+      "original_row_sha256": "5cd5d8f32dcae12d4ce7c7a753749705992cd8c57738cb2e7617191805711ffe",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 127451,
+      "eid": "E:RESEARCH_SA23:geo-Ka",
+      "original_record_at": "results_register/horizontal/sweep3/SA23/INTAKE_RESEARCH_SA23_20261121_full_CHECK_EVENTS.tsv:66",
+      "original_row_sha256": "0865f7203be5a3b8cf46451d8fb2d9c966cdaa28f17955c64a4dbbcd4e979f92",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 127454,
+      "eid": "E:RESEARCH_SA23:geo-Kd",
+      "original_record_at": "results_register/horizontal/sweep3/SA23/INTAKE_RESEARCH_SA23_20261121_full_CHECK_EVENTS.tsv:69",
+      "original_row_sha256": "4170466ce7be979b0d00b7950ec2d444cee51fab7e2660bcbf9b35be8bc74b7f",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 127456,
+      "eid": "E:RESEARCH_SA23:geo-Kf",
+      "original_record_at": "results_register/horizontal/sweep3/SA23/INTAKE_RESEARCH_SA23_20261121_full_CHECK_EVENTS.tsv:71",
+      "original_row_sha256": "6c741e1fd3b99b9246a8833b118d8d4cf794965365bf3c03b01cd76daee5487d",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    },
+    {
+      "source_catalog_row": 127457,
+      "eid": "E:RESEARCH_SA23:geo-Kg",
+      "original_record_at": "results_register/horizontal/sweep3/SA23/INTAKE_RESEARCH_SA23_20261121_full_CHECK_EVENTS.tsv:72",
+      "original_row_sha256": "2f8af3bddf73647e89daf040567e69bbc5e1c74b679996659f62897300cb0360",
+      "scope_disambiguated": false,
+      "transformation": "Original normalized ledger row retained unchanged."
+    }
+  ],
+  "shared_finite_program": "Original cote26 certificate is one execution projected to C089 and C093; two statement associations are not two runs. See historical_check_audit.tsv for both original physical locators.",
+  "historical_promotions": 0,
+  "source_reruns": 0,
+  "central_mutations": 0
+}

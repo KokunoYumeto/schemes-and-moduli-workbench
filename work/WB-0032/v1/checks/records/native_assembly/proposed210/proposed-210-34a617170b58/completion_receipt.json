@@ -1,0 +1,214 @@
+{
+  "sealed_at_utc": "2026-11-30T08:32:04.580520+00:00",
+  "status": "PROPOSED210 integration PASS; not accepted210",
+  "current_worker": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed by runtime; 29–30 November2026",
+  "snapshot": "proposed-210-34a617170b58",
+  "accepted_input_units": 188,
+  "proposed_paper19_units": 22,
+  "embedded_byte_intervals_verified": 210,
+  "guard_paths_verified": 337,
+  "original_source_files_verified": 154,
+  "original_export_stage_files": 53,
+  "successor_stage_files": 30,
+  "actual_make_attempts": 2,
+  "failed_actual_make_attempts": 0,
+  "fresh_auxiliary_targets_executed": 118,
+  "final_incremental_auxiliary_targets_executed": 2,
+  "final_auxiliary_prerequisites_complete": 118,
+  "final_pdf_pages": 180,
+  "final_pdf_sha256": "baed60daac0883cac280a0e9fde63685dc5aaa8378ee458fa6746f90f82ef5de",
+  "final_build_sha256": "86f525ac13d3bb1f4560ca26f1597b8c400a9566c9b2a314c7e67d7848384982",
+  "final_integrity_sha256": "fd2845f375facdc20eae42ca773babaf6dd52b1baf70d316da6e359b376e9776",
+  "final_visual_review_sha256": "68b3382cd13a8e795a6d081362078dc9e131700a57d022ed50091871016f7239",
+  "visual_pages": [
+    1,
+    133,
+    151,
+    155,
+    167,
+    175,
+    180
+  ],
+  "unviewed_page_count": 173,
+  "artifact_count": 34,
+  "artifacts": [
+    {
+      "path": "checks/code/VOL_III_D_SCHEMES_native_assembly_proposed210.py",
+      "sha256": "38e33fcc5cd4dd2efd61f2cf379e8c5f8877b1d2435b9fa4a2ddec6ce77f6810",
+      "bytes": 29215
+    },
+    {
+      "path": "checks/code/VOL_III_D_SCHEMES_prepare_proposed210.py",
+      "sha256": "e0f344c4c2af8e2bcd237520d0cc21c6d21ee6853acbcc6c905585fb6460acb0",
+      "bytes": 9340
+    },
+    {
+      "path": "checks/code/VOL_III_D_SCHEMES_seal_proposed210.py",
+      "sha256": "735e53f557435b47784f4014dc454cfa6afafe7781920c34de047796a1173e2e",
+      "bytes": 15226
+    },
+    {
+      "path": "checks/code/VOL_III_D_SCHEMES_verify_proposed210.py",
+      "sha256": "91c1905f0aa2d15ca5b3f4704d76e1c4d0f42cd9c21a35af4bc61f26cca6f72e",
+      "bytes": 12249
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/LATEST.json",
+      "sha256": "17c0fc7d514d74a7506065c6540fb27fbbb5a5356acced882522a6ca197d2b7f",
+      "bytes": 524
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/PREPARATION_STATUS.json",
+      "sha256": "480025297498f902e374c22a1138f6b260e919c6e52c10676d0ce659ba7f3e51",
+      "bytes": 1084
+    },
+    {
+      "path": "records/native_assembly/proposed210/accepted188_RECORDS_snapshot.jsonl",
+      "sha256": "a2076c43d31ed58e5a450cb838ff4e4994765163c132ce012f9abc4002fe9d10",
+      "bytes": 352168
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/initial_clean_trial/assembly.json",
+      "sha256": "0220b62651c94845d85d225b96f14e9b8963b6199939f4e67cc650ee26d714e3",
+      "bytes": 5369
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/initial_clean_trial/bibliography_map.json",
+      "sha256": "40be1ad4ddc7d90c6fc6b45064a04b1feae3c8821be06995346ee70f9c85a2c0",
+      "bytes": 21079
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/initial_clean_trial/build.json",
+      "sha256": "9b7b9aff3cda6821bd5ace93290db5d628b3d23753a719789f10087741e499b8",
+      "bytes": 2537
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/initial_clean_trial/input_hashes.json",
+      "sha256": "1f4ec8358982e74ebc3afeb9b341cac58f7a135a4bb80a272c765405de24baca",
+      "bytes": 46163
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/initial_clean_trial/preservation_receipt.json",
+      "sha256": "9e8a9786d918855ca8e8558448fbfacdb42027a3e984aabbfcbf4753b3d9af22",
+      "bytes": 2565
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/initial_clean_trial/reference_audit.json",
+      "sha256": "1584c702f255834545e3031e137b6c7a0a8fb8ee4217632ffd82dd2f6794fbd6",
+      "bytes": 183614
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/initial_clean_trial/registration.json",
+      "sha256": "11ee58ca4adbc9c19d926b094054e986fbc6d69e2b4bf9c5ef82c6397b0a7f92",
+      "bytes": 471
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/initial_clean_trial/unit_order.json",
+      "sha256": "796b5276a6b2de24d991aa4acaea1e76186cf15fdab7d22e7a0699278fa0f2c4",
+      "bytes": 84098
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/initial_clean_trial/upstream_hashes.json",
+      "sha256": "22e9695956baf83ba547d1a86ef2369b5114a71d7434312294e166197b53ce7f",
+      "bytes": 21775
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/input_preparation_receipt.json",
+      "sha256": "13da7ef7ffd79e34ca88ba5de85751895869175f835ef158e829fe6af3a585d7",
+      "bytes": 739
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/proposal_inputs.json",
+      "sha256": "f882986484b0d27b08bf0fc734083e521cd4de4e9153a3c1ee2d4ec841c390a7",
+      "bytes": 80913
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/proposed-210-34a617170b58/assembly.json",
+      "sha256": "675609ef2f8cb6334bec00817f787c8a9622ac2743478f336d43e8b9a1d4f24b",
+      "bytes": 5369
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/proposed-210-34a617170b58/bibliography_map.json",
+      "sha256": "40be1ad4ddc7d90c6fc6b45064a04b1feae3c8821be06995346ee70f9c85a2c0",
+      "bytes": 21079
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/proposed-210-34a617170b58/build.json",
+      "sha256": "86f525ac13d3bb1f4560ca26f1597b8c400a9566c9b2a314c7e67d7848384982",
+      "bytes": 2535
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/proposed-210-34a617170b58/embedded_unit_verification.tsv",
+      "sha256": "58bb4761e680c3e96c891bfdc408e83b3bcd4c3517387b6c0a3da77a3ed11707",
+      "bytes": 49236
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/proposed-210-34a617170b58/final_handoff.md",
+      "sha256": "1a08db70fd070fbe4e02ded33fb1a9f039f1f9e81963faa12eb33de6cf8690ed",
+      "bytes": 6278
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/proposed-210-34a617170b58/final_integrity.json",
+      "sha256": "fd2845f375facdc20eae42ca773babaf6dd52b1baf70d316da6e359b376e9776",
+      "bytes": 3113
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/proposed-210-34a617170b58/input_hashes.json",
+      "sha256": "1f4ec8358982e74ebc3afeb9b341cac58f7a135a4bb80a272c765405de24baca",
+      "bytes": 46163
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/proposed-210-34a617170b58/integration_events.tsv",
+      "sha256": "453f0b94a06179f9aa2c27e2095d37aad7ba87cdbf214c1ee889073130da1b39",
+      "bytes": 1970
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/proposed-210-34a617170b58/reference_audit.json",
+      "sha256": "1584c702f255834545e3031e137b6c7a0a8fb8ee4217632ffd82dd2f6794fbd6",
+      "bytes": 183614
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/proposed-210-34a617170b58/registration.json",
+      "sha256": "11ee58ca4adbc9c19d926b094054e986fbc6d69e2b4bf9c5ef82c6397b0a7f92",
+      "bytes": 471
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/proposed-210-34a617170b58/unit_order.json",
+      "sha256": "796b5276a6b2de24d991aa4acaea1e76186cf15fdab7d22e7a0699278fa0f2c4",
+      "bytes": 84098
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/proposed-210-34a617170b58/upstream_hashes.json",
+      "sha256": "22e9695956baf83ba547d1a86ef2369b5114a71d7434312294e166197b53ce7f",
+      "bytes": 21775
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/proposed-210-34a617170b58/visual_review.json",
+      "sha256": "68b3382cd13a8e795a6d081362078dc9e131700a57d022ed50091871016f7239",
+      "bytes": 5465
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/proposed-210-34a617170b58/vol-iii-d-schemes.bib",
+      "sha256": "528e19b3d0d69de0b5d942b20bccea99b9ce96082337ba31f2c90673501bb52d",
+      "bytes": 29467
+    },
+    {
+      "path": "checks/records/native_assembly/proposed210/proposed-210-34a617170b58/vol-iii-d-schemes.tex",
+      "sha256": "d97269fe6391734d9a993c9be848f408d27545a8fdabccfdd5c1f8b6fbf6013f",
+      "bytes": 772539
+    },
+    {
+      "path": "records/native_assembly/proposed210/proposed_RECORDS.jsonl",
+      "sha256": "34a617170b5832e73c62ad02cea2a79af0e1c51b586e6bb871b90f22ac72cacf",
+      "bytes": 367198
+    }
+  ],
+  "accepted_unit_mutations": 0,
+  "staged_unit_mutations": 0,
+  "central_mutations": 0,
+  "attached_source_mutations": 0,
+  "new_mathematical_checks": 0,
+  "new_same_links": 0,
+  "new_tags": 0,
+  "remaining_gate": "Parent acceptance and guarded central Paper XIX commit; no whole-PDF visual review claimed or required for this scoped integration trial."
+}

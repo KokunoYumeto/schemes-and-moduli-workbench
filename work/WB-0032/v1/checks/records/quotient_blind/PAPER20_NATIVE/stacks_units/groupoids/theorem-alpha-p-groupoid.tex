@@ -1,0 +1,103 @@
+% Original mathematical exposition; CC0-1.0. Known inputs are cited.
+\begin{theorem}
+\label{theorem-alpha-p-groupoid}
+Let $p$ be prime, let $R$ be an $\mathbf F_p$-algebra, and
+let $\alpha_p=\Spec(R[t]/(t^p))$ with additive coproduct.
+Consider the groupoid with objects $a\in R$ and arrows
+$a\to a'$ the elements $b\in R$ such that $a'=a+b^p$.
+Composition is addition, the identity is zero, and inverses
+are negation. It is equivalent to the groupoid of right
+fppf $\alpha_p$-torsors by
+$$
+a\longmapsto T_a=\Spec(R[z]/(z^p-a)),
+\qquad \rho(z)=z\otimes1+1\otimes t.
+$$
+The arrow $b:a\to a'$ gives $T_a\to T_{a'}$ with coordinate
+pullback $z'\mapsto z+b$. Consequently the additive group
+of torsor isomorphism classes and the automorphism groups are
+$$
+H^1_{\mathrm{fppf}}(\Spec(R),\alpha_p)=R/R^p,
+\qquad \operatorname{Aut}(T_a)=\{b\in R:b^p=0\},
+$$
+where $R^p=\{b^p:b\in R\}$ is an additive subgroup, not
+an asserted ideal. If $R=k[u]$ for a perfect field $k$ of
+characteristic $p$, the classes of $u^m$ for $m\geq1$ and
+$p\nmid m$ form a $k$-basis of this quotient.
+\end{theorem}
+
+\begin{proof}
+Division by the monic relation shows that
+$C_a=R[z]/(z^p-a)$ is free with basis
+$1,z,\ldots,z^{p-1}$, hence faithfully flat. The formula
+for $\rho$ is a unital algebra homomorphism, since
+$(z+t)^p=z^p+t^p$. Its coassociativity and counit identities
+follow from addition. Its canonical map is
+$$
+R[z,w]/(z^p-a,w^p-a)\longrightarrow
+R[z,t]/(z^p-a,t^p),\qquad z\mapsto z,\quad w\mapsto z+t.
+$$
+The inverse fixes $z$ and sends $t$ to $w-z$; its relation
+holds because $(w-z)^p=0$. Theorem \ref{theorem-hopf-torsors}
+therefore makes $T_a$ a torsor.
+
+Let $P$ be any right fppf $\alpha_p$-torsor. By Theorem
+\ref{theorem-hopf-torsors} it is affine, say $P=\Spec(C)$,
+and $C^{\alpha_p}=R$. Form the sheaf quotient
+$$
+E=P\times^{\alpha_p}\mathbf G_a,
+\qquad (x,v)\cdot h=(x\cdot h,v-h).
+$$
+Right translation in the second coordinate acts on $E$.
+If $x_0$ is a local section of $P$, the map
+$[x_0\cdot h,v]\mapsto h+v$ identifies $E$ with
+$\mathbf G_a$, so $E$ is a $\mathbf G_a$-torsor.
+Etale Cohomology, Theorem
+\ref{etale-cohomology-theorem-zariski-fpqc-quasi-coherent},
+and Cohomology of Schemes, Lemma
+\ref{coherent-lemma-quasi-coherent-affine-cohomology-zero},
+give $H^1_{\mathrm{fppf}}(\Spec(R),\mathbf G_a)=0$.
+Cohomology on Sites, Lemma
+\ref{sites-cohomology-lemma-torsors-h1}, therefore gives an
+equivariant trivialization $E\simeq\mathbf G_a$.
+
+Compose $P\to E$, $x\mapsto[x,0]$, with this trivialization.
+The resulting function $z\in C$ satisfies
+$\rho(z)=z\otimes1+1\otimes t$, because
+$[x\cdot h,0]=[x,h]$. Thus $z^p$ is invariant, so equals
+a unique $a\in R$. The function defines an equivariant map
+$P\to T_a$, and any equivariant torsor map is an isomorphism,
+as proved in Theorem \ref{theorem-hopf-torsors}. This proves
+essential surjectivity without reducedness assumptions.
+
+An equivariant map $T_a\to T_{a'}$ pulls coordinate algebras
+back from $C_{a'}$ to $C_a$. If $v$ is the image of $z'$, then
+$\rho(v)=v\otimes1+1\otimes t$. Subtracting the formula for
+$z$ gives $v-z\in C_a^{\alpha_p}=R$. Hence $v=z+b$ for a
+unique $b\in R$. The relation gives $a'=a+b^p$; this equality
+holds in $R$ because its structure map to $C_a$ is injective.
+Conversely that equality makes $z'\mapsto z+b$ an equivariant
+algebra map, with inverse obtained from $-b$. Composing the
+coordinate pullbacks adds the two parameters. Thus all Hom
+sets, identities, composition and inverses are as asserted.
+
+Frobenius is additive in characteristic $p$, so its image
+$R^p$ is an additive subgroup. The description of arrows
+gives the quotient of isomorphism classes and the stated
+automorphism kernel. For the commutative group $\alpha_p$,
+the abelian cohomology interpretation follows from the same
+torsor-cohomology lemma. To check the group law on parameters,
+on $T_a\times_R T_{a'}$ use the coordinate $z+w$. Its $p$th
+power is $a+a'$, and it is invariant under
+$(z,w)\mapsto(z+h,w-h)$. It therefore gives an equivariant
+map from the contracted product torsor to $T_{a+a'}$.
+An equivariant torsor map is an isomorphism. Thus addition
+of cohomology classes is addition of the displayed parameters.
+
+Finally, $(\sum c_i u^i)^p=\sum c_i^p u^{pi}$. Perfectness
+of $k$ gives a $p$th root of every coefficient, so
+$k[u]^p=k[u^p]$. The monomial basis splits into the powers
+with exponent divisible by $p$ and those with positive
+exponent not divisible by $p$. Their latter classes are
+therefore exactly a $k$-basis of the quotient. Constants
+belong to $k[u^p]$, so no constant basis vector remains.
+\end{proof}

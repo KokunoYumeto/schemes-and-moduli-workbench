@@ -1,0 +1,46 @@
+% Original exposition CC0-1.0; corrected known inputs remain cited.
+\begin{lemma}
+\label{lemma-multiplication-boundaries}
+Let $E/\mathbf F_3$ be the elliptic curve
+$y^2z=x^3-xz^2$ with identity $(0:1:0)$.
+Then $[0]:E\longrightarrow E$ is not finite.
+Thus the assertion that $[d]$ is finite locally free of
+degree $d^{2\dim A}$ for an abelian variety $A$ requires
+the hypothesis $d\ne0$.
+
+The zero-dimensional abelian variety $A=\operatorname{Spec}\mathbf F_3$
+satisfies $A[3]=\operatorname{Spec}\mathbf F_3$.
+This torsion scheme is etale although $3$ is not invertible
+in $\mathbf F_3$. Thus the equivalence between etaleness
+of $A[n]$ and invertibility of $n$ requires a
+positive-dimensional abelian variety.
+\end{lemma}
+
+\begin{proof}
+The stated curve is elliptic by Trace Formula, Proposition
+\ref{trace-proposition-frobenius-nonpositive}.
+The map $[0]$ is constant with value the identity.
+Its fibre over the identity is $E$, a positive-dimensional
+curve, which is not a finite scheme over the field.
+A finite morphism has finite fibres, so $[0]$ is not finite.
+
+By Definition \ref{groupoids-definition-abelian-variety},
+the point scheme is an abelian variety: it is proper and
+geometrically integral, with its unique group law.
+Every multiplication map on it is the identity, and every
+group-scheme kernel is the point scheme.
+The map $A[3]\longrightarrow\operatorname{Spec}\mathbf F_3$
+is consequently the identity and is etale, although $3=0$
+in the field.
+
+The corrected known multiplication assertion is Lemma
+\ref{groupoids-lemma-degree-multiplication-by-d} with
+$d\in\mathbf Z\setminus\{0\}$.
+Its negative case follows from the positive case by
+composition with the inversion automorphism.
+The corrected etaleness assertion is Lemma
+\ref{groupoids-lemma-abelian-variety-multiplication-by-d-etale},
+which already assumes a nonzero abelian variety.
+That same hypothesis is needed for the equivalence in
+Proposition \ref{groupoids-proposition-review-abelian-varieties} (6).
+\end{proof}

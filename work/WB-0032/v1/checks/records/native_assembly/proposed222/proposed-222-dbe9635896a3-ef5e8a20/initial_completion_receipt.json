@@ -1,0 +1,188 @@
+{
+  "sealed_at_utc": "2026-11-30T10:14:15.029077+00:00",
+  "status": "Successful initial actual Make trial; not publication acceptance. Citation-visibility successor required.",
+  "snapshot": "proposed-222-dbe9635896a3-ef5e8a20",
+  "build_sha256": "ec05a34ac9ebff9a6e4ba6702e89921bd5bc85ec43095fee7d4a5c542016b99f",
+  "integrity_sha256": "d8d1539e0d7e38f066e5818e2ca1b6fe5e64097d9385ee5d985be7f60f1fa76c",
+  "visual_qualification_sha256": "032cec9d49bbe82b4c32efbf69c29a5e160e0f631784786bdb74bd2e02323ba8",
+  "actual_make_attempts": 1,
+  "make_exit_code": 0,
+  "fresh_auxiliary_targets_executed": 118,
+  "auxiliary_prerequisites_complete": 118,
+  "pdf_pages": 188,
+  "pdf_sha256": "1a85da15ba0295cdfa5863e219a39290f87d3abac4d33afbc47e12591059aac0",
+  "embedded_unit_byte_intervals_verified": 222,
+  "accepted210_records_and_units_preserved": true,
+  "proposed12_native_units_preserved": true,
+  "input_guards_rechecked_before_freeze": 438,
+  "pinned_source_files_verified": 154,
+  "selected_visual_pages": [
+    178,
+    181,
+    184,
+    188
+  ],
+  "whole_pdf_visual_claim": false,
+  "prepared_vs_typeset_bibliography": [
+    61,
+    58
+  ],
+  "remaining_gate": "Root-reviewed wrapper-only successor displaying the three proposed moduli reference blocks and all61 bibliography entries; no paper or native mathematical rewrite.",
+  "artifact_count": 30,
+  "artifacts": [
+    {
+      "path": "checks/records/native_assembly/proposed222/HANDOFF.md",
+      "sha256": "975598648357b43f2d103ba4e0a762ff871948acf192fd260657404c13301cec",
+      "bytes": 4130
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/LATEST.json",
+      "sha256": "efed40e58a05664cab598dcde607bc80fce196e7661a26103bd79376fa9bd7bb",
+      "bytes": 344
+    },
+    {
+      "path": "records/native_assembly/proposed222/accepted210_RECORDS_snapshot.jsonl",
+      "sha256": "6ba3e968080157bc2a8b261f5510df1ea43bb55597f6f3cf12a450fade083d48",
+      "bytes": 394008
+    },
+    {
+      "path": "records/native_assembly/proposed222/assembler_delta_from210.diff",
+      "sha256": "38edafaf6b2a604c9acf6fe462da95f92cb41e5985e42644fcace69a9f28f409",
+      "bytes": 20520
+    },
+    {
+      "path": "records/native_assembly/proposed222/final_pinned_guard_delta.diff",
+      "sha256": "c1717d07e750b8130fcde2003d91d741201bd73435929c010bc8f52347560680",
+      "bytes": 3464
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/helper_preparation_status.json",
+      "sha256": "7ab6a27773f03813310ba6cb333c784854afbb420800851f004a1b64dc2bd208",
+      "bytes": 2815
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/helper_review_successor_status.json",
+      "sha256": "0eabb99cf7e297ec7f4b97af88c6c33a00ce1df17e5ba4123fa41cc546c5bfe6",
+      "bytes": 1394
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/input_preparation_receipt.json",
+      "sha256": "f922be60b455f0022d568664ace59425e6904c4e3c31148720f4053911851646",
+      "bytes": 403
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/native_stage_guard_receipt.json",
+      "sha256": "27f31cba9c83c2f62d32e3c7da3c957c8f69f444715d45fb6b72677b2b5a1e26",
+      "bytes": 1339
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/proposal_inputs.json",
+      "sha256": "7a534277b26707e70731d70a98ee0a373138f802e12327b2eba0ac65c408ae65",
+      "bytes": 124686
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/assembly.json",
+      "sha256": "397cdc858b7078936e1ee5dbd0015460515c327d8c85a8963c63bf684234e4b7",
+      "bytes": 5575
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/bibliography_map.json",
+      "sha256": "34cfbfa2167ff9494c1b916bb99adf9929d3f69d0ba28ee0ddee436811711b26",
+      "bytes": 22322
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/build.json",
+      "sha256": "ec05a34ac9ebff9a6e4ba6702e89921bd5bc85ec43095fee7d4a5c542016b99f",
+      "bytes": 2670
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/embedded_unit_verification.tsv",
+      "sha256": "79c48d7c0a77537ee8ebd7fdf4226aa09aedff62df7e669f14fd3cbe9867eb2d",
+      "bytes": 50808
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/final_integrity.json",
+      "sha256": "d8d1539e0d7e38f066e5818e2ca1b6fe5e64097d9385ee5d985be7f60f1fa76c",
+      "bytes": 2360
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/initial_visual_qualification.json",
+      "sha256": "032cec9d49bbe82b4c32efbf69c29a5e160e0f631784786bdb74bd2e02323ba8",
+      "bytes": 3997
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/input_hashes.json",
+      "sha256": "f8258a9d1be8f582a2871f44ed94acab31ccd87d3e97dc513f2f051faf1140b1",
+      "bytes": 49026
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/reference_audit.json",
+      "sha256": "48e28684e0fecb5c1690bf080a9704b6087baacb318ce44b457d7eb51ca3e606",
+      "bytes": 190111
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/registration.json",
+      "sha256": "1575a18199200518ba638fc1ddb5a4e9d0200ceb812e114219582426f952e0ed",
+      "bytes": 458
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/structural_embedding.tsv",
+      "sha256": "79c48d7c0a77537ee8ebd7fdf4226aa09aedff62df7e669f14fd3cbe9867eb2d",
+      "bytes": 50808
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/structure_integrity.json",
+      "sha256": "cf9efb43be9ab1af20e4a2d4093d98cdf4abcf111d2c64013ede3008def423c9",
+      "bytes": 1395
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/unit_order.json",
+      "sha256": "9a7572650c825304d9391d4894585f3d6f9b485849f9684bd48bde7b007d4f6b",
+      "bytes": 108823
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/upstream_hashes.json",
+      "sha256": "22e9695956baf83ba547d1a86ef2369b5114a71d7434312294e166197b53ce7f",
+      "bytes": 21775
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/vol-iii-d-schemes.bib",
+      "sha256": "51bf17de3f0189a44cd5a6e7bbd76044218782bf724524634843afbadbc0eb8e",
+      "bytes": 32067
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/vol-iii-d-schemes.tex",
+      "sha256": "0683f6c4db465022ccd6dde1e071b867f3d5b22a071cbe9014513635dec84656",
+      "bytes": 807297
+    },
+    {
+      "path": "records/native_assembly/proposed222/proposed_RECORDS.jsonl",
+      "sha256": "dbe9635896a343eae75ad79e8103b5ca95b0a711a2bf12fddd4d66ac537679a1",
+      "bytes": 395611
+    },
+    {
+      "path": "records/native_assembly/proposed222/rigidity_credit_preparer_delta.diff",
+      "sha256": "f440ceb4e95ff81f48535047ba18afd0d8f94cdd04452752e2338b696d96984e",
+      "bytes": 3194
+    },
+    {
+      "path": "checks/code/VOL_III_D_SCHEMES_native_assembly_proposed222.py",
+      "sha256": "ef5e8a20e855c173f9c610509554da67b4de2cd0eb88395e54fc92d539648e30",
+      "bytes": 31501
+    },
+    {
+      "path": "checks/code/VOL_III_D_SCHEMES_prepare_proposed222.py",
+      "sha256": "f51cb2d7df669a4b310adace82266f47c846756f49f1191666990de2f4b482cd",
+      "bytes": 14240
+    },
+    {
+      "path": "checks/code/VOL_III_D_SCHEMES_verify_proposed222.py",
+      "sha256": "29bc9d7d7046565263330c28157f43d94b60ded3d9a0c8d97b34f861e5041587",
+      "bytes": 13720
+    }
+  ],
+  "central_mutations": false,
+  "new_mathematical_checks": 0,
+  "new_same_links": 0,
+  "new_tags": 0
+}

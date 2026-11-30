@@ -1,0 +1,24 @@
+{
+  "sealed_at_utc": "2026-11-30T09:22:26.511642+00:00",
+  "scope": "V1 newcomer reading only; source inputs unchanged; no mathematical status or central mutation",
+  "artifacts": [
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V1_FINDINGS.tsv",
+      "bytes": 964,
+      "sha256": "9021fb8f9eb150f9f133e38c0a5c2eb01fba65f5315845cf8138cd94908a3b83",
+      "mode": "0o644"
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V1_RECEIPT.json",
+      "bytes": 8148,
+      "sha256": "0ec4cc5a789bfbf397e36380abd603e1097a36a198abf168c3210d7beb3bb66b",
+      "mode": "0o644"
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V1_REVIEW.md",
+      "bytes": 10513,
+      "sha256": "6f8a774f010941d4bcada1a300dbbb8001326235f0358d41d7e38036558306f6",
+      "mode": "0o644"
+    }
+  ]
+}

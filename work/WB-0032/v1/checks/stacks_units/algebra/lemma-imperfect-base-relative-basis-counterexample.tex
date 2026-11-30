@@ -1,0 +1,51 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{lemma}
+\label{lemma-imperfect-base-relative-basis-counterexample}
+For a field $F$ of characteristic $p$, write $F^p$ for its
+subfield of $p$th powers. An absolute $p$-basis has monomials of
+finite support and exponents less than $p$ forming a basis over
+$F^p$. For $k\subset F$, a relative $p$-basis uses the compositum
+$kF^p$ in place of $F^p$. A field extension is separable when
+each finitely generated subextension is separably generated.
+For a $k$-algebra $B$ of characteristic $p$, a relative $p$-basis
+means that these monomials form a basis of $B$ over $kB^p$.
+
+All rings are commutative and unital, with the discrete topology.
+An $R$-algebra $S$ is formally smooth if every $R$-algebra map
+$S\to C/J$ with $J^2=0$ lifts to $S\to C$.
+The module $\Omega_{S/R}$ is the ordinary module of K\"ahler
+differentials, not its separated quotient or completion.
+
+Let $k=K=\mathbf F_p(s_1,s_2,\ldots)$ with the $s_i$ algebraically
+independent. Its relative $p$-basis over $k$ is empty, but
+$K[[t_1,\ldots,t_n]]$ is not formally smooth over $k$ for any
+$n\geq1$; the variables alone do not form a relative $p$-basis of
+this power-series algebra over $k$.
+If instead $k$ is a perfect field of characteristic $p>0$, then for every field
+extension
+$K/k$ and every $n\geq1$, this power-series algebra is formally
+smooth over $k$ exactly when $K/k$ has a finite relative $p$-basis.
+\end{lemma}
+
+\begin{proof}
+We use the known $p$-basis differential criterion
+\cite[$0_{\mathrm{IV}}$, 21.2.5]{EGAIVone}.
+
+For the displayed rational function field, the monomials in finitely
+many $s_i$ with exponents less than $p$ are linearly independent over
+$K^p$. In particular $[K:K^p]=\infty$, and
+Theorem~\ref{theorem-positive-characteristic-power-series-criterion} applies.
+The concrete infinitely divisible nonzero differential is
+$\eta=d(\sum_{i\geq1}s_i t_1^{pi})$ from
+Lemma~\ref{lemma-frobenius-coefficient-obstruction}.
+It stays nonzero after adjoining the other variables, since setting
+them to zero is a retraction. Every coordinate derivation
+$\partial/\partial t_j$ annihilates $\eta$. If $\eta$ were in the
+span of the $dt_j$, these derivations would make every coefficient
+zero, a contradiction. Thus those differentials do not generate,
+and EGA 21.2.5 rules out the asserted relative $p$-basis.
+If $k$ is perfect, every extension $K/k$ is separable and
+$k\subset K^p$. Hence $kK^p=K^p$, and finite relative $p$-degree
+is the same as finite absolute $p$-degree. Apply
+Theorem~\ref{theorem-positive-characteristic-power-series-criterion} again.
+\end{proof}

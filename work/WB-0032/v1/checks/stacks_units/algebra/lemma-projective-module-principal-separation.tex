@@ -1,0 +1,17 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{lemma}
+\label{lemma-projective-module-principal-separation}
+Let $R$ be a ring and $t\in R$. If $\bigcap_{N\geq0}t^N R=0$,
+then every projective $R$-module $P$ satisfies
+$\bigcap_{N\geq0}t^N P=0$.
+\end{lemma}
+
+\begin{proof}
+Use the direct-summand characterization of projective modules
+in \cite[Tag~05CF]{Stacks}.
+
+Choose a split injection $j:P\to R^{(J)}$ into a free module. If
+$x\in t^N P$ for every $N$, each coordinate of $j(x)$ belongs to
+$t^N R$ for every $N$, hence is zero. Thus $j(x)=0$, and injectivity
+gives $x=0$. No finite-generation condition on $P$ is used.
+\end{proof}

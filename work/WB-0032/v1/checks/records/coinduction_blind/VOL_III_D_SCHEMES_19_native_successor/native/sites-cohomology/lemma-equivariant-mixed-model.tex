@@ -1,0 +1,194 @@
+% AI-produced original exposition; CC0-1.0.
+% Stacks statements and proofs are cited, not copied.
+\begin{lemma}
+\label{lemma-equivariant-mixed-model}
+All topoi are Grothendieck topoi in a fixed universe. Rings are unital
+and may be noncommutative; modules are left modules. Let $\Delta$ have
+objects $[n]=\{0,\ldots,n\}$, $n\geq0$, and weakly increasing maps.
+A simplicial topos $X$ has geometric morphisms
+$X(\alpha):X_n\to X_m$ for $\alpha:[m]\to[n]$.
+Write $v_i:[0]\to[n]$ for vertex $i$, $e_{ij}:[1]\to[n]$ for the
+edge $(i,j)$, and $d_i=X(\delta^i):X_n\to X_{n-1}$ for omission of
+vertex $i$. Edges with $i=j$ are allowed. Put
+$s=X(v_0):X_1\to X_0$ and $t=X(v_1):X_1\to X_0$; the identity
+degeneracy is $\sigma:X_0\to X_1$.
+
+Fix a ring $\mathcal O_0$ on $X_0$ with an invertible equivariant ring
+structure $s^*\mathcal O_0\simeq t^*\mathcal O_0$. Its unit and cocycle
+identities identify the vertex pullbacks on $X_n$ with a cartesian
+ring $\mathcal O_n$. Set $\mathcal{A}_n=\operatorname{Mod}(\mathcal O_n)$. Thus
+every
+$X(\alpha)^*:\mathcal{A}_m\to\mathcal{A}_n$ is exact inverse image with these
+ring
+identifications. There is no separate, potentially nonflat change of
+scalars in this notation. Coherent inverse-image isomorphisms are understood.
+
+The \emph{one-sided pseudo-category axiom} is that, for $n\geq1$, the
+canonical base-change transformation
+\begin{equation}
+\label{equation-equivariant-mixed-model-one-sided}
+ v_n^*s_*\longrightarrow d_{n+1*}e_{n,n+1}^*
+ \qquad(\mathcal{A}_1\longrightarrow\mathcal{A}_n)
+\end{equation}
+is invertible, as is its counterpart on sheaves of sets. Here and below
+$v_i^*$ abbreviates $X(v_i)^*$. The adjoint of this transformation is
+the pulled-back counit of $s^*\dashv s_*$. Specifying the canonical
+transformation is essential: an unrelated isomorphism of functors is
+not this axiom. The additional, \emph{two-sided} axiom would require
+\begin{equation}
+\label{equation-equivariant-mixed-model-two-sided}
+ t^*v_{0*}\longrightarrow e_{01*}d_0^*
+ \qquad(\mathcal{A}_n\longrightarrow\mathcal{A}_1)
+\end{equation}
+to be invertible for all $n\geq1$, and likewise on sets; the maps on
+the right come from $X_{n+1}$. The two-sided condition is not part of the
+one-sided condition.
+
+An equivariant module $M$ is a module $UM\in\mathcal{A}_0$ with an action
+$a^M:s^*UM\to t^*UM$ satisfying the unit and cocycle identities.
+The action need not be invertible. Denote its category by $\mathcal{A}$.
+For $0\leq i\leq j\leq n$ put
+\[
+ M_i^{(n)}=v_i^*UM,\qquad a^M_{ij}=e_{ij}^*a^M.
+\]
+Repeated vertices are included in the identities
+\begin{equation}
+\label{equation-equivariant-mixed-model-action}
+ a^M_{ii}=1,\qquad a^M_{jk}a^M_{ij}=a^M_{ik},\qquad
+ X(\alpha)^*a^M_{ij}=a^M_{\alpha(i),\alpha(j)}.
+\end{equation}
+
+The topos $X$ is \emph{good} if every transition inverse image on sets
+has a left adjoint. The corresponding module inverse images then have
+left adjoints as well. For good $X$, let $\mathcal{B}$ and
+$\mathcal{B}^{\mathrm o}$ be
+the module categories of the first and second total topoi. An object
+of $\mathcal{B}$ has levels $B_n\in\mathcal{A}_n$ and maps
+$X(\alpha)^*B_m\to B_n$; an object of $\mathcal{B}^{\mathrm o}$ has maps
+$B_n\to X(\alpha)^*B_m$. In both cases the composition identities
+are imposed, exactness is levelwise, and there are enough injectives.
+The two nerve functors are
+\begin{align}
+ (NM)_n&=M_n^{(n)}, & (NM)_\alpha&=a^M_{\alpha(m),n},
+\label{equation-equivariant-mixed-model-nerves}
+\\
+ (N^{\mathrm o}M)_n&=M_0^{(n)}, &
+ (N^{\mathrm o}M)_\alpha&=a^M_{0,\alpha(0)}.\notag
+\end{align}
+The maps have the required directions after the cartesian ring
+identifications. Define condition \textup{(I)} by
+\begin{equation}
+\label{equation-equivariant-mixed-model-I}
+ v_n^*:\mathcal{A}_0\longrightarrow\mathcal{A}_n\text{ preserves injectives for
+}n\geq1.
+\end{equation}
+
+For $M,F\in\mathcal{A}$, define a cosimplicial abelian group by
+\begin{align}
+ C^n(M,F)&=\operatorname{Hom}_{\mathcal{A}_n}(M_0^{(n)},F_n^{(n)}),
+\label{equation-equivariant-mixed-model-C}
+\\
+ C(\alpha)(\varphi)&=
+ a^F_{\alpha(m),n}X(\alpha)^*\varphi\,a^M_{0,\alpha(0)}.
+\label{equation-equivariant-mixed-model-C-action}
+\end{align}
+Its differential is the alternating sum of cofaces. The augmentation
+from $\operatorname{Hom}_{\mathcal{A}}(M,F)$ forgets the action.
+
+Complexes are cohomological. We write
+\begin{align}
+ \operatorname{Hom}^r(E,F)&=\prod_p\operatorname{Hom}(E^p,F^{p+r}),&
+ (d\varphi)^p&=d_F\varphi^p-(-1)^r\varphi^{p+1}d_E,
+\label{equation-equivariant-mixed-model-Hom-sign}
+\\
+ E[1]^r&=E^{r+1},&d_{E[1]}&=-d_E.\notag
+\end{align}
+For $f:E\to F$ our cone is
+\begin{equation}
+\label{equation-equivariant-mixed-model-cone}
+ \operatorname{Cone}(f)^r=F^r\oplus E^{r+1},\qquad
+ d(y,x)=(d_Fy+f x,-d_Ex).
+\end{equation}
+The symbols $D$, $D^+$, $D^-$ and $D^b$ denote the derived category
+and its subcategories with, respectively, bounded-below, bounded-above
+and bounded cohomology. Derived Hom is an object of $D(\mathbf{Ab})$.
+
+Assume that $X$ is good and one-sided. Condition \textup{(I)} is used only in
+the clauses which explicitly require it.
+
+
+Write $\mathcal{C}=\operatorname{Fun}(\Delta,\mathbf{Ab})$ for
+the category of cosimplicial abelian groups.
+
+For a complex $A'$ in $\mathcal{B}^{\mathrm o}$ and a complex $B'$ in
+$\mathcal{B}$,
+mixed Hom has level $\operatorname{Hom}^\bullet_{\mathcal{A}_n}(A'_n,B'_n)$ and
+transition
+\[
+ \varphi\longmapsto B'_\alpha X(\alpha)^*\varphi A'_\alpha.
+\]
+Replacing a bounded-below second argument by a bounded-below injective
+complex in $\mathcal{B}$ defines ${R\operatorname{Hom}}^!(A',B')$ in
+$D(\operatorname{Fun}(\Delta,\mathbf{Ab}))$.
+
+For a complex $E$ in $\mathcal{A}$ and a bounded-below complex $I$
+of injective objects in $\mathcal{A}$, define
+\begin{equation}
+\label{equation-equivariant-mixed-model-G}
+ G^{a,n}=\prod_p\operatorname{Hom}_{\mathcal{A}_n}
+       (v_0^*UE^p,v_n^*UI^{p+a}).
+\end{equation}
+For a cosimplicial complex $G^{a,n}$, let
+$\delta=\sum_i(-1)^id^i$ and use the product total complex
+\begin{equation}
+\label{equation-equivariant-mixed-model-product-total}
+ (\operatorname{Tot}_{\Pi}G)^r=\prod_{n\geq0}G^{r-n,n},\qquad
+ d_{\operatorname{Tot}}=d_{\rm int}+(-1)^a\delta\quad\text{on }G^{a,n}.
+\end{equation}
+
+
+For $A'\in D(\mathcal{B}^{\mathrm o})$ and $B'\in D^+(\mathcal{B})$,
+mixed Hom computed with a bounded-below injective representative
+of $B'$ defines an object of $D(\mathcal{C})$, independent of that choice
+and invariant under quasi-isomorphisms in $A'$. Under
+\textup{(I)}, if $I$ is a bounded-below injective complex in
+$\mathcal{A}$, the mixed Hom from $N^{\mathrm o}E$ to $NI$ is
+a model for ${R\operatorname{Hom}}^!(N^{\mathrm o}E,NF)$ for any $E$ and
+$F\simeq I$. Its terms are \eqref{equation-equivariant-mixed-model-G}.
+\end{lemma}
+\begin{proof}
+The internal Hom differential commutes with the mixed
+cosimplicial transition, because all action and transition
+maps are cochain maps. Thus mixed Hom is a complex in
+$\mathcal{C}$. If $J$ is bounded below and termwise injective in
+$\mathcal{B}$, each $J_n$ has the same properties in $\mathcal{A}_n$ by
+Lemma~\ref{lemma-equivariant-evaluation-adjoints}. Consequently $J_n$
+is K-injective. An acyclic first argument remains acyclic
+at each level, and Hom from it to $J_n$ is acyclic.
+A quasi-isomorphism in the first argument therefore
+induces a quasi-isomorphism of mixed complexes at every
+level, and hence in $\mathcal{C}$.
+
+Two bounded-below injective representatives of $B'$
+are homotopy equivalent over their common derived
+object. Their homotopies are morphisms of total
+objects and induce homotopies of mixed Hom.
+This proves independence and functoriality in the
+second argument.
+
+Under \textup{(I)}, Lemma~\ref{lemma-equivariant-injectives}
+makes each $(NI)_n=v_n^*UI$ a bounded-below complex
+of injectives. Choose $NI\to J$ a bounded-below
+injective replacement in $\mathcal{B}$. At each level it
+is a quasi-isomorphism between K-injective complexes,
+so it is a homotopy equivalence there. For any
+$A'_n$, applying $\operatorname{Hom}^\bullet(A'_n,-)$ gives a
+quasi-isomorphism. The resulting mixed-complex
+morphism is therefore a quasi-isomorphism in
+$\mathcal{C}$. The levelwise homotopies need not be
+compatible with the cosimplicial transitions:
+only their consequence, a levelwise quasi-isomorphism
+of the already defined mixed morphism, is used.
+Taking $A'=N^{\mathrm o}E$ gives \eqref{equation-equivariant-mixed-model-G},
+even when $E$ is unbounded.
+\end{proof}

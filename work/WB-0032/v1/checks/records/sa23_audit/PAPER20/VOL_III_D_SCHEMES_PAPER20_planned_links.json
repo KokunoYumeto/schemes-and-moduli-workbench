@@ -1,0 +1,110 @@
+[
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-homogeneous-flatness",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:lemma-homogeneous-classifying",
+    "map": "Only proof dependencies are listed. Main A uses the finite example; that example does not invoke A. Main D uses C. The cited classical classifications and outside theorems retain exact credit."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-homogeneous-flatness",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:example-nonflat-finite-subgroup",
+    "map": "Only proof dependencies are listed. Main A uses the finite example; that example does not invoke A. Main D uses C. The cited classical classifications and outside theorems retain exact credit."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-alpha-p-groupoid",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:theorem-hopf-torsors",
+    "map": "Only proof dependencies are listed. Main A uses the finite example; that example does not invoke A. Main D uses C. The cited classical classifications and outside theorems retain exact credit."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:corollary-free-general-linear",
+    "kind": "same",
+    "b": "E:RESEARCH_SA23:geo-Kd",
+    "map": "The full numbered free-GL_n quotient/torsor statement matches the paper corollary under the explicit all-test-scheme definition. The g² example in the source proof is separately printed. The same link is to corollary-free-general-linear only. No no-quotient assertion follows from g²."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-rigid-descent",
+    "kind": "sharpens",
+    "b": "E:RESEARCH_SA23:geo-Ka",
+    "map": "Retain all objects, covers, full automorphism-sheaf and local-isomorphism hypotheses of the source’s general-site clause; explicitly conclude triviality of the descended automorphism sheaf. Independently prove the finite-Galois supplement with Aut_F(L)(ξ)=1, a weaker requirement than universal sheaf triviality. This is a qualified clause-level strengthening, not a claim that every interpretation of the older geometric-point phrase implies Aut_L=1, and not a whole equality of the compound source."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-homogeneous-flatness",
+    "kind": "sharpens",
+    "b": "E:RESEARCH_SA23:geo-Kc",
+    "map": "The complete iff and finite commutative counterexample are covered; main A additionally states the torsor quotient-map properties and explicit algebra. No blanket assertion that nonflat group quotients never exist; the trivial translation quotient is explicitly represented."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-rigid-descent",
+    "kind": "partly_settles",
+    "b": "Q:dossier-ega-sga-mp-sa23-053",
+    "map": "This entry proves the precise clause: A site has the fibre products used by a cover U→S; F is a stack; ξ over U has trivial automorphism sheaf on the slice; its two pullbacks are locally isomorphic. There is one descent datum, effective marked descent up to unique isomorphism, and the descended object has trivial automorphism sheaf after every base change. Separately, for a finite Galois extension L/k and an fppf stack, isomorphic Galois conjugates and Aut_F(L)(ξ)={1} give the unique compatible effective descent and trivial automorphism group over k, without asserting universal sheaf triviality in this weaker clause. Remaining source-question boundary: The bare rings-of-definition programme does not specify a candidate base, a minimum operation or an effectivity theorem; no whole settlement. The other printed entries have their own separate clause links."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:example-infinitesimal-automorphisms",
+    "kind": "partly_settles",
+    "b": "Q:dossier-ega-sga-mp-sa23-053",
+    "map": "This entry proves the precise clause: For any field k of characteristic p, the trivial alpha_p-torsor has one automorphism on every geometric field point but a nontrivial automorphism sheaf, witnessed by translation by δ over k[δ]/(δ²). This is explicitly not a counterexample to the separately proved finite-Galois clause. Remaining source-question boundary: The bare rings-of-definition programme does not specify a candidate base, a minimum operation or an effectivity theorem; no whole settlement. The other printed entries have their own separate clause links."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-homogeneous-flatness",
+    "kind": "partly_settles",
+    "b": "Q:dossier-ega-sga-mp-sa23-056",
+    "map": "This entry proves the precise clause: S is any scheme, n≥1, G is a finitely presented closed subgroup scheme of H=GL_n,S. The fppf quotient sheaf H/G is an algebraic space iff G/S is flat; then H→H/G is a faithfully flat locally finitely presented G-torsor. The theorem also specifies A=F₂[ε]/ε² and the primitive additive finite commutative G with B=A[x]/(εx,x²), closed in GL₂ but nonflat, whose homogeneous quotient is not an algebraic space. Remaining source-question boundary: The source distinguishes several quotient categories. The paper does not claim a universal classification of nonflat quotients or deny the represented translation quotient. The other printed entries have their own separate clause links."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:example-nonflat-finite-subgroup",
+    "kind": "partly_settles",
+    "b": "Q:dossier-ega-sga-mp-sa23-056",
+    "map": "This entry proves the precise clause: A=F₂[ε]/(ε²), B=A[x]/(εx,x²), Δx=x⊗1+1⊗x, counit x↦0 and antipode x↦x. Spec B is a finite commutative A-group scheme and a finitely presented closed subgroup of upper-unipotent GL₂. Its F₂ dimension is three, so it is not flat over the length-two local Artinian base A. Remaining source-question boundary: The source distinguishes several quotient categories. The paper does not claim a universal classification of nonflat quotients or deny the represented translation quotient. The other printed entries have their own separate clause links."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:corollary-free-general-linear",
+    "kind": "partly_settles",
+    "b": "Q:dossier-ega-sga-mp-sa23-057",
+    "map": "This entry proves the precise clause: For a scheme S and a free action of GL_n,S on an algebraic space X over S, in the all-test-scheme sense, the fppf quotient X/GL_n is an algebraic space and X→X/GL_n is an fppf GL_n-torsor. Remaining source-question boundary: The archival quotation marks remain. The g² example disproves freeness/torsor inference, not geometric quotient existence; the broad source wording about geometric quotients is not established by this example. The other printed entries have their own separate clause links."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:example-fixed-point-free-not-free",
+    "kind": "partly_settles",
+    "b": "Q:dossier-ega-sga-mp-sa23-057",
+    "map": "This entry proves the precise clause: Over Q, G_m acts on itself on the right by x·g=xg². There is no common fixed geometric point, every stabilizer is μ₂, the fppf orbit sheaf is the terminal sheaf, and the orbit map is not a G_m-torsor. Remaining source-question boundary: The archival quotation marks remain. The g² example disproves freeness/torsor inference, not geometric quotient existence; the broad source wording about geometric quotients is not established by this example. The other printed entries have their own separate clause links."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:proposition-torsor-cocycles",
+    "kind": "partly_settles",
+    "b": "Q:dossier-ega-sga-mp-sa23-059",
+    "map": "This entry proves the precise clause: G/Y is any affine group scheme, X→Y any scheme, and an fppf cover U_i→X is fixed. Right torsors trivialized on it correspond to cocycles g_ij with g_ij g_jk=g_ik, and every equivariant arrow is a gauge h_i with g′_ij=h_i⁻¹g_ij h_j. Composition and refinements yield all torsors and arrows. Isomorphism classes are H¹_fppf(X,G_X), pointed generally and an abelian group for commutative G. G need not be flat. Remaining source-question boundary: The historical heading and coarse-moduli question remain broader; current and older transcription alternatives are not identified. No whole same to one proposition. The other printed entries have their own separate clause links."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:proposition-proper-bundle-stack",
+    "kind": "partly_settles",
+    "b": "Q:dossier-ega-sga-mp-sa23-059",
+    "map": "This entry proves the precise clause: X→Y is proper, flat and finitely presented, and G→Y is affine, flat and finitely presented. The stack Bun_G(X/Y)=Hom_Y(X,BG), whose T-groupoid consists of G_T-torsors on X_T, is algebraic, locally of finite presentation over Y, and has affine diagonal. No projectivity of X/Y is required. Remaining source-question boundary: The historical heading and coarse-moduli question remain broader; current and older transcription alternatives are not identified. No whole same to one proposition. The other printed entries have their own separate clause links."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:proposition-curve-bundle-stack",
+    "kind": "partly_settles",
+    "b": "Q:dossier-ega-sga-mp-sa23-059",
+    "map": "This entry proves the precise clause: S is locally Noetherian, C→S is a smooth projective curve with geometrically connected fibres of genus g, and G→S is reductive. Bun_G(C/S) is an algebraic stack, smooth and locally of finite presentation over S, with relative dimension (g−1)dim G_s at each geometric fibre s. Remaining source-question boundary: The historical heading and coarse-moduli question remain broader; current and older transcription alternatives are not identified. No whole same to one proposition. The other printed entries have their own separate clause links."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-hopf-torsors",
+    "kind": "partly_settles",
+    "b": "Q:dossier-ega-sga-mp-sa23-060",
+    "map": "This entry proves the precise clause: R is any ring and B a commutative Hopf R-algebra finite locally free as a module, with no cocommutativity requirement. For G=Spec B, all fppf G-torsors are contravariantly equivalent to finite locally free faithfully flat commutative R-algebras C with a unital algebra coaction satisfying coassociativity/counit and β(c⊗d)=(c⊗1)ρ(d) an R-algebra isomorphism. All coaction-preserving algebra maps are invertible. At each base prime rank C=rank B; the invariant subalgebra is R; arbitrary base change and affine gluing over general bases are compatible. Remaining source-question boundary: Finite constant/étale pi1 is the III.C boundary. Finite does not mean étale, and arbitrary nonflat torsors need not be flat covers. The other printed entries have their own separate clause links."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-alpha-p-groupoid",
+    "kind": "partly_settles",
+    "b": "Q:dossier-ega-sga-mp-sa23-060",
+    "map": "This entry proves the precise clause: R is any F_p-algebra, including nonreduced rings. The alpha_p torsor groupoid has objects a∈R, arrows b:a→a′ when a′=a+b^p, with additive composition. The representative is Spec R[z]/(z^p−a), with standard additive coaction and arrow pullback z′↦z+b. Thus H¹=R/R^p and Aut(T_a)=ker(F:R→R). For perfect k and R=k[u], the quotient has k-basis u^m for positive m not divisible by p. Remaining source-question boundary: Finite constant/étale pi1 is the III.C boundary. Finite does not mean étale, and arbitrary nonflat torsors need not be flat covers. The other printed entries have their own separate clause links."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:proposition-torsor-cocycles",
+    "kind": "partly_settles",
+    "b": "Q:dossier-ega-sga-mp-sa23-060",
+    "map": "This entry proves the precise clause: G/Y is any affine group scheme, X→Y any scheme, and an fppf cover U_i→X is fixed. Right torsors trivialized on it correspond to cocycles g_ij with g_ij g_jk=g_ik, and every equivariant arrow is a gauge h_i with g′_ij=h_i⁻¹g_ij h_j. Composition and refinements yield all torsors and arrows. Isomorphism classes are H¹_fppf(X,G_X), pointed generally and an abelian group for commutative G. G need not be flat. Remaining source-question boundary: Finite constant/étale pi1 is the III.C boundary. Finite does not mean étale, and arbitrary nonflat torsors need not be flat covers. The other printed entries have their own separate clause links."
+  }
+]

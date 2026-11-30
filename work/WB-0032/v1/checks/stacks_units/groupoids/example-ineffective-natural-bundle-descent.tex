@@ -1,0 +1,53 @@
+% Original exposition CC0-1.0; known inputs remain cited.
+\begin{example}
+\label{example-ineffective-natural-bundle-descent}
+For this example let $S=\operatorname{Spec}\mathbf Q$ and $d=1$.
+For $n\geq0$ put
+\[
+R_{d,n}=\mathcal{O}_S[t_1,\ldots,t_d]/(t_1,\ldots,t_d)^{n+1},
+\qquad
+G_n=\underline{\operatorname{Aut}}_{\mathrm{aug},\mathcal{O}_S}
+(R_{d,n}).
+\]
+The augmentation sends the variables to zero, and multiplication
+in $G_n$ is composition of algebra automorphisms. In particular,
+$G_0$ is trivial, and every $G_n$ is trivial if $d=0$.
+
+For a smooth morphism $X\to T$ of pure relative dimension $d$,
+where $T$ is an $S$-scheme, let $P^n_{X/T}$ denote its augmented
+principal-parts algebra, with the first-projection structure over $X$.
+It is constructed by the diagonal ideal on affine charts and glued
+under open restriction; the construction applies to nonseparated
+morphisms. Set
+\[
+\mathcal{F}_n(X/T)=
+\underline{\operatorname{Isom}}_{\mathrm{aug},\mathcal{O}_X}
+(R_{d,n}\otimes_{\mathcal{O}_S}\mathcal{O}_X,P^n_{X/T}).
+\]
+Its right action is source composition, $p\cdot g=p\circ g$.
+For a left $G_n$-object $\xi$, the associated object uses the
+relation $(pg,v)\sim(p,gv)$.
+
+Over $S=\operatorname{Spec}\mathbf Q$, let $\Phi(T)$ be the full category of
+$T$-schemes isomorphic to $\mathbf{A}^1_T$, with the usual pullbacks.
+This is a fibred category, but the coordinate-frame construction
+need not take values in it.
+\end{example}
+
+\begin{proof}
+Take $d=n=1$. A frame sends $t$ to a basis of the cotangent line;
+the left weight-one action of $G_1=\mathbf G_m$ therefore associates
+to it the total space of $\Omega^1_{X/S}$. On $X=\mathbf{P}^1_{\mathbf Q}$
+this line is $\mathcal{O}_X(-2)$, by the Euler sequence
+(de Rham Cohomology, Lemma~\ref{derham-lemma-euler-sequence}). Its total space
+is not $X$-isomorphic
+to $\mathbf{A}^1_X$. Indeed, an isomorphism would send its zero section
+to a section of the trivial affine line. Every such section has
+trivial normal bundle, by translating it to zero. The normal bundle
+of the zero section of the total space of a line bundle is that
+line bundle, whereas $\mathcal{O}_X(-2)$ is not trivial. The latter also
+follows from $H^0(X,\mathcal{O}_X(-2))=0$ and
+$H^0(X,\mathcal{O}_X)=\mathbf Q$ (Cohomology of Schemes,
+Lemma~\ref{coherent-lemma-cohomology-projective-space-over-ring}).
+Thus the local objects glue as schemes but leave the chosen target.
+\end{proof}

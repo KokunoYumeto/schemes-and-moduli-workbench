@@ -1,0 +1,118 @@
+{
+  "status": "READY DRY RUN; publication gate pending",
+  "paper": "paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex",
+  "source_sha256": "036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd",
+  "bibliography_sha256": "b7af4c7a85379ca56ffe26cb9682db5386c98992e81641d46abc700ab19cffac",
+  "pdf_sha256": "51ed35ce1060c34b1e2b397bcf279aba70026c870dd5fe3dac81249979090db5",
+  "publication_gate_sha256": null,
+  "printed_units": 12,
+  "native_units_added": 12,
+  "native_units_total": 222,
+  "crosswalk_total": 284,
+  "source_identities": 19,
+  "source_index_admissions": 19,
+  "source_inventory_admissions": 0,
+  "whole_same_links": 1,
+  "settlement_links": 0,
+  "current_events_added": 75,
+  "own_events": 32,
+  "external_events": 43,
+  "historical_index_events_added": 34,
+  "historical_promotions": 0,
+  "inventory_rows": 7932,
+  "current_events_total": 1837,
+  "homes_total": 422,
+  "errata_total": 28,
+  "native_build_scope": "No local harness compiler execution claimed. The separate proposed222 Stacks Makefile trial has its own actual-build receipt and is a later publication gate.",
+  "upstream_build": {
+    "path": "checks/records/native_assembly/proposed222_visible_refs/proposed-222-dbe9635896a3-45ab6e99/build.json",
+    "sha256": "9542bdb86a12903ed872c3b3de92be9e2d13b2e22aef3ab7d7b7aaa52687b0b4",
+    "pages": 188,
+    "build_kind": "Proposed222 citation-visible successor: actual registered-copy upstream Makefile chapter target on210 accepted plus12 staged XX units. Its complete auxiliary prerequisite set is counted below. Not acceptance of222, a complete book, a tagged edition, publication or proof check."
+  },
+  "native_bibliography_actions": [
+    {
+      "destination": "stacks_units/bootstrap/bootstrap.bib",
+      "operation": "skipped empty append input"
+    },
+    {
+      "destination": "stacks_units/criteria/criteria.bib",
+      "operation": "skipped empty append input"
+    },
+    {
+      "destination": "stacks_units/examples-stacks/examples-stacks.bib",
+      "operation": "skipped empty append input"
+    },
+    {
+      "destination": "checks/stacks_units/groupoids/groupoids.bib",
+      "operation": "skipped empty append input"
+    },
+    {
+      "destination": "checks/stacks_units/moduli/moduli.bib",
+      "operation": "append absent keys",
+      "added_keys": [
+        "HallRydh2019Hom",
+        "HeinlothSchmitt2010",
+        "OpenMathsQuotients2026"
+      ],
+      "old_bytes_preserved": true
+    },
+    {
+      "destination": "stacks_units/stacks/stacks.bib",
+      "operation": "skipped empty append input"
+    }
+  ],
+  "index_rows": {
+    "INDEX_STAGING/QUESTIONS.tsv": 63,
+    "INDEX_STAGING/OBJECTS.tsv": 66,
+    "INDEX_STAGING/ENTRIES.tsv": 837,
+    "INDEX_STAGING/LINKS.tsv": 675,
+    "INDEX_STAGING/CHECKS.tsv": 2853,
+    "INDEX_STAGING/TODO.tsv": 0
+  },
+  "output_sha256": {
+    "checks/stacks_units/criteria/theorem-homogeneous-flatness.tex": "ded81337db3cadcb4635c5736070e2a5796c782b3138b677ea80e8ee4b9ed2e2",
+    "checks/stacks_units/stacks/theorem-rigid-descent.tex": "0866ce787c2bf13c84edaf5c8be57f12ef49d5335c3447f51754ac525e9e15ec",
+    "checks/stacks_units/groupoids/theorem-hopf-torsors.tex": "b8abdefc62faa2d8e0680af35b2e0ae00d6e0613fea65f6ddc6025ee04b084a5",
+    "checks/stacks_units/groupoids/theorem-alpha-p-groupoid.tex": "8f8b95849f57876fd29a02c5db2180e76d41115e3c8ae4e792885e0e5360153f",
+    "checks/stacks_units/examples-stacks/lemma-homogeneous-classifying.tex": "54f882d35e0761606c5525481e8fd6d0a3f1d13f97f041201b8de8cf549e368e",
+    "checks/stacks_units/groupoids/example-nonflat-finite-subgroup.tex": "b21fb9bab4d1b1190b47ac7c82f0925d081edc795c559200cf49e428ac9e08da",
+    "checks/stacks_units/bootstrap/lemma-free-general-linear.tex": "daa49a5acefaec938f193d2b1592b8f916e115bf34bb03ec321c9f39774e84ef",
+    "checks/stacks_units/groupoids/example-fixed-point-free-not-free.tex": "7c4b38c4d42df376994c1309311e0e1507b09db9e5b3661de0ebbe25db76a891",
+    "checks/stacks_units/examples-stacks/example-infinitesimal-automorphisms.tex": "cb3a24acb5e1a686eacd1088362b55b01db7bb2f44582f702a92aac8ff7c18af",
+    "checks/stacks_units/moduli/proposition-torsor-cocycles.tex": "39ed14e65641315c6d0b9a591ff0a62c86900fb5503e0001a43b09971a766309",
+    "checks/stacks_units/moduli/proposition-proper-bundle-stack.tex": "a921857ac5437fa2f5115e7aeae6e34a312c5908bc0150ca0b77db8097c26ae6",
+    "checks/stacks_units/moduli/proposition-curve-bundle-stack.tex": "e5759b351a38f1cb3187fe392d635ec19b0fc62f8e5d6df2d5387a8068d43ec5",
+    "checks/stacks_units/moduli/moduli.bib": "c432c64660e3b5a89053212b9e11c7e42ef8f5f3acd1028ae5c847a69ac7a726",
+    "checks/stacks_units/PAPER20_UNIT_ORDER.txt": "8fae088b3cae2d55bce8ab094a003fb61983b338fcc0f603b81a643a18d7264f",
+    "INDEX_STAGING/QUESTIONS.tsv": "62677f2fbadd72187cc5503ebbdf7cfff493136046e5a0b0b4115ec19d47080a",
+    "INDEX_STAGING/OBJECTS.tsv": "7de792ea951fd2f80085313027bace797b0ba0a43e2c749abcecde5668554b33",
+    "INDEX_STAGING/ENTRIES.tsv": "f4fdae82ab3062f8747036ce6cfe8b685e3ecf3bb931f8060b5b6d025f4a5a22",
+    "INDEX_STAGING/LINKS.tsv": "3cba60ce54a71ddc3b799b7283931d31b6ffe4efcaf029cd7c1c7cf9929d44fd",
+    "INDEX_STAGING/CHECKS.tsv": "904429e0efffca15ec1d399cfb844bc8d7172bf8a5a53d728339c4595d13e450",
+    "INDEX_STAGING/TODO.tsv": "27da650dafbc19209b58dccaf93c64b0a2ea48c8b3585e508b87e6bd4738750f",
+    "VOL_III_D_SCHEMES_inventory.tsv": "b166710ecc176cf504a181b7861ba1b6ebf6bd42fbb3d44bd1d3c63376f4eaed",
+    "CHECK_EVENTS.tsv": "e690534cca8c4ed4d1e0a680e553a1552b10f0383f6c6edf915559715b354199",
+    "CROSSWALK.tsv": "35ab214eef77808d940d6b5d00c784c9c1fc7d517b8e8ca326ddf1caaacfba2a",
+    "VOL_III_D_SCHEMES_STACKS_HOMES.tsv": "4e30f248747dbbe04d1f8a490f371220fc45360b7fa67e8ef0caab181fb1b7e5",
+    "STACKS_ERRATA.tsv": "b35ec1c0a8ee064e75633c80b93651064f45289ece7a8d935b2824081601b090",
+    "stacks_units/RECORDS.jsonl": "7ef6ac25b69c04db36b627192922f918a728e1a590aaccff23cef91c324bb9bd",
+    "VOL_III_D_SCHEMES_notation_sheet.md": "2bd179629e46b5d77c83dd42e92d8544576c6fe23242ff4e8a0d9d04ea4a955f",
+    "DICTIONARY.md": "b32c669cd6c3fb05f21429a31f30d3f7f0d9ce06e9402a136e3289a513eef228",
+    "VOL_III_D_SCHEMES_report.md": "039ef2a920ba54c178aab1de0999a3dfa30564656e889ffefbe4641980abb213",
+    "LEDGER.md": "0a3ccfb1c481eb80158a5e3e92bcdc576b7899bd3bc5bbab7b1f675275856924",
+    "VOL_III_D_SCHEMES_deposit.md": "6fbc9dbccc2b8a06cba7700f198199e468b3618cb20044fe05494c00760c8e2b",
+    "OPEN_DECISIONS.md": "627f52a1afa6fc3992a23814ec0fe00d44f27051b47d1bff0d413a8f01bd56c4",
+    "VOL_III_D_SCHEMES_references.bib": "9cc7c1028a20a9bfac8396046745b6388473ecd08f993c00cfe12e2df95c8ec5"
+  },
+  "metadata_files": [
+    "VOL_III_D_SCHEMES_notation_sheet.md",
+    "DICTIONARY.md",
+    "VOL_III_D_SCHEMES_report.md",
+    "LEDGER.md",
+    "VOL_III_D_SCHEMES_deposit.md",
+    "OPEN_DECISIONS.md",
+    "VOL_III_D_SCHEMES_references.bib"
+  ],
+  "central_mutations": 0
+}

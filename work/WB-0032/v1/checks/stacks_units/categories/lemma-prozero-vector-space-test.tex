@@ -1,0 +1,30 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{lemma}
+\label{lemma-prozero-vector-space-test}
+An inverse sequence $(V_r)_{r\geq1}$ is pro-zero if, for
+every $r$, a transition $V_s\to V_r$ is zero for some $s\geq r$.
+This is vanishing as a pro-object, rather than only vanishing
+of the ordinary inverse limit; see Categories,
+Remark~\ref{categories-remark-pro-category}.
+
+Let $k$ be a field and $(V_r)$ an inverse sequence of
+$k$-vector spaces. Then $(V_r)$ is pro-zero if and only if
+\[
+ \varinjlim_r\operatorname{Hom}_k(V_r,N)=0
+ \quad\text{for every }k\text{-vector space }N.
+\]
+\end{lemma}
+
+\begin{proof}
+This is the zero-object, vector-space specialization of
+Categories, Remark~\ref{categories-remark-pro-category-copresheaves}. The
+direct identity test is as follows.
+
+If a transition $V_s\to V_r$ is zero, precomposition kills
+every map $V_r\to N$. Thus pro-zero implies all the displayed
+colimits vanish. Conversely, fix $r$ and take $N=V_r$.
+The class of $\mathrm{id}_{V_r}$ must die in the filtered
+colimit. At some $s\geq r$, its image is the transition
+$V_s\to V_r$, so that transition is zero. Since $r$ was
+arbitrary, the inverse system is pro-zero.
+\end{proof}

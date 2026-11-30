@@ -1,0 +1,243 @@
+{
+  "status": "READY: actual recorded events only",
+  "recorded_at": "2026-11-30T10:34:30.791093+00:00",
+  "paper_sha256": "036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd",
+  "own_events": 32,
+  "external_events": 43,
+  "total_events": 75,
+  "types": {
+    "computation-or-formal-certificate": 1,
+    "independent-re-proof": 4,
+    "other": 29,
+    "targeted-proof-check": 41
+  },
+  "historical_index_associations_separate": 34,
+  "historical_events_in_current_CHECK_EVENTS": 0,
+  "original_statement_only_main_reproofs": 4,
+  "shared_original_source_computation_current_runs": 0,
+  "current_finite_executions": 1,
+  "mapper_reruns": 0,
+  "source_files": [
+    {
+      "path": "checks/code/VOL_III_D_SCHEMES_20_finite_hopf_check.py",
+      "sha256": "95fd3890154c74f126bcc6fc92a5037c6ee59f92952583a0838dab3ec95f9669"
+    },
+    {
+      "path": "checks/records/VOL_III_D_SCHEMES_20_finite_hopf_check.json",
+      "sha256": "07f5d27d42807556888584cb8b9e987bbaad483c0514e30cc36c77b227ee4738"
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V1_RECEIPT.json",
+      "sha256": "0ec4cc5a789bfbf397e36380abd603e1097a36a198abf168c3210d7beb3bb66b"
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V1_REVIEW.md",
+      "sha256": "6f8a774f010941d4bcada1a300dbbb8001326235f0358d41d7e38036558306f6"
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V2_RECEIPT.json",
+      "sha256": "f0016252e8baf370c3ebc8efb14112bf11bb38c2e79938c5e2e075d2bab49f3c"
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V2_REVIEW.md",
+      "sha256": "0d135d43b85432012036680e2cd9b6ec2cd8954f5098851105064aa02c145d28"
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/build.json",
+      "sha256": "ec05a34ac9ebff9a6e4ba6702e89921bd5bc85ec43095fee7d4a5c542016b99f"
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/final_integrity.json",
+      "sha256": "d8d1539e0d7e38f066e5818e2ca1b6fe5e64097d9385ee5d985be7f60f1fa76c"
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/initial_completion_receipt.json",
+      "sha256": "049ee54c393bd3c500d3d3d3b1cf0675362bbfae6f704b634ca2975f6a4233a9"
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/initial_visual_qualification.json",
+      "sha256": "032cec9d49bbe82b4c32efbf69c29a5e160e0f631784786bdb74bd2e02323ba8"
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222_event_handoff/VOL_III_D_SCHEMES_proposed222_integration_events.tsv",
+      "sha256": "dc498ad5f1a5322cc45ee4881b4be7718e5d762ac2c0801ababafa128f671d21"
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222_event_handoff/VOL_III_D_SCHEMES_proposed222_integration_events_receipt.json",
+      "sha256": "7705d5a167c4d4f5dbf5b812f99b102d93289ba4a95a35974c60eefdd873096b"
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222_visible_refs/SHA256SUMS.txt",
+      "sha256": "e76ed9494185ad15958888c2b1b4d77a2009dde58733e027b47143373aa976a5"
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222_visible_refs/proposed-222-dbe9635896a3-45ab6e99/build.json",
+      "sha256": "9542bdb86a12903ed872c3b3de92be9e2d13b2e22aef3ab7d7b7aaa52687b0b4"
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222_visible_refs/proposed-222-dbe9635896a3-45ab6e99/completion_receipt.json",
+      "sha256": "ff7b024cc52f15f19913f7269fb9961a9e8dba8e1e5e45c67bc7684a56eee16b"
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222_visible_refs/proposed-222-dbe9635896a3-45ab6e99/final_integrity.json",
+      "sha256": "5fcb103ccbf460476d475c5410ea1aa0124cee75c07f7cf9c7058f250fa07bb0"
+    },
+    {
+      "path": "checks/records/native_assembly/proposed222_visible_refs/proposed-222-dbe9635896a3-45ab6e99/visual_review.json",
+      "sha256": "89c1228a1d908db6109fe2a128c39dbd7d44c43ee6e787d1cc795c7af7681a26"
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_mapping_root_admission.json",
+      "sha256": "482a8001434a21d1c21b48ef1d6c9bf8e7b21c29e2809da57e30fbf0bc255856"
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_mapping_root_successor.json",
+      "sha256": "b2763ab6178abdc914c862fe3ae87f6663e1c94c001b169abf0ff96104c811d3"
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_events.tsv",
+      "sha256": "1e895661ff45ccf446c2aaa4e8cce0e7be7ae674a1e1c542ebed7aaa204350f2"
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_read.json",
+      "sha256": "91da54abc53d8278991bea65bd4cb087c3152358278494d9d1f7a1e1f6a95641"
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_stage_admission.json",
+      "sha256": "5dce572c99bc6d07db4873827d73adf1d45276cb27bdd533cf2a14cb326fa5fe"
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_root_literature.md",
+      "sha256": "8820512baa3ab32ed92556c8bbd17940f4152e11fff5517709a7596adbb3ce68"
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_root_review_admission.json",
+      "sha256": "4101e8f1610287e207a14163fd975c4ce615b6ee04ae91b07cf2c3c9e4af3d7c"
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_root_targeted_review.json",
+      "sha256": "8d793a5f7cd870d51e49730d24782a77dcc9bb98a336aed8e112a27ff75eb452"
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_v1_visual_read.json",
+      "sha256": "441d5512b2be397c73f35d80a6f6df5b8935377596de9d43291f4d6afb4fe49f"
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_v2_visual_read.json",
+      "sha256": "c71cf5b72353b0830658cddd9b239d72c22fbc468c459838ade1c249d31937c7"
+    },
+    {
+      "path": "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_native_SHA256SUMS.txt",
+      "sha256": "715fdf289ea6f813f657b90a4c5f9b94b795dde8e70efd777b152614572b2738"
+    },
+    {
+      "path": "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_native_seal.json",
+      "sha256": "c1882a0665ee489aab381192c0e6eee75e6909d6f03e692fee344eae510cee96"
+    },
+    {
+      "path": "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_prior_main_check_events.tsv",
+      "sha256": "dee95f314b1fe3ab6e55376cfaacb95237f209655dce6397501ed62f3587972d"
+    },
+    {
+      "path": "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_prior_main_check_events_receipt.json",
+      "sha256": "59c0903ee274ae439faf8c73692ae07726e5cd0ff7d6a1a2d06c8959ce8f2324"
+    },
+    {
+      "path": "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/bootstrap/lemma-free-general-linear.tex",
+      "sha256": "daa49a5acefaec938f193d2b1592b8f916e115bf34bb03ec321c9f39774e84ef"
+    },
+    {
+      "path": "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/criteria/theorem-homogeneous-flatness.tex",
+      "sha256": "ded81337db3cadcb4635c5736070e2a5796c782b3138b677ea80e8ee4b9ed2e2"
+    },
+    {
+      "path": "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/examples-stacks/example-infinitesimal-automorphisms.tex",
+      "sha256": "cb3a24acb5e1a686eacd1088362b55b01db7bb2f44582f702a92aac8ff7c18af"
+    },
+    {
+      "path": "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/examples-stacks/lemma-homogeneous-classifying.tex",
+      "sha256": "54f882d35e0761606c5525481e8fd6d0a3f1d13f97f041201b8de8cf549e368e"
+    },
+    {
+      "path": "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/groupoids/example-fixed-point-free-not-free.tex",
+      "sha256": "7c4b38c4d42df376994c1309311e0e1507b09db9e5b3661de0ebbe25db76a891"
+    },
+    {
+      "path": "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/groupoids/example-nonflat-finite-subgroup.tex",
+      "sha256": "b21fb9bab4d1b1190b47ac7c82f0925d081edc795c559200cf49e428ac9e08da"
+    },
+    {
+      "path": "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/groupoids/theorem-alpha-p-groupoid.tex",
+      "sha256": "8f8b95849f57876fd29a02c5db2180e76d41115e3c8ae4e792885e0e5360153f"
+    },
+    {
+      "path": "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/groupoids/theorem-hopf-torsors.tex",
+      "sha256": "b8abdefc62faa2d8e0680af35b2e0ae00d6e0613fea65f6ddc6025ee04b084a5"
+    },
+    {
+      "path": "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/moduli/proposition-curve-bundle-stack.tex",
+      "sha256": "e5759b351a38f1cb3187fe392d635ec19b0fc62f8e5d6df2d5387a8068d43ec5"
+    },
+    {
+      "path": "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/moduli/proposition-proper-bundle-stack.tex",
+      "sha256": "a921857ac5437fa2f5115e7aeae6e34a312c5908bc0150ca0b77db8097c26ae6"
+    },
+    {
+      "path": "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/moduli/proposition-torsor-cocycles.tex",
+      "sha256": "39ed14e65641315c6d0b9a591ff0a62c86900fb5503e0001a43b09971a766309"
+    },
+    {
+      "path": "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/stacks/theorem-rigid-descent.tex",
+      "sha256": "0866ce787c2bf13c84edaf5c8be57f12ef49d5335c3447f51754ac525e9e15ec"
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_exposure_log.md",
+      "sha256": "59eb01318c9f53476df24cc700f8b465d7ea259e5e866e9d695d3863428b01b8"
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_later_comparison.md",
+      "sha256": "4236004610ddfd2c1c0faee347dc592f89ec12d78f29eb3bf0fd459389f3692b"
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_later_exposure_log.md",
+      "sha256": "74fd949579fe1a77a904e602329fc055716a1323d827b261c162b4f2d80e3924"
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_original_reconstruction.md",
+      "sha256": "c6ee5429c6ece47d1dff6a7abe55ab166ebcb85d81614de5f4cc482b7f3efd50"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_delta_review_v2.md",
+      "sha256": "ae2cab4ba62ead2c983c70eaa42b6ab27ada0aa003c7d161942cc09491dcecee"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_expert_review_v1.md",
+      "sha256": "341313fba8cf8c082092cf4c8e40ecb390ce22916a8b8c36b3f7d5564db6fe37"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_identity_review_v2.md",
+      "sha256": "4484372f4e36209c968b6b547266605b2247fcaf815c4a88e3377ccdc5e15907"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_native_validation.json",
+      "sha256": "42115f5100fbb2f0fa1fa1e9ed27fb42ca49072d7b1bfd3f739670aa58c2989b"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_own_events.tsv",
+      "sha256": "9412fe4e4843faa1b6c44cde9ce3a0acef2c3d02eeaa71a47ce2b45b380fa6c1"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_rigidity_metadata_addendum.json",
+      "sha256": "a220437d89e9e24bce805039f5d258f6a54656a3afdfbf341e6c9b7a6f0051e7"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_rigidity_metadata_addendum.md",
+      "sha256": "88e0f99b602ce7f402f34b2e546753823304edfd76a794f849340d3f2d0eac53"
+    }
+  ],
+  "unresolved_record_locators": [],
+  "own_table_sha256": "9412fe4e4843faa1b6c44cde9ce3a0acef2c3d02eeaa71a47ce2b45b380fa6c1",
+  "external_table_sha256": "d73f4c2206413ba37d0e5f92f7259f5ea5715cf688b30762e4c425a680bd0c12",
+  "normalization_receipt_sha256": "c6cb3a2e522211f1682215e3971f86354b64b77c38433234b05a3b38fd7062ad",
+  "central_mutations": 0
+}

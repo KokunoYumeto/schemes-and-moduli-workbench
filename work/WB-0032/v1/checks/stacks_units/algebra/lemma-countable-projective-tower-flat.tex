@@ -1,0 +1,28 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{lemma}
+\label{lemma-countable-projective-tower-flat}
+Let $R$ be coherent and let $(P_n)_{n\geq0}$ be an inverse system
+of projective $R$-modules with surjective transition maps. Then
+its inverse limit is flat. More precisely, choices of splittings
+give a topological isomorphism
+\[
+ \varprojlim_nP_n\simeq P_0\times
+       \prod_{n\geq0}\ker(P_{n+1}\to P_n),
+\]
+where the quotients $P_n$ and the product factors are discrete.
+The same conclusion holds for a directed inverse system with a
+countable cofinal subsystem and surjective transition maps.
+\end{lemma}
+
+\begin{proof}
+Each surjection splits because its target is projective. Its
+kernel is a projective direct summand of its source. Choose the
+splittings successively. They identify every finite initial tower
+with the corresponding finite product, compatibly with the
+transition maps. Passing to the inverse limit gives the displayed
+product and its product topology.
+Proposition~\ref{proposition-known-tensor-product-criteria}
+gives flatness. A countable cofinal directed subsystem can be
+replaced by an increasing cofinal sequence, which gives the last
+assertion. This is the countable splitting argument on scan~011.
+\end{proof}

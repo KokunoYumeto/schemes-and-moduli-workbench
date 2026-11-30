@@ -1,0 +1,35 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{proposition}
+\label{proposition-boundary-ranks}
+All rings are commutative with identity. We use the quotient
+convention $\mathbf P(E)=\operatorname{Proj}(\operatorname{Sym}E)$,
+with $\pi^*E\to\mathcal{O}_{\mathbf P(E)}(1)$. Negative tensor powers
+of an invertible sheaf mean powers of its dual.
+
+Let $S$ be a scheme, $E$ a locally free sheaf of constant
+rank $N\geq1$ and $M$ an invertible sheaf. A subbundle
+means a locally split inclusion. For degree at least two,
+the divided discriminant has the positive-content normalization
+of Theorem~\ref{theorem-integral-discriminant}; degree one
+is treated by a separate constant-invariant convention.
+
+A subbundle inclusion $M\hookrightarrow E$ defining a
+degree-one equation cuts out a smooth relative hyperplane;
+the corresponding discriminant invariant may be taken to
+be $1$. For rank $N=1$ and degree $d\geq2$, a subbundle
+inclusion $M\hookrightarrow E^d$ has empty equation locus
+and generating divided discriminant.
+\end{proposition}
+
+\begin{proof}
+A degree-one subbundle can locally be made the first
+coordinate line of $E$. Its equation is then $X_1=0$,
+which defines $\mathbf P^{N-2}_S$ when $N\geq2$ and
+the empty scheme when $N=1$. Thus every such equation
+is smooth and the singular parameter locus is empty;
+the constant $1$ is the invariant for this case.
+For $N=1,d\geq2$, the map between invertible sheaves
+is an isomorphism. In local frames its form is $cX^d$
+with $c$ a unit; \cite[\S5, Example3]{Demazure2012} gives
+$\operatorname{Disc}(cX^d)=c$. This proves the second assertion.
+\end{proof}

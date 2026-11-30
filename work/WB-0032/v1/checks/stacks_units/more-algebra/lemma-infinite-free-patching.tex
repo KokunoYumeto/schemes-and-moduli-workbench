@@ -1,0 +1,46 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{lemma}
+\label{lemma-infinite-free-patching}
+Let $U\to T$ be a surjective homomorphism of commutative rings, let
+$S\to T$ be another homomorphism, and set $R=U\times_T S$.
+For a set $I$ and an automorphism $\alpha$ of $T^{(I)}$, put
+\[
+ M_\alpha=\{(b,c)\in U^{(I)}\oplus S^{(I)}:
+                   \bar b=\alpha(\bar c)\}.
+\]
+Then $M_\alpha\oplus M_{\alpha^{-1}}\simeq R^{(I\sqcup I)}$.
+In particular $M_\alpha$ is projective over $R$.
+Here bars denote the coordinatewise images in $T^{(I)}$, and
+all powers with parentheses are algebraic direct sums.
+\end{lemma}
+
+\begin{proof}
+Write $1$ for the identity endomorphism of $T^{(I)}$. Block multiplication
+gives the elementary identity
+\[
+ \begin{pmatrix}\alpha&0\\0&\alpha^{-1}\end{pmatrix}
+ =\begin{pmatrix}1&\alpha\\0&1\end{pmatrix}
+  \begin{pmatrix}1&0\\-\alpha^{-1}&1\end{pmatrix}
+  \begin{pmatrix}1&\alpha\\0&1\end{pmatrix}
+  \begin{pmatrix}0&-1\\1&0\end{pmatrix}.
+\]
+Lift the entries of $\alpha$ and $\alpha^{-1}$ to $U$, lifting zero
+to zero. The resulting matrices still have finite columns and define
+endomorphisms of $U^{(I)}$. Each lifted unipotent block is invertible:
+negating its off-diagonal block gives its inverse. The final constant
+block is invertible as well. Their product $\Gamma$ is an automorphism
+of $U^{(I\sqcup I)}$ reducing to
+$\operatorname{diag}(\alpha,\alpha^{-1})$.
+
+The direct sum on the left is the patch with that diagonal gluing
+automorphism. The map $(b,c)\mapsto(\Gamma^{-1}b,c)$ identifies it with
+the patch having identity gluing. Coordinate by coordinate the latter
+is $R^{(I\sqcup I)}$ by the definition of the fiber product.
+Finite support is preserved by all these maps. The asserted free
+complement, and hence projectivity, follow.
+For finite $I$, the stable-isomorphism formula is
+\cite[Theorem~I.2.7(4) and Exercise~I.2.8]{Weibel2013};
+the displayed identity is Exercise~I.1.11 there.
+The argument above explicitly retains finite column support for
+arbitrary $I$.
+\end{proof}

@@ -1,0 +1,42 @@
+% Original text by this volume; CC0-1.0. Known inputs remain cited.
+\begin{proposition}
+\label{proposition-henselian-proper-or-affine-closed-fibre}
+For a closed immersion $i:Z\hookrightarrow X$, write $(H_0)$ for
+bijectivity of $\Gamma(X,\mathcal F)\to\Gamma(Z,i^{-1}\mathcal F)$
+for every sheaf of sets on the small \'etale site of $X$.
+All cohomology and inverse images below are on small \'etale sites.
+In particular, inverse image of an abelian sheaf is not tensor-product
+pullback of a module. A torsion sheaf need not have a uniform exponent.
+
+Let $(X,Z)$ satisfy $(H_0)$.
+\begin{enumerate}
+\item If $X$ is separated and of finite type over a henselian
+pair $(A,I)$, if $Z=X\times_A A/I$, and if $Z$ is proper over
+$A/I$, then $X$ is proper over $A$ and all torsion comparisons
+are isomorphisms.
+\item If $X$ is quasi-separated and $Z$ is affine, then $X$ is
+affine. Consequently all torsion comparisons are isomorphisms.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+For (1), More on Morphisms,
+Lemma~\ref{more-morphisms-lemma-split-off-proper-part-henselian} gives an
+open-and-closed
+subscheme $W\subset X$, proper over $A$, whose closed fibre is
+$Z$. The open immersion $W\hookrightarrow X$ has a section over
+$Z$. Condition $(H_0)$ extends it to a section over $X$, forcing
+$W=X$. Proposition~\ref{proposition-proper-henselian-comparison}
+then applies.
+
+For (2), \cite[Theorem~1.2]{AHHR2024}, applied to the identity
+$Z\to Z$, gives an affine scheme $W$ and an \'etale map
+$W\to X$ inducing an isomorphism over $Z$. It has a section
+over $Z$, and $(H_0)$ extends that section to $X$.
+The map $W\to X$ is separated: its diagonal is the pullback
+to $W\times_XW$ of the closed absolute diagonal of the affine
+scheme $W$. Its section is therefore a closed immersion
+$X\hookrightarrow W$. A closed subscheme of an affine scheme
+is affine, and the affine assertion of
+Proposition~\ref{proposition-known-henselian-criteria} finishes.
+\end{proof}

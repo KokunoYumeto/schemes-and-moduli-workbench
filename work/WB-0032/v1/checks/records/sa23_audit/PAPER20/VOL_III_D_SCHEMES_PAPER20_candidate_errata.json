@@ -1,0 +1,41 @@
+[
+  {
+    "candidate_id": "P20-06PH-base",
+    "tag": "06PH",
+    "pinned_location": "source/stacks/source/bootstrap.tex:2016,2019",
+    "current_url": "https://stacks.math.columbia.edu/tag/06PH",
+    "current_html_sha256": "5d8505ccda745dad06c9eccfef119750aba0b6f46c45da420bcea05235613113",
+    "actual_read": "Whole pinned unit and whole current official statement/proof",
+    "defect": "Both final proof occurrences use G×_S X instead of G×_B X.",
+    "repair": "Replace S by B in both source factors.",
+    "typed_witness": "Take S=Spec k, B=A¹_k, G=B the trivial B-group, and X=B. The hypotheses hold and X/G=B. The bad left factor is A²_k, whereas X×_{X/G}X=A¹_k; the stated action is only over B.",
+    "status": "candidate independently confirmed; no central mutation",
+    "mathematical_effect": "Local proof typing error, not a false lemma."
+  },
+  {
+    "candidate_id": "P20-06PK-first-map",
+    "tag": "06PK",
+    "pinned_location": "source/stacks/source/criteria.tex:3204",
+    "current_url": "https://stacks.math.columbia.edu/tag/06PK",
+    "current_html_sha256": "f0dd2cd87ba38b8dba80180abeca657f4d1167178448c3c1a0429bd2ae7307c0",
+    "actual_read": "Whole pinned unit and whole current official statement/proof",
+    "defect": "On X'×_{φ,X,a}(G×_B X), pr₁ lands in X', not X. The preceding h=s∘pr_R requires the X-coordinate of the second factor.",
+    "repair": "Use s∘pr₂, equivalently pr_X∘pr₂, sending (x',g,x) to x.",
+    "typed_witness": "With G=X=G_m over k, action multiplication and X'=Spec k at 1, the fibre-product relation is gx=1. Correct h is x=g⁻¹. The rejected tentative typing-only repair φ∘pr₁ is the constant map 1, so it is not the intended h.",
+    "status": "candidate independently confirmed; root tentative alternative rejected",
+    "mathematical_effect": "Local proof map error; statement remains unchanged."
+  },
+  {
+    "candidate_id": "P20-06PK-second-base",
+    "tag": "06PK",
+    "pinned_location": "source/stacks/source/criteria.tex:3209",
+    "current_url": "https://stacks.math.columbia.edu/tag/06PK",
+    "current_html_sha256": "f0dd2cd87ba38b8dba80180abeca657f4d1167178448c3c1a0429bd2ae7307c0",
+    "actual_read": "Whole pinned unit and whole current official statement/proof",
+    "defect": "The next fibre product uses pr₁:G×_B X→X, but pr₁ lands in G.",
+    "repair": "Use (G×_B X)×_{pr₂,X,φ}X' and action a on its first factor.",
+    "typed_witness": "The inverse-action isomorphism sends (x',g,x) to ((g⁻¹,φ(x')),x'). Its action value is g⁻¹φ(x')=x, agreeing with the correctly typed first map.",
+    "status": "candidate independently confirmed; no central mutation",
+    "mathematical_effect": "Local proof fibre-product subscript error."
+  }
+]

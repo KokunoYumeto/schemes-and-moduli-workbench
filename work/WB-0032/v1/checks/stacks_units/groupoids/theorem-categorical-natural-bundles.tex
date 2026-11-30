@@ -1,0 +1,95 @@
+% Original exposition CC0-1.0; known inputs remain cited.
+\begin{theorem}
+\label{theorem-categorical-natural-bundles}
+Let $S$ be a scheme and let $d\geq0$ be an integer.
+For $n\geq0$ put
+\[
+R_{d,n}=\mathcal{O}_S[t_1,\ldots,t_d]/(t_1,\ldots,t_d)^{n+1},
+\qquad
+G_n=\underline{\operatorname{Aut}}_{\mathrm{aug},\mathcal{O}_S}
+(R_{d,n}).
+\]
+The augmentation sends the variables to zero, and multiplication
+in $G_n$ is composition of algebra automorphisms. In particular,
+$G_0$ is trivial, and every $G_n$ is trivial if $d=0$.
+
+For a smooth morphism $X\to T$ of pure relative dimension $d$,
+where $T$ is an $S$-scheme, let $P^n_{X/T}$ denote its augmented
+principal-parts algebra, with the first-projection structure over $X$.
+It is constructed by the diagonal ideal on affine charts and glued
+under open restriction; the construction applies to nonseparated
+morphisms. Set
+\[
+\mathcal{F}_n(X/T)=
+\underline{\operatorname{Isom}}_{\mathrm{aug},\mathcal{O}_X}
+(R_{d,n}\otimes_{\mathcal{O}_S}\mathcal{O}_X,P^n_{X/T}).
+\]
+Its right action is source composition, $p\cdot g=p\circ g$.
+For a left $G_n$-object $\xi$, the associated object uses the
+relation $(pg,v)\sim(p,gv)$.
+
+A natural bundle assigns an $X$-scheme $\mathcal{B}_{X/T}$
+to every smooth pure-relative-$d$ morphism $X\to T$ and has cartesian
+comparison isomorphisms for all etale $T$-maps in $X$ and all
+base changes $T'\to T$. The identity, composition and interchange
+laws are required. For an etale map $f:X\to Y$, the comparison
+direction is
+\[
+c_f:f^*\mathcal{B}_{Y/T}\longrightarrow\mathcal{B}_{X/T}.
+\]
+Morphisms of natural bundles are families of morphisms over $X$
+compatible with every comparison. The source is the full category
+of these smooth schemes, not an arbitrary chosen subcategory.
+
+A natural bundle is $n$-local at pointed germs if, over every
+$T/S$, for sections $x:T\to X$ and $y:T\to Y$ and two etale
+maps $f,g$ from a common open neighborhood of $x$ to $Y$ with
+$fx=gx=y$, equality on the $n$th infinitesimal neighborhoods of
+the sections implies
+\[
+x^*c_f=x^*c_g:y^*\mathcal{B}_{Y/T}\longrightarrow
+x^*\mathcal{B}_{X/T}.
+\]
+This means equality of morphisms over the entire parameter scheme,
+after every base change; restriction to a smaller common
+neighborhood is permitted.
+
+Let $n\geq0$. Effective Zariski descent for a category
+fibred in categories over $\mathrm{Sch}/S$ means that objects
+with isomorphism-valued descent data glue and that morphisms
+between them glue uniquely. Iterated pullbacks are identified
+by the specified coherence isomorphisms.
+
+Let $\Phi\to\mathrm{Sch}/S$ be a category fibred in categories with effective
+Zariski descent for objects and morphisms.
+Replace scheme values by cartesian assignments
+$\mathcal{B}_{X/T}\in\Phi(X)$ and interpret pointed $n$-locality as equality
+of comparison morphisms in $\Phi(T)$. Then the construction by gluing pullbacks
+along frame transitions is
+an equivalence between $G_n$-equivariant objects of $\Phi(S)$ and
+$n$-local assignments. An action is an automorphism of the pullback
+of an object over $G_n$, satisfying the identity and multiplication
+laws. No finiteness or affineness assumption on these objects is needed.
+\end{theorem}
+
+\begin{proof}
+Choose coordinate charts and use the action on $\xi\in\Phi(S)$
+to turn the frame transitions into isomorphisms of its pullbacks.
+Their cocycle law is the action law. Effective descent gives an
+object of $\Phi(X)$, and descent for morphisms makes the construction
+independent, up to a unique compatible isomorphism, of the chart
+cover. It is compatible with the required pullbacks.
+
+Conversely, the translation comparison, universal polynomial
+representative and centered-overlap comparison in the proof of
+Theorem~\ref{theorem-fixed-order-natural-bundles} use only pullbacks, cartesian
+isomorphisms and equalities of
+morphisms. They therefore give a universal automorphism over $G_n$
+with its action laws in $\Phi$. Pointed locality gives the same
+centered-overlap equality as in
+Theorem~\ref{theorem-fixed-order-natural-bundles}. Effective descent
+identifies the given object with the associated object. Restriction
+at zero and equivariant gluing are inverse on morphisms by the same
+translation and chart comparisons. The zero cases use only these
+comparisons as well. No finiteness property of $\xi$ enters the argument.
+\end{proof}

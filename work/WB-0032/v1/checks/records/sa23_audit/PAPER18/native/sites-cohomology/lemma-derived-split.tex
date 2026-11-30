@@ -1,0 +1,99 @@
+% AI-produced original exposition; CC0-1.0. Stacks text is cited, not copied.
+\begin{lemma}
+\label{lemma-derived-split}
+All index categories are small in a fixed universe, and all topoi are
+Grothendieck topoi. Rings are unital and may be noncommutative. Modules
+are left modules, and flatness is tested against right modules.
+A punctual topos is a topos equivalent to $\Set$.
+For a ring $A$ in a topos and an object $S$ of that topos, $A[S]$
+denotes the free sheaf of modules on $S$.
+
+A fibred topos $X$ over $I$ has a geometric transition
+$g:X_i\to X_{i'}$ for each $g:i\to i'$. It is \emph{good} when
+every set inverse image $g^{-1}$ has a left adjoint; a geometric
+morphism with this property is called \emph{essential}. For the
+\emph{second total category}, the rings have maps
+$A_i\to g^{-1}A_{i'}$. Write $g^*$ for inverse image followed by
+restriction of scalars. This functor is exact. A second-total module
+has maps $E_i\to g^*E_{i'}$, or their adjoints
+$g_!E_i\to E_{i'}$. Exactness is tested at every level.
+
+Let $X/I$ and $Y/J$ be good fibred topoi. A morphism
+$u=(u,v)$ consists of $v:I\to J$, coherent geometric morphisms
+$u_i:X_i\to Y_{v(i)}$, and compatible ring maps
+$A_i\to u_i^{-1}B_{v(i)}$. Thus $u^*$ is exact scalar-restriction
+inverse image on the total module categories, denoted $\A$ and $\B$.
+We use the following two hypotheses:
+\begin{enumerate}
+\item[(L)] Each set inverse image $u_i^{-1}$ has a left adjoint.
+\item[(H)] For every $f:v(i)\to j$, the module functor $f_!u_{i!}$
+preserves every short exact sequence whose three terms are flat.
+\end{enumerate}
+The module left adjoints are those of Lemma~\ref{lemma-derived-free}.
+For comparison, the transition hypothesis
+\begin{equation}
+\label{equation-lemma-derived-split-condition-F}
+ g_!\text{ preserves flat objects and short exact sequences of flat objects}
+ \tag{F}
+\end{equation}
+is not part of these assumptions.
+
+Complexes are cohomological. A module $V[r]$ is in degree $-r$,
+and $d_{K[r]}=(-1)^r d_K$. For $f:P\to Q$ we use
+\begin{equation}
+\label{equation-lemma-derived-split-cone}
+ \Cone(f)^m=Q^m\oplus P^{m+1},\qquad
+ d(y,x)=(d_Qy+f x,-d_Px).
+\end{equation}
+The Hom differential is
+$d(h)=d_{\rm target}h-(-1)^{\deg h}h d_{\rm source}$.
+A bar chain degree $r$ and internal cochain degree $m$ have total
+degree $m-r$, with differential $\partial+(-1)^r d_{\rm internal}$.
+
+Let $[external-host-path] be evaluation and let $F$ be its
+left adjoint. Thus
+\begin{equation}
+\label{equation-lemma-derived-split-second-induction}
+ (FP)_j=\bigoplus_{g:i\to j}g_!P_i.
+\end{equation}
+Put $T=FR$, with counit $\epsilon:T\to\id$.
+The standard bar has term $T^{r+1}E$ in degree $r$ and faces
+$d_a=T^a\epsilon T^{r-a}$, $0\leq a\leq r$.
+The comma category $I/j$ has objects $(i,f:v(i)\to j)$ and arrows
+$g:(i,f)\to(i',f')$ satisfying $f'v(g)=f$.
+
+The augmented standard bar $T^{\bullet+1}FW\to FW$ is
+contractible. If $K$ is a bounded-above complex with induced
+terms $K^m=FW^m$, the augmentation
+\begin{equation}
+\label{equation-lemma-derived-split-double-augmentation}
+ \Tot\bigl(u_!T^{\bullet+1}K\bigr)\longrightarrow u_!K
+\end{equation}
+is a quasi-isomorphism, even for arbitrary differentials of $K$.
+\end{lemma}
+\begin{proof}
+Let $\eta:\id\to RF$ be the unit. In augmented chain degree
+$r\geq-1$ set
+\[
+ h_r=T^{r+1}F\eta_W:T^{r+1}FW\longrightarrow T^{r+2}FW,
+ \qquad k_r=(-1)^{r+1}h_r.
+\]
+At $r=-1$ this means $h_{-1}=F\eta_W$. The triangle
+identities give $d_{r+1}h_r=1$ and
+$d_a h_r=h_{r-1}d_a$ for $0\leq a\leq r$.
+The alternating sum therefore gives
+$\partial k+k\partial=1$, including the augmentation degree.
+This is the chain form of the split standard-resolution
+assertion in Simplicial,
+Lemma~\ref{simplicial-lemma-standard-simplicial-homotopy}. Additive functors
+preserve it.
+
+Apply the contraction separately to each term $K^m$ after
+$u_!$. If $K^m=0$ for $m>N$, total degree $n=m-r$ has
+$0\leq r\leq N-n$. The double complex is a first-quadrant
+one after replacing $m$ by $N-m$; its diagonal sums are finite.
+The filtration computing horizontal homology proves
+\eqref{equation-lemma-derived-split-double-augmentation}. No assertion that the
+chosen
+contractions commute with the vertical differentials is needed.
+\end{proof}

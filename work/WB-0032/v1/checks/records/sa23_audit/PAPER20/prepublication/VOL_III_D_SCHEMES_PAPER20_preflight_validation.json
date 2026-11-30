@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "phase": "preflight only",
+  "source_identities": 19,
+  "whole_same_links": 1,
+  "proper_or_strengthened_relations": 18,
+  "new_entries": 12,
+  "native_units": 12,
+  "actual_current_events": 75,
+  "historical_INDEX_only_associations": 34,
+  "native_refs_closed": true,
+  "three_native_proof_edges_acyclic": true,
+  "input_guards_match": true,
+  "central_mutations": 0,
+  "source_tex_sha256": "036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd",
+  "recorded_at": "2026-11-30T10:34:50.451647+00:00"
+}

@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-29",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "effort": "not exposed by the runtime",
+  "routes": 1202,
+  "inventory_rows": 7567,
+  "changed_rows": 89,
+  "protected_rows": 45,
+  "proof_events_created": 0,
+  "same_relations_created": 0,
+  "historical_checks_promoted": 0,
+  "routed_volumes": {
+    "III.D": 809,
+    "III.C": 79,
+    "II": 114,
+    "III.A": 128,
+    "III.B": 68,
+    "IV.B": 4
+  },
+  "input_inventory_sha256": "55ee80ea303eb24bcf46cc8aacc96ad8d42798a838074a0de2867707abbff6b0",
+  "inputs": [
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_EGA_claim_routes.tsv",
+      "rows": 97,
+      "sha256": "c4ddc657a70c48a26b8aacfb297bb023237f18f0b1e2197ce30496d96541254f"
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_EGA_item_comparisons.tsv",
+      "rows": 86,
+      "sha256": "7ab2ea169a7251925bd16c3cf86baa4794f9ed289baf3ed283bd1aee81feac17"
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_EGA_problem_comparisons.tsv",
+      "rows": 37,
+      "sha256": "0f9e47064ce41448c38c1849b6573808db215a9e3f847ce22ec7ef8b5e3bc62c"
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_bt_routes.tsv",
+      "rows": 89,
+      "sha256": "cfdd316d3beb65a8b28cbab1a0ba1c4854ee90df90ebe7f55ccfa8a7b327a671"
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote2_and_trace_container_comparisons.tsv",
+      "rows": 103,
+      "sha256": "baf19542dbd4c1fce582811ff6969842ab4e822851154b0e4d4c97097668ed3a"
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote2_claim_routes.tsv",
+      "rows": 69,
+      "sha256": "3fed5efb61f05b092aed3667ef0f4c351514b9f64bfe1a1de789ca72de4d4767"
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote37_routes.tsv",
+      "rows": 82,
+      "sha256": "754ad76a2642f5c533c4dd0ab93d8e5210413c45de5f2fa0692f1ee5d11b0d66"
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cremona_routes.tsv",
+      "rows": 44,
+      "sha256": "5b3ad23643f77e3f0efd80d7804f5cc12a970a144d5ebf3b4f7aaade41710c22"
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_duality_routes.tsv",
+      "rows": 55,
+      "sha256": "4dc02701131be8f0c0c3a36daf00ca4a0a3375efb6b664152966f41446885ac5"
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_groupes_routes.tsv",
+      "rows": 117,
+      "sha256": "abcfa9bd748af1cd3b3097ac235c10cbb91e49c67c0260ce62798eb9395e9e06"
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_scheme_routes.tsv",
+      "rows": 146,
+      "sha256": "5f5a294bdacf7d9965d4322056c2fff5c7b5633ebf615dafe12064c6d803decb"
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_sga3_routes.tsv",
+      "rows": 89,
+      "sha256": "335ef4a17c0beafc3e5839dd75e817ee7aa29234cc5121f96f64bf7d0a020924"
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_supplement_routes.tsv",
+      "rows": 66,
+      "sha256": "a3abdaf1f8427836545cab45168cb6dc8a2f16a6630799ab660493faab1afa5d"
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_trace_claim_routes.tsv",
+      "rows": 100,
+      "sha256": "40c6aac444c9ce80bc5e1338647acc40b8032f710fcda67369387f21ad0a184e"
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_trace_container_comparisons.tsv",
+      "rows": 22,
+      "sha256": "94b427dc16cf42f250367f6cc7673af45a07c312be441c598e8214ae6dafc794"
+    }
+  ],
+  "applied": true,
+  "output_inventory_sha256": "a54df8c5b7540b3d25201446772766098f9b2c36041995402155f89c1b3d6bec"
+}

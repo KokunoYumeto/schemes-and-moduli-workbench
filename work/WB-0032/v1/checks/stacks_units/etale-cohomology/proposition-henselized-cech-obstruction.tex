@@ -1,0 +1,74 @@
+% Original text by this volume; CC0-1.0. Known inputs remain cited.
+\begin{proposition}
+\label{proposition-henselized-cech-obstruction}
+For a closed immersion $i:Z\hookrightarrow X$, write $(H_0)$ for
+bijectivity of $\Gamma(X,\mathcal F)\to\Gamma(Z,i^{-1}\mathcal F)$
+for every sheaf of sets on the small \'etale site of $X$.
+All cohomology and inverse images below are on small \'etale sites.
+In particular, inverse image of an abelian sheaf is not tensor-product
+pullback of a module. A torsion sheaf need not have a uniform exponent.
+
+Let $k$ be a field of characteristic zero and set
+\[
+ A=k[[x,t]],\qquad X=\operatorname{Spec} A,\qquad Z=V(t),\qquad
+ B=(A[1/x])^h_{(t)},\qquad C=B\otimes_A B.
+\]
+The pair $(X,Z)$ satisfies $(H_0)$, but
+\[
+ \Gamma(\operatorname{Spec} C,\underline{\{0,1\}})
+ \longrightarrow
+ \Gamma(\operatorname{Spec}(C/tC),\underline{\{0,1\}})
+\]
+is not injective. The scheme $\operatorname{Spec} C$ is a clopen summand of the
+first \v Cech intersection of the cover in
+Proposition~\ref{proposition-henselized-affine-cover} associated with
+$\{X,D(x)\}$. Moreover,
+$\operatorname{Spec} C^h_{(t)}\to\operatorname{Spec} C$ is neither a $v$-cover
+nor an arc-cover.
+\end{proposition}
+
+\begin{proof}
+The ring $A$ is $t$-adically complete, so its pair with $(t)$ is
+henselian. Proposition~\ref{proposition-known-henselian-criteria}
+gives $(H_0)$. Since $A[1/x]/tA[1/x]=k((x))$, the henselian ring
+$B$ is local. Every element outside $(t)$ becomes a unit, and the
+universal property identifies $B$ with the ordinary henselization
+of the discrete valuation ring $A_{(t)}$. In particular $B$ is a
+domain and its fraction field is separable algebraic over
+$K=\operatorname{Frac} A$.
+
+Hensel's lemma supplies $u\in tB$ with $u^2-u=t/x$. Write
+$u_1=u\otimes1$ and $u_2=1\otimes u$. The element
+$d=2u_1-1$ is a unit of $C$, since it is the image of the unit
+$2u-1$ of $B$. Subtracting the two quadratic equations gives
+\[
+ (u_1-u_2)^2=d(u_1-u_2),\qquad
+ e=\frac{u_1-u_2}{d},\qquad e^2=e.
+\]
+Both $u_i$ lie in $tC$, so $e$ reduces to zero modulo $tC$.
+
+The discriminant $(x+4t)/x$ is not a square in $K$: its valuation
+at the height-one prime $(x+4t)$ is one. Thus $K(u)/K$ is a
+quadratic extension whose other embedding sends $u$ to $1-u$.
+Choose an embedding $\operatorname{Frac} B\hookrightarrow\overline K$, and
+extend the nontrivial automorphism of $K(u)/K$ to $\overline K$.
+The resulting pair of embeddings gives a map $C\to\overline K$
+under which $e$ maps to $1$. Thus $e\ne0$. Multiplication
+$C\to B$ takes $e$ to $0$, so $e\ne1$ also.
+
+The nonempty clopen component $\operatorname{Spec}(eC)$ is disjoint from
+$V(t)$.
+Its characteristic function and the zero function are distinct
+sections of the constant two-element sheaf with the same restriction
+to $V(t)$. This proves noninjectivity. For the redundant affine cover
+$\{X,D(x)\}$, the henselized cover is
+$X\amalg\operatorname{Spec} B\to X$, since $A$ is already henselian along $t$.
+Its self-intersection contains $\operatorname{Spec} C$ as a clopen summand.
+
+Finally, an idempotent of a henselian pair that reduces to zero is
+zero. Hence $e$ maps to zero in $C^h_{(t)}$, and its nonempty component
+has no preimage. A field-valued point on that component cannot lift
+after any extension of its field. The valuative criteria for both
+topologies therefore fail. Henselizing the intersection changes the
+descent diagram by a map which is not a cover.
+\end{proof}

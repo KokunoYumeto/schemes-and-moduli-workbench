@@ -1,0 +1,45 @@
+% Original text by this volume; CC0-1.0. Known inputs remain cited.
+\begin{proposition}
+\label{proposition-henselian-closed-point-criterion}
+For a closed immersion $i:Z\hookrightarrow X$, write $(H_0)$ for
+bijectivity of $\Gamma(X,\mathcal F)\to\Gamma(Z,i^{-1}\mathcal F)$
+for every sheaf of sets on the small \'etale site of $X$.
+All cohomology and inverse images below are on small \'etale sites.
+In particular, inverse image of an abelian sheaf is not tensor-product
+pullback of a module. A torsion sheaf need not have a uniform exponent.
+
+Let $(A,I)$ be a Noetherian henselian pair, let $X$ be separated
+and of finite type over $A$, and put $Z=X\times_A A/I$.
+The following are equivalent:
+$(X,Z)$ satisfies $(H_0)$; every closed point of $X$ lies in $Z$;
+and restriction is an isomorphism in every degree for every torsion
+abelian \'etale sheaf on $X$.
+\end{proposition}
+
+\begin{proof}
+Condition $(H_0)$ implies the closed-point condition: if a
+closed point $x$ lay outside $Z$, the open subterminal sheaf
+represented by $X\setminus\{x\}$ would have a section over $Z$
+and no section over $X$.
+Theorem~\ref{theorem-noetherian-henselian-comparison} gives the torsion
+comparison from the closed-point
+condition. Conversely, if $x$ is such a closed point, the
+direct image of $\underline{\mathbf Z/2\mathbf Z}$ from
+$\operatorname{Spec}\kappa(x)$
+has nonzero global sections on $X$ and zero restriction to $Z$,
+contradicting even degree-zero torsion comparison.
+
+It remains to deduce $(H_0)$ from the closed-point condition.
+Let $W$ be the reduced closure of $X\setminus Z$ and let
+$T=W\times_X Z$, as in the proof of
+Theorem~\ref{theorem-noetherian-henselian-comparison}. Write
+$a:W\hookrightarrow X$ and $c:T\hookrightarrow X$ for the inclusions. For
+sheaves of sets
+the same stalk computation identifies $\mathcal F$ with
+\[
+ a_*\mathcal F|_W
+ \mathbin{\times}_{c_*\mathcal F|_T} i_*\mathcal F|_Z.
+\]
+Proper comparison of sections on $W$ and $T$ then identifies
+its global sections with $\Gamma(Z,\mathcal F|_Z)$.
+\end{proof}

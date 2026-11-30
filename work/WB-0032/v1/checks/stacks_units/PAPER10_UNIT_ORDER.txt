@@ -1,0 +1,11 @@
+checks/stacks_units/more-algebra/proposition-known-koszul-quasi.tex
+checks/stacks_units/more-algebra/theorem-koszul-ext-module-criterion.tex
+checks/stacks_units/more-algebra/theorem-koszul-noetherian-characterization.tex
+checks/stacks_units/divisors/proposition-known-koszul-permanence.tex
+checks/stacks_units/divisors/proposition-known-converse-transitivity.tex
+checks/stacks_units/more-algebra/theorem-koszul-local-transitivity-counterexample.tex
+checks/stacks_units/algebra/example-global-regular-nonpermutation.tex
+checks/stacks_units/more-algebra/proposition-finite-prefix-koszul.tex
+checks/stacks_units/more-algebra/example-separated-koszul-polynomial.tex
+checks/stacks_units/more-algebra/theorem-koszul-filtered-lifting-boundary.tex
+checks/stacks_units/more-algebra/proposition-archival-degree-zero.tex

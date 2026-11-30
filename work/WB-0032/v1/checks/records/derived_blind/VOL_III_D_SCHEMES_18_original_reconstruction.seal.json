@@ -1,0 +1,32 @@
+{
+  "creation": "Every artifact was created using O_CREAT|O_EXCL, read back, hashed with SHA256, and chmod0444.",
+  "files": {
+    "VOL_III_D_SCHEMES_18_d2_certificate.py": {
+      "bytes": 3037,
+      "mode": "0444",
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_d2_certificate.py",
+      "sha256": "d0f2fdc9c98622ac77213a668a0d520db332527131062554444fb1a5cb99b36a"
+    },
+    "VOL_III_D_SCHEMES_18_d2_certificate_output.json": {
+      "bytes": 6317,
+      "mode": "0444",
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_d2_certificate_output.json",
+      "sha256": "78fd30e3f1301ff732322aa76952faef383e1a372ff87e9e82976496bbcbc4ac"
+    },
+    "VOL_III_D_SCHEMES_18_exposure_record.json": {
+      "bytes": 1521,
+      "mode": "0444",
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_exposure_record.json",
+      "sha256": "d7005e6ef31feea208dfff6027c806c5484a78b5939403bbdbf9529c0370d813"
+    },
+    "VOL_III_D_SCHEMES_18_original_reconstruction.md": {
+      "bytes": 59331,
+      "mode": "0444",
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_original_reconstruction.md",
+      "sha256": "04e6388c5fe415225fd150e4b9ddd9605bb93a01bfd21413ac2c3f528fd2a3c1"
+    }
+  },
+  "sealed_at_utc": "2026-11-30T05:25:54.918692+00:00",
+  "source_aware": false,
+  "status": "SEALED ORIGINAL \u2014 preserve unchanged"
+}

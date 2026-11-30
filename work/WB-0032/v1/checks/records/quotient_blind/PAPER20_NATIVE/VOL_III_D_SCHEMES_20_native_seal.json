@@ -1,0 +1,282 @@
+{
+  "sealed_utc": "2026-11-30T10:00:40.219951+00:00",
+  "actor": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed; /root/quotient_blind",
+  "scope": "Twelve root-accepted native units and their metadata; no upstream build or central integration",
+  "stage_root": "records/quotient_blind/PAPER20_NATIVE",
+  "native_unit_count": 12,
+  "all_native_math_bytes_match_root_acceptance": true,
+  "all_same_as_blank": true,
+  "root_acceptance": {
+    "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_read.json",
+    "sha256": "91da54abc53d8278991bea65bd4cb087c3152358278494d9d1f7a1e1f6a95641"
+  },
+  "root_events": {
+    "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_events.tsv",
+    "sha256": "1e895661ff45ccf446c2aaa4e8cce0e7be7ae674a1e1c542ebed7aaa204350f2",
+    "count": 12
+  },
+  "native_writer_proof_events_added": 0,
+  "historical_original_main_checks": 4,
+  "historical_later_main_comparisons": 4,
+  "new_mathematical_checks_from_historical_row_materialization": 0,
+  "mathematical_native_bytes_modified_after_root_acceptance": false,
+  "central_files_modified": false,
+  "upstream_build_executed": false,
+  "empty_bibliographies_are_append_inputs_only": true,
+  "metadata_preparation_program": {
+    "path": "checks/code/VOL_III_D_SCHEMES_20_finalize_native_proposal.py",
+    "sha256": "ea31467a572216e36741ca69da68a254c0ba21b92c92ef2df1fb97f1031a6554"
+  },
+  "prior_seals_preserved": [
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_original_reconstruction.md",
+      "sha256": "c6ee5429c6ece47d1dff6a7abe55ab166ebcb85d81614de5f4cc482b7f3efd50",
+      "mode": "0444"
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_exposure_log.md",
+      "sha256": "59eb01318c9f53476df24cc700f8b465d7ea259e5e866e9d695d3863428b01b8",
+      "mode": "0444"
+    },
+    {
+      "path": "records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_input_hashes.sha256",
+      "sha256": "3c45e82a96f004894244f5947348545b5e89470fbaf60ea293ef1c56dac06586",
+      "mode": "0444"
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_seal_manifest.md",
+      "sha256": "8e88617e165108643cd7e1c5eedac34a818966f34d9b8f49ebc8cf31556a2acb",
+      "mode": "0444"
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_later_comparison.md",
+      "sha256": "4236004610ddfd2c1c0faee347dc592f89ec12d78f29eb3bf0fd459389f3692b",
+      "mode": "0444"
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_later_exposure_log.md",
+      "sha256": "74fd949579fe1a77a904e602329fc055716a1323d827b261c162b4f2d80e3924",
+      "mode": "0444"
+    },
+    {
+      "path": "records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_v1_v2_exact.diff",
+      "sha256": "f61d68afb326a3aa33e73fa5a4a8bb5589d70e3d10ec9d6667039185c0cfac76",
+      "mode": "0444"
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_later_comparison_receipt.json",
+      "sha256": "12dbe12611ff103dd98557a085f1bff510229fd50e68bc4bfdbac653e22c14a5",
+      "mode": "0444"
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_later_seal_manifest.md",
+      "sha256": "58d9f6faecabc75c21fd32d0942b017b9bb0139e55ebf253ea5887bb1dde3c4e",
+      "mode": "0444"
+    }
+  ],
+  "metadata_input_bindings": [
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_read.json",
+      "sha256": "91da54abc53d8278991bea65bd4cb087c3152358278494d9d1f7a1e1f6a95641",
+      "observed_mode": "0444"
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_events.tsv",
+      "sha256": "1e895661ff45ccf446c2aaa4e8cce0e7be7ae674a1e1c542ebed7aaa204350f2",
+      "observed_mode": "0444"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_rigidity_metadata_addendum.json",
+      "sha256": "a220437d89e9e24bce805039f5d258f6a54656a3afdfbf341e6c9b7a6f0051e7",
+      "observed_mode": "0644"
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_mapping_root_successor.json",
+      "sha256": "b2763ab6178abdc914c862fe3ae87f6663e1c94c001b169abf0ff96104c811d3",
+      "observed_mode": "0444"
+    }
+  ],
+  "files": [
+    {
+      "path": "VOL_III_D_SCHEMES_20_RECORDS.proposed.jsonl",
+      "sha256": "e8d71aa996f6c4581eaadbb10d84e8c200bdd0c3f6856d10dd056ffbd71fcbd7",
+      "bytes": 30801,
+      "mode": "0444"
+    },
+    {
+      "path": "VOL_III_D_SCHEMES_20_native_SHA256SUMS.txt",
+      "sha256": "715fdf289ea6f813f657b90a4c5f9b94b795dde8e70efd777b152614572b2738",
+      "bytes": 3312,
+      "mode": "0444"
+    },
+    {
+      "path": "VOL_III_D_SCHEMES_20_native_mapping.json",
+      "sha256": "a7427d063d85aabd1b2aecfaa49d2238a2eab01bb392e351550fe757d7625c8b",
+      "bytes": 16979,
+      "mode": "0444"
+    },
+    {
+      "path": "VOL_III_D_SCHEMES_20_native_mapping.tsv",
+      "sha256": "b4fdc6d312613d5a6dcec165a8d01b17ffdf68a3c139d8b6c956bc637b784919",
+      "bytes": 11882,
+      "mode": "0444"
+    },
+    {
+      "path": "VOL_III_D_SCHEMES_20_native_order.txt",
+      "sha256": "6dd6d2a699b24d4a4329345455710fc0f94b8eb90e6d030a845682f98e691bcf",
+      "bytes": 346,
+      "mode": "0444"
+    },
+    {
+      "path": "VOL_III_D_SCHEMES_20_native_proof_dependencies.tsv",
+      "sha256": "111ac60cbabaa11c361cf4c74068ee8dcbe4f4fd044084cc816d3546318a112e",
+      "bytes": 2637,
+      "mode": "0444"
+    },
+    {
+      "path": "VOL_III_D_SCHEMES_20_native_read_receipt.json",
+      "sha256": "eda156bbfef7b85ae088acdf1f0d9802365a671956bca8afdb8472aefad4dc4f",
+      "bytes": 13395,
+      "mode": "0444"
+    },
+    {
+      "path": "VOL_III_D_SCHEMES_20_native_transfer_readme.md",
+      "sha256": "f3c18409b974fdd4c31a9b23f63a6b2a793cf2777fd5528654954001354a2cb9",
+      "bytes": 4098,
+      "mode": "0444"
+    },
+    {
+      "path": "VOL_III_D_SCHEMES_20_native_unit_paths.txt",
+      "sha256": "8fae088b3cae2d55bce8ab094a003fb61983b338fcc0f603b81a643a18d7264f",
+      "bytes": 669,
+      "mode": "0444"
+    },
+    {
+      "path": "VOL_III_D_SCHEMES_20_native_validation_receipt.json",
+      "sha256": "97ac790346e0ab5e2d53252d30086d4c79ebfa4173277b6ba8d95cbe836c0eec",
+      "bytes": 8694,
+      "mode": "0444"
+    },
+    {
+      "path": "VOL_III_D_SCHEMES_20_prior_main_check_events.tsv",
+      "sha256": "dee95f314b1fe3ab6e55376cfaacb95237f209655dce6397501ed62f3587972d",
+      "bytes": 9795,
+      "mode": "0444"
+    },
+    {
+      "path": "VOL_III_D_SCHEMES_20_prior_main_check_events_receipt.json",
+      "sha256": "59c0903ee274ae439faf8c73692ae07726e5cd0ff7d6a1a2d06c8959ce8f2324",
+      "bytes": 3326,
+      "mode": "0444"
+    },
+    {
+      "path": "stacks_units/bootstrap/bootstrap.bib",
+      "sha256": "c549c42803554a73ab87a27681299feea1530e5437c754ed3e42f1d7208133a6",
+      "bytes": 79,
+      "mode": "0444"
+    },
+    {
+      "path": "checks/stacks_units/bootstrap/lemma-free-general-linear.tex",
+      "sha256": "daa49a5acefaec938f193d2b1592b8f916e115bf34bb03ec321c9f39774e84ef",
+      "bytes": 1287,
+      "mode": "0444"
+    },
+    {
+      "path": "stacks_units/criteria/criteria.bib",
+      "sha256": "c549c42803554a73ab87a27681299feea1530e5437c754ed3e42f1d7208133a6",
+      "bytes": 79,
+      "mode": "0444"
+    },
+    {
+      "path": "checks/stacks_units/criteria/theorem-homogeneous-flatness.tex",
+      "sha256": "ded81337db3cadcb4635c5736070e2a5796c782b3138b677ea80e8ee4b9ed2e2",
+      "bytes": 2679,
+      "mode": "0444"
+    },
+    {
+      "path": "checks/stacks_units/examples-stacks/example-infinitesimal-automorphisms.tex",
+      "sha256": "cb3a24acb5e1a686eacd1088362b55b01db7bb2f44582f702a92aac8ff7c18af",
+      "bytes": 1258,
+      "mode": "0444"
+    },
+    {
+      "path": "stacks_units/examples-stacks/examples-stacks.bib",
+      "sha256": "c549c42803554a73ab87a27681299feea1530e5437c754ed3e42f1d7208133a6",
+      "bytes": 79,
+      "mode": "0444"
+    },
+    {
+      "path": "checks/stacks_units/examples-stacks/lemma-homogeneous-classifying.tex",
+      "sha256": "54f882d35e0761606c5525481e8fd6d0a3f1d13f97f041201b8de8cf549e368e",
+      "bytes": 2752,
+      "mode": "0444"
+    },
+    {
+      "path": "checks/stacks_units/groupoids/example-fixed-point-free-not-free.tex",
+      "sha256": "7c4b38c4d42df376994c1309311e0e1507b09db9e5b3661de0ebbe25db76a891",
+      "bytes": 1322,
+      "mode": "0444"
+    },
+    {
+      "path": "checks/stacks_units/groupoids/example-nonflat-finite-subgroup.tex",
+      "sha256": "b21fb9bab4d1b1190b47ac7c82f0925d081edc795c559200cf49e428ac9e08da",
+      "bytes": 1793,
+      "mode": "0444"
+    },
+    {
+      "path": "checks/stacks_units/groupoids/groupoids.bib",
+      "sha256": "c549c42803554a73ab87a27681299feea1530e5437c754ed3e42f1d7208133a6",
+      "bytes": 79,
+      "mode": "0444"
+    },
+    {
+      "path": "checks/stacks_units/groupoids/theorem-alpha-p-groupoid.tex",
+      "sha256": "8f8b95849f57876fd29a02c5db2180e76d41115e3c8ae4e792885e0e5360153f",
+      "bytes": 4587,
+      "mode": "0444"
+    },
+    {
+      "path": "checks/stacks_units/groupoids/theorem-hopf-torsors.tex",
+      "sha256": "b8abdefc62faa2d8e0680af35b2e0ae00d6e0613fea65f6ddc6025ee04b084a5",
+      "bytes": 5684,
+      "mode": "0444"
+    },
+    {
+      "path": "checks/stacks_units/moduli/moduli.bib",
+      "sha256": "c432c64660e3b5a89053212b9e11c7e42ef8f5f3acd1028ae5c847a69ac7a726",
+      "bytes": 2708,
+      "mode": "0444"
+    },
+    {
+      "path": "checks/stacks_units/moduli/proposition-curve-bundle-stack.tex",
+      "sha256": "e5759b351a38f1cb3187fe392d635ec19b0fc62f8e5d6df2d5387a8068d43ec5",
+      "bytes": 1584,
+      "mode": "0444"
+    },
+    {
+      "path": "checks/stacks_units/moduli/proposition-proper-bundle-stack.tex",
+      "sha256": "a921857ac5437fa2f5115e7aeae6e34a312c5908bc0150ca0b77db8097c26ae6",
+      "bytes": 2274,
+      "mode": "0444"
+    },
+    {
+      "path": "checks/stacks_units/moduli/proposition-torsor-cocycles.tex",
+      "sha256": "39ed14e65641315c6d0b9a591ff0a62c86900fb5503e0001a43b09971a766309",
+      "bytes": 2966,
+      "mode": "0444"
+    },
+    {
+      "path": "stacks_units/stacks/stacks.bib",
+      "sha256": "c549c42803554a73ab87a27681299feea1530e5437c754ed3e42f1d7208133a6",
+      "bytes": 79,
+      "mode": "0444"
+    },
+    {
+      "path": "checks/stacks_units/stacks/theorem-rigid-descent.tex",
+      "sha256": "0866ce787c2bf13c84edaf5c8be57f12ef49d5335c3447f51754ac525e9e15ec",
+      "bytes": 3973,
+      "mode": "0444"
+    }
+  ],
+  "self_hash_policy": "This JSON excludes its own hash; report its independently computed SHA-256 externally"
+}

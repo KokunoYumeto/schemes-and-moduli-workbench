@@ -1,0 +1,37 @@
+{
+  "sealed_at_utc": "2026-11-30T09:31:54.347611+00:00",
+  "scope": "Newcomer and proposed metadata handoff; no central integration",
+  "artifacts": [
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_BUILD_PROPOSED.md",
+      "bytes": 4352,
+      "sha256": "2afa58235e88a47165b8f192b899526fe70369ff3dc71ae75c41ec7e12bdace7",
+      "mode": "0o444"
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_DEPOSIT_PROPOSED.md",
+      "bytes": 8076,
+      "sha256": "b1d57f2eb434273308361785d48d68c79bf61c9c6882dd23bf45e87b729bc6e5",
+      "mode": "0o444"
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_OPENING_REQUIREMENTS.tsv",
+      "bytes": 1811,
+      "sha256": "70790bcd0e7aca250ffef320f6ff87699d508d413ec9d748ddc2e7d4b4b713b9",
+      "mode": "0o444"
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_APPARATUS_RECEIPT.json",
+      "bytes": 5853,
+      "sha256": "d3a860d34c9895fbca34773a6bd369b9b9b66e8971bb869a7444dce954055207",
+      "mode": "0o444"
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_APPARATUS_HANDOFF.md",
+      "bytes": 1497,
+      "sha256": "7ff41f4bb278df67502f8f58d796b9ba94168f217f3c5be7b51dddd85d747a47",
+      "mode": "0o444"
+    }
+  ],
+  "preserved_prior_artifact_count": 9
+}

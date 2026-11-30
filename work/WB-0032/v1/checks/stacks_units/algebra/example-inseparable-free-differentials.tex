@@ -1,0 +1,39 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{example}
+\label{example-inseparable-free-differentials}
+For a field $F$ of characteristic $p$, write $F^p$ for its
+subfield of $p$th powers. An absolute $p$-basis has monomials of
+finite support and exponents less than $p$ forming a basis over
+$F^p$. For $k\subset F$, a relative $p$-basis uses the compositum
+$kF^p$ in place of $F^p$. A field extension is separable when
+each finitely generated subextension is separably generated.
+For a $k$-algebra $B$ of characteristic $p$, a relative $p$-basis
+means that these monomials form a basis of $B$ over $kB^p$.
+
+All rings are commutative and unital, with the discrete topology.
+An $R$-algebra $S$ is formally smooth if every $R$-algebra map
+$S\to C/J$ with $J^2=0$ lifts to $S\to C$.
+The module $\Omega_{S/R}$ is the ordinary module of K\"ahler
+differentials, not its separated quotient or completion.
+
+Let $k=\mathbf F_p(s)$, let $K=\mathbf F_p(u)$ with $u^p=s$, and let
+$A=K[[t]]$. Then
+$\Omega_{A/k}=A\,du\oplus A\,dt$, but $A/k$ is not formally smooth.
+\end{example}
+
+\begin{proof}
+We use the known $p$-basis differential criterion
+\cite[$0_{\mathrm{IV}}$, 21.2.5]{EGAIVone}.
+
+The two elements $u,t$ form an absolute $p$-basis of $A$, by
+separating coefficient and variable exponents modulo $p$.
+Every element of $k=\mathbf F_p(u^p)$ belongs to $A^p$, so this is also
+a relative $p$-basis over $k$.
+EGA 21.2.5 gives the stated differential module. The extension
+$K/k$ is inseparable, and $K$ is a $k$-algebra retract of $A$.
+Cohen's field theorem \cite[Tag~0321]{Stacks} and
+Lemma~\ref{lemma-formal-smoothness-retract} therefore rule out
+formal smoothness. Projectivity of differentials does not replace
+the separability hypothesis in
+Theorem~\ref{theorem-positive-characteristic-power-series-criterion}.
+\end{proof}

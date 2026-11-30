@@ -1,0 +1,45 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{proposition}
+\label{proposition-graded-indecomposable-normalization}
+All rings are commutative with identity.
+
+Let $K$ be a ring and let
+$\varphi:B\twoheadrightarrow C=K[t_1,\ldots,t_r]$ be a
+surjective graded map of nonnegatively graded commutative
+$K$-algebras with $B_0=C_0=K$,
+with $\deg(t_i)>0$. Put
+$B_+=\bigoplus_{n>0}B_n$ and $C_+=\bigoplus_{n>0}C_n$.
+Let $\sigma:C_+/C_+^2\to B_+$ be a graded
+$K$-linear right inverse of the map induced by $\varphi$.
+Define $u_0:C\to B$ by $u_0(t_i)=\sigma(\overline t_i)$.
+Then $\theta=\varphi u_0$ is a graded algebra automorphism
+of $C$, and $u_0\theta^{-1}$ is a graded algebra section of
+$\varphi$. The map $u_0$ itself need not be a section, and
+the normalization need not be injective as a function of $\sigma$.
+\end{proposition}
+
+\begin{proof}
+The classes $\overline t_i$ are a homogeneous $K$-basis of
+$C_+/C_+^2$. The right-inverse condition gives
+$\theta(t_i)=t_i+p_i$, where $p_i\in C_+^2$ is homogeneous
+of degree $\deg(t_i)$. Every monomial in $p_i$ has at least
+two positive-degree factors; each variable occurring in it
+therefore has degree strictly less than $\deg(t_i)$.
+Order the variables by degree. Recursively replacing
+$t_i$ by $t_i-p_i$ expressed in the already inverted
+lower-degree variables constructs a graded inverse of $\theta$.
+Both composite substitutions fix every generator, by induction
+on degree, so this is a two-sided inverse over any $K$.
+It follows that $\varphi u_0\theta^{-1}=\mathrm{id}_C$.
+
+For the failure of the unnormalized assertion, take a field $K$,
+$B=C=K[x,y]$, $\varphi=\mathrm{id}$, $\deg x=1$ and
+$\deg y=2$. The choices $\sigma(\overline x)=x$ and
+$\sigma(\overline y)=y+x^2$ define the required graded
+linear lift. They give $u_0(x)=x$, $u_0(y)=y+x^2$, so
+$\varphi u_0\ne\mathrm{id}$. Its normalization is the
+identity, which is also the normalization of the standard
+lift $\overline x\mapsto x$, $\overline y\mapsto y$.
+Thus every such lift yields a section after normalization, but
+raw indecomposable lifts do not parameterize sections bijectively.
+\end{proof}

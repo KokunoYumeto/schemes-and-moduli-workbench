@@ -1,0 +1,92 @@
+% Original text by this volume; CC0-1.0. Known inputs remain cited.
+\begin{proposition}
+\label{proposition-nodal-integer-counterexample}
+For a closed immersion $i:Z\hookrightarrow X$, write $(H_0)$ for
+bijectivity of $\Gamma(X,\mathcal F)\to\Gamma(Z,i^{-1}\mathcal F)$
+for every sheaf of sets on the small \'etale site of $X$.
+All cohomology and inverse images below are on small \'etale sites.
+In particular, inverse image of an abelian sheaf is not tensor-product
+pullback of a module. A torsion sheaf need not have a uniform exponent.
+
+Put
+\[
+ f=y^2-x^2(x+1),\qquad
+ A=\varprojlim_{r\geq1}\mathbb C[x,y]/(f^r),\qquad
+ X=\operatorname{Spec} A,\qquad Z=V(f).
+\]
+Then $(A,fA)$ is a Noetherian henselian pair and $X$ is regular and
+integral. The pair $(X,Z)$ satisfies $(H_0)$, whereas
+\[
+ H^1(X,\underline{\mathbf Z})=0,
+ \qquad H^1(Z,\underline{\mathbf Z})\cong\mathbf Z.
+\]
+For this same pair, comparison holds in every degree for every
+torsion abelian \'etale sheaf.
+\end{proposition}
+
+\begin{proof}
+This makes explicit the nodal construction of
+K.~\v{C}esnavi\v{c}ius reported in \cite[Example~3.1]{AHHR2024}.
+The normalization below also determines the whole degree-one group.
+
+The completion $A$ is Noetherian and has quotient
+$A/fA=\mathbb C[x,y]/(f)$. Since $\mathbb C[x,y]$ is a regular
+G-ring, its completion map is regular
+(More on Algebra,
+Lemma~\ref{more-algebra-lemma-map-G-ring-to-completion-regular}). Flat ascent
+from regular local rings with
+regular fibres makes $A$ regular (Algebra,
+Lemma~\ref{algebra-lemma-flat-over-regular-with-regular-fibre}).
+Completeness makes $(A,fA)$ henselian
+(More on Algebra, Lemma~\ref{more-algebra-lemma-complete-henselian}), and
+Proposition~\ref{proposition-known-henselian-criteria} gives $(H_0)$
+and all the asserted torsion comparisons.
+
+The polynomial $x^2(x+1)$ is not a square in $\mathbb C(x)$, since
+its valuation at $x=-1$ is odd. Thus $f$ is irreducible and $Z$ is
+integral. Henselian idempotent lifting then makes $X$ connected.
+A regular Noetherian scheme is normal; its finitely many irreducible
+components are disjoint, because each local ring is a domain.
+They are therefore clopen, and connectedness makes $X$ integral.
+
+For an integral normal Noetherian scheme $T$, the established
+vanishing theorem SGA~4, Expos\'e~IX, Proposition~3.6(ii), gives
+$H^1(T,\underline{\mathbf Z})=0$ \cite{SGA4}; normal schemes are
+geometrically unibranch. Apply this to $X$ and to
+$\mathbb A^1_{\mathbb C}$. The nodal mechanism also appears
+in Expos\'e~XII, \S2, pp.~80--81. We compute the normalization
+for the displayed polynomial to fix the group and its generator.
+
+The normalization of $Z$ is
+\[
+ \nu:\mathbb A^1_{\mathbb C}\longrightarrow Z,
+ \qquad z\longmapsto(z^2-1,z(z^2-1)).
+\]
+Indeed $z^2=x+1$ proves integrality, while $z=y/x$ on $D(x)$
+proves birationality. The target has only one singular point,
+$o=(0,0)$, and its two preimages are $z=1,-1$. The normalization
+is an isomorphism away from $o$. If $[external-host-path] Z$,
+the diagonal and the difference of the two branch values give an
+exact sequence of \'etale abelian sheaves
+\[
+ 0\longrightarrow\underline{\mathbf Z}_Z
+ \longrightarrow\nu_*\underline{\mathbf Z}_{\mathbb A^1}
+ \longrightarrow a_*\underline{\mathbf Z}_{\{o\}}
+ \longrightarrow0.
+\]
+Off $o$ the first map is an isomorphism; at a geometric point over
+$o$ the sequence is $0\to\mathbf Z\to\mathbf Z^2\to\mathbf Z\to0$. This proves
+exactness on all geometric stalks. Finite direct image is exact,
+and its cohomology is the cohomology on the source
+(\'Etale Cohomology,
+Proposition~\ref{etale-cohomology-proposition-finite-higher-direct-image-zero}).
+The global difference map
+$\mathbf Z=H^0(\mathbb A^1,\underline{\mathbf Z})\to
+H^0(\{o\},\underline{\mathbf Z})=\mathbf Z$ is zero. The long exact sequence,
+with $H^1(\mathbb A^1,\underline{\mathbf Z})=0$, gives
+$H^1(Z,\underline{\mathbf Z})\cong\mathbf Z$. Constant sheaves pull back to
+constant sheaves, so these are precisely the two groups in the
+restriction comparison.
+The image of $1\in H^0(\{o\},\underline{\mathbf Z})$ under the
+connecting homomorphism is a generator of $H^1(Z,\underline{\mathbf Z})$.
+\end{proof}

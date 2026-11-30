@@ -1,0 +1,139 @@
+{
+  "recorded_at": "2026-11-30T04:15:21.492729+00:00",
+  "reader": "/root",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by runtime;29\u201330November2026",
+  "expert_pass": "Whole source/proof and bibliography read at the exact earlier hashes recorded in root_expert_reading_v1.json, completed03:58:25.198194UTC. Entire subsequent TeX and bibliography differences were opened untruncated after the final page reading. This final comparison is bounded and is not a second whole expert-source reading.",
+  "expert_initial_record_sha256": "e64e0407dc0b783059f4778d38af269cf977b9d56f95a7677d4dd5a431d11c96",
+  "newcomer_pass": "A separate consecutive whole reading of all21 final PDF page images, including every theorem, proof, example, source comparison, final analytic gate and reference. Began04:09:15UTC; final page displayed04:10:57UTC. This was actual image viewing and reading, not inferred from rendering or extraction.",
+  "actual_image_groups": [
+    "1\u20132",
+    "3\u20134",
+    "5\u20136",
+    "7\u20138",
+    "9\u201310",
+    "11\u201312",
+    "13\u201314",
+    "15\u201316",
+    "17\u201318",
+    "19\u201320",
+    "21"
+  ],
+  "tex_sha256": "7cff70ad3bcbc7e97a9a2c14dcaa82992f826bfe7fec47850e5712cc92c45059",
+  "bibliography_sha256": "a8935563e96449d575f9c7954f03b6794030a55cbd86997bf1f19cec4ec461de",
+  "pdf_sha256": "094ae856cb9bb3a5df1194711df1d32262cc34eda681bba2993462920a338124",
+  "pages_actually_viewed": [
+    {
+      "page": 1,
+      "sha256": "25d0d6cbcf6f19a21a4dc99b2decfbd9c389807f0a9e1717127535c90ea7aa38"
+    },
+    {
+      "page": 2,
+      "sha256": "0dc6478a99f427619d11f9c303ede815f96f9328bb40137367f856a778300e1f"
+    },
+    {
+      "page": 3,
+      "sha256": "751469c5d53ff28a05f9ef95ad72812bc86c3a18fa7219dd23ba5cf459556a4b"
+    },
+    {
+      "page": 4,
+      "sha256": "ebb11c8219c8a37ba030a3157ee42071bec9c4f3faa422ccf8024a195753477b"
+    },
+    {
+      "page": 5,
+      "sha256": "e848901a35e1d422fcbe06414dc02ed9c59a62e1b356d235e3b15f2467f30217"
+    },
+    {
+      "page": 6,
+      "sha256": "4423e06b1992de5d2efb779a92aa7f694679189e83553fb8d7603b4f572d3108"
+    },
+    {
+      "page": 7,
+      "sha256": "a97a6c2726afc72b02ff99cd206a4b74f2f542d56f7119625bd59409bddc7610"
+    },
+    {
+      "page": 8,
+      "sha256": "f2afd677c33a1043f5f96f9be0f363f4c1e91a07d74fdd8b2e8d877507083aad"
+    },
+    {
+      "page": 9,
+      "sha256": "bb7f531859bc537728cc37c4d8fa7bcbfb322308859616e237e11b23b4af193b"
+    },
+    {
+      "page": 10,
+      "sha256": "f78c732c188387cd2f1a92e5cc913ca296581d34d998fb47336b47c54393df85"
+    },
+    {
+      "page": 11,
+      "sha256": "6943607ae2ea3b5d3b74a2f1ab58a9d6be8142e2214d25082ab48ebae998c690"
+    },
+    {
+      "page": 12,
+      "sha256": "51e1b4fb3455dfb1ea8515335e619af0e094932de9984ca8a21b9141d6f60ea5"
+    },
+    {
+      "page": 13,
+      "sha256": "86d3de27c6fd579b6c856f750376f2baa377fcc7d089d10cdb58c1c1b7c9913f"
+    },
+    {
+      "page": 14,
+      "sha256": "a1e28b2c566aaabc81323241d5e4f7321b8f3d4a31644434c713dd9d2ea99520"
+    },
+    {
+      "page": 15,
+      "sha256": "211d222ca79ed97500949f9224094275abb57ffc4fbe65bad973bf65e1e76e95"
+    },
+    {
+      "page": 16,
+      "sha256": "3402123170d58ff14ecfb582688f84b397e2b89fe85e19480ae0f96ebe412ba1"
+    },
+    {
+      "page": 17,
+      "sha256": "79bb274c8240649cce0fd304b6e468191fcc62dd80e9730695f387cc55e0e340"
+    },
+    {
+      "page": 18,
+      "sha256": "ed2c4bafae47c3607a2f0888e00bd6adfd3cc90e4b6b2a9a6bb98a92d4f4ad3f"
+    },
+    {
+      "page": 19,
+      "sha256": "3587f7490cee7c920903e49a02ca959ea5ac633f8c48cfebcac5064774b69fe7"
+    },
+    {
+      "page": 20,
+      "sha256": "8454dfc70f917f875ac3b7141ac536c0d0a06f187700170e57771fa570533d99"
+    },
+    {
+      "page": 21,
+      "sha256": "4169204379a13d41143c3f7b114968eb32229b75b7a52d020a187dc3c93af7d0"
+    }
+  ],
+  "layout_outcome": "PASS: no clipping, illegible display, missing glyph, table collision, unresolved reference or improper statement break. C is wholly on page4; D/E wholly on page5; Lemma10.1 wholly on page18. Earlier v3/v4 page views are not substituted for these final-version views.",
+  "mathematical_outcome": "PASS at the printed hypotheses. All five main theorems and sixteen numbered ancillary units were read in full, with all local proofs. No unresolved mathematical defect was found.",
+  "final_delta_checked": [
+    "Riemann alpha=1/2 specialization in D",
+    "explicit operator norm in E",
+    "increasing complete one-dimensional flag",
+    "empty-set nonnegative diagonal wording",
+    "explicit q=Qp parity vectors and invariant increasing-derivative flags",
+    "real/complex place counts, real parameters and absolute ideal norm",
+    "eta-series definition",
+    "real strip center, positive radius and unambiguous finite divisor B_D",
+    "whole-statement layout wrappers",
+    "proper-name capitalization and16 bounded verification-status fields"
+  ],
+  "independent_original_root_read": "The complete896-line immutable original was read in ranges1\u2013310,311\u2013625,626\u2013896 after its04:01:39.927410Z seal and before04:06:43UTC. This is root checking the worker proof, not a fresh independent root reconstruction.",
+  "independent_original_sha256": "567a6f2f8443ef0d04eca0b31480079e9b17e8146e9f9648fd9150a4008cd03e",
+  "later_audit_root_read": "All335lines read in two untruncated ranges1\u2013180 and181\u2013335; manifest, complete exposure log, final-version receipt and document-integrity report read whole. Source-aware analytic lemma checks remain distinct from the pre-exposure original.",
+  "later_audit_sha256": "2df6d03719267e854752276994bba885190997ce00d3aeb49c95f7cdbae72061",
+  "same_model_independence_limits": "Original reconstructed A\u2013E and F1\u2013F4 from the statement packet with disclosed prior XIII\u2013XVI knowledge. A post-mathematical-draft, pre-seal convention/authorization message is preserved in the exposure record. No target proof was read before the seal. Xi differs by a constant factor which cancels in normalized ratios; F2 explicitly grants unbounded ordinates, independently of the upper count.",
+  "mathematical_computation_runs": 0,
+  "no_own_lean_execution": true,
+  "remaining_application_gates": [
+    "The theta-image equality V=J requires the precise arithmetic ideal, minimum vanishing orders, finite-divisor separation and continuous strict-boundary Taylor comparison. The two proved wider-strip lemmas are only its stated analytic reductions. Later source repair is credited without a whole imported-proof verification claim.",
+    "Summation over all compact-character sectors requires an additional cross-sector trace-norm estimate; no such uniformity is claimed."
+  ],
+  "separate_source_audit_verified": true,
+  "separate_two_pass_review_artifacts_verified": true,
+  "publication_gate_created_by_this_program": false,
+  "scope": "This program records manual readings already completed; its hashes and enumeration are document integrity, not mathematical proof or formal certification."
+}

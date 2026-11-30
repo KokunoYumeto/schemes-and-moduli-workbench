@@ -1,0 +1,48 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{lemma}
+\label{lemma-artinian-lifting-finite-polynomial-sequence}
+A regular sequence consists of successive nonzerodivisors and
+has a nonzero final quotient. A finite sequence is Koszul-regular
+if its Koszul complex has zero homology in every positive degree.
+
+Let $(A,\mathfrak m,k)$ be Artinian local, let
+$P=A[T_\alpha\mid\alpha\in\Lambda]$, and let
+$f_1,\ldots,f_s\in P$. If their reductions form a regular
+sequence in $k[T_\alpha\mid\alpha\in\Lambda]$, then
+$P/(f_1,\ldots,f_s)$ is free over $A$, and
+$f_1,\ldots,f_s$ is Koszul-regular in $P$.
+\end{lemma}
+
+\begin{proof}
+Choose a finite subset $E\subset\Lambda$ containing every
+variable occurring in the $f_i$, and put $P_0=A[T_\alpha\mid\alpha\in E]$.
+The extension $k[T_\alpha\mid\alpha\in E]\to k[T_\alpha\mid\alpha\in\Lambda]$
+is faithfully flat: the larger polynomial algebra is free
+with its monomial basis including $1$. Consequently the
+successive injectivity maps defining regularity of the
+residual sequence descend to the smaller polynomial ring.
+Its final quotient is nonzero as well.
+
+The ring $P_0$ is Noetherian. At a prime $\mathfrak q$
+containing all the $f_i$, the local map $A\to(P_0)_{\mathfrak q}$
+is flat and local; every prime of $P_0$ contains
+$\mathfrak mP_0$ because $\mathfrak m$ is nilpotent.
+The residual sequence remains regular at $\mathfrak q$.
+The fibrewise criterion, EGA~$0_{\mathrm{IV}}$,15.1.16,
+or Stacks, Tag~00MG, makes the lifted local sequence
+regular and its quotient flat over $A$. At a prime not
+containing the ideal $(f_1,\ldots,f_s)$, that quotient
+is zero. Local testing of flatness, Tag~00HT, therefore
+shows that $P_0/(f_1,\ldots,f_s)$ is $A$-flat.
+
+At primes containing the ideal, the positive Koszul
+homology vanishes because a regular sequence is
+Koszul-regular, Tag~062F. At every other prime the
+sequence generates the unit ideal, so its Koszul homology
+vanishes by the Koszul homotopy, Tag~0663. Thus its
+positive homology vanishes globally. Adjoining the
+remaining variables is a free extension, preserving
+flatness and this Koszul vanishing, Tag~062H. Finally,
+Tag~051G makes the resulting flat $A$-module free
+\cite{EGAIVone,Stacks}.
+\end{proof}

@@ -1,0 +1,17 @@
+{
+  "snapshot": "proposed-222-dbe9635896a3-45ab6e99",
+  "status": "Actual 222-unit chapter integration and three-reference visibility checks passed; root acceptance and central append remain separate",
+  "build_sha256": "9542bdb86a12903ed872c3b3de92be9e2d13b2e22aef3ab7d7b7aaa52687b0b4",
+  "integrity_sha256": "5fcb103ccbf460476d475c5410ea1aa0124cee75c07f7cf9c7058f250fa07bb0",
+  "visual_review_sha256": "89c1228a1d908db6109fe2a128c39dbd7d44c43ee6e787d1cc795c7af7681a26",
+  "completion_handoff_sha256": "d6f9e357d583d81f0408351cc80fd014337cd4aae77d5226a7b6814b41121879",
+  "proposed222_accepted": false,
+  "actual_visual_pages": [
+    180,
+    183,
+    184,
+    187,
+    188
+  ],
+  "whole_pdf_visual_review": false
+}

@@ -1,0 +1,67 @@
+{
+  "pdf_sha256": "c4432ebc46eb7ca766b580e231107b00a448bcc15d3a0da85b18e133f70d1a42",
+  "renderer": "Poppler pdftoppm",
+  "dpi": 110,
+  "pages": [
+    {
+      "page": 1,
+      "file": "page-01.png",
+      "sha256": "e10f31bf1ee44f9f2d8fd6ad96c527f1ec7e53d2a71385ef943db2a1e0a5af4a"
+    },
+    {
+      "page": 2,
+      "file": "page-02.png",
+      "sha256": "1397ad7692a9547c3ac94a6251c5803bbb2d40201c00f29a815bd69e72556a7d"
+    },
+    {
+      "page": 3,
+      "file": "page-03.png",
+      "sha256": "6801ac64913c0203fe27a4defd8bbf271e47b63bb10423bc43c66e31db5a697a"
+    },
+    {
+      "page": 4,
+      "file": "page-04.png",
+      "sha256": "1b2a3f33e89fe0966e244b8696691dd970f04e87b799b78327d259171528fb08"
+    },
+    {
+      "page": 5,
+      "file": "page-05.png",
+      "sha256": "ae21f586ca339f43856af1cdb82b81bf761b8512526ca312f8306ccebe5d5f96"
+    },
+    {
+      "page": 6,
+      "file": "page-06.png",
+      "sha256": "1298871ce77109f0c0820996e1140426dc2910f3d1c0a54875e2c7288ccab2b7"
+    },
+    {
+      "page": 7,
+      "file": "page-07.png",
+      "sha256": "e8a4cb0ff67516d75a566e1bca9d5983c3981a861b8d5902a85b18b33519ec26"
+    },
+    {
+      "page": 8,
+      "file": "page-08.png",
+      "sha256": "460c8a40cf3a3d2f4aee246eb446118411d9f9dadcefdc80ac87570c3983e0c8"
+    },
+    {
+      "page": 9,
+      "file": "page-09.png",
+      "sha256": "66a301de420153d1f58b3e0517dda8169d9a67562a7668ed645505a0721a1331"
+    },
+    {
+      "page": 10,
+      "file": "page-10.png",
+      "sha256": "edd8dabe058be90a59f0e13265012b5cb17f3f403cc24f7576e2833bded82936"
+    },
+    {
+      "page": 11,
+      "file": "page-11.png",
+      "sha256": "ee2192cdd69da475f383485ab76c0772b0c237b6b7262bf95d2ea1773b1c2f7c"
+    }
+  ],
+  "scope": "Rendered only; viewing/read receipts must be recorded separately.",
+  "reader": "root; GPT-6 Astra(OpenAI), ChatGPT Pro mode; effort not exposed",
+  "read_completed_utc": "2026-11-30T09:19:19.283937+00:00",
+  "actual_scope": "All 11 pages displayed as images in four calls (1\u20133,4\u20136,7\u20139,10\u201311) and read in full. Also mathematical reading, not a pixel-only inspection. No clipping, overlaps or illegible glyphs observed. Ordinary theorem/page continuations remain readable.",
+  "candidate": "V1; not a final-PDF review receipt. Affine-over-base wording and algebra-map clarification pending V2."
+}

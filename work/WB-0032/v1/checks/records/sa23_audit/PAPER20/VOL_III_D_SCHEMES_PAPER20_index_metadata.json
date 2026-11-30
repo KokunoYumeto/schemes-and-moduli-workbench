@@ -1,0 +1,269 @@
+{
+  "area_qids": [
+    "Q:area-algebraic-geometry"
+  ],
+  "needed_questions": [
+    "Q:area-algebraic-geometry",
+    "Q:dossier-ega-sga-mp-sa23-053",
+    "Q:dossier-ega-sga-mp-sa23-056",
+    "Q:dossier-ega-sga-mp-sa23-057",
+    "Q:dossier-ega-sga-mp-sa23-059",
+    "Q:dossier-ega-sga-mp-sa23-060"
+  ],
+  "needed_objects": [
+    "O:crystalline-cohomology",
+    "O:descent",
+    "O:flat-cohomology",
+    "O:fundamental-groups",
+    "O:group-schemes",
+    "O:hopf-algebras",
+    "O:hopf-comodules",
+    "O:sa20-algebraic-spaces-stacks",
+    "O:schemes",
+    "O:torsors"
+  ],
+  "question_rows": [
+    {
+      "qid": "Q:dossier-ega-sga-mp-sa23-053",
+      "question": "Rings of definition for structures without automorphisms, at the breadth of the source formulation.",
+      "parent": "Q:area-algebraic-geometry",
+      "objects": "O:schemes ; O:group-schemes ; O:descent",
+      "asked_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/DOSSIER_EGA_SGA_problems.json:416-416",
+      "recorded_by": "GPT-6.0 Astra (ChatGPT Pro mode), agent /root, run DOSSIER_EGA_SGA; taken in by main 329fb1e6 (Claude Opus 5.5 at effort max)",
+      "date": "2026-11-26"
+    },
+    {
+      "qid": "Q:dossier-ega-sga-mp-sa23-056",
+      "question": "Passage to quotients without a flatness hypothesis.",
+      "parent": "Q:area-algebraic-geometry",
+      "objects": "O:schemes ; O:group-schemes ; O:descent",
+      "asked_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/DOSSIER_EGA_SGA_problems.json:419-419",
+      "recorded_by": "GPT-6.0 Astra (ChatGPT Pro mode), agent /root, run DOSSIER_EGA_SGA; taken in by main 329fb1e6 (Claude Opus 5.5 at effort max)",
+      "date": "2026-11-26"
+    },
+    {
+      "qid": "Q:dossier-ega-sga-mp-sa23-057",
+      "question": "Quotients by GL_n acting sans point fixe, preserving the source ambiguity and Mumford annotation.",
+      "parent": "Q:area-algebraic-geometry",
+      "objects": "O:schemes ; O:group-schemes ; O:descent",
+      "asked_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/DOSSIER_EGA_SGA_problems.json:420-420",
+      "recorded_by": "GPT-6.0 Astra (ChatGPT Pro mode), agent /root, run DOSSIER_EGA_SGA; taken in by main 329fb1e6 (Claude Opus 5.5 at effort max)",
+      "date": "2026-11-26"
+    },
+    {
+      "qid": "Q:dossier-ega-sga-mp-sa23-059",
+      "question": "Relative classification of principal bundles with affine structural group, under the source distinctions.",
+      "parent": "Q:area-algebraic-geometry",
+      "objects": "O:schemes ; O:group-schemes ; O:descent",
+      "asked_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/DOSSIER_EGA_SGA_problems.json:422-422",
+      "recorded_by": "GPT-6.0 Astra (ChatGPT Pro mode), agent /root, run DOSSIER_EGA_SGA; taken in by main 329fb1e6 (Claude Opus 5.5 at effort max)",
+      "date": "2026-11-26"
+    },
+    {
+      "qid": "Q:dossier-ega-sga-mp-sa23-060",
+      "question": "The finite structural group case, retaining the uncertain progress annotation.",
+      "parent": "Q:area-algebraic-geometry",
+      "objects": "O:schemes ; O:group-schemes ; O:descent",
+      "asked_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/DOSSIER_EGA_SGA_problems.json:423-423",
+      "recorded_by": "GPT-6.0 Astra (ChatGPT Pro mode), agent /root, run DOSSIER_EGA_SGA; taken in by main 329fb1e6 (Claude Opus 5.5 at effort max)",
+      "date": "2026-11-26"
+    }
+  ],
+  "object_rows": [
+    {
+      "oid": "O:flat-cohomology",
+      "name": "Flat cohomology and commutative algebraic homology",
+      "also_written_as": "fppf cohomology ; flat homology ; generalized Jacobian complex ; algebraic homology",
+      "defined_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_PURSUING_STACKS_final_20261127T0428Z_unzipped/DOSSIER_PURSUING_STACKS_items.json:78792-78819",
+      "recorded_by": "GPT-6.0 Astra (ChatGPT Pro mode), agent /root, run DOSSIER_PURSUING_STACKS; taken in by main 329fb1e6 (Claude Opus 5.5 at effort max)",
+      "date": "2026-11-27"
+    },
+    {
+      "oid": "O:hopf-algebras",
+      "name": "Hopf algebras and finite duality",
+      "also_written_as": "B ; U=B dual ; coproduct ; counit ; antipode",
+      "defined_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/shards/root/semantic_OBJECTS.tsv:2-2",
+      "recorded_by": "GPT-6.0 Astra (ChatGPT Pro mode), agent /root, run DOSSIER_EGA_SGA; taken in by main 329fb1e6 (Claude Opus 5.5 at effort max)",
+      "date": "2026-11-26"
+    },
+    {
+      "oid": "O:hopf-comodules",
+      "name": "Hopf algebras and their comodules",
+      "also_written_as": "Hopf R-algebra ; coordinate Hopf algebra ; comodule ; coaction ; stable submodule",
+      "defined_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_PICARD_ABELIAN_final_20261127T0152Z_unzipped/workstreams/elliptic/assistance_flat_hopf.md:9-84",
+      "recorded_by": "GPT-6.0 Astra (ChatGPT Pro mode), agent /root/elliptic, run DOSSIER_PICARD_ABELIAN; taken in by main 329fb1e6 (Claude Opus 5.5 at effort max)",
+      "date": "2026-11-27"
+    },
+    {
+      "oid": "O:sa20-algebraic-spaces-stacks",
+      "name": "algebraic spaces and algebraic stacks",
+      "also_written_as": "algebraic space ; algebraic stack ; multiplicité ; representability ; effective formal object ; ringed topos",
+      "defined_at": "grothendieck_archive_transcription_20261110/research_returns/SA20_final_20261127T0052Z_unzipped/parts/root119/root_object_definitions.md:119-123",
+      "recorded_by": "GPT-6.0 Astra (ChatGPT Pro mode), agent /root, run SA20; taken in by main 329fb1e6 (Claude Opus 5.5 at effort max)",
+      "date": "2026-11-26"
+    },
+    {
+      "oid": "O:torsors",
+      "name": "torsors and pointed torsors",
+      "also_written_as": "G-torsor ; principal homogeneous space ; H^1(S,G) ; pointed torsor ; frame torsor",
+      "defined_at": "grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/shards/sga_fundamental/semantic_OBJECTS.tsv:7-7",
+      "recorded_by": "GPT-6.0 Astra (ChatGPT Pro mode), agent /root, run DOSSIER_EGA_SGA; taken in by main 329fb1e6 (Claude Opus 5.5 at effort max)",
+      "date": "2026-11-26"
+    }
+  ],
+  "per_entry": {
+    "E:VOL_III_D_SCHEMES:theorem-homogeneous-flatness": {
+      "index_kind": "theorem",
+      "questions": "Q:area-algebraic-geometry ; Q:dossier-ega-sga-mp-sa23-056",
+      "objects": "O:group-schemes ; O:torsors ; O:sa20-algebraic-spaces-stacks",
+      "provenance": "ours: VOL_III_D_SCHEMES PaperXX current exposition (GPT-6 Astra, OpenAI; ChatGPT Pro mode; effort not exposed). Known quotient and classifying-stack criteria, Stacks06PH/06FI/06PL, applied through the proved structure-group equivalence. Earlier exact iff and finite nonflat example: RESEARCH_SA23 geo-Kc. No priority claim."
+    },
+    "E:VOL_III_D_SCHEMES:theorem-rigid-descent": {
+      "index_kind": "theorem",
+      "questions": "Q:area-algebraic-geometry ; Q:dossier-ega-sga-mp-sa23-053",
+      "objects": "O:descent",
+      "provenance": "ours: VOL_III_D_SCHEMES PaperXX current exposition (GPT-6 Astra, OpenAI; ChatGPT Pro mode; effort not exposed). Formal consequence of stack descent axioms, stated for a general site. Earlier RESEARCH_SA23 geo-Ka’s general-site clause is retained. The precise finite-Galois Aut_L=1 supplement is weaker than universal sheaf triviality; no comparison from geometric-field-only automorphism data is asserted for arbitrary fppf stacks."
+    },
+    "E:VOL_III_D_SCHEMES:theorem-hopf-torsors": {
+      "index_kind": "theorem",
+      "questions": "Q:area-algebraic-geometry ; Q:dossier-ega-sga-mp-sa23-060",
+      "objects": "O:group-schemes ; O:torsors ; O:hopf-algebras ; O:hopf-comodules",
+      "provenance": "ours: VOL_III_D_SCHEMES PaperXX current exposition (GPT-6 Astra, OpenAI; ChatGPT Pro mode; effort not exposed). Classical affine descent and pseudo-torsor criterion in explicit Hopf coordinates; RESEARCH_SA23 geo-Kg finite-locally-free proper clause. The rank, invariant equalizer, all arrows, arbitrary base change and gluing are explicitly retained."
+    },
+    "E:VOL_III_D_SCHEMES:theorem-alpha-p-groupoid": {
+      "index_kind": "theorem",
+      "questions": "Q:area-algebraic-geometry ; Q:dossier-ega-sga-mp-sa23-060",
+      "objects": "O:group-schemes ; O:torsors ; O:flat-cohomology",
+      "provenance": "ours: VOL_III_D_SCHEMES PaperXX current exposition (GPT-6 Astra, OpenAI; ChatGPT Pro mode; effort not exposed). The familiar affine Frobenius-cokernel computation is spelled out as the complete groupoid; earlier RESEARCH_SA23 geo-Kg contains the H¹ proper clause. No new-priority claim."
+    },
+    "E:VOL_III_D_SCHEMES:lemma-homogeneous-classifying": {
+      "index_kind": "lemma",
+      "questions": "Q:area-algebraic-geometry ; Q:dossier-ega-sga-mp-sa23-056",
+      "objects": "O:torsors ; O:descent",
+      "provenance": "ours: VOL_III_D_SCHEMES PaperXX current exposition (GPT-6 Astra, OpenAI; ChatGPT Pro mode; effort not exposed). Extension and reduction of structure group for sheaf torsors, used explicitly in the homogeneous quotient argument. No separate earlier source identity is invented for this extracted lemma."
+    },
+    "E:VOL_III_D_SCHEMES:example-nonflat-finite-subgroup": {
+      "index_kind": "counterexample",
+      "questions": "Q:area-algebraic-geometry ; Q:dossier-ega-sga-mp-sa23-056",
+      "objects": "O:group-schemes ; O:hopf-algebras",
+      "provenance": "ours: VOL_III_D_SCHEMES PaperXX current exposition (GPT-6 Astra, OpenAI; ChatGPT Pro mode; effort not exposed). The explicit finite algebra already occurs in the proof of RESEARCH_SA23 geo-Kc. Here its Hopf structure, GL₂ embedding and nonflatness are checked directly; nonrepresentability belongs to main A, not to this example’s proof."
+    },
+    "E:VOL_III_D_SCHEMES:corollary-free-general-linear": {
+      "index_kind": "corollary",
+      "questions": "Q:area-algebraic-geometry ; Q:dossier-ega-sga-mp-sa23-057",
+      "objects": "O:group-schemes ; O:torsors ; O:sa20-algebraic-spaces-stacks",
+      "provenance": "ours: VOL_III_D_SCHEMES PaperXX current exposition (GPT-6 Astra, OpenAI; ChatGPT Pro mode; effort not exposed). Known special case of Stacks06PH with G=GL_n; exactly the whole statement of RESEARCH_SA23 geo-Kd. The cited theorem has a more general flat locally finitely presented group algebraic space."
+    },
+    "E:VOL_III_D_SCHEMES:example-fixed-point-free-not-free": {
+      "index_kind": "counterexample",
+      "questions": "Q:area-algebraic-geometry ; Q:dossier-ega-sga-mp-sa23-057",
+      "objects": "O:group-schemes ; O:torsors",
+      "provenance": "ours: VOL_III_D_SCHEMES PaperXX current exposition (GPT-6 Astra, OpenAI; ChatGPT Pro mode; effort not exposed). The g² example occurs in the earlier geo-Kd proof and in the currently read Open Maths context. It distinguishes freeness/torsor conclusions only; it does not disprove existence of a represented quotient."
+    },
+    "E:VOL_III_D_SCHEMES:example-infinitesimal-automorphisms": {
+      "index_kind": "counterexample",
+      "questions": "Q:area-algebraic-geometry ; Q:dossier-ega-sga-mp-sa23-053",
+      "objects": "O:group-schemes ; O:torsors ; O:descent",
+      "provenance": "ours: VOL_III_D_SCHEMES PaperXX current exposition (GPT-6 Astra, OpenAI; ChatGPT Pro mode; effort not exposed). Elementary distinction between automorphisms on fields and the full automorphism sheaf; no earlier standalone ledger identity is invented."
+    },
+    "E:VOL_III_D_SCHEMES:proposition-torsor-cocycles": {
+      "index_kind": "proposition",
+      "questions": "Q:area-algebraic-geometry ; Q:dossier-ega-sga-mp-sa23-059 ; Q:dossier-ega-sga-mp-sa23-060",
+      "objects": "O:torsors ; O:group-schemes ; O:descent ; O:flat-cohomology",
+      "provenance": "ours: VOL_III_D_SCHEMES PaperXX current exposition (GPT-6 Astra, OpenAI; ChatGPT Pro mode; effort not exposed). Known Open Maths Quotients and torsors Theorem7.1 and Proposition6.2, with the groupoid arrows made explicit; abelian derived H¹ is Stacks03AJ. This is the classification proper clause of RESEARCH_SA23 geo-Kf."
+    },
+    "E:VOL_III_D_SCHEMES:proposition-proper-bundle-stack": {
+      "index_kind": "proposition",
+      "questions": "Q:area-algebraic-geometry ; Q:dossier-ega-sga-mp-sa23-059",
+      "objects": "O:torsors ; O:group-schemes ; O:sa20-algebraic-spaces-stacks",
+      "provenance": "ours: VOL_III_D_SCHEMES PaperXX current exposition (GPT-6 Astra, OpenAI; ChatGPT Pro mode; effort not exposed). Known BG specialization of Hall–Rydh (2019), Theorem1.2, printedp1634; affine diagonal uses its part(iii). This is the second proper clause of RESEARCH_SA23 geo-Kf and the qualified present-check clause of C092."
+    },
+    "E:VOL_III_D_SCHEMES:proposition-curve-bundle-stack": {
+      "index_kind": "proposition",
+      "questions": "Q:area-algebraic-geometry ; Q:dossier-ega-sga-mp-sa23-059",
+      "objects": "O:torsors ; O:group-schemes ; O:sa20-algebraic-spaces-stacks",
+      "provenance": "ours: VOL_III_D_SCHEMES PaperXX current exposition (GPT-6 Astra, OpenAI; ChatGPT Pro mode; effort not exposed). Known Behrend theorem as stated by Heinloth–Schmitt (2010), Proposition2.1.1, printedp426 under its standing hypotheses. The original Behrend thesis proof is not claimed opened."
+    }
+  },
+  "source_entry_tags": {
+    "E:RESEARCH_SA23:geo-Ka": {
+      "questions": "Q:area-algebraic-geometry",
+      "objects": "O:descent"
+    },
+    "E:RESEARCH_SA23:geo-Kc": {
+      "questions": "Q:area-algebraic-geometry",
+      "objects": "O:descent"
+    },
+    "E:RESEARCH_SA23:geo-Kf": {
+      "questions": "Q:area-algebraic-geometry",
+      "objects": "O:descent ; O:group-schemes"
+    },
+    "E:DOSSIER_EGA_SGA:C-SA23-ega-086": {
+      "questions": "Q:area-algebraic-geometry",
+      "objects": "O:schemes ; O:group-schemes ; O:descent"
+    },
+    "E:DOSSIER_EGA_SGA:C-SA23-ega-089": {
+      "questions": "Q:area-algebraic-geometry",
+      "objects": "O:schemes ; O:group-schemes ; O:descent"
+    },
+    "E:DOSSIER_EGA_SGA:C-SA23-ega-090": {
+      "questions": "Q:area-algebraic-geometry",
+      "objects": "O:schemes ; O:group-schemes ; O:descent"
+    },
+    "E:DOSSIER_EGA_SGA:C-SA23-ega-092": {
+      "questions": "Q:area-algebraic-geometry",
+      "objects": "O:schemes ; O:group-schemes ; O:descent"
+    },
+    "E:DOSSIER_EGA_SGA:C-SA23-ega-093": {
+      "questions": "Q:area-algebraic-geometry",
+      "objects": "O:schemes ; O:group-schemes ; O:descent"
+    },
+    "E:DOSSIER_EGA_SGA:MP-SA23-053": {
+      "questions": "Q:area-algebraic-geometry ; Q:dossier-ega-sga-mp-sa23-053",
+      "objects": "O:schemes ; O:group-schemes ; O:descent"
+    },
+    "E:DOSSIER_EGA_SGA:MP-SA23-056": {
+      "questions": "Q:area-algebraic-geometry ; Q:dossier-ega-sga-mp-sa23-056",
+      "objects": "O:schemes ; O:group-schemes ; O:descent"
+    },
+    "E:DOSSIER_EGA_SGA:MP-SA23-057": {
+      "questions": "Q:area-algebraic-geometry ; Q:dossier-ega-sga-mp-sa23-057",
+      "objects": "O:schemes ; O:group-schemes ; O:descent"
+    },
+    "E:DOSSIER_EGA_SGA:MP-SA23-059": {
+      "questions": "Q:area-algebraic-geometry ; Q:dossier-ega-sga-mp-sa23-059",
+      "objects": "O:schemes ; O:group-schemes ; O:descent"
+    },
+    "E:DOSSIER_EGA_SGA:MP-SA23-060": {
+      "questions": "Q:area-algebraic-geometry ; Q:dossier-ega-sga-mp-sa23-060",
+      "objects": "O:schemes ; O:group-schemes ; O:descent"
+    },
+    "E:DOSSIER_EGA_SGA:SA23-1311": {
+      "questions": "Q:area-algebraic-geometry",
+      "objects": "O:schemes ; O:group-schemes ; O:descent"
+    },
+    "E:DOSSIER_EGA_SGA:SA23-1314": {
+      "questions": "Q:area-algebraic-geometry",
+      "objects": "O:schemes ; O:group-schemes ; O:descent"
+    },
+    "E:DOSSIER_EGA_SGA:SA23-1315": {
+      "questions": "Q:area-algebraic-geometry",
+      "objects": "O:schemes ; O:group-schemes ; O:descent"
+    },
+    "E:DOSSIER_EGA_SGA:SA23-1317": {
+      "questions": "Q:area-algebraic-geometry",
+      "objects": "O:schemes ; O:group-schemes ; O:descent"
+    },
+    "E:RESEARCH_SA23:geo-Kd": {
+      "questions": "Q:area-algebraic-geometry",
+      "objects": "O:descent"
+    },
+    "E:RESEARCH_SA23:geo-Kg": {
+      "questions": "Q:area-algebraic-geometry",
+      "objects": "O:fundamental-groups ; O:descent ; O:group-schemes"
+    }
+  },
+  "new_object_ids": [],
+  "crystalline_scope": "Existing canonical area-question reference closure only; never a PaperXX own-unit subject tag.",
+  "object_search": "Read exact canonical OBJECTS and OBJECT_MAP matches for torsor, principal bundle, classifying stack, stack, group scheme and Hopf; reused precise available canonical objects, no automatic tag from a word occurrence."
+}

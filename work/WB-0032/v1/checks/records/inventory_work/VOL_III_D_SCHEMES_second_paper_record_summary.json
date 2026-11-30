@@ -1,0 +1,29 @@
+{
+  "paper": "papers/02_ega_corrections/VOL_III_D_SCHEMES_02_ega_corrections.tex",
+  "paper_sha256": "80f9bdd982c6eb9b94af38348c466cdb08e6145fa5ea4756d78f4b5fca7f2c45",
+  "printed_results": 14,
+  "units": 14,
+  "exact_source_same_links": 11,
+  "sharpened_source_statements": [
+    "SA23-D-13",
+    "SA23-D-16"
+  ],
+  "standalone_source_proof_clause_examples": 1,
+  "clause_scoped_refutations": 5,
+  "actual_current_events_added": 95,
+  "historical_check_rows_imported": 54,
+  "cited_stacks_tags": [
+    "00IQ",
+    "00LG",
+    "00MC",
+    "00R2",
+    "01WZ",
+    "02OU",
+    "062F"
+  ],
+  "root_inventory_rows": 7387,
+  "current_source_ledger_identities": 7352,
+  "current_printed_identities": 22,
+  "current_added_literature_identities": 13,
+  "working_unit_harness": "work/unit_checks/paper02/verify_paper02_units.tex"
+}

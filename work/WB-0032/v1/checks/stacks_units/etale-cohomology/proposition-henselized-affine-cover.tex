@@ -1,0 +1,66 @@
+% Original text by this volume; CC0-1.0. Known inputs remain cited.
+\begin{proposition}
+\label{proposition-henselized-affine-cover}
+For a closed immersion $i:Z\hookrightarrow X$, write $(H_0)$ for
+bijectivity of $\Gamma(X,\mathcal F)\to\Gamma(Z,i^{-1}\mathcal F)$
+for every sheaf of sets on the small \'etale site of $X$.
+All cohomology and inverse images below are on small \'etale sites.
+In particular, inverse image of an abelian sheaf is not tensor-product
+pullback of a module. A torsion sheaf need not have a uniform exponent.
+
+Let $X$ be quasi-compact and quasi-separated, and let $Z\hookrightarrow X$
+be closed. Assume $(H_0)$. Choose finitely many affine opens
+$U_a=\operatorname{Spec} A_a$ whose union contains $Z$, and write
+$Z\cap U_a=\operatorname{Spec}(A_a/I_a)$. Then
+\[
+ W=\coprod_a\operatorname{Spec} (A_a)^h_{I_a}\longrightarrow X
+\]
+is an fpqc cover and a $v$-cover. Each summand, together with its inverse
+image of $Z$, is an affine henselian pair. For every torsion abelian
+\'etale sheaf $\mathcal F$ on $X$, the augmented \v Cech diagram of this
+cover computes $R\Gamma(X,\mathcal F)$.
+Here a $v$-cover has the following valuative lifting property: every
+map from the spectrum of a valuation ring admits a lift after an
+extension to a valuation ring dominating it. The \v Cech diagram
+uses the actual iterated fibre products of $W$ over $X$.
+\end{proposition}
+
+\begin{proof}
+Every nonempty closed subset $T\subset X$ meets $Z$. Otherwise the
+\'etale sheaf represented by $X\setminus T$ would have a section on
+$Z$ and none on $X$, contrary to $(H_0)$. Applying this to
+$\overline{\{x\}}$ shows that each $x\in X$ specializes to a point of
+$Z$. Since opens are stable under generalization, the $U_a$ cover $X$.
+
+The henselization map $A_a\to(A_a)^h_{I_a}$ is ind-\'etale and flat,
+and induces an isomorphism modulo $I_a$
+(More on Algebra, Lemma~\ref{more-algebra-lemma-henselization-flat}). A point
+$z\in Z\cap U_a$ therefore lifts to
+the henselization. If $x$ specializes to $z$, flatness lifts this
+generalization as well (Morphisms,
+Lemma~\ref{morphisms-lemma-generalizations-lift-flat}). Thus $W\to X$ is
+surjective. Its summands are affine over the $U_a$, and each $U_a\to X$
+is quasi-compact because $X$ is quasi-separated. The morphism is flat
+and quasi-compact, so it is fpqc.
+
+For the valuative assertion, base change to a valuation ring $V$ and
+choose a point $y\in W_V$ over its closed point. Flatness gives a
+generalization $\eta'$ of $y$ over the generic point of $\operatorname{Spec}
+V$.
+Let $T$ be the reduced closure of $\eta'$ in $W_V$. The local domain
+$\mathcal O_{T,y}$ contains $V$ and has fraction field
+$\kappa(\eta')$. There is a valuation ring $V'$ of this field
+dominating $\mathcal O_{T,y}$ (Algebra, Lemma~\ref{algebra-lemma-dominate}).
+The map
+$V\to V'$ is injective and local. It is flat because a torsion-free
+module over a valuation ring is flat, and it is faithfully flat
+because it is local. The resulting map $\operatorname{Spec} V'\to W_V$ is the
+lift required for a $v$-cover.
+
+Torsion \'etale cohomology satisfies $v$-descent by
+\cite[Lemma~5.1 and Proposition~5.2]{BhattMathew2021}; their
+Theorem~5.4 gives arc-descent as well. Apply the affine-base statement
+on affine opens of $X$, with the restricted sheaf $\mathcal F$.
+Ordinary \'etale descent glues the resulting equivalences, yielding
+the asserted comparison with the totalization of the \v Cech diagram.
+\end{proof}

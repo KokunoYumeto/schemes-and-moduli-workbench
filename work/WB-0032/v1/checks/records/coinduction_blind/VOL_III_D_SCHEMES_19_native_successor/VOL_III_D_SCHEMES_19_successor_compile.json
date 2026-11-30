@@ -1,0 +1,11 @@
+{
+  "paper": "verify_paper19_native_successor.tex",
+  "command": "latexmk -pdf -interaction=nonstopmode -halt-on-error -g verify_paper19_native_successor.tex",
+  "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+  "task_local_cache_repair": true,
+  "exit_code": 0,
+  "pdf_exists": true,
+  "overfull_pt": [],
+  "overfull_above_2pt": 0,
+  "unresolved_references_or_citations": false
+}

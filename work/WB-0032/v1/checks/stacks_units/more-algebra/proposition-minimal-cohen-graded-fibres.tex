@@ -1,0 +1,40 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{proposition}
+\label{proposition-minimal-cohen-graded-fibres}
+For a local ring $(S,\mathfrak n)$, put
+$\operatorname{gr}S=\bigoplus_{j\geq0}\mathfrak n^j/\mathfrak n^{j+1}$
+and $\operatorname{edim}S=\dim_{S/\mathfrak n}\mathfrak n/\mathfrak n^2$.
+
+Let $(A,\mathfrak m,k)\to(B,\mathfrak n,K)$ be a local map
+of Noetherian local rings, with $B$ complete. There is a
+factorization by local maps
+\[
+ A\longrightarrow C\twoheadrightarrow B
+\]
+such that $C$ is complete Noetherian local, $A\to C$ is flat,
+$C_0=C/\mathfrak mC$ is regular, and
+\[
+ \operatorname{gr}C_0\longrightarrow
+ \operatorname{gr}(B/\mathfrak mB)
+\]
+is an isomorphism in degrees zero and one.
+\end{proposition}
+
+\begin{proof}
+Existence of a minimal Cohen factorization is
+\cite[Fact~2.6(a)]{NassehSatherWagstaff2015}, crediting
+Avramov--Foxby--Herzog, Theorem~1.1 and Proposition~1.5.
+Here is the short translation of its minimality condition.
+By definition,
+\[
+ \dim C-\dim A=\operatorname{edim}(B/\mathfrak mB).
+\]
+The flat local dimension formula
+\cite[Tag~00ON]{Stacks} identifies the left side with
+$\dim C_0=\operatorname{edim}C_0$. The surjection of closed
+fibres identifies their residue fields and surjects on their
+cotangent spaces. Equality of those finite dimensions makes
+the cotangent map bijective. These are exactly the two
+graded assertions. Conversely, those assertions give the
+same embedding-dimension equality and hence minimality.
+\end{proof}

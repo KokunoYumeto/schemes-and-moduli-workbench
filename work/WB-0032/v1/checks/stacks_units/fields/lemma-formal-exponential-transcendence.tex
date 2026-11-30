@@ -1,0 +1,25 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{lemma}
+\label{lemma-formal-exponential-transcendence}
+For a characteristic-zero field $K$, the series
+$f=\sum_{m\geq0}t^m/m!$ is transcendental over $K(t)$.
+\end{lemma}
+
+\begin{proof}
+Suppose $f$ is algebraic, and let
+\[
+ P(Y)=Y^d+\sum_{j=0}^{d-1}a_j(t)Y^j\in K(t)[Y]
+\]
+be its monic minimal polynomial. Then $d>0$ and $a_0\ne0$.
+The coefficientwise derivation on $K((t))$ gives $f'=f$.
+Differentiating $P(f)=0$ gives $Q(f)=0$, where
+\[
+ Q(Y)=dY^d+\sum_{j=0}^{d-1}\bigl(a'_j+j a_j\bigr)Y^j.
+\]
+The polynomial $Q-dP$ has degree less than $d$ and vanishes at $f$,
+so it is zero. Its constant coefficient says $a_0'=d a_0$.
+Writing $a_0=u/v$ with nonzero $u,v\in K[t]$ gives
+$u'v-uv'=d uv$. The left side has degree at most
+$\deg u+\deg v-1$, while the right side has degree
+$\deg u+\deg v$, since $d\ne0$ in $K$. This is impossible.
+\end{proof}

@@ -1,0 +1,15 @@
+{
+  "verified_at_utc": "2026-11-30T07:09:38.267435+00:00",
+  "snapshot": "accepted-188-a2076c43d31e",
+  "accepted_input_hashes_checked": 215,
+  "accepted_unit_byte_ranges_checked": 188,
+  "pinned_upstream_input_hashes_checked": 154,
+  "all_pass": true,
+  "records_sha256": "a2076c43d31ed58e5a450cb838ff4e4994765163c132ce012f9abc4002fe9d10",
+  "chapter_sha256": "5ade3a99ad8cc35f4fd5bafb51bf9d150e1995618c5a7d9d25700abd0f422c46",
+  "pdf_sha256": "bb86b5f4e45971ed1bd27c2a3f63eded858f3789506803d264cb910eec68db77",
+  "helper_sha256": "640266b4a34b61a3f6131957790bb4d5a377a026a0e21e0f73093c6dd570f1bd",
+  "central_or_source_writes": false,
+  "accepted_unit_writes": false,
+  "new_proof_events": 0
+}

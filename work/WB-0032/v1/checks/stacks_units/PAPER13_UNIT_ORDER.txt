@@ -1,0 +1,11 @@
+checks/stacks_units/groupoids/lemma-normal-neighborhood-transition.tex
+checks/stacks_units/groupoids/lemma-truncated-coordinate-frames.tex
+checks/stacks_units/groupoids/theorem-fixed-order-natural-bundles.tex
+checks/stacks_units/groupoids/theorem-categorical-natural-bundles.tex
+checks/stacks_units/groupoids/lemma-finite-coordinate-action-stage.tex
+checks/stacks_units/groupoids/theorem-formal-locality-finite-order.tex
+checks/stacks_units/groupoids/example-unaugmented-jet-actions.tex
+checks/stacks_units/groupoids/example-ineffective-natural-bundle-descent.tex
+checks/stacks_units/groupoids/example-infinite-formal-frame-bundle.tex
+checks/stacks_units/groupoids/example-unbounded-jet-orders.tex
+checks/stacks_units/groupoids/remark-smooth-natural-bundle-comparison.tex

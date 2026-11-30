@@ -1,0 +1,934 @@
+{
+  "started_at_utc": "2026-11-30T05:46:58.300856+00:00",
+  "cohorts": {
+    "cote161_5": {
+      "routes": 75,
+      "categories": {
+        "item": 65,
+        "problem": 10
+      },
+      "volumes": {
+        "III.B": 63,
+        "III.A": 1,
+        "III.D": 8,
+        "III.C": 3
+      },
+      "fixed_artifacts_verified": 8,
+      "source_evidence_rows": 75,
+      "source_verification_rounds": 8,
+      "completion_receipt_sha256": "327518e488edf2a87cc1f7412aa7ac8059e6f082a19d1999d4f3997855f40513"
+    },
+    "cote161_2": {
+      "routes": 73,
+      "categories": {
+        "problem": 54,
+        "item": 19
+      },
+      "volumes": {
+        "II": 50,
+        "III.D": 23
+      },
+      "fixed_artifacts_verified": 8,
+      "source_evidence_rows": 73,
+      "source_verification_rounds": 11,
+      "completion_receipt_sha256": "84d4d097250fe2efa54e341d4d539775066fc1c47e4aa4358712292aa6724ec2"
+    },
+    "cote161_6": {
+      "routes": 58,
+      "categories": {
+        "item": 8,
+        "claim": 34,
+        "problem": 16
+      },
+      "volumes": {
+        "IV.B": 42,
+        "III.D": 10,
+        "II": 6
+      },
+      "fixed_artifacts_verified": 8,
+      "source_evidence_rows": 58,
+      "source_verification_rounds": 3,
+      "completion_receipt_sha256": "51c47c0306e7489da90720fde7eba29c94dadb72080ad4ee7677da385a05e941"
+    },
+    "cote93": {
+      "routes": 34,
+      "categories": {
+        "item": 28,
+        "problem": 6
+      },
+      "volumes": {
+        "III.B": 25,
+        "III.D": 9
+      },
+      "fixed_artifacts_verified": 8,
+      "source_evidence_rows": 34,
+      "source_verification_rounds": 3,
+      "completion_receipt_sha256": "1372511bd4b7f4de12b6957c1f3ef6ca1bad89f50b827f93a13b153326e6ed2e"
+    },
+    "cote123": {
+      "routes": 11,
+      "categories": {
+        "item": 11
+      },
+      "volumes": {
+        "III.D": 9,
+        "II": 2
+      },
+      "fixed_artifacts_verified": 8,
+      "source_evidence_rows": 11,
+      "source_verification_rounds": 1,
+      "completion_receipt_sha256": "f0b2dc99efb67aea1503a243be784fc69e418a94138d61f5a89ff3e6dcb97b2e"
+    },
+    "cote161_1": {
+      "routes": 10,
+      "categories": {
+        "item": 4,
+        "problem": 6
+      },
+      "volumes": {
+        "III.B": 2,
+        "II": 8
+      },
+      "fixed_artifacts_verified": 8,
+      "source_evidence_rows": 10,
+      "source_verification_rounds": 2,
+      "completion_receipt_sha256": "14e7521cc176c0ba0ae261ff386b8be41ba45bd02420f64e43a1be8c34bb77f0"
+    },
+    "cote162_1": {
+      "routes": 9,
+      "categories": {
+        "item": 9
+      },
+      "volumes": {
+        "III.D": 9
+      },
+      "fixed_artifacts_verified": 8,
+      "source_evidence_rows": 9,
+      "source_verification_rounds": 1,
+      "completion_receipt_sha256": "4084c7b821f9dbb022ba79f890757a1c1ae958b74770dd379e48384d8f5e0367"
+    },
+    "core_residual": {
+      "routes": 7,
+      "categories": {
+        "item": 6,
+        "problem": 1
+      },
+      "volumes": {
+        "III.D": 7
+      },
+      "fixed_artifacts_verified": 8,
+      "source_evidence_rows": 7,
+      "source_verification_rounds": 1,
+      "completion_receipt_sha256": "f0bd1c269aac5f0300c27d5f23c8039608b29f9ffa59b83879572c071808b94b"
+    }
+  },
+  "fixed_artifacts": [
+    {
+      "cohort": "cote161_5",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_5_routes.tsv",
+      "sha256": "de92d60a0d93075dd2f2e07a6037ceea8e1ad6c97bf010a8c9527dc64515f0ed"
+    },
+    {
+      "cohort": "cote161_5",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_5_scope.tsv",
+      "sha256": "7766cfca788d241c2abb5b3c87d3f36809f45fd26f46a7197b35e4f297c009f2"
+    },
+    {
+      "cohort": "cote161_5",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_5_status.json",
+      "sha256": "fc66b2160913df96bbc2dbdca7639c4f5692e09de573d3915abdfced501ffee7"
+    },
+    {
+      "cohort": "cote161_5",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_5_source_evidence.tsv",
+      "sha256": "129f6af27a33e4087bb18279857c981b10447d0f959b10d89e2a795a49f97b0c"
+    },
+    {
+      "cohort": "cote161_5",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_5_source_verification.json",
+      "sha256": "e7f261dfe9da235789ccc2be54218205b7fe7bde1f709230d5f881b734dcf535"
+    },
+    {
+      "cohort": "cote161_5",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_5_handoff.md",
+      "sha256": "52f663f58fbbf9aeb0aa1cbc97bcf9ff64375875e1524436f46bf23d1cb203ca"
+    },
+    {
+      "cohort": "cote161_5",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_5_summary_refresh.json",
+      "sha256": "046b71f5038a987cf74667acb8f2578a9c1369e97e64066fd1f3e37436af765d"
+    },
+    {
+      "cohort": "cote161_5",
+      "path": "checks/code/VOL_III_D_SCHEMES_dossier_cote161_5_routes.py",
+      "sha256": "203d1f6f0ef5cb5da44762d2986ad123e1bc598b73ee5f5df6e5d7737b1f7a93"
+    },
+    {
+      "cohort": "cote161_2",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_2_routes.tsv",
+      "sha256": "45bd0f7a7ee1df9254a89f69c8f92fb00e6d8ae0bca74b98e4135dc699927acc"
+    },
+    {
+      "cohort": "cote161_2",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_2_scope.tsv",
+      "sha256": "44d0e40609409759a1632b7daa33f7ccf1f8733425df132e90c68a1c67ff3014"
+    },
+    {
+      "cohort": "cote161_2",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_2_status.json",
+      "sha256": "ab6e82f71cd1de3fb5e69161632a253e91bcc3a2ac61f7abb6ad3dfa11fb5607"
+    },
+    {
+      "cohort": "cote161_2",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_2_source_evidence.tsv",
+      "sha256": "5b952ce7ac620c7d205f6703360d56d22d4a8aae234a4df7f2442f5ec75756a5"
+    },
+    {
+      "cohort": "cote161_2",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_2_source_verification.json",
+      "sha256": "cc577a73162a715fc37ba7415f8835d48f0eddcacc4b15b1a5a21409e6bc2dec"
+    },
+    {
+      "cohort": "cote161_2",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_2_handoff.md",
+      "sha256": "161520a13f6d88b55ecf96ba48a8c12568c5a666ca813f53af93463d1085fd47"
+    },
+    {
+      "cohort": "cote161_2",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_2_summary_refresh.json",
+      "sha256": "ffb44d7cc2ce0224986933ce6fbe782dced3abcc80a776825ee1cba610204f04"
+    },
+    {
+      "cohort": "cote161_2",
+      "path": "checks/code/VOL_III_D_SCHEMES_dossier_cote161_2_routes.py",
+      "sha256": "4be4abbbf2238c9b50341af35b898c553174bcb1e13e1af5f6cffc7691b875c5"
+    },
+    {
+      "cohort": "cote161_6",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_6_routes.tsv",
+      "sha256": "32a947a433c5d958d1b086fba532b78e39d4d3874d39f32ffa34680360d6933a"
+    },
+    {
+      "cohort": "cote161_6",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_6_scope.tsv",
+      "sha256": "9571275a7f14ef2cd9a207ff0acf10c75bb8b17d3d9dacbf15eedc1952f518c2"
+    },
+    {
+      "cohort": "cote161_6",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_6_status.json",
+      "sha256": "5258c4433c091776084616c798b08cc60b92fca9da3c6d159d729d49e5f49965"
+    },
+    {
+      "cohort": "cote161_6",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_6_source_evidence.tsv",
+      "sha256": "2c451b4891f62e5090383a1c4721523459bee6f946df280ac15786574862fab0"
+    },
+    {
+      "cohort": "cote161_6",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_6_source_verification.json",
+      "sha256": "356d998fb98c818952116393cc001f2276149fa8f410f69319ce2b043d0a60c2"
+    },
+    {
+      "cohort": "cote161_6",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_6_handoff.md",
+      "sha256": "347843c022980e4d0d9503ebd76f11921cc3d4b76fd9d736f9c398838be645bf"
+    },
+    {
+      "cohort": "cote161_6",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_6_summary_refresh.json",
+      "sha256": "27c68f5bb64997b3ef79762b9a116e49f57da2203c9b222cd48d14a04a66263f"
+    },
+    {
+      "cohort": "cote161_6",
+      "path": "checks/code/VOL_III_D_SCHEMES_dossier_cote161_6_routes.py",
+      "sha256": "95b0c0a7f61aa579b5bd0876697a552e6f5869d47e44ab83a563b6c51564c71d"
+    },
+    {
+      "cohort": "cote93",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote93_routes.tsv",
+      "sha256": "561f5f3051968915ba673c85b11645bbb4f0e81dd1399e4892792e3cd06e623a"
+    },
+    {
+      "cohort": "cote93",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote93_scope.tsv",
+      "sha256": "35200496ca5691fa6cb6e3575d9bb5041d755f91a141f86bab8b4381a227d916"
+    },
+    {
+      "cohort": "cote93",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote93_status.json",
+      "sha256": "4c4571f4779b6fb19ce4f5479dc67d0e46ddbb97a83094a279cec99a9921c5fa"
+    },
+    {
+      "cohort": "cote93",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote93_source_evidence.tsv",
+      "sha256": "df62a26a26b040c679f7de085f9132345deb638a69831b0c3be3f98755981a7b"
+    },
+    {
+      "cohort": "cote93",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote93_source_verification.json",
+      "sha256": "27decf5989f541af1d7aab6cbe88c5e86e0d03ac181d51fa576c94108d271e81"
+    },
+    {
+      "cohort": "cote93",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote93_handoff.md",
+      "sha256": "60a1a63194203c05e6355c34ada4ec4e56490fe6c3db513d90fdeb0beb6e2239"
+    },
+    {
+      "cohort": "cote93",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote93_summary_refresh.json",
+      "sha256": "68d10ef2301db015d9d8bd434a5a8fab16705bf406447ffda9b03263ebb787a2"
+    },
+    {
+      "cohort": "cote93",
+      "path": "checks/code/VOL_III_D_SCHEMES_dossier_cote93_routes.py",
+      "sha256": "9f018fc5243b3c5973a22b373dcf77d69bf40f80d5f84c0e6abe22e1d11c1bf9"
+    },
+    {
+      "cohort": "cote123",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote123_routes.tsv",
+      "sha256": "5a6875e7368fcc0b5d638a4cb8e3390be5193cb141015fec80089dce5b6a5d47"
+    },
+    {
+      "cohort": "cote123",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote123_scope.tsv",
+      "sha256": "4f11f69da8b72c3ad7bae6c678e3fe8fe4e9f572753cbf115630d6cb71776d20"
+    },
+    {
+      "cohort": "cote123",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote123_status.json",
+      "sha256": "61812949a13851c7241ee9435fa8720bd169b80869b3025e742e26cc1caaee4b"
+    },
+    {
+      "cohort": "cote123",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote123_source_evidence.tsv",
+      "sha256": "b22914923d4e71499f229e9fad44c4576d21eea2aebc0456f6f830c35b7da77f"
+    },
+    {
+      "cohort": "cote123",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote123_source_verification.json",
+      "sha256": "aeb2e1a15d5c0d0751fa3fb17b8409e6e7075b701490d635859c13d3a767e3b4"
+    },
+    {
+      "cohort": "cote123",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote123_handoff.md",
+      "sha256": "9876bd31c34ef7b61d8870169961655bc2e4368ff7ce6b2eb94a8b51052eb814"
+    },
+    {
+      "cohort": "cote123",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote123_summary_refresh.json",
+      "sha256": "3b48494cce59e42bd0ee636b3ca35fe529935df08e88bec9a556d91c21ca505e"
+    },
+    {
+      "cohort": "cote123",
+      "path": "checks/code/VOL_III_D_SCHEMES_dossier_cote123_routes.py",
+      "sha256": "ccb3ba3af2509a57717177dee7dbf691bd8b4b2694e50f296b1bace755fadb2e"
+    },
+    {
+      "cohort": "cote161_1",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_1_routes.tsv",
+      "sha256": "6ace3df4b873fcd33853c4dca9d062366c1380f748332dd61b13b7cb44e3ddf0"
+    },
+    {
+      "cohort": "cote161_1",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_1_scope.tsv",
+      "sha256": "f3ef9b24255ccde1c9c6b902ca5b59ec748ce83a3fe714f958bcf888c3d8002a"
+    },
+    {
+      "cohort": "cote161_1",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_1_status.json",
+      "sha256": "79142435738f088c5570080dac2f1ffb5581883bb1d054e5d59faddd2af86122"
+    },
+    {
+      "cohort": "cote161_1",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_1_source_evidence.tsv",
+      "sha256": "07e8ded3dc699d9219ce87279c6d571aa24f7bef45f142a6da408791a0ac67a9"
+    },
+    {
+      "cohort": "cote161_1",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_1_source_verification.json",
+      "sha256": "d7aa01a8761f5111f093bc62c6181901f1b1f0b193110bac773b024f599dec96"
+    },
+    {
+      "cohort": "cote161_1",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_1_handoff.md",
+      "sha256": "c78c3eb83729455908c7d5a20a631292b7a7e80140bb3014a008584fca54b997"
+    },
+    {
+      "cohort": "cote161_1",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_1_summary_refresh.json",
+      "sha256": "40ffa206ff41d975bb203eac9f5bacbd39c8bd3055114586c0fc2faabeea0bf9"
+    },
+    {
+      "cohort": "cote161_1",
+      "path": "checks/code/VOL_III_D_SCHEMES_dossier_cote161_1_routes.py",
+      "sha256": "2807a7e15d582e1a7e7186ee16d741218173a4c1da0401488f94fd32651a9670"
+    },
+    {
+      "cohort": "cote162_1",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote162_1_routes.tsv",
+      "sha256": "d1c821a0e480a629862615c5a3bf963e8dd818fc79542e609917dc293e856dcb"
+    },
+    {
+      "cohort": "cote162_1",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote162_1_scope.tsv",
+      "sha256": "a0634f3a8f73baa45deee377944cd920a674c84288fd6e0986e7fbe85624c9d9"
+    },
+    {
+      "cohort": "cote162_1",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote162_1_status.json",
+      "sha256": "3a428e80d96f905d444735679ee37d75a9b5db4d2c5da5dcd0b8349af4618def"
+    },
+    {
+      "cohort": "cote162_1",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote162_1_source_evidence.tsv",
+      "sha256": "1600e7f2ec5343c8cbadda423ccb5c883ed943c9a900e0aa24f40a7a90cfbae3"
+    },
+    {
+      "cohort": "cote162_1",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote162_1_source_verification.json",
+      "sha256": "dd31553b1b52433945289d2d18e67b75708f7b61ba2080762e30295249f0c278"
+    },
+    {
+      "cohort": "cote162_1",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote162_1_handoff.md",
+      "sha256": "238b860bdbaae76cb0ca95c1830f2af7fee7fc5bea24164539527ca51d638d06"
+    },
+    {
+      "cohort": "cote162_1",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote162_1_summary_refresh.json",
+      "sha256": "45998f8cb99d2d2fc26d957613183f7120da2626fd4319196a6ede42608aac01"
+    },
+    {
+      "cohort": "cote162_1",
+      "path": "checks/code/VOL_III_D_SCHEMES_dossier_cote162_1_routes.py",
+      "sha256": "af76e07bf78784d7d657ccadcac0f1c1e875b87bbafca0bd082195df65898c9c"
+    },
+    {
+      "cohort": "core_residual",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_core_residual_routes.tsv",
+      "sha256": "bfcfa73a7bf6a2052f30c6c7078f9dd91d943fdb8980c2de3b1a3c34d11a46b8"
+    },
+    {
+      "cohort": "core_residual",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_core_residual_scope.tsv",
+      "sha256": "95da8b7ca065b3640a6bf82caf72f546c7829bd6e80ddcd1e76c6fe6d7a8ff89"
+    },
+    {
+      "cohort": "core_residual",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_core_residual_status.json",
+      "sha256": "0dc9c20cb4b6e01615233565e362b0081a9c53dbce398c6f1f5d3a1299d40747"
+    },
+    {
+      "cohort": "core_residual",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_core_residual_source_evidence.tsv",
+      "sha256": "828b738d4ce63eb1ef9385db412957c135a4b1dacaaa55b8cc08f44e2b75a6eb"
+    },
+    {
+      "cohort": "core_residual",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_core_residual_source_verification.json",
+      "sha256": "b9811d02c064dccd0662d7c2013722609e6cad3c8f3a517192def66c274d19dc"
+    },
+    {
+      "cohort": "core_residual",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_core_residual_handoff.md",
+      "sha256": "1c0d33855bab2725215447ae7deaf652a8baba06bc47651209d4b89db8cf2d5f"
+    },
+    {
+      "cohort": "core_residual",
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_core_residual_summary_refresh.json",
+      "sha256": "fd1d63da7832c02800f8f135c827852f972d5aa8b86fe7b06f281df1ac3fae38"
+    },
+    {
+      "cohort": "core_residual",
+      "path": "checks/code/VOL_III_D_SCHEMES_dossier_core_residual_routes.py",
+      "sha256": "710c96cf0267517267a0f81918d678a84f369303c64d9677dfa55e8d3d0239ad"
+    }
+  ],
+  "evolving_artifacts": [
+    {
+      "path": "checks/code/VOL_III_D_SCHEMES_dossier_routes.py",
+      "sha256": "e11c02b4baed4c89f9520c42f3209af897db5c9aa158fbbc04b68abb31b82ece"
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_route_summary.json",
+      "sha256": "7eee6594e79f0dc1981715dc502982517fa8459b21eda3dce3326460ac71b198"
+    }
+  ],
+  "assertions": {
+    "fixed_artifact_hashes_verified": 64,
+    "latest_evolving_hashes_verified": 2,
+    "historical_evolving_hashes_intentionally_superseded": 14,
+    "new_distinct_routes": 277,
+    "new_categories": {
+      "item": 150,
+      "problem": 93,
+      "claim": 34
+    },
+    "total_route_tables": 44,
+    "total_distinct_routes": 4575,
+    "prior_43_tables_identical_to_previous_refresh": true,
+    "prior_43_distinct_routes": 4568,
+    "before_eight_cohorts_routes": 4298,
+    "all_4575_route_cache_hashes_match": true,
+    "fresh_physical_object_checks": 277,
+    "all_277_evidence_scope_route_cache_joins_match": true,
+    "remaining_core_objects": 0,
+    "separate_apparatus_objects": 908,
+    "categories": {
+      "claim": 2026,
+      "item": 1844,
+      "problem": 705
+    },
+    "volumes": {
+      "III.D": 3113,
+      "III.C": 478,
+      "II": 456,
+      "III.A": 206,
+      "III.B": 208,
+      "IV.B": 98,
+      "IV.A": 4,
+      "outside series": 12
+    },
+    "documentary_items": 14,
+    "receipt_status_refresh_no_central_writes_or_promotions": true,
+    "this_verifier_executed_inventory_writers": false,
+    "this_verifier_exported_raw_source": false
+  },
+  "physical_files": [
+    {
+      "path": "RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex",
+      "bytes": 123860097,
+      "sha256": "bf8eea38870b9e758f1eb264e77607cf8a951f283067f1c7873cdb78646e0b8b",
+      "fresh_objects_checked": 277
+    }
+  ],
+  "documentary_items": [
+    {
+      "cohort": "cote162_1",
+      "canonical_id": "D11-10047",
+      "eid": "E:DOSSIER_EGA_SGA:D11-10047",
+      "category": "item",
+      "volume": "III.D",
+      "cluster": "documentary-loan-register-cover-and-unproved-page-count",
+      "role": "documentary source apparatus; no theorem stated",
+      "mathematical_claim_present": false,
+      "proposed_inventory_state": "documentary source apparatus; witness-identification gates only",
+      "scope_state": "full documentary object read and routed; source/witness-identification gates only",
+      "canonical_object_sha256": "58b71c28e0a5cc87be41b8e396653d369e050e89fbc50599d80f4256fb16e2cb"
+    },
+    {
+      "cohort": "cote162_1",
+      "canonical_id": "D11-10048",
+      "eid": "E:DOSSIER_EGA_SGA:D11-10048",
+      "category": "item",
+      "volume": "III.D",
+      "cluster": "documentary-borrowing-entries-cancellation-and-date-scope",
+      "role": "documentary source apparatus; no theorem stated",
+      "mathematical_claim_present": false,
+      "proposed_inventory_state": "documentary source apparatus; witness-identification gates only",
+      "scope_state": "full documentary object read and routed; source/witness-identification gates only",
+      "canonical_object_sha256": "f552f5ff1a87927b3639f6f53d153846cf8a934a0d24db8f046529f2151bca04"
+    },
+    {
+      "cohort": "cote162_1",
+      "canonical_id": "D11-10049",
+      "eid": "E:DOSSIER_EGA_SGA:D11-10049",
+      "category": "item",
+      "volume": "III.D",
+      "cluster": "documentary-title-fragments-and-cancelled-quillen-link",
+      "role": "documentary source apparatus; no theorem stated",
+      "mathematical_claim_present": false,
+      "proposed_inventory_state": "documentary source apparatus; witness-identification gates only",
+      "scope_state": "full documentary object read and routed; source/witness-identification gates only",
+      "canonical_object_sha256": "f96a8ccdc201ee93789c0cd9aa3f6bd5ce95515767c341fe1b7e4c2fa26154ca"
+    },
+    {
+      "cohort": "cote162_1",
+      "canonical_id": "D11-10050",
+      "eid": "E:DOSSIER_EGA_SGA:D11-10050",
+      "category": "item",
+      "volume": "III.D",
+      "cluster": "documentary-katz-continuation-witness-conflict",
+      "role": "documentary source apparatus; no theorem stated",
+      "mathematical_claim_present": false,
+      "proposed_inventory_state": "documentary source apparatus; witness-identification gates only",
+      "scope_state": "full documentary object read and routed; source/witness-identification gates only",
+      "canonical_object_sha256": "d0e533f7dcbb275ec3bb5666083515fc1ecc2753478613b9e93d86e44cde19fa"
+    },
+    {
+      "cohort": "cote162_1",
+      "canonical_id": "D11-10051",
+      "eid": "E:DOSSIER_EGA_SGA:D11-10051",
+      "category": "item",
+      "volume": "III.D",
+      "cluster": "documentary-bibliographic-years-letter-date-and-live-heading",
+      "role": "documentary source apparatus; no theorem stated",
+      "mathematical_claim_present": false,
+      "proposed_inventory_state": "documentary source apparatus; witness-identification gates only",
+      "scope_state": "full documentary object read and routed; source/witness-identification gates only",
+      "canonical_object_sha256": "e158bfec8edee978378e4176c45d6197b26e3fdb2c7634b48e35aebb424605c7"
+    },
+    {
+      "cohort": "cote162_1",
+      "canonical_id": "D11-10052",
+      "eid": "E:DOSSIER_EGA_SGA:D11-10052",
+      "category": "item",
+      "volume": "III.D",
+      "cluster": "documentary-cartier-cartan-conflict-and-uncertain-collaborator",
+      "role": "documentary source apparatus; no theorem stated",
+      "mathematical_claim_present": false,
+      "proposed_inventory_state": "documentary source apparatus; witness-identification gates only",
+      "scope_state": "full documentary object read and routed; source/witness-identification gates only",
+      "canonical_object_sha256": "8f93eb7d89a16e12ffc04548244b59cdfb6fb9e8bce97a1710507016a91966c5"
+    },
+    {
+      "cohort": "cote162_1",
+      "canonical_id": "D11-10053",
+      "eid": "E:DOSSIER_EGA_SGA:D11-10053",
+      "category": "item",
+      "volume": "III.D",
+      "cluster": "documentary-reminders-section-number-conflict-and-title-attachment",
+      "role": "documentary source apparatus; no theorem stated",
+      "mathematical_claim_present": false,
+      "proposed_inventory_state": "documentary source apparatus; witness-identification gates only",
+      "scope_state": "full documentary object read and routed; source/witness-identification gates only",
+      "canonical_object_sha256": "6cd6d1f18bbe2967eb05185be6516de2fedd768bfb3e70a54655910fa053358f"
+    },
+    {
+      "cohort": "cote162_1",
+      "canonical_id": "D11-10054",
+      "eid": "E:DOSSIER_EGA_SGA:D11-10054",
+      "category": "item",
+      "volume": "III.D",
+      "cluster": "documentary-motif-abbreviation-and-borrower-brace-boundary",
+      "role": "documentary source apparatus; no theorem stated",
+      "mathematical_claim_present": false,
+      "proposed_inventory_state": "documentary source apparatus; witness-identification gates only",
+      "scope_state": "full documentary object read and routed; source/witness-identification gates only",
+      "canonical_object_sha256": "9753a9f85f7fedb0cfbd49b74698d28b51c037a6c5199953ef38477bd1205e8d"
+    },
+    {
+      "cohort": "cote162_1",
+      "canonical_id": "D11-10055",
+      "eid": "E:DOSSIER_EGA_SGA:D11-10055",
+      "category": "item",
+      "volume": "III.D",
+      "cluster": "documentary-serre-year-and-unsettled-title-glyphs",
+      "role": "documentary source apparatus; no theorem stated",
+      "mathematical_claim_present": false,
+      "proposed_inventory_state": "documentary source apparatus; witness-identification gates only",
+      "scope_state": "full documentary object read and routed; source/witness-identification gates only",
+      "canonical_object_sha256": "442014f1e16cde91b953a262b8346debda3be24986c96313a72eda0b83b44218"
+    },
+    {
+      "cohort": "core_residual",
+      "canonical_id": "SA13-1",
+      "eid": "E:DOSSIER_EGA_SGA:SA13-1",
+      "category": "item",
+      "volume": "III.D",
+      "cluster": "documentary-prior-project-register-with-preserved-merged-occurrences",
+      "role": "documentary source apparatus; no theorem stated",
+      "mathematical_claim_present": false,
+      "proposed_inventory_state": "documentary source apparatus; source/provenance-identification gates only",
+      "scope_state": "full documentary object read and routed; source/provenance-identification gates only",
+      "canonical_object_sha256": "0e874c4bb157b8b78747ff65a53c56e529af572059689a5da3e0ee6b0da89103"
+    },
+    {
+      "cohort": "core_residual",
+      "canonical_id": "SA13-475",
+      "eid": "E:DOSSIER_EGA_SGA:SA13-475",
+      "category": "item",
+      "volume": "III.D",
+      "cluster": "documentary-returned-statuses-versus-referee-and-proof-verdicts",
+      "role": "documentary source apparatus; no theorem stated",
+      "mathematical_claim_present": false,
+      "proposed_inventory_state": "documentary source apparatus; source/provenance-identification gates only",
+      "scope_state": "full documentary object read and routed; source/provenance-identification gates only",
+      "canonical_object_sha256": "819989ad55245ea10222cddaf85a51793433f9c3d126e76b53a792804f3b7b74"
+    },
+    {
+      "cohort": "core_residual",
+      "canonical_id": "SA13-476",
+      "eid": "E:DOSSIER_EGA_SGA:SA13-476",
+      "category": "item",
+      "volume": "III.D",
+      "cluster": "documentary-limits-of-old-hash-image-and-source-identification-reports",
+      "role": "documentary source apparatus; no theorem stated",
+      "mathematical_claim_present": false,
+      "proposed_inventory_state": "documentary source apparatus; source/provenance-identification gates only",
+      "scope_state": "full documentary object read and routed; source/provenance-identification gates only",
+      "canonical_object_sha256": "fcb35d79bb4cfa430d06d4a6b5b4aeeed85e21f1e95c492dbe15f8c5abe33b25"
+    },
+    {
+      "cohort": "core_residual",
+      "canonical_id": "SA23-80",
+      "eid": "E:DOSSIER_EGA_SGA:SA23-80",
+      "category": "item",
+      "volume": "III.D",
+      "cluster": "documentary-cote2-title-units-foliation-and-scan-count",
+      "role": "documentary source apparatus; no theorem stated",
+      "mathematical_claim_present": false,
+      "proposed_inventory_state": "documentary source apparatus; source/provenance-identification gates only",
+      "scope_state": "full documentary object read and routed; source/provenance-identification gates only",
+      "canonical_object_sha256": "b9c7b28a6c5368b476e6bfbe0751fc8271b1ff79743a4c666c6ea0a35cdf41ff"
+    },
+    {
+      "cohort": "core_residual",
+      "canonical_id": "SA23-92",
+      "eid": "E:DOSSIER_EGA_SGA:SA23-92",
+      "category": "item",
+      "volume": "III.D",
+      "cluster": "documentary-unprovided-research-appendices-with-no-manuscript-locus",
+      "role": "documentary source apparatus; no theorem stated",
+      "mathematical_claim_present": false,
+      "proposed_inventory_state": "documentary source apparatus; source/provenance-identification gates only",
+      "scope_state": "full documentary object read and routed; source/provenance-identification gates only",
+      "canonical_object_sha256": "4d8daa32175efad9fc225d7b3eb6c71cbab8d009e4fc9b386e32cbfcce1e972e"
+    }
+  ],
+  "latest_refresh_sha256": "fd1d63da7832c02800f8f135c827852f972d5aa8b86fe7b06f281df1ac3fae38",
+  "previous_refresh_sha256": "45998f8cb99d2d2fc26d957613183f7120da2626fd4319196a6ede42608aac01",
+  "all_route_table_hashes": [
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_EGA_claim_routes.tsv",
+      "sha256": "c4ddc657a70c48a26b8aacfb297bb023237f18f0b1e2197ce30496d96541254f",
+      "rows": 97
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_EGA_item_comparisons.tsv",
+      "sha256": "7ab2ea169a7251925bd16c3cf86baa4794f9ed289baf3ed283bd1aee81feac17",
+      "rows": 86
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_EGA_problem_comparisons.tsv",
+      "sha256": "0f9e47064ce41448c38c1849b6573808db215a9e3f847ce22ec7ef8b5e3bc62c",
+      "rows": 37
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_bt_routes.tsv",
+      "sha256": "cfdd316d3beb65a8b28cbab1a0ba1c4854ee90df90ebe7f55ccfa8a7b327a671",
+      "rows": 89
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_core_residual_routes.tsv",
+      "sha256": "bfcfa73a7bf6a2052f30c6c7078f9dd91d943fdb8980c2de3b1a3c34d11a46b8",
+      "rows": 7
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote123_routes.tsv",
+      "sha256": "5a6875e7368fcc0b5d638a4cb8e3390be5193cb141015fec80089dce5b6a5d47",
+      "rows": 11
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_1_routes.tsv",
+      "sha256": "6ace3df4b873fcd33853c4dca9d062366c1380f748332dd61b13b7cb44e3ddf0",
+      "rows": 10
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_2_routes.tsv",
+      "sha256": "45bd0f7a7ee1df9254a89f69c8f92fb00e6d8ae0bca74b98e4135dc699927acc",
+      "rows": 73
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_3_routes.tsv",
+      "sha256": "4372e0f5b70ede975298046ba9c2bf6988d8232017e9ed359e4e138934f102a5",
+      "rows": 110
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_4_routes.tsv",
+      "sha256": "96e9843018da25c33252c41ead175b729ebb867170d0390eb32e314b8839f972",
+      "rows": 83
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_5_routes.tsv",
+      "sha256": "de92d60a0d93075dd2f2e07a6037ceea8e1ad6c97bf010a8c9527dc64515f0ed",
+      "rows": 75
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote161_6_routes.tsv",
+      "sha256": "32a947a433c5d958d1b086fba532b78e39d4d3874d39f32ffa34680360d6933a",
+      "rows": 58
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote162_1_routes.tsv",
+      "sha256": "d1c821a0e480a629862615c5a3bf963e8dd818fc79542e609917dc293e856dcb",
+      "rows": 9
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote162_5_routes.tsv",
+      "sha256": "014b3ae4326dfac90dd028c310edf2b9831328d450c0fcf490310d6cc9a8fa89",
+      "rows": 112
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote23_residual_routes.tsv",
+      "sha256": "e9386a7cc592d2a8939645184d0381507b267daf962db967073f150f1c0edd2c",
+      "rows": 26
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote29_residual_routes.tsv",
+      "sha256": "35237c09f623cc5503fe8bcbf0d3ec87b560853f5d8858db44742148259856ef",
+      "rows": 47
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote29_routes.tsv",
+      "sha256": "235b875d0c5aa8c9ce932f5f1360b515eb7b717c1b304cfc18d76d0bcc175b93",
+      "rows": 601
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote2_and_trace_container_comparisons.tsv",
+      "sha256": "baf19542dbd4c1fce582811ff6969842ab4e822851154b0e4d4c97097668ed3a",
+      "rows": 103
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote2_claim_routes.tsv",
+      "sha256": "3fed5efb61f05b092aed3667ef0f4c351514b9f64bfe1a1de789ca72de4d4767",
+      "rows": 69
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote31_residual_routes.tsv",
+      "sha256": "677699058f985cfba7089cead8445a36e6acfd843453d9ebc236a478bdd4174b",
+      "rows": 33
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote31_routes.tsv",
+      "sha256": "8074612c0785b246000fd1967c9e3bbf0ed7e05cfa93a66f78b7f7fd07978877",
+      "rows": 258
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote32_residual_routes.tsv",
+      "sha256": "b7b515880427ce7e0bf9f7318e1702d954759dad91c44fedab2620e1a9ef7e89",
+      "rows": 13
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote33_residual_routes.tsv",
+      "sha256": "04b9027d27a64b4ab95bb17b52f2193a257373d2b3ffbded63fa4bef98fb6be8",
+      "rows": 62
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote33_routes.tsv",
+      "sha256": "44239f1ed85ec241c953019f5f847155b6c7b4dbb878cd63fe30936e270c2372",
+      "rows": 465
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote34_residual_routes.tsv",
+      "sha256": "5810477c67bb4c768a9a324f06d5bf7938d3abe430d7f3fa2f1c2a972d5af49f",
+      "rows": 26
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote36_residual_routes.tsv",
+      "sha256": "e46280f246c708fe4bd8b76f705e302515920b101aa8075960dd694c57ac85d7",
+      "rows": 48
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote36_routes.tsv",
+      "sha256": "fa48a2cb6bddd3ab2ac405e8c84ccb1c4e6fff044b27b4e33e8451e135dca5ad",
+      "rows": 347
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote37_residual_routes.tsv",
+      "sha256": "239cd94607555e497d268f462d6bf631a50327828321580c4a0e324d03680a88",
+      "rows": 29
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote37_routes.tsv",
+      "sha256": "754ad76a2642f5c533c4dd0ab93d8e5210413c45de5f2fa0692f1ee5d11b0d66",
+      "rows": 82
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote39_routes.tsv",
+      "sha256": "df3131cd465568df1d3e21b9c20c919809a0d9d5defae5fb5046aa9ac1f7197b",
+      "rows": 70
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote68_routes.tsv",
+      "sha256": "dfed67999ac79696e1661d62e8ae486819f3fd8fc68dbc285b73697a7e4a64cf",
+      "rows": 87
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cote93_routes.tsv",
+      "sha256": "561f5f3051968915ba673c85b11645bbb4f0e81dd1399e4892792e3cd06e623a",
+      "rows": 34
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cotes21_42_residual_routes.tsv",
+      "sha256": "8d78a21f5e921a4e1d35ff0ed4e619e005b6350d9d1c695fd1c8f9708cc0d3ac",
+      "rows": 29
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_cremona_routes.tsv",
+      "sha256": "5b3ad23643f77e3f0efd80d7804f5cc12a970a144d5ebf3b4f7aaade41710c22",
+      "rows": 44
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_duality_routes.tsv",
+      "sha256": "4dc02701131be8f0c0c3a36daf00ca4a0a3375efb6b664152966f41446885ac5",
+      "rows": 55
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_groupes_routes.tsv",
+      "sha256": "abcfa9bd748af1cd3b3097ac235c10cbb91e49c67c0260ce62798eb9395e9e06",
+      "rows": 117
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_hyp_problem_routes.tsv",
+      "sha256": "6e7ee23fd9044c0497257be7a01aa231cd510bab79d8a36395596a2e48b99e07",
+      "rows": 53
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_hyp_routes.tsv",
+      "sha256": "7997b25e2e7b0f984fa4fce081e0975dbc14d3c5b49e5200b19c46848ecbfc21",
+      "rows": 239
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_sa13_c34_routes.tsv",
+      "sha256": "7190efdda8ae8dafcb8a3c2064959cc1668cd17b53c4a9f0fffdd47ea7490833",
+      "rows": 358
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_scheme_routes.tsv",
+      "sha256": "5f5a294bdacf7d9965d4322056c2fff5c7b5633ebf615dafe12064c6d803decb",
+      "rows": 146
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_sga3_routes.tsv",
+      "sha256": "335ef4a17c0beafc3e5839dd75e817ee7aa29234cc5121f96f64bf7d0a020924",
+      "rows": 89
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_supplement_routes.tsv",
+      "sha256": "a3abdaf1f8427836545cab45168cb6dc8a2f16a6630799ab660493faab1afa5d",
+      "rows": 66
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_trace_claim_routes.tsv",
+      "sha256": "40c6aac444c9ce80bc5e1338647acc40b8032f710fcda67369387f21ad0a184e",
+      "rows": 100
+    },
+    {
+      "path": "checks/records/inventory_work/VOL_III_D_SCHEMES_dossier_trace_container_comparisons.tsv",
+      "sha256": "94b427dc16cf42f250367f6cc7673af45a07c312be441c598e8214ae6dafc794",
+      "rows": 22
+    }
+  ],
+  "completed_at_utc": "2026-11-30T05:46:59.702700+00:00",
+  "limitations": [
+    "This is a read-only routing integrity and documentary-role review, not new mathematical proof or publication certification.",
+    "All 277 physical canonical objects were freshly extracted and compared mechanically; their source proofs were not independently re-proved or all semantically reviewed in this task.",
+    "Historical aggregate JSONs remain recorded as NOT_ATTACHED; fidelity is to the attached physical ledger and its cached canonical objects, not to unseen archives, images, old QA files, or publications.",
+    "Writer or publisher scripts and central overlay code were not executed. Historical no-central-write/no-promotion claims were checked for consistency across receipts, statuses, refresh, and summary; no independent filesystem history was available to attest all past writes.",
+    "Two-run umbrella idempotence is a recorded prior check, not re-executed here because the assigned task forbids modifying inventory outputs.",
+    "Acceptance is bound to the latest core_residual receipt and the hashes recorded here; older cumulative hashes are intentionally superseded.",
+    "The eight handoff files were hash-verified; root owns their complete substantive reading and the central overlay implementation review.",
+    "The 908 separate apparatus identities remain outside the completed core-reading milestone.",
+    "The paper XVIII sealed original and both immutable proof audits were rehashed unchanged; this new integrity task does not retroactively change their exposure boundaries."
+  ],
+  "this_task_central_writes": false,
+  "this_task_proof_promotions": 0,
+  "sealed_proof_artifacts_reverified": {
+    "VOL_III_D_SCHEMES_18_original_reconstruction.md": "04e6388c5fe415225fd150e4b9ddd9605bb93a01bfd21413ac2c3f528fd2a3c1",
+    "VOL_III_D_SCHEMES_18_source_aware_self_audit.md": "6234189d482f119dd3f289c3bfef63a54e616c83339187957c68987b3d563854",
+    "VOL_III_D_SCHEMES_18_source_aware_v2_delta.md": "a9e3b741e787c88d0ee83c93e8b32e7bcf210a9d2b5dd0414650ea3f929f550b"
+  },
+  "verifier_source_sha256": "0fec8db9b113fb618422186820a478c419ebdbe88c958cb1d403e783ad3bc453",
+  "sealed_at_utc": "2026-11-30T05:49:15.290039+00:00"
+}

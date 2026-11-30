@@ -1,0 +1,14 @@
+checks/stacks_units/algebra/theorem-positive-degree-correction.tex
+checks/stacks_units/algebra/example-nonseparated-subquotients.tex
+checks/stacks_units/algebra/proposition-deligne-filtered-criterion.tex
+checks/stacks_units/more-algebra/proposition-ega-finite-conormal-test.tex
+checks/stacks_units/algebra/proposition-differential-sign.tex
+checks/stacks_units/algebra/proposition-differentials-fraction-fields.tex
+checks/stacks_units/more-morphisms/proposition-immersion-neighborhoods.tex
+checks/stacks_units/algebra/example-finite-presentation-infinite-kernel.tex
+checks/stacks_units/algebra/proposition-completion-fraction-inclusion.tex
+checks/stacks_units/divisors/proposition-locally-regular-sheaf.tex
+checks/stacks_units/divisors/example-kleiman-stalk-obstruction.tex
+checks/stacks_units/divisors/proposition-meromorphic-units-pullbacks.tex
+checks/stacks_units/divisors/proposition-canonical-cartier-coefficient.tex
+checks/stacks_units/chow/proposition-cycle-codimension-notation.tex

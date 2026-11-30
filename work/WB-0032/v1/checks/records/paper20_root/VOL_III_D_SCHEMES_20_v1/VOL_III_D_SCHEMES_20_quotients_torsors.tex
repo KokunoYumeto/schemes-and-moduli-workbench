@@ -1,0 +1,839 @@
+% Original mathematical exposition, CC0-1.0.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=27mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,longtable}
+\usepackage[authoryear,round]{natbib}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Cohomology and motives IV: schemes}
+\fancyhead[R]{\small XX. Quotients and torsors}
+\fancyfoot[C]{\thepage}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{0.25em}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\Ga}{\mathbf G_a}
+\newcommand{\Gm}{\mathbf G_m}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\Isom}{\operatorname{Isom}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Bun}{\operatorname{Bun}}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\Fp}{\mathbf F_p}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\title{Flatness and torsor descent in\\ Grothendieck's quotient questions\\[0.6em]
+\large Cohomology and motives IV: schemes, XX}
+\author{}
+\date{30 November 2026 \qquad CC0 1.0}
+\begin{document}
+\maketitle
+\begin{abstract}
+The programme sheet among Grothendieck's Montpellier papers asks for
+quotients without flatness and for classifications of principal bundles,
+including bundles under finite groups. For a finitely presented closed
+subgroup of a general linear group, we show that its homogeneous fppf
+quotient is an algebraic space precisely when the subgroup is flat.
+A finite commutative subgroup over the dual numbers shows why flatness
+cannot be discarded. We also make the rigid-descent criterion precise,
+give the full Hopf-algebra description of finite locally free torsors,
+and describe every object and arrow of the affine $\alpha_p$-torsor
+groupoid. The representability inputs are the standard quotient theorems;
+the bundle-stack conclusions are applications of Hall--Rydh and of
+Behrend's theorem as stated by Heinloth--Schmitt. These results separate
+local classification from representability and finite group schemes from
+finite \'etale groups. The mathematics and text are AI-produced by GPT-6
+Astra (OpenAI), ChatGPT Pro mode, on 30 November 2026, with effort not
+exposed by the runtime and proof review by the same model; no human has
+checked this paper.
+\end{abstract}
+
+\section{The quotient and classification questions}
+
+This twentieth paper of \emph{Cohomology and motives IV: schemes}
+treats the geometric descent questions on cote~26, scan~11 of the
+Montpellier papers. The sheet asks about rings of definition for structures
+without automorphisms, passage to a quotient without flatness, free actions
+of $\GL_n$, and principal bundles under affine or finite groups
+\citep[items (a), (c), (d), (f), (g)]{Montpellier26Programme}.
+They are programme headings, rather than quantified conjectures. The
+sheet's placement in Grothendieck's papers determines the historical
+programme; attribution of the working hand is not settled by its
+transcription. The margin alongside the bundle questions names Mumford,
+Seshadri and Narasimhan.
+
+Two issues make these questions substantive. A quotient that exists as a
+sheaf need not be an algebraic space, and a torsor classification by
+isomorphism classes forgets the automorphisms that govern descent and
+moduli. Flatness controls the first issue for the homogeneous quotients
+considered here. The groupoid, including its arrows, controls the second.
+The finite non-\'etale case already exhibits both phenomena over very
+small rings.
+
+All rings below are commutative with identity. A group scheme is not
+assumed commutative. Except in the general-site descent theorem, our
+topology is fppf: coverings are jointly surjective families of flat
+morphisms locally of finite presentation. A \emph{right $G$-torsor} is a
+sheaf with a right $G$-action that is locally isomorphic to $G$ with its
+right regular action. Its morphisms are equivariant maps. For an affine
+group scheme these torsors are represented by affine schemes, by effective
+descent for affine morphisms \citep[Tags 0245, 049C]{Stacks}.
+The definition does not itself assert that the represented torsor map
+is flat when $G$ is not flat.
+
+For a subgroup $G\subset H$, the notation $H/G$ means the fppf
+sheafification of the presheaf of right cosets. A \emph{free} action is
+free on the points valued in every test scheme. Equivalently, its action
+relation maps monomorphically to the product of the space with itself
+\citep[Tags 022Z, 07S1, 07S2]{Stacks}.
+This includes tests over rings with nilpotents.
+
+\subsection{The four precise conclusions}
+
+\begin{maintheorem}[The homogeneous quotient and flatness]
+\label{theorem-homogeneous-flatness}
+Let $S$ be a scheme, $n\geq1$, and $G\subset H=\GL_{n,S}$ a closed
+subgroup scheme of finite presentation over $S$. Then the fppf sheaf
+$Q=H/G$ is an algebraic space if and only if $G\to S$ is flat.
+When it is an algebraic space, $H\to Q$ is a $G$-torsor and is faithfully
+flat and locally of finite presentation.
+
+In particular, over
+\[
+ A=\mathbf F_2[\epsilon]/(\epsilon^2),\qquad
+ B=A[x]/(\epsilon x,x^2),
+\]
+the primitive coproduct on $x$ makes $G=\Spec B$ a finite commutative
+closed subgroup of $\GL_{2,A}$. It is not flat, and $\GL_{2,A}/G$ is
+not an algebraic space.
+\end{maintheorem}
+
+The positive direction is the free-action quotient theorem of the
+Stacks Project, Tag~06PH. The reverse direction applies its criterion
+for algebraicity of $BG$, Tag~06PL, through extension and reduction of
+structure group. Thus Theorem~A is a precise consequence of known
+representability theorems, with an explicit obstruction to the unrestricted
+flatness-free interpretation of the programme heading. It is not a claim
+that every quotient by a nonflat group fails to exist.
+
+\begin{maintheorem}[Rigid descent]
+\label{theorem-rigid-descent}
+Let $\mathcal C$ be a site with the fibre products below, let
+$\mathcal F$ be a stack in groupoids on $\mathcal C$, and let $U\to S$
+be a covering morphism. Suppose $\xi\in\mathcal F(U)$ has trivial
+automorphism sheaf on the slice site over $U$, and its two pullbacks to
+$U\times_S U$ are locally isomorphic. Then $\xi$ has exactly one descent
+datum. That datum is effective, its groupoid of descents equipped with
+an identification over $U$ is equivalent to the terminal groupoid, and
+the descended object has trivial automorphism sheaf.
+
+For a finite Galois extension $L/k$ and an fppf stack, a weaker hypothesis
+suffices for descent of an object $\xi$ over $L$: if
+$\Aut_{\mathcal F(L)}(\xi)=\{1\}$ and $\sigma^*\xi\simeq\xi$ for every
+$\sigma\in\operatorname{Gal}(L/k)$, then $\xi$ descends to $k$, uniquely
+up to a unique isomorphism compatible with its identification over $L$.
+This second assertion gives trivial automorphisms over $k$, without
+asserting triviality of the whole automorphism sheaf.
+\end{maintheorem}
+
+Here the terminal groupoid has one object and its identity arrow. Thus
+rigidity makes the isomorphisms, their compatibility, and the descended
+identification unique. Effective descent is still a hypothesis on the
+category of structures, encoded by its being a stack. The theorem concerns
+a chosen covering of a chosen base; it makes no assertion about a least
+ring or least field among arbitrary possible bases of definition.
+
+\begin{maintheorem}[The finite locally free torsor groupoid]
+\label{theorem-hopf-torsors}
+Let $R$ be a ring and $B$ a commutative Hopf $R$-algebra finite locally
+free as an $R$-module. Put $G=\Spec B$. Its coproduct need not be
+cocommutative. The groupoid of fppf $G$-torsors over $\Spec R$ is
+equivalent, contravariantly on coordinate algebras, to the following
+groupoid. An object is a commutative $R$-algebra $C$, finite locally free
+and faithfully flat over $R$, with an algebra coaction
+$\rho:C\to C\otimes_R B$ satisfying
+\begin{equation}\label{eq-coaction}
+ (\rho\otimes\id_B)\rho=(\id_C\otimes\Delta)\rho,
+ \qquad (\id_C\otimes\varepsilon_B)\rho=\id_C,
+\end{equation}
+such that the canonical map
+\begin{equation}\label{eq-hopf-canonical}
+ \beta:C\otimes_R C\longrightarrow C\otimes_R B,
+ \qquad c\otimes d\longmapsto(c\otimes1)\rho(d)
+\end{equation}
+is an isomorphism. The algebra-side arrows are the coaction-preserving
+$R$-algebra homomorphisms; they are automatically isomorphisms.
+
+For every prime of $R$ the ranks of $C$ and $B$ agree, and the structure
+map identifies $R$ with
+$C^G=\{c\in [external-host-path] The equivalence commutes with
+base change, and these descriptions glue on affine open covers of any
+base scheme.
+\end{maintheorem}
+
+The coaction records the action on functions, including noncommutative
+group schemes and infinitesimal ones. The isomorphism~\eqref{eq-hopf-canonical}
+records simple transitivity. Faithful flatness ensures local existence;
+the zero algebra shows that the canonical-map condition alone cannot
+replace it over a nonempty base.
+
+\begin{maintheorem}[All affine $\alpha_p$-torsors and their arrows]
+\label{theorem-alpha-p-groupoid}
+Let $p$ be prime, $R$ an $\Fp$-algebra, and
+$\alpha_p=\Spec(R[t]/t^p)$ with additive coproduct. Form the groupoid
+whose objects are $a\in R$ and whose arrows $a\to a'$ are $b\in R$
+with $a'=a+b^p$. Composition is addition. It is equivalent to the
+groupoid of fppf $\alpha_p$-torsors by
+\begin{equation}\label{eq-alpha-normal-form}
+ a\longmapsto T_a=\Spec(R[z]/(z^p-a)),
+ \qquad \rho(z)=z\otimes1+1\otimes t.
+\end{equation}
+The arrow $b:a\to a'$ induces $T_a\to T_{a'}$ with coordinate pullback
+$z'\mapsto z+b$. Consequently
+\begin{equation}\label{eq-alpha-classes}
+ H^1_{\mathrm{fppf}}(\Spec R,\alpha_p)=R/R^p,
+ \qquad \Aut(T_a)=\{b\in R:b^p=0\},
+\end{equation}
+where $R^p=\{b^p:b\in R\}$ is an additive subgroup. If $R=k[u]$ for
+a perfect field $k$ of characteristic $p$, the classes of $u^m$,
+$m\geq1$ and $p\nmid m$, form a $k$-basis of $R/R^p$.
+\end{maintheorem}
+
+The cohomology formula is the standard consequence of the Frobenius
+sequence and affine additive-cohomology vanishing. The theorem writes
+its whole groupoid explicitly, so that neither automorphisms nor the
+direction of a map of coordinate algebras disappears from the classification.
+It also proves that a finite group scheme may have infinitely many
+pairwise nonisomorphic torsors over a fixed affine scheme.
+
+\subsection{Known inputs and the contribution here}
+
+The free-action quotient theorem and the algebraicity criterion for $BG$
+are used at their exact statements \citep[Tags 06PH, 06PL]{Stacks}.
+Affine descent and finite local freeness are standard descent results
+\citep[Tags 0245, 05B2]{Stacks}. Theorem~B is a formal consequence of
+the stack axioms, spelled out at the scope needed by the programme.
+Theorems~C and~D give the corresponding coordinate and morphism descriptions;
+no claim of priority is made for these classical torsor constructions.
+
+\begin{center}
+\begin{tabular}{p{0.27\textwidth}p{0.63\textwidth}}
+\toprule
+Conclusion & Exact relation to earlier results \\
+\midrule
+Theorem A & Specializes the flat quotient theorem and the criterion for
+algebraicity of a classifying stack; includes the finite nonflat witness.\\[0.35em]
+Theorem B & Makes the unique-descent consequence of the stack axioms explicit,
+with separate general-site and finite-Galois hypotheses.\\[0.35em]
+Theorem C & Writes affine torsor descent and simple transitivity as a
+Hopf-algebra groupoid, preserving arrows, rank and invariants.\\[0.35em]
+Theorem D & Refines the familiar Frobenius cokernel description by an explicit
+presentation of every morphism and automorphism.\\[0.35em]
+Bundle stacks & Applies Hall--Rydh's Hom-stack theorem; the smooth curve case
+is Behrend's theorem as stated by Heinloth--Schmitt.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For recent exposition, the AI-produced lesson
+\citet[Section 6, Appendix C, Theorem C.13, and Exercise 6]{OpenMathsQuotients2026}
+separates local torsor triviality from flatness and geometric-point
+stabilizers from schematic stabilizers. Its nonflat translation example
+has a represented quotient. Our homogeneous-space criterion concerns the
+additional smooth ambient group $\GL_n$. The lesson was written by GPT-6.1
+Sol (OpenAI), Codex Ultra setting, in October 2026; the cited passages
+are used with their stated scope.
+
+The general moduli-stack theorem of
+\citet[Theorem 1.2, p.~1634]{HallRydh2019Hom} permits a proper flat
+finitely presented source without a projective embedding. For smooth
+projective curves and reductive groups, the known smoothness and dimension
+statement is recorded in \citet[Proposition 2.1.1, p.~426]{HeinlothSchmitt2010},
+which credits Behrend's work. These results answer different aspects of
+the bundle heading; classification by cocycles alone does not prove either
+representability theorem.
+
+\section{Proof overview}
+
+The obstruction in Theorem~A is best detected by remembering torsors.
+If the homogeneous coset sheaf were an algebraic space, taking its
+quotient stack by the smooth ambient group would produce an algebraic
+classifying stack for the subgroup. The known classifying-stack criterion
+then forces flatness. The extension and reduction of structure group
+must be carried out for sheaf torsors, so that this argument does not
+assume flatness in order to prove it.
+
+For Theorem~B, local isomorphisms are unique because an automorphism
+sheaf is trivial. The sheaf condition glues them, and the same uniqueness
+forces the cocycle. The stack axiom then gives effectivity. For a finite
+Galois cover its iterated intersections are disjoint unions of the original
+field, so automorphisms over that field suffice for this particular descent.
+
+Theorem~C uses affine descent to pass from a locally trivial torsor to
+its algebra. The canonical map is exactly the pullback of the torsor
+identity. In the converse direction faithful flatness makes the torsor
+itself a covering on which the diagonal section gives a trivialization.
+Equalizers and ranks account for the remaining assertions.
+
+For Theorem~D, affine additive-cohomology vanishing removes the additive
+cocycle underlying an $\alpha_p$-torsor. Taking $p$th powers then gives
+one descended parameter. The difference between two equivariant
+coordinates is invariant, which determines every arrow, including those
+invisible over fields with nilpotents removed. The final section checks
+each hypothesis of the quoted moduli theorems separately.
+
+\section{The homogeneous quotient}
+
+This section gives the extension-of-structure-group argument without
+assuming that the subgroup is flat.
+
+\begin{lemma}[Extension and reduction of structure group]
+\label{lemma-homogeneous-classifying}
+Let $G\hookrightarrow H$ be a monomorphism of sheaves of groups on the
+fppf site over $S$, and put $Q=H/G$. Give $Q$ its left $H$-action.
+There is an equivalence between $G$-torsors and pairs $(E,f)$ consisting
+of a right $H$-torsor and a map $f:E\to Q$ with
+$f(eh)=h^{-1}f(e)$. It is natural under base change and on arrows.
+Thus $BG\simeq[Q/H]$ as stacks of sheaf torsors.
+\end{lemma}
+
+\begin{proof}
+For a right $G$-torsor $P$, form the contracted product
+$E=P\times^G H$, the sheaf quotient of $P\times H$ by
+$(p,h)\cdot g=(pg,g^{-1}h)$. A local section of $P$ identifies $E$
+with $H$, so $E$ is a right $H$-torsor. The formula
+\[
+ f([p,h])=h^{-1}G
+\]
+is well defined, since replacing $(p,h)$ by $(pg,g^{-1}h)$ changes
+the value to $h^{-1}gG=h^{-1}G$. It has the asserted equivariance.
+An equivariant map of $G$-torsors induces a map of these pairs.
+
+Conversely, given $(E,f)$, let $P=f^{-1}(G)$, where $G$ denotes the
+identity coset in $Q$. It is stable under the right $G$-action.
+Locally choose $e_0\in E(T)$. The section $f(e_0)$ of the quotient
+sheaf lifts, after an fppf refinement, to $h\in H(T)$.
+Then $e=e_0h$ belongs to $P(T)$. If $p,p'\in P(T)$, the $H$-torsor
+identity gives a unique $h\in H(T)$ with $p'=ph$. Equivariance gives
+$h^{-1}G=G$. By the definition of the quotient this holds locally
+precisely when $h$ belongs to $G$, and local membership descends because
+$G\hookrightarrow H$ is a monomorphism of sheaves. Thus $h\in G(T)$.
+This proves simple transitivity on every test object and local existence
+of sections, hence $P$ is a $G$-torsor. Maps of pairs restrict to maps
+of these fibres.
+
+The map $P\times^G H\to E$, $[p,h]\mapsto ph$, is an equivariant
+isomorphism after any covering with a section of $P$, and therefore is
+an isomorphism of sheaves. In the opposite composite the map
+$P\to(P\times^G H)_{G}$ is $p\mapsto[p,1]$ and is an isomorphism
+by the same local calculation. Both maps commute with morphisms and
+with base change. They give mutually inverse equivalences, including
+all arrows. No flatness of $G$ or of a represented torsor projection
+has been used.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{theorem-homogeneous-flatness}]
+If $G\to S$ is flat, it is flat and finitely presented. Its right
+multiplication action on $H$ is free. The free-action quotient theorem
+\citep[Tag 06PH]{Stacks} gives an algebraic space $Q$ and an fppf
+$G$-torsor $H\to Q$, with the asserted flatness and presentation.
+
+Conversely, suppose the quotient sheaf $Q$ is an algebraic space.
+The group $H=\GL_{n,S}$ is smooth and finitely presented. Consequently
+its quotient stack $[Q/H]$ is algebraic, by the flat-groupoid theorem
+\citep[Tag 06FI]{Stacks}. The preceding lemma identifies it with $BG$.
+The classifying-stack criterion \citep[Tag 06PL]{Stacks} implies that
+$G\to S$ is flat and locally of finite presentation. In particular it
+is flat, as required. Example~\ref{example-nonflat-finite-subgroup}
+verifies the asserted finite group, embedding and nonflatness. Applying
+the reverse implication just proved to that group gives the claimed
+failure of algebraic-space representability.
+\end{proof}
+
+\begin{example}[A finite nonflat subgroup]
+\label{example-nonflat-finite-subgroup}
+Let $A$ and $B$ be as in Theorem~A. The formulas
+\[
+ \Delta(x)=x\otimes1+1\otimes x,\quad
+ \varepsilon_B(x)=0,\quad \iota(x)=x
+\]
+define a commutative group scheme $G=\Spec B$ over $A$.
+It embeds as the upper unitriangular subgroup of $\GL_{2,A}$ cut out
+by $x^2=\epsilon x=0$, and it is not flat over $A$.
+\end{example}
+
+\begin{proof}
+The relation $x^2=0$ is preserved by $\Delta$ because the characteristic
+is two. The relation $\epsilon x=0$ is preserved because
+$\epsilon(x\otimes1+1\otimes x)=0$ in $B\otimes_A B$.
+The counit and antipode also preserve both relations.
+Coassociativity and the counit identities hold on $x$ by expanding
+the primitive formula, and on $A$ by $A$-linearity. The antipode
+identity holds since $x+x=0$. These identities on algebra generators
+prove all Hopf identities. The coproduct is symmetric, so the group
+is commutative.
+
+The assignment
+$x\mapsto\left(\begin{smallmatrix}1&x\\0&1\end{smallmatrix}\right)$
+respects the additive group law. On coordinate rings it is a surjection
+from the coordinate ring of $\GL_{2,A}$ onto $B$: the off-diagonal
+coordinate maps to $x$, the two diagonal coordinates to $1$, and
+the remaining coordinate to $0$. Its kernel includes the displayed
+relations and gives exactly $B$. Hence it is a closed immersion of
+finite presentation.
+
+As an $\mathbf F_2$-vector space, $B$ has basis $1,\epsilon,x$.
+If this finite $A$-module were flat, it would be free over the local
+Artinian ring $A$. A finite free $A$-module has even $\mathbf F_2$-dimension,
+whereas $B$ has dimension three. Thus $G$ is not flat.
+\end{proof}
+
+The trivial torsor $G$ under itself nevertheless has represented orbit
+quotient $S=\Spec A$. Indeed its identity section trivializes it, and
+$(g,h)\mapsto(g,gh)$ has inverse $(g,g')\mapsto(g,g^{-1}g')$.
+Its projection to $S$ is not flat. This explains why an epimorphism
+of fppf sheaves must not be identified with an fppf morphism of schemes.
+The same distinction occurs in the integral-base example following
+\citet[Theorem C.13]{OpenMathsQuotients2026}.
+
+The \emph{Finite Hopf check}, available through the
+\href{\workbenchurl}{workbench}, independently evaluates the finite
+algebra above in exact characteristic-two arithmetic. It checks all
+$512$ associativity triples, $64$ coproduct-multiplicativity pairs, and
+all $8$ elements for the coassociativity, counit and antipode identities.
+The proof above does not rely on interpreting a numerical experiment
+as a general Hopf-algebra theorem.
+
+\begin{corollary}[The free general-linear action]
+\label{corollary-free-general-linear}
+If $\GL_{n,S}$ acts freely on an algebraic space $X$ over $S$, then
+the fppf quotient $X/\GL_{n,S}$ is an algebraic space and the quotient
+map is an fppf $\GL_{n,S}$-torsor.
+\end{corollary}
+
+This is exactly the specialization of the cited free-action theorem
+\citep[Tag 06PH]{Stacks} to the smooth group $\GL_{n,S}$.
+It is a known result, not an additional representability theorem.
+
+\begin{example}[No common fixed point does not mean free]
+\label{example-fixed-point-free-not-free}
+Over $\mathbf Q$, let $\Gm$ act on itself by $x\cdot g=xg^2$.
+There is no point fixed by the entire group, but every stabilizer
+group scheme is $\mu_2$. The orbit sheaf is a point and the map to
+that point is not a torsor for this action.
+\end{example}
+
+\begin{proof}
+For a unit $x$, the equation $xg^2=x$ is exactly $g^2=1$, so its
+stabilizer is $\mu_2$, and, for example, $g=2$ moves every geometric
+point. Given two units $x,y$ on a test scheme, the equation
+$g^2=y/x$ has a unit solution on the finite free cover obtained by
+adjoining a square root of $y/x$. Thus all points become equivalent
+fppf locally, and the orbit sheaf is the terminal sheaf.
+Simple transitivity fails because $1$ and $-1$ act identically.
+This example refutes the torsor conclusion under the weaker wording;
+its quotient still exists.
+\end{proof}
+
+\section{Rigidity and the descent datum}
+
+This section isolates exactly what the absence of automorphisms
+contributes to descent.
+
+\begin{proof}[Proof of the general-site part of Theorem~\ref{theorem-rigid-descent}]
+Write $U_2=U\times_S U$ and $U_3=U\times_S U\times_S U$.
+For any two objects $x,y$ over one test object, two isomorphisms
+$x\to y$ differ by an automorphism of $x$. Thus, if $x$ has trivial
+automorphism sheaf, its sheaf of isomorphisms to $y$ has at most
+one section on every test object.
+
+Apply this to the two pullbacks of $\xi$ over $U_2$.
+By hypothesis their isomorphism sheaf has sections on a cover.
+On pairwise intersections those sections agree by uniqueness; the
+sheaf condition for isomorphisms in a stack glues them to a unique
+isomorphism $\alpha:p_1^*\xi\to p_2^*\xi$.
+On $U_3$, the two maps
+\[
+ p_{23}^*\alpha\circ p_{12}^*\alpha,
+ \qquad p_{13}^*\alpha
+\]
+have the same source and target and hence agree. The pullback of
+$\alpha$ along the diagonal of $U_2$ is the identity for the same
+reason. Therefore $\alpha$ is a descent datum.
+
+Effectivity of descent in the stack provides an object $\eta$ over
+$S$ and an identification $\eta|_U\simeq\xi$ inducing $\alpha$.
+For any two such marked descents the prescribed isomorphism over
+$U$ is compatible on $U_2$, since both data equal $\alpha$.
+Descent for morphisms gives a unique compatible isomorphism over
+$S$. The resulting nonempty groupoid is therefore equivalent to
+the terminal groupoid.
+
+Finally, pull back $\eta$ to any test object $T\to S$.
+An automorphism becomes the identity after the covering
+$U\times_S T\to T$, because it is there an automorphism of a
+pullback of $\xi$. The isomorphism-sheaf condition then makes it
+the identity on $T$. This proves triviality of the descended
+automorphism sheaf.
+\end{proof}
+
+\begin{proof}[Proof of the finite-Galois part of Theorem~\ref{theorem-rigid-descent}]
+Put $\Gamma=\operatorname{Gal}(L/k)$. The map
+\[
+ L\otimes_k L\longrightarrow\prod_{\sigma\in\Gamma}L,
+ \qquad a\otimes b\longmapsto(a\sigma(b))_{\sigma}
+\]
+is an isomorphism. On its $\sigma$-component the two pullbacks
+of $\xi$ are $\xi$ and $\sigma^*\xi$, up to the coherent pullback
+identifications. The assumed isomorphism exists, and is unique
+because $\Aut_L(\xi)$ is trivial; the same holds for every conjugate.
+These unique componentwise isomorphisms give an isomorphism on the
+whole double intersection.
+
+The triple tensor product likewise is a product of copies of $L$.
+On each component the two maps in the cocycle identity are
+isomorphisms between the same conjugates, so they agree by uniqueness.
+The identity condition follows on the identity component. Thus this
+is an effective descent datum for the finite \'etale cover
+$\Spec L\to\Spec k$. The uniqueness argument for marked descents
+uses the sheaf of isomorphisms exactly as above. An automorphism
+over $k$ is the identity after this cover, hence is the identity.
+No conclusion about its values on all nonreduced $k$-schemes is used.
+\end{proof}
+
+\begin{example}[Geometric points do not detect universal rigidity]
+\label{example-infinitesimal-automorphisms}
+Over a field $k$ of characteristic $p$, the trivial object of
+$B\alpha_p$ has one automorphism on every geometric field point,
+but its automorphism sheaf is nontrivial.
+\end{example}
+
+\begin{proof}
+The automorphism group of the trivial $\alpha_p$-torsor on a test
+scheme $T$ is $\alpha_p(T)$. For a field $K$, the equation
+$b^p=0$ forces $b=0$. Over $k[\delta]/(\delta^2)$, however,
+$\delta$ is nonzero and satisfies $\delta^p=0$. Translation by
+$\delta$ is a nonidentity automorphism. This proves the asserted
+distinction. It does not refute the finite-Galois conclusion,
+whose intersections in the preceding proof are spectra of fields.
+\end{proof}
+
+\section{Cocycles and finite locally free torsors}
+
+This section keeps the morphisms in the classification and then
+translates them into coordinate algebras.
+
+\begin{proposition}[The cocycle classification, with arrows]
+\label{proposition-torsor-cocycles}
+Let $G\to Y$ be an affine group scheme and $X\to Y$ any scheme.
+For an fppf cover $\{U_i\to X\}$, right $G_X$-torsors trivializable
+on that cover are described by sections
+$g_{ij}\in G(U_i\times_X U_j)$ with $g_{ij}g_{jk}=g_{ik}$.
+Changes of trivialization have the form
+\begin{equation}\label{eq-cocycle-gauge}
+ g'_{ij}=h_i^{-1}g_{ij}h_j,\qquad h_i\in G(U_i).
+\end{equation}
+These formulas give all equivariant isomorphisms; allowing refinements
+describes every torsor. The isomorphism classes form
+$H^1_{\mathrm{fppf}}(X,G_X)$, a pointed set in general and an abelian
+group when $G$ is commutative. No flatness hypothesis on $G$ is
+required for this covering-and-cocycle description.
+\end{proposition}
+
+\begin{proof}
+The pointed-set classification and affine representability are the
+standard descent theorem, stated with these conventions in
+\citet[Theorem 7.1 and Proposition 6.2]{OpenMathsQuotients2026}.
+We specify the arrows to pass from classes to the asserted groupoid.
+For local sections satisfying $s_j=s_i g_{ij}$, a gauge family
+as in~\eqref{eq-cocycle-gauge} defines the equivariant map to the
+second torsor by $s_i\mapsto s'_i h_i^{-1}$.
+The same identity is exactly its overlap compatibility.
+Conversely every equivariant map has this form, uniquely on each
+trivialization. These identifications respect composition and
+refinement, giving the full groupoid assertion.
+
+For abelian $G$, identification with derived first cohomology is
+\citet[Tag 03AJ]{Stacks}. Multiplying cocycles gives the contracted
+product law on classes; the trivial and inverse cocycles give its
+zero and inverses. Commutativity ensures these operations respect
+both the cocycle equation and the gauge relation.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{theorem-hopf-torsors}]
+Let $P$ be a $G$-torsor. Since $G$ is affine, affine descent
+represents $P$ by $\Spec C$. On a trivializing fppf cover,
+the structural algebra is a base change of $B$. Finite local
+freeness descends \citep[Tag 05B2]{Stacks}; therefore $C$ is
+finite locally free over $R$. The torsor has sections locally
+and is locally flat, so $P\to\Spec R$ is surjective and flat;
+equivalently, $C$ is faithfully flat. The right action gives
+the algebra coaction~\eqref{eq-coaction}.
+
+The torsor identity is the isomorphism
+\[
+ P\times_R G\longrightarrow P\times_R P,
+ \qquad (p,g)\longmapsto(p,pg).
+\]
+Taking its coordinate pullback gives exactly~\eqref{eq-hopf-canonical}.
+This proves all conditions required of $C$.
+
+Conversely, let $(C,\rho)$ satisfy the stated conditions. The
+coaction identities define a right action on $P=\Spec C$.
+A finite locally free algebra is finitely presented as an algebra:
+locally a finite basis and its multiplication table give a finite
+presentation. Thus faithful flatness makes $P\to\Spec R$ an fppf cover.
+The isomorphism~\eqref{eq-hopf-canonical}, read contravariantly,
+identifies $P\times_R G$ with $P\times_R P$ over the first
+factor. After the cover $P\to\Spec R$, the diagonal is a
+section of the latter projection. It therefore trivializes
+the action. Hence $P$ is an fppf $G$-torsor.
+
+An algebra homomorphism compatible with the coactions is
+precisely an equivariant map of the corresponding schemes in
+the opposite direction. Every equivariant map of torsors is
+an isomorphism by the standard torsor property
+\citep[Tag 03AG, after the definition]{Stacks}. This proves the asserted
+equivalence, including its arrows.
+
+At a prime of $R$, let $m$ and $q$ be the ranks of $C$ and
+$B$. Faithful flatness gives $m>0$. The isomorphism $\beta$
+gives $m^2=mq$, so $m=q$. Faithfully flat descent also gives
+the equalizer
+\[
+ R\longrightarrow C\rightrightarrows C\otimes_R C,
+ \qquad c\longmapsto c\otimes1,\ 1\otimes c.
+\]
+Under $\beta$ these maps become $c\mapsto c\otimes1$ and
+$c\mapsto\rho(c)$. Thus $C^G=R$, with $R$ identified through
+its injective structure map.
+
+Every construction is compatible with tensoring by an
+$R$-algebra: the coaction identities and $\beta$ tensor to
+the corresponding identities and isomorphism; finite local
+freeness and faithful flatness persist. For a general base
+scheme apply the affine description on each affine open.
+Compatible algebras, coactions and equivariant arrows glue
+as quasi-coherent algebras and their relative spectra. The
+inverse constructions agree on intersections by the
+contravariant equivalence just proved. This proves the
+gluing and base-change assertions.
+\end{proof}
+
+The zero algebra over a nonzero ring satisfies
+$0\otimes_R0\simeq0\otimes_RB$ but has empty spectrum.
+It does not define a locally nonempty torsor. For a nonflat
+finite group scheme, the trivial torsor still exists in
+the sheaf sense, while its coordinate algebra need not
+be flat. Thus the cocycle description of
+Proposition~\ref{proposition-torsor-cocycles} remains valid,
+but Theorem~C's finite locally free criterion cannot simply
+be used with its flatness clauses removed.
+
+\section{The inseparable finite-group example}
+
+This section proves the normal form and the arrows of
+Theorem~D over an arbitrary $\Fp$-algebra, including a
+nonreduced one.
+
+\begin{proof}[Proof of Theorem~\ref{theorem-alpha-p-groupoid}]
+The algebra $C_a=R[z]/(z^p-a)$ is free of rank $p$ with basis
+$1,z,\ldots,z^{p-1}$ and is faithfully flat. Its displayed
+coaction respects the defining relation, since
+$(z+t)^p=z^p+t^p$. On coordinate algebras the torsor map is
+\[
+ R[z,w]/(z^p-a,w^p-a)
+ \longrightarrow R[z,t]/(z^p-a,t^p),
+ \qquad z\longmapsto z,\quad w\longmapsto z+t.
+\]
+Its inverse sends $t$ to $w-z$. Both defining relations
+are preserved because $(w-z)^p=0$ in the source. Therefore
+$T_a$ is a torsor by Theorem~C.
+
+We next obtain this form for every torsor. The additive
+sheaf on an affine scheme has vanishing first fppf
+cohomology: comparison with Zariski cohomology and affine
+vanishing give
+\citep[Tags 03P2, 01XB]{Stacks}
+\[
+ H^1_{\mathrm{fppf}}(\Spec R,\Ga)=0.
+\]
+Choose local sections $s_i$ of an $\alpha_p$-torsor on an
+fppf cover $\{U_i\}$. Write $s_j=s_i+c_{ij}$.
+Their additive cocycle satisfies $c_{ij}^p=0$.
+Its class as a $\Ga$-torsor is zero, so there are
+$b_i\in\Gamma(U_i,\mathcal O_{U_i})$ with
+$c_{ij}=b_j-b_i$. One can obtain them by expressing the
+local sections of the extended $\Ga$-torsor relative to
+a global section. Consequently $b_j^p=b_i^p$ on overlaps.
+The structure sheaf satisfies fppf descent, so these
+powers descend to $a\in R$.
+
+On $U_i$ send the point $s_i+c$ to the coordinate
+$z=b_i+c$. This defines an equivariant isomorphism with
+$(T_a)_{U_i}$. On overlaps,
+$s_j+c=s_i+(b_j-b_i)+c$ gives the same coordinate by
+either formula. The maps glue to an isomorphism of the
+given torsor with $T_a$. This proves essential surjectivity.
+
+An equivariant map $T_a\to T_{a'}$ gives a pullback
+$C_{a'}\to C_a$. If $v$ is the image of $z'$, equivariance
+means $\rho(v)=v\otimes1+1\otimes t$. Subtracting the
+same identity for $z$ shows $v-z\in C_a^{\alpha_p}=R$
+by Theorem~C. Thus $v=z+b$ for a unique $b\in R$.
+The defining relation then gives $a'=a+b^p$.
+Conversely every such $b$ defines the indicated
+equivariant isomorphism, with inverse given by $-b$.
+Composing two coordinate pullbacks adds their parameters.
+This proves full faithfulness and the claimed composition
+law, and therefore both descriptions in~\eqref{eq-alpha-classes}.
+
+Finally, for a perfect field $k$,
+$k[u]^p=k[u^p]$. Indeed Frobenius sends each polynomial
+to a polynomial with exponents divisible by $p$, and
+perfection supplies the $p$th root of every coefficient.
+The usual monomial basis of $k[u]$ therefore decomposes
+as those monomials with exponent divisible by $p$ and
+those with positive exponent not divisible by $p$.
+Passing to the quotient proves the asserted basis.
+\end{proof}
+
+For example, the classes of $u,u^{p+1},u^{2p+1},\ldots$
+already give infinitely many different torsors on
+$\mathbf A^1_k$. Over a reduced ring the automorphism
+group in Theorem~D is zero, while over
+$\Fp[\delta]/(\delta^2)$ it contains translation by
+$\delta$. The classification of finite constant-group
+torsors by the \'etale fundamental group applies to
+finite \'etale torsors \citep[Tag 0BND]{Stacks}; it does
+not replace this infinitesimal classification.
+
+\section{What the principal-bundle stack represents}
+
+This section supplies the separate representability
+statements needed by the programme's bundle question.
+
+For $f:X\to Y$ and a group scheme $G\to Y$, define
+$\Bun_G(X/Y)(T)$ to be the groupoid of $G_T$-torsors
+on $X_T=X\times_Y T$, for each $Y$-scheme $T$.
+Equivalently this is the mapping stack $\Hom_Y(X,BG)$.
+
+\begin{proposition}[Bundle stacks on proper families]
+\label{proposition-proper-bundle-stack}
+If $X\to Y$ is proper, flat and finitely presented and
+$G\to Y$ is affine, flat and finitely presented, then
+$\Bun_G(X/Y)$ is an algebraic stack, locally of finite
+presentation over $Y$, with affine diagonal.
+\end{proposition}
+
+\begin{proof}
+The stack $BG$ is algebraic by Tag~06PL. The trivial
+torsor defines a representable fppf cover locally of finite
+presentation; hence $BG\to Y$ is locally of finite
+presentation. Its diagonal parametrizes equivariant
+isomorphisms between torsors. After a cover trivializing
+both torsors this diagonal is represented by $G$.
+Affineness and finite presentation descend, so the
+diagonal is affine and finitely presented. In particular
+$BG$ is quasi-separated and has affine stabilizers.
+
+The source $X\to Y$ has exactly the properness, flatness
+and finite-presentation hypotheses in
+\citet[Theorem 1.2]{HallRydh2019Hom}. That theorem makes
+$\Hom_Y(X,BG)$ algebraic and locally of finite
+presentation; its part~(iii) gives affine diagonal.
+No projectivity assumption on $X\to Y$ is required.
+\end{proof}
+
+\begin{proposition}[The known smooth curve case]
+\label{proposition-curve-bundle-stack}
+Let $S$ be locally Noetherian, $C\to S$ a smooth
+projective curve with geometrically connected fibres
+of genus $g$, and $G\to S$ reductive. Then
+$\Bun_G(C/S)$ is an algebraic stack, smooth and locally
+of finite presentation over $S$. Its relative dimension
+at a geometric fibre $s$ is $(g-1)\dim G_s$.
+\end{proposition}
+
+This is Behrend's theorem as stated by
+\citet[Proposition 2.1.1, p.~426]{HeinlothSchmitt2010}.
+Their formulation says locally of finite type;
+over a locally Noetherian base this is locally of
+finite presentation. The quoted smoothness and dimension
+are additional known conclusions for curves and
+reductive groups, and do not follow merely from the
+preceding algebraicity statement.
+
+\section{Scope of the programme and the remaining questions}
+
+The five headings considered here now have precise
+answers at the stated scope. Universal rigidity removes
+the cocycle obstruction once local isomorphisms and
+effective descent are available. For homogeneous
+quotients inside $\GL_n$, flatness is both necessary
+and sufficient. A free $\GL_n$-action has an algebraic-space
+quotient, while the wording ``sans point fixe'' needs
+the test-scheme meaning of freeness to give the torsor
+conclusion. Affine principal bundles have the full
+cocycle groupoid, and the proper-family and curve
+representability assertions have the respective known
+hypotheses stated above. Finite locally free groups
+have the Hopf-algebra classification; infinitesimal
+finite groups cannot be replaced by finite \'etale ones.
+
+The sheet's parenthesis in item~(f) is uncertain between
+readings involving ``exemple'' and ``courbes''. Neither
+reading specifies a coarse moduli problem for arbitrary
+bundles. A coarse space, a fine representing scheme,
+and the stack of bundles are different objects; the
+theorems here concern the last of these. A further coarse
+moduli question must specify its class of bundles,
+its equivalence relation and any intended stability
+condition. The representability results quoted here
+do not themselves assert such a coarse-space conclusion.
+Likewise, the heading on rings of definition does not
+specify a family of possible base rings or a minimum
+operation. Theorem~B answers the effective-descent
+question for each specified cover, without assigning
+a theorem to that unspecified minimum problem.
+
+Every mathematical assertion made in Theorems~A--D
+and the propositions above has its proof or exact
+known source. The broader unquantified headings are
+not asserted as additional theorems.
+
+\section*{Note on method}
+
+The mathematics and text are AI-produced by GPT-6
+Astra (OpenAI), ChatGPT Pro mode, on 30 November 2026;
+the runtime does not expose an effort setting.
+The main statements were separately reconstructed
+from their statements by the same model, before that
+reconstruction was compared with these proofs.
+The finite algebra was evaluated in exact arithmetic,
+and the complete text received distinct mathematical
+and expository readings. These are same-model checks,
+not human verification. No human has checked this paper.
+The original text is dedicated to the public domain
+under CC0~1.0. The \href{\workbenchurl}{workbench}
+contains the original programs and their records;
+the \href{\recordurl}{permanent records catalogue}
+provides the address for the paper's eventual record.
+
+\bibliographystyle{plainnat}
+\bibliography{VOL_III_D_SCHEMES_20_references}
+\end{document}

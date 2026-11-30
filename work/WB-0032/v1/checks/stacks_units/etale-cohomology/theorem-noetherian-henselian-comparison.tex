@@ -1,0 +1,65 @@
+% Original text by this volume; CC0-1.0. Known inputs remain cited.
+\begin{theorem}
+\label{theorem-noetherian-henselian-comparison}
+For a closed immersion $i:Z\hookrightarrow X$, write $(H_0)$ for
+bijectivity of $\Gamma(X,\mathcal F)\to\Gamma(Z,i^{-1}\mathcal F)$
+for every sheaf of sets on the small \'etale site of $X$.
+All cohomology and inverse images below are on small \'etale sites.
+In particular, inverse image of an abelian sheaf is not tensor-product
+pullback of a module. A torsion sheaf need not have a uniform exponent.
+
+Let $(A,I)$ be a henselian ring pair with $A$ Noetherian. Let
+$X$ be separated and of finite type over $A$, and put
+$Z=X\times_A A/I$, with closed immersion $i:Z\hookrightarrow X$. Suppose every
+closed point of $X$ lies in $Z$.
+Then for every torsion abelian \'etale sheaf $\mathcal F$ on $X$
+and every $q\geq0$, restriction is an isomorphism
+\[
+ H^q(X,\mathcal F)\xrightarrow{\sim}H^q(Z,i^{-1}\mathcal F).
+\]
+\end{theorem}
+
+\begin{proof}
+Let $W\subset X$ be the reduced closure of $X\setminus Z$.
+Its finitely many irreducible components, with their reduced
+structures, are integral and horizontal. Each is closed in
+$X$, so its closed points are closed in $X$ and belong to $Z$.
+Proposition~\ref{proposition-horizontal-properness} makes each
+component proper over $A$. Hence $W$ is proper over $A$:
+after any base change the image of a closed set is the finite
+union of its closed images from the proper components.
+The scheme $W$ is separated and of finite type, so universal
+closedness is the remaining properness condition.
+
+Put $T=W\times_X Z$, and write $a:W\hookrightarrow X$,
+$i:Z\hookrightarrow X$, and $c:T\hookrightarrow X$.
+The closed subsets $W$ and $Z$ cover $X$. For every abelian
+\'etale sheaf $\mathcal F$ there is a short exact sequence
+\[
+ 0\longrightarrow\mathcal F
+ \longrightarrow a_*a^{-1}\mathcal F\oplus i_*i^{-1}\mathcal F
+ \longrightarrow c_*c^{-1}\mathcal F\longrightarrow0,
+\]
+where the last arrow is the difference of restrictions.
+At a geometric point belonging to just one closed piece the
+sequence is an identity sequence; at a point of $T$ it is
+$0\to F\to F\oplus F\to F\to0$.
+The closed-immersion stalk formula
+(\'Etale Cohomology,
+Lemma~\ref{etale-cohomology-lemma-stalk-pushforward-closed-immersion}) proves
+exactness.
+Closed direct image is exact and preserves injectives
+(\'Etale Cohomology,
+Proposition~\ref{etale-cohomology-proposition-finite-higher-direct-image-zero}
+and \'Etale Cohomology,
+Proposition~\ref{etale-cohomology-proposition-closed-immersion-pushforward}),
+so the cohomology sequence uses
+the ordinary cohomology groups of $W$, $Z$ and $T$.
+Proposition~\ref{proposition-proper-henselian-comparison}
+identifies $H^r(W,\mathcal F|_W)$ with
+$H^r(T,\mathcal F|_T)$ for every $r$.
+The difference maps in the long exact sequence are therefore
+surjective, and their kernels project isomorphically onto
+$H^q(Z,\mathcal F|_Z)$. This gives the asserted restriction
+isomorphism for every $q$, including zero.
+\end{proof}

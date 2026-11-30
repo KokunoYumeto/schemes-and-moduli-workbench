@@ -1,0 +1,351 @@
+{
+  "status": "PASS",
+  "recorded_utc": "2026-11-30T09:10:55.575324+00:00",
+  "checks": [
+    {
+      "name": "19 unique complete source identities",
+      "pass": true,
+      "detail": 19
+    },
+    {
+      "name": "34 historical associations",
+      "pass": true,
+      "detail": 34
+    },
+    {
+      "name": "18 whole pinned units",
+      "pass": true,
+      "detail": [
+        "06PH",
+        "06PL",
+        "06FI",
+        "06PK",
+        "02ZI",
+        "04US",
+        "04UT",
+        "0CQJ",
+        "03AJ",
+        "03P2",
+        "01XB",
+        "0BND",
+        "0498",
+        "0499",
+        "049A",
+        "049B",
+        "049C",
+        "0DNP"
+      ]
+    },
+    {
+      "name": "no committed equality",
+      "pass": true,
+      "detail": "Native same_as remains empty; source map labels relations provisional."
+    },
+    {
+      "name": "five questions and area parent",
+      "pass": true,
+      "detail": [
+        "Q:area-algebraic-geometry",
+        "Q:dossier-ega-sga-mp-sa23-053",
+        "Q:dossier-ega-sga-mp-sa23-056",
+        "Q:dossier-ega-sga-mp-sa23-057",
+        "Q:dossier-ega-sga-mp-sa23-059",
+        "Q:dossier-ega-sga-mp-sa23-060"
+      ]
+    },
+    {
+      "name": "nine canonical object candidates",
+      "pass": true,
+      "detail": [
+        "O:fundamental-groups",
+        "O:descent",
+        "O:group-schemes",
+        "O:hopf-algebras",
+        "O:schemes",
+        "O:torsors",
+        "O:hopf-comodules",
+        "O:flat-cohomology",
+        "O:sa20-algebraic-spaces-stacks"
+      ]
+    },
+    {
+      "name": "question parent closure",
+      "pass": true,
+      "detail": [
+        "Q:area-algebraic-geometry",
+        "Q:dossier-ega-sga-mp-sa23-053",
+        "Q:dossier-ega-sga-mp-sa23-056",
+        "Q:dossier-ega-sga-mp-sa23-057",
+        "Q:dossier-ega-sga-mp-sa23-059",
+        "Q:dossier-ega-sga-mp-sa23-060"
+      ]
+    },
+    {
+      "name": "source_audit_receipt output hashes",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "comparators_receipt output hashes",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "read-source hash: source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_K.tex",
+      "pass": true,
+      "detail": "1–205 and 270–405, untruncated; selected Ka/Kc/Kd/Kf/Kg full statements and proofs"
+    },
+    {
+      "name": "read-source hash: source/his_text/26/26_scan011.tex",
+      "pass": true,
+      "detail": "1–56 complete"
+    },
+    {
+      "name": "read-source hash: source/his_text/26/26_scan003.tex",
+      "pass": true,
+      "detail": "1–52 complete"
+    },
+    {
+      "name": "read-source hash: source/notes/dossiers/DOSSIER_EGA_SGA/shards/ega_research/reviews/cote26.md",
+      "pass": true,
+      "detail": "complete"
+    },
+    {
+      "name": "read-source hash: source/returns/RESEARCH_SA23/RESEARCH_SA23/CHECK_EVENTS.tsv",
+      "pass": true,
+      "detail": "header; rows 216,266,269,270,273,274,287,292,304,316,331,336"
+    },
+    {
+      "name": "read-source hash: source/notes/sweep3/SA23/INTAKE_RESEARCH_SA23_20261120_CHECK_EVENTS.tsv",
+      "pass": true,
+      "detail": "header and row 36"
+    },
+    {
+      "name": "read-source hash: source/notes/sweep3/SA23/INTAKE_RESEARCH_SA23_20261121_full_CHECK_EVENTS.tsv",
+      "pass": true,
+      "detail": "header and rows 66,69,71,72"
+    },
+    {
+      "name": "read-source hash: source/notes/dossiers/DOSSIER_EGA_SGA/shards/ega_research/CHECK_EVENTS.tsv",
+      "pass": true,
+      "detail": "header; 165,168,169,171,172,176,2003,2006,2007,2009,2069,2072,2073,2075,2076"
+    },
+    {
+      "name": "read-source hash: source/notes/dossiers/DOSSIER_EGA_SGA/shards/root/CHECK_EVENTS.tsv",
+      "pass": true,
+      "detail": "row 4; adjacent selected grep matches are documentary only"
+    },
+    {
+      "name": "read-source hash: research_cache/HallRydh2019/tannakian.tex",
+      "pass": true,
+      "detail": "139–166,172–241,1935–2038; complete Theorems 1.1/1.2 and the selected 1.2 proof"
+    },
+    {
+      "name": "read-source hash: research_cache/paper20/HallRydh2019_published.pdf",
+      "pass": true,
+      "detail": "printed p.1634 visually; full Theorem 1.2 statement and pp.1661–1662 proof text"
+    },
+    {
+      "name": "read-source hash: research_cache/paper20/HeinlothSchmitt2010_published.pdf",
+      "pass": true,
+      "detail": "opening context through Section 2.1 text; printed p.426 visually; bibliography [4] p.485 text"
+    },
+    {
+      "name": "read-source hash: checks/records/VOL_III_D_SCHEMES_20_statement_only_packet.md",
+      "pass": true,
+      "detail": "complete"
+    },
+    {
+      "name": "pinned-unit file hash: 06PH",
+      "pass": true,
+      "detail": "1984-2000; 2002-2024"
+    },
+    {
+      "name": "pinned-unit file hash: 06PL",
+      "pass": true,
+      "detail": "3214-3225; 3227-3255"
+    },
+    {
+      "name": "pinned-unit file hash: 06FI",
+      "pass": true,
+      "detail": "3027-3033; 3035-3045"
+    },
+    {
+      "name": "pinned-unit file hash: 06PK",
+      "pass": true,
+      "detail": "3167-3186; 3188-3212"
+    },
+    {
+      "name": "pinned-unit file hash: 02ZI",
+      "pass": true,
+      "detail": "931-946; "
+    },
+    {
+      "name": "pinned-unit file hash: 04US",
+      "pass": true,
+      "detail": "1121-1130; 1132-1138"
+    },
+    {
+      "name": "pinned-unit file hash: 04UT",
+      "pass": true,
+      "detail": "1140-1152; 1154-1163"
+    },
+    {
+      "name": "pinned-unit file hash: 0CQJ",
+      "pass": true,
+      "detail": "1458-1476; 1478-1508"
+    },
+    {
+      "name": "pinned-unit file hash: 03AJ",
+      "pass": true,
+      "detail": "290-296; 298-361"
+    },
+    {
+      "name": "pinned-unit file hash: 03P2",
+      "pass": true,
+      "detail": "2279-2297; 2299-2375"
+    },
+    {
+      "name": "pinned-unit file hash: 01XB",
+      "pass": true,
+      "detail": "145-155; 157-174"
+    },
+    {
+      "name": "pinned-unit file hash: 0BND",
+      "pass": true,
+      "detail": "1216-1249; 1251-1267"
+    },
+    {
+      "name": "pinned-unit file hash: 0498",
+      "pass": true,
+      "detail": "2120-2135; "
+    },
+    {
+      "name": "pinned-unit file hash: 0499",
+      "pass": true,
+      "detail": "2142-2153; 2155-2157"
+    },
+    {
+      "name": "pinned-unit file hash: 049A",
+      "pass": true,
+      "detail": "2159-2183; "
+    },
+    {
+      "name": "pinned-unit file hash: 049B",
+      "pass": true,
+      "detail": "2192-2201; 2203-2205"
+    },
+    {
+      "name": "pinned-unit file hash: 049C",
+      "pass": true,
+      "detail": "2207-2231; "
+    },
+    {
+      "name": "pinned-unit file hash: 0DNP",
+      "pass": true,
+      "detail": "7431-7434; 7436-7438"
+    },
+    {
+      "name": "three staged local errata",
+      "pass": true,
+      "detail": [
+        "P20-06PH-base",
+        "P20-06PK-first-map",
+        "P20-06PK-second-base"
+      ]
+    },
+    {
+      "name": "physical research statement: E:RESEARCH_SA23:geo-Ka",
+      "pass": true,
+      "detail": {
+        "path": "returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_K.tex",
+        "first": 15,
+        "last": 25,
+        "method": "manifest origin rebase"
+      }
+    },
+    {
+      "name": "physical research statement: E:RESEARCH_SA23:geo-Kc",
+      "pass": true,
+      "detail": {
+        "path": "returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_K.tex",
+        "first": 126,
+        "last": 133,
+        "method": "manifest origin rebase"
+      }
+    },
+    {
+      "name": "physical research statement: E:RESEARCH_SA23:geo-Kf",
+      "pass": true,
+      "detail": {
+        "path": "returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_K.tex",
+        "first": 284,
+        "last": 294,
+        "method": "manifest origin rebase"
+      }
+    },
+    {
+      "name": "physical research statement: E:RESEARCH_SA23:geo-Kd",
+      "pass": true,
+      "detail": {
+        "path": "returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_K.tex",
+        "first": 170,
+        "last": 175,
+        "method": "manifest origin rebase"
+      }
+    },
+    {
+      "name": "physical research statement: E:RESEARCH_SA23:geo-Kg",
+      "pass": true,
+      "detail": {
+        "path": "returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_K.tex",
+        "first": 320,
+        "last": 346,
+        "method": "manifest origin rebase"
+      }
+    },
+    {
+      "name": "five complete research proofs bound",
+      "pass": true,
+      "detail": 5
+    },
+    {
+      "name": "all selected identities already in current inventory",
+      "pass": true,
+      "detail": 19
+    }
+  ],
+  "check_count": 48,
+  "source_identities": 19,
+  "historical_associations": 34,
+  "whole_pinned_units": 18,
+  "erratum_candidates": 3,
+  "new_mathematical_program_executions": 0,
+  "central_mutations": 0,
+  "target_mapping_status": "provisional; awaits complete manuscript",
+  "code": {
+    "checks/code/VOL_III_D_SCHEMES_paper20_prepare_comparators.py": "392fea2a4ec989e46f43f3a24f864fe403655d54d2daa490e0ae76494becd15d",
+    "checks/code/VOL_III_D_SCHEMES_paper20_prepare_source_audit.py": "3b2ef04d7bf1b95a9fd9e84b68bb6e1ac66a2daeaada2bf2ed89b16be792b0f8",
+    "checks/code/VOL_III_D_SCHEMES_paper20_validate_source_audit.py": "f59c2e12bc340307bf97f18afe8a7739d621b76d99cf6664a038b29d1affc1e5"
+  },
+  "outputs": {
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_actual_source_read_manifest.tsv": "a8d635d7c23bee7e197dd6ae49741406d3ab23e580328859dba04817c13a77e1",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_bibliography_candidates.bib": "fdd0dc611489db888ae00f7760deeb484f5a37712eb336bbe97e5381e30ed738",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_candidate_errata.json": "a236888bda2c659f6121d4e3c68fe389aac3ef1dd2840ecd2707b1d00ddd0abd",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_candidate_errata.md": "8d0a166aeda93795c28a5dc7c9d0faf984ee720ac9e62cba0d74d46c530b991b",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_canonical_objects.tsv": "b19b85ddfba1a51bb252bda5cb7b7294e4b70e3d801871852d0c48c0d9c891fe",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_canonical_questions.tsv": "27270e240f61e5d38fb7e8fec61561078fd323b7a780373ab5b135ec5bbc8620",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_comparators_receipt.json": "b4dba98e012c965158189273e7b5bc8dc2d270c6e972e26d6c3c19e2b349ae2a",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_existing_placement_search.json": "5be4a6e1292d21365c23a9e0b44cd0b0be81d7cbf5d1a033cee28b7e9ca573b0",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_historical_check_audit.tsv": "9a4b8683aec9823a88dab124affa874566dfb9032f25728f6b5bd20f19b4f0db",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_identity_map_provisional.tsv": "1a6a29116a21791e3f47fc253bb9e8de16d02dde5d3d421a8171c8c04158212b",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_identity_review_provisional.md": "33a40ecdb11b35a921e21ea48c6d614ac81a7976c58b1ca4b1540e76df424eb7",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_literature_audit.md": "4e5d5ce3b30b5f48fcc64c72ee769823e7413e55159a63c6e35e63425134d3ab",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_physical_proof_witnesses.json": "4506fc37262c2133efbcb0ac40966ea4a638e5b54bdd1c13f67fbc02ecbb6b08",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_routing_scope_addendum.json": "d8e071f18ee161e9f95f5f6f9520114fd2e71e6233fbabf7d2526595527c731d",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_source_audit_receipt.json": "eeacf8c7abb836ed661f297189f650b7d2634782c6a4817cc875d984b960dee6",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_source_witnesses.json": "c36fdb50533748964ca3ea7eae8d961f23d49c2e6dafe80b9b75e462529c85bc",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_stacks_comparisons_provisional.tsv": "049b6948ecd38a3ce3873f541e77d5b2e1b393ad6911b06efc84e138ed50093a",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_stacks_review_provisional.md": "99b0c7d3e30b473c82c255849f1325f91f2e57a3f45162904cd6913a84402979"
+  }
+}

@@ -1,0 +1,114 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{theorem}
+\label{theorem-cubic-hodge-line}
+All rings are commutative with identity. We use the quotient
+convention $\mathbf P(E)=\operatorname{Proj}(\operatorname{Sym}E)$,
+with $\pi^*E\to\mathcal{O}_{\mathbf P(E)}(1)$. Negative tensor powers
+of an invertible sheaf mean powers of its dual.
+
+The symbol $\operatorname{Disc}$ denotes the integral divided
+discriminant of Theorem~\ref{theorem-integral-discriminant},
+with resultant normalized by
+$\operatorname{Res}(X_1^{e_1},\ldots,X_N^{e_N})=1$.
+Division by the positive integer content is performed in the universal
+integer coefficient ring before specialization to any base ring.
+
+Let $S$ be any scheme, $E$ a locally free sheaf of rank three,
+$M$ an invertible sheaf and $\varphi:M\hookrightarrow
+\operatorname{Sym}^3E$ an invertible subbundle, meaning a
+locally split inclusion. Let $X\subset\mathbf P(E)$ be its
+equation locus and write $p:X\to S$. Then the natural map
+$\mathcal{O}_S\to p_*\mathcal{O}_X$ is an isomorphism.
+If $p$ is smooth, the Hodge sheaf
+$\Lambda=p_*\Omega^1_{X/S}$ is invertible, and there is a
+canonical isomorphism
+\[
+ \Lambda\simeq\det E\otimes M^{-1}.
+\]
+Thus the discriminant line $M^{-12}\otimes(\det E)^{12}$ is $\Lambda^{12}$.
+
+In the smooth case, suppose $E$ has a filtration with successive
+quotients $\mathcal{O}_S,L^2,L^3$, where $L$ is invertible, and suppose
+an isomorphism $\Omega^1_{X/S}\simeq p^*L^{-1}$ is given.
+Then $M\simeq L^6$, $\Lambda\simeq L^{-1}$, and the
+discriminant line is $L^{-12}$. A section of $p$ is not required.
+\end{theorem}
+
+\begin{proof}
+Since the cubic equation is a relative effective Cartier
+divisor, Proposition~\ref{proposition-equation-twist} gives
+\[
+ 0\longrightarrow\pi^*M\otimes\mathcal{O}(-3)
+  \longrightarrow\mathcal{O}_{\mathbf P(E)}
+  \longrightarrow i_*\mathcal{O}_X\longrightarrow0,
+\]
+where $i:X\hookrightarrow\mathbf P(E)$.
+\cite[Proposition2.1.15]{EGAIIIone}, applied with projective
+relative dimension two, gives
+\[
+ \pi_*\mathcal{O}=\mathcal{O}_S,\qquad
+ \pi_*\mathcal{O}(-3)=0,\qquad R^1\pi_*\mathcal{O}(-3)=0.
+\]
+These formulas hold over an arbitrary ring, as in
+Proposition 2.1.12 of the same source; see also
+Cohomology of Schemes,
+Lemma~\ref{coherent-lemma-cohomology-projective-space-over-ring}. The
+projection formula with the
+invertible sheaf $M$ (Cohomology of Sheaves,
+Lemma~\ref{cohomology-lemma-projection-formula}) therefore
+shows, by applying $\pi_*$ to the displayed cubic equation sequence, that
+the natural map $\mathcal{O}_S\to p_*\mathcal{O}_X$ is an isomorphism.
+Smoothness of $p$ has not been used in this step.
+
+Assume now that $p$ is smooth. The relative Euler sequence
+in quotient convention is
+\[
+ 0\longrightarrow\Omega^1_{\mathbf P(E)/S}
+ \longrightarrow\pi^*E\otimes\mathcal{O}(-1)
+ \longrightarrow\mathcal{O}\longrightarrow0.
+\]
+It is the functorial projective-bundle form of
+de Rham Cohomology, Lemma~\ref{derham-lemma-euler-sequence}. On the graded
+algebra $\operatorname{Sym} E$,
+relative differentials of degree-one generators transform
+by the frame matrix. Hence the Euler maps and their
+sheafified kernels glue. Taking the determinant gives
+\[
+ \det\Omega^1_{\mathbf P(E)/S}
+       \simeq\pi^*\det E\otimes\mathcal{O}(-3).
+\]
+The conormal line of the cubic is
+$p^*M\otimes\mathcal{O}_X(-3)$
+(Divisors, Lemma~\ref{divisors-lemma-conormal-effective-Cartier-divisor}).
+Smoothness of $X/S$ makes
+the conormal sequence short exact
+(Morphisms of Schemes,
+Lemma~\ref{morphisms-lemma-differentials-relative-immersion-smooth}):
+\[
+ 0\longrightarrow p^*M\otimes\mathcal{O}_X(-3)
+ \longrightarrow i^*\Omega^1_{\mathbf P(E)/S}
+ \longrightarrow\Omega^1_{X/S}\longrightarrow0.
+\]
+Here the last term has rank one, since a nonzero smooth
+cubic in a projective plane has relative dimension one.
+Taking determinants and using the ambient determinant formula
+therefore yields
+\[
+ \Omega^1_{X/S}\simeq p^*(\det E\otimes M^{-1}).
+\]
+The projection formula and $p_*\mathcal{O}_X=\mathcal{O}_S$ give
+the stated Hodge-line identification. The coefficient degree and
+determinant weight are both twelve, so this also identifies
+the discriminant line with $\Lambda^{12}$.
+
+Finally, the indicated filtration gives
+$\det E\simeq L^{2+3}=L^5$. Push the specified
+isomorphism $\Omega^1_{X/S}\simeq p^*L^{-1}$ forward
+and apply the projection formula once more. It follows that
+\[
+ \det E\otimes M^{-1}\simeq L^{-1},
+ \qquad M\simeq L\otimes\det E\simeq L^6.
+\]
+Consequently $\Lambda\simeq L^{-1}$ and the
+discriminant line is $L^{-12}$. This proves all the assertions.
+\end{proof}

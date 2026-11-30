@@ -1,0 +1,32 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{proposition}
+\label{proposition-residue-indicator-alternative}
+Let $V$ be a discrete valuation ring with uniformizer $\pi$
+and finite residue field of cardinality $q$. Let $m,N\geq1$ be integers.
+Let $v$ be the normalized valuation of $V$.
+Write $\operatorname{Int}(V)=\{f\in\operatorname{Frac}(V)[X]:f(V)\subseteq
+V\}$.
+Let $A_N\subset V$ be a complete set of representatives modulo $\pi^N$,
+and for $a\in A_N$ put
+\[
+ L_a(X)=\prod_{b\in A_N\setminus\{a\}}\frac{X-b}{a-b}.
+\]
+Then $L_a\in\operatorname{Int}(V)$, and modulo $\pi$ it is the indicator of the
+class $a+\pi^NV$. If $e\geq m$ is divisible by $|(V/\pi^mV)^\times|$,
+then $L_a^e$ is that indicator modulo $\pi^m$.
+\end{proposition}
+
+\begin{proof}
+The denominator valuation is independent of $a$: for $1\leq j<N$,
+the number of other representatives with $v(a-b)\geq j$ is
+$q^{N-j}-1$. Denote its total valuation by $d_N$.
+For $x\equiv a\pmod{\pi^N}$, every factor
+$(x-b)/(a-b)$ lies in $1+\pi V$, so $L_a(x)\equiv1\pmod\pi$.
+Otherwise let $c\in A_N$ represent the class of $x$, with $c\ne a$.
+For $b\ne c$, $v(x-b)=v(c-b)$, while $v(x-c)\geq N$.
+Consequently the numerator valuation is at least
+$N+d_N-v(c-a)\geq d_N+1$. Thus $L_a(x)\in\pi V$.
+This proves integer-valuedness and the first indicator claim.
+In the finite ring $V/\pi^mV$, a unit raised to $e$ is $1$, whereas
+a multiple of $\pi$ raised to $e$ is $0$. Apply this to the two cases.
+\end{proof}

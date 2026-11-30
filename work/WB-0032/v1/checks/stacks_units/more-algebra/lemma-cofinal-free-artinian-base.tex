@@ -1,0 +1,66 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{lemma}
+\label{lemma-cofinal-free-artinian-base}
+All rings are commutative with identity.
+
+Let $(R,\mathfrak a)$ be a local ring with $\mathfrak a^h=0$
+for some $h\geq1$, let $(S,\mathfrak t)$ be a Noetherian local
+$R$-algebra, and let $N$ be a finite $S$-module that is flat
+over $R$. For every $r\geq1$ there are an $R$-submodule $G$
+and an integer $s\geq r$ such that
+\[
+ \mathfrak t^sN\subseteq G\subseteq\mathfrak t^rN,
+ \qquad N/G\text{ is free over }R.
+\]
+The submodule $G$ is open in the $\mathfrak t$-adic topology;
+it need not be an $S$-submodule.
+\end{lemma}
+
+\begin{proof}
+The submodule $\mathfrak aN$ is a finite $S$-module because
+$N$ is finite and $S$ is Noetherian. Artin--Rees, Algebra,
+Lemma~\ref{algebra-lemma-Artin-Rees}, gives $c\geq1$ such that
+\[
+ \mathfrak t^jN\cap\mathfrak aN
+ \subseteq\mathfrak a\mathfrak t^{j-c}N
+ \quad(j\geq c).
+\]
+Set $r_i=r+(h-i)c$ for $0\leq i\leq h$, and put
+\[
+ V_i=(\mathfrak t^{r_i}N+\mathfrak aN)/\mathfrak aN
+ \subseteq N/\mathfrak aN.
+\]
+These vector spaces over $k=R/\mathfrak a$ form a finite
+increasing flag $V_0\subseteq\cdots\subseteq V_h$.
+Extend bases successively to choose a basis of
+$N/\mathfrak aN$ adapted to this entire finite flag.
+For a basis vector in $V_h$, lift it in
+$\mathfrak t^{r_i}N$ for the smallest $i$ such that it
+belongs to $V_i$. Lift the remaining basis vectors arbitrarily.
+Since $r_i$ decreases with $i$, all the lifts of the basis
+vectors spanning $V_i$ lie in $\mathfrak t^{r_i}N$.
+The basis-lifting theorem over a local ring with nilpotent
+maximal ideal, Algebra,
+Lemma~\ref{algebra-lemma-local-artinian-basis-when-flat}, says that these lifts
+form
+a free $R$-basis of $N$. It applies in arbitrary rank.
+
+Let $G$ be the span of the lifted basis vectors belonging
+to $V_h$, and let $\pi:N\to F=N/G$ be the quotient.
+The module $F$ is free and $G\subseteq\mathfrak t^rN$.
+If $z\in\mathfrak t^{r_i}N$ with $i<h$, choose a finite
+$R$-linear combination $g$ of the lifted basis vectors for
+$V_i$ with the same image as $z$ modulo $\mathfrak aN$.
+Then $g\in G\cap\mathfrak t^{r_i}N$, and
+\[
+ z-g\in\mathfrak t^{r_i}N\cap\mathfrak aN
+ \subseteq\mathfrak a\mathfrak t^{r_{i+1}}N.
+\]
+Consequently
+$\pi(\mathfrak t^{r_i}N)\subseteq
+\mathfrak a\pi(\mathfrak t^{r_{i+1}}N)$.
+Iterating exactly $h$ times gives
+$\pi(\mathfrak t^{r_0}N)\subseteq\mathfrak a^hF=0$.
+Thus $\mathfrak t^{r_0}N\subseteq G$, proving the result
+with $s=r_0$. Only an $R$-linear projection was used.
+\end{proof}

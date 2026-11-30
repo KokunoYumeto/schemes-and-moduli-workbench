@@ -1,0 +1,40 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{proposition}
+\label{proposition-integer-valued-analytic-freeness}
+For a domain $E$, write
+$\operatorname{Int}(E)=\{f\in\operatorname{Frac}(E)[X]:f(E)\subseteq E\}$.
+
+Let $D$ be a one-dimensional Noetherian local domain whose completion
+at its maximal ideal is a domain. Then $\operatorname{Int}(D)$ is a free
+$D$-module.
+Consequently the three conjectures in
+\cite[Conjectures~2.10, 2.15 and~2.17, pp.~11--12]{Elliott2011Closure}
+are false.
+For $D_1=\mathbf F_2[[t^2,t^3]]$ and
+$D_2=\mathbf F_2+t\mathbf F_4[[t]]$, with maximal ideal $M$ in
+either case, $X^2+X\in M\operatorname{Int}(D)$.
+\end{proposition}
+
+\begin{proof}
+Since the completion is a domain, it is reduced. Finiteness of the
+normalization follows from the analytically unramified normalization
+theorem (Algebra, Lemma~\ref{algebra-lemma-analytically-unramified-easy}(4)).
+The normalization is local by
+EGA~III, Proposition~4.3.6 \cite[pp.~132--133]{EGAIIIone}; its corrected
+completion argument is explained by
+Proposition~\ref{proposition-completion-fraction-inclusion}.
+Proposition~\ref{proposition-integer-valued-finite-local-normalization} now
+gives freeness.
+
+The two rings $D_1$ and $D_2$ are complete one-dimensional Noetherian
+local domains: they contain respectively $t^2\mathbf F_2[[t]]$ and
+$t\mathbf F_4[[t]]$, so Lemma~\ref{lemma-conductor-ring} gives the ring
+properties, and their allowed coefficient conditions are closed in
+the power-series topology. The maximal-ideal topology agrees with
+that topology: in the first case $M^n=t^{2n}\mathbf F_2[[t]]$, and in the
+second $M^n=t^n\mathbf F_4[[t]]$. Thus their completions are the rings
+themselves and are domains. The claimed identities in $M\operatorname{Int}(D)$
+are proved in Examples~\ref{example-elliott-residue-extension} and
+\ref{example-elliott-cusp}. These conclusions refute the
+three stated non-flatness conjectures.
+\end{proof}

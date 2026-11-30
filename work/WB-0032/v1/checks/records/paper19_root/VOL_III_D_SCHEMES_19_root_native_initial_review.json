@@ -1,0 +1,193 @@
+{
+  "recorded_at": "2026-11-30T08:02:50.131192+00:00",
+  "who": "/root; GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed; 2026-11-30",
+  "event": "Source-aware complete original-native-cohort read; bounded standalone repairs identified, not a final acceptance.",
+  "cohort_manifest_sha256": "b34212123b55e167b5fc39e2fc8789fc2076cdd3de6f69658f07cf43b17c9aef",
+  "sealed_receipt_sha256": "905c8243e4a97d36252a275dfb098692205fcf413c90da451a8f4ea30361771a",
+  "generator_sha256": "71db3788e39f6c75e993f5c07292ef537611f95c358e0e9c3c4607306bf83da9",
+  "generator_read": "Complete final generator read in two untruncated ranges1-250and251-end, plus complete export review and final receipt; all52manifest payload hashes/modes independently verified before checkpoint22.",
+  "paper_tex_sha256": "f69fa49d2171bd4457001b45a4821950c5a0cdd42b67a8cea4962afc59528471",
+  "units": [
+    {
+      "paper_label": "lemma-coinduction",
+      "native_label": "lemma-equivariant-coinduction",
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-coinduction.tex",
+      "sha256": "b299f34cf259df4e81d300cb74278bd5dbaaf3e6c8ce3658f9bbf3f18cff991c",
+      "actual_read_scope": "Complete final sealed original export, including every repeated local context, statement and proof; actual text output was untruncated.",
+      "finding": "Read whole local setup, statement and proof. Canonical mate, repeated-endpoint unit, triple-edge associativity and adjunction inverses retain their typed maps; no goodness or (I) was introduced."
+    },
+    {
+      "paper_label": "lemma-injectives",
+      "native_label": "lemma-equivariant-injectives",
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-injectives.tex",
+      "sha256": "4ac87b17a969da545a50ff84ba3e334393254c45ca78743d4a6bbefd3e7d8b19",
+      "actual_read_scope": "Complete final sealed original export, including every repeated local context, statement and proof; actual text output was untruncated.",
+      "finding": "Read whole file. Monicity follows from rho times the adjoint map; exact U makes Q preserve injectives. Under (I), t*J and s*t*J are injective, then summands and last vertices. Left-adjoint criterion uses enough injectives in A0. Explicit exact-nerves dependency is a useful standalone correction proposed by worker after this read."
+    },
+    {
+      "paper_label": "lemma-contraction",
+      "native_label": "lemma-equivariant-contraction",
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-contraction.tex",
+      "sha256": "e4e1f389596a83966aea34d3c8c9ece2294f18f976264601b50dd917966765c0",
+      "actual_read_scope": "Complete final sealed original export, including every repeated local context, statement and proof; actual text output was untruncated.",
+      "finding": "Read whole file. Decalage is compatible with all ordinal maps via canonical epsilon identities; signed last repetition gives the two displayed cancelling sums, including augmented degree -1. No (I) or goodness enters the contraction."
+    },
+    {
+      "paper_label": "theorem-coinduction",
+      "native_label": "theorem-equivariant-coinduction",
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/theorem-equivariant-coinduction.tex",
+      "sha256": "20cf0034bbb9471a7c6cb49fa057d53077355975e5989e8057f5c93542712586",
+      "actual_read_scope": "Complete final sealed original export, including every repeated local context, statement and proof; actual text output was untruncated.",
+      "finding": "Read whole file. Conditional boundary before Under(I) is explicit. Three supporting lemmas prove exactly the five asserted adjunction, contraction and injectivity clauses."
+    },
+    {
+      "paper_label": "lemma-exact-nerves",
+      "native_label": "lemma-equivariant-exact-nerves",
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-exact-nerves.tex",
+      "sha256": "88dc1ebd7da4c217e174f2ca34e584b1137bb747b3d0b2dc899f360ba797f41d",
+      "actual_read_scope": "Complete final sealed original export, including every repeated local context, statement and proof; actual text output was untruncated.",
+      "finding": "Read whole file. Kernels/cokernels and colimits carry the inherited action. Last or first vertex forces a nerve morphism from its degree-zero component; the other edge yields equivariance. Coproducts are levelwise."
+    },
+    {
+      "paper_label": "lemma-evaluation-adjoints",
+      "native_label": "lemma-equivariant-evaluation-adjoints",
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-evaluation-adjoints.tex",
+      "sha256": "232aa17cc965b84de0e0e4f3f0a8aab819f029af6ae0600951fb44e153d8ba9e",
+      "actual_read_scope": "Complete final sealed original export, including every repeated local context, statement and proof; actual text output was untruncated.",
+      "finding": "Read whole file. Indexed sums give the first left adjoint, finite products give the second right adjoint, with identity-simplex inverse. Goodness is the only additional standing assumption."
+    },
+    {
+      "paper_label": "lemma-mixed-model",
+      "native_label": "lemma-equivariant-mixed-model",
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-mixed-model.tex",
+      "sha256": "7e3dea1812bcc13cd5dcdc07376b46cdff4d7e6b4731ca76b64c72aad7d62e63",
+      "actual_read_scope": "Complete final sealed original export, including every repeated local context, statement and proof; actual text output was untruncated.",
+      "finding": "Read all225lines. Evaluation preserves injectives and levelwise K-injectivity proves quasi-isomorphism invariance. Under(I),NI computes the mixed derived object. Native repair needed: define C=Fun(Delta,Ab); avoid implying the raw NI model is a derived model without(I)in unused comparison context."
+    },
+    {
+      "paper_label": "lemma-telescope",
+      "native_label": "lemma-equivariant-telescope",
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-telescope.tex",
+      "sha256": "5ff584ea325f0bd596ae4faea1458a3b4dbf158e32616d4e39fb412fb38b00b8",
+      "actual_read_scope": "Complete final sealed original export, including every repeated local context, statement and proof; actual text output was untruncated.",
+      "finding": "Read all263lines. Smart truncations stabilize degreewise; 1-S has zero kernel and colimit cokernel. The stated contravariant Hom-cone sign is compatible with the differential and fixed maps. Mixed passage requires(I). Unused generic comparison context needs precise category/model wording."
+    },
+    {
+      "paper_label": "lemma-relative-comparison",
+      "native_label": "lemma-equivariant-relative-comparison",
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-relative-comparison.tex",
+      "sha256": "5d7afa80f9727389c8161b8ae04d672683e293a3a1ee58d64cbf2cee2d58f8cc",
+      "actual_read_scope": "Complete final sealed original export, including every repeated local context, statement and proof; actual text output was untruncated.",
+      "finding": "Read whole file. Cone is bounded below and termwise relatively Ext-acyclic; induction on cycles starts from zero. Finite Hom diagonals and bounded-below K-injectivity justify the canonical comparison for D- by D+."
+    },
+    {
+      "paper_label": "proposition-first-resolution",
+      "native_label": "proposition-equivariant-first-resolution",
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/proposition-equivariant-first-resolution.tex",
+      "sha256": "3685beb41c3c4874e1f5a58eefd806df68a1220d243b01fbf67ba0f2b40d6855",
+      "actual_read_scope": "Complete final sealed original export, including every repeated local context, statement and proof; actual text output was untruncated.",
+      "finding": "Read all232lines. Source strings, first-face coefficient action, append-terminal contraction, cochain sign and finite-diagonal comparison agree with V3. Native repair needed: explicitly repeat Under the same condition(I) before RHom identification, because the new local context reserves(I)for explicitly marked clauses."
+    },
+    {
+      "paper_label": "proposition-second-resolution",
+      "native_label": "proposition-equivariant-second-resolution",
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/proposition-equivariant-second-resolution.tex",
+      "sha256": "6039194289158221e89b99af947cdba00651357c11879e4a3dd74b047127172f",
+      "actual_read_scope": "Complete final sealed original export, including every repeated local context, statement and proof; actual text output was untruncated.",
+      "finding": "Read whole file. Last coefficient, unsigned prepend-zero contraction and augmented component formula agree; injectivity uses(I)and the exact evaluation adjunction. The mixed cofaces are recovered at the identity simplex."
+    },
+    {
+      "paper_label": "corollary-Ext",
+      "native_label": "lemma-equivariant-relative-Ext",
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-relative-Ext.tex",
+      "sha256": "48a2cfb02897af6c7759e8d42742def36f7d995ddb5afcf089b9af6d767d0c6e",
+      "actual_read_scope": "Complete final sealed original export, including every repeated local context, statement and proof; actual text output was untruncated.",
+      "finding": "Read whole file. Mathematical deduction is valid from the two resolutions and contraction. Native repair needed: name and reference both resolution propositions instead of the adjacency-dependent phrase The two propositions."
+    },
+    {
+      "paper_label": "lemma-derived-limit",
+      "native_label": "lemma-equivariant-derived-limit",
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-derived-limit.tex",
+      "sha256": "9d826cb92605084c20ea4014ee9786458a809d79e6be2ca535fc48e7f5e850c6",
+      "actual_read_scope": "Complete final sealed original export, including every repeated local context, statement and proof; actual text output was untruncated.",
+      "finding": "Read all102lines. Representables form a projective resolution with explicit terminal-append contraction; bounded-above K-projectivity handles unbounded targets. Hom signs give product totalization with internal-sign-weighted cosimplicial differential. Exact products are invoked only in Ab and Fun(Delta,Ab)."
+    },
+    {
+      "paper_label": "proposition-mixed-bounded",
+      "native_label": "proposition-equivariant-mixed-bounded",
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/proposition-equivariant-mixed-bounded.tex",
+      "sha256": "248deb1ab54534c53535cafd30f3b9e8777c59dac88a5b1d6e471ceddd193496",
+      "actual_read_scope": "Complete final sealed original export, including every repeated local context, statement and proof; actual text output was untruncated.",
+      "finding": "Read whole file. Equalizer gives equivariant Hom; fixed representable augmentation is the canonical map. Both indices are bounded below and finite diagonals justify row-first calculation. Native repairs: define C, identify T by the derived-limit lemma, and capitalize The after the inserted condition sentence."
+    },
+    {
+      "paper_label": "proposition-unbounded-first",
+      "native_label": "proposition-equivariant-unbounded-first",
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/proposition-equivariant-unbounded-first.tex",
+      "sha256": "0bc7719d8aaf1d65a6343a08594fc6412a0d2370f882fdf7dc854e3c3b940d24",
+      "actual_read_scope": "Complete final sealed original export, including every repeated local context, statement and proof; actual text output was untruncated.",
+      "finding": "Read whole file. Fixed I and J work simultaneously for all smart truncations. Natural cone comparisons survive exact products in Ab; mixed Rlim commutes with the same products and cones. No sums replace unbounded product diagonals. Native C definition missing in the repeated context and will be supplied."
+    },
+    {
+      "paper_label": "theorem-ordinary",
+      "native_label": "theorem-equivariant-ordinary-Hom",
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/theorem-equivariant-ordinary-Hom.tex",
+      "sha256": "78d348a2679fdc3eef1e5bb9f8bbfdcac9c8c911f37cf69a472ff69e19bd4c8a",
+      "actual_read_scope": "Complete final sealed original export, including every repeated local context, statement and proof; actual text output was untruncated.",
+      "finding": "Read whole file. Both ordinary maps follow from unbounded-first; Ext and fully faithful D+/Db conclusions are correctly deduced. Generic ordinary-comparison context should name its target category explicitly."
+    },
+    {
+      "paper_label": "theorem-mixed",
+      "native_label": "theorem-equivariant-mixed-Hom",
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/theorem-equivariant-mixed-Hom.tex",
+      "sha256": "5020d07a9ef84ce9bbbe34012f28d567a5ecf15ccb474a3cbd2ea13b6bc679cb",
+      "actual_read_scope": "Complete final sealed original export, including every repeated local context, statement and proof; actual text output was untruncated.",
+      "finding": "Read all218lines. Product model, augmentation and first-quadrant spectral sequence agree with V3, including (-1)^q d1. Native repairs: name unbounded-first in the opening proof sentence, capitalize The after(I), and define delta explicitly beside the product differential."
+    },
+    {
+      "paper_label": "lemma-essential-image",
+      "native_label": "lemma-equivariant-essential-image",
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-essential-image.tex",
+      "sha256": "c6b73ae7a6c22f436275bc5bfddf9c98e8eeccd093f646e7b3267d9e44054d66",
+      "actual_read_scope": "Complete final sealed original export, including every repeated local context, statement and proof; actual text output was untruncated.",
+      "finding": "Read all88finalsealedlines. Arbitrary abelian categories need only a bounded roof to represent the lifted morphism. Cone differential has negative off-diagonal term; the given cochain section recovers the positive connecting map. Finite induction lifts the bounded truncation triangle."
+    },
+    {
+      "paper_label": "theorem-images",
+      "native_label": "theorem-equivariant-bounded-images",
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/theorem-equivariant-bounded-images.tex",
+      "sha256": "bbfd2d2ba10ca588cf76059192c297fe2bddd89e0e2095a8bb482f813f1cda66",
+      "actual_read_scope": "Complete final sealed original export, including every repeated local context, statement and proof; actual text output was untruncated.",
+      "finding": "Read whole file. Exactness and full faithfulness feed the abstract bounded-image lemma. Native capitalization repair An after the inserted(I)sentence; no theorem extension."
+    },
+    {
+      "paper_label": "lemma-slice-mates",
+      "native_label": "lemma-equivariant-slice-mates",
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-slice-mates.tex",
+      "sha256": "2d34b7cc1574de99d877d7f04563be9d4a6f091a161a854f8a84856a4e45ad02",
+      "actual_read_scope": "Complete final sealed original export, including every repeated local context, statement and proof; actual text output was untruncated.",
+      "finding": "Read all199lines. Exact module dependent sums are cited at the two pinned native labels. Internal nerve fiber products identify indexing fibers, and evaluation identifies the base-change transformation as the canonical mate, without enough-points or flatness assumptions."
+    },
+    {
+      "paper_label": "theorem-actions",
+      "native_label": "theorem-equivariant-slice-actions",
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/theorem-equivariant-slice-actions.tex",
+      "sha256": "b09951fd29c5247fe2992df59a87991eae3d0fe6990f5f973ce7b8144fdc140f",
+      "actual_read_scope": "Complete final sealed original export, including every repeated local context, statement and proof; actual text output was untruncated.",
+      "finding": "Read all244lines. Scheme objects and their action define the internal groupoid in the big fppf topos; slice-mates proves all hypotheses. Expanded ordinary/mixed/Ext/spectral/essential-image conclusions match B-D, with no QCoh or constructible identification."
+    },
+    {
+      "paper_label": "example-point",
+      "native_label": "example-equivariant-contractions",
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/example-equivariant-contractions.tex",
+      "sha256": "4b3eeb9c83007ba9dd077849eada0a54ffe8e5df565f9d84dc6c3763339667e0",
+      "actual_read_scope": "Complete final sealed original export, including every repeated local context, statement and proof; actual text output was untruncated.",
+      "finding": "Read all189lines. Constant complex checks alternating differentials but not odd contraction signs. The [1]-category calculation gives h1=(-b,-c), witnesses failure without its minus sign, and verifies degree-one identity with h2."
+    }
+  ],
+  "interpretation": "All22proof texts read; this is not22fresh statement-only reconstructions and is not a formal/computational certificate. Original manuscript had already received complete mathematical and20-page visual review. The current findings concern standalone export context and names.",
+  "next_gate": "Read the complete bounded successor delta and verify changed bytes plus unchanged-unit hashes; independent worker final-native read and actual upstream210assembly remain separate.",
+  "central_mutations": 0,
+  "final_native_accepted": false,
+  "original_seal_modified": false
+}

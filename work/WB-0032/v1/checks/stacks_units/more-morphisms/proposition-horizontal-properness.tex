@@ -1,0 +1,53 @@
+% Original text by this volume; CC0-1.0. Known inputs remain cited.
+\begin{proposition}
+\label{proposition-horizontal-properness}
+Let $(A,I)$ be a Noetherian henselian ring pair.
+Let $Y$ be integral, separated and of finite type over $A$,
+and suppose its generic point is outside $Y_I=Y\times_A A/I$.
+If every closed point of $Y$ lies in $Y_I$, then $Y$ is proper
+over $A$.
+\end{proposition}
+
+\begin{proof}
+Nagata compactification (Flat, Theorem~\ref{flat-theorem-nagata}) embeds $Y$
+as an open subscheme of a proper $A$-scheme. Replacing the
+compactification by the reduced closure of $Y$, call it
+$\overline Y$, makes it integral with $Y$ dense.
+Suppose the boundary $D=\overline Y\setminus Y$ is nonempty.
+Its proper image in $\operatorname{Spec} A$ is closed and nonempty, so
+contains a maximal ideal $\mathfrak n$. Every maximal ideal
+contains $I$. Choose a closed point $z$ of the nonempty fibre
+$D_{\mathfrak n}$. It is closed in $\overline Y$ and lies in
+$\overline Y_I$.
+
+The local ring $B=\mathcal O_{\overline Y,z}$ is a Noetherian domain.
+Its boundary ideal contains a nonzero element $g$: the generic
+point lies in $Y$. Some element of $I$ has nonzero image $f$
+in $B$: the generic point is outside $\overline Y_I$.
+Thus $h=fg$ is a nonzero element of the maximal ideal of $B$.
+Apply Lemma~\ref{lemma-local-curve-avoidance}, obtaining a prime
+$\mathfrak p$ avoiding $h$. Let $c$ be the corresponding point
+of $\overline Y$, and let $C$ be its reduced closure.
+Then $C$ is integral and proper over $A$, contains $z$, and
+its generic point $c$ lies in $Y\setminus Y_I$.
+
+The local ring of $C$ at $z$ is $B/\mathfrak p$.
+Since $f\in I$ and
+$\sqrt{\mathfrak p+(h)}=\mathfrak m_B$, the closed fibre
+$C_I$ has dimension zero at $z$. In a Noetherian scheme a
+closed point with zero-dimensional local ring is isolated:
+it is a zero-dimensional irreducible component, and removing
+the finitely many other components gives its open singleton.
+Thus $\{z\}$ is open and closed in $C_I$.
+The proper henselian connectedness theorem
+(\'Etale Cohomology,
+Lemma~\ref{etale-cohomology-lemma-zariski-h0-proper-over-henselian-pair})
+implies that $C_I$ is connected,
+because $C$ is integral. Therefore $|C_I|=\{z\}$.
+
+Now $C\cap Y$ is a nonempty closed subset of $Y$ and is
+disjoint from $Y_I$, since $z\notin Y$.
+A nonempty closed subset of a Noetherian scheme has a closed
+point. Such a point is closed in $Y$ and lies outside $Y_I$,
+contradicting the hypothesis. The boundary is empty.
+\end{proof}

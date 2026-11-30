@@ -1,0 +1,13 @@
+{
+  "original_source_files_unchanged": true,
+  "copy_only_changed_upstream_files": [
+    "Makefile",
+    "chapters.tex",
+    "preamble.tex"
+  ],
+  "makefile_original_sha256": "416f12a2d33e065e2011966b1f82f633942aa8543f464a48c97f4f0e7f31810c",
+  "makefile_registered_copy_sha256": "067fa78dec568fec60f3710951b99a99527bbf5874591d3bf07a816020c263a9",
+  "original_my_bib_unchanged": true,
+  "registration_after": "stacks-introduction",
+  "new_chapter": "vol-iii-d-schemes"
+}

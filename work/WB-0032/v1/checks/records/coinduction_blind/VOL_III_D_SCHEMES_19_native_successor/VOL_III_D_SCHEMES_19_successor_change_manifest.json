@@ -1,0 +1,377 @@
+{
+  "created_at_utc": "2026-11-30 08:08:22 UTC",
+  "status": "CANDIDATE; not final acceptance or build receipt",
+  "original_manifest_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/VOL_III_D_SCHEMES_19_native_SHA256SUMS.txt",
+  "original_manifest_sha256": "b34212123b55e167b5fc39e2fc8789fc2076cdd3de6f69658f07cf43b17c9aef",
+  "source_V3_sha256": "f69fa49d2171bd4457001b45a4821950c5a0cdd42b67a8cea4962afc59528471",
+  "generator_sha256": "eb7ae6f1c3a9850ba0ad15d3d05c55986b82c27ba76be3df79fa33b5f572565b",
+  "unit_count": 22,
+  "changed_unit_count": 12,
+  "unchanged_original_path_count": 10,
+  "unique_anchor_count": 272,
+  "unique_equation_anchor_count": 250,
+  "removed_unused_anchors": [
+    "equation-equivariant-mixed-model-canonical-ordinary",
+    "equation-equivariant-mixed-model-chi-first",
+    "equation-equivariant-mixed-model-chi-second",
+    "equation-equivariant-mixed-model-kappa",
+    "equation-equivariant-telescope-canonical-ordinary",
+    "equation-equivariant-telescope-chi-first",
+    "equation-equivariant-telescope-chi-second",
+    "equation-equivariant-telescope-kappa"
+  ],
+  "removed_anchor_references_checked_across_all_original_units": 0,
+  "all_effective_references_resolved": true,
+  "proof_dependency_graph_acyclic": true,
+  "mathematical_scope_change": false,
+  "sealed_input_files_changed": false,
+  "central_records_homes_or_accepted_units_written": false,
+  "changes": [
+    {
+      "change_id": "I-RHOM",
+      "native_label": "proposition-equivariant-first-resolution",
+      "reason": "Repeat the inherited (I) for the derived-Hom clause while retaining the unconditional resolution clause.",
+      "before": "There is a natural identification\n",
+      "after": "Under the same condition \\textup{(I)}, there is a natural identification\n"
+    },
+    {
+      "change_id": "EXT-PREREQUISITES",
+      "native_label": "lemma-equivariant-relative-Ext",
+      "reason": "Replace manuscript adjacency by explicit native prerequisite references.",
+      "before": "The two propositions identify the two derived Hom\n",
+      "after": "Propositions~\\ref{proposition-equivariant-first-resolution} and\n\\ref{proposition-equivariant-second-resolution} identify the two derived Hom\n"
+    },
+    {
+      "change_id": "INJECTIVES-EXACT",
+      "native_label": "lemma-equivariant-injectives",
+      "reason": "Name the unconditional abelian-category and exact-forgetful prerequisite.",
+      "before": "\\begin{proof}\nChoose a monomorphism",
+      "after": "\\begin{proof}\nBy Lemma~\\ref{lemma-equivariant-exact-nerves}, $\\mathcal{A}$ is\nabelian and $U$ is exact. Choose a monomorphism"
+    },
+    {
+      "change_id": "REMOVE-UNUSED-MAPS-lemma-equivariant-mixed-model",
+      "native_label": "lemma-equivariant-mixed-model",
+      "reason": "Remove unused ORD/KAPPA context; raw NI is only asserted to be a derived mixed model under (I). Every removed anchor has zero references in all 22 original units.",
+      "before": "For an exact functor $\\Phi$ between the categories below, the\ncanonical derived Hom comparison is represented, using a\nbounded-below injective representative $I$ of $F$ and an injective\nreplacement $\\Phi I\\to J$, by\n\\begin{equation}\n\\label{equation-equivariant-mixed-model-canonical-ordinary}\n \\operatorname{Hom}_{\\mathcal{A}}^\\bullet(E,I)\\longrightarrow\n \\operatorname{Hom}_{\\mathcal D}^\\bullet(\\Phi E,\\Phi I)\n \\longrightarrow\\operatorname{Hom}_{\\mathcal D}^\\bullet(\\Phi E,J).\n\\end{equation}\nIn particular the two nerve comparisons are the maps\n\\begin{align}\n {R\\operatorname{Hom}}_{\\mathcal{A}}(E,F)&\\longrightarrow\n{R\\operatorname{Hom}}_{\\mathcal{B}}(NE,NF),\n\\label{equation-equivariant-mixed-model-chi-first}\n\\\\\n {R\\operatorname{Hom}}_{\\mathcal{A}}(E,F)&\\longrightarrow\n {R\\operatorname{Hom}}_{\\mathcal{B}^{\\mathrm o}}(N^{\\mathrm o}E,N^{\\mathrm\no}F).\n\\label{equation-equivariant-mixed-model-chi-second}\n\\end{align}\n\nFor $E\\in D(\\mathcal{A})$ and $F\\in D^+(\\mathcal{A})$, with $I$ a\nbounded-below injective representative of $F$, the mixed\ncomparison denotes the canonical augmentation\n\\begin{equation}\n\\label{equation-equivariant-mixed-model-kappa}\n \\kappa:{R\\operatorname{Hom}}_{\\mathcal{A}}(E,F)\\longrightarrow\n {R\\!\\varprojlim}_{\\Delta}{R\\operatorname{Hom}}^!(N^{\\mathrm o}E,NF).\n\\end{equation}\non the internal Hom model it places an equivariant family in\ncosimplicial degree zero and zero in the other degrees.\nThe symbol ${R\\!\\varprojlim}_\\Delta$ denotes the unbounded right-derived\nlimit in $\\operatorname{Fun}(\\Delta,\\mathbf{Ab})$, not a limit of Ext groups.\n",
+      "after": ""
+    },
+    {
+      "change_id": "REMOVE-UNUSED-MAPS-lemma-equivariant-telescope",
+      "native_label": "lemma-equivariant-telescope",
+      "reason": "Remove unused ORD/KAPPA context; raw NI is only asserted to be a derived mixed model under (I). Every removed anchor has zero references in all 22 original units.",
+      "before": "For an exact functor $\\Phi$ between the categories below, the\ncanonical derived Hom comparison is represented, using a\nbounded-below injective representative $I$ of $F$ and an injective\nreplacement $\\Phi I\\to J$, by\n\\begin{equation}\n\\label{equation-equivariant-telescope-canonical-ordinary}\n \\operatorname{Hom}_{\\mathcal{A}}^\\bullet(E,I)\\longrightarrow\n \\operatorname{Hom}_{\\mathcal D}^\\bullet(\\Phi E,\\Phi I)\n \\longrightarrow\\operatorname{Hom}_{\\mathcal D}^\\bullet(\\Phi E,J).\n\\end{equation}\nIn particular the two nerve comparisons are the maps\n\\begin{align}\n {R\\operatorname{Hom}}_{\\mathcal{A}}(E,F)&\\longrightarrow\n{R\\operatorname{Hom}}_{\\mathcal{B}}(NE,NF),\n\\label{equation-equivariant-telescope-chi-first}\n\\\\\n {R\\operatorname{Hom}}_{\\mathcal{A}}(E,F)&\\longrightarrow\n {R\\operatorname{Hom}}_{\\mathcal{B}^{\\mathrm o}}(N^{\\mathrm o}E,N^{\\mathrm\no}F).\n\\label{equation-equivariant-telescope-chi-second}\n\\end{align}\n\nFor $E\\in D(\\mathcal{A})$ and $F\\in D^+(\\mathcal{A})$, with $I$ a\nbounded-below injective representative of $F$, the mixed\ncomparison denotes the canonical augmentation\n\\begin{equation}\n\\label{equation-equivariant-telescope-kappa}\n \\kappa:{R\\operatorname{Hom}}_{\\mathcal{A}}(E,F)\\longrightarrow\n {R\\!\\varprojlim}_{\\Delta}{R\\operatorname{Hom}}^!(N^{\\mathrm o}E,NF).\n\\end{equation}\non the internal Hom model it places an equivariant family in\ncosimplicial degree zero and zero in the other degrees.\nThe symbol ${R\\!\\varprojlim}_\\Delta$ denotes the unbounded right-derived\nlimit in $\\operatorname{Fun}(\\Delta,\\mathbf{Ab})$, not a limit of Ext groups.\n",
+      "after": ""
+    },
+    {
+      "change_id": "ORD-TYPING-proposition-equivariant-mixed-bounded",
+      "native_label": "proposition-equivariant-mixed-bounded",
+      "reason": "Bind the target category, functor, variables, and bounded-below replacement in the canonical-map definition.",
+      "before": "For an exact functor $\\Phi$ between the categories below, the\ncanonical derived Hom comparison is represented, using a\nbounded-below injective representative $I$ of $F$ and an injective\nreplacement $\\Phi I\\to J$, by\n",
+      "after": "For an exact functor $\\Phi:\\mathcal{A}\\to\\mathcal D$, where\n$\\mathcal D$ is an abelian category with enough injectives, the\ncanonical derived Hom comparison for $E\\in D(\\mathcal{A})$ and\n$F\\in D^+(\\mathcal{A})$ is represented using a bounded-below\ninjective representative $I$ of $F$ and a bounded-below injective\nreplacement $\\Phi I\\to J$ by\n"
+    },
+    {
+      "change_id": "ORD-TYPING-proposition-equivariant-unbounded-first",
+      "native_label": "proposition-equivariant-unbounded-first",
+      "reason": "Bind the target category, functor, variables, and bounded-below replacement in the canonical-map definition.",
+      "before": "For an exact functor $\\Phi$ between the categories below, the\ncanonical derived Hom comparison is represented, using a\nbounded-below injective representative $I$ of $F$ and an injective\nreplacement $\\Phi I\\to J$, by\n",
+      "after": "For an exact functor $\\Phi:\\mathcal{A}\\to\\mathcal D$, where\n$\\mathcal D$ is an abelian category with enough injectives, the\ncanonical derived Hom comparison for $E\\in D(\\mathcal{A})$ and\n$F\\in D^+(\\mathcal{A})$ is represented using a bounded-below\ninjective representative $I$ of $F$ and a bounded-below injective\nreplacement $\\Phi I\\to J$ by\n"
+    },
+    {
+      "change_id": "ORD-TYPING-theorem-equivariant-ordinary-Hom",
+      "native_label": "theorem-equivariant-ordinary-Hom",
+      "reason": "Bind the target category, functor, variables, and bounded-below replacement in the canonical-map definition.",
+      "before": "For an exact functor $\\Phi$ between the categories below, the\ncanonical derived Hom comparison is represented, using a\nbounded-below injective representative $I$ of $F$ and an injective\nreplacement $\\Phi I\\to J$, by\n",
+      "after": "For an exact functor $\\Phi:\\mathcal{A}\\to\\mathcal D$, where\n$\\mathcal D$ is an abelian category with enough injectives, the\ncanonical derived Hom comparison for $E\\in D(\\mathcal{A})$ and\n$F\\in D^+(\\mathcal{A})$ is represented using a bounded-below\ninjective representative $I$ of $F$ and a bounded-below injective\nreplacement $\\Phi I\\to J$ by\n"
+    },
+    {
+      "change_id": "ORD-TYPING-theorem-equivariant-mixed-Hom",
+      "native_label": "theorem-equivariant-mixed-Hom",
+      "reason": "Bind the target category, functor, variables, and bounded-below replacement in the canonical-map definition.",
+      "before": "For an exact functor $\\Phi$ between the categories below, the\ncanonical derived Hom comparison is represented, using a\nbounded-below injective representative $I$ of $F$ and an injective\nreplacement $\\Phi I\\to J$, by\n",
+      "after": "For an exact functor $\\Phi:\\mathcal{A}\\to\\mathcal D$, where\n$\\mathcal D$ is an abelian category with enough injectives, the\ncanonical derived Hom comparison for $E\\in D(\\mathcal{A})$ and\n$F\\in D^+(\\mathcal{A})$ is represented using a bounded-below\ninjective representative $I$ of $F$ and a bounded-below injective\nreplacement $\\Phi I\\to J$ by\n"
+    },
+    {
+      "change_id": "ORD-TYPING-theorem-equivariant-bounded-images",
+      "native_label": "theorem-equivariant-bounded-images",
+      "reason": "Bind the target category, functor, variables, and bounded-below replacement in the canonical-map definition.",
+      "before": "For an exact functor $\\Phi$ between the categories below, the\ncanonical derived Hom comparison is represented, using a\nbounded-below injective representative $I$ of $F$ and an injective\nreplacement $\\Phi I\\to J$, by\n",
+      "after": "For an exact functor $\\Phi:\\mathcal{A}\\to\\mathcal D$, where\n$\\mathcal D$ is an abelian category with enough injectives, the\ncanonical derived Hom comparison for $E\\in D(\\mathcal{A})$ and\n$F\\in D^+(\\mathcal{A})$ is represented using a bounded-below\ninjective representative $I$ of $F$ and a bounded-below injective\nreplacement $\\Phi I\\to J$ by\n"
+    },
+    {
+      "change_id": "ORD-TYPING-theorem-equivariant-slice-actions",
+      "native_label": "theorem-equivariant-slice-actions",
+      "reason": "Bind the target category, functor, variables, and bounded-below replacement in the canonical-map definition.",
+      "before": "For an exact functor $\\Phi$ between the categories below, the\ncanonical derived Hom comparison is represented, using a\nbounded-below injective representative $I$ of $F$ and an injective\nreplacement $\\Phi I\\to J$, by\n",
+      "after": "For an exact functor $\\Phi:\\mathcal{A}\\to\\mathcal D$, where\n$\\mathcal D$ is an abelian category with enough injectives, the\ncanonical derived Hom comparison for $E\\in D(\\mathcal{A})$ and\n$F\\in D^+(\\mathcal{A})$ is represented using a bounded-below\ninjective representative $I$ of $F$ and a bounded-below injective\nreplacement $\\Phi I\\to J$ by\n"
+    },
+    {
+      "change_id": "C-DEFINITION-lemma-equivariant-mixed-model",
+      "native_label": "lemma-equivariant-mixed-model",
+      "reason": "Define the category symbol used in this standalone statement or proof.",
+      "before": "For a complex $A'$ in $\\mathcal{B}^{\\mathrm o}$ and a complex $B'$ in\n",
+      "after": "Write $\\mathcal{C}=\\operatorname{Fun}(\\Delta,\\mathbf{Ab})$ for\nthe category of cosimplicial abelian groups.\n\nFor a complex $A'$ in $\\mathcal{B}^{\\mathrm o}$ and a complex $B'$ in\n"
+    },
+    {
+      "change_id": "C-DEFINITION-proposition-equivariant-mixed-bounded",
+      "native_label": "proposition-equivariant-mixed-bounded",
+      "reason": "Define the category symbol used in this standalone statement or proof.",
+      "before": "For a complex $A'$ in $\\mathcal{B}^{\\mathrm o}$ and a complex $B'$ in\n",
+      "after": "Write $\\mathcal{C}=\\operatorname{Fun}(\\Delta,\\mathbf{Ab})$ for\nthe category of cosimplicial abelian groups.\n\nFor a complex $A'$ in $\\mathcal{B}^{\\mathrm o}$ and a complex $B'$ in\n"
+    },
+    {
+      "change_id": "C-DEFINITION-proposition-equivariant-unbounded-first",
+      "native_label": "proposition-equivariant-unbounded-first",
+      "reason": "Define the category symbol used in this standalone statement or proof.",
+      "before": "For a complex $A'$ in $\\mathcal{B}^{\\mathrm o}$ and a complex $B'$ in\n",
+      "after": "Write $\\mathcal{C}=\\operatorname{Fun}(\\Delta,\\mathbf{Ab})$ for\nthe category of cosimplicial abelian groups.\n\nFor a complex $A'$ in $\\mathcal{B}^{\\mathrm o}$ and a complex $B'$ in\n"
+    },
+    {
+      "change_id": "GENERIC-PHI",
+      "native_label": "lemma-equivariant-relative-comparison",
+      "reason": "Retain the arbitrary exact-functor scope of this generic criterion.",
+      "before": "represents the nerve-induced map independently of the\nrepresentatives",
+      "after": "represents the map induced by $\\Phi$ independently of the\nrepresentatives"
+    },
+    {
+      "change_id": "BOUNDED-CAPITAL",
+      "native_label": "proposition-equivariant-mixed-bounded",
+      "reason": "Capitalize the sentence after the independently stated hypotheses.",
+      "before": "the map $\\kappa$ in \\eqref{equation-equivariant-mixed-bounded-kappa}",
+      "after": "The map $\\kappa$ in \\eqref{equation-equivariant-mixed-bounded-kappa}"
+    },
+    {
+      "change_id": "T-PREREQUISITE",
+      "native_label": "proposition-equivariant-mixed-bounded",
+      "reason": "Introduce the actual projective resolution before using its augmentation.",
+      "before": "The augmentation $T\\to\\underline{\\mathbf{Z}}$ induces\n",
+      "after": "Let $T\\to\\underline{\\mathbf{Z}}$ be the augmented projective\nresolution in Lemma~\\ref{lemma-equivariant-derived-limit}.\nIts augmentation induces\n"
+    },
+    {
+      "change_id": "UNBOUNDED-EXACT",
+      "native_label": "proposition-equivariant-unbounded-first",
+      "reason": "Name the exact full-faithfulness prerequisite of the generic comparison criterion.",
+      "before": "For every $N$ the comparison is an isomorphism by\n",
+      "after": "Both nerves are exact and fully faithful by\nLemma~\\ref{lemma-equivariant-exact-nerves}. For every $N$ the\ncomparison is an isomorphism by\n"
+    },
+    {
+      "change_id": "MIXED-CAPITAL",
+      "native_label": "theorem-equivariant-mixed-Hom",
+      "reason": "Capitalize the sentence after the independently stated hypotheses.",
+      "before": "condition \\textup{(I)}. the\ncanonical\n",
+      "after": "condition \\textup{(I)}. The\ncanonical\n"
+    },
+    {
+      "change_id": "MIXED-PREREQUISITE",
+      "native_label": "theorem-equivariant-mixed-Hom",
+      "reason": "Name the arbitrary-first-argument proposition after splitting the shared manuscript proof.",
+      "before": "of the proposition. Its product model and\n",
+      "after": "of Proposition~\\ref{proposition-equivariant-unbounded-first}.\nIts product model and\n"
+    },
+    {
+      "change_id": "DELTA-DEFINITION",
+      "native_label": "theorem-equivariant-mixed-Hom",
+      "reason": "Define the differential symbol used in the product-total formula.",
+      "before": "The right side of \\eqref{equation-equivariant-mixed-kappa} is computed by\n",
+      "after": "Put $\\delta=\\sum_i(-1)^i d^i$ for the alternating coface differential.\nThe right side of \\eqref{equation-equivariant-mixed-kappa} is computed by\n"
+    },
+    {
+      "change_id": "IMAGES-CAPITAL",
+      "native_label": "theorem-equivariant-bounded-images",
+      "reason": "Capitalize the sentence after the independently stated hypotheses.",
+      "before": "condition \\textup{(I)}. an\nobject\n",
+      "after": "condition \\textup{(I)}. An\nobject\n"
+    },
+    {
+      "change_id": "SPECTRAL-NOUN",
+      "native_label": "theorem-equivariant-slice-actions",
+      "reason": "Preserve the manuscript conclusion that this is a spectral sequence.",
+      "before": "For modules $M,F$, there is a natural convergent sequence\n",
+      "after": "For modules $M,F$, there is a natural convergent spectral sequence\n"
+    },
+    {
+      "change_id": "SPECTRAL-PROOF-ANCHOR",
+      "native_label": "theorem-equivariant-slice-actions",
+      "reason": "The proof invokes Theorem C’s spectral equation, not its own cloned conclusion.",
+      "before": "categories into \\eqref{equation-equivariant-actions-spectral}\n",
+      "after": "categories into \\eqref{equation-equivariant-mixed-spectral}\n"
+    }
+  ],
+  "unit_bindings": [
+    {
+      "native_label": "lemma-equivariant-coinduction",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-coinduction.tex",
+      "original_unit_sha256": "b299f34cf259df4e81d300cb74278bd5dbaaf3e6c8ce3658f9bbf3f18cff991c",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-coinduction.tex",
+      "unit_sha256": "b299f34cf259df4e81d300cb74278bd5dbaaf3e6c8ce3658f9bbf3f18cff991c",
+      "successor_changed": false
+    },
+    {
+      "native_label": "lemma-equivariant-injectives",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-injectives.tex",
+      "original_unit_sha256": "4ac87b17a969da545a50ff84ba3e334393254c45ca78743d4a6bbefd3e7d8b19",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/lemma-equivariant-injectives.tex",
+      "unit_sha256": "1cad5c7be50c31b45bbe4f9bfe5d27b953df74dabeb6b2a53b42ece4e6a90100",
+      "successor_changed": true
+    },
+    {
+      "native_label": "lemma-equivariant-contraction",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-contraction.tex",
+      "original_unit_sha256": "e4e1f389596a83966aea34d3c8c9ece2294f18f976264601b50dd917966765c0",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-contraction.tex",
+      "unit_sha256": "e4e1f389596a83966aea34d3c8c9ece2294f18f976264601b50dd917966765c0",
+      "successor_changed": false
+    },
+    {
+      "native_label": "theorem-equivariant-coinduction",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/theorem-equivariant-coinduction.tex",
+      "original_unit_sha256": "20cf0034bbb9471a7c6cb49fa057d53077355975e5989e8057f5c93542712586",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/theorem-equivariant-coinduction.tex",
+      "unit_sha256": "20cf0034bbb9471a7c6cb49fa057d53077355975e5989e8057f5c93542712586",
+      "successor_changed": false
+    },
+    {
+      "native_label": "lemma-equivariant-exact-nerves",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-exact-nerves.tex",
+      "original_unit_sha256": "88dc1ebd7da4c217e174f2ca34e584b1137bb747b3d0b2dc899f360ba797f41d",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-exact-nerves.tex",
+      "unit_sha256": "88dc1ebd7da4c217e174f2ca34e584b1137bb747b3d0b2dc899f360ba797f41d",
+      "successor_changed": false
+    },
+    {
+      "native_label": "lemma-equivariant-evaluation-adjoints",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-evaluation-adjoints.tex",
+      "original_unit_sha256": "232aa17cc965b84de0e0e4f3f0a8aab819f029af6ae0600951fb44e153d8ba9e",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-evaluation-adjoints.tex",
+      "unit_sha256": "232aa17cc965b84de0e0e4f3f0a8aab819f029af6ae0600951fb44e153d8ba9e",
+      "successor_changed": false
+    },
+    {
+      "native_label": "lemma-equivariant-mixed-model",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-mixed-model.tex",
+      "original_unit_sha256": "7e3dea1812bcc13cd5dcdc07376b46cdff4d7e6b4731ca76b64c72aad7d62e63",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/lemma-equivariant-mixed-model.tex",
+      "unit_sha256": "7cc72136101a93a50677d276b9e97ddbb4badd119b2fbcf20dc03828869f108f",
+      "successor_changed": true
+    },
+    {
+      "native_label": "lemma-equivariant-telescope",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-telescope.tex",
+      "original_unit_sha256": "5ff584ea325f0bd596ae4faea1458a3b4dbf158e32616d4e39fb412fb38b00b8",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/lemma-equivariant-telescope.tex",
+      "unit_sha256": "4ac8a4465380de18561ac00c84900ab606a24be5ee0e88802579254046e455dc",
+      "successor_changed": true
+    },
+    {
+      "native_label": "lemma-equivariant-relative-comparison",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-relative-comparison.tex",
+      "original_unit_sha256": "5d7afa80f9727389c8161b8ae04d672683e293a3a1ee58d64cbf2cee2d58f8cc",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/lemma-equivariant-relative-comparison.tex",
+      "unit_sha256": "829be131781442fbb6c48c7daa31353372c43a4f716aabc6cfc1fea96d8d2d24",
+      "successor_changed": true
+    },
+    {
+      "native_label": "proposition-equivariant-first-resolution",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/proposition-equivariant-first-resolution.tex",
+      "original_unit_sha256": "3685beb41c3c4874e1f5a58eefd806df68a1220d243b01fbf67ba0f2b40d6855",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/proposition-equivariant-first-resolution.tex",
+      "unit_sha256": "1f8412700059a847a23905b3dfa317847a11c294d155746213bf093902f58699",
+      "successor_changed": true
+    },
+    {
+      "native_label": "proposition-equivariant-second-resolution",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/proposition-equivariant-second-resolution.tex",
+      "original_unit_sha256": "6039194289158221e89b99af947cdba00651357c11879e4a3dd74b047127172f",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/proposition-equivariant-second-resolution.tex",
+      "unit_sha256": "6039194289158221e89b99af947cdba00651357c11879e4a3dd74b047127172f",
+      "successor_changed": false
+    },
+    {
+      "native_label": "lemma-equivariant-relative-Ext",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-relative-Ext.tex",
+      "original_unit_sha256": "48a2cfb02897af6c7759e8d42742def36f7d995ddb5afcf089b9af6d767d0c6e",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/lemma-equivariant-relative-Ext.tex",
+      "unit_sha256": "b0e70df614684afe50a44b7476b28d84baab14092fbe3cd913e939622ec4aff4",
+      "successor_changed": true
+    },
+    {
+      "native_label": "lemma-equivariant-derived-limit",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-derived-limit.tex",
+      "original_unit_sha256": "9d826cb92605084c20ea4014ee9786458a809d79e6be2ca535fc48e7f5e850c6",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-derived-limit.tex",
+      "unit_sha256": "9d826cb92605084c20ea4014ee9786458a809d79e6be2ca535fc48e7f5e850c6",
+      "successor_changed": false
+    },
+    {
+      "native_label": "proposition-equivariant-mixed-bounded",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/proposition-equivariant-mixed-bounded.tex",
+      "original_unit_sha256": "248deb1ab54534c53535cafd30f3b9e8777c59dac88a5b1d6e471ceddd193496",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/proposition-equivariant-mixed-bounded.tex",
+      "unit_sha256": "38c5345f2a16a8997f1e85ebc1f3549b9746a36da0a49ee5c1d8ffeae54acbbe",
+      "successor_changed": true
+    },
+    {
+      "native_label": "proposition-equivariant-unbounded-first",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/proposition-equivariant-unbounded-first.tex",
+      "original_unit_sha256": "0bc7719d8aaf1d65a6343a08594fc6412a0d2370f882fdf7dc854e3c3b940d24",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/proposition-equivariant-unbounded-first.tex",
+      "unit_sha256": "e92968a491b849b24d05b23d215f3a16b44c462b637f5d6a9b6feadf8bb53802",
+      "successor_changed": true
+    },
+    {
+      "native_label": "theorem-equivariant-ordinary-Hom",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/theorem-equivariant-ordinary-Hom.tex",
+      "original_unit_sha256": "78d348a2679fdc3eef1e5bb9f8bbfdcac9c8c911f37cf69a472ff69e19bd4c8a",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/theorem-equivariant-ordinary-Hom.tex",
+      "unit_sha256": "773e774765bce09369cce286dd7f313aca1ac7043817e754987eae82c29d833c",
+      "successor_changed": true
+    },
+    {
+      "native_label": "theorem-equivariant-mixed-Hom",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/theorem-equivariant-mixed-Hom.tex",
+      "original_unit_sha256": "5020d07a9ef84ce9bbbe34012f28d567a5ecf15ccb474a3cbd2ea13b6bc679cb",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/theorem-equivariant-mixed-Hom.tex",
+      "unit_sha256": "37cff47924b0e5ed99ad1651eba78a26ee0456dc21a61deb057ad0480d7e52b3",
+      "successor_changed": true
+    },
+    {
+      "native_label": "lemma-equivariant-essential-image",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-essential-image.tex",
+      "original_unit_sha256": "c6b73ae7a6c22f436275bc5bfddf9c98e8eeccd093f646e7b3267d9e44054d66",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-essential-image.tex",
+      "unit_sha256": "c6b73ae7a6c22f436275bc5bfddf9c98e8eeccd093f646e7b3267d9e44054d66",
+      "successor_changed": false
+    },
+    {
+      "native_label": "theorem-equivariant-bounded-images",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/theorem-equivariant-bounded-images.tex",
+      "original_unit_sha256": "bbfd2d2ba10ca588cf76059192c297fe2bddd89e0e2095a8bb482f813f1cda66",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/theorem-equivariant-bounded-images.tex",
+      "unit_sha256": "8a59d9c34fbd5f090e280d9a0babcbcc37dc3225e943b67df6e0400cefa79233",
+      "successor_changed": true
+    },
+    {
+      "native_label": "lemma-equivariant-slice-mates",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-slice-mates.tex",
+      "original_unit_sha256": "2d34b7cc1574de99d877d7f04563be9d4a6f091a161a854f8a84856a4e45ad02",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-slice-mates.tex",
+      "unit_sha256": "2d34b7cc1574de99d877d7f04563be9d4a6f091a161a854f8a84856a4e45ad02",
+      "successor_changed": false
+    },
+    {
+      "native_label": "theorem-equivariant-slice-actions",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/theorem-equivariant-slice-actions.tex",
+      "original_unit_sha256": "b09951fd29c5247fe2992df59a87991eae3d0fe6990f5f973ce7b8144fdc140f",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/theorem-equivariant-slice-actions.tex",
+      "unit_sha256": "c03114036f120453988b223d711ab124b413f80dd2418a397820cf04139e4adb",
+      "successor_changed": true
+    },
+    {
+      "native_label": "example-equivariant-contractions",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/example-equivariant-contractions.tex",
+      "original_unit_sha256": "4b3eeb9c83007ba9dd077849eada0a54ffe8e5df565f9d84dc6c3763339667e0",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/example-equivariant-contractions.tex",
+      "unit_sha256": "4b3eeb9c83007ba9dd077849eada0a54ffe8e5df565f9d84dc6c3763339667e0",
+      "successor_changed": false
+    }
+  ]
+}

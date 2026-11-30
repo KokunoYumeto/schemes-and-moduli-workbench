@@ -1,0 +1,93 @@
+% AI-produced original exposition; CC0-1.0. Stacks text is cited, not copied.
+\begin{theorem}
+\label{theorem-localization}
+All topoi in this statement are Grothendieck topoi and all index
+categories are small in a fixed universe. Rings are unital, possibly
+noncommutative; modules are left modules and flatness is tested against
+right modules. An essential geometric morphism is one whose inverse
+image on objects has a left adjoint. A punctual topos is equivalent
+to $\Set$.
+
+Let $\Delta$ be the category of nonempty finite ordered sets.
+A simplicial topos has geometric morphisms
+$X(\alpha):X_n\to X_m$ for $\alpha:[m]\to[n]$.
+Write $v_i$ for a vertex, $e_{ij}$ for an edge, $d_i$ for a face,
+and $s=X(v_0),t=X(v_1):X_1\to X_0$.
+A \emph{one-sided pseudo-category} satisfies the base-change
+isomorphism
+\begin{equation}
+\label{equation-theorem-localization-first-BC}
+ v_n^*s_*\xrightarrow\sim d_{n+1*}e_{n,n+1}^*
+ \qquad(n\geq1)
+\end{equation}
+on sheaves of sets. It is \emph{two-sided} if also
+\begin{equation}
+\label{equation-theorem-localization-second-BC}
+ t^*v_{0*}\xrightarrow\sim e_{01*}d_0^*
+ \qquad(n\geq1).
+\end{equation}
+A simplicial topos is called good if every transition inverse
+image on objects has a left adjoint.
+
+Let $\mathcal T$ be a topos and $[external-host-path] op}\to\mathcal T$
+a simplicial object. Set $X_n=\mathcal T/N_n$ with its
+localization transitions. These topoi are good. The following
+conditions are equivalent:
+\begin{enumerate}
+\item $X$ satisfies the one-sided pseudo-category axiom
+\eqref{equation-theorem-localization-first-BC}.
+\item For every $n\geq1$ the comparison
+\[
+ (d_{n+1},e_{n,n+1}):N_{n+1}\longrightarrow N_n\times_{N_0}N_1
+\]
+is an isomorphism, using the last vertex of $N_n$ and the source
+of $N_1$.
+\item For every $n\geq1$, the adjacent-edge Segal map
+\[
+ N_n\longrightarrow
+ \underbrace{N_1\times_{N_0}\cdots\times_{N_0}N_1}_{n\text{ factors}}
+\]
+is an isomorphism.
+\end{enumerate}
+Under these conditions $X$ is two-sided. No enough-points
+assumption is required.
+\end{theorem}
+\begin{proof}
+All localization inverse images have the
+composition left adjoints described in Lemma~\ref{lemma-derived-slices},
+so the simplicial topos is good.
+Apply Lemma~\ref{lemma-derived-slices} to the square with objects
+$N_{n+1},N_n,N_1,N_0$ and maps
+$d_{n+1},e_{n,n+1},v_n,s$.
+Its right base-change map is precisely
+\eqref{equation-theorem-localization-first-BC}. Thus condition~(1)
+is equivalent to condition~(2).
+
+Let $\sigma_n$ be the adjacent-edge Segal
+map, with $\sigma_1=\id$. Write
+\[
+ R_n=(d_{n+1},e_{n,n+1}):
+       N_{n+1}\longrightarrow N_n\times_{N_0}N_1.
+\]
+The simplicial identities give
+$\sigma_{n+1}=(\sigma_n\times\id)R_n$.
+If every $R_n$ is invertible, induction
+makes every $\sigma_n$ invertible.
+Conversely, if all $\sigma_n$ are invertible,
+the same equality expresses $R_n$ as a
+composite of isomorphisms. This proves
+the equivalence with condition~(3).
+
+The other square has comparison
+\[
+ L_n=(e_{01},d_0):
+       N_{n+1}\longrightarrow N_1\times_{N_0}N_n.
+\]
+Its adjacent-edge factorization is
+$\sigma_{n+1}=(\id\times\sigma_n)L_n$.
+Therefore every $L_n$ is invertible
+under the equivalent conditions.
+Lemma~\ref{lemma-derived-slices} applied to this square
+gives \eqref{equation-theorem-localization-second-BC} in every
+degree, which is two-sidedness.
+\end{proof}

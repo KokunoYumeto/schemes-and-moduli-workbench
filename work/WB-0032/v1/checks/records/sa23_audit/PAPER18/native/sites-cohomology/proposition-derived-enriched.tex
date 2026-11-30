@@ -1,0 +1,146 @@
+% AI-produced original exposition; CC0-1.0. Stacks text is cited, not copied.
+\begin{proposition}
+\label{proposition-derived-enriched}
+All index categories are small in a fixed universe, and all topoi are
+Grothendieck topoi. Rings are unital and may be noncommutative. Modules
+are left modules, and flatness is tested against right modules.
+A punctual topos is a topos equivalent to $\Set$.
+For a ring $A$ in a topos and an object $S$ of that topos, $A[S]$
+denotes the free sheaf of modules on $S$.
+
+A fibred topos $X$ over $I$ has a geometric transition
+$g:X_i\to X_{i'}$ for each $g:i\to i'$. It is \emph{good} when
+every set inverse image $g^{-1}$ has a left adjoint; a geometric
+morphism with this property is called \emph{essential}. For the
+\emph{second total category}, the rings have maps
+$A_i\to g^{-1}A_{i'}$. Write $g^*$ for inverse image followed by
+restriction of scalars. This functor is exact. A second-total module
+has maps $E_i\to g^*E_{i'}$, or their adjoints
+$g_!E_i\to E_{i'}$. Exactness is tested at every level.
+
+Let $X/I$ and $Y/J$ be good fibred topoi. A morphism
+$u=(u,v)$ consists of $v:I\to J$, coherent geometric morphisms
+$u_i:X_i\to Y_{v(i)}$, and compatible ring maps
+$A_i\to u_i^{-1}B_{v(i)}$. Thus $u^*$ is exact scalar-restriction
+inverse image on the total module categories, denoted $\A$ and $\B$.
+We use the following two hypotheses:
+\begin{enumerate}
+\item[(L)] Each set inverse image $u_i^{-1}$ has a left adjoint.
+\item[(H)] For every $f:v(i)\to j$, the module functor $f_!u_{i!}$
+preserves every short exact sequence whose three terms are flat.
+\end{enumerate}
+The module left adjoints are those of Lemma~\ref{lemma-derived-free}.
+For comparison, the transition hypothesis
+\begin{equation}
+\label{equation-proposition-derived-enriched-condition-F}
+ g_!\text{ preserves flat objects and short exact sequences of flat objects}
+ \tag{F}
+\end{equation}
+is not part of these assumptions.
+
+Complexes are cohomological. A module $V[r]$ is in degree $-r$,
+and $d_{K[r]}=(-1)^r d_K$. For $f:P\to Q$ we use
+\begin{equation}
+\label{equation-proposition-derived-enriched-cone}
+ \Cone(f)^m=Q^m\oplus P^{m+1},\qquad
+ d(y,x)=(d_Qy+f x,-d_Px).
+\end{equation}
+The Hom differential is
+$d(h)=d_{\rm target}h-(-1)^{\deg h}h d_{\rm source}$.
+A bar chain degree $r$ and internal cochain degree $m$ have total
+degree $m-r$, with differential $\partial+(-1)^r d_{\rm internal}$.
+
+Let $[external-host-path] be evaluation and let $F$ be its
+left adjoint. Thus
+\begin{equation}
+\label{equation-proposition-derived-enriched-second-induction}
+ (FP)_j=\bigoplus_{g:i\to j}g_!P_i.
+\end{equation}
+Put $T=FR$, with counit $\epsilon:T\to\id$.
+The standard bar has term $T^{r+1}E$ in degree $r$ and faces
+$d_a=T^a\epsilon T^{r-a}$, $0\leq a\leq r$.
+The comma category $I/j$ has objects $(i,f:v(i)\to j)$ and arrows
+$g:(i,f)\to(i',f')$ satisfying $f'v(g)=f$.
+
+Under the preceding second-total
+hypotheses, let $Lu_!:D^-(\A)\to D^-(\B)$ be the derived functor
+computed by bounded-above complexes induced from sums of $A_i[S]$.
+For $E\in D^-(\A)$ and $K\in D^+(\B)$ the natural comparison is an
+isomorphism in $D(\Ab)$:
+\begin{equation}
+\label{equation-proposition-derived-enriched-derived-Hom}
+ \RHom_{\B}(Lu_!E,K)\simeq\RHom_{\A}(E,u^*K).
+\end{equation}
+\end{proposition}
+\begin{proof}
+Let $K$ be an acyclic bounded-above complex whose terms have the form $F(P)$,
+with every $P_i$ a sum of modules $A_i[S]$. Its terms are levelwise flat by
+Lemma~\ref{lemma-derived-free}. Lemma~\ref{lemma-derived-acyclic-bars}
+makes every vertical complex of the double bar acyclic.
+The finite-diagonal filtration therefore makes its total
+acyclic. Lemma~\ref{lemma-derived-split} identifies that total
+with $u_!K$, so $u_!K$ is acyclic.
+
+The class of these complexes is closed under cones and shifts.
+In particular, the cone of a quasi-isomorphism between two of
+them is another acyclic complex of the class. Additivity
+identifies its image with the cone of the image map, with
+the signs of \eqref{equation-proposition-derived-enriched-cone}. Hence $u_!$
+preserves these
+quasi-isomorphisms. Together with the resolutions constructed by
+Lemma~\ref{lemma-derived-free}, these are precisely the hypotheses of Derived
+Categories, Lemma~\ref{derived-lemma-find-existence-computes}. It gives $Lu_!$
+and the asserted computing class.
+
+Choose a computing resolution $P\to E$, a bounded-below
+injective resolution $K\to I$ in $\B$, and a bounded-below
+injective replacement $u^*I\to J$ in $\A$.
+The injective complexes are K-injective by Derived Categories,
+Lemma~\ref{derived-lemma-bounded-below-injectives-K-injective}.
+The comparison is represented by
+\begin{equation}
+\label{equation-proposition-derived-enriched-enriched-chain-map}
+ \Hom^\bullet_{\B}(u_!P,I)
+ \xrightarrow\sim\Hom^\bullet_{\A}(P,u^*I)
+ \longrightarrow\Hom^\bullet_{\A}(P,J).
+\end{equation}
+Naturality of the ordinary adjunction makes the first arrow
+respect the Hom differential fixed above.
+
+Let $C$ be an induced free object of the computing class and
+$V$ injective in $\B$. We have $Lu_!C=u_!C$ in degree zero.
+Apply the derived adjunction of Derived Categories,
+Lemma~\ref{derived-lemma-pre-derived-adjoint-functors-general} and Derived
+Categories, Lemma~\ref{derived-lemma-pre-derived-adjoint-functors}
+on the bounded-above homotopy categories, where both functors
+have already been derived and $u^*$ is exact. For $k>0$ it gives
+\begin{equation}
+\label{equation-proposition-derived-enriched-enriched-Ext-vanishing}
+ \Ext^k_{\A}(C,u^*V)
+ \simeq\Hom_{D(\B)}(u_!C,V[k])=0.
+\end{equation}
+The inclusions of bounded-above derived categories into the
+full derived categories are fully faithful, so these are the
+usual Ext groups.
+
+The cone $Z=\Cone(u^*I\to J)$ is bounded below and acyclic.
+Every term $Z^q=J^q\oplus u^*I^{q+1}$ has vanishing higher
+Ext from $C$, by
+\eqref{equation-proposition-derived-enriched-enriched-Ext-vanishing}.
+Starting below its lower bound, the sequences
+\[
+ 0\longrightarrow Z^q_{\rm cyc}\longrightarrow Z^q
+ \longrightarrow Z^{q+1}_{\rm cyc}\longrightarrow0
+\]
+give the same vanishing for all cycles by dimension shifting.
+They therefore remain exact after $\Hom_{\A}(C,-)$.
+Taking $C=P^p$ shows that each complex
+$\Hom_{\A}(P^p,Z)$ is acyclic. Since $P$ is bounded above
+and $Z$ bounded below, its Hom total has finite diagonals.
+It is acyclic, and is the cone of the second arrow in
+\eqref{equation-proposition-derived-enriched-enriched-chain-map}. This proves
+the proposition.
+Common replacements and the natural ordinary adjunction
+identify the maps for different choices. In particular no
+K-injectivity of $u^*I$ has been assumed.
+\end{proof}

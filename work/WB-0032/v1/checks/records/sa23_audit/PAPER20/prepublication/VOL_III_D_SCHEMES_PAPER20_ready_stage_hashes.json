@@ -1,0 +1,61 @@
+{
+  "status": "READY: staged only; publication gate and explicit root APPLY still required",
+  "recorded_at": "2026-11-30T10:35:42.890043+00:00",
+  "file_sha256": {
+    "checks/code/VOL_III_D_SCHEMES_paper20_prepare_transaction.py": "e7bfbd8983370a20fd0070d573bd2b1fd25d486526b2d615ea5d2152276feee5",
+    "checks/code/VOL_III_D_SCHEMES_paper20_prepare_metadata.py": "27ec38a5b8938ff10cd5247f7660095216055fdd627272336dc449c2858acb89",
+    "checks/code/VOL_III_D_SCHEMES_paper20_bind_native.py": "0e3259e0333a8df6ffa0a1cf84ba00013cd507b1c16aa9e882a9d4119ce276ec",
+    "checks/code/VOL_III_D_SCHEMES_paper20_import_events.py": "189ab80d779d1c8b60088123d74bdf0fe5894d9a65742d400f1f5824fac88d99",
+    "checks/code/VOL_III_D_SCHEMES_twentieth_paper_commit.py": "f5117559c908594759ebf96878bb9685b2b9b51504408ae473fc2b3c4c771bbb",
+    "checks/code/VOL_III_D_SCHEMES_validate_paper20_integration.py": "b8c2be3ed5a062226c16b39b938135334757e649e92b923c89ed29f173314e10",
+    "checks/code/VOL_III_D_SCHEMES_paper20_refresh_workbench.py": "5596ca4db61738efc95240b7228129b46d9e7019852732e8a3d6834b9ebcd352",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_transaction_plan.json": "cdef86e02c90a84c6b48c751a536e0ba7a0abb71893058d804f79b0e99e22fb9",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_central_input_manifest.json": "67b513054f97e74971a5cc233e843ea7ab50c3345349031a2a25812159c042d8",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_metadata_manifest.json": "e9cb931a8cc1b7b0179a38703dd8262c58664b961b9ec277750fe33c2388297a",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_prepared_entries.json": "3dfa0efaa0d306d9aba55f2ee8de97a61fdadc0d4a524f7f30cd5df52c40a510",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_native_validation.json": "42115f5100fbb2f0fa1fa1e9ed27fb42ca49072d7b1bfd3f739670aa58c2989b",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_import_manifest.json": "3b24af3d7ec694b144bf5ab4649da26413d5e142e5942de6894b58959c05eb83",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_import_events.tsv": "d73f4c2206413ba37d0e5f92f7259f5ea5715cf688b30762e4c425a680bd0c12",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_own_events.tsv": "9412fe4e4843faa1b6c44cde9ce3a0acef2c3d02eeaa71a47ce2b45b380fa6c1",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_event_normalization.json": "c6cb3a2e522211f1682215e3971f86354b64b77c38433234b05a3b38fd7062ad",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_precommit_summary.json": "05db24effbfaef29b732db2d12974425e0a72a5b6892ccbda8412ae50f4d4fbe",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_preflight_validation.json": "9945cbe1bdfaa1d34c5622d7975dc56a4e71ef74cba04be0952efacd20c1ce3a",
+    "records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_actual_assembly_count_delta.diff": "c9b51fa8b0f32e3f9a4165c3068ae69c64b9867f42c3eedc5f7fbad74a2f166d",
+    "records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_assembly_event_adapter.diff": "10b796f27b4ba73f54b27ed2524a47231d3940341432d00b8e75567427a13def",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_workbench_refresh_plan.json": "38e63772932fea343712155d27725781d661a5fd2d931d9f05afe379ff9da40a",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_movement17_guard_refresh.json": "8314d97c64b354dcfe441dc7f55db35dc91dafd865b0efb1551dcdd221410f3d",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_final_assembly_handoff_read.json": "7eec60450c1476042be9f1ddb6ca252ee60fe3630f7e850c93c00f36301b22e0"
+  },
+  "actual_current_events": 75,
+  "event_types": {
+    "computation-or-formal-certificate": 1,
+    "independent-re-proof": 4,
+    "other": 29,
+    "targeted-proof-check": 41
+  },
+  "historical_INDEX_only_associations": 34,
+  "source_record_hashes_bound": 54,
+  "unresolved_record_locators": [],
+  "projected_counts": {
+    "inventory_rows": 7932,
+    "current_events_total": 1837,
+    "native_units_total": 222,
+    "crosswalk_total": 284,
+    "homes_total": 422,
+    "errata_total": 28,
+    "index_rows": {
+      "INDEX_STAGING/QUESTIONS.tsv": 63,
+      "INDEX_STAGING/OBJECTS.tsv": 66,
+      "INDEX_STAGING/ENTRIES.tsv": 837,
+      "INDEX_STAGING/LINKS.tsv": 675,
+      "INDEX_STAGING/CHECKS.tsv": 2853,
+      "INDEX_STAGING/TODO.tsv": 0
+    }
+  },
+  "whole_same_links": 1,
+  "settlement_links": 0,
+  "assembly_build_sha256": "9542bdb86a12903ed872c3b3de92be9e2d13b2e22aef3ab7d7b7aaa52687b0b4",
+  "assembly_pages": 188,
+  "workbench_plan": "20 papers /284 statements; all19 prior manifests and2948 payloads verified, no refresh yet",
+  "central_mutations": 0
+}

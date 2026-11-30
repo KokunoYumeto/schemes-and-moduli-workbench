@@ -1,0 +1,42 @@
+{
+  "recorded_at": "2026-11-30T05:27:45.764177+00:00",
+  "actor": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort unavailable",
+  "original_sha256": "04e6388c5fe415225fd150e4b9ddd9605bb93a01bfd21413ac2c3f528fd2a3c1",
+  "root_whole_read": "Untruncated 1-330 and 331-650 in the repeated bounded call, followed by untruncated 651-928 in its own call. Earlier truncated aggregate output is not counted as a whole reading.",
+  "comparison": "A-F reconstructed with the full packet hypotheses. Distinct proof routes include the convolution monad for induction, relative face-poset pair for all-degree homology, and reflected right-comma limits in E. The manuscript uses a coinduction splitting, face-union exact sequences, and full-adjunction left-Kan tests respectively. No unresolved defect found in the original during this root reading.",
+  "exposure": "Original is statement-only and sealed before later source-aware exposure; same-model replication, not a different-model check.",
+  "verified_sealed_files": [
+    {
+      "bytes": 3037,
+      "mode": "0444",
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_d2_certificate.py",
+      "sha256": "d0f2fdc9c98622ac77213a668a0d520db332527131062554444fb1a5cb99b36a"
+    },
+    {
+      "bytes": 6317,
+      "mode": "0444",
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_d2_certificate_output.json",
+      "sha256": "78fd30e3f1301ff732322aa76952faef383e1a372ff87e9e82976496bbcbc4ac"
+    },
+    {
+      "bytes": 1521,
+      "mode": "0444",
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_exposure_record.json",
+      "sha256": "d7005e6ef31feea208dfff6027c806c5484a78b5939403bbdbf9529c0370d813"
+    },
+    {
+      "bytes": 59331,
+      "mode": "0444",
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_original_reconstruction.md",
+      "sha256": "04e6388c5fe415225fd150e4b9ddd9605bb93a01bfd21413ac2c3f528fd2a3c1"
+    }
+  ],
+  "seal_manifest_verified": true,
+  "root_certificate_rerun": {
+    "command": "python checks/records/derived_blind/VOL_III_D_SCHEMES_18_d2_certificate.py",
+    "exit_code": 0,
+    "stdout_byte_identical_to_original": true,
+    "output_sha256": "78fd30e3f1301ff732322aa76952faef383e1a372ff87e9e82976496bbcbc4ac",
+    "scope": "Complete finite d=2 chain matrices and integral Smith invariants; not an all-degree proof."
+  }
+}

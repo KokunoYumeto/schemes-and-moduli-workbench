@@ -1,0 +1,21 @@
+{
+  "status": "SEALED NEW SOURCE-AWARE FULL REVIEW; no retroactive credit",
+  "original_manifest_sha256": "b34212123b55e167b5fc39e2fc8789fc2076cdd3de6f69658f07cf43b17c9aef",
+  "original_sealed_native_full_read_count": 22,
+  "scope": "Every original native context, statement and proof; complete V3 and exporter; all references and proof transfers",
+  "new_targeted_proof_check_events": 22,
+  "prior_two_whole_unit_reads_remain_separate": true,
+  "earlier_original_11_events_modified": false,
+  "collaborative_source_aware_same_model": true,
+  "different_model_human_or_formal_verification_claimed": false,
+  "successor_mapping_sha256": "aac4201cb44493463033fe079849edee4d7cd56efdc8a5bfa4a6d07c0f34ecfb",
+  "sealed_at_utc": "2026-11-30 08:17:15 UTC",
+  "payload_sha256_before_receipt": {
+    "VOL_III_D_SCHEMES_19_full_read_exposures.jsonl": "70ec007d892b2369cd8f751b528834d0cd28855b229f4485db8b1cdd68c9ea56",
+    "VOL_III_D_SCHEMES_19_full_review.json": "5b012a10d33cb0ed636ff6814639b2438d17eeb5e7b6faf7ab0ea9f0239db7b6",
+    "VOL_III_D_SCHEMES_19_full_review.md": "c454db8d44813cca8b4f9121c84a7562cc5fdb6285a96ad469738d10d0f51c82",
+    "VOL_III_D_SCHEMES_19_full_review_CHECK_EVENTS.tsv": "a30cb951d4178dc2cbc19bf1afae3c7e0b2725858685f2b04d0d7052b0c15540",
+    "VOL_III_D_SCHEMES_19_read_final_units.py": "bb8025586ec2cc06a0d829947814b7c2564e1a6d89d73d38773033e593298161",
+    "VOL_III_D_SCHEMES_19_record_full_review.py": "a16a5d9e152d0a7685c458505666c60376cbc8d26d780b6944208457e42d9538"
+  }
+}

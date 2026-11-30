@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-11-30T09:08:53.040181+00:00",
+  "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode, /root/sa23_audit; effort not exposed",
+  "whole_pinned_units": 18,
+  "primary_papers_scoped": 2,
+  "official_erratum_units": 2,
+  "staged_erratum_candidates": 3,
+  "central_mutations": 0,
+  "new_mathematical_program_executions": 0,
+  "independent_reproofs_claimed": 0,
+  "known_sources_not_new_priority": true,
+  "outputs": {
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_actual_source_read_manifest.tsv": "a8d635d7c23bee7e197dd6ae49741406d3ab23e580328859dba04817c13a77e1",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_bibliography_candidates.bib": "fdd0dc611489db888ae00f7760deeb484f5a37712eb336bbe97e5381e30ed738",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_candidate_errata.json": "a236888bda2c659f6121d4e3c68fe389aac3ef1dd2840ecd2707b1d00ddd0abd",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_candidate_errata.md": "8d0a166aeda93795c28a5dc7c9d0faf984ee720ac9e62cba0d74d46c530b991b",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_canonical_objects.tsv": "b19b85ddfba1a51bb252bda5cb7b7294e4b70e3d801871852d0c48c0d9c891fe",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_canonical_questions.tsv": "27270e240f61e5d38fb7e8fec61561078fd323b7a780373ab5b135ec5bbc8620",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_existing_placement_search.json": "5be4a6e1292d21365c23a9e0b44cd0b0be81d7cbf5d1a033cee28b7e9ca573b0",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_historical_check_audit.tsv": "9a4b8683aec9823a88dab124affa874566dfb9032f25728f6b5bd20f19b4f0db",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_identity_map_provisional.tsv": "1a6a29116a21791e3f47fc253bb9e8de16d02dde5d3d421a8171c8c04158212b",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_identity_review_provisional.md": "33a40ecdb11b35a921e21ea48c6d614ac81a7976c58b1ca4b1540e76df424eb7",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_literature_audit.md": "4e5d5ce3b30b5f48fcc64c72ee769823e7413e55159a63c6e35e63425134d3ab",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_source_audit_receipt.json": "eeacf8c7abb836ed661f297189f650b7d2634782c6a4817cc875d984b960dee6",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_source_witnesses.json": "c36fdb50533748964ca3ea7eae8d961f23d49c2e6dafe80b9b75e462529c85bc",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_stacks_comparisons_provisional.tsv": "049b6948ecd38a3ce3873f541e77d5b2e1b393ad6911b06efc84e138ed50093a",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_stacks_review_provisional.md": "99b0c7d3e30b473c82c255849f1325f91f2e57a3f45162904cd6913a84402979"
+  }
+}

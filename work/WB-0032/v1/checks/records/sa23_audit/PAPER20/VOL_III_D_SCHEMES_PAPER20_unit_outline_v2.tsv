@@ -1,0 +1,158 @@
+label	native_label	eid	kind	native_kind	title	statement_at	proof_at	full_hypothesis_scope	full_printed_statement	dependencies	stacks_uses	credit	proposed_extends_chapter	proposed_stacks_relation	native_same_as	unit_file	dependency_qualification	native_export_status	source_tex_sha256	recorded_by
+theorem-homogeneous-flatness	theorem-homogeneous-flatness	E:VOL_III_D_SCHEMES:theorem-homogeneous-flatness	theorem	theorem	The homogeneous quotient and flatness	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:108-124	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:353-369	S is any scheme, n≥1, G is a finitely presented closed subgroup scheme of H=GL_n,S. The fppf quotient sheaf H/G is an algebraic space iff G/S is flat; then H→H/G is a faithfully flat locally finitely presented G-torsor. The theorem also specifies A=F₂[ε]/ε² and the primitive additive finite commutative G with B=A[x]/(εx,x²), closed in GL₂ but nonflat, whose homogeneous quotient is not an algebraic space.	"\begin{maintheorem}[The homogeneous quotient and flatness]
+\label{theorem-homogeneous-flatness}
+Let $S$ be a scheme, $n\geq1$, and $G\subset H=\GL_{n,S}$ a closed
+subgroup scheme of finite presentation over $S$. Then the fppf sheaf
+$Q=H/G$ is an algebraic space if and only if $G\to S$ is flat.
+When it is an algebraic space, $H\to Q$ is a $G$-torsor and is faithfully
+flat and locally of finite presentation.
+
+In particular, over
+\[
+ A=\mathbf F_2[\epsilon]/(\epsilon^2),\qquad
+ B=A[x]/(\epsilon x,x^2),
+\]
+the primitive coproduct on $x$ makes $G=\Spec B$ a finite commutative
+closed subgroup of $\GL_{2,A}$. It is not flat, and $\GL_{2,A}/G$ is
+not an algebraic space.
+\end{maintheorem}"	lemma-homogeneous-classifying ; example-nonflat-finite-subgroup	06PH ; 06FI ; 06PL	Known quotient and classifying-stack criteria, Stacks06PH/06FI/06PL, applied through the proved structure-group equivalence. Earlier exact iff and finite nonflat example: RESEARCH_SA23 geo-Kc. No priority claim.	criteria	none		checks/stacks_units/criteria/theorem-homogeneous-flatness.tex	Only proof dependencies are listed. Main A uses the finite example; that example does not invoke A. Main D uses C. The cited classical classifications and outside theorems retain exact credit.	Metadata only; separate authorized exporter owns native bytes and later export checks.	036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd	GPT-6 Astra (OpenAI); ChatGPT Pro mode; effort not exposed; /root/sa23_audit
+theorem-rigid-descent	theorem-rigid-descent	E:VOL_III_D_SCHEMES:theorem-rigid-descent	theorem	theorem	Rigid descent	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:135-153	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:461-496 ; paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:498-520	A site has the fibre products used by a cover U→S; F is a stack; ξ over U has trivial automorphism sheaf on the slice; its two pullbacks are locally isomorphic. There is one descent datum, effective marked descent up to unique isomorphism, and the descended object has trivial automorphism sheaf after every base change. Separately, for a finite Galois extension L/k and an fppf stack, isomorphic Galois conjugates and Aut_F(L)(ξ)={1} give the unique compatible effective descent and trivial automorphism group over k, without asserting universal sheaf triviality in this weaker clause.	"\begin{maintheorem}[Rigid descent]
+\label{theorem-rigid-descent}
+Let $\mathcal C$ be a site with the fibre products below, let
+$\mathcal F$ be a stack in groupoids on $\mathcal C$, and let $U\to S$
+be a covering morphism. Suppose $\xi\in\mathcal F(U)$ has trivial
+automorphism sheaf on the slice site over $U$, and its two pullbacks to
+$U\times_S U$ are locally isomorphic. Then $\xi$ has exactly one descent
+datum. That datum is effective, its groupoid of descents equipped with
+an identification over $U$ is equivalent to the terminal groupoid, and
+the descended object has trivial automorphism sheaf.
+
+For a finite Galois extension $L/k$ and an fppf stack, a weaker hypothesis
+suffices for descent of an object $\xi$ over $L$: if
+$\Aut_{\mathcal F(L)}(\xi)=\{1\}$ and $\sigma^*\xi\simeq\xi$ for every
+$\sigma\in\operatorname{Gal}(L/k)$, then $\xi$ descends to $k$, uniquely
+up to a unique isomorphism compatible with its identification over $L$.
+This second assertion gives trivial automorphisms over $k$, without
+asserting triviality of the whole automorphism sheaf.
+\end{maintheorem}"		02ZI	Formal consequence of stack descent axioms, stated for a general site. Earlier RESEARCH_SA23 geo-Ka is qualified at its ambiguous geometric-automorphism phrase; the separate finite-Galois clause here has the weaker precise Aut_L=1 hypothesis.	stacks	none		checks/stacks_units/stacks/theorem-rigid-descent.tex	Only proof dependencies are listed. Main A uses the finite example; that example does not invoke A. Main D uses C. The cited classical classifications and outside theorems retain exact credit.	Metadata only; separate authorized exporter owns native bytes and later export checks.	036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd	GPT-6 Astra (OpenAI); ChatGPT Pro mode; effort not exposed; /root/sa23_audit
+theorem-hopf-torsors	theorem-hopf-torsors	E:VOL_III_D_SCHEMES:theorem-hopf-torsors	theorem	theorem	The finite locally free torsor groupoid	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:162-189	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:581-639	R is any ring and B a commutative Hopf R-algebra finite locally free as a module, with no cocommutativity requirement. For G=Spec B, all fppf G-torsors are contravariantly equivalent to finite locally free faithfully flat commutative R-algebras C with a unital algebra coaction satisfying coassociativity/counit and β(c⊗d)=(c⊗1)ρ(d) an R-algebra isomorphism. All coaction-preserving algebra maps are invertible. At each base prime rank C=rank B; the invariant subalgebra is R; arbitrary base change and affine gluing over general bases are compatible.	"\begin{maintheorem}[The finite locally free torsor groupoid]
+\label{theorem-hopf-torsors}
+Let $R$ be a ring and $B$ a commutative Hopf $R$-algebra finite locally
+free as an $R$-module. Put $G=\Spec B$, and write $\Delta$ and
+$\varepsilon_B$ for the coproduct and counit of $B$; $\Delta$ need not be
+cocommutative. The groupoid of fppf $G$-torsors over $\Spec R$ is
+equivalent, contravariantly on coordinate algebras, to the following
+groupoid. An object is a commutative $R$-algebra $C$, finite locally free
+and faithfully flat over $R$, with a coaction that is a unital
+$R$-algebra homomorphism $\rho:C\to C\otimes_R B$ satisfying
+\begin{equation}\label{eq-coaction}
+ (\rho\otimes\id_B)\rho=(\id_C\otimes\Delta)\rho,
+ \qquad (\id_C\otimes\varepsilon_B)\rho=\id_C,
+\end{equation}
+such that the canonical map
+\begin{equation}\label{eq-hopf-canonical}
+ \beta:C\otimes_R C\longrightarrow C\otimes_R B,
+ \qquad c\otimes d\longmapsto(c\otimes1)\rho(d)
+\end{equation}
+is an isomorphism of $R$-algebras. The algebra-side arrows are the coaction-preserving
+$R$-algebra homomorphisms; they are automatically isomorphisms.
+
+For every prime of $R$ the ranks of $C$ and $B$ agree, and the structure
+map identifies $R$ with
+$C^G=\{c\in [external-host-path] The equivalence commutes with
+base change, and these descriptions glue on affine open covers of any
+base scheme.
+\end{maintheorem}"		0245 ; 05B2 ; 03AH ; 0498 ; 0499 ; 049A ; 049B	Classical affine descent and pseudo-torsor criterion in explicit Hopf coordinates; RESEARCH_SA23 geo-Kg finite-locally-free proper clause. The rank, invariant equalizer, all arrows, arbitrary base change and gluing are explicitly retained.	groupoids	none		checks/stacks_units/groupoids/theorem-hopf-torsors.tex	Only proof dependencies are listed. Main A uses the finite example; that example does not invoke A. Main D uses C. The cited classical classifications and outside theorems retain exact credit.	Metadata only; separate authorized exporter owns native bytes and later export checks.	036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd	GPT-6 Astra (OpenAI); ChatGPT Pro mode; effort not exposed; /root/sa23_audit
+theorem-alpha-p-groupoid	theorem-alpha-p-groupoid	E:VOL_III_D_SCHEMES:theorem-alpha-p-groupoid	theorem	theorem	All affine $\alpha_p$-torsors and their arrows	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:197-218	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:657-717	R is any F_p-algebra, including nonreduced rings. The alpha_p torsor groupoid has objects a∈R, arrows b:a→a′ when a′=a+b^p, with additive composition. The representative is Spec R[z]/(z^p−a), with standard additive coaction and arrow pullback z′↦z+b. Thus H¹=R/R^p and Aut(T_a)=ker(F:R→R). For perfect k and R=k[u], the quotient has k-basis u^m for positive m not divisible by p.	"\begin{maintheorem}[All affine $\alpha_p$-torsors and their arrows]
+\label{theorem-alpha-p-groupoid}
+Let $p$ be prime, $R$ an $\Fp$-algebra, and
+$\alpha_p=\Spec(R[t]/t^p)$ with additive coproduct. Form the groupoid
+whose objects are $a\in R$ and whose arrows $a\to a'$ are $b\in R$
+with $a'=a+b^p$. Composition is addition. It is equivalent to the
+groupoid of fppf $\alpha_p$-torsors by
+\begin{equation}\label{eq-alpha-normal-form}
+ a\longmapsto T_a=\Spec(R[z]/(z^p-a)),
+ \qquad \rho(z)=z\otimes1+1\otimes t.
+\end{equation}
+The arrow $b:a\to a'$ induces $T_a\to T_{a'}$ with coordinate pullback
+$z'\mapsto z+b$. Writing $H^1_{\mathrm{fppf}}$ for the abelian group of
+torsor isomorphism classes, we obtain
+\begin{equation}\label{eq-alpha-classes}
+ H^1_{\mathrm{fppf}}(\Spec R,\alpha_p)=R/R^p,
+ \qquad \Aut(T_a)=\{b\in R:b^p=0\},
+\end{equation}
+where $R^p=\{b^p:b\in R\}$ is an additive subgroup. If $R=k[u]$ for
+a perfect field $k$ of characteristic $p$, the classes of $u^m$,
+$m\geq1$ and $p\nmid m$, form a $k$-basis of $R/R^p$.
+\end{maintheorem}"	theorem-hopf-torsors	03AJ ; 03P2 ; 01XB	The familiar affine Frobenius-cokernel computation is spelled out as the complete groupoid; earlier RESEARCH_SA23 geo-Kg contains the H¹ proper clause. No new-priority claim.	groupoids	none		checks/stacks_units/groupoids/theorem-alpha-p-groupoid.tex	Only proof dependencies are listed. Main A uses the finite example; that example does not invoke A. Main D uses C. The cited classical classifications and outside theorems retain exact credit.	Metadata only; separate authorized exporter owns native bytes and later export checks.	036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd	GPT-6 Astra (OpenAI); ChatGPT Pro mode; effort not exposed; /root/sa23_audit
+lemma-homogeneous-classifying	lemma-homogeneous-classifying	E:VOL_III_D_SCHEMES:lemma-homogeneous-classifying	lemma	lemma	Extension and reduction of structure group	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:308-316	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:318-351	For a monomorphism G→H of sheaves of groups on the fppf site and Q=H/G with left H-action, G-torsors are equivalent to right H-torsors E with a map f:E→Q satisfying f(eh)=h⁻¹f(e). Hence BG≃[Q/H], naturally on arrows and under base change. No flatness or representability of G or Q is assumed.	"\begin{lemma}[Extension and reduction of structure group]
+\label{lemma-homogeneous-classifying}
+Let $G\hookrightarrow H$ be a monomorphism of sheaves of groups on the
+fppf site over $S$, and put $Q=H/G$. Give $Q$ its left $H$-action.
+There is an equivalence between $G$-torsors and pairs $(E,f)$ consisting
+of a right $H$-torsor and a map $f:E\to Q$ with
+$f(eh)=h^{-1}f(e)$. It is natural under base change and on arrows.
+Thus $BG\simeq[Q/H]$ as stacks of sheaf torsors.
+\end{lemma}"		0CQJ	Extension and reduction of structure group for sheaf torsors, used explicitly in the homogeneous quotient argument. No separate earlier source identity is invented for this extracted lemma.	examples-stacks	none		checks/stacks_units/examples-stacks/lemma-homogeneous-classifying.tex	Only proof dependencies are listed. Main A uses the finite example; that example does not invoke A. Main D uses C. The cited classical classifications and outside theorems retain exact credit.	Metadata only; separate authorized exporter owns native bytes and later export checks.	036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd	GPT-6 Astra (OpenAI); ChatGPT Pro mode; effort not exposed; /root/sa23_audit
+example-nonflat-finite-subgroup	example-nonflat-finite-subgroup	E:VOL_III_D_SCHEMES:example-nonflat-finite-subgroup	counterexample	example	A finite nonflat subgroup	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:371-381	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:383-407	A=F₂[ε]/(ε²), B=A[x]/(εx,x²), Δx=x⊗1+1⊗x, counit x↦0 and antipode x↦x. Spec B is a finite commutative A-group scheme and a finitely presented closed subgroup of upper-unipotent GL₂. Its F₂ dimension is three, so it is not flat over the length-two local Artinian base A.	"\begin{example}[A finite nonflat subgroup]
+\label{example-nonflat-finite-subgroup}
+Let $A$ and $B$ be as in Theorem~A. The formulas
+\[
+ \Delta(x)=x\otimes1+1\otimes x,\quad
+ \varepsilon_B(x)=0,\quad \iota(x)=x
+\]
+define a commutative group scheme $G=\Spec B$ over $A$.
+It embeds as the upper unitriangular subgroup of $\GL_{2,A}$ cut out
+by $x^2=\epsilon x=0$, and it is not flat over $A$.
+\end{example}"			The explicit finite algebra already occurs in the proof of RESEARCH_SA23 geo-Kc. Here its Hopf structure, GL₂ embedding and nonflatness are checked directly; nonrepresentability belongs to main A, not to this example’s proof.	groupoids	none		checks/stacks_units/groupoids/example-nonflat-finite-subgroup.tex	Only proof dependencies are listed. Main A uses the finite example; that example does not invoke A. Main D uses C. The cited classical classifications and outside theorems retain exact credit.	Metadata only; separate authorized exporter owns native bytes and later export checks.	036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd	GPT-6 Astra (OpenAI); ChatGPT Pro mode; effort not exposed; /root/sa23_audit
+corollary-free-general-linear	lemma-free-general-linear	E:VOL_III_D_SCHEMES:corollary-free-general-linear	corollary	lemma	The free general-linear action	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:425-430	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:432-434	For a scheme S and a free action of GL_n,S on an algebraic space X over S, in the all-test-scheme sense, the fppf quotient X/GL_n is an algebraic space and X→X/GL_n is an fppf GL_n-torsor.	"\begin{corollary}[The free general-linear action]
+\label{corollary-free-general-linear}
+If $\GL_{n,S}$ acts freely on an algebraic space $X$ over $S$, then
+the fppf quotient $X/\GL_{n,S}$ is an algebraic space and the quotient
+map is an fppf $\GL_{n,S}$-torsor.
+\end{corollary}"		06PH	Known special case of Stacks06PH with G=GL_n; exactly the whole statement of RESEARCH_SA23 geo-Kd. The cited theorem has a more general flat locally finitely presented group algebraic space.	bootstrap	special_case_of		checks/stacks_units/bootstrap/lemma-free-general-linear.tex	Only proof dependencies are listed. Main A uses the finite example; that example does not invoke A. Main D uses C. The cited classical classifications and outside theorems retain exact credit.	Metadata only; separate authorized exporter owns native bytes and later export checks.	036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd	GPT-6 Astra (OpenAI); ChatGPT Pro mode; effort not exposed; /root/sa23_audit
+example-fixed-point-free-not-free	example-fixed-point-free-not-free	E:VOL_III_D_SCHEMES:example-fixed-point-free-not-free	counterexample	example	No common fixed point does not mean free	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:436-442	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:444-454	Over Q, G_m acts on itself on the right by x·g=xg². There is no common fixed geometric point, every stabilizer is μ₂, the fppf orbit sheaf is the terminal sheaf, and the orbit map is not a G_m-torsor.	"\begin{example}[No common fixed point does not mean free]
+\label{example-fixed-point-free-not-free}
+Over $\mathbf Q$, let $\Gm$ act on itself by $x\cdot g=xg^2$.
+There is no point fixed by the entire group, but every stabilizer
+group scheme is $\mu_2$. The orbit sheaf is a point and the map to
+that point is not a torsor for this action.
+\end{example}"		07S1 ; 07S2	The g² example occurs in the earlier geo-Kd proof and in the currently read Open Maths context. It distinguishes freeness/torsor conclusions only; it does not disprove existence of a represented quotient.	groupoids	none		checks/stacks_units/groupoids/example-fixed-point-free-not-free.tex	Only proof dependencies are listed. Main A uses the finite example; that example does not invoke A. Main D uses C. The cited classical classifications and outside theorems retain exact credit.	Metadata only; separate authorized exporter owns native bytes and later export checks.	036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd	GPT-6 Astra (OpenAI); ChatGPT Pro mode; effort not exposed; /root/sa23_audit
+example-infinitesimal-automorphisms	example-infinitesimal-automorphisms	E:VOL_III_D_SCHEMES:example-infinitesimal-automorphisms	counterexample	example	Geometric points do not detect universal rigidity	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:522-527	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:529-537	For any field k of characteristic p, the trivial alpha_p-torsor has one automorphism on every geometric field point but a nontrivial automorphism sheaf, witnessed by translation by δ over k[δ]/(δ²). This is explicitly not a counterexample to the separately proved finite-Galois clause.	"\begin{example}[Geometric points do not detect universal rigidity]
+\label{example-infinitesimal-automorphisms}
+Over a field $k$ of characteristic $p$, the trivial object of
+$B\alpha_p$ has one automorphism on every geometric field point,
+but its automorphism sheaf is nontrivial.
+\end{example}"		03AH	Elementary distinction between automorphisms on fields and the full automorphism sheaf; no earlier standalone ledger identity is invented.	examples-stacks	none		checks/stacks_units/examples-stacks/example-infinitesimal-automorphisms.tex	Only proof dependencies are listed. Main A uses the finite example; that example does not invoke A. Main D uses C. The cited classical classifications and outside theorems retain exact credit.	Metadata only; separate authorized exporter owns native bytes and later export checks.	036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd	GPT-6 Astra (OpenAI); ChatGPT Pro mode; effort not exposed; /root/sa23_audit
+proposition-torsor-cocycles	proposition-torsor-cocycles	E:VOL_III_D_SCHEMES:proposition-torsor-cocycles	proposition	proposition	The cocycle classification, with arrows	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:544-559	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:561-579	G/Y is any affine group scheme, X→Y any scheme, and an fppf cover U_i→X is fixed. Right torsors trivialized on it correspond to cocycles g_ij with g_ij g_jk=g_ik, and every equivariant arrow is a gauge h_i with g′_ij=h_i⁻¹g_ij h_j. Composition and refinements yield all torsors and arrows. Isomorphism classes are H¹_fppf(X,G_X), pointed generally and an abelian group for commutative G. G need not be flat.	"\begin{proposition}[The cocycle classification, with arrows]
+\label{proposition-torsor-cocycles}
+Let $G\to Y$ be an affine group scheme and $X\to Y$ any scheme.
+For an fppf cover $\{U_i\to X\}$, right $G_X$-torsors trivializable
+on that cover are described by sections
+$g_{ij}\in G(U_i\times_X U_j)$ with $g_{ij}g_{jk}=g_{ik}$.
+Changes of trivialization have the form
+\begin{equation}\label{eq-cocycle-gauge}
+ g'_{ij}=h_i^{-1}g_{ij}h_j,\qquad h_i\in G(U_i).
+\end{equation}
+These formulas give all equivariant isomorphisms; allowing refinements
+describes every torsor. The isomorphism classes form
+$H^1_{\mathrm{fppf}}(X,G_X)$, a pointed set in general and an abelian
+group when $G$ is commutative. No flatness hypothesis on $G$ is
+required for this covering-and-cocycle description.
+\end{proposition}"		0245 ; 03AJ	Known Open Maths Quotients and torsors Theorem7.1 and Proposition6.2, with the groupoid arrows made explicit; abelian derived H¹ is Stacks03AJ. This is the classification proper clause of RESEARCH_SA23 geo-Kf.	moduli	none		checks/stacks_units/moduli/proposition-torsor-cocycles.tex	Only proof dependencies are listed. Main A uses the finite example; that example does not invoke A. Main D uses C. The cited classical classifications and outside theorems retain exact credit.	Metadata only; separate authorized exporter owns native bytes and later export checks.	036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd	GPT-6 Astra (OpenAI); ChatGPT Pro mode; effort not exposed; /root/sa23_audit
+proposition-proper-bundle-stack	proposition-proper-bundle-stack	E:VOL_III_D_SCHEMES:proposition-proper-bundle-stack	proposition	proposition	Bundle stacks on proper families	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:739-745	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:747-764	X→Y is proper, flat and finitely presented, and G→Y is affine, flat and finitely presented. The stack Bun_G(X/Y)=Hom_Y(X,BG), whose T-groupoid consists of G_T-torsors on X_T, is algebraic, locally of finite presentation over Y, and has affine diagonal. No projectivity of X/Y is required.	"\begin{proposition}[Bundle stacks on proper families]
+\label{proposition-proper-bundle-stack}
+If $X\to Y$ is proper, flat and finitely presented and
+$G\to Y$ is affine, flat and finitely presented, then
+$\Bun_G(X/Y)$ is an algebraic stack, locally of finite
+presentation over $Y$, with affine diagonal.
+\end{proposition}"		06PL ; 0245	Known BG specialization of Hall–Rydh (2019), Theorem1.2, printedp1634; affine diagonal uses its part(iii). This is the second proper clause of RESEARCH_SA23 geo-Kf and the qualified present-check clause of C092.	moduli	none		checks/stacks_units/moduli/proposition-proper-bundle-stack.tex	Only proof dependencies are listed. Main A uses the finite example; that example does not invoke A. Main D uses C. The cited classical classifications and outside theorems retain exact credit.	Metadata only; separate authorized exporter owns native bytes and later export checks.	036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd	GPT-6 Astra (OpenAI); ChatGPT Pro mode; effort not exposed; /root/sa23_audit
+proposition-curve-bundle-stack	proposition-curve-bundle-stack	E:VOL_III_D_SCHEMES:proposition-curve-bundle-stack	proposition	proposition	The known smooth curve case	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:766-774	paper/VOL_III_D_SCHEMES_20_quotients_torsors.tex:776-783	S is locally Noetherian, C→S is a smooth projective curve with geometrically connected fibres of genus g, and G→S is reductive. Bun_G(C/S) is an algebraic stack, smooth and locally of finite presentation over S, with relative dimension (g−1)dim G_s at each geometric fibre s.	"\begin{proposition}[The known smooth curve case]
+\label{proposition-curve-bundle-stack}
+Let $S$ be locally Noetherian, $C\to S$ a smooth
+projective curve with geometrically connected fibres
+of genus $g$, and $G\to S$ reductive. Then
+$\Bun_G(C/S)$ is an algebraic stack, smooth and locally
+of finite presentation over $S$. Its relative dimension
+at a geometric fibre $s$ is $(g-1)\dim G_s$.
+\end{proposition}"		0DNP	Known Behrend theorem as stated by Heinloth–Schmitt (2010), Proposition2.1.1, printedp426 under its standing hypotheses. The original Behrend thesis proof is not claimed opened.	moduli	none		checks/stacks_units/moduli/proposition-curve-bundle-stack.tex	Only proof dependencies are listed. Main A uses the finite example; that example does not invoke A. Main D uses C. The cited classical classifications and outside theorems retain exact credit.	Metadata only; separate authorized exporter owns native bytes and later export checks.	036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd	GPT-6 Astra (OpenAI); ChatGPT Pro mode; effort not exposed; /root/sa23_audit

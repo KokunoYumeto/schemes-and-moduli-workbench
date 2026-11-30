@@ -1,0 +1,72 @@
+% Original text by this volume; CC0-1.0. Known inputs remain cited.
+\begin{theorem}
+\label{theorem-known-nonabelian-henselian-comparisons}
+A space is $\pi$-finite if it has finitely many connected
+components, finite homotopy groups at all base points, and vanishing
+homotopy groups above some degree. On a quasi-compact quasi-separated
+scheme, a constructible sheaf of spaces is locally constant with
+$\pi$-finite values on the strata of a finite stratification by
+quasi-compact quasi-separated locally closed subschemes. A torsion sheaf
+of spaces means a truncated sheaf which is a filtered colimit of such
+constructible sheaves. On an open of an affine scheme, the sheaf must
+be globally truncated and satisfy this condition on each quasi-compact
+open. Write $\widehat\Pi^{\mathrm{\acute et}}_\infty(T)$ for the profinite
+\'etale homotopy type, characterized by its mapping spaces into
+constant $\pi$-finite spaces.
+
+\begin{enumerate}
+\item Let $(A,I)$ be a henselian pair, let $Y$ be proper over $A$,
+and write $i:Y_0=Y\times_A A/I\hookrightarrow Y$. For every
+torsion sheaf of spaces $\mathcal E$ on $Y_{\mathrm{\acute et}}$, restriction
+is
+an equivalence of section spaces
+\[
+ \Gamma_{\mathrm{\acute et}}(Y,\mathcal E)
+ \simeq\Gamma_{\mathrm{\acute et}}(Y_0,i^{-1}\mathcal E).
+\]
+Moreover,
+$\widehat\Pi^{\mathrm{\acute et}}_\infty(Y_0)\to
+\widehat\Pi^{\mathrm{\acute et}}_\infty(Y)$ is an equivalence.
+This includes $Y=\operatorname{Spec} A$.
+\item Let $(A,I)$ be a henselian pair with $I$ finitely generated,
+and let $U\subset\operatorname{Spec} A$ be any open containing
+$\operatorname{Spec} A\setminus V(I)$. Put
+$\widehat U=U\times_A\widehat A$, where $\widehat A$ is the
+$I$-adic completion, and let $[external-host-path] U\to U$ be the projection.
+Every torsion sheaf of spaces $\mathcal E$ on $U_{\mathrm{\acute et}}$
+satisfies
+\[
+ \Gamma_{\mathrm{\acute et}}(U,\mathcal E)
+ \simeq\Gamma_{\mathrm{\acute et}}(\widehat U,p^{-1}\mathcal E),
+\]
+and
+$\widehat\Pi^{\mathrm{\acute et}}_\infty(\widehat U)\to
+\widehat\Pi^{\mathrm{\acute et}}_\infty(U)$ is an equivalence.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Part (1) is \cite[Corollary~2.34, with Notation~2.33]{HHW2024}.
+For quasi-compact $U$, part (2) is
+\cite[Corollary~2.36, with Notation~2.33]{HHW2024}.
+The coefficient definition above is Definition~1.9 of that source
+on quasi-compact quasi-separated schemes.
+
+The arbitrary-open formulation in (2) follows from the
+quasi-compact case by descent. Indeed, $D(I)=\operatorname{Spec} A\setminus
+V(I)$
+is quasi-compact. The opens $D(I)\cup V$, with $V$ ranging through
+quasi-compact opens contained in $U$, cover $U$. Every finite
+intersection of these opens is again quasi-compact, since $\operatorname{Spec}
+A$
+is quasi-separated, and contains $D(I)$. Apply Corollary~2.36 of
+\cite{HHW2024} on these opens and their finite intersections;
+descent for section spaces then gives the equivalence on $U$.
+This also specifies the meaning of the coefficient condition when
+$U$ is not quasi-compact.
+
+The profinite conclusions follow directly from the section-space
+equivalences by applying them to every constant $\pi$-finite space. The
+resulting mapping spaces are the functors represented by the two
+profinite \'etale homotopy types, so they identify those pro-objects.
+\end{proof}

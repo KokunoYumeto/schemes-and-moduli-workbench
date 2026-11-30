@@ -1,0 +1,4 @@
+event_id	time_utc	event_type	scope	outcome	model	independence
+FC01	2026-11-30 05:06:12 UTC	development run	first attempt of newly authored finite certificate	failed before artifact: degree1 double-face test requested augmentation; full log/code retained	GPT-6 Astra (OpenAI); ChatGPT Pro; effort unavailable	source-aware; same-model; not blind
+FC02	2026-11-30 05:06:44 UTC	exact finite computation	first-total matrices;integral face-poset;bounded star and restricted-BC constructions	PASS;complete certificate with bases,matrix identities and unimodular reductions	GPT-6 Astra (OpenAI); ChatGPT Pro; effort unavailable	source-aware; same-model; not blind
+FC03	2026-11-30 05:08:25 UTC	separate certificate verification	10 Smith certificates;3 complexes;7 closures;2243 relation pairs	PASS by Fraction determinant/BFS verification without generator import	GPT-6 Astra (OpenAI); ChatGPT Pro; effort unavailable	source-aware; same-model; not blind

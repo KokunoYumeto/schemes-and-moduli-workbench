@@ -1,0 +1,80 @@
+{
+  "recorded_at_utc": "2026-11-30T09:24:30.646393+00:00",
+  "reader": "root; GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed",
+  "review_type": "source-aware targeted proof checking; not independent reproof",
+  "paper_tex_sha256": "036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd",
+  "paper_pdf_sha256": "51ed35ce1060c34b1e2b397bcf279aba70026c870dd5fe3dac81249979090db5",
+  "formal_units_checked": [
+    {
+      "unit": "A",
+      "scope_and_verdict": "Both implications checked against complete 06PH/06PL and flat-groupoid06FI. The induction/reduction equivalence uses sheaf torsors without flatness. The finite example supplies only its Hopf/embedding/nonflat facts to A, so no proof cycle."
+    },
+    {
+      "unit": "B",
+      "scope_and_verdict": "Arbitrary-site Isom-sheaf uniqueness glues the datum and forces its cocycle; stack effectivity and full faithfulness give a terminal marked descent groupoid. Universal rigidity descends. The finite-Galois supplement instead uses products of fields, so ordinary Aut_L=1 suffices; only ordinary Aut_k=1 is concluded."
+    },
+    {
+      "unit": "C",
+      "scope_and_verdict": "Checked algebra/scheme arrow reversal, unital multiplicative coaction, beta as pullback of the pair map, cover by the torsor itself, all morphisms, positive-rank cancellation, faithful-flat equalizer, arbitrary base change and affine gluing."
+    },
+    {
+      "unit": "D",
+      "scope_and_verdict": "Checked the monic finite-free algebra, inverse t\u21a6w\u2212z to the canonical map, additive cocycle signs c_ij=b_j\u2212b_i and z=b_i+c, invariant differences, arrow condition a_prime=a+b^p and composition, including nonreduced bases and the perfect-field monomial basis."
+    },
+    {
+      "unit": "Lemma3.1",
+      "scope_and_verdict": "Contracted product and reduction fibre constructed as sheaves; checked action signs and local sections, both natural inverse maps, arrows and base change. No flatness used."
+    },
+    {
+      "unit": "Example3.2",
+      "scope_and_verdict": "Primitive Hopf operations respect epsilon*x=x^2=0 in characteristic two. Surjective upper-unipotent coordinate map gives closed embedding. Dimension3 overF2 contradicts flatness over the local Artinian dual numbers; independent tensor witness and exact finite execution also checked."
+    },
+    {
+      "unit": "Corollary3.3",
+      "scope_and_verdict": "Exact GL_n specialization of known06PH; source hypotheses and all three quotient conclusions matched. No new representability theorem or redundant full proof claimed."
+    },
+    {
+      "unit": "Example3.4",
+      "scope_and_verdict": "Squared G_m-action overQ has stabilizer mu2 and no point fixed by the whole group. Adjoining a square root of a unit is finite free, so the orbit sheaf is a point; only the torsor conclusion fails."
+    },
+    {
+      "unit": "Example4.1",
+      "scope_and_verdict": "Trivial alpha_p torsor has one automorphism on field tests, but translation by delta over k[delta]/delta^2 is nontrivial. This distinguishes universal rigidity and does not refute the finite-Galois result."
+    },
+    {
+      "unit": "Proposition5.1",
+      "scope_and_verdict": "Known cocycle classification cited at OpenMaths Theorem7.1/Proposition6.2. Checked the explicit equivariant map s_i\u21a6s_prime_i*h_i_inverse for g_prime_ij=h_i_inverse*g_ij*h_j, all morphisms and refinements, and the abelian group clause via03AJ."
+    },
+    {
+      "unit": "Proposition7.1",
+      "scope_and_verdict": "Checked Hall\u2013Rydh1.2 hypotheses: BG algebraic by06PL, lfp via representable fppf cover, diagonal affine fp by local G model and descent; hence quasi-separated affine-stabilizer target. Proper-flat-fp source and theorem1.2(iii) give claimed Hom-stack/affine diagonal."
+    },
+    {
+      "unit": "Proposition7.2",
+      "scope_and_verdict": "Known Behrend theorem matched to Heinloth\u2013Schmitt2010 Prop2.1.1p426 with all standing hypotheses. Source says locally finite type and smooth; stated lfp follows over its locally Noetherian base. No original Behrend thesis-proof reading claimed."
+    }
+  ],
+  "source_scope": {
+    "geometry_K.tex": "Root whole ranges1\u2013195 and284\u2013405; five selected theorem/proof clauses complete, not196\u2013283.",
+    "cote26scan011": "Whole56-line current transcription read; no ink image or handwriting adjudication.",
+    "canonical_claim_envelopes": "C086,C089,C090,C092,C093 complete in earlier preparatory readings.",
+    "canonical_item_envelopes": "SA23-1311:394528\u2013394536;1314:394558\u2013394566;1315:394568\u2013394576;1317:394588\u2013394596, all full envelopes reread in untruncated display.",
+    "canonical_problem_envelopes": "MP053:429270\u2013429278;056:429300\u2013429308;057:429310\u2013429318;059:429330\u2013429338;060:429340\u2013429348, all full envelopes reread after an earlier truncated batch.",
+    "worker_audits": "Entire227-line provisional19-identity review, whole18-unit Stacks comparison report and complete three-candidate errata report read. These are worker reports, not substituted root readings of every referenced source."
+  },
+  "finite_computation": {
+    "execution_record": "checks/records/VOL_III_D_SCHEMES_20_finite_hopf_check.json",
+    "record_sha256": "07f5d27d42807556888584cb8b9e987bbaad483c0514e30cc36c77b227ee4738",
+    "program_sha256": "95fd3890154c74f126bcc6fc92a5037c6ee59f92952583a0838dab3ec95f9669",
+    "scope": "Root rewrote the selected finite example in exactF2 arithmetic and executed it08:59:38UTC. All512 associativity triples,64 coproduct multiplicativity and64 additivity pairs,8 each coassociativity/counit/antipode tests; tensor basis dimension5 and beta rank5/involution on32elements. General theorems are proved in prose."
+  },
+  "accepted_errata": {
+    "06PH": "Both final G\u00d7_S X factors require B, verified in full pinned unit and current official page. Trivial B-group on X=B with B=A1_k witnesses the wrong domain.",
+    "06PK_first_map": "Use s\u2218pr2 on X_prime\u00d7_{phi,X,a}(G\u00d7_B X). Root first suggested only typing repair phi\u2218pr1; rejected after full context because it gives gx, not x. G=X=G_m and X_prime=1 distinguishes constant1 from x=g_inverse.",
+    "06PK_second_subscript": "Use pr2:G\u00d7_B X\u2192X in the second fibre product. Inverse-action map (x_prime,g,x)\u21a6((g_inverse,phi(x_prime)),x_prime) has action valuex.",
+    "read_scope": "Root whole06PK pinned criteria3167\u20133212 and whole mathematical content of official06PK/06PH pages opened30Nov2026. Local proof corrections only; source files unchanged; no lemma refuted."
+  },
+  "limits": "No broad archival question settled wholesale. No new same link for a compound source. Finite-constant pi1 clause belongsIII.C; finite-flat and nonflat clauses remainIII.D. Root actual finite execution does not promote any historical execution record.",
+  "newcomer_gate": "Separate inventory worker complete V1 andV2 PDF-text readings reported; exact immutable receipt checked separately before publication.",
+  "publication_gate": "Pending later-comparison receipt, source mapping, native export/build and central/workbench integration."
+}

@@ -1,0 +1,220 @@
+{
+  "recorded_at": "2026-11-30T06:16:07.519329+00:00",
+  "prior_root_native_receipt_sha256": "eefdaa3656800875423a23abaf5aa7dd746205631e7a33fe970c49720d64f3a5",
+  "prior_manifest_sha256": "ff4081a1b36267763ab5e52d4c2d5a743544a852b61cce353e8ad1d706c4e6ce",
+  "final_native_manifest_sha256": "6c2b6cdcc9a32cebeabbf58d45d0bc8ec9a3a066b5b0957cc7953430babd2865",
+  "unchanged_units": 28,
+  "changed_unit": "example-derived-integral-sphere",
+  "old_unit_sha256": "ecbf35c98e233ab697d68fa0288cef9a93273ed3c7cf2c28db3d2b96fc1919fd",
+  "final_unit_sha256": "e41ff11e38c3f5edb7104044961cd281af2bfc44a9a013eba156087012801677",
+  "exact_delta_sha256": "009efefaab7ba77f02ea8ba3c7a5e26b39f8446c95bda19c8ec014b86994d1c8",
+  "actual_check_tsv_sha256": "8e387c4b5b160553cadb230be49d27eccc6f166ddb17d754e35a9ec7614cb2af",
+  "outcome": "PASS; no mathematical token changed",
+  "scope": "Root read the full exact delta splitting the two pmatrix begin/end commands and rows onto separate lines, as required by pinned Stacks documentation/rules. Matrix entries, signs, proof prose and all claims are unchanged. This is a bounded formatting check, not a fresh whole-proof reading or another independent reconstruction. The remaining28 unit bytes are identical to the accepted root native review.",
+  "final_unit_files": [
+    {
+      "label": "lemma-derived-free",
+      "native_label": "lemma-derived-free",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/lemma-derived-free.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-derived-free.tex",
+      "unit_sha256": "c9e54e0d84aacbf9db783812d4a4563ad52de4240f0c6b64c5f390312eafca89"
+    },
+    {
+      "label": "lemma-derived-composites",
+      "native_label": "lemma-derived-composites",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/lemma-derived-composites.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-derived-composites.tex",
+      "unit_sha256": "4dd2a2bfdf518eeb741b00be63884b82777bdc99ad5d6a2a686c4894a12611d6"
+    },
+    {
+      "label": "lemma-derived-acyclic-bars",
+      "native_label": "lemma-derived-acyclic-bars",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/lemma-derived-acyclic-bars.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-derived-acyclic-bars.tex",
+      "unit_sha256": "1c654d52e11a63f0c1c70465dfe0aaf9c219694b5f140cb52e1f74822ad224ef"
+    },
+    {
+      "label": "lemma-derived-split",
+      "native_label": "lemma-derived-split",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/lemma-derived-split.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-derived-split.tex",
+      "unit_sha256": "b2fc0397b1ae0b63dbf7fd6f528d1ae0e2d03beaae23dfefc485cac6c4fbcd69"
+    },
+    {
+      "label": "proposition-derived-enriched",
+      "native_label": "proposition-derived-enriched",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/proposition-derived-enriched.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/proposition-derived-enriched.tex",
+      "unit_sha256": "05d5bfcad53b3b1bef98e8c2e0f2effc8454dc43030f90a87bebc44cf640391e"
+    },
+    {
+      "label": "proposition-derived-comma",
+      "native_label": "proposition-derived-comma",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/proposition-derived-comma.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/proposition-derived-comma.tex",
+      "unit_sha256": "05742544df27b2de61950f514163432b91194180b6a1505b46fff81d206fe0b9"
+    },
+    {
+      "label": "theorem-derived",
+      "native_label": "theorem-derived",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/theorem-derived.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/theorem-derived.tex",
+      "unit_sha256": "26830274c78b8645db1e56701bd08d075fbeea89911ba5c69ecae95deeb97cda"
+    },
+    {
+      "label": "proposition-derived-fork",
+      "native_label": "proposition-derived-fork",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/proposition-derived-fork.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/proposition-derived-fork.tex",
+      "unit_sha256": "904243521c4af35833b226ef28c7b51ccc8c77303ca07e4a01facc0341f2aea4"
+    },
+    {
+      "label": "proposition-derived-paths",
+      "native_label": "proposition-derived-paths",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/proposition-derived-paths.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/proposition-derived-paths.tex",
+      "unit_sha256": "651eded11506f9967aeb33b5bee2dbe3ac183cfbc0e4c2170e0b1da5896d2e54"
+    },
+    {
+      "label": "theorem-first",
+      "native_label": "theorem-first",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/theorem-first.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/theorem-first.tex",
+      "unit_sha256": "9352c83393b17d8f8b47555e997008c8bebf02b33fd25a4ad5339735033e0bd9"
+    },
+    {
+      "label": "lemma-derived-induced-action",
+      "native_label": "lemma-derived-induced-action",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/lemma-derived-induced-action.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-derived-induced-action.tex",
+      "unit_sha256": "b9e8fe83bb1afc24d285cea6db1f79fcab739b973af6f6cf6760eda872bce9b7"
+    },
+    {
+      "label": "proposition-derived-psi",
+      "native_label": "proposition-derived-psi",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/proposition-derived-psi.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/proposition-derived-psi.tex",
+      "unit_sha256": "3226062fea466890559a07e7d6aef84da0ec1e11e4ed0fb78b9e90113d28b958"
+    },
+    {
+      "label": "proposition-derived-underived",
+      "native_label": "proposition-derived-underived",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/proposition-derived-underived.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/proposition-derived-underived.tex",
+      "unit_sha256": "c28558f7535d14eddea38305ef1a9396a975ff88729e278a1a7fcc9eef4db50f"
+    },
+    {
+      "label": "proposition-derived-decalage",
+      "native_label": "proposition-derived-decalage",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/proposition-derived-decalage.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/proposition-derived-decalage.tex",
+      "unit_sha256": "68b98a40c01dfaee12a4064426607d65ef12fabd798b7603dca4aae361849948"
+    },
+    {
+      "label": "proposition-derived-contraction",
+      "native_label": "proposition-derived-contraction",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/proposition-derived-contraction.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/proposition-derived-contraction.tex",
+      "unit_sha256": "fe54dcbea84cfaa57efdd9deb74dc8f0d991d09a397969b257e58cfb6277c7d1"
+    },
+    {
+      "label": "theorem-nerve",
+      "native_label": "theorem-nerve",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/theorem-nerve.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/theorem-nerve.tex",
+      "unit_sha256": "40a5205516a15d89842c677c20146e85c2a3154473063e6e2513aab105598832"
+    },
+    {
+      "label": "lemma-derived-stars",
+      "native_label": "lemma-derived-stars",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/lemma-derived-stars.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-derived-stars.tex",
+      "unit_sha256": "2ee169bdc6a3469234a1d3c90a79261c6f727fa5b3ee2dde64c580d28d849503"
+    },
+    {
+      "label": "theorem-star",
+      "native_label": "theorem-star",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/theorem-star.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/theorem-star.tex",
+      "unit_sha256": "146e5d28201464c32bd4f6174bd6df1cdfe13cb4e4b082ecba9cd8ee48ce4086"
+    },
+    {
+      "label": "lemma-derived-cells",
+      "native_label": "lemma-derived-cells",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/lemma-derived-cells.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-derived-cells.tex",
+      "unit_sha256": "070ab86ea9e725a2cc67d0575c9ebe4d082dd2429eed44cd2b17762839e92d5c"
+    },
+    {
+      "label": "lemma-derived-connected",
+      "native_label": "lemma-derived-connected",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/lemma-derived-connected.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-derived-connected.tex",
+      "unit_sha256": "8febb96043119cc002446027cc9a0e501938d788943473f8642327c1a9d28ab6"
+    },
+    {
+      "label": "proposition-derived-nonconstant",
+      "native_label": "proposition-derived-nonconstant",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/proposition-derived-nonconstant.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/proposition-derived-nonconstant.tex",
+      "unit_sha256": "788769da7f8e10baf92e8be225c9aad4f19a136fc97c3539d747fca576e1f98d"
+    },
+    {
+      "label": "theorem-restricted",
+      "native_label": "theorem-restricted",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/theorem-restricted.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/theorem-restricted.tex",
+      "unit_sha256": "33e6dc0e185573ebe0df360a9e27f083fbc227580bba01d6718d0a4776334471"
+    },
+    {
+      "label": "lemma-derived-slices",
+      "native_label": "lemma-derived-slices",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/lemma-derived-slices.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-derived-slices.tex",
+      "unit_sha256": "f6f0d40da2ac0c567fdd525434b0802990b77e9d6945d3741a65096ab2b72ecb"
+    },
+    {
+      "label": "theorem-localization",
+      "native_label": "theorem-localization",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/theorem-localization.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/theorem-localization.tex",
+      "unit_sha256": "2bd0008ff3a5fbb4f424902ecf2d40ff79e0c9415efb310eb3e87f7dce85b67e"
+    },
+    {
+      "label": "corollary-derived-punctual",
+      "native_label": "lemma-derived-punctual",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/lemma-derived-punctual.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-derived-punctual.tex",
+      "unit_sha256": "d7e380ff7dc3e73a96248029b50b850e80e40c0fa0a2b1ef544e792b5128d36b"
+    },
+    {
+      "label": "example-derived-C2",
+      "native_label": "example-derived-C2",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/example-derived-C2.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/example-derived-C2.tex",
+      "unit_sha256": "6241627ce6506b4a670c025aceeedee6c29bddb6b90744458760091b9b8db562"
+    },
+    {
+      "label": "example-derived-integral",
+      "native_label": "example-derived-integral",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/example-derived-integral.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/example-derived-integral.tex",
+      "unit_sha256": "c1760c366306edc9cdf0d5aa506578c61cc7dcaa422d28fe38f569ed5d5af4b5"
+    },
+    {
+      "label": "example-derived-circle",
+      "native_label": "example-derived-circle",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/example-derived-circle.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/example-derived-circle.tex",
+      "unit_sha256": "3fd04b6d5e67e00a20756747b97019e3680f25e029f4e096ba97e986a505f6dd"
+    },
+    {
+      "label": "example-derived-integral-sphere",
+      "native_label": "example-derived-integral-sphere",
+      "staged_file": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/example-derived-integral-sphere.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/example-derived-integral-sphere.tex",
+      "unit_sha256": "e41ff11e38c3f5edb7104044961cd281af2bfc44a9a013eba156087012801677"
+    }
+  ],
+  "central_mutations": false
+}

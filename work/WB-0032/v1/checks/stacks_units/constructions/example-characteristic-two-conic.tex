@@ -1,0 +1,47 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{example}
+\label{example-characteristic-two-conic}
+All rings are commutative with identity. We use the quotient
+convention $\mathbf P(E)=\operatorname{Proj}(\operatorname{Sym}E)$,
+with $\pi^*E\to\mathcal{O}_{\mathbf P(E)}(1)$. Negative tensor powers
+of an invertible sheaf mean powers of its dual.
+
+The symbol $\operatorname{Disc}$ denotes the integral divided
+discriminant of Theorem~\ref{theorem-integral-discriminant},
+with resultant normalized by
+$\operatorname{Res}(X_1^{e_1},\ldots,X_N^{e_N})=1$.
+Division by the positive integer content is performed in the universal
+integer coefficient ring before specialization to any base ring.
+
+Over $\mathbf Z[a,b,c,u,v,t]$, for $q=ax^2+by^2+cz^2+u xy+v xz+t yz$, one has
+\[
+ \operatorname{Disc}(q)=4abc-at^2-bv^2-cu^2+uvt.
+\]
+In particular $x^2+yz$ over $\mathbf F_2$ is smooth and
+has divided discriminant $1$, although the resultant of
+its three partial derivatives is zero.
+\end{example}
+
+\begin{proof}
+The partial derivatives are linear forms with matrix
+\[
+ H=\begin{pmatrix}2a&u&v\\u&2b&t\\v&t&2c\end{pmatrix}.
+\]
+Their resultant is its determinant. Direct expansion gives
+\[
+ \det H=8abc-2at^2-2bv^2-2cu^2+2uvt.
+\]
+For three variables and degree two, the universal content
+of the derivative resultant is two. Dividing this
+integer polynomial by two proves the displayed conic formula;
+this is also \cite[\S5, Example6]{Demazure2012}. On specializing to
+$x^2+yz$, the integral divided value is $-1$, which becomes
+$1$ over $\mathbf F_2$. The partial derivatives in
+characteristic two are $0,z,y$. A common zero of the equation
+and these derivatives over any field extension has
+$y=z=0$ and then $x^2=0$, hence $x=0$. There is no critical
+projective point, so the conic is smooth by
+Theorem~\ref{theorem-relative-discriminant}.
+Its partial-derivative resultant is zero because its first
+partial derivative is zero.
+\end{proof}

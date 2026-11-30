@@ -1,0 +1,57 @@
+% AI-produced original exposition; CC0-1.0. Stacks text is cited, not copied.
+\begin{lemma}
+\label{lemma-derived-slices}
+All topoi in this statement are Grothendieck topoi and all index
+categories are small in a fixed universe. Rings are unital, possibly
+noncommutative; modules are left modules and flatness is tested against
+right modules. An essential geometric morphism is one whose inverse
+image on objects has a left adjoint. A punctual topos is equivalent
+to $\Set$.
+
+For a commuting square in a topos $\mathcal T$,
+\[
+\begin{array}{ccc}
+ A&\xrightarrow{g}&C\\
+ {\scriptstyle p}\downarrow&&\downarrow{\scriptstyle q}\\
+ B&\xrightarrow{h}&D,
+\end{array}
+\]
+the canonical transformation
+$h^*q_*\to p_*g^*$ is invertible on every object
+if and only if the square is cartesian.
+\end{lemma}
+\begin{proof}
+For a morphism of objects, the inverse image on
+slices is pullback. Its left adjoint sends an
+object over its source to the same object
+composed with that morphism; its right adjoint
+exists by local cartesian closedness.
+Thus both functors in the displayed right
+base-change map have left adjoints. Their
+full adjunction conjugate is
+\[
+ g_!p^*\longrightarrow q^*h_!:
+       \mathcal T/B\longrightarrow\mathcal T/C.
+\]
+Conjugacy between these entire adjunctions,
+unlike an arbitrary partial mate, preserves
+invertibility in both directions.
+At an object $E\to B$ the conjugate is
+\begin{equation}
+\label{equation-lemma-derived-slices-slice-comparison}
+ E\times_B A\longrightarrow E\times_D C,
+ \qquad (e,a)\longmapsto(e,g(a)),
+\end{equation}
+as follows directly from the pullback unit
+and the composition counit.
+Its value at the terminal object $B\to B$
+is the comparison $A\to B\times_D C$.
+If the transformation is invertible, this
+comparison is an isomorphism.
+Conversely, if that comparison is an
+isomorphism, every map
+\eqref{equation-lemma-derived-slices-slice-comparison} is its pullback
+along $E\to B$ and hence is an isomorphism.
+Conjugating back proves the equivalence.
+No point of the topos has been used.
+\end{proof}

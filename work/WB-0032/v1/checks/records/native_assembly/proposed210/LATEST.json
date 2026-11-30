@@ -1,0 +1,9 @@
+{
+  "snapshot": "proposed-210-34a617170b58",
+  "status": "PROPOSED210 integration PASS; actual Make and exact byte checks complete; seven-page visual scope only; central acceptance pending",
+  "build_sha256": "86f525ac13d3bb1f4560ca26f1597b8c400a9566c9b2a314c7e67d7848384982",
+  "integrity_sha256": "fd2845f375facdc20eae42ca773babaf6dd52b1baf70d316da6e359b376e9776",
+  "visual_review_sha256": "68b3382cd13a8e795a6d081362078dc9e131700a57d022ed50091871016f7239",
+  "new_mathematical_checks": 0,
+  "central_mutations": false
+}

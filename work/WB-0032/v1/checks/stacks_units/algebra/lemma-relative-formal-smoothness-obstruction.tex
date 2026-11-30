@@ -1,0 +1,32 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{lemma}
+\label{lemma-relative-formal-smoothness-obstruction}
+All rings are commutative and unital, with the discrete topology.
+An $R$-algebra $S$ is formally smooth if every $R$-algebra map
+$S\to C/J$ with $J^2=0$ lifts to $S\to C$.
+The module $\Omega_{S/R}$ is the ordinary module of K\"ahler
+differentials, not its separated quotient or completion.
+
+Let $k\subset K$ be fields of any characteristic. If
+$\dim_K\Omega_{K/k}=\infty$ and $n\geq1$, then
+$A=K[[t_1,\ldots,t_n]]$ is not formally smooth over $K$ relative
+to $k$. Explicitly, there is a square-zero extension of $K$-algebras
+$C\to A$ for which the identity of $A$ has a $k$-algebra lift but
+has no $K$-algebra lift.
+\end{lemma}
+
+\begin{proof}
+Set $M=A\otimes_K\Omega_{K/k}$ and give $C=A\oplus M$ the
+square-zero multiplication
+$(a,m)(a',m')=(aa',am'+a'm)$.
+Give it the $K$-algebra structure
+$c\mapsto(c,1\otimes dc)$ for $c\in K$.
+Projection $C\to A$ is a $K$-algebra map with square-zero kernel
+$M$, and $a\mapsto(a,0)$ is a $k$-algebra lift of the identity.
+A $K$-algebra lift would have the form $a\mapsto(a,D(a))$ for a
+$k$-derivation $D:A\to M$ restricting to $c\mapsto1\otimes dc$
+on $K$. Its universal map $\Omega_{A/k}\to M$ would be a left
+inverse of the natural coefficient map $A\otimes_K\Omega_{K/k}\to\Omega_{A/k}$,
+contrary to
+Proposition~\ref{proposition-coefficient-map-nonsplitting}.
+\end{proof}

@@ -1,0 +1,23 @@
+{
+  "recorded_at": "2026-11-30T10:32:11.461008+00:00",
+  "scope": "Complete semantic read of successor build, final-integrity, completion-handoff, completion-receipt and bounded visual records; mechanical hash verification of23 authored artifacts. No mapper PDF-image reading, build rerun or mathematical check.",
+  "status": "PASS: ready for root publication decision",
+  "build_sha256": "9542bdb86a12903ed872c3b3de92be9e2d13b2e22aef3ab7d7b7aaa52687b0b4",
+  "visual_sha256": "89c1228a1d908db6109fe2a128c39dbd7d44c43ee6e787d1cc795c7af7681a26",
+  "completion_receipt_sha256": "ff7b024cc52f15f19913f7269fb9961a9e8dba8e1e5e45c67bc7684a56eee16b",
+  "actual_pages": 188,
+  "recorded_visual_pages": [
+    180,
+    183,
+    184,
+    187,
+    188
+  ],
+  "unviewed_visual_pages": 183,
+  "displayed_bibliography_entries": 61,
+  "unchanged_native_bytes": 222,
+  "initial_receipt_preserved_sha256": "049ee54c393bd3c500d3d3d3b1cf0675362bbfae6f704b634ca2975f6a4233a9",
+  "navigation_qualification": "Auxiliary page 183 versus printed heading 184 for proposition-proper-bundle-stack; boundary inspected, no missing text; navigation not rewritten.",
+  "central_mutations": 0,
+  "new_proof_events": 0
+}

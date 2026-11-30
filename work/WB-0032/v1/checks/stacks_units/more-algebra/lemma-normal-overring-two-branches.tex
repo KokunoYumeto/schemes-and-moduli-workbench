@@ -1,0 +1,120 @@
+% Original text by this volume; CC0-1.0. Known inputs remain cited.
+\begin{lemma}
+\label{lemma-normal-overring-two-branches}
+Let $(R,\mathfrak m)$ be a normal local domain,
+$0\ne d\in\mathfrak m$, and $a,b\in K=\operatorname{Frac}(R)$ with
+$ab=d$ and $a,b\notin R$. There is a normal local domain
+$(B,\mathfrak n)$ with
+$R[a,b]\subseteq B\subseteq K$ and primes
+$\mathfrak p,\mathfrak q\subsetneq\mathfrak n$ such that
+\[
+ b\in\mathfrak p,\quad a\notin\mathfrak p,\qquad
+ a\in\mathfrak q,\quad b\notin\mathfrak q,\qquad
+ a,b\in\mathfrak n.
+\]
+If $R[1/d]=K$, then $B[1/d]=K$. Henselianity of $R$ is
+not required for this lemma.
+\end{lemma}
+
+\begin{proof}
+Consider the projective conic
+\[
+ Q=\operatorname{Proj}R[A,B',C]/(AB'-dC^2).
+\]
+Let $Y$ be the reduced closure of the $K$-point $[a:b:1]$.
+It is integral and proper over $R$, its generic fibre is
+$\operatorname{Spec} K$, and its chart $C\ne0$ is $\operatorname{Spec} R[a,b]$.
+The normal-base connectedness theorem
+(More on Morphisms,
+Lemma~\ref{more-morphisms-lemma-geometrically-connected-fibres-towards-normal})
+gives
+\[
+ \Gamma(Y,\mathcal O_Y)=R,\qquad
+ Y_0=Y\times_R R/\mathfrak m\ \hbox{connected}.
+\]
+All its hypotheses hold: the base is normal and integral,
+$Y$ is reduced, its only generic point dominates the base,
+and the generic global-function ring is $K$.
+
+Write $k=R/\mathfrak m$. The special conic $Q_0$ is the
+union of the lines $A=0$ and $B'=0$, meeting at
+$o=[0:0:1]$. Their infinity points are
+$P_a=[1:0:0]$ and $P_b=[0:1:0]$.
+If $P_a\notin Y_0$, then $Y$ avoids the section $V(B',C)$:
+its intersection with this section is a closed subset of the
+local spectrum $\operatorname{Spec} R$ missing the closed point, hence empty.
+The rational function $a$ is regular on that complement,
+being $A/C$ on $D_+(C)$ and $dC/B'$ on $D_+(B')$.
+It would belong to $\Gamma(Y,\mathcal O_Y)=R$, a contradiction.
+Similarly $P_b\in Y_0$.
+
+A connected closed subset of two projective lines containing
+these two infinity points must contain both lines.
+If its intersection with the line $B'=0$ were proper, that
+intersection would be finite; removing the other line and
+the other finitely many points would isolate $P_a$ as a
+nonempty proper clopen subset. This contradicts connectedness.
+The other line is treated in the same way. Thus $Y_0$ has
+the whole support of $Q_0$.
+
+Normalize $Y$ in $K$. The morphism
+$Y^\nu\to Y$ is integral, surjective and birational
+(Morphisms, Lemma~\ref{morphisms-lemma-normalization-normal}); it need not be
+finite.
+By Properties,
+Lemma~\ref{properties-lemma-integral-algebra-directed-colimit-finite}(1), its
+integral quasi-coherent
+algebra is the directed union of finite quasi-coherent
+subalgebras. Hence
+\[
+ Y^\nu=\varprojlim_\gamma Y_\gamma
+\]
+with $Y_\gamma$ integral, finite over $Y$ and birational
+over $R$. Each $Y_\gamma$ is proper, and the same
+normal-base connectedness theorem makes its special fibre
+connected. The limit $T=(Y^\nu)_0$ is nonempty and connected.
+For the latter assertion use the section-limit theorem
+(Limits, Lemma~\ref{limits-lemma-descend-section}):
+$\Gamma(T,\mathcal O_T)=\varinjlim_\gamma
+\Gamma((Y_\gamma)_0,\mathcal O)$.
+An idempotent descends to a finite stage and satisfies its
+equation at a later stage, where it is zero or one.
+There is therefore no nontrivial clopen subset of $T$.
+
+The morphism $T\to Q_0$ is integral and surjective.
+Let $U_a$ and $U_b$ be the inverse images of
+$D_+(C)\cap D_+(A)$ and $D_+(C)\cap D_+(B')$.
+These are disjoint nonempty quasi-compact opens.
+Their complement $F$ lies over the three points
+$P_a,P_b,o$ and is a closed profinite subspace:
+each of its three fibres is the spectrum of an algebra
+integral over a field, hence is zero-dimensional and
+profinite by Algebra, Lemma~\ref{algebra-lemma-ring-with-only-minimal-primes}.
+
+We claim $T=\overline{U_a}\cup\overline{U_b}$.
+Otherwise their complementary open $O$ is a nonempty subset
+of $F$. Choose a nonempty clopen subset $V$ of the profinite
+space $F$ contained in $O$. It is closed in $T$.
+Writing $V=F\cap W$ for an open $W\subset T$ gives
+$V=O\cap W$, so it is open in $T$ as well.
+It is proper since $U_a$ is nonempty, contradicting connectedness.
+The two closures therefore intersect, and their intersection
+lies over the intersection point $o$ of the two lines.
+
+Choose $z$ in that intersection. On the affine chart $C\ne0$,
+write $T'$ for the integral closure of $R[a,b]$ in $K$ and
+$\mathfrak N$ for the prime corresponding to $z$. Put
+$B=T'_{\mathfrak N}$, with maximal ideal $\mathfrak n$.
+It is a normal local domain, and $a,b\in\mathfrak n$.
+The point $z$ lies in the closure of $D(a)$ in
+$\operatorname{Spec}(T'/\mathfrak mT')$. Thus the image of $a$ is not
+nilpotent in $B/\mathfrak mB$: otherwise an equation
+$sa^r\in\mathfrak mT'$ with $s\notin\mathfrak N$ would
+give an open neighborhood of $z$ missing that $D(a)$.
+Choose a prime of $B/\mathfrak mB$ avoiding $a$.
+Its inverse image $\mathfrak p$ contains $b$, because
+$ab=d\in\mathfrak mB$, and is strictly below $\mathfrak n$.
+The identical argument supplies $\mathfrak q$ avoiding $b$
+and containing $a$. Finally $R\subseteq B\subseteq K$
+implies $B[1/d]=K$ whenever $R[1/d]=K$.
+\end{proof}

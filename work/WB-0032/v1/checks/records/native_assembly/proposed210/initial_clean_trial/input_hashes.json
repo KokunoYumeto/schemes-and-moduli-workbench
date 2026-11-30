@@ -1,0 +1,1204 @@
+[
+  {
+    "path": "records/native_assembly/proposed210/proposed_RECORDS.jsonl",
+    "sha256": "34a617170b5832e73c62ad02cea2a79af0e1c51b586e6bb871b90f22ac72cacf",
+    "bytes": 367198
+  },
+  {
+    "path": "checks/records/native_assembly/proposed210/proposal_inputs.json",
+    "sha256": "f882986484b0d27b08bf0fc734083e521cd4de4e9153a3c1ee2d4ec841c390a7",
+    "bytes": 80913
+  },
+  {
+    "path": "checks/stacks_units/algebra/algebra.bib",
+    "sha256": "eabf595c6ff816fb31e3841c4e0e9013e2bec6bc34762e78b0abc314e0936fa1",
+    "bytes": 24901
+  },
+  {
+    "path": "checks/stacks_units/categories/categories.bib",
+    "sha256": "d5fa6ebc5f7781c904449a1490c3c8139548d45b840007f9726fb76a9a168a49",
+    "bytes": 3409
+  },
+  {
+    "path": "checks/stacks_units/chow/chow.bib",
+    "sha256": "232dfb51100a6bdd30a446648caf673fc69b1522ce1c990836bd3de2ddac3eeb",
+    "bytes": 3484
+  },
+  {
+    "path": "checks/stacks_units/constructions/constructions.bib",
+    "sha256": "5c7b12067b6ec11bbf09516ea416b07d5f78228775430194e3eb6aec7f094eb0",
+    "bytes": 3500
+  },
+  {
+    "path": "checks/stacks_units/cotangent/cotangent.bib",
+    "sha256": "56c5606125d4eb402e3e83df4c0ab13d86ef6e594aa98637db9406640b4a1a28",
+    "bytes": 3617
+  },
+  {
+    "path": "checks/stacks_units/divisors/divisors.bib",
+    "sha256": "f51c5c0b0655de201ed3887c5a733e156274d0e412b73f5c7bcd13159e89f1d5",
+    "bytes": 11509
+  },
+  {
+    "path": "checks/stacks_units/etale-cohomology/etale-cohomology.bib",
+    "sha256": "985935a6922bfdddc15465e1a701017c57e6c5fe8c1274f08360a1619ba8a726",
+    "bytes": 5249
+  },
+  {
+    "path": "checks/stacks_units/fields/fields.bib",
+    "sha256": "cf107eb7a5c28ffe11f769a3319e33007f062dc1b8c8f980611368c41c3a6eff",
+    "bytes": 2150
+  },
+  {
+    "path": "checks/stacks_units/groupoids/groupoids.bib",
+    "sha256": "d4823b942bd6e4aa3dab1b72914da5575b58e3b25ebf4ea8aa5f0321af2c3452",
+    "bytes": 3342
+  },
+  {
+    "path": "checks/stacks_units/local-cohomology/local-cohomology.bib",
+    "sha256": "4fdea3676fd2c7f96d2dd5ec4419ab6049a2aade284149970cb6cab312574625",
+    "bytes": 2741
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/more-algebra.bib",
+    "sha256": "4238606374448eca2aa4e3306976d46eec823c05fbffc11ca956fc60373e4ee0",
+    "bytes": 24094
+  },
+  {
+    "path": "checks/stacks_units/more-morphisms/more-morphisms.bib",
+    "sha256": "3aa25d35d5e82c58148ce521e5d70f8a4a20532bfb3b16c597a4ae628fcd91e9",
+    "bytes": 8383
+  },
+  {
+    "path": "checks/stacks_units/topology/topology.bib",
+    "sha256": "4fdea3676fd2c7f96d2dd5ec4419ab6049a2aade284149970cb6cab312574625",
+    "bytes": 2741
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/sites-cohomology.bib",
+    "sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+    "bytes": 9802
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/source_V3.tex",
+    "sha256": "f69fa49d2171bd4457001b45a4821950c5a0cdd42b67a8cea4962afc59528471",
+    "bytes": 68265,
+    "scope": "Paper XIX notation preamble only; mathematical bodies are immutable staged native units."
+  },
+  {
+    "path": "checks/stacks_units/PAPER02_UNIT_ORDER.txt",
+    "sha256": "0a5c0230c7fcc6d46e239d1fe8b730476899c967ef508b84711b6c163b9b5d36",
+    "bytes": 891
+  },
+  {
+    "path": "checks/stacks_units/PAPER03_UNIT_ORDER.txt",
+    "sha256": "04105f4a9cf551e383e4f5a90f5d0c700a46b48064b4946746bf813ca17b9a7a",
+    "bytes": 763
+  },
+  {
+    "path": "checks/stacks_units/PAPER04_UNIT_ORDER.txt",
+    "sha256": "f0455d91b8c020063d47fc17c1b508c5afb087b88ec626fa4853a6fea2195793",
+    "bytes": 1698
+  },
+  {
+    "path": "checks/stacks_units/PAPER05_UNIT_ORDER.txt",
+    "sha256": "75d587a497503db41f61c7ff76032cc6397b026b7c81d346ce442c426575ba26",
+    "bytes": 544
+  },
+  {
+    "path": "checks/stacks_units/PAPER06_UNIT_ORDER.txt",
+    "sha256": "e3799cdc335484367ba1827540e9c72d6b246c3505374ade4c7f73b28b173853",
+    "bytes": 948
+  },
+  {
+    "path": "checks/stacks_units/PAPER07_UNIT_ORDER.txt",
+    "sha256": "8ea18703ebf0e8fad67ab3c0fb763cca22f4b8b47bd3317fbafd476ddf8df9ff",
+    "bytes": 981
+  },
+  {
+    "path": "checks/stacks_units/PAPER08_UNIT_ORDER.txt",
+    "sha256": "a28486746bfed4f8c0caa038ff5751775212a3e12bb513315a292d1f863d126f",
+    "bytes": 488
+  },
+  {
+    "path": "checks/stacks_units/PAPER09_UNIT_ORDER.txt",
+    "sha256": "8244a1dba6e1b31d75a01d2e97040004ff27f55941a29baa6382344d8177316e",
+    "bytes": 709
+  },
+  {
+    "path": "checks/stacks_units/PAPER10_UNIT_ORDER.txt",
+    "sha256": "678d4fccf5ee635516016cb8ae195884048f5b548bc2b6d6098ed0d152a7b1ff",
+    "bytes": 733
+  },
+  {
+    "path": "checks/stacks_units/PAPER11_UNIT_ORDER.txt",
+    "sha256": "11d19f3c93029be4765a8aba30f0afb10bcf311f51fb29601f1f1a759b2ab92d",
+    "bytes": 896
+  },
+  {
+    "path": "checks/stacks_units/PAPER12_UNIT_ORDER.txt",
+    "sha256": "fd701c93dcf73ebf1cd3dbe884ebb8bc73f646aac2b1492cefeaf7896c5b3661",
+    "bytes": 518
+  },
+  {
+    "path": "checks/stacks_units/PAPER13_UNIT_ORDER.txt",
+    "sha256": "31a1fb7164d05c7aa26d657d168b202cd20e1d45669e30a70bbce6f3aef6c8e5",
+    "bytes": 695
+  },
+  {
+    "path": "papers/18_derived_adjoints/VOL_III_D_SCHEMES_18_derived_adjoints.tex",
+    "sha256": "83465f79741efedf443ce8f5109b1015ad8a12f37648260c44078a81736f917b",
+    "bytes": 88283,
+    "scope": "Notation preamble only, lines 28--48; mathematical unit bodies come from their own immutable files."
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/lemma-artinian-affine-compactness.tex",
+    "sha256": "43b6dbbf06e924e819639693a06926002bc5c331c5eb4ce4b194b9e4b5c547f7",
+    "bytes": 1133
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/lemma-closed-proartinian-quotient.tex",
+    "sha256": "5bb77b233555fb032e8b76bb16a1e1919877aa798045cecf4ea4d9c1e6b1589b",
+    "bytes": 1804
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/proposition-square-zero-proartinian.tex",
+    "sha256": "3ba2803d615060cf8f3ac2667fc68a33dcca8aa50b84643652fb6615df4c2500",
+    "bytes": 3460
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/lemma-closed-power-tower.tex",
+    "sha256": "f5239cdc32eae16cb9c545524004f8140eefe58ff8a777f136c0cb9a01e963e3",
+    "bytes": 2337
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/theorem-proartinian-lifting.tex",
+    "sha256": "f29652388827b6cac23a14a34a1354a91221ca813f70ae8a0544beb3b161ef65",
+    "bytes": 2122
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/example-nonlinear-lift-set.tex",
+    "sha256": "3932e7e2cdee91d8496421463f6a52378e96121d1b6fe482fa6a6243a63784ee",
+    "bytes": 671
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/example-deligne-polynomial-compactness.tex",
+    "sha256": "b3f3fca863403eb635fa999ae95ca572e838b55186b6cb0f5a395cb90df4fbe5",
+    "bytes": 553
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/proposition-ega-proof-restored.tex",
+    "sha256": "79fc3964fc9036fd3ded516fdc261eca676e6af25ce869730cda5a88908698aa",
+    "bytes": 1261
+  },
+  {
+    "path": "checks/stacks_units/algebra/theorem-positive-degree-correction.tex",
+    "sha256": "c57d8b9637d5c4537dde30158233dd03afb9e6e5d9ce5f446c9c5766b1cb2e55",
+    "bytes": 2981
+  },
+  {
+    "path": "checks/stacks_units/algebra/example-nonseparated-subquotients.tex",
+    "sha256": "7e26cadc997931024d71a92216a2aac097e274c0536530b616eb609f691c1201",
+    "bytes": 1164
+  },
+  {
+    "path": "checks/stacks_units/algebra/proposition-deligne-filtered-criterion.tex",
+    "sha256": "d4c0e64fed50147358608d24b10def333fe65fc078f8a023cadfa258955ef593",
+    "bytes": 1230
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/proposition-ega-finite-conormal-test.tex",
+    "sha256": "7c621bd85e9a46387c4b297f3690b0731eaf538e71ecdb9076b3db2d533f4682",
+    "bytes": 1755
+  },
+  {
+    "path": "checks/stacks_units/algebra/proposition-differential-sign.tex",
+    "sha256": "19e089e649eaa9f14c32e2651e2dde33090d53061f4acdb2c4e6d00c6bcee389",
+    "bytes": 2194
+  },
+  {
+    "path": "checks/stacks_units/algebra/proposition-differentials-fraction-fields.tex",
+    "sha256": "9883b5498fca5cd01fdfccdc9afc0f224fcb6b8ded88383830d75e2ebe2bbfd9",
+    "bytes": 1313
+  },
+  {
+    "path": "checks/stacks_units/more-morphisms/proposition-immersion-neighborhoods.tex",
+    "sha256": "0218a44b057e6b9cdcb2181bae8d8546b1b8ee501d30518e0617e15a5bffce48",
+    "bytes": 1665
+  },
+  {
+    "path": "checks/stacks_units/algebra/example-finite-presentation-infinite-kernel.tex",
+    "sha256": "603829a8ffe3a052bee1577948c8f929428a9070ca629b9951648af4c5a4e579",
+    "bytes": 1169
+  },
+  {
+    "path": "checks/stacks_units/algebra/proposition-completion-fraction-inclusion.tex",
+    "sha256": "f3b17f880cd8e9ba0f882ae2d88caece970b27e1fbb702f2ff48e84bc98d1b69",
+    "bytes": 2858
+  },
+  {
+    "path": "checks/stacks_units/divisors/proposition-locally-regular-sheaf.tex",
+    "sha256": "70e8750835420174db94213ce6a8b88a65618eb409b422034e6622dcb945940b",
+    "bytes": 1903
+  },
+  {
+    "path": "checks/stacks_units/divisors/example-kleiman-stalk-obstruction.tex",
+    "sha256": "7dea3e1375814a75454133f3af45632d7138692253ae798e39bdb3862b222c5c",
+    "bytes": 2143
+  },
+  {
+    "path": "checks/stacks_units/divisors/proposition-meromorphic-units-pullbacks.tex",
+    "sha256": "d7ae3f6d93a0c2ff6d9097a0ae2040ccf90ccfe3289a4ddd2f1d6b5881bf61b3",
+    "bytes": 3303
+  },
+  {
+    "path": "checks/stacks_units/divisors/proposition-canonical-cartier-coefficient.tex",
+    "sha256": "468449e2635acaa7e3bdefe65225cc9e633a6c9743795423122c209f8e15671e",
+    "bytes": 2465
+  },
+  {
+    "path": "checks/stacks_units/chow/proposition-cycle-codimension-notation.tex",
+    "sha256": "84aeb2b74a4d7fb467b6bb02acfafcdea0e8374da04d1ccdeef078126594e73f",
+    "bytes": 1425
+  },
+  {
+    "path": "checks/stacks_units/algebra/lemma-conductor-ring.tex",
+    "sha256": "af43a18ec057545d7809818b6381cc914994b43e0542a6909666469afe9e3dfc",
+    "bytes": 2290
+  },
+  {
+    "path": "checks/stacks_units/algebra/lemma-newton-basis.tex",
+    "sha256": "73d61406cec15f491fe7cb6f23d000adf1be63747c692f5e89e1361b9493ba85",
+    "bytes": 1310
+  },
+  {
+    "path": "checks/stacks_units/algebra/lemma-polynomial-indicators.tex",
+    "sha256": "d75ea0cb63aa4e03428902c67ca9a97590f22c44d45444508dc53f969e13f527",
+    "bytes": 3294
+  },
+  {
+    "path": "checks/stacks_units/algebra/proposition-residue-indicator-alternative.tex",
+    "sha256": "eafb7baa98bacf69b94d2b5d0e3c6d44515db2001ff6a87f7dd7f9cf95202e72",
+    "bytes": 1491
+  },
+  {
+    "path": "checks/stacks_units/algebra/lemma-congruence-function-basis.tex",
+    "sha256": "17c0e3a30fc3e55d851b92a1f6532d8534d180b0cd7665e6386a382eac77c7c2",
+    "bytes": 2061
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/lemma-infinite-free-patching.tex",
+    "sha256": "b360a8b6d1cc711c34cf273748aacf134945e3c3a93487a89d12dfe8e7db003c",
+    "bytes": 2046
+  },
+  {
+    "path": "checks/stacks_units/algebra/theorem-integer-valued-free.tex",
+    "sha256": "ec929f28b9252e29f03f2147f830860edcfce443036339be1ef96c04123dde91",
+    "bytes": 2053
+  },
+  {
+    "path": "checks/stacks_units/algebra/proposition-integer-valued-finite-local-normalization.tex",
+    "sha256": "6ebd2a6d165b06dea2a31c1f46076da66f0c118e8240f59c8090d645d4047da9",
+    "bytes": 1634
+  },
+  {
+    "path": "checks/stacks_units/algebra/example-elliott-residue-extension.tex",
+    "sha256": "0af97e251504604d0243cff6a6db3e28624381240625eed4538b5318c50d923b",
+    "bytes": 1111
+  },
+  {
+    "path": "checks/stacks_units/algebra/example-elliott-cusp.tex",
+    "sha256": "a85ae6ab6202d5de33b45618f826c4dcebb07f881f5c8fa2e20fd6155f684cd8",
+    "bytes": 1222
+  },
+  {
+    "path": "checks/stacks_units/algebra/proposition-integer-valued-analytic-freeness.tex",
+    "sha256": "1e33d7c95f552d09f3f254ca48ce2fe602477f9016e70a7b7312248f67542267",
+    "bytes": 1944
+  },
+  {
+    "path": "checks/stacks_units/algebra/proposition-integer-valued-tensor-biring-plethory.tex",
+    "sha256": "f8cba607203b5d38c3f613b547e6a5fad54bbfaf8c57e499ae67a43c507a4ab2",
+    "bytes": 2068
+  },
+  {
+    "path": "checks/stacks_units/algebra/proposition-two-branches-free.tex",
+    "sha256": "03f5f6b44ce880ed4fac6fcf64d5b7a2a8b4eed051895aa6de93a0bb087131f0",
+    "bytes": 2488
+  },
+  {
+    "path": "checks/stacks_units/etale-cohomology/proposition-known-henselian-criteria.tex",
+    "sha256": "0ed33900c0b935647bdee515b067c2bd8056f97a41b4f373da795b4d0f249843",
+    "bytes": 2945
+  },
+  {
+    "path": "checks/stacks_units/etale-cohomology/theorem-known-nonabelian-henselian-comparisons.tex",
+    "sha256": "68893bad8a62dec4f0bdb3ff889ffeccbb134c118e7de37aa732f70dc7d0e666",
+    "bytes": 3286
+  },
+  {
+    "path": "checks/stacks_units/etale-cohomology/proposition-proper-henselian-comparison.tex",
+    "sha256": "018109289d4f833ddc1a28b04752abcd5fd827d452fd537c2cd19f1dfe919223",
+    "bytes": 1649
+  },
+  {
+    "path": "checks/stacks_units/etale-cohomology/proposition-pippi-proper-pair.tex",
+    "sha256": "93293dd59289f7016b3a20767ab1964c8540a5bde166fcdea3983f8aaf7df557",
+    "bytes": 1186
+  },
+  {
+    "path": "checks/stacks_units/etale-cohomology/proposition-henselian-proper-or-affine-closed-fibre.tex",
+    "sha256": "89eb53daa84238bd304c83878f5039c1d7a01254cc9949e32b59ea7f3a0a3730",
+    "bytes": 1952
+  },
+  {
+    "path": "checks/stacks_units/algebra/lemma-local-curve-avoidance.tex",
+    "sha256": "d411ae40decfe9df6d44bfc6cf19c869c5e6e2fc09161307c2b57161359be5e9",
+    "bytes": 1374
+  },
+  {
+    "path": "checks/stacks_units/more-morphisms/proposition-horizontal-properness.tex",
+    "sha256": "cea7d29010ad80df8df2ef6f773052f7e6b436b6864090dcefce1c3441d4f8bf",
+    "bytes": 2493
+  },
+  {
+    "path": "checks/stacks_units/etale-cohomology/theorem-noetherian-henselian-comparison.tex",
+    "sha256": "0e7527a5c7eb9089b326a3453ee2d28446c43e4e15899b1044e1d8225f15f996",
+    "bytes": 3001
+  },
+  {
+    "path": "checks/stacks_units/etale-cohomology/proposition-henselian-closed-point-criterion.tex",
+    "sha256": "0c71ef7364ef897939d8e9e699fc11e0b0f673e11e30e5f45abc5847e791fe3f",
+    "bytes": 2031
+  },
+  {
+    "path": "checks/stacks_units/more-morphisms/proposition-henselian-flat-local-properness.tex",
+    "sha256": "a719fa2205dbf5de1889d12cc36f9b9abf670386a69517e708ec388556d6cec1",
+    "bytes": 1711
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/lemma-nagata-fractions.tex",
+    "sha256": "e5402983a8d1d5f546e77215e369582c0e228495a0870d3d9fd9e7087fc34151",
+    "bytes": 2729
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/lemma-normal-overring-two-branches.tex",
+    "sha256": "2a90d79e9ab2f9a910711325f1f4c1d761bf2cb028ed6c974e1df26315a64c44",
+    "bytes": 5174
+  },
+  {
+    "path": "checks/stacks_units/etale-cohomology/proposition-goldman-double.tex",
+    "sha256": "3908f9d93a88c0aae59cb12a820ceb2f3cbd594a4e99edd1baff4599e7fd5208",
+    "bytes": 3457
+  },
+  {
+    "path": "checks/stacks_units/etale-cohomology/proposition-jacobson-overlap-double.tex",
+    "sha256": "3452e4d762e3113b61688ad3b1e28e10849d2b6c83a649b62b46f8f7501da8d9",
+    "bytes": 2969
+  },
+  {
+    "path": "checks/stacks_units/etale-cohomology/theorem-torsion-comparison-counterexample.tex",
+    "sha256": "6de473bdfc85676ac13df0e43d57147d50fdf9d1e71dd5065e4cd948ad59f1b2",
+    "bytes": 2966
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/proposition-dimension-two-goldman-input.tex",
+    "sha256": "99b3c5e4748c44a9170c324400728634038a94c5ab07f6283d511f5c5a6988ad",
+    "bytes": 2346
+  },
+  {
+    "path": "checks/stacks_units/etale-cohomology/proposition-supported-cohomology-obstruction.tex",
+    "sha256": "c102af1bed03d2a22386ee1ea4c2d48deabf59261b13a1f1b4db25381b895057",
+    "bytes": 2968
+  },
+  {
+    "path": "checks/stacks_units/etale-cohomology/proposition-cyclic-torsor-test.tex",
+    "sha256": "c9f365c1eed9a9d9db892f67570786eae4793bb2dfcfcd4ac103e73da5ff5312",
+    "bytes": 4500
+  },
+  {
+    "path": "checks/stacks_units/etale-cohomology/proposition-henselized-affine-cover.tex",
+    "sha256": "2a5471c80b83882f8054c9f393bc081515efd8dc930a1f9b7dedb032cb1dc79a",
+    "bytes": 3434
+  },
+  {
+    "path": "checks/stacks_units/etale-cohomology/proposition-henselized-cech-obstruction.tex",
+    "sha256": "15d70d2ef200f633d542e8a9bd32d1272b848ce5ff38a252e23de6503eed4671",
+    "bytes": 3432
+  },
+  {
+    "path": "checks/stacks_units/etale-cohomology/example-one-sheaf-kummer.tex",
+    "sha256": "d54e9e339d3e8d553f1bad54b02f66fa0003f0904b67ce4843e856941bae7ebd",
+    "bytes": 967
+  },
+  {
+    "path": "checks/stacks_units/etale-cohomology/proposition-nodal-integer-counterexample.tex",
+    "sha256": "b99854abea9fc2821bc147c486cdb0055dab2b948ab7852b3dff43631dcaf3ff",
+    "bytes": 4158
+  },
+  {
+    "path": "checks/stacks_units/etale-cohomology/proposition-additive-inverse-image-counterexample.tex",
+    "sha256": "67974ececa1e4563af21a63c04d4ffdec0dcca15043ccbd7fe34bc99c9e936df",
+    "bytes": 3253
+  },
+  {
+    "path": "checks/stacks_units/etale-cohomology/theorem-punctured-henselian-completion.tex",
+    "sha256": "4bfa42572981706f3206043da1f59f66ec57889dacc028a3eceb44bb159c713a",
+    "bytes": 1086
+  },
+  {
+    "path": "checks/stacks_units/topology/lemma-cone-local-invariants.tex",
+    "sha256": "8edbd3484d342b3585c7e4d25ffe5cfd3b2c0daafc11cfe690cb2530099e182e",
+    "bytes": 2972
+  },
+  {
+    "path": "checks/stacks_units/topology/lemma-six-vertex-torsion-complex.tex",
+    "sha256": "7e3089d6978143a86263f6f1c01f149c1c2c94d0408c87251dc54f4e91cbdf86",
+    "bytes": 2113
+  },
+  {
+    "path": "checks/stacks_units/topology/theorem-finite-local-hurewicz-counterexample.tex",
+    "sha256": "5f494f965788f1f5ac8f5ba04ffcffbbe254ba9eeabade2794c3e3d4bee295c2",
+    "bytes": 2806
+  },
+  {
+    "path": "checks/stacks_units/topology/theorem-finite-conical-depth-criterion.tex",
+    "sha256": "4cf9f1b42cc05889df92ce40b1e98da368b7d483e1744fedecab957449af33bd",
+    "bytes": 3811
+  },
+  {
+    "path": "checks/stacks_units/topology/theorem-known-eyral-local-global.tex",
+    "sha256": "638717a067515f624145222ae50661e9c3844086e33361a3bc220599764d2019",
+    "bytes": 1455
+  },
+  {
+    "path": "checks/stacks_units/local-cohomology/proposition-polynomial-hartshorne-obstruction.tex",
+    "sha256": "64468f2c076c0bcfe0ddd6aeec1562822cf2562935f049934c766b91fe75983b",
+    "bytes": 2779
+  },
+  {
+    "path": "checks/stacks_units/divisors/proposition-known-factorial-parafactorial-boundary.tex",
+    "sha256": "34370b6d002e47f10b52d816d942ba064ef8ef0f84fe6390c20e6ded09f849a2",
+    "bytes": 1386
+  },
+  {
+    "path": "checks/stacks_units/divisors/theorem-known-complete-intersection-parafactoriality.tex",
+    "sha256": "9ced7cbceed06531e1e4d2c8ab99c5e07d9d2796240962bd4973aecf624c6e84",
+    "bytes": 1164
+  },
+  {
+    "path": "checks/stacks_units/algebra/lemma-formal-smoothness-retract.tex",
+    "sha256": "317d1af25f8033b72fe4aee6c47684e83f0b44e53996423ca3eff5572a902ec1",
+    "bytes": 762
+  },
+  {
+    "path": "checks/stacks_units/algebra/lemma-projective-module-principal-separation.tex",
+    "sha256": "59106641034dbf43f1cd195b81f82033d3c4a58c3ff86b3f451f483c9af3f8e4",
+    "bytes": 667
+  },
+  {
+    "path": "checks/stacks_units/algebra/proposition-coefficient-map-nonsplitting.tex",
+    "sha256": "8872547170d383c7f6be2ad52ac7f185df8f31887f6ee197bb89144fc2f761da",
+    "bytes": 2656
+  },
+  {
+    "path": "checks/stacks_units/algebra/lemma-relative-formal-smoothness-obstruction.tex",
+    "sha256": "faa99bc6e63a0a7b36555294094f8f7428f6dbbd7835fa2496b0cfb16771fe70",
+    "bytes": 1456
+  },
+  {
+    "path": "checks/stacks_units/algebra/example-direct-sum-completion-vector.tex",
+    "sha256": "3382ebaf0a00289e14cc6bae1294b7a054f8d238e6ee5e953fa4e2f1de3c7b05",
+    "bytes": 969
+  },
+  {
+    "path": "checks/stacks_units/algebra/proposition-infinite-coefficient-differentials.tex",
+    "sha256": "bfd033aea9a7859a3dfab83f4d4e4035f7ab6d0be8bd3bf69f8824f30ef59953",
+    "bytes": 2122
+  },
+  {
+    "path": "checks/stacks_units/fields/lemma-formal-exponential-transcendence.tex",
+    "sha256": "f02e96dda982a36823b561c1809a47ea80ca2ab95272b4e6cf0f07acdbdfc3bc",
+    "bytes": 925
+  },
+  {
+    "path": "checks/stacks_units/algebra/theorem-characteristic-zero-power-series-obstruction.tex",
+    "sha256": "507bfe746d04b370d359ce215ccfc05ea806fa8949a8d9485ffdf3d888690fac",
+    "bytes": 2442
+  },
+  {
+    "path": "checks/stacks_units/algebra/lemma-frobenius-coefficient-obstruction.tex",
+    "sha256": "b184786981653440d52c0c5acbd4521e0cf16f537ab07a3b96e85bab820851fb",
+    "bytes": 2254
+  },
+  {
+    "path": "checks/stacks_units/algebra/lemma-coefficient-field-lift-adjustment.tex",
+    "sha256": "8cf845db1f9f7aead4e2592a816969dea2560fa4133695631ced4ae3e163d907",
+    "bytes": 1343
+  },
+  {
+    "path": "checks/stacks_units/algebra/theorem-positive-characteristic-power-series-criterion.tex",
+    "sha256": "cfa4c971fbb74a6be5b86ec7df539fb2f1b61573f6977838bdbd2b4d37daf530",
+    "bytes": 4899
+  },
+  {
+    "path": "checks/stacks_units/algebra/lemma-imperfect-base-relative-basis-counterexample.tex",
+    "sha256": "6852e59bfc20b71ba3ecf883ed10ee0d9fc2ff55749c8f718c468315da67d9bb",
+    "bytes": 2631
+  },
+  {
+    "path": "checks/stacks_units/algebra/example-inseparable-free-differentials.tex",
+    "sha256": "14cd39dba2c651607310fc8afbd0c105ab44cea1e41bf967dac728780646b8c3",
+    "bytes": 1851
+  },
+  {
+    "path": "checks/stacks_units/algebra/proposition-zero-variable-boundary.tex",
+    "sha256": "e3540106a08ae2b6b0210464278a2402fd4744c634a970f2c3222dc43381bcb2",
+    "bytes": 965
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/lemma-complete-adic-smooth-flat.tex",
+    "sha256": "028da044d2f5e32cabe14ac2a902b986fd0aae1fa6f02ad5f394e761e81b1083",
+    "bytes": 1520
+  },
+  {
+    "path": "checks/stacks_units/cotangent/lemma-adic-cotangent-quotient.tex",
+    "sha256": "e64cf35286d5af0b0d70934f970057eb603ea9c9e877679eaf078b5098e577b4",
+    "bytes": 4320
+  },
+  {
+    "path": "checks/stacks_units/cotangent/lemma-complete-coefficients-ext-vanishing.tex",
+    "sha256": "9a583c94dd5ffda41e1caea2b7627e50f3c4a9ffa03a04064bd45cfeac952653",
+    "bytes": 2243
+  },
+  {
+    "path": "checks/stacks_units/algebra/proposition-known-tensor-product-criteria.tex",
+    "sha256": "9a06e9854813007ea1750fadf325af044ed83512b1334286ee37b8a3b75c8174",
+    "bytes": 788
+  },
+  {
+    "path": "checks/stacks_units/algebra/lemma-countable-projective-tower-flat.tex",
+    "sha256": "b1938beb03df410dd220d971fd6552d39f9ad9f3119666aebe1bb3e2ed9e533b",
+    "bytes": 1272
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/theorem-topological-projectivity-preservation.tex",
+    "sha256": "e53af3137472d2edea5826016d3ced685d2a9d5c4a14a6796dd774f438958dc1",
+    "bytes": 6385
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/theorem-noetherian-adic-cohen-lifting.tex",
+    "sha256": "321fe209b88a784841d08eee137a054242fb52cbcbbb41f0f536cc2b1d9f3442",
+    "bytes": 5649
+  },
+  {
+    "path": "checks/stacks_units/algebra/lemma-nilpotent-flat-target-isomorphism.tex",
+    "sha256": "8094bc219dd6c067ec12f7360d4fb9cac46cb56eb6d60dd55015636db56e52b2",
+    "bytes": 687
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/proposition-complete-adic-flat-target-comparison.tex",
+    "sha256": "9fc38f4c2e7742cfb478a6024c9678a10b5d13564769850cb96cde32eb82ed4d",
+    "bytes": 3241
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/example-archive-cohen-comparison-source-target.tex",
+    "sha256": "70991cf89b8f1d19ddaccc926ddef730cd34bfcf47a6d61771a06dc815d60326",
+    "bytes": 2115
+  },
+  {
+    "path": "checks/stacks_units/algebra/example-flat-smooth-not-topologically-projective.tex",
+    "sha256": "9e048d73ad94fe6c305b423427190b51e372e31f309d2fe458fdab79df25cd20",
+    "bytes": 1701
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/example-cohen-base-change-nonnoetherian.tex",
+    "sha256": "5ca1b1bcff6df4d6264b77118376cd5849118556a54457534cb0d8be772e68bb",
+    "bytes": 2526
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/lemma-cohen-base-change-noetherian-fibre.tex",
+    "sha256": "758a85098aaee66e20046d416cf62867f3047d87aa3ffc5ac3139121fb2371ff",
+    "bytes": 2635
+  },
+  {
+    "path": "checks/stacks_units/algebra/lemma-artinian-base-regular-sequence-projective-quotients.tex",
+    "sha256": "a3e3559ed2d0b8f5b160e29e766781f7ccc2c0d8d5dadee6897218a57f248cac",
+    "bytes": 1941
+  },
+  {
+    "path": "checks/stacks_units/algebra/lemma-cusp-algebraic-scalar-descent.tex",
+    "sha256": "b7235f032268a84bb5ee4533013473609c955f2ff1cb660d0c979f7275e659a5",
+    "bytes": 1872
+  },
+  {
+    "path": "checks/stacks_units/algebra/proposition-hochster-cusp-construction.tex",
+    "sha256": "9a43b4cafa2b0573b053ae1698a9d22fdc73753b9024b7059a7e65fe8d0538ab",
+    "bytes": 3799
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/lemma-cusp-lifting-and-frobenius-obstructions.tex",
+    "sha256": "4f232d3d658ca74aafa5a4c4812b36e8c1a2472682b1c9060b7dbf7fc7b4a927",
+    "bytes": 2272
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/theorem-nonopen-formally-smooth-fibre-locus.tex",
+    "sha256": "ed751f5b0cf9a1d01c5b9563c6fe59ac283d4981861b7fbf5741f8207a789cf0",
+    "bytes": 2111
+  },
+  {
+    "path": "checks/stacks_units/algebra/theorem-nonopen-frobenius-flat-locus.tex",
+    "sha256": "20efab1ea0b616dea3c61f80a594f219f6508bdfdcc3dd55f437ed2b3ba6fa5e",
+    "bytes": 2319
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/proposition-flat-and-field-smooth-generization.tex",
+    "sha256": "f84a665cd43d828b525aa3738c599a2b80c53a41a5611e285843f6ecd18e524b",
+    "bytes": 1426
+  },
+  {
+    "path": "checks/stacks_units/algebra/proposition-finite-presentation-openness-repairs.tex",
+    "sha256": "25043418b43fe390e5bb7cb75f1d17332b4fb08c77ade0156fd9a61ba911af78",
+    "bytes": 1803
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/proposition-minimal-cohen-graded-fibres.tex",
+    "sha256": "60871c572b202a1e946a713dd4fc53f6dfa843c46f818d425b1c96941d1ecf87",
+    "bytes": 1495
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/lemma-known-finite-complex-pro-homology.tex",
+    "sha256": "db488febca3fc54428bd091dbde03658041bda30a729ed21761d27793f52e3c8",
+    "bytes": 1104
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/lemma-faithfully-flat-descent-pro-comparison.tex",
+    "sha256": "5cc6d4043d2c89c407f3349da613a49f98c27867ff2d87d21406250016bb470d",
+    "bytes": 1443
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/theorem-deligne-pro-tor-comparison.tex",
+    "sha256": "0b6e81dda44f15be8f0bd05f9413424d24193a70fc6e9f1678a4a38d2a9b4eb5",
+    "bytes": 3282
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/lemma-direct-positive-pro-tor.tex",
+    "sha256": "0a148bb8c9abc6f5db661b06b1e3c5a5b11f828441b0d523c46ffe337de251bd",
+    "bytes": 2584
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/example-pro-tor-not-level-isomorphism.tex",
+    "sha256": "ab5d2659ac33274245977f629cdcae01eb53f705dcd70268fa117c1b925ecf00",
+    "bytes": 1449
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/lemma-artinian-lifting-finite-polynomial-sequence.tex",
+    "sha256": "a98105bcacd5cc591021370210ce83aac4296e9f99c2686e14c4594b2331b8dc",
+    "bytes": 2226
+  },
+  {
+    "path": "checks/stacks_units/algebra/lemma-transfinite-triangular-field-presentation.tex",
+    "sha256": "6d3a3d55920c9c0ec02349e77a01e8a6a9633246f9805e0e749cc5f494b6bcfd",
+    "bytes": 2113
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/theorem-algebraic-field-universal-artinian-lifting.tex",
+    "sha256": "e544f06859c355e4b800ad39a3ff62d2bb1a96e10aaf543ab5272040131a787a",
+    "bytes": 1748
+  },
+  {
+    "path": "checks/stacks_units/algebra/example-nontriangular-artinian-field-lift.tex",
+    "sha256": "08d5dfe0dd09345c6f0a6221847122ba08026d1e686a5a664bc1b2ea6693aee4",
+    "bytes": 836
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/theorem-koszul-noetherian-characterization.tex",
+    "sha256": "71d7b25126228cb9b89f7e3a7230d675cde0cc4c27a1319949f53ad0cf0ce666",
+    "bytes": 2893
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/theorem-koszul-ext-module-criterion.tex",
+    "sha256": "2587d0c61379a92a156fe361d09835bc1bbcde5bf850ca3d20fb28548be94392",
+    "bytes": 2415
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/theorem-koszul-local-transitivity-counterexample.tex",
+    "sha256": "0917f1cdb83cde2b5f1749dfc7bfd42cfb3f02494606cd82a86f0d120e635afc",
+    "bytes": 4299
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/theorem-koszul-filtered-lifting-boundary.tex",
+    "sha256": "4caaa25ee49a7b17a4c551d0dd8c9635ed9fef215b5ba808d1a27f57c5fca56e",
+    "bytes": 4551
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/proposition-known-koszul-quasi.tex",
+    "sha256": "099cf128065b73949cfae2ee996180202012ebdab044dd8174905112abd74107",
+    "bytes": 1817
+  },
+  {
+    "path": "checks/stacks_units/divisors/proposition-known-koszul-permanence.tex",
+    "sha256": "c7b46862dc08b8788a0b78ce3e714cba0fd42aa5937056dcda3ed4e2b002bb5a",
+    "bytes": 2781
+  },
+  {
+    "path": "checks/stacks_units/divisors/proposition-known-converse-transitivity.tex",
+    "sha256": "eb52f5e21b8039e11244fb53f696144b6709dd4bbd18a92a7a54d42c1abd33f4",
+    "bytes": 1639
+  },
+  {
+    "path": "checks/stacks_units/algebra/example-global-regular-nonpermutation.tex",
+    "sha256": "eda115e04bc26d1ad29a7c3351761c1db8925812f68aa009b425c8b4e9f9f3d8",
+    "bytes": 1144
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/proposition-finite-prefix-koszul.tex",
+    "sha256": "f437817cc35079fbcdd5a58b44e27056983e58c0ee61ca60f032b5891bf70f99",
+    "bytes": 1672
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/example-separated-koszul-polynomial.tex",
+    "sha256": "bff343be5511b744c788145a75e6976d0400afa2b5fce81624388f2ab6ae0147",
+    "bytes": 1775
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/proposition-archival-degree-zero.tex",
+    "sha256": "8f2d3fc9c01c6081a6de647043cb1c161ffd6b580eb61c2e5daf9b95dfca39b8",
+    "bytes": 900
+  },
+  {
+    "path": "checks/stacks_units/algebra/theorem-graded-flatness-classification.tex",
+    "sha256": "7d6f209ebd515e9d4152e5d3b4ef4c34af0c476a5d30557305c21006dac783db",
+    "bytes": 3867
+  },
+  {
+    "path": "checks/stacks_units/algebra/theorem-graded-section-hilbert.tex",
+    "sha256": "d59145adf4e2597383fcb6886f0bb41cae15a8f374941a3c0477dce65426205b",
+    "bytes": 3723
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/theorem-target-adic-formal-projectivity.tex",
+    "sha256": "e6db3ca32fce07c48fa3781b9ce3988098d1d88ac19159d075790788cf15a8a3",
+    "bytes": 5905
+  },
+  {
+    "path": "checks/stacks_units/algebra/example-graded-dual-number-nonflat.tex",
+    "sha256": "a99e7d8304ac019489d4eab21d0bf69a7f638506b26c61ac0fc2a41668c3628a",
+    "bytes": 1082
+  },
+  {
+    "path": "checks/stacks_units/algebra/lemma-graded-degree-one-kernel.tex",
+    "sha256": "1f0a5d2b9adbc9949ad6e5ee341d94cdae514ab8186ad6f1604198e35fe0320f",
+    "bytes": 1282
+  },
+  {
+    "path": "checks/stacks_units/algebra/example-graded-kernel-missing-augmentation.tex",
+    "sha256": "fc3ff80ca9599bbe1a36b8c0ed0c11b87e7472291677944abd0e54e76b40957e",
+    "bytes": 915
+  },
+  {
+    "path": "checks/stacks_units/algebra/example-graded-section-dependence.tex",
+    "sha256": "0d4be5a974d146f722724931a6d9a9af87b68450cd0445fa9fe8b16d928740fb",
+    "bytes": 1333
+  },
+  {
+    "path": "checks/stacks_units/algebra/example-graded-splitting-no-hilbert-bound.tex",
+    "sha256": "18803704305e9b30a7fa45afadd165b74148df91005e467c12820fda927214b0",
+    "bytes": 1127
+  },
+  {
+    "path": "checks/stacks_units/algebra/example-graded-hilbert-equality-no-surjectivity.tex",
+    "sha256": "9b1d3e209a201b581c90e0264a33bd1768c881fdb8648c0eb58dbba3b9322ed3",
+    "bytes": 1255
+  },
+  {
+    "path": "checks/stacks_units/algebra/lemma-graded-polynomial-extension.tex",
+    "sha256": "b83ca0b8ef0e3be31db933d4c49e0464b254adfd636120b30ae6092c21c7704a",
+    "bytes": 2119
+  },
+  {
+    "path": "checks/stacks_units/algebra/proposition-graded-indecomposable-normalization.tex",
+    "sha256": "0cf53fc10eb6f59bf590c0d9cf12be186834ce77b0a75f247ff39fb6292ab01b",
+    "bytes": 2129
+  },
+  {
+    "path": "checks/stacks_units/categories/lemma-prozero-vector-space-test.tex",
+    "sha256": "6b04ffd58a13169566e1353625ad83b86bab6e1c25c4d688dbc643512019c0e0",
+    "bytes": 1195
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/lemma-cofinal-free-artinian-base.tex",
+    "sha256": "3df0d9a1c965944150bf064824eeaeab34ee15647b9b8d2797182caa623eea13",
+    "bytes": 2529
+  },
+  {
+    "path": "checks/stacks_units/more-algebra/lemma-target-adic-strict-projectivity.tex",
+    "sha256": "cc4c6aeff891d0d70b226cfa7d1df4ef0eb0e42ad1853b09047b3bfc5989c3c0",
+    "bytes": 2474
+  },
+  {
+    "path": "checks/stacks_units/constructions/theorem-relative-discriminant.tex",
+    "sha256": "bc8b7780a4c0be38c61746633f88dca5dfab35e78adea1893f7ff48f5b47b978",
+    "bytes": 2917
+  },
+  {
+    "path": "checks/stacks_units/constructions/theorem-cubic-hodge-line.tex",
+    "sha256": "4c88c612a1901b6da93a7fb9909e95351aaacd668d6cd491dec4ee9dd87d214a",
+    "bytes": 4588
+  },
+  {
+    "path": "checks/stacks_units/constructions/theorem-integral-discriminant.tex",
+    "sha256": "f3a5a77ead8da0259fb97c78d4da479f1a8091aeccbf5525fd782d6713c566d1",
+    "bytes": 1748
+  },
+  {
+    "path": "checks/stacks_units/constructions/proposition-equation-twist.tex",
+    "sha256": "22199cf45994b173fa47c016e0f0cc8bfcef68ae1fac310b18ee057868f7f881",
+    "bytes": 1867
+  },
+  {
+    "path": "checks/stacks_units/constructions/example-characteristic-two-conic.tex",
+    "sha256": "0a583ae39d33ff7c3dadc0a9be8fb2b36eb7e089055e5210053190e12a886a37",
+    "bytes": 1944
+  },
+  {
+    "path": "checks/stacks_units/constructions/example-cubic-degree.tex",
+    "sha256": "327b669b4d2fe5d8c05a313828fed62e1f7fecf928a336965cf8571983a7f6ab",
+    "bytes": 1639
+  },
+  {
+    "path": "checks/stacks_units/constructions/remark-weierstrass-sign.tex",
+    "sha256": "8eaece4628d8e02a9554b1227dfc4e01a2b75a490a6e3069a2b6ab4d1b830535",
+    "bytes": 1653
+  },
+  {
+    "path": "checks/stacks_units/constructions/example-zero-equation.tex",
+    "sha256": "51b43c5f1580f93e1106f3a25df6cb170e88d5d1876576703b1894044bc75416",
+    "bytes": 1548
+  },
+  {
+    "path": "checks/stacks_units/constructions/proposition-boundary-ranks.tex",
+    "sha256": "7c8bf0f7c0f577205f1272c0dd97f0c86ba89b675982431c2a02bd73fcf86238",
+    "bytes": 1624
+  },
+  {
+    "path": "checks/stacks_units/groupoids/theorem-fixed-order-natural-bundles.tex",
+    "sha256": "59c4c6604465938200b4dfbf1e7447b65598637a6fec6d71a82ceac9b227ffd4",
+    "bytes": 7863
+  },
+  {
+    "path": "checks/stacks_units/groupoids/theorem-categorical-natural-bundles.tex",
+    "sha256": "5962be914ba0ab46fca5083b0532020482d17aadc9ec547176fc101996658df0",
+    "bytes": 4329
+  },
+  {
+    "path": "checks/stacks_units/groupoids/theorem-formal-locality-finite-order.tex",
+    "sha256": "260ae6360a3f96fedaab8047ee4cd0ccc005abd906b0101f7b88a82e8fece173",
+    "bytes": 4776
+  },
+  {
+    "path": "checks/stacks_units/groupoids/remark-smooth-natural-bundle-comparison.tex",
+    "sha256": "2545b1534fcc9f94339b30eb09cbd42ad08236bd3e9f5b588c68f1d4fe47b41d",
+    "bytes": 1959
+  },
+  {
+    "path": "checks/stacks_units/groupoids/lemma-truncated-coordinate-frames.tex",
+    "sha256": "0e71205a44defdca51e70d9f6b5c048efd82e1c8a63f740f13fefa06cfbf225b",
+    "bytes": 4273
+  },
+  {
+    "path": "checks/stacks_units/groupoids/lemma-normal-neighborhood-transition.tex",
+    "sha256": "fb0ef9836e42eb48befee8574adacc98be8726f0441ac269a4f5ee0269392c81",
+    "bytes": 1017
+  },
+  {
+    "path": "checks/stacks_units/groupoids/lemma-finite-coordinate-action-stage.tex",
+    "sha256": "be23f054523e6df49e1014188a7c49e07bb6dfafe5896e9fae51a8e4915b8d17",
+    "bytes": 2917
+  },
+  {
+    "path": "checks/stacks_units/groupoids/example-unaugmented-jet-actions.tex",
+    "sha256": "592cf7294e6e43a345c2f45ecd125733efd5740c4099a1a2bf490c3d05a51342",
+    "bytes": 4177
+  },
+  {
+    "path": "checks/stacks_units/groupoids/example-ineffective-natural-bundle-descent.tex",
+    "sha256": "4cbaf3af46af16f84296d132233b01146dd507377d21a0f6f77624ae10c5e759",
+    "bytes": 2413
+  },
+  {
+    "path": "checks/stacks_units/groupoids/example-infinite-formal-frame-bundle.tex",
+    "sha256": "00f7c1366d3553111f07907a2d11a5387c80318f7a3cae654428f3149c830324",
+    "bytes": 4311
+  },
+  {
+    "path": "checks/stacks_units/groupoids/example-unbounded-jet-orders.tex",
+    "sha256": "98c119650c8d1cd94d0b670227a232a61710863ab3fdcf01f14b8a58f655b2e3",
+    "bytes": 4066
+  },
+  {
+    "path": "checks/stacks_units/trace/proposition-frobenius-nonpositive.tex",
+    "sha256": "17b766161860adc0c2e8f1ad56c74f133cb189019c4fa638ae4459a032fcab65",
+    "bytes": 3824
+  },
+  {
+    "path": "checks/stacks_units/groupoids/lemma-multiplication-boundaries.tex",
+    "sha256": "f311207d6b0b685d2908f60f2d6fa851c818698ae5f58c875903744406733199",
+    "bytes": 1994
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/theorem-derived.tex",
+    "sha256": "26830274c78b8645db1e56701bd08d075fbeea89911ba5c69ecae95deeb97cda",
+    "bytes": 6628
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/theorem-first.tex",
+    "sha256": "9352c83393b17d8f8b47555e997008c8bebf02b33fd25a4ad5339735033e0bd9",
+    "bytes": 4031
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/theorem-nerve.tex",
+    "sha256": "40a5205516a15d89842c677c20146e85c2a3154473063e6e2513aab105598832",
+    "bytes": 6888
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/theorem-star.tex",
+    "sha256": "146e5d28201464c32bd4f6174bd6df1cdfe13cb4e4b082ecba9cd8ee48ce4086",
+    "bytes": 12559
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/theorem-restricted.tex",
+    "sha256": "33e6dc0e185573ebe0df360a9e27f083fbc227580bba01d6718d0a4776334471",
+    "bytes": 6717
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/theorem-localization.tex",
+    "sha256": "2bd0008ff3a5fbb4f424902ecf2d40ff79e0c9415efb310eb3e87f7dce85b67e",
+    "bytes": 3328
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/lemma-derived-free.tex",
+    "sha256": "c9e54e0d84aacbf9db783812d4a4563ad52de4240f0c6b64c5f390312eafca89",
+    "bytes": 5015
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/lemma-derived-composites.tex",
+    "sha256": "4dd2a2bfdf518eeb741b00be63884b82777bdc99ad5d6a2a686c4894a12611d6",
+    "bytes": 4843
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/lemma-derived-acyclic-bars.tex",
+    "sha256": "1c654d52e11a63f0c1c70465dfe0aaf9c219694b5f140cb52e1f74822ad224ef",
+    "bytes": 4059
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/lemma-derived-split.tex",
+    "sha256": "b2fc0397b1ae0b63dbf7fd6f528d1ae0e2d03beaae23dfefc485cac6c4fbcd69",
+    "bytes": 4222
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/proposition-derived-enriched.tex",
+    "sha256": "05d5bfcad53b3b1bef98e8c2e0f2effc8454dc43030f90a87bebc44cf640391e",
+    "bytes": 6634
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/proposition-derived-comma.tex",
+    "sha256": "05742544df27b2de61950f514163432b91194180b6a1505b46fff81d206fe0b9",
+    "bytes": 7611
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/lemma-derived-punctual.tex",
+    "sha256": "d7e380ff7dc3e73a96248029b50b850e80e40c0fa0a2b1ef544e792b5128d36b",
+    "bytes": 1650
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/example-derived-C2.tex",
+    "sha256": "6241627ce6506b4a670c025aceeedee6c29bddb6b90744458760091b9b8db562",
+    "bytes": 5130
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/example-derived-integral.tex",
+    "sha256": "c1760c366306edc9cdf0d5aa506578c61cc7dcaa422d28fe38f569ed5d5af4b5",
+    "bytes": 5319
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/example-derived-circle.tex",
+    "sha256": "3fd04b6d5e67e00a20756747b97019e3680f25e029f4e096ba97e986a505f6dd",
+    "bytes": 1874
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/proposition-derived-fork.tex",
+    "sha256": "904243521c4af35833b226ef28c7b51ccc8c77303ca07e4a01facc0341f2aea4",
+    "bytes": 7276
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/proposition-derived-paths.tex",
+    "sha256": "651eded11506f9967aeb33b5bee2dbe3ac183cfbc0e4c2170e0b1da5896d2e54",
+    "bytes": 5265
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/lemma-derived-induced-action.tex",
+    "sha256": "b9e8fe83bb1afc24d285cea6db1f79fcab739b973af6f6cf6760eda872bce9b7",
+    "bytes": 7796
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/proposition-derived-psi.tex",
+    "sha256": "3226062fea466890559a07e7d6aef84da0ec1e11e4ed0fb78b9e90113d28b958",
+    "bytes": 5526
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/proposition-derived-underived.tex",
+    "sha256": "c28558f7535d14eddea38305ef1a9396a975ff88729e278a1a7fcc9eef4db50f",
+    "bytes": 6679
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/proposition-derived-decalage.tex",
+    "sha256": "68b98a40c01dfaee12a4064426607d65ef12fabd798b7603dca4aae361849948",
+    "bytes": 6695
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/proposition-derived-contraction.tex",
+    "sha256": "fe54dcbea84cfaa57efdd9deb74dc8f0d991d09a397969b257e58cfb6277c7d1",
+    "bytes": 9360
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/lemma-derived-stars.tex",
+    "sha256": "2ee169bdc6a3469234a1d3c90a79261c6f727fa5b3ee2dde64c580d28d849503",
+    "bytes": 1560
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/example-derived-integral-sphere.tex",
+    "sha256": "e41ff11e38c3f5edb7104044961cd281af2bfc44a9a013eba156087012801677",
+    "bytes": 7112
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/lemma-derived-cells.tex",
+    "sha256": "070ab86ea9e725a2cc67d0575c9ebe4d082dd2429eed44cd2b17762839e92d5c",
+    "bytes": 6295
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/lemma-derived-connected.tex",
+    "sha256": "8febb96043119cc002446027cc9a0e501938d788943473f8642327c1a9d28ab6",
+    "bytes": 6246
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/proposition-derived-nonconstant.tex",
+    "sha256": "788769da7f8e10baf92e8be225c9aad4f19a136fc97c3539d747fca576e1f98d",
+    "bytes": 7213
+  },
+  {
+    "path": "checks/stacks_units/sites-cohomology/lemma-derived-slices.tex",
+    "sha256": "f6f0d40da2ac0c567fdd525434b0802990b77e9d6945d3741a65096ab2b72ecb",
+    "bytes": 2037
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-coinduction.tex",
+    "sha256": "b299f34cf259df4e81d300cb74278bd5dbaaf3e6c8ce3658f9bbf3f18cff991c",
+    "bytes": 8352
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/lemma-equivariant-injectives.tex",
+    "sha256": "1cad5c7be50c31b45bbe4f9bfe5d27b953df74dabeb6b2a53b42ece4e6a90100",
+    "bytes": 7673
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-contraction.tex",
+    "sha256": "e4e1f389596a83966aea34d3c8c9ece2294f18f976264601b50dd917966765c0",
+    "bytes": 8893
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/theorem-equivariant-coinduction.tex",
+    "sha256": "20cf0034bbb9471a7c6cb49fa057d53077355975e5989e8057f5c93542712586",
+    "bytes": 6767
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-exact-nerves.tex",
+    "sha256": "88dc1ebd7da4c217e174f2ca34e584b1137bb747b3d0b2dc899f360ba797f41d",
+    "bytes": 7012
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-evaluation-adjoints.tex",
+    "sha256": "232aa17cc965b84de0e0e4f3f0a8aab819f029af6ae0600951fb44e153d8ba9e",
+    "bytes": 7017
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/lemma-equivariant-mixed-model.tex",
+    "sha256": "7cc72136101a93a50677d276b9e97ddbb4badd119b2fbcf20dc03828869f108f",
+    "bytes": 8470
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/lemma-equivariant-telescope.tex",
+    "sha256": "4ac8a4465380de18561ac00c84900ab606a24be5ee0e88802579254046e455dc",
+    "bytes": 9478
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/lemma-equivariant-relative-comparison.tex",
+    "sha256": "829be131781442fbb6c48c7daa31353372c43a4f716aabc6cfc1fea96d8d2d24",
+    "bytes": 3683
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/proposition-equivariant-first-resolution.tex",
+    "sha256": "1f8412700059a847a23905b3dfa317847a11c294d155746213bf093902f58699",
+    "bytes": 9738
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/proposition-equivariant-second-resolution.tex",
+    "sha256": "6039194289158221e89b99af947cdba00651357c11879e4a3dd74b047127172f",
+    "bytes": 8019
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/lemma-equivariant-relative-Ext.tex",
+    "sha256": "b0e70df614684afe50a44b7476b28d84baab14092fbe3cd913e939622ec4aff4",
+    "bytes": 5725
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-derived-limit.tex",
+    "sha256": "9d826cb92605084c20ea4014ee9786458a809d79e6be2ca535fc48e7f5e850c6",
+    "bytes": 4471
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/proposition-equivariant-mixed-bounded.tex",
+    "sha256": "38c5345f2a16a8997f1e85ebc1f3549b9746a36da0a49ee5c1d8ffeae54acbbe",
+    "bytes": 10325
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/proposition-equivariant-unbounded-first.tex",
+    "sha256": "e92968a491b849b24d05b23d215f3a16b44c462b637f5d6a9b6feadf8bb53802",
+    "bytes": 10463
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/theorem-equivariant-ordinary-Hom.tex",
+    "sha256": "773e774765bce09369cce286dd7f313aca1ac7043817e754987eae82c29d833c",
+    "bytes": 8744
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/theorem-equivariant-mixed-Hom.tex",
+    "sha256": "37cff47924b0e5ed99ad1651eba78a26ee0456dc21a61deb057ad0480d7e52b3",
+    "bytes": 9378
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-essential-image.tex",
+    "sha256": "c6b73ae7a6c22f436275bc5bfddf9c98e8eeccd093f646e7b3267d9e44054d66",
+    "bytes": 3017
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/theorem-equivariant-bounded-images.tex",
+    "sha256": "8a59d9c34fbd5f090e280d9a0babcbcc37dc3225e943b67df6e0400cefa79233",
+    "bytes": 8270
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-slice-mates.tex",
+    "sha256": "2d34b7cc1574de99d877d7f04563be9d4a6f091a161a854f8a84856a4e45ad02",
+    "bytes": 8105
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/theorem-equivariant-slice-actions.tex",
+    "sha256": "c03114036f120453988b223d711ab124b413f80dd2418a397820cf04139e4adb",
+    "bytes": 10695
+  },
+  {
+    "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/example-equivariant-contractions.tex",
+    "sha256": "4b3eeb9c83007ba9dd077849eada0a54ffe8e5df565f9d84dc6c3763339667e0",
+    "bytes": 8173
+  }
+]

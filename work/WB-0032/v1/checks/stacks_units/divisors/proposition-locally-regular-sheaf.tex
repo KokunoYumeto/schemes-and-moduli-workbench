@@ -1,0 +1,43 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{proposition}
+\label{proposition-locally-regular-sheaf}
+For a ringed space $X$, the assignment
+\[
+ \mathscr{S}(\mathcal{O}_X)(U)=
+ \{s\in\mathcal{O}_X(U):s_x\text{ is a nonzerodivisor for every }x\in U\}
+\]
+is a multiplicative subsheaf. Equivalently, $s$ belongs to it if
+and only if $s|_V$ is a nonzerodivisor in $\mathcal{O}_X(V)$ for every
+open $V\subset U$. The assignment that tests only $V=U$ need
+not be a presheaf, even for a Noetherian scheme of finite type
+over a field.
+\end{proposition}
+
+\begin{proof}
+The sheaf and the equivalence are L\^e's correction on cote~23,
+scan~045 \cite{Le1968}. They are also the regular-section convention
+in Lemma~\ref{divisors-lemma-regular-section-structure-sheaf}. For clarity, the
+equivalence follows by
+representing an equation $s_xa_x=0$ on a neighborhood and shrinking
+until $sa=0$; the condition on every open gives $a_x=0$.
+The converse follows by checking a section at all its germs.
+Restriction, multiplication and gluing preserve this condition.
+
+The last assertion is Kleiman's first example
+\cite[p.~203]{Kleiman1979}. Its specialization to the base
+$\operatorname{Spec} k[t]$ is as follows. Let
+$Y=\mathbb P^1_k\times\mathbb A^1_k$, let
+$[external-host-path] P^1_k\hookrightarrow Y$ be the fiber $t=0$, and set
+\[
+ \mathcal N=i_*\mathcal{O}_{\mathbb P^1}(-1),\qquad
+ X=\operatorname{Spec}_Y(\mathcal{O}_Y\ltimes\mathcal N).
+\]
+Kleiman's computation gives $\Gamma(X,\mathcal{O}_X)=k[t]$, whereas a
+standard affine chart has ring $k[z,t]\ltimes k[z]$ with
+$t\cdot k[z]=0$. Thus $t$ kills $(0,1)$ on the chart, although it
+is a nonzerodivisor in the ring of global sections.
+The finite coherent square-zero extension makes
+$X$ Noetherian and of finite type. This is the published construction
+with Kleiman's domain $A=k[t]$ and maximal ideal $(t)$, not a new
+counterexample.
+\end{proof}

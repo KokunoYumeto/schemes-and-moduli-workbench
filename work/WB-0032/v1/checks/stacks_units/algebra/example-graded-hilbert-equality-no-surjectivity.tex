@@ -1,0 +1,31 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{example}
+\label{example-graded-hilbert-equality-no-surjectivity}
+All rings are commutative with identity.
+
+For a diagram $A\xrightarrow{\psi}B\xrightarrow{\varphi}C$
+of graded $K$-algebras and a section $w:C\to B$, write
+$v_w:A\otimes_K C\to B$ for the comparison map
+$a\otimes c\mapsto\psi(a)w(c)$. Write
+$A_+=\bigoplus_{n>0}A_n$; augmentation compatibility means
+$\varphi\psi(A_+)=0$.
+
+For a graded algebra $D$ with finite-dimensional components
+over a field $K$, its Hilbert series means
+$P_D(T)=\sum_{n\geq0}(\dim_K D_n)T^n$.
+
+Let $K=\mathbf F_2$, $A=B=K[e]/(e^2)$, with $e$ in degree one, $C=K$, and let
+both $\psi:A\to B$ and $\varphi:B\to C$ kill $e$.
+Use the constant section $u$. Augmentation compatibility
+holds, all graded pieces are finite free, and
+$P_A=P_B=1+T$, $P_C=1$. Nevertheless $v_u$ is not bijective.
+\end{example}
+
+\begin{proof}
+The map $\psi$ is the composite of augmentation and inclusion
+of constants, so is a graded algebra map. Under
+$A\otimes_K K=A$, the map $v_u$ is this same $\psi$.
+It has image $K\subsetneq B$ and kernel $Ke\ne0$.
+The Hilbert identity therefore does not supply the missing
+surjectivity, even with the other stated hypotheses.
+\end{proof}

@@ -1,0 +1,23 @@
+{
+  "accepted_at_utc": "2026-11-30T09:34:16.412577+00:00",
+  "actor": "root; GPT-6 Astra(OpenAI),ChatGPT Pro mode; effort not exposed",
+  "actual_scope": "Complete threeproposals,HANDOFF,apparatusreceipt andmethodaddendum read; exactboundinputs,allproposalhashes,nineearliernewcomerartifacts verified.",
+  "changes": "Removed proposed/rootreview framing and insertedcompleteNoteonmethod fromseparateaddendum. No mathematical statement,proof,TeX,Bib orPDF change.",
+  "files": [
+    {
+      "path": "paper/BUILD.md",
+      "sha256": "3007d5b069efb3a8bfdd2b67a9678fb9deb49d0d4027f760acc0b22a7b098078"
+    },
+    {
+      "path": "paper/VOL_III_D_SCHEMES_20_deposit.md",
+      "sha256": "70d5af4fd8a9272ef5dfa2a0954134fa0a50d4cfb4fab7c8a1808d3743dca016"
+    },
+    {
+      "path": "papers/20_quotients_torsors/VOL_III_D_SCHEMES_20_opening_requirements.tsv",
+      "sha256": "70790bcd0e7aca250ffef320f6ff87699d508d413ec9d748ddc2e7d4b4b713b9"
+    }
+  ],
+  "original_proposals_preserved": true,
+  "central_tables_changed": false,
+  "new_proof_events": 0
+}

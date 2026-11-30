@@ -1,0 +1,19 @@
+{
+  "recorded_at": "2026-11-30T07:16:18.748552+00:00",
+  "scope": "Root full reading of immutable original in consecutive ranges1\u2013240,241\u2013490,491\u2013750,751\u2013end; all output complete. This root is source-aware; the original worker was statement-only before seal.",
+  "original_sha256": "3efdb63e49ca056f15f8ada5ff0b6c171d91a5a12a67d76dd2c6329636ac86c3",
+  "manifest_sha256": "785e00dbe598effaec8afeca42142484e747791e81965b0b7598d3a132e7cc18",
+  "mathematical_findings": [
+    "Last-edge mate defines action and detects unit/cocycle with repeated vertices; no unsupported splitting of rho.",
+    "Augmented contraction and injective summand construction checked, including degree\u22121.",
+    "Different direct-sum source bar and finite-product target coresolution checked; level contractions are not asserted as total-object maps.",
+    "Complete product filtration lemma checked recursively: differential raises bounded-below target degree by one; fixed-degree contractions are natural in first module, no coefficient-differential compatibility assumed.",
+    "Augmented-cone sign, lambda_n=(-1)^(n(n+1)/2) first-nerve rescaling, and (-1)^(np) second-nerve rescaling checked algebraically.",
+    "Derived-limit model is valid for arbitrary cosimplicial internal complexes; no infinite product is replaced by a sum.",
+    "Essential-image cone has off-diagonal\u2212g and connecting+g; root independently uses the cochain section of Cone(inclusion).",
+    "Dependent module direct sum exactness justified on a category-of-elements site; canonical dependent-product slice mates need no group-scheme flatness."
+  ],
+  "result": "No main-statement repair or original-proof gap found in this full reading. This is same-model proof review, not formal or human verification.",
+  "target_comparison_pending": true,
+  "mathematical_computation_run": false
+}

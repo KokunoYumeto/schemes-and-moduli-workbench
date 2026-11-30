@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-11-30 05:08:25 UTC",
+  "certificate_sha256": "803b9614a42d3d243a2878efe13894504fac78b7a091d19d4e3eeaa38efc5099",
+  "verifier_sha256": "056b3bb649b26970b71e981e816e74e284835e4ffead6c6b74a54d38838830f8",
+  "integral_complexes": 3,
+  "smith_certificates": 10,
+  "preorders": 7,
+  "closure_relation_pairs": 2243,
+  "method": "separate certificate-only verifier; rational Gaussian determinants, BFS closures, exact matrix identities; no all-degree proof claim"
+}

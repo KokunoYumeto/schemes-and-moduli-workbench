@@ -1,0 +1,28 @@
+% Original mathematical exposition; CC0-1.0. Known inputs are cited.
+\begin{lemma}
+\label{lemma-free-general-linear}
+\begin{reference}
+This is the general linear special case of Bootstrap, Lemma
+\ref{bootstrap-lemma-quotient-free-action}.
+\end{reference}
+Let $S$ be a scheme, let $n\geq1$, and let $X$ be an algebraic
+space over $S$ with a right action of $\mathrm{GL}_{n,S}$.
+Assume the action is free on points valued in every $S$-scheme.
+Then the fppf orbit sheaf $X/\mathrm{GL}_{n,S}$ is an algebraic
+space, and its projection from $X$ is a right
+$\mathrm{GL}_{n,S}$-torsor, faithfully flat and locally of finite
+presentation. Here torsor means fppf locally trivial.
+\end{lemma}
+
+\begin{proof}
+The group $\mathrm{GL}_{n,S}$ is smooth and of finite
+presentation over $S$, hence flat and locally of finite
+presentation. Freeness on every test scheme is exactly the
+freeness required by Bootstrap, Lemma
+\ref{bootstrap-lemma-quotient-free-action}. Convert the right
+action to a left action by $g\cdot x=xg^{-1}$ to apply that
+lemma. It gives the algebraic-space quotient and a surjective,
+flat, locally finitely presented projection which is an fppf
+torsor. Converting the trivializations back gives the stated
+right torsor. This conversion does not change the orbit sheaf.
+\end{proof}

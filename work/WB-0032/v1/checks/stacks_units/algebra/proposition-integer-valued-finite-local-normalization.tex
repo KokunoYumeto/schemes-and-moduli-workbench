@@ -1,0 +1,34 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{proposition}
+\label{proposition-integer-valued-finite-local-normalization}
+For a domain $E$, write
+$\operatorname{Int}(E)=\{f\in\operatorname{Frac}(E)[X]:f(E)\subseteq E\}$.
+
+Let $D$ be a one-dimensional Noetherian local domain. Suppose its integral
+closure in $\operatorname{Frac}(D)$ is finite over $D$ and is local. Then
+$\operatorname{Int}(D)$
+is a free $D$-module of countably infinite rank.
+\end{proposition}
+
+\begin{proof}
+Let $M$ be the maximal ideal of $D$ and let $K=\operatorname{Frac}(D)$. If
+$D/M$
+is infinite, $\operatorname{Int}(D)=D[X]$ by the infinite-residue-field
+criterion
+\cite[\S2.1, p.~8, paragraph preceding Lemma~2.1]{Elliott2011Closure}.
+Its hypothesis is precisely that distinct residues can supply arbitrarily
+many interpolation points with unit pairwise differences. Thus this case
+is a known theorem, and its module is free.
+
+Now suppose $D/M$ is finite and let $V$ be the finite local normalization.
+It is a one-dimensional Noetherian normal local domain, hence a discrete
+valuation ring (Algebra, Lemma~\ref{algebra-lemma-characterize-dvr}). Choose a
+uniformizer $\pi$ of $V$. Its residue field is finite:
+it is a quotient of the finite-dimensional $D/M$-algebra $V/MV$.
+Choose a finite $D$-module generating set of $V$ and clear their
+denominators in $K$. This gives $0\ne s\in D$ with $sV\subseteq D$.
+The nonzero ideal $sV$ contains $\pi^mV$ for some $m\geq1$.
+Theorem~\ref{theorem-integer-valued-free} applies to $D\subseteq V$. Both cases
+have countably infinite
+rank because scalar extension to $K$ is $K[X]$.
+\end{proof}

@@ -1,0 +1,48 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{lemma}
+\label{lemma-conductor-ring}
+Let $V$ be a discrete valuation ring with uniformizer $\pi$,
+fraction field $K$ and finite residue field of cardinality $q$.
+Let $v$ be its normalized valuation.
+Let $R\subseteq V$ be a subring with the same identity and suppose
+$\pi^mV\subseteq R$ for an integer $m\geq1$. Put
+$J=\pi^mV$, $T=V/J$ and $S=R/J$.
+
+The ring $R$ is a one-dimensional Noetherian local domain with maximal
+ideal $R\cap\pi V$ and fraction field $K$. The $R$-module $V$ is finite,
+$V$ is the integral closure of $R$ in $K$, and $R=V\times_T S$.
+\end{lemma}
+
+\begin{proof}
+For $u\in V$, the quotient $(\pi^mu)/\pi^m$ expresses $u$ as a fraction
+of elements of $R$. Hence the fraction fields agree. A finite set of
+representatives of $V/J$, together with $1$, generates $V$ over $R$:
+the difference between an element and its representative lies in
+$J\subseteq R$. Multiplication by $\pi^m$ identifies $V$ with $J$ as
+an $R$-module, so $J$ is finite as well.
+
+If $r\in R$ has valuation zero, multiplication by its image on $S$
+is injective because that image is a unit in $T$. Since $S$ is finite,
+there is $s\in R$ with $1-rs\in J$. In $V$,
+\[
+ r^{-1}=s+(1-rs)r^{-1}\in R,
+\]
+because $J$ is an ideal of $V$. Elements of positive valuation cannot
+be units. Thus $R$ is local with the asserted maximal ideal, which is
+nonzero since it contains $\pi^m$.
+
+Let $H$ be a nonzero ideal of $R$, and choose $0\ne a\in H$.
+The submodule $aJ$ of $H$ is finite, being isomorphic to $V$.
+Writing $v(a)=d$, we have $aJ=\pi^{m+d}V$, so $R/aJ$ embeds in the
+finite ring $V/\pi^{m+d}V$. In particular $H/aJ$ is finite. Finitely
+many lifts together with generators of $aJ$ generate $H$. This proves
+Noetherianity. Every nonzero prime contains such an $aJ$, and its
+quotient is therefore a finite domain, hence a field. There is precisely
+one nonzero prime, the maximal ideal, and the dimension is one.
+
+The finite extension $V/R$ is integral. If an element of $K$ is integral
+over $R$, it is integral over $V$ and belongs to $V$, because a valuation
+ring is integrally closed. Thus $V$ is the integral closure. Finally,
+the inverse image of $S=R/J$ in $V$ is exactly $R$, which gives the
+fiber-product identity.
+\end{proof}

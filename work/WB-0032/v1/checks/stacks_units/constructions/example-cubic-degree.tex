@@ -1,0 +1,39 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{example}
+\label{example-cubic-degree}
+All rings are commutative with identity. We use the quotient
+convention $\mathbf P(E)=\operatorname{Proj}(\operatorname{Sym}E)$,
+with $\pi^*E\to\mathcal{O}_{\mathbf P(E)}(1)$. Negative tensor powers
+of an invertible sheaf mean powers of its dual.
+
+The symbol $\operatorname{Disc}$ denotes the integral divided
+discriminant of Theorem~\ref{theorem-integral-discriminant},
+with resultant normalized by
+$\operatorname{Res}(X_1^{e_1},\ldots,X_N^{e_N})=1$.
+Division by the positive integer content is performed in the universal
+integer coefficient ring before specialization to any base ring.
+
+For $f_\lambda=\lambda(x^3+y^3+z^3)$ over
+$\mathbf Q[\lambda]$,
+\[
+ \operatorname{Res}(\partial_x f_\lambda,\partial_y f_\lambda,
+                 \partial_z f_\lambda)=3^{12}\lambda^{12},
+ \qquad
+ \operatorname{Disc}(f_\lambda)=3^9\lambda^{12}.
+\]
+Consequently a homogeneous coefficient-degree-six
+discriminant with these values cannot exist; the degree is twelve.
+\end{example}
+
+\begin{proof}
+The three partial derivatives are $3\lambda x^2$,
+$3\lambda y^2$ and $3\lambda z^2$. The resultant has degree
+four in each of these three scalar coefficients, so its
+normalized monomial value is $(3\lambda)^{12}$; equivalently
+this is \cite[\S5, Example1]{Demazure2012}. The content exponent is
+$a_{3,3}=(2^3+1)/3=3$, and division
+by $3^3$ gives the displayed divided discriminant. A
+homogeneous coefficient polynomial of degree six with
+nonzero value at $f_1$ would instead scale as $\lambda^6$,
+which is incompatible with this identity.
+\end{proof}

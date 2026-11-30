@@ -1,0 +1,466 @@
+[
+  {
+    "home": "algebra",
+    "original_key": "Bhargava1997",
+    "assembly_key": "algebra--Bhargava1997",
+    "entry_sha256": "6a0ebd5367799f8726eb379acffd3fb6d7950bd7e1dcb225466c6ec603391487",
+    "adapted_entry_sha256": "d70da5e557085b6af3a84f41748038aff0e15f77fbad4fe3058af5b5e705d602",
+    "source_file": "checks/stacks_units/algebra/algebra.bib"
+  },
+  {
+    "home": "algebra",
+    "original_key": "DattaMurayama2020",
+    "assembly_key": "algebra--DattaMurayama2020",
+    "entry_sha256": "e8b2752be571ad89b86f6fc31bd1780fcc5134a38caa5dbc0845f48112275e4a",
+    "adapted_entry_sha256": "0b02c2566cd090bd14d273a642a8c932d0dc78258d67ec33d3d10e84e499903d",
+    "source_file": "checks/stacks_units/algebra/algebra.bib"
+  },
+  {
+    "home": "algebra",
+    "original_key": "DattaOlander2025",
+    "assembly_key": "algebra--DattaOlander2025",
+    "entry_sha256": "7ba8cb5a30b6a2da7079b319d457964787f70659f361fb1ba1f13ddb9bbde502",
+    "adapted_entry_sha256": "d396e8bff7b26c290a82521a219288c89566680577e9c2b3161b567c64b70e9a",
+    "source_file": "checks/stacks_units/algebra/algebra.bib"
+  },
+  {
+    "home": "algebra",
+    "original_key": "DeligneLetters",
+    "assembly_key": "algebra--DeligneLetters",
+    "entry_sha256": "51d46500ba6e1de084965adf9ce95bc88fe3986e6a390b9f235e71064c16c974",
+    "adapted_entry_sha256": "e238d4e3f679c2ad2788150433d5cb0a07e57cd59f64b62eea7fc6161c76650a",
+    "source_file": "checks/stacks_units/algebra/algebra.bib"
+  },
+  {
+    "home": "algebra",
+    "original_key": "EGAIIIone",
+    "assembly_key": "algebra--EGAIIIone",
+    "entry_sha256": "9f4f36cc878914f894d236844bbebf69cbf7a51e8b777537ed0092c20c66e6f7",
+    "adapted_entry_sha256": "133fe7de7d424dd839bae9533ca60585628eeeaf00a95bda12aa35ad2e610ffd",
+    "source_file": "checks/stacks_units/algebra/algebra.bib"
+  },
+  {
+    "home": "algebra",
+    "original_key": "EGAIIItwo",
+    "assembly_key": "algebra--EGAIIItwo",
+    "entry_sha256": "8899f9b67b7124d3eda135cd5adfe8512cb6b09c6435b281b971231098253eca",
+    "adapted_entry_sha256": "c9250f07ee13dce79afde5443e08fdfd93ccb5cb1ea7a4a6a8ddabe8dfdf8bb6",
+    "source_file": "checks/stacks_units/algebra/algebra.bib"
+  },
+  {
+    "home": "algebra",
+    "original_key": "EGAIVfour",
+    "assembly_key": "algebra--EGAIVfour",
+    "entry_sha256": "af20d689f011665914e326cb70c4447b0ecc639c6ee1fe882c31649a3c47e14c",
+    "adapted_entry_sha256": "03cae3837ab9debb413ee57d2fa6c1eac903e9c9f87be1187b5d78fd23c21bf9",
+    "source_file": "checks/stacks_units/algebra/algebra.bib"
+  },
+  {
+    "home": "algebra",
+    "original_key": "EGAIVone",
+    "assembly_key": "algebra--EGAIVone",
+    "entry_sha256": "061274740e2150e56e0c26cc9462249d86d8638660b05bfce7e956731e51b059",
+    "adapted_entry_sha256": "2a6aa491abf76b531ff5d95f3e0b3f7f5e3e4c3abd39f96777ff66ad234a75c5",
+    "source_file": "checks/stacks_units/algebra/algebra.bib"
+  },
+  {
+    "home": "algebra",
+    "original_key": "Elliott2010",
+    "assembly_key": "algebra--Elliott2010",
+    "entry_sha256": "024252ceee181ec56f7691ae377a71e04dcb41a76505f2b1dc49ec10c07f296e",
+    "adapted_entry_sha256": "ae8277aa981bdd06a9f4f18b6ac948ffbc0bd1c0f70f5a693d93799d2de57e39",
+    "source_file": "checks/stacks_units/algebra/algebra.bib"
+  },
+  {
+    "home": "algebra",
+    "original_key": "Elliott2011Bases",
+    "assembly_key": "algebra--Elliott2011Bases",
+    "entry_sha256": "ed2fb9bedaa5064bd2173bb11e21747bcb2434bf2f2d9d35b9d5379581d9a529",
+    "adapted_entry_sha256": "98dfc8bbe28a2ddcd22c466c9d24c19558c8c637d41558b8167bc812ffa10fcb",
+    "source_file": "checks/stacks_units/algebra/algebra.bib"
+  },
+  {
+    "home": "algebra",
+    "original_key": "Elliott2011Closure",
+    "assembly_key": "algebra--Elliott2011Closure",
+    "entry_sha256": "47bac394a08624bbb3b074849fcdc7aea0a16adb772da18ba5b5f8e3a7ad0e93",
+    "adapted_entry_sha256": "fdfe40ff9c8b63f8eff98ba94cd5ad20f7ec42ff9e4940e45ebd4f84601e859d",
+    "source_file": "checks/stacks_units/algebra/algebra.bib"
+  },
+  {
+    "home": "algebra",
+    "original_key": "Grothendieck22",
+    "assembly_key": "algebra--Grothendieck22",
+    "entry_sha256": "ff3755b337f9df2279754630de4b800fb55485186dc78cf4861e96a99e426caa",
+    "adapted_entry_sha256": "1bd1eed977168ca932c358517dff6e81744c587c9b11dd9de35167e046610719",
+    "source_file": "checks/stacks_units/algebra/algebra.bib"
+  },
+  {
+    "home": "algebra",
+    "original_key": "Stacks",
+    "assembly_key": "algebra--Stacks",
+    "entry_sha256": "9f04ff85b8d509d38e6fab452ccb1483df49821b488d6ad0dd79f9880516c2fa",
+    "adapted_entry_sha256": "e3f6e39079c973e3ba698771e666773cfd8379fce53cef6359975d16dcd34222",
+    "source_file": "checks/stacks_units/algebra/algebra.bib"
+  },
+  {
+    "home": "algebra",
+    "original_key": "Tanimoto1984",
+    "assembly_key": "algebra--Tanimoto1984",
+    "entry_sha256": "a6cca55819c234a6be4e1dd65355286fbdd9466151e1bec62a2e38f7e1b2d00f",
+    "adapted_entry_sha256": "140f70bc1ac235ad2e68e84d8022843ef3020ef5a781614b6f9dadea0c64eca9",
+    "source_file": "checks/stacks_units/algebra/algebra.bib"
+  },
+  {
+    "home": "chow",
+    "original_key": "EGAIVfour",
+    "assembly_key": "chow--EGAIVfour",
+    "entry_sha256": "af20d689f011665914e326cb70c4447b0ecc639c6ee1fe882c31649a3c47e14c",
+    "adapted_entry_sha256": "1d84b48f98f8bfb24eea0b815d88bd7366acf50b3864fefb5268504fbe345110",
+    "source_file": "checks/stacks_units/chow/chow.bib"
+  },
+  {
+    "home": "constructions",
+    "original_key": "Demazure2012",
+    "assembly_key": "constructions--Demazure2012",
+    "entry_sha256": "da10daa3a03d3fd69933ebecd8c3f3fb5506d6636f38384ea8e0792ebeaf090e",
+    "adapted_entry_sha256": "866ecbf619914a63bfa31482a67c455494aea68fccab8edd098693999f768d96",
+    "source_file": "checks/stacks_units/constructions/constructions.bib"
+  },
+  {
+    "home": "constructions",
+    "original_key": "EGAIIIone",
+    "assembly_key": "constructions--EGAIIIone",
+    "entry_sha256": "39a3afd7e165bc9f08de1f274cf80f93f3673c6455e12e26904061cbb856a32a",
+    "adapted_entry_sha256": "75ed0a04bb4d3c39c842aa7b0671a2ab39f69d8864780f4e776d6f912b611a89",
+    "source_file": "checks/stacks_units/constructions/constructions.bib"
+  },
+  {
+    "home": "constructions",
+    "original_key": "Mordant2024",
+    "assembly_key": "constructions--Mordant2024",
+    "entry_sha256": "8fc85e466d2a37a4fa42dbe485e4822437a547465541d3c418fd455a9953cc8f",
+    "adapted_entry_sha256": "2f0527d5e54576891dbd199a4765a71ec3f1bf1c66df8e13104937303a99400c",
+    "source_file": "checks/stacks_units/constructions/constructions.bib"
+  },
+  {
+    "home": "constructions",
+    "original_key": "Saito2011",
+    "assembly_key": "constructions--Saito2011",
+    "entry_sha256": "2dfe9af569a3599516a98b4875a636cd9ea70c4d6913142d05e93e2fe961adb0",
+    "adapted_entry_sha256": "581c568464b7381e0d10cbca11b6a3c93a224e94ef1b6a80e4d1cfc2522577bf",
+    "source_file": "checks/stacks_units/constructions/constructions.bib"
+  },
+  {
+    "home": "cotangent",
+    "original_key": "BlickleFink2025",
+    "assembly_key": "cotangent--BlickleFink2025",
+    "entry_sha256": "9e7bbcaa41d929a02940f4d507883c44996ca4f53c1a6fec3ef2e20162112400",
+    "adapted_entry_sha256": "6b140377d7c12ab6ee136390ba6867696089bd648fd99c91939fbc8ae7a98c39",
+    "source_file": "checks/stacks_units/cotangent/cotangent.bib"
+  },
+  {
+    "home": "cotangent",
+    "original_key": "Neeman1992",
+    "assembly_key": "cotangent--Neeman1992",
+    "entry_sha256": "1e2cd135eda52af968820530c05cb67c5b306fdd335212736d71609f6710ced0",
+    "adapted_entry_sha256": "d7d2c25a1c59ef2b1808cb6f0a938e43f338d471c87a12fe031a19ed084b41de",
+    "source_file": "checks/stacks_units/cotangent/cotangent.bib"
+  },
+  {
+    "home": "cotangent",
+    "original_key": "Stacks",
+    "assembly_key": "cotangent--Stacks",
+    "entry_sha256": "1256a5302aeb3fe881388d17b6769b3e7e35c519810f5aebe4d87833df822573",
+    "adapted_entry_sha256": "7f83ad000e05df7dcb5f9d3a63cbd573c50eeb0b355a511b56b7ee72597977c2",
+    "source_file": "checks/stacks_units/cotangent/cotangent.bib"
+  },
+  {
+    "home": "divisors",
+    "original_key": "EGAIVfour",
+    "assembly_key": "divisors--EGAIVfour",
+    "entry_sha256": "af20d689f011665914e326cb70c4447b0ecc639c6ee1fe882c31649a3c47e14c",
+    "adapted_entry_sha256": "68361a204842cc872c93939f80614b2e1ee8160e7ceb22d3fe7b5870c419421e",
+    "source_file": "checks/stacks_units/divisors/divisors.bib"
+  },
+  {
+    "home": "divisors",
+    "original_key": "Kleiman1979",
+    "assembly_key": "divisors--Kleiman1979",
+    "entry_sha256": "b1b2945b40d9c8d96dae70ea15c4315a9eb495f55d873bf996e616774e54a6e5",
+    "adapted_entry_sha256": "b9c30bd4d2a6b920178f2132e78d844b7983a6f181bda07b8bff7a8c9df13914",
+    "source_file": "checks/stacks_units/divisors/divisors.bib"
+  },
+  {
+    "home": "divisors",
+    "original_key": "Le1968",
+    "assembly_key": "divisors--Le1968",
+    "entry_sha256": "f3fbdcd18621d792dceaa131e21f6235e4c803e07e6e6de3c85ecf4bad8b045b",
+    "adapted_entry_sha256": "cbd0e48d1abc4c8684e1e57af30bb1ff94f41d2960851258ca17024182ba977f",
+    "source_file": "checks/stacks_units/divisors/divisors.bib"
+  },
+  {
+    "home": "divisors",
+    "original_key": "SGA2",
+    "assembly_key": "divisors--SGA2",
+    "entry_sha256": "e22dfb953c4ab1e4d0d323df3da3404bf29d78d77069cdbbfe70ce3997762013",
+    "adapted_entry_sha256": "f522eca6c9d9c4d546ca40b12759e2b6860e351484475b5945f989e44f23ecad",
+    "source_file": "checks/stacks_units/divisors/divisors.bib"
+  },
+  {
+    "home": "divisors",
+    "original_key": "SGA6VII",
+    "assembly_key": "divisors--SGA6VII",
+    "entry_sha256": "3d9fad536df1ef654abcd5097baa3a606fd566d30123c967b4033d02eb6f9270",
+    "adapted_entry_sha256": "1e7dff7762d3ea71edb5770b841975b87033e321ab44fb5f51c0a5d0bc82c954",
+    "source_file": "checks/stacks_units/divisors/divisors.bib"
+  },
+  {
+    "home": "etale-cohomology",
+    "original_key": "AHHR2024",
+    "assembly_key": "etale-cohomology--AHHR2024",
+    "entry_sha256": "d1bf21eb6135b8d83f8c6583359901830b06a325811d4c0e6890ca424bb71624",
+    "adapted_entry_sha256": "5669951c078df3981cd925642f183c6961c22da6e7a1c803a2577edd55362fbe",
+    "source_file": "checks/stacks_units/etale-cohomology/etale-cohomology.bib"
+  },
+  {
+    "home": "etale-cohomology",
+    "original_key": "BhattMathew2021",
+    "assembly_key": "etale-cohomology--BhattMathew2021",
+    "entry_sha256": "88eccb850b5b1d44353edbaf22ac492b94ac59e9d4b01ef4eee3edb8e00ad453",
+    "adapted_entry_sha256": "0d3c4058836ae1e11a50a489b28e8200f46578b7abc38776c04a929789222894",
+    "source_file": "checks/stacks_units/etale-cohomology/etale-cohomology.bib"
+  },
+  {
+    "home": "etale-cohomology",
+    "original_key": "GongyoKatoUchiba2026",
+    "assembly_key": "etale-cohomology--GongyoKatoUchiba2026",
+    "entry_sha256": "5c2110c982f8495ddbe2652fe915d5613199a99b7eef105f02f08d2660181c1f",
+    "adapted_entry_sha256": "70015e557a0172d5bc4103971354ed16ac826d2082c83aa3816c222c84b3eb0c",
+    "source_file": "checks/stacks_units/etale-cohomology/etale-cohomology.bib"
+  },
+  {
+    "home": "etale-cohomology",
+    "original_key": "HHW2024",
+    "assembly_key": "etale-cohomology--HHW2024",
+    "entry_sha256": "1404b5800ce8b3ee7e15700508109e3ffeead5cb9f9e632b6cb4fddfd2231931",
+    "adapted_entry_sha256": "f6b8e2e6bbe0f840f88bcc743871e18f283c8b9e3d5246eaecdb37544960af39",
+    "source_file": "checks/stacks_units/etale-cohomology/etale-cohomology.bib"
+  },
+  {
+    "home": "etale-cohomology",
+    "original_key": "HallRydh2023",
+    "assembly_key": "etale-cohomology--HallRydh2023",
+    "entry_sha256": "9cb9754e568922535d1f310cbc0093066ba505300cd616ffe00e2fdc990c5da1",
+    "adapted_entry_sha256": "8a0ca7594133a96bea4b0d3ed6bbb5a271d0c4a788bc7e1b2696767242c875e6",
+    "source_file": "checks/stacks_units/etale-cohomology/etale-cohomology.bib"
+  },
+  {
+    "home": "etale-cohomology",
+    "original_key": "Pippi2017",
+    "assembly_key": "etale-cohomology--Pippi2017",
+    "entry_sha256": "24f8631eaab4ead950d8a3187743da8a3d4dfd7a73e73d6d3b44dff6e6bcebb3",
+    "adapted_entry_sha256": "d21215c279e15dfcc075e178498e325242bd4c644e3478c73ec50cf0f18f18e0",
+    "source_file": "checks/stacks_units/etale-cohomology/etale-cohomology.bib"
+  },
+  {
+    "home": "etale-cohomology",
+    "original_key": "SGA4",
+    "assembly_key": "etale-cohomology--SGA4",
+    "entry_sha256": "d955bac468389030a4618170e93536e7822eda8331bb510ef64ae6a9ac431735",
+    "adapted_entry_sha256": "a7daef586ed13795dd011c5c69a51fd86cb52c1b4fba02c3d6e57af7e5de5757",
+    "source_file": "checks/stacks_units/etale-cohomology/etale-cohomology.bib"
+  },
+  {
+    "home": "groupoids",
+    "original_key": "EGAIVfour",
+    "assembly_key": "groupoids--EGAIVfour",
+    "entry_sha256": "5fff7e5cd4d32ab161dc89ce4eac9601ae58ed085749179e33ddb73b601b748c",
+    "adapted_entry_sha256": "1275a9cc5d447988136aff17b8c91a57201be3ab9ab1b64fd25a528cb5911dc1",
+    "source_file": "checks/stacks_units/groupoids/groupoids.bib"
+  },
+  {
+    "home": "groupoids",
+    "original_key": "KMS1993",
+    "assembly_key": "groupoids--KMS1993",
+    "entry_sha256": "53526bbb10a9ec3d414d7dfe282704c20cd9b6a21bb51ecbe86bd2c92b2c2777",
+    "adapted_entry_sha256": "42babf425e043cfa1d3f75e9d87a83c8c7d5da40cfd69ce523b40c81191c459b",
+    "source_file": "checks/stacks_units/groupoids/groupoids.bib"
+  },
+  {
+    "home": "local-cohomology",
+    "original_key": "Hartshorne1970",
+    "assembly_key": "local-cohomology--Hartshorne1970",
+    "entry_sha256": "9a4f69e5a5a1a9265235d05533f56d20a30cfa32823b424180f443c4e605d5e2",
+    "adapted_entry_sha256": "a4f1eb2fae8ff0315655a916de796e88c3725af61268c3f46de009b852d27211",
+    "source_file": "checks/stacks_units/local-cohomology/local-cohomology.bib"
+  },
+  {
+    "home": "more-algebra",
+    "original_key": "AsgharzadehTousi2009",
+    "assembly_key": "more-algebra--AsgharzadehTousi2009",
+    "entry_sha256": "167748b2dc4c19a5ec9e3eb8eb8b1a271d53bfc2cf102658f9b897d0f3be8419",
+    "adapted_entry_sha256": "4e956a0edbdced0a355536cde62118ab700fa75319c18d2d5713aa88cd71760a",
+    "source_file": "checks/stacks_units/more-algebra/more-algebra.bib"
+  },
+  {
+    "home": "more-algebra",
+    "original_key": "Bergman2011",
+    "assembly_key": "more-algebra--Bergman2011",
+    "entry_sha256": "a8ce5f19e1de74ca40a57db1cf04598025d4fd09b7f58f53bf8b939a2a5be33c",
+    "adapted_entry_sha256": "ff285f399553c8335098bee48b1bf9114ec91037bbb3ba4196bf798fc8217ec2",
+    "source_file": "checks/stacks_units/more-algebra/more-algebra.bib"
+  },
+  {
+    "home": "more-algebra",
+    "original_key": "CortinasHaesemeyerWeibel2009",
+    "assembly_key": "more-algebra--CortinasHaesemeyerWeibel2009",
+    "entry_sha256": "00dd04aed5893a6e961f877b98d1d08f43be730f9b1b64c3cf473c7b88427975",
+    "adapted_entry_sha256": "ad50d4149803f97d91dd13b3837530e876f2a5c7be51c548a19eda5dd97ace5d",
+    "source_file": "checks/stacks_units/more-algebra/more-algebra.bib"
+  },
+  {
+    "home": "more-algebra",
+    "original_key": "Deligne1966",
+    "assembly_key": "more-algebra--Deligne1966",
+    "entry_sha256": "2376a2d6fb8f5fc712e20ab742369d4e4bef74d74193722cfcd018b4ee3a77e8",
+    "adapted_entry_sha256": "786ae3ef02e71e9cbec5662e7c2e3caabc8a600c747b7c32a95476d3cae1addc",
+    "source_file": "checks/stacks_units/more-algebra/more-algebra.bib"
+  },
+  {
+    "home": "more-algebra",
+    "original_key": "EGAIVfour",
+    "assembly_key": "more-algebra--EGAIVfour",
+    "entry_sha256": "a0c3030314b8b993cbe24234674590c2bfb38bdbe65dc4f7c45aa15029683772",
+    "adapted_entry_sha256": "3ab8331863e6bad03a5151ba9d50a0e3070a78c3d5d17cc3069d092b39ee6a13",
+    "source_file": "checks/stacks_units/more-algebra/more-algebra.bib"
+  },
+  {
+    "home": "more-algebra",
+    "original_key": "EGAIVone",
+    "assembly_key": "more-algebra--EGAIVone",
+    "entry_sha256": "fba2619761c7473f9875ef5d4f525df368aef370203013f31a551963fad669fe",
+    "adapted_entry_sha256": "44858d024d93140e1e37f10bc5d42489135490eeaa4830a5b3cfd01ec9f88296",
+    "source_file": "checks/stacks_units/more-algebra/more-algebra.bib"
+  },
+  {
+    "home": "more-algebra",
+    "original_key": "Grothendieck22",
+    "assembly_key": "more-algebra--Grothendieck22",
+    "entry_sha256": "34cb117674395f35bfbb8c261ce893c6b59482c5e8a5a2f5cfb182dd6f8abf09",
+    "adapted_entry_sha256": "5c423440d6a9aa983aab3c93d66fd24a8803d9cd003157d4881909738141d48e",
+    "source_file": "checks/stacks_units/more-algebra/more-algebra.bib"
+  },
+  {
+    "home": "more-algebra",
+    "original_key": "MagarianMott1972",
+    "assembly_key": "more-algebra--MagarianMott1972",
+    "entry_sha256": "ed2681db5d82635fcb5e573d256dc2517517521e9fcaec841e945d0f52461589",
+    "adapted_entry_sha256": "bba92996c7a3c991455e6af73b40424b4f6142ee21d013d3068a4543380d849d",
+    "source_file": "checks/stacks_units/more-algebra/more-algebra.bib"
+  },
+  {
+    "home": "more-algebra",
+    "original_key": "Nagata1952",
+    "assembly_key": "more-algebra--Nagata1952",
+    "entry_sha256": "74110864f3a530f8bd09ea9bd2bc2086ae01a8f3a0a0fc7b5d06075175cce0bd",
+    "adapted_entry_sha256": "261e48ca1e14c2bda50ef717139b44ea1c36ce3323e7cc75923cec4bf646c66d",
+    "source_file": "checks/stacks_units/more-algebra/more-algebra.bib"
+  },
+  {
+    "home": "more-algebra",
+    "original_key": "Nagata1955",
+    "assembly_key": "more-algebra--Nagata1955",
+    "entry_sha256": "103c13a8239cbb09f719f39ab8adf3ed0bf17d9a7e2e7ae5dbebbd375711a238",
+    "adapted_entry_sha256": "9276965137dcc6250e778694b57865ef8651d3556427d6b0329c59a0be24b424",
+    "source_file": "checks/stacks_units/more-algebra/more-algebra.bib"
+  },
+  {
+    "home": "more-algebra",
+    "original_key": "NassehSatherWagstaff2015",
+    "assembly_key": "more-algebra--NassehSatherWagstaff2015",
+    "entry_sha256": "f2e8248f8277cd4b18de778305d4c5cc70f64d24d40f3325fe193056f192ab2d",
+    "adapted_entry_sha256": "0e2d486fb46f92c9ead205cd391d84047f90f5dc70dca808bf514b3b4aa76380",
+    "source_file": "checks/stacks_units/more-algebra/more-algebra.bib"
+  },
+  {
+    "home": "more-algebra",
+    "original_key": "Quillen1968",
+    "assembly_key": "more-algebra--Quillen1968",
+    "entry_sha256": "2ffcb8d0eabbfc2e639f5d1ab923459763bb9713b17a7de76835dcc1e35c4bc1",
+    "adapted_entry_sha256": "e39a93107df3cac8e0911b6765c0c34b94bd7c7e4601a61a1f915efcd1eed349",
+    "source_file": "checks/stacks_units/more-algebra/more-algebra.bib"
+  },
+  {
+    "home": "more-algebra",
+    "original_key": "SGA6VII",
+    "assembly_key": "more-algebra--SGA6VII",
+    "entry_sha256": "3d9fad536df1ef654abcd5097baa3a606fd566d30123c967b4033d02eb6f9270",
+    "adapted_entry_sha256": "ff681f3103cdf5ee66e8199ee5ab66ec544f92d393c9b2b8b5607f566250adfd",
+    "source_file": "checks/stacks_units/more-algebra/more-algebra.bib"
+  },
+  {
+    "home": "more-algebra",
+    "original_key": "Stacks",
+    "assembly_key": "more-algebra--Stacks",
+    "entry_sha256": "d7ddffeab383e4135ba851577183cb39d0f3a87f97e6e33d62d0a67dc814db90",
+    "adapted_entry_sha256": "112d1c19fe711951dd444629fd0023c495c3ab87f57e4665610b2243d7eb4bc5",
+    "source_file": "checks/stacks_units/more-algebra/more-algebra.bib"
+  },
+  {
+    "home": "more-algebra",
+    "original_key": "VolumeVII",
+    "assembly_key": "more-algebra--VolumeVII",
+    "entry_sha256": "383f286a0a9397a9437ed7d9946f01014f8d4d253743a20493f76bef0fd1000f",
+    "adapted_entry_sha256": "2d78dd6b4594c6b087f22d01ede8cfdab1579b5d28f444b6100cf4d987bbacfe",
+    "source_file": "checks/stacks_units/more-algebra/more-algebra.bib"
+  },
+  {
+    "home": "more-algebra",
+    "original_key": "Weibel1994",
+    "assembly_key": "more-algebra--Weibel1994",
+    "entry_sha256": "5eec2459d87c76eb4d905a92f33f6abd29dd5ccf009b31b6efb7d690b2b7d436",
+    "adapted_entry_sha256": "6ceac27559b487b13836063085643dfd41a8b21a240c3168711ac6501797efae",
+    "source_file": "checks/stacks_units/more-algebra/more-algebra.bib"
+  },
+  {
+    "home": "more-algebra",
+    "original_key": "Weibel2013",
+    "assembly_key": "more-algebra--Weibel2013",
+    "entry_sha256": "416b2b448e8c62187f7b208610b1438f8f4ba4b6d52c40320f5c7b62ae816bf3",
+    "adapted_entry_sha256": "53a582f9d315d12cf976fa0ba9c319e5ef1a55288f7939995566ddee9d9977d9",
+    "source_file": "checks/stacks_units/more-algebra/more-algebra.bib"
+  },
+  {
+    "home": "more-morphisms",
+    "original_key": "EGAIVfour",
+    "assembly_key": "more-morphisms--EGAIVfour",
+    "entry_sha256": "af20d689f011665914e326cb70c4447b0ecc639c6ee1fe882c31649a3c47e14c",
+    "adapted_entry_sha256": "3ac644a5234b6a6a287e0a7de48e26ca525711e1f6fa50ce0fcf730678285e82",
+    "source_file": "checks/stacks_units/more-morphisms/more-morphisms.bib"
+  },
+  {
+    "home": "topology",
+    "original_key": "Eyral2000",
+    "assembly_key": "topology--Eyral2000",
+    "entry_sha256": "5f82a11ec906c8deee1655574aebcf1053fb4a29d8d895b796c4749cc0389fc0",
+    "adapted_entry_sha256": "62fe1c609545962b9f3f48374b04a2685ce052fe9e27644b2d33d03a12a0f31d",
+    "source_file": "checks/stacks_units/topology/topology.bib"
+  },
+  {
+    "home": "topology",
+    "original_key": "Hatcher2002",
+    "assembly_key": "topology--Hatcher2002",
+    "entry_sha256": "d25661615df1f46cafb77ffd70299e3b6eced511c3fe0dc6b6ce91665faa2e30",
+    "adapted_entry_sha256": "f94b1b21c981255f7a8c7bfbfd771d6e5668c785d40697f00300f1fc80172601",
+    "source_file": "checks/stacks_units/topology/topology.bib"
+  },
+  {
+    "home": "topology",
+    "original_key": "Petersen2022",
+    "assembly_key": "topology--Petersen2022",
+    "entry_sha256": "66162f75350965d1aedac8572a68097300f94b05cac96c71a63aad06fd4e5cb2",
+    "adapted_entry_sha256": "3ba212a96bd29dd110eb4a288aa386d4560c4a5e490879e0debf490d82d5c451",
+    "source_file": "checks/stacks_units/topology/topology.bib"
+  }
+]

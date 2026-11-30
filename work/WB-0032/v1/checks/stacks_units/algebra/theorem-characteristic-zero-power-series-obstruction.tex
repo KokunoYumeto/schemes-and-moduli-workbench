@@ -1,0 +1,53 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{theorem}
+\label{theorem-characteristic-zero-power-series-obstruction}
+All rings are commutative and unital, with the discrete topology.
+An $R$-algebra $S$ is formally smooth if every $R$-algebra map
+$S\to C/J$ with $J^2=0$ lifts to $S\to C$.
+The module $\Omega_{S/R}$ is the ordinary module of K\"ahler
+differentials, not its separated quotient or completion.
+
+Let $k\subset K$ be fields of characteristic zero, let $n\geq1$,
+and put $A=K[[t_1,\ldots,t_n]]$. Then the ordinary $A$-module
+$\Omega_{A/k}$ is not projective, and in particular is not free.
+Consequently $A$ is not formally smooth over $k$ for the discrete
+topology. No finiteness assumption on $\Omega_{K/k}$ is required.
+\end{theorem}
+
+\begin{proof}
+Put $t=t_1$, $f=\exp(t)$, and
+$\eta=df-f\,dt\in\Omega_{A/k}$. For $N\geq1$, write
+\[
+ f=P_N+t^N g_N,\qquad
+ P_N=\sum_{m=0}^{N-1}\frac{t^m}{m!},\qquad g_N\in K[[t]].
+\]
+The coefficients of $P_N$ belong to $\mathbf Q\subset k$.
+Coefficientwise differentiation, which is a specific derivation of
+power series, gives
+$f=P_N'+Nt^{N-1}g_N+t^N g_N'$.
+The finite product rule for the universal derivation therefore gives
+\[
+ \eta=t^N\bigl(dg_N-g_N'\,dt\bigr).
+\]
+Thus $\eta\in\bigcap_N t^N\Omega_{A/k}$.
+
+It remains to show that $\eta\ne0$. The variables $t_2,\ldots,t_n$
+are algebraically independent over $K((t_1))$: expand a polynomial
+relation as a series in those variables and compare coefficients.
+Together with Lemma~\ref{lemma-formal-exponential-transcendence},
+this shows that $t_1,\ldots,t_n,f$ are algebraically independent
+over $K$ in $F=\operatorname{Frac}(A)$. Extend this family to a transcendence
+basis $\mathcal T$ of $F/K$. There is a $K$-derivation on
+$K(\mathcal T)$ taking $f$ to $1$ and every other basis element
+to $0$. It extends to $F$, since $F/K(\mathcal T)$ is separable
+algebraic; this is the usual extension of derivations supplied by
+the split differential sequence and formal smoothness of separable
+fields \cite[Tags~031K, 0321]{Stacks}.
+
+Restrict this derivation to $A$. The induced $A$-linear map
+$\Omega_{A/k}\to F$ sends $\eta$ to $1$, proving nonvanishing.
+The ring $A$ is $t_1$-adically separated, so
+Lemma~\ref{lemma-projective-module-principal-separation}
+rules out projectivity. The projectivity consequence of formal smoothness in
+\cite[Tag~031J]{Stacks} then rules out discrete formal smoothness.
+\end{proof}

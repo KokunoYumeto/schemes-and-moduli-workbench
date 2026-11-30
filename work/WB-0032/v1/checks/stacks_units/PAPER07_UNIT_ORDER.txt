@@ -1,0 +1,14 @@
+checks/stacks_units/more-algebra/lemma-complete-adic-smooth-flat.tex
+checks/stacks_units/cotangent/lemma-adic-cotangent-quotient.tex
+checks/stacks_units/cotangent/lemma-complete-coefficients-ext-vanishing.tex
+checks/stacks_units/algebra/proposition-known-tensor-product-criteria.tex
+checks/stacks_units/algebra/lemma-countable-projective-tower-flat.tex
+checks/stacks_units/more-algebra/theorem-topological-projectivity-preservation.tex
+checks/stacks_units/more-algebra/theorem-noetherian-adic-cohen-lifting.tex
+checks/stacks_units/algebra/lemma-nilpotent-flat-target-isomorphism.tex
+checks/stacks_units/more-algebra/proposition-complete-adic-flat-target-comparison.tex
+checks/stacks_units/more-algebra/example-archive-cohen-comparison-source-target.tex
+checks/stacks_units/algebra/example-flat-smooth-not-topologically-projective.tex
+checks/stacks_units/more-algebra/example-cohen-base-change-nonnoetherian.tex
+checks/stacks_units/more-algebra/lemma-cohen-base-change-noetherian-fibre.tex
+checks/stacks_units/algebra/lemma-artinian-base-regular-sequence-projective-quotients.tex

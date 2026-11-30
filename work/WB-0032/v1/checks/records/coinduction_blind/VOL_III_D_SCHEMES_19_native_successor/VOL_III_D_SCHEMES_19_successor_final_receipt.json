@@ -1,0 +1,271 @@
+{
+  "status": "SEALED SPARSE SUCCESSOR; root bounded-delta review passed, local verification passed; central integration remains separate",
+  "original_manifest_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/VOL_III_D_SCHEMES_19_native_SHA256SUMS.txt",
+  "original_manifest_sha256": "b34212123b55e167b5fc39e2fc8789fc2076cdd3de6f69658f07cf43b17c9aef",
+  "source_V3_sha256": "f69fa49d2171bd4457001b45a4821950c5a0cdd42b67a8cea4962afc59528471",
+  "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+  "effective_bibliography_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/sites-cohomology.bib",
+  "effective_unit_count": 22,
+  "changed_units_here": 12,
+  "unchanged_units_in_original_seal": 10,
+  "effective_paths_and_hashes": [
+    {
+      "native_label": "lemma-equivariant-coinduction",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-coinduction.tex",
+      "original_unit_sha256": "b299f34cf259df4e81d300cb74278bd5dbaaf3e6c8ce3658f9bbf3f18cff991c",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-coinduction.tex",
+      "unit_sha256": "b299f34cf259df4e81d300cb74278bd5dbaaf3e6c8ce3658f9bbf3f18cff991c",
+      "successor_changed": false
+    },
+    {
+      "native_label": "lemma-equivariant-injectives",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-injectives.tex",
+      "original_unit_sha256": "4ac87b17a969da545a50ff84ba3e334393254c45ca78743d4a6bbefd3e7d8b19",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/lemma-equivariant-injectives.tex",
+      "unit_sha256": "1cad5c7be50c31b45bbe4f9bfe5d27b953df74dabeb6b2a53b42ece4e6a90100",
+      "successor_changed": true
+    },
+    {
+      "native_label": "lemma-equivariant-contraction",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-contraction.tex",
+      "original_unit_sha256": "e4e1f389596a83966aea34d3c8c9ece2294f18f976264601b50dd917966765c0",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-contraction.tex",
+      "unit_sha256": "e4e1f389596a83966aea34d3c8c9ece2294f18f976264601b50dd917966765c0",
+      "successor_changed": false
+    },
+    {
+      "native_label": "theorem-equivariant-coinduction",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/theorem-equivariant-coinduction.tex",
+      "original_unit_sha256": "20cf0034bbb9471a7c6cb49fa057d53077355975e5989e8057f5c93542712586",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/theorem-equivariant-coinduction.tex",
+      "unit_sha256": "20cf0034bbb9471a7c6cb49fa057d53077355975e5989e8057f5c93542712586",
+      "successor_changed": false
+    },
+    {
+      "native_label": "lemma-equivariant-exact-nerves",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-exact-nerves.tex",
+      "original_unit_sha256": "88dc1ebd7da4c217e174f2ca34e584b1137bb747b3d0b2dc899f360ba797f41d",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-exact-nerves.tex",
+      "unit_sha256": "88dc1ebd7da4c217e174f2ca34e584b1137bb747b3d0b2dc899f360ba797f41d",
+      "successor_changed": false
+    },
+    {
+      "native_label": "lemma-equivariant-evaluation-adjoints",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-evaluation-adjoints.tex",
+      "original_unit_sha256": "232aa17cc965b84de0e0e4f3f0a8aab819f029af6ae0600951fb44e153d8ba9e",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-evaluation-adjoints.tex",
+      "unit_sha256": "232aa17cc965b84de0e0e4f3f0a8aab819f029af6ae0600951fb44e153d8ba9e",
+      "successor_changed": false
+    },
+    {
+      "native_label": "lemma-equivariant-mixed-model",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-mixed-model.tex",
+      "original_unit_sha256": "7e3dea1812bcc13cd5dcdc07376b46cdff4d7e6b4731ca76b64c72aad7d62e63",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/lemma-equivariant-mixed-model.tex",
+      "unit_sha256": "7cc72136101a93a50677d276b9e97ddbb4badd119b2fbcf20dc03828869f108f",
+      "successor_changed": true
+    },
+    {
+      "native_label": "lemma-equivariant-telescope",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-telescope.tex",
+      "original_unit_sha256": "5ff584ea325f0bd596ae4faea1458a3b4dbf158e32616d4e39fb412fb38b00b8",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/lemma-equivariant-telescope.tex",
+      "unit_sha256": "4ac8a4465380de18561ac00c84900ab606a24be5ee0e88802579254046e455dc",
+      "successor_changed": true
+    },
+    {
+      "native_label": "lemma-equivariant-relative-comparison",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-relative-comparison.tex",
+      "original_unit_sha256": "5d7afa80f9727389c8161b8ae04d672683e293a3a1ee58d64cbf2cee2d58f8cc",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/lemma-equivariant-relative-comparison.tex",
+      "unit_sha256": "829be131781442fbb6c48c7daa31353372c43a4f716aabc6cfc1fea96d8d2d24",
+      "successor_changed": true
+    },
+    {
+      "native_label": "proposition-equivariant-first-resolution",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/proposition-equivariant-first-resolution.tex",
+      "original_unit_sha256": "3685beb41c3c4874e1f5a58eefd806df68a1220d243b01fbf67ba0f2b40d6855",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/proposition-equivariant-first-resolution.tex",
+      "unit_sha256": "1f8412700059a847a23905b3dfa317847a11c294d155746213bf093902f58699",
+      "successor_changed": true
+    },
+    {
+      "native_label": "proposition-equivariant-second-resolution",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/proposition-equivariant-second-resolution.tex",
+      "original_unit_sha256": "6039194289158221e89b99af947cdba00651357c11879e4a3dd74b047127172f",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/proposition-equivariant-second-resolution.tex",
+      "unit_sha256": "6039194289158221e89b99af947cdba00651357c11879e4a3dd74b047127172f",
+      "successor_changed": false
+    },
+    {
+      "native_label": "lemma-equivariant-relative-Ext",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-relative-Ext.tex",
+      "original_unit_sha256": "48a2cfb02897af6c7759e8d42742def36f7d995ddb5afcf089b9af6d767d0c6e",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/lemma-equivariant-relative-Ext.tex",
+      "unit_sha256": "b0e70df614684afe50a44b7476b28d84baab14092fbe3cd913e939622ec4aff4",
+      "successor_changed": true
+    },
+    {
+      "native_label": "lemma-equivariant-derived-limit",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-derived-limit.tex",
+      "original_unit_sha256": "9d826cb92605084c20ea4014ee9786458a809d79e6be2ca535fc48e7f5e850c6",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-derived-limit.tex",
+      "unit_sha256": "9d826cb92605084c20ea4014ee9786458a809d79e6be2ca535fc48e7f5e850c6",
+      "successor_changed": false
+    },
+    {
+      "native_label": "proposition-equivariant-mixed-bounded",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/proposition-equivariant-mixed-bounded.tex",
+      "original_unit_sha256": "248deb1ab54534c53535cafd30f3b9e8777c59dac88a5b1d6e471ceddd193496",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/proposition-equivariant-mixed-bounded.tex",
+      "unit_sha256": "38c5345f2a16a8997f1e85ebc1f3549b9746a36da0a49ee5c1d8ffeae54acbbe",
+      "successor_changed": true
+    },
+    {
+      "native_label": "proposition-equivariant-unbounded-first",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/proposition-equivariant-unbounded-first.tex",
+      "original_unit_sha256": "0bc7719d8aaf1d65a6343a08594fc6412a0d2370f882fdf7dc854e3c3b940d24",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/proposition-equivariant-unbounded-first.tex",
+      "unit_sha256": "e92968a491b849b24d05b23d215f3a16b44c462b637f5d6a9b6feadf8bb53802",
+      "successor_changed": true
+    },
+    {
+      "native_label": "theorem-equivariant-ordinary-Hom",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/theorem-equivariant-ordinary-Hom.tex",
+      "original_unit_sha256": "78d348a2679fdc3eef1e5bb9f8bbfdcac9c8c911f37cf69a472ff69e19bd4c8a",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/theorem-equivariant-ordinary-Hom.tex",
+      "unit_sha256": "773e774765bce09369cce286dd7f313aca1ac7043817e754987eae82c29d833c",
+      "successor_changed": true
+    },
+    {
+      "native_label": "theorem-equivariant-mixed-Hom",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/theorem-equivariant-mixed-Hom.tex",
+      "original_unit_sha256": "5020d07a9ef84ce9bbbe34012f28d567a5ecf15ccb474a3cbd2ea13b6bc679cb",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/theorem-equivariant-mixed-Hom.tex",
+      "unit_sha256": "37cff47924b0e5ed99ad1651eba78a26ee0456dc21a61deb057ad0480d7e52b3",
+      "successor_changed": true
+    },
+    {
+      "native_label": "lemma-equivariant-essential-image",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-essential-image.tex",
+      "original_unit_sha256": "c6b73ae7a6c22f436275bc5bfddf9c98e8eeccd093f646e7b3267d9e44054d66",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-essential-image.tex",
+      "unit_sha256": "c6b73ae7a6c22f436275bc5bfddf9c98e8eeccd093f646e7b3267d9e44054d66",
+      "successor_changed": false
+    },
+    {
+      "native_label": "theorem-equivariant-bounded-images",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/theorem-equivariant-bounded-images.tex",
+      "original_unit_sha256": "bbfd2d2ba10ca588cf76059192c297fe2bddd89e0e2095a8bb482f813f1cda66",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/theorem-equivariant-bounded-images.tex",
+      "unit_sha256": "8a59d9c34fbd5f090e280d9a0babcbcc37dc3225e943b67df6e0400cefa79233",
+      "successor_changed": true
+    },
+    {
+      "native_label": "lemma-equivariant-slice-mates",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-slice-mates.tex",
+      "original_unit_sha256": "2d34b7cc1574de99d877d7f04563be9d4a6f091a161a854f8a84856a4e45ad02",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-slice-mates.tex",
+      "unit_sha256": "2d34b7cc1574de99d877d7f04563be9d4a6f091a161a854f8a84856a4e45ad02",
+      "successor_changed": false
+    },
+    {
+      "native_label": "theorem-equivariant-slice-actions",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/theorem-equivariant-slice-actions.tex",
+      "original_unit_sha256": "b09951fd29c5247fe2992df59a87991eae3d0fe6990f5f973ce7b8144fdc140f",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/native/sites-cohomology/theorem-equivariant-slice-actions.tex",
+      "unit_sha256": "c03114036f120453988b223d711ab124b413f80dd2418a397820cf04139e4adb",
+      "successor_changed": true
+    },
+    {
+      "native_label": "example-equivariant-contractions",
+      "original_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/example-equivariant-contractions.tex",
+      "original_unit_sha256": "4b3eeb9c83007ba9dd077849eada0a54ffe8e5df565f9d84dc6c3763339667e0",
+      "effective_staged_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/example-equivariant-contractions.tex",
+      "unit_sha256": "4b3eeb9c83007ba9dd077849eada0a54ffe8e5df565f9d84dc6c3763339667e0",
+      "successor_changed": false
+    }
+  ],
+  "root_accepted_code_diff_mapping_order_hashes": {
+    "successor_generator.py": "eb7ae6f1c3a9850ba0ad15d3d05c55986b82c27ba76be3df79fa33b5f572565b",
+    "successor_delta.diff": "25770c950b6d301cfad49901d1b7e8814437b74ba43f2499d25bd1ace452e901",
+    "successor_mapping.json": "aac4201cb44493463033fe079849edee4d7cd56efdc8a5bfa4a6d07c0f34ecfb",
+    "successor_order.json": "d68419c568fd2d65f2d48729b8ae53b6374a2a8dd4d11c663ff017c61ce1ec4b"
+  },
+  "root_review_evidence": "Parent reported complete 253-line generator and 362-line diff reading and exact hash agreement, and approved the bounded changes before final compile/seal.",
+  "candidate_mapping_status": "The accepted candidate mapping bytes are retained unchanged; this receipt supersedes their administrative candidate status only.",
+  "full_original_review_seal": {
+    "receipt_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_full_review/VOL_III_D_SCHEMES_19_full_review_receipt.json",
+    "receipt_sha256": "21d06b28c1a29755dc7d55464ec072eb36637a80fefb4092891392050ae57ba9",
+    "manifest_path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_full_review/VOL_III_D_SCHEMES_19_full_review_SHA256SUMS.txt",
+    "manifest_sha256": "e54127f600e7e777a016f87ded6155898914066b8c022462745ff556db78bbbb",
+    "manifest_entries": 7,
+    "all_regular_files_mode_0444": true
+  },
+  "complete_final_changed_file_read_count": 12,
+  "complete_changed_file_read_window_utc": [
+    "2026-11-30 08:10:02 UTC",
+    "2026-11-30 08:10:48 UTC"
+  ],
+  "new_successor_targeted_proof_check_events": 12,
+  "new_successor_administrative_event_count": 1,
+  "event_table_counts": {
+    "full_review_CHECK_EVENTS.tsv": 22,
+    "successor_CHECK_EVENTS.tsv": 13
+  },
+  "unique_anchor_count": 272,
+  "unique_equation_anchor_count": 250,
+  "all_250_retained_equation_expressions_match_V3": true,
+  "intentional_context_map_arrow_cases": 15,
+  "eight_removed_unused_anchors_have_zero_references": true,
+  "all_effective_references_resolve_and_dependency_graph_is_acyclic": true,
+  "local_harness_compile": {
+    "paper": "verify_paper19_native_successor.tex",
+    "command": "latexmk -pdf -interaction=nonstopmode -halt-on-error -g verify_paper19_native_successor.tex",
+    "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+    "task_local_cache_repair": true,
+    "exit_code": 0,
+    "pdf_exists": true,
+    "overfull_pt": [],
+    "overfull_above_2pt": 0,
+    "unresolved_references_or_citations": false
+  },
+  "actual_upstream_Stacks_Make": "not performed by this worker; inventory proposed integration remains a distinct event",
+  "runtime_cache_and_PDF_location": "work/paper19_blind/native_successor_build/ and prior task-local work/paper19_blind/native_export_build/tex_cache/",
+  "prior_53_file_seal_and_seven_earlier_sealed_records_unchanged": true,
+  "pre_existing_188_and_central_tables_unchanged": true,
+  "central_RECORDS_homes_or_accepted_units_written": false,
+  "permanent_tags_minted": false,
+  "mathematical_hypotheses_or_conclusions_changed": false,
+  "sealed_at_utc": "2026-11-30 08:17:15 UTC",
+  "payload_sha256_before_receipt": {
+    "VOL_III_D_SCHEMES_19_read_changed_units.py": "bbe0aa19110a3d6397efac85e6344ed13ec62e02cd7b95f6f320549bc79e468e",
+    "VOL_III_D_SCHEMES_19_seal_successor.py": "b535b34f16ab2045eedaa41d384ca0f1c962323194424047ffd5931671ade40c",
+    "VOL_III_D_SCHEMES_19_successor_CHECK_EVENTS.tsv": "494cad2a4a6c02427ef2b233e057091bfc35d7886e5c6dcbcc6f11002fde26f5",
+    "VOL_III_D_SCHEMES_19_successor_change_manifest.json": "5b9cca0df221adb45a5393cb5e62f59c3ebfb423b001d510a20f0db360f94153",
+    "VOL_III_D_SCHEMES_19_successor_compile.json": "fd80dea7b548d3d9095bce21ae72f6fbc578932d431c336a62219e9a1e4a40ac",
+    "VOL_III_D_SCHEMES_19_successor_compile.log": "6925bf3057b436ab9d3fa52b956c0b05ecd5c333ea0f781cf9a8036159229aff",
+    "VOL_III_D_SCHEMES_19_successor_delta.diff": "25770c950b6d301cfad49901d1b7e8814437b74ba43f2499d25bd1ace452e901",
+    "VOL_III_D_SCHEMES_19_successor_generator.py": "eb7ae6f1c3a9850ba0ad15d3d05c55986b82c27ba76be3df79fa33b5f572565b",
+    "VOL_III_D_SCHEMES_19_successor_mapping.json": "aac4201cb44493463033fe079849edee4d7cd56efdc8a5bfa4a6d07c0f34ecfb",
+    "VOL_III_D_SCHEMES_19_successor_order.json": "d68419c568fd2d65f2d48729b8ae53b6374a2a8dd4d11c663ff017c61ce1ec4b",
+    "VOL_III_D_SCHEMES_19_successor_read_exposures.jsonl": "1cb82137cc27b5e93b6295d5ecd899ebe8be80f53d8e3d9894e6f02d4de04f1b",
+    "VOL_III_D_SCHEMES_19_successor_references.tsv": "c4e20dad4b3d369ba7590914e75e3ed4eef97f8a67dbb451dbcd3a43780259ad",
+    "VOL_III_D_SCHEMES_19_successor_verification.json": "b4c733051afe211d4bfd69b713943405a81b7a68948dd081f5ef11694e450bc2",
+    "VOL_III_D_SCHEMES_19_verifier_path_history.md": "0e3f55fedb157c8060a5fdd3907be08c7df220131a149017aa4583250c2dabb5",
+    "VOL_III_D_SCHEMES_19_verify_successor.py": "0ee0cb43f5bcc4e48d14998367f0fd8e875dd6c46d5c5de85fa180170598685e",
+    "native/sites-cohomology/lemma-equivariant-injectives.tex": "1cad5c7be50c31b45bbe4f9bfe5d27b953df74dabeb6b2a53b42ece4e6a90100",
+    "native/sites-cohomology/lemma-equivariant-mixed-model.tex": "7cc72136101a93a50677d276b9e97ddbb4badd119b2fbcf20dc03828869f108f",
+    "native/sites-cohomology/lemma-equivariant-relative-Ext.tex": "b0e70df614684afe50a44b7476b28d84baab14092fbe3cd913e939622ec4aff4",
+    "native/sites-cohomology/lemma-equivariant-relative-comparison.tex": "829be131781442fbb6c48c7daa31353372c43a4f716aabc6cfc1fea96d8d2d24",
+    "native/sites-cohomology/lemma-equivariant-telescope.tex": "4ac8a4465380de18561ac00c84900ab606a24be5ee0e88802579254046e455dc",
+    "native/sites-cohomology/proposition-equivariant-first-resolution.tex": "1f8412700059a847a23905b3dfa317847a11c294d155746213bf093902f58699",
+    "native/sites-cohomology/proposition-equivariant-mixed-bounded.tex": "38c5345f2a16a8997f1e85ebc1f3549b9746a36da0a49ee5c1d8ffeae54acbbe",
+    "native/sites-cohomology/proposition-equivariant-unbounded-first.tex": "e92968a491b849b24d05b23d215f3a16b44c462b637f5d6a9b6feadf8bb53802",
+    "native/sites-cohomology/theorem-equivariant-bounded-images.tex": "8a59d9c34fbd5f090e280d9a0babcbcc37dc3225e943b67df6e0400cefa79233",
+    "native/sites-cohomology/theorem-equivariant-mixed-Hom.tex": "37cff47924b0e5ed99ad1651eba78a26ee0456dc21a61deb057ad0480d7e52b3",
+    "native/sites-cohomology/theorem-equivariant-ordinary-Hom.tex": "773e774765bce09369cce286dd7f313aca1ac7043817e754987eae82c29d833c",
+    "native/sites-cohomology/theorem-equivariant-slice-actions.tex": "c03114036f120453988b223d711ab124b413f80dd2418a397820cf04139e4adb",
+    "verification/verify_paper19_native_successor.tex": "6c87215aacae881c2ced9616b8351e93348d9aee44e2ac703849b10211f5dea1"
+  }
+}

@@ -1,0 +1,7 @@
+checks/stacks_units/algebra/lemma-cusp-algebraic-scalar-descent.tex
+checks/stacks_units/algebra/proposition-hochster-cusp-construction.tex
+checks/stacks_units/more-algebra/lemma-cusp-lifting-and-frobenius-obstructions.tex
+checks/stacks_units/more-algebra/theorem-nonopen-formally-smooth-fibre-locus.tex
+checks/stacks_units/algebra/theorem-nonopen-frobenius-flat-locus.tex
+checks/stacks_units/more-algebra/proposition-flat-and-field-smooth-generization.tex
+checks/stacks_units/algebra/proposition-finite-presentation-openness-repairs.tex

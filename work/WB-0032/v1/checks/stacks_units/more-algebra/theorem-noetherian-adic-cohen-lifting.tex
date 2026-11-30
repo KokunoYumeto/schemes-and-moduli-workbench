@@ -1,0 +1,130 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{theorem}
+\label{theorem-noetherian-adic-cohen-lifting}
+The ordinary cotangent complex $L_{S/R}$ has cohomological
+degrees at most zero, with $H^0(L_{S/R})=\Omega_{S/R}$ the
+ordinary module of K\"ahler differentials. Write
+\[
+\operatorname{Ext}^i_S(L,N)=\operatorname{Hom}_{D(S)}(L,N[i]),
+\]
+where $D(S)$ is the derived category of $S$-modules.
+
+A topological module over a discrete ring is formally
+projective if continuous linear maps to discrete modules lift
+through every surjection of discrete modules. It is strictly
+formally projective if it has a basis of open submodules with
+projective quotients. These are the discrete-base forms of
+\cite[$0_{\mathrm{IV}}$, 19.2.1 and 19.2.3]{EGAIVone}.
+
+All rings are commutative and unital. A ring with the $J$-adic
+topology is complete and separated when it is the inverse limit
+of its quotients by $J^n$. For a discrete ring $R$, formal
+smoothness of a topological $R$-algebra $S$ means that every
+continuous $R$-algebra map $S\to C/K$, with $C$ discrete and
+$K^2=0$, has a continuous $R$-algebra lift to $C$.
+The test algebra and the square-zero kernel are arbitrary.
+
+Let $A\twoheadrightarrow A_0=A/I$ be a surjection of Noetherian
+rings with $I^2=0$. Let $B_0$ be a Noetherian $A_0$-algebra,
+complete and separated for the $J$-adic topology and formally
+smooth over discrete $A_0$. Then there is a Noetherian flat
+$A$-algebra $B$ with a specified identification $B/IB\simeq B_0$.
+For the inverse image $Q$ of $J$, the algebra $B$ is complete,
+separated, and formally smooth over discrete $A$.
+
+Any two such lifts are $A$-isomorphic by an isomorphism inducing
+the identity on $B_0$. For a fixed lift, the group of its
+$A$-automorphisms inducing that identity is the additive group
+\[
+ \operatorname{Der}_{A_0}\bigl(B_0,I\otimes_{A_0}B_0\bigr).
+\]
+If $B_0$ is formally projective, respectively strictly formally
+projective, as a topological $A_0$-module, then $B$ has the
+corresponding property over $A$.
+\end{theorem}
+
+\begin{proof}
+Lemma~\ref{lemma-complete-adic-smooth-flat} gives the $A_0$-flatness
+of $B_0$.
+
+Put $N=I\otimes_{A_0}B_0$, a finite $B_0$-module, and specify
+$c:I\to N$ by $i\mapsto i\otimes1$. The square-zero extension
+theorem for the cotangent complex
+\cite[Tag~08SP]{Stacks} places the obstruction
+to an $A$-algebra extension
+\[
+ 0\longrightarrow N\longrightarrow B\longrightarrow B_0
+       \longrightarrow0
+\]
+inducing $c$ in $\operatorname{Ext}^2_{B_0}(L_{B_0/A_0},N)$.
+This group vanishes by Lemma~\ref{lemma-complete-coefficients-ext-vanishing},
+so an extension
+exists. Its image $IB$ is exactly $N$, since multiplication by
+elements of $B$ supplies all $B_0$-multiples of $i\otimes1$.
+The map
+\[
+ I\otimes_A B=I\otimes_{A_0}B_0=N\longrightarrow B
+\]
+is injective. Thus $\operatorname{Tor}_1^A(A_0,B)=0$.
+Together with flatness of $B_0$ over $A_0$, the known nilpotent
+flatness criterion, \cite[Tag~051C]{Stacks}, proves $A$-flatness
+of $B$.
+
+The ring $B$ is noetherian: the image of an ideal in $B_0$ is
+finitely generated, and its intersection with $N$ is a submodule
+of a finite module over the noetherian ring $B_0$. Lifts of
+generators of the image, together with generators of that
+intersection, generate the original ideal.
+
+On $N$, the $Q$-adic module topology is the $J$-adic
+one, since $N^2=0$, and is complete. Exactness of completion on
+finite modules over the noetherian ring $B$ (Artin--Rees)
+\cite[Tag~00MA]{Stacks}, applied
+to the extension sequence, gives
+$0\to N\to\widehat B\to B_0\to0$. The comparison from the
+original sequence has identity end maps, so
+$B\to\widehat B$ is an isomorphism. This proves separation
+and completeness.
+
+We verify formal smoothness. Let $M$ be any $B$-module killed by
+a power of $Q$. Both $IM$ and $M/IM$ are
+$B_0$-modules killed by a power of $J$. Flat base change, using
+$A$-flatness of $B$, identifies
+\[
+ L_{B/A}\otimes_B^{\mathbf L}B_0\simeq L_{B_0/A_0}.
+\]
+Lemma~\ref{lemma-adic-cotangent-quotient} and adjunction imply
+$\operatorname{Ext}^1_B(L_{B/A},IM)=0$ and
+$\operatorname{Ext}^1_B(L_{B/A},M/IM)=0$.
+The long exact sequence gives
+$\operatorname{Ext}^1_B(L_{B/A},M)=0$.
+
+This is the required lifting test. For a continuous $A$-map
+$u:B\to C/K$ with $C$ discrete and $K^2=0$, pull back
+$C\to C/K$ along $u$. The resulting square-zero $A$-algebra
+extension of $B$ has kernel $K$, killed as a $B$-module by a power
+of $Q$. Its class in
+$\operatorname{Ext}^1_B(L_{B/A},K)$ vanishes, so it splits as an
+$A$-algebra and yields a lift to $C$. If $u$ kills
+$Q^s$, the lift kills $Q^{2s}$ and is
+continuous. Hence $B$ is formally smooth for the required topology.
+
+The additional assertion about topological formal projectivity
+follows from Theorem~\ref{theorem-topological-projectivity-preservation}(i).
+The stronger projective-quotient
+formulation follows from
+Theorem~\ref{theorem-topological-projectivity-preservation}(ii).
+Finally the extension theorem classifies isomorphism classes by
+$\operatorname{Ext}^1_{B_0}(L_{B_0/A_0},N)$, which vanishes,
+and automorphisms by
+$\operatorname{Ext}^0_{B_0}(L_{B_0/A_0},N)
+=\operatorname{Der}_{A_0}(B_0,N)$.
+Any $A$-automorphism inducing the identity on $B_0$ fixes $N=IB$
+pointwise: on $i b$ it acts as $i(b+n)=ib$ because $I N=0$.
+Thus the cited extension automorphisms are exactly the automorphisms
+asserted in Theorem~\ref{theorem-noetherian-adic-cohen-lifting}. The
+isomorphisms preserve inverse images of $J$, hence are
+continuous. These derivations are continuous for the $J$-adic
+topology on $N$ because $d(J^{r+1})\subset J^rN$.
+This also specifies the topological ambiguity.
+\end{proof}

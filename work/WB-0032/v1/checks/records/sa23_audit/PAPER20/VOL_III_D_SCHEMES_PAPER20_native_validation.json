@@ -1,0 +1,138 @@
+{
+  "status": "PASS",
+  "recorded_at": "2026-11-30T10:02:45.847725+00:00",
+  "unit_count": 12,
+  "paper_sha256": "036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd",
+  "bibliography_sha256": "b7af4c7a85379ca56ffe26cb9682db5386c98992e81641d46abc700ab19cffac",
+  "unit_sha256": {
+    "theorem-homogeneous-flatness": "ded81337db3cadcb4635c5736070e2a5796c782b3138b677ea80e8ee4b9ed2e2",
+    "theorem-rigid-descent": "0866ce787c2bf13c84edaf5c8be57f12ef49d5335c3447f51754ac525e9e15ec",
+    "theorem-hopf-torsors": "b8abdefc62faa2d8e0680af35b2e0ae00d6e0613fea65f6ddc6025ee04b084a5",
+    "theorem-alpha-p-groupoid": "8f8b95849f57876fd29a02c5db2180e76d41115e3c8ae4e792885e0e5360153f",
+    "lemma-homogeneous-classifying": "54f882d35e0761606c5525481e8fd6d0a3f1d13f97f041201b8de8cf549e368e",
+    "example-nonflat-finite-subgroup": "b21fb9bab4d1b1190b47ac7c82f0925d081edc795c559200cf49e428ac9e08da",
+    "corollary-free-general-linear": "daa49a5acefaec938f193d2b1592b8f916e115bf34bb03ec321c9f39774e84ef",
+    "example-fixed-point-free-not-free": "7c4b38c4d42df376994c1309311e0e1507b09db9e5b3661de0ebbe25db76a891",
+    "example-infinitesimal-automorphisms": "cb3a24acb5e1a686eacd1088362b55b01db7bb2f44582f702a92aac8ff7c18af",
+    "proposition-torsor-cocycles": "39ed14e65641315c6d0b9a591ff0a62c86900fb5503e0001a43b09971a766309",
+    "proposition-proper-bundle-stack": "a921857ac5437fa2f5115e7aeae6e34a312c5908bc0150ca0b77db8097c26ae6",
+    "proposition-curve-bundle-stack": "e5759b351a38f1cb3187fe392d635ec19b0fc62f8e5d6df2d5387a8068d43ec5"
+  },
+  "unit_order": [
+    "lemma-homogeneous-classifying",
+    "example-nonflat-finite-subgroup",
+    "theorem-homogeneous-flatness",
+    "lemma-free-general-linear",
+    "example-fixed-point-free-not-free",
+    "theorem-rigid-descent",
+    "example-infinitesimal-automorphisms",
+    "proposition-torsor-cocycles",
+    "theorem-hopf-torsors",
+    "theorem-alpha-p-groupoid",
+    "proposition-proper-bundle-stack",
+    "proposition-curve-bundle-stack"
+  ],
+  "unique_labels": 12,
+  "external_long_labels": {
+    "bootstrap-lemma-quotient-free-action": "06PH",
+    "coherent-lemma-quasi-coherent-affine-cohomology-zero": "01XB",
+    "criteria-lemma-BG-algebraic": "06PL",
+    "criteria-theorem-flat-groupoid-gives-algebraic-stack": "06FI",
+    "descent-lemma-affine": "0245",
+    "descent-lemma-finite-locally-free-descends": "05B2",
+    "etale-cohomology-theorem-zariski-fpqc-quasi-coherent": "03P2",
+    "sites-cohomology-lemma-torsors-h1": "03AJ"
+  },
+  "unresolved_references": [],
+  "long_lines": [],
+  "native_bibliography_inputs": [
+    {
+      "path": "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/bootstrap/bootstrap.bib",
+      "sha256": "c549c42803554a73ab87a27681299feea1530e5437c754ed3e42f1d7208133a6",
+      "destination": "stacks_units/bootstrap/bootstrap.bib",
+      "keys": [],
+      "operation": "skip empty append input"
+    },
+    {
+      "path": "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/criteria/criteria.bib",
+      "sha256": "c549c42803554a73ab87a27681299feea1530e5437c754ed3e42f1d7208133a6",
+      "destination": "stacks_units/criteria/criteria.bib",
+      "keys": [],
+      "operation": "skip empty append input"
+    },
+    {
+      "path": "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/examples-stacks/examples-stacks.bib",
+      "sha256": "c549c42803554a73ab87a27681299feea1530e5437c754ed3e42f1d7208133a6",
+      "destination": "stacks_units/examples-stacks/examples-stacks.bib",
+      "keys": [],
+      "operation": "skip empty append input"
+    },
+    {
+      "path": "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/groupoids/groupoids.bib",
+      "sha256": "c549c42803554a73ab87a27681299feea1530e5437c754ed3e42f1d7208133a6",
+      "destination": "checks/stacks_units/groupoids/groupoids.bib",
+      "keys": [],
+      "operation": "skip empty append input"
+    },
+    {
+      "path": "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/moduli/moduli.bib",
+      "sha256": "c432c64660e3b5a89053212b9e11c7e42ef8f5f3acd1028ae5c847a69ac7a726",
+      "destination": "checks/stacks_units/moduli/moduli.bib",
+      "keys": [
+        "HallRydh2019Hom",
+        "HeinlothSchmitt2010",
+        "OpenMathsQuotients2026"
+      ],
+      "operation": "append only absent keys; preserve existing bytes"
+    },
+    {
+      "path": "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/stacks/stacks.bib",
+      "sha256": "c549c42803554a73ab87a27681299feea1530e5437c754ed3e42f1d7208133a6",
+      "destination": "stacks_units/stacks/stacks.bib",
+      "keys": [],
+      "operation": "skip empty append input"
+    }
+  ],
+  "native_mapping_sha256": "b4fdc6d312613d5a6dcec165a8d01b17ffdf68a3c139d8b6c956bc637b784919",
+  "native_manifest_path": "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_native_SHA256SUMS.txt",
+  "native_manifest_sha256": "715fdf289ea6f813f657b90a4c5f9b94b795dde8e70efd777b152614572b2738",
+  "native_receipt_path": "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_native_seal.json",
+  "native_receipt_sha256": "c1882a0665ee489aab381192c0e6eee75e6909d6f03e692fee344eae510cee96",
+  "sealed_files": {
+    "records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_RECORDS.proposed.jsonl": "e8d71aa996f6c4581eaadbb10d84e8c200bdd0c3f6856d10dd056ffbd71fcbd7",
+    "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_native_mapping.json": "a7427d063d85aabd1b2aecfaa49d2238a2eab01bb392e351550fe757d7625c8b",
+    "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_native_mapping.tsv": "b4fdc6d312613d5a6dcec165a8d01b17ffdf68a3c139d8b6c956bc637b784919",
+    "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_native_order.txt": "6dd6d2a699b24d4a4329345455710fc0f94b8eb90e6d030a845682f98e691bcf",
+    "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_native_proof_dependencies.tsv": "111ac60cbabaa11c361cf4c74068ee8dcbe4f4fd044084cc816d3546318a112e",
+    "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_native_read_receipt.json": "eda156bbfef7b85ae088acdf1f0d9802365a671956bca8afdb8472aefad4dc4f",
+    "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_native_transfer_readme.md": "f3c18409b974fdd4c31a9b23f63a6b2a793cf2777fd5528654954001354a2cb9",
+    "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_native_unit_paths.txt": "8fae088b3cae2d55bce8ab094a003fb61983b338fcc0f603b81a643a18d7264f",
+    "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_native_validation_receipt.json": "97ac790346e0ab5e2d53252d30086d4c79ebfa4173277b6ba8d95cbe836c0eec",
+    "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_prior_main_check_events.tsv": "dee95f314b1fe3ab6e55376cfaacb95237f209655dce6397501ed62f3587972d",
+    "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_prior_main_check_events_receipt.json": "59c0903ee274ae439faf8c73692ae07726e5cd0ff7d6a1a2d06c8959ce8f2324",
+    "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/bootstrap/bootstrap.bib": "c549c42803554a73ab87a27681299feea1530e5437c754ed3e42f1d7208133a6",
+    "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/bootstrap/lemma-free-general-linear.tex": "daa49a5acefaec938f193d2b1592b8f916e115bf34bb03ec321c9f39774e84ef",
+    "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/criteria/criteria.bib": "c549c42803554a73ab87a27681299feea1530e5437c754ed3e42f1d7208133a6",
+    "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/criteria/theorem-homogeneous-flatness.tex": "ded81337db3cadcb4635c5736070e2a5796c782b3138b677ea80e8ee4b9ed2e2",
+    "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/examples-stacks/example-infinitesimal-automorphisms.tex": "cb3a24acb5e1a686eacd1088362b55b01db7bb2f44582f702a92aac8ff7c18af",
+    "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/examples-stacks/examples-stacks.bib": "c549c42803554a73ab87a27681299feea1530e5437c754ed3e42f1d7208133a6",
+    "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/examples-stacks/lemma-homogeneous-classifying.tex": "54f882d35e0761606c5525481e8fd6d0a3f1d13f97f041201b8de8cf549e368e",
+    "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/groupoids/example-fixed-point-free-not-free.tex": "7c4b38c4d42df376994c1309311e0e1507b09db9e5b3661de0ebbe25db76a891",
+    "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/groupoids/example-nonflat-finite-subgroup.tex": "b21fb9bab4d1b1190b47ac7c82f0925d081edc795c559200cf49e428ac9e08da",
+    "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/groupoids/groupoids.bib": "c549c42803554a73ab87a27681299feea1530e5437c754ed3e42f1d7208133a6",
+    "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/groupoids/theorem-alpha-p-groupoid.tex": "8f8b95849f57876fd29a02c5db2180e76d41115e3c8ae4e792885e0e5360153f",
+    "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/groupoids/theorem-hopf-torsors.tex": "b8abdefc62faa2d8e0680af35b2e0ae00d6e0613fea65f6ddc6025ee04b084a5",
+    "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/moduli/moduli.bib": "c432c64660e3b5a89053212b9e11c7e42ef8f5f3acd1028ae5c847a69ac7a726",
+    "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/moduli/proposition-curve-bundle-stack.tex": "e5759b351a38f1cb3187fe392d635ec19b0fc62f8e5d6df2d5387a8068d43ec5",
+    "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/moduli/proposition-proper-bundle-stack.tex": "a921857ac5437fa2f5115e7aeae6e34a312c5908bc0150ca0b77db8097c26ae6",
+    "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/moduli/proposition-torsor-cocycles.tex": "39ed14e65641315c6d0b9a591ff0a62c86900fb5503e0001a43b09971a766309",
+    "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/stacks/stacks.bib": "c549c42803554a73ab87a27681299feea1530e5437c754ed3e42f1d7208133a6",
+    "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/stacks/theorem-rigid-descent.tex": "0866ce787c2bf13c84edaf5c8be57f12ef49d5335c3447f51754ac525e9e15ec",
+    "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_native_seal.json": "c1882a0665ee489aab381192c0e6eee75e6909d6f03e692fee344eae510cee96",
+    "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_native_SHA256SUMS.txt": "715fdf289ea6f813f657b90a4c5f9b94b795dde8e70efd777b152614572b2738"
+  },
+  "root_native_acceptance_sha256": "91da54abc53d8278991bea65bd4cb087c3152358278494d9d1f7a1e1f6a95641",
+  "compiler_scope": "No local harness compiler execution claimed. The separate proposed222 Stacks Makefile trial has its own actual-build receipt and is a later publication gate.",
+  "mapper_activity": "Byte/hash, allowed environments, reference closure, dependency order, citation inputs and original native preservation checks. No new mathematical proof reading, native PDF visual inspection, or compiler execution is inferred.",
+  "central_mutations": 0
+}

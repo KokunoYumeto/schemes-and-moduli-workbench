@@ -1,0 +1,52 @@
+{
+  "recorded_at_utc": "2026-11-30T09:46:26.731576+00:00",
+  "actor": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed; /root",
+  "status": "ACCEPTED final V2 concordance and integration scope; central commit remains separately gated",
+  "paper_tex_sha256": "036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd",
+  "mapping_validation_sha256": "1e9bbc3f6e6bf177675c89cb6d55220690c19d1ee289c30e47ea783991f5a17a",
+  "accepted_output_hashes": {
+    "VOL_III_D_SCHEMES_PAPER20_unit_outline_v2.tsv": "262e0ef7e63c678304572efe32940ea4eb6bfe06d45106f7459035097f39fe02",
+    "VOL_III_D_SCHEMES_PAPER20_identity_map_v2.tsv": "11419c4a2292b88fdee9a71e928f2e16c4db182bbb0e3ee98acd7b6920320fcb",
+    "VOL_III_D_SCHEMES_PAPER20_identity_review_v2.md": "4484372f4e36209c968b6b547266605b2247fcaf815c4a88e3377ccdc5e15907",
+    "VOL_III_D_SCHEMES_PAPER20_unnumbered_coverage_v2.tsv": "0ad9c1e0e8e4747e3182b1b48db785386913002d7f00ec3bff2c6dcdf201f5d4",
+    "VOL_III_D_SCHEMES_PAPER20_stacks_comparisons_v2.tsv": "9754f09565018a901be0092b42a84929d36aee245ea04f1e1f64eeeb5403603a",
+    "VOL_III_D_SCHEMES_PAPER20_stacks_review_v2.md": "5cb1ae427d3299088e106fde03c1f3bc2226d7cf388d997f276c5757655c5840",
+    "VOL_III_D_SCHEMES_PAPER20_stacks_homes_proposed_v2.tsv": "551cbcbd97b5ea6da9eb2a9b2cb9e0b9dcd8f6a6c0f20955ad3ce0a3a638214a",
+    "VOL_III_D_SCHEMES_PAPER20_question_coverage_v2.tsv": "a6de02229946f815c59a623b6faa40b3e0a0c1051ba61378911f41bb64a1a7ee",
+    "VOL_III_D_SCHEMES_PAPER20_index_tagging_v2.tsv": "297e602bdf1b9ab098c96b44842bda2ffdc6623c3fc13a1768fcaef3cd75b81f",
+    "VOL_III_D_SCHEMES_PAPER20_integration_plan_v2.md": "f906d7c639a805175b596a5ac02cf5800c36dd5c12b2b6ce166bc4279ad842f9"
+  },
+  "actual_root_review": [
+    "Complete final identity comparison prose, all nineteen source identities; complete final Stacks comparison prose, twenty-four compared units; complete integration plan.",
+    "All twelve unit-outline metadata rows; full printed statements mechanically matched as exact substrings of already reviewed V2.",
+    "All nineteen identity mappings, all twelve proposed homes, twenty-four pinned comparison rows, five question rows, twelve tag rows and twelve unnumbered-scope rows.",
+    "The first oversized table displays were truncated. Their substantive fields were then re-read in bounded projections or verified verbatim against the completely read prose; no full-read credit is based on truncated output.",
+    "All ten mapping-output hashes and all compared pinned source-carrier hashes verified. This does not turn the mapper's source readings into new root readings of all twenty-four original units."
+  ],
+  "accepted_scope": {
+    "formal_units": 12,
+    "source_identities": 19,
+    "whole_source_equalities": [
+      [
+        "E:RESEARCH_SA23:geo-Kd",
+        "corollary-free-general-linear"
+      ]
+    ],
+    "whole_stacks_equalities": 0,
+    "historical_check_associations_only": 34,
+    "historical_shared_finite_program_executions": 1,
+    "whole_questions_settled": 0,
+    "mp060_routing": "III.D finite-flat, infinitesimal and nonflat clauses, with explicit III.C finite-constant/etale boundary",
+    "native_corollary_label": "lemma-free-general-linear",
+    "accepted_stacks_errata": "06PH: both G times_S X expressions become G times_B X; 06PK: first final map is s composed with pr2, and the following fibre-product structure map is pr2. No Stacks source is edited."
+  },
+  "bibliography_decision": "Append four absent scoped entries; preserve all fields of the existing master Stacks entry and add a separately named Paper XX verification field.",
+  "central_files_modified": [],
+  "new_targeted_proof_events": 0,
+  "remaining_gates": [
+    "root complete native-unit reading",
+    "proposed222 build and bounded verification",
+    "guarded central transaction",
+    "workbench and independent postvalidation"
+  ]
+}

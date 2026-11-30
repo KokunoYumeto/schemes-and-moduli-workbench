@@ -1,0 +1,97 @@
+{
+  "recorded_at": "2026-11-30T05:50:56.547709+00:00",
+  "reader": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed; /root",
+  "root_reading": "All eight whole handoffs read: first four in preceding root segment, final four in current segment. Complete overlay code read before the narrow documentary branch edit. Complete independent integrity receipt, seal and executed checker read.",
+  "root_fixed_hashes_verified": 64,
+  "root_latest_evolving_hashes_verified": 2,
+  "older_cumulative_entries": "14 superseded entries intentionally not claimed unchanged",
+  "independent_physical_scope": "Separate verifier freshly hashed carrier and extracted all277 physical objects; root accepts its exact receipt and does not claim personally re-executing that extraction.",
+  "independent_receipt_sha256": "7a27b08b8599e346073ead7eaec31eca678958c8ca8e1d75318cef39ce4be3d0",
+  "cohorts": [
+    {
+      "cohort": "cote161_5",
+      "receipt_sha256": "327518e488edf2a87cc1f7412aa7ac8059e6f082a19d1999d4f3997855f40513",
+      "handoff_sha256": "52f663f58fbbf9aeb0aa1cbc97bcf9ff64375875e1524436f46bf23d1cb203ca",
+      "rows": 75,
+      "fixed_artifacts_verified": 8
+    },
+    {
+      "cohort": "cote161_2",
+      "receipt_sha256": "84d4d097250fe2efa54e341d4d539775066fc1c47e4aa4358712292aa6724ec2",
+      "handoff_sha256": "161520a13f6d88b55ecf96ba48a8c12568c5a666ca813f53af93463d1085fd47",
+      "rows": 73,
+      "fixed_artifacts_verified": 8
+    },
+    {
+      "cohort": "cote161_6",
+      "receipt_sha256": "51c47c0306e7489da90720fde7eba29c94dadb72080ad4ee7677da385a05e941",
+      "handoff_sha256": "347843c022980e4d0d9503ebd76f11921cc3d4b76fd9d736f9c398838be645bf",
+      "rows": 58,
+      "fixed_artifacts_verified": 8
+    },
+    {
+      "cohort": "cote93",
+      "receipt_sha256": "1372511bd4b7f4de12b6957c1f3ef6ca1bad89f50b827f93a13b153326e6ed2e",
+      "handoff_sha256": "60a1a63194203c05e6355c34ada4ec4e56490fe6c3db513d90fdeb0beb6e2239",
+      "rows": 34,
+      "fixed_artifacts_verified": 8
+    },
+    {
+      "cohort": "cote123",
+      "receipt_sha256": "f0b2dc99efb67aea1503a243be784fc69e418a94138d61f5a89ff3e6dcb97b2e",
+      "handoff_sha256": "9876bd31c34ef7b61d8870169961655bc2e4368ff7ce6b2eb94a8b51052eb814",
+      "rows": 11,
+      "fixed_artifacts_verified": 8
+    },
+    {
+      "cohort": "cote161_1",
+      "receipt_sha256": "14e7521cc176c0ba0ae261ff386b8be41ba45bd02420f64e43a1be8c34bb77f0",
+      "handoff_sha256": "c78c3eb83729455908c7d5a20a631292b7a7e80140bb3014a008584fca54b997",
+      "rows": 10,
+      "fixed_artifacts_verified": 8
+    },
+    {
+      "cohort": "cote162_1",
+      "receipt_sha256": "4084c7b821f9dbb022ba79f890757a1c1ae958b74770dd379e48384d8f5e0367",
+      "handoff_sha256": "238b860bdbaae76cb0ca95c1830f2af7fee7fc5bea24164539527ca51d638d06",
+      "rows": 9,
+      "fixed_artifacts_verified": 8
+    },
+    {
+      "cohort": "core_residual",
+      "receipt_sha256": "f0bd1c269aac5f0300c27d5f23c8039608b29f9ffa59b83879572c071808b94b",
+      "handoff_sha256": "1c0d33855bab2725215447ae7deaf652a8baba06bc47651209d4b89db8cf2d5f",
+      "rows": 7,
+      "fixed_artifacts_verified": 8
+    }
+  ],
+  "overlay_receipt_sha256": "4263d18a3853be2c05495f4bcb4290de38623fa6189fec971609be024f2787ff",
+  "overlay_code_sha256": "9faf391a30476d41baf88fb3b299a92a22ac697605d806de1f24e0b1e18f99d2",
+  "new_routes": 277,
+  "all_core_routes": 4575,
+  "core_route_tables": 44,
+  "documentary_rows": 14,
+  "protected_rows": 104,
+  "all_existing_check_and_publication_fields_unchanged": true,
+  "protected_central_hashes_unchanged": {
+    "CHECK_EVENTS.tsv": "621b388f035d9d164e2bb9316e0cc59dd735f7350cd38ec60c3d0785956f419c",
+    "CROSSWALK.tsv": "e299dcdf6e8d88340ea0ac7e55ec3c5afe968603f2278ec3a379917217ffbd4c",
+    "VOL_III_D_SCHEMES_STACKS_HOMES.tsv": "b975230c91546bf82b14d0aba10125c163dd5246d7346a9583ddf413f2acde6d",
+    "STACKS_ERRATA.tsv": "7d440d6b184f1d2325716190b020881ce20fd3ca9c421dd10c5bfbe75e760542",
+    "stacks_units/RECORDS.jsonl": "93f20535e4cb827c5690cfeb77450dc8a7e2e960ef4c3f82a75af0aafc01c849",
+    "VOL_III_D_SCHEMES_references.bib": "8f1c5b152db451738541e929bb0558f6a1916777f193d930b949be909dc1d38e",
+    "INDEX_STAGING/QUESTIONS.tsv": "48d31f86c6b177f3a5869ae9be57af09c165092b131b8a68fbdab69b81cc4a3c",
+    "INDEX_STAGING/OBJECTS.tsv": "203a2b0dcb401ecbddd3bebbd8dcd8d9a0713a3d433b97365b458e5df146118d",
+    "INDEX_STAGING/ENTRIES.tsv": "c7d7f6cc9417d29b4f0f0c9ca07927d76d07662d51a8dc826d4aca99f75d395d",
+    "INDEX_STAGING/LINKS.tsv": "9ee837c1674a9e6f23356a4c27ab7eaa4cd0d6d2113a4540976df2c17967d219",
+    "INDEX_STAGING/CHECKS.tsv": "105a644b3186f4acae360b0b2d2974dc99043d62f646bb3fbb322b800e5e7437",
+    "INDEX_STAGING/TODO.tsv": "27da650dafbc19209b58dccaf93c64b0a2ea48c8b3585e508b87e6bd4738750f"
+  },
+  "post_apply_dry_run_changed_rows": 0,
+  "input_inventory_sha256": "fece5e6ef8d9b43ca8d31aa3e93d23f358041b5d969bb51646e547b7dbc34cd8",
+  "output_inventory_sha256": "1a2a609568844bce622c4565aa588ab85cbbefbad83c8823a98da8c4564edc88",
+  "new_proof_events": 0,
+  "new_same_relations": 0,
+  "historical_promotions": 0,
+  "apparatus": "908 separate objects still being fully audited; partial nested state is not included in this overlay."
+}

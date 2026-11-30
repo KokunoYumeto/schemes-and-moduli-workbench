@@ -1,0 +1,50 @@
+% Original mathematical exposition; CC0-1.0. Known inputs are cited.
+\begin{proposition}
+\label{proposition-proper-bundle-stack}
+\begin{reference}
+This is the classifying-stack application of
+\cite[Theorem 1.2, page 1634]{HallRydh2019Hom}, including
+part (iii) for the diagonal.
+\end{reference}
+Let $X\to Y$ be a proper, flat morphism of schemes of
+finite presentation, and let $G\to Y$ be an affine, flat
+group scheme of finite presentation. For a $Y$-scheme $T$,
+let $\operatorname{Bun}_G(X/Y)(T)$ be the groupoid of right
+fppf $G_{X_T}$-torsors on $X_T=X\times_Y T$. These
+groupoids form an algebraic stack, locally of finite
+presentation over $Y$, with affine diagonal. No projective
+embedding of $X\to Y$ is required.
+\end{proposition}
+
+\begin{proof}
+Let $BG$ be the fppf classifying stack of right $G$-torsors.
+It is algebraic by Criteria for Representability, Lemma
+\ref{criteria-lemma-BG-algebraic}. The trivial torsor gives
+a representable fppf cover $Y\to BG$, locally of finite
+presentation: its base change by a torsor on $T$ is that
+torsor over $T$, fppf locally isomorphic to $G_T$. Thus
+$BG\to Y$ is locally of finite presentation, as this
+property can be checked on such a presentation.
+
+The diagonal of $BG\to Y$ represents equivariant
+isomorphisms between two torsors. After an fppf cover
+trivializing both, their isomorphism sheaf is $G$ over
+that cover: an equivariant map is determined by the image
+of the identity. Descent, Lemma
+\ref{descent-lemma-affine}, makes this diagonal affine;
+its finite presentation also descends. In particular
+$BG$ is quasi-separated and has affine stabilizers.
+
+By definition, maps $X_T\to BG$ over $Y$ and their
+2-isomorphisms are exactly the stated torsors and their
+equivariant isomorphisms. Hence the desired stack is
+$\operatorname{Hom}_Y(X,BG)$. In the Hall--Rydh theorem
+cited in the reference, the source has the required
+properness, flatness and finite presentation, and the
+target has the required local finite presentation,
+quasi-separatedness and affine stabilizers. Parts (i)
+and (ii) give algebraicity and local finite presentation;
+part (iii), applied to the affine diagonal of $BG$,
+gives the affine diagonal of the mapping stack. This is
+the asserted conclusion with exactly those hypotheses.
+\end{proof}

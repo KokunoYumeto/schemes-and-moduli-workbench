@@ -1,0 +1,1192 @@
+{
+  "recorded_at_utc": "2026-11-30T06:20:22.206430+00:00",
+  "scope": "Independent read-only byte, syntax, dependency and metadata validation; not a formal proof check.",
+  "outcome": "PASS",
+  "errors": [],
+  "unit_count": 29,
+  "label_count": 204,
+  "order_native_labels": [
+    "lemma-derived-free",
+    "lemma-derived-composites",
+    "lemma-derived-acyclic-bars",
+    "lemma-derived-split",
+    "proposition-derived-enriched",
+    "proposition-derived-comma",
+    "theorem-derived",
+    "proposition-derived-fork",
+    "proposition-derived-paths",
+    "theorem-first",
+    "lemma-derived-induced-action",
+    "proposition-derived-psi",
+    "proposition-derived-underived",
+    "proposition-derived-decalage",
+    "proposition-derived-contraction",
+    "theorem-nerve",
+    "lemma-derived-stars",
+    "theorem-star",
+    "lemma-derived-cells",
+    "lemma-derived-connected",
+    "proposition-derived-nonconstant",
+    "theorem-restricted",
+    "lemma-derived-slices",
+    "theorem-localization",
+    "lemma-derived-punctual",
+    "example-derived-C2",
+    "example-derived-integral",
+    "example-derived-circle",
+    "example-derived-integral-sphere"
+  ],
+  "units": [
+    {
+      "paper_label": "lemma-derived-free",
+      "native_label": "lemma-derived-free",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-derived-free",
+      "kind": "lemma",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/lemma-derived-free.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-derived-free.tex",
+      "bytes": 5015,
+      "sha256": "c9e54e0d84aacbf9db783812d4a4563ad52de4240f0c6b64c5f390312eafca89",
+      "line_count": 113,
+      "dependencies": [],
+      "external_tags": [
+        "05T7"
+      ],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "lemma-derived-composites",
+      "native_label": "lemma-derived-composites",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-derived-composites",
+      "kind": "lemma",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/lemma-derived-composites.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-derived-composites.tex",
+      "bytes": 4843,
+      "sha256": "4dd2a2bfdf518eeb741b00be63884b82777bdc99ad5d6a2a686c4894a12611d6",
+      "line_count": 117,
+      "dependencies": [
+        "lemma-derived-free"
+      ],
+      "external_tags": [],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "lemma-derived-acyclic-bars",
+      "native_label": "lemma-derived-acyclic-bars",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-derived-acyclic-bars",
+      "kind": "lemma",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/lemma-derived-acyclic-bars.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-derived-acyclic-bars.tex",
+      "bytes": 4059,
+      "sha256": "1c654d52e11a63f0c1c70465dfe0aaf9c219694b5f140cb52e1f74822ad224ef",
+      "line_count": 89,
+      "dependencies": [
+        "lemma-derived-composites",
+        "lemma-derived-free"
+      ],
+      "external_tags": [
+        "03EY"
+      ],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "lemma-derived-split",
+      "native_label": "lemma-derived-split",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-derived-split",
+      "kind": "lemma",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/lemma-derived-split.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-derived-split.tex",
+      "bytes": 4222,
+      "sha256": "b2fc0397b1ae0b63dbf7fd6f528d1ae0e2d03beaae23dfefc485cac6c4fbcd69",
+      "line_count": 99,
+      "dependencies": [
+        "lemma-derived-free"
+      ],
+      "external_tags": [
+        "08ND"
+      ],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "proposition-derived-enriched",
+      "native_label": "proposition-derived-enriched",
+      "eid": "E:VOL_III_D_SCHEMES:proposition-derived-enriched",
+      "kind": "proposition",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/proposition-derived-enriched.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/proposition-derived-enriched.tex",
+      "bytes": 6634,
+      "sha256": "05d5bfcad53b3b1bef98e8c2e0f2effc8454dc43030f90a87bebc44cf640391e",
+      "line_count": 146,
+      "dependencies": [
+        "lemma-derived-acyclic-bars",
+        "lemma-derived-free",
+        "lemma-derived-split"
+      ],
+      "external_tags": [
+        "06XN",
+        "070J",
+        "0DVC",
+        "0FND"
+      ],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "proposition-derived-comma",
+      "native_label": "proposition-derived-comma",
+      "eid": "E:VOL_III_D_SCHEMES:proposition-derived-comma",
+      "kind": "proposition",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/proposition-derived-comma.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/proposition-derived-comma.tex",
+      "bytes": 7611,
+      "sha256": "05742544df27b2de61950f514163432b91194180b6a1505b46fff81d206fe0b9",
+      "line_count": 166,
+      "dependencies": [
+        "lemma-derived-acyclic-bars",
+        "lemma-derived-composites",
+        "lemma-derived-free",
+        "lemma-derived-split"
+      ],
+      "external_tags": [
+        "06XN",
+        "08PG"
+      ],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "theorem-derived",
+      "native_label": "theorem-derived",
+      "eid": "E:VOL_III_D_SCHEMES:theorem-derived",
+      "kind": "theorem",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/theorem-derived.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/theorem-derived.tex",
+      "bytes": 6628,
+      "sha256": "26830274c78b8645db1e56701bd08d075fbeea89911ba5c69ecae95deeb97cda",
+      "line_count": 151,
+      "dependencies": [
+        "lemma-derived-acyclic-bars",
+        "lemma-derived-composites",
+        "lemma-derived-free",
+        "lemma-derived-split",
+        "proposition-derived-comma",
+        "proposition-derived-enriched"
+      ],
+      "external_tags": [
+        "06XN"
+      ],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "proposition-derived-fork",
+      "native_label": "proposition-derived-fork",
+      "eid": "E:VOL_III_D_SCHEMES:proposition-derived-fork",
+      "kind": "proposition",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/proposition-derived-fork.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/proposition-derived-fork.tex",
+      "bytes": 7276,
+      "sha256": "904243521c4af35833b226ef28c7b51ccc8c77303ca07e4a01facc0341f2aea4",
+      "line_count": 180,
+      "dependencies": [],
+      "external_tags": [
+        "019A",
+        "019C"
+      ],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "proposition-derived-paths",
+      "native_label": "proposition-derived-paths",
+      "eid": "E:VOL_III_D_SCHEMES:proposition-derived-paths",
+      "kind": "proposition",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/proposition-derived-paths.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/proposition-derived-paths.tex",
+      "bytes": 5265,
+      "sha256": "651eded11506f9967aeb33b5bee2dbe3ac183cfbc0e4c2170e0b1da5896d2e54",
+      "line_count": 117,
+      "dependencies": [],
+      "external_tags": [
+        "06XN",
+        "08ND"
+      ],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "theorem-first",
+      "native_label": "theorem-first",
+      "eid": "E:VOL_III_D_SCHEMES:theorem-first",
+      "kind": "theorem",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/theorem-first.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/theorem-first.tex",
+      "bytes": 4031,
+      "sha256": "9352c83393b17d8f8b47555e997008c8bebf02b33fd25a4ad5339735033e0bd9",
+      "line_count": 95,
+      "dependencies": [
+        "proposition-derived-fork",
+        "proposition-derived-paths"
+      ],
+      "external_tags": [],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "lemma-derived-induced-action",
+      "native_label": "lemma-derived-induced-action",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-derived-induced-action",
+      "kind": "lemma",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/lemma-derived-induced-action.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-derived-induced-action.tex",
+      "bytes": 7796,
+      "sha256": "b9e8fe83bb1afc24d285cea6db1f79fcab739b973af6f6cf6760eda872bce9b7",
+      "line_count": 194,
+      "dependencies": [],
+      "external_tags": [],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "proposition-derived-psi",
+      "native_label": "proposition-derived-psi",
+      "eid": "E:VOL_III_D_SCHEMES:proposition-derived-psi",
+      "kind": "proposition",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/proposition-derived-psi.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/proposition-derived-psi.tex",
+      "bytes": 5526,
+      "sha256": "3226062fea466890559a07e7d6aef84da0ec1e11e4ed0fb78b9e90113d28b958",
+      "line_count": 140,
+      "dependencies": [
+        "lemma-derived-induced-action"
+      ],
+      "external_tags": [],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "proposition-derived-underived",
+      "native_label": "proposition-derived-underived",
+      "eid": "E:VOL_III_D_SCHEMES:proposition-derived-underived",
+      "kind": "proposition",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/proposition-derived-underived.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/proposition-derived-underived.tex",
+      "bytes": 6679,
+      "sha256": "c28558f7535d14eddea38305ef1a9396a975ff88729e278a1a7fcc9eef4db50f",
+      "line_count": 159,
+      "dependencies": [
+        "lemma-derived-induced-action",
+        "proposition-derived-psi"
+      ],
+      "external_tags": [],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "proposition-derived-decalage",
+      "native_label": "proposition-derived-decalage",
+      "eid": "E:VOL_III_D_SCHEMES:proposition-derived-decalage",
+      "kind": "proposition",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/proposition-derived-decalage.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/proposition-derived-decalage.tex",
+      "bytes": 6695,
+      "sha256": "68b98a40c01dfaee12a4064426607d65ef12fabd798b7603dca4aae361849948",
+      "line_count": 156,
+      "dependencies": [
+        "lemma-derived-induced-action",
+        "proposition-derived-underived"
+      ],
+      "external_tags": [
+        "05T7",
+        "06XN"
+      ],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "proposition-derived-contraction",
+      "native_label": "proposition-derived-contraction",
+      "eid": "E:VOL_III_D_SCHEMES:proposition-derived-contraction",
+      "kind": "proposition",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/proposition-derived-contraction.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/proposition-derived-contraction.tex",
+      "bytes": 9360,
+      "sha256": "fe54dcbea84cfaa57efdd9deb74dc8f0d991d09a397969b257e58cfb6277c7d1",
+      "line_count": 227,
+      "dependencies": [
+        "lemma-derived-induced-action",
+        "proposition-derived-decalage",
+        "proposition-derived-psi"
+      ],
+      "external_tags": [],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "theorem-nerve",
+      "native_label": "theorem-nerve",
+      "eid": "E:VOL_III_D_SCHEMES:theorem-nerve",
+      "kind": "theorem",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/theorem-nerve.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/theorem-nerve.tex",
+      "bytes": 6888,
+      "sha256": "40a5205516a15d89842c677c20146e85c2a3154473063e6e2513aab105598832",
+      "line_count": 171,
+      "dependencies": [
+        "lemma-derived-induced-action",
+        "proposition-derived-contraction",
+        "proposition-derived-decalage",
+        "proposition-derived-psi",
+        "proposition-derived-underived"
+      ],
+      "external_tags": [],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "lemma-derived-stars",
+      "native_label": "lemma-derived-stars",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-derived-stars",
+      "kind": "lemma",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/lemma-derived-stars.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-derived-stars.tex",
+      "bytes": 1560,
+      "sha256": "2ee169bdc6a3469234a1d3c90a79261c6f727fa5b3ee2dde64c580d28d849503",
+      "line_count": 36,
+      "dependencies": [],
+      "external_tags": [],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "theorem-star",
+      "native_label": "theorem-star",
+      "eid": "E:VOL_III_D_SCHEMES:theorem-star",
+      "kind": "theorem",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/theorem-star.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/theorem-star.tex",
+      "bytes": 12559,
+      "sha256": "146e5d28201464c32bd4f6174bd6df1cdfe13cb4e4b082ecba9cd8ee48ce4086",
+      "line_count": 317,
+      "dependencies": [
+        "lemma-derived-stars",
+        "proposition-derived-contraction",
+        "proposition-derived-decalage"
+      ],
+      "external_tags": [],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "lemma-derived-cells",
+      "native_label": "lemma-derived-cells",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-derived-cells",
+      "kind": "lemma",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/lemma-derived-cells.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-derived-cells.tex",
+      "bytes": 6295,
+      "sha256": "070ab86ea9e725a2cc67d0575c9ebe4d082dd2429eed44cd2b17762839e92d5c",
+      "line_count": 157,
+      "dependencies": [],
+      "external_tags": [],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "lemma-derived-connected",
+      "native_label": "lemma-derived-connected",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-derived-connected",
+      "kind": "lemma",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/lemma-derived-connected.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-derived-connected.tex",
+      "bytes": 6246,
+      "sha256": "8febb96043119cc002446027cc9a0e501938d788943473f8642327c1a9d28ab6",
+      "line_count": 162,
+      "dependencies": [],
+      "external_tags": [],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "proposition-derived-nonconstant",
+      "native_label": "proposition-derived-nonconstant",
+      "eid": "E:VOL_III_D_SCHEMES:proposition-derived-nonconstant",
+      "kind": "proposition",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/proposition-derived-nonconstant.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/proposition-derived-nonconstant.tex",
+      "bytes": 7213,
+      "sha256": "788769da7f8e10baf92e8be225c9aad4f19a136fc97c3539d747fca576e1f98d",
+      "line_count": 188,
+      "dependencies": [
+        "lemma-derived-connected"
+      ],
+      "external_tags": [],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "theorem-restricted",
+      "native_label": "theorem-restricted",
+      "eid": "E:VOL_III_D_SCHEMES:theorem-restricted",
+      "kind": "theorem",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/theorem-restricted.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/theorem-restricted.tex",
+      "bytes": 6717,
+      "sha256": "33e6dc0e185573ebe0df360a9e27f083fbc227580bba01d6718d0a4776334471",
+      "line_count": 166,
+      "dependencies": [
+        "lemma-derived-cells",
+        "lemma-derived-connected",
+        "proposition-derived-nonconstant"
+      ],
+      "external_tags": [],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "lemma-derived-slices",
+      "native_label": "lemma-derived-slices",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-derived-slices",
+      "kind": "lemma",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/lemma-derived-slices.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-derived-slices.tex",
+      "bytes": 2037,
+      "sha256": "f6f0d40da2ac0c567fdd525434b0802990b77e9d6945d3741a65096ab2b72ecb",
+      "line_count": 57,
+      "dependencies": [],
+      "external_tags": [],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "theorem-localization",
+      "native_label": "theorem-localization",
+      "eid": "E:VOL_III_D_SCHEMES:theorem-localization",
+      "kind": "theorem",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/theorem-localization.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/theorem-localization.tex",
+      "bytes": 3328,
+      "sha256": "2bd0008ff3a5fbb4f424902ecf2d40ff79e0c9415efb310eb3e87f7dce85b67e",
+      "line_count": 93,
+      "dependencies": [
+        "lemma-derived-slices"
+      ],
+      "external_tags": [],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "corollary-derived-punctual",
+      "native_label": "lemma-derived-punctual",
+      "eid": "E:VOL_III_D_SCHEMES:corollary-derived-punctual",
+      "kind": "lemma",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/lemma-derived-punctual.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-derived-punctual.tex",
+      "bytes": 1650,
+      "sha256": "d7e380ff7dc3e73a96248029b50b850e80e40c0fa0a2b1ef544e792b5128d36b",
+      "line_count": 34,
+      "dependencies": [
+        "proposition-derived-comma",
+        "theorem-derived"
+      ],
+      "external_tags": [],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "example-derived-C2",
+      "native_label": "example-derived-C2",
+      "eid": "E:VOL_III_D_SCHEMES:example-derived-C2",
+      "kind": "example",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/example-derived-C2.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/example-derived-C2.tex",
+      "bytes": 5130,
+      "sha256": "6241627ce6506b4a670c025aceeedee6c29bddb6b90744458760091b9b8db562",
+      "line_count": 114,
+      "dependencies": [
+        "lemma-derived-free",
+        "theorem-derived"
+      ],
+      "external_tags": [],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "example-derived-integral",
+      "native_label": "example-derived-integral",
+      "eid": "E:VOL_III_D_SCHEMES:example-derived-integral",
+      "kind": "example",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/example-derived-integral.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/example-derived-integral.tex",
+      "bytes": 5319,
+      "sha256": "c1760c366306edc9cdf0d5aa506578c61cc7dcaa422d28fe38f569ed5d5af4b5",
+      "line_count": 119,
+      "dependencies": [
+        "lemma-derived-free"
+      ],
+      "external_tags": [],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "example-derived-circle",
+      "native_label": "example-derived-circle",
+      "eid": "E:VOL_III_D_SCHEMES:example-derived-circle",
+      "kind": "example",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/example-derived-circle.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/example-derived-circle.tex",
+      "bytes": 1874,
+      "sha256": "3fd04b6d5e67e00a20756747b97019e3680f25e029f4e096ba97e986a505f6dd",
+      "line_count": 39,
+      "dependencies": [],
+      "external_tags": [],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    },
+    {
+      "paper_label": "example-derived-integral-sphere",
+      "native_label": "example-derived-integral-sphere",
+      "eid": "E:VOL_III_D_SCHEMES:example-derived-integral-sphere",
+      "kind": "example",
+      "path": "checks/records/sa23_audit/PAPER18/native/sites-cohomology/example-derived-integral-sphere.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/example-derived-integral-sphere.tex",
+      "bytes": 7112,
+      "sha256": "e41ff11e38c3f5edb7104044961cd281af2bfc44a9a013eba156087012801677",
+      "line_count": 182,
+      "dependencies": [
+        "theorem-star"
+      ],
+      "external_tags": [],
+      "long_lines": [],
+      "label_line_violations": [],
+      "environment_line_violations": [],
+      "errors": []
+    }
+  ],
+  "external_stacks_labels_and_real_tags": {
+    "derived-lemma-subcategory-left-resolution": "05T7",
+    "sites-modules-lemma-flat-ses": "03EY",
+    "simplicial-lemma-standard-simplicial-homotopy": "08ND",
+    "derived-lemma-find-existence-computes": "06XN",
+    "derived-lemma-bounded-below-injectives-K-injective": "070J",
+    "derived-lemma-pre-derived-adjoint-functors-general": "0FND",
+    "derived-lemma-pre-derived-adjoint-functors": "0DVC",
+    "sites-cohomology-example-left-derived-colimits": "08PG",
+    "simplicial-lemma-decompose-associated-complexes": "019A",
+    "simplicial-lemma-quasi-isomorphism": "019C"
+  },
+  "artifacts": [
+    {
+      "path": "checks/records/sa23_audit/PAPER18/VOL_III_D_SCHEMES_PAPER18_native_stage_manifest.json",
+      "bytes": 12500,
+      "sha256": "6c2b6cdcc9a32cebeabbf58d45d0bc8ec9a3a066b5b0957cc7953430babd2865"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER18/VOL_III_D_SCHEMES_PAPER18_unit_outline.tsv",
+      "bytes": 51153,
+      "sha256": "8cc02b603ee00e68321db4eb4d89ff83a64a85a7270c8e6642aa466e9aded53c"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER18/VOL_III_D_SCHEMES_PAPER18_native_order.json",
+      "bytes": 829,
+      "sha256": "207156fbc74dd1f7e3f0543cf3a633beb77709692a3e0b18858a5d8d64a753fb"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER18/VOL_III_D_SCHEMES_PAPER18_prepared_native_units.json",
+      "bytes": 10777,
+      "sha256": "2fe164abccdf53aa322abbd3725d49fe5313168a234ef74d3123aa5e39a9bb9b"
+    },
+    {
+      "path": "papers/18_derived_adjoints/VOL_III_D_SCHEMES_18_derived_adjoints.tex",
+      "bytes": 88283,
+      "sha256": "83465f79741efedf443ce8f5109b1015ad8a12f37648260c44078a81736f917b"
+    },
+    {
+      "path": "papers/18_derived_adjoints/VOL_III_D_SCHEMES_18_references.bib",
+      "bytes": 5847,
+      "sha256": "4ca67b547c7f9cf9675beb6d7c3e78425d3c88798b710911b79a2b27a362a31d"
+    },
+    {
+      "path": "papers/18_derived_adjoints/VOL_III_D_SCHEMES_18_derived_adjoints.pdf",
+      "bytes": 482555,
+      "sha256": "488312d56f98abbeb597386cee10485353765d2c363924e7ae32c91188301c45"
+    },
+    {
+      "path": "papers/18_derived_adjoints/BUILD.md",
+      "bytes": 3591,
+      "sha256": "ef093e9ecc5e6362e32c5cbfc237d0361c5f7321d907bf7397170a80cd820e1f"
+    },
+    {
+      "path": "papers/18_derived_adjoints/VOL_III_D_SCHEMES_18_deposit.md",
+      "bytes": 11430,
+      "sha256": "dee439e4c3900be177dbeddd30013d1102911ee000b19ad36662894034267a4c"
+    },
+    {
+      "path": "papers/18_derived_adjoints/VOL_III_D_SCHEMES_18_derived_adjoints_build.json",
+      "bytes": 416,
+      "sha256": "7b224984576835525fba0cbfccfbd31615ad6d714229afc667e987d97a3aa900"
+    },
+    {
+      "path": "papers/18_derived_adjoints/VOL_III_D_SCHEMES_18_derived_adjoints.log",
+      "bytes": 29101,
+      "sha256": "f4e96b1f4e6d161af1fe335e5c8ea03087c896f1b1b682348c3dab8424cff122"
+    },
+    {
+      "path": "checks/records/paper18_root/VOL_III_D_SCHEMES_18_final_bibliography_and_pages.json",
+      "bytes": 4989,
+      "sha256": "3590e16407345bd3fa5a725f9baf34a22cb3c8139daf4384db61b74c5602a868"
+    },
+    {
+      "path": "records/paper18_root/VOL_III_D_SCHEMES_18_v2_v3_record_link.diff",
+      "bytes": 740,
+      "sha256": "668d54df0149430444f76205fe795cda1d6c121c6e060f1f0b1733e6bbc64869"
+    },
+    {
+      "path": "upload/PROMPT(20261129-152652).md",
+      "bytes": 36223,
+      "sha256": "257d0e69883ac07f3ee6ad5f2791836bab55c6bb4ededb82c1269d904bb2ce7c"
+    },
+    {
+      "path": "source/format/STACKS_FORMAT.md",
+      "bytes": 4961,
+      "sha256": "7d360b69d1f6ca4624787dd73d573593a5ff7839574fcf46ad78c3491773611d"
+    },
+    {
+      "path": "source/format/ITEM_FORMAT.md",
+      "bytes": 5983,
+      "sha256": "16342bcef69448c355699c152213f9ea9cb72b708b78404d7f9f787b092ef78e"
+    },
+    {
+      "path": "source/stacks/source/documentation/rules",
+      "bytes": 6775,
+      "sha256": "db30861bdb5b600bf23bffb3191ff4e666a552f0fe557c9381fdb6440b62268e"
+    },
+    {
+      "path": "source/stacks/source/tags/tags",
+      "bytes": 991506,
+      "sha256": "c5c7017fb5c50b60295b30801ca1b5bab8f5b379f61b084d8219441938125fcf"
+    }
+  ],
+  "preexisting_records": [
+    {
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_d2_certificate.py",
+      "sha256": "d0f2fdc9c98622ac77213a668a0d520db332527131062554444fb1a5cb99b36a",
+      "mode": "0o444",
+      "unchanged": true
+    },
+    {
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_d2_certificate_output.json",
+      "sha256": "78fd30e3f1301ff732322aa76952faef383e1a372ff87e9e82976496bbcbc4ac",
+      "mode": "0o444",
+      "unchanged": true
+    },
+    {
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_exposure_record.json",
+      "sha256": "d7005e6ef31feea208dfff6027c806c5484a78b5939403bbdbf9529c0370d813",
+      "mode": "0o444",
+      "unchanged": true
+    },
+    {
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_original_reconstruction.md",
+      "sha256": "04e6388c5fe415225fd150e4b9ddd9605bb93a01bfd21413ac2c3f528fd2a3c1",
+      "mode": "0o444",
+      "unchanged": true
+    },
+    {
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_original_reconstruction.seal.json",
+      "sha256": "c848dae01ee1c8eb629d4f896b75fa069c88a24d979d15435afeca9973da0e5b",
+      "mode": "0o444",
+      "unchanged": true
+    },
+    {
+      "path": "records/derived_blind/VOL_III_D_SCHEMES_18_original_reconstruction.sha256",
+      "sha256": "e2dd7f9aaebcb73e668827ee139fcdded3b95ac735def0dd0296d7d0dce0e12e",
+      "mode": "0o444",
+      "unchanged": true
+    },
+    {
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_source_aware_first_exposure.json",
+      "sha256": "e5d48d566133e390850080a3f9b04d55f9861b81f66cba097ffe30714533869e",
+      "mode": "0o444",
+      "unchanged": true
+    },
+    {
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_source_aware_self_audit.md",
+      "sha256": "6234189d482f119dd3f289c3bfef63a54e616c83339187957c68987b3d563854",
+      "mode": "0o444",
+      "unchanged": true
+    },
+    {
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_source_aware_self_audit.seal.json",
+      "sha256": "87604b87fc6fc9343dcc60c96d72d184805b562a2bca50b0bea3522d97181001",
+      "mode": "0o444",
+      "unchanged": true
+    },
+    {
+      "path": "records/derived_blind/VOL_III_D_SCHEMES_18_source_aware_self_audit.sha256",
+      "sha256": "cdcc1db502b54176924d843df98f6a08ff789ef3c15e84910d1584a80e6d716c",
+      "mode": "0o444",
+      "unchanged": true
+    },
+    {
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_source_aware_v2_delta.md",
+      "sha256": "a9e3b741e787c88d0ee83c93e8b32e7bcf210a9d2b5dd0414650ea3f929f550b",
+      "mode": "0o444",
+      "unchanged": true
+    },
+    {
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_source_aware_v2_delta.seal.json",
+      "sha256": "c61b0086ae906b96d63a9f75cebf91133d59a3fc62b99a4c6cbc16f04b8be344",
+      "mode": "0o444",
+      "unchanged": true
+    },
+    {
+      "path": "records/derived_blind/VOL_III_D_SCHEMES_18_source_aware_v2_delta.sha256",
+      "sha256": "09802913a7a63b8a56a0455654794d3f9454772a758265de442fdb564e6805d1",
+      "mode": "0o444",
+      "unchanged": true
+    },
+    {
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_statement_packet.md",
+      "sha256": "d7f9956d54b10e2e0ecd3b46fa1f61aaa520e05cbb3d757600cec9186d3c42cd",
+      "mode": "0o444",
+      "unchanged": true
+    },
+    {
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_core_eight_cohort_integrity_check.py",
+      "sha256": "0fec8db9b113fb618422186820a478c419ebdbe88c958cb1d403e783ad3bc453",
+      "mode": "0o444",
+      "unchanged": true
+    },
+    {
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_core_eight_cohort_integrity_details.json",
+      "sha256": "d93917b557008e7350e80166195183314542dadf645d91ec51614fbce5dbd936",
+      "mode": "0o444",
+      "unchanged": true
+    },
+    {
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_core_eight_cohort_integrity_receipt.md",
+      "sha256": "7a27b08b8599e346073ead7eaec31eca678958c8ca8e1d75318cef39ce4be3d0",
+      "mode": "0o444",
+      "unchanged": true
+    },
+    {
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_core_eight_cohort_integrity_seal.json",
+      "sha256": "c3c41697361d977829ae4cd147f9e95a04feb885bc7e78615b689e82d3ffe79e",
+      "mode": "0o444",
+      "unchanged": true
+    }
+  ],
+  "paper_pdf_pages": 25,
+  "pdf_metadata": {
+    "format": "PDF 1.7",
+    "title": "",
+    "author": "",
+    "subject": "",
+    "keywords": "",
+    "creator": "LaTeX with hyperref",
+    "producer": "pdfTeX-1.40.26",
+    "creationDate": "D:20261130070043+01'00'",
+    "modDate": "D:20261130070043+01'00'",
+    "trapped": "",
+    "encryption": null
+  },
+  "paper_urls": [
+    "https://arxiv.org/abs/2110.10212v3",
+    "https://arxiv.org/abs/2507.15341v1",
+    "https://github.com/KokunoYumeto/mathematics-workbenches",
+    "https://github.com/KokunoYumeto/schemes-and-moduli-workbench",
+    "https://link.springer.com/book/10.1007/BFb0061319",
+    "https://link.springer.com/book/10.1007/BFb0081551",
+    "https://link.springer.com/chapter/10.1007/BFb0059574",
+    "https://msp.org/agt/2013/13-1/agt-v13-n1-p10-s.pdf",
+    "https://stacks.math.columbia.edu",
+    "https://www.math.univ-toulouse.fr/~dcisinsk/sp.pdf",
+    "https://www.numdam.org/item/PMIHES_1968__34__105_0.pdf",
+    "https://www.numdam.org/item/PMIHES_1974__44__5_0.pdf"
+  ],
+  "bad_paper_log_lines": [],
+  "native_compilation": "Worker-owned harness evidence is reviewed separately; this script runs no compiler.",
+  "central_writes_by_this_script": false,
+  "sealed_at_utc": "2026-11-30T06:20:22.478346+00:00",
+  "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/derived_blind",
+  "review_classification": "Same-model source-aware full native-unit proof comparison and bounded final-format review; not a fresh statement-only reconstruction.",
+  "native_candidate_manifest_sha256": "6c2b6cdcc9a32cebeabbf58d45d0bc8ec9a3a066b5b0957cc7953430babd2865",
+  "native_harness_review": {
+    "compiler_run_by_this_worker": false,
+    "compiler_run_owner": "/root/sa23_audit",
+    "reviewed_harness_source_build_json_log_pdf_metadata": true,
+    "pdf_pages": 40,
+    "page_images_displayed_by_this_worker": 0,
+    "external_reference_method": "Ten actual pinned external long labels are resolved to their real tags by label records; upstream theorem/proof bodies and the upstream Makefile are not compiled by this harness.",
+    "build": {
+      "paper": "verify_paper18_units.tex",
+      "command": "latexmk -pdf -interaction=nonstopmode -halt-on-error -g verify_paper18_units.tex",
+      "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+      "task_local_cache_repair": true,
+      "exit_code": 0,
+      "pdf_exists": true,
+      "overfull_pt": [],
+      "overfull_above_2pt": 0,
+      "unresolved_references_or_citations": false
+    },
+    "artifacts": [
+      {
+        "path": "work/unit_checks/paper18/verify_paper18_units.tex",
+        "bytes": 5764,
+        "sha256": "ca5b9bc397b6e3efca3eddfda49f2e776b2db3235f01bcbfc7a8e345ab27c1f8"
+      },
+      {
+        "path": "work/unit_checks/paper18/verify_paper18_units_build.json",
+        "bytes": 382,
+        "sha256": "d92b8cff9a976a6366c6f90557aa435dd5f21b1a42814f1ebabea9af13421de8"
+      },
+      {
+        "path": "work/unit_checks/paper18/verify_paper18_units.pdf",
+        "bytes": 508143,
+        "sha256": "42795624eba765d4d0bd790129c6f1d368607e64be70e1d7c96965bd2d53e59e"
+      },
+      {
+        "path": "work/unit_checks/paper18/verify_paper18_units.log",
+        "bytes": 33615,
+        "sha256": "dbfb2e5366185ac164e203302ead1552a24f467ffd9fd6b118fb525f0d5157a0"
+      }
+    ],
+    "worker_validation_receipt": {
+      "path": "checks/records/sa23_audit/PAPER18/VOL_III_D_SCHEMES_PAPER18_native_validation.json",
+      "sha256": "ddf344698533f880e1cd6d14dc0f54436004b6b301bf43b5d5da2180a8e80289",
+      "bytes": 5350,
+      "read_scope": "Complete JSON read; final unit hashes, actual 40-page PDF, tag records and compile scope independently matched."
+    }
+  },
+  "manual_unit_reviews": [
+    {
+      "native_label": "lemma-derived-free",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-derived-free",
+      "sha256": "c9e54e0d84aacbf9db783812d4a4563ad52de4240f0c6b64c5f390312eafca89",
+      "whole_statement_and_proof_read": true,
+      "scope": "Internal free-object adjunction, free presentations, noncommutative flatness, levelwise free induction, epimorphic generation and bounded-above resolutions.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "lemma-derived-composites",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-derived-composites",
+      "sha256": "4dd2a2bfdf518eeb741b00be63884b82777bdc99ad5d6a2a686c4894a12611d6",
+      "whole_statement_and_proof_read": true,
+      "scope": "Full composite adjunction mates, coherence, ordinary total adjoint, comma transports and every collapsed bar summand with arbitrary differential naturality.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "lemma-derived-acyclic-bars",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-derived-acyclic-bars",
+      "sha256": "1c654d52e11a63f0c1c70465dfe0aaf9c219694b5f140cb52e1f74822ad224ef",
+      "whole_statement_and_proof_read": true,
+      "scope": "Descending flat-cycle induction, application of H only after complete composition, exact sums and conservative evaluation; no intermediate flatness assertion.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "lemma-derived-split",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-derived-split",
+      "sha256": "b2fc0397b1ae0b63dbf7fd6f528d1ae0e2d03beaae23dfefc485cac6c4fbcd69",
+      "whole_statement_and_proof_read": true,
+      "scope": "Extra degeneracy on induced objects, sign (-1)^(r+1), augmentation degree, and finite diagonals without compatibility of the chosen termwise splittings.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "proposition-derived-enriched",
+      "eid": "E:VOL_III_D_SCHEMES:proposition-derived-enriched",
+      "sha256": "05d5bfcad53b3b1bef98e8c2e0f2effc8454dc43030f90a87bebc44cf640391e",
+      "whole_statement_and_proof_read": true,
+      "scope": "Independent existence argument, actual Hom-complex comparison, bounded-below injective replacements, Ext-acyclic cone dimension shifting and finite Hom diagonals; no K-injectivity assumption on u*I.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "proposition-derived-comma",
+      "eid": "E:VOL_III_D_SCHEMES:proposition-derived-comma",
+      "sha256": "05742544df27b2de61950f514163432b91194180b6a1505b46fff81d206fe0b9",
+      "whole_statement_and_proof_read": true,
+      "scope": "Earlier existence and flat-bar argument, coefficient transport, reversed comonad face order, degree sign (-1)^(r(r+1)/2), and derived colimits in the present module category.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "theorem-derived",
+      "eid": "E:VOL_III_D_SCHEMES:theorem-derived",
+      "sha256": "26830274c78b8645db1e56701bd08d075fbeea89911ba5c69ecae95deeb97cda",
+      "whole_statement_and_proof_read": true,
+      "scope": "All A clauses under L/H, ordinary adjoint, induced-free resolutions with arbitrary differentials, D-minus/D-plus enriched adjunction, both bar variants, level computation and comma formula.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "proposition-derived-fork",
+      "eid": "E:VOL_III_D_SCHEMES:proposition-derived-fork",
+      "sha256": "904243521c4af35833b226ef28c7b51ccc8c77303ca07e4a01facc0341f2aea4",
+      "whole_statement_and_proof_read": true,
+      "scope": "Exact level functors, projective fork resolution, both integral-sign matrices over every field, normalized bar, explicit chain lift and positive comparison coefficient.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "proposition-derived-paths",
+      "eid": "E:VOL_III_D_SCHEMES:proposition-derived-paths",
+      "sha256": "651eded11506f9967aeb33b5bee2dbe3ac183cfbc0e4c2170e0b1da5896d2e54",
+      "whole_statement_and_proof_read": true,
+      "scope": "Both ring directions and level ring maps, evaluation R, all path composites including length zero, adapted arbitrary induced terms, all bounded-above inputs and arbitrary-index punctual tensor collapse.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "theorem-first",
+      "eid": "E:VOL_III_D_SCHEMES:theorem-first",
+      "sha256": "9352c83393b17d8f8b47555e997008c8bebf02b33fd25a4ad5339735033e0bd9",
+      "whole_statement_and_proof_read": true,
+      "scope": "Every B counterexample and repair clause follows from the preceding complete fork and path proofs, with field, boundedness and positive comparison sign preserved.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "lemma-derived-induced-action",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-derived-induced-action",
+      "sha256": "b9e8fe83bb1afc24d285cea6db1f79fcab739b973af6f6cf6760eda872bce9b7",
+      "whole_statement_and_proof_read": true,
+      "scope": "First-axiom-only construction, explicit unit, coinduced action, coinduction splitting, cancellation of the split monomorphism, associativity and induction adjunction.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "proposition-derived-psi",
+      "eid": "E:VOL_III_D_SCHEMES:proposition-derived-psi",
+      "sha256": "3226062fea466890559a07e7d6aef84da0ec1e11e4ed0fb78b9e90113d28b958",
+      "whole_statement_and_proof_read": true,
+      "scope": "Explicit good one-sided hypothesis and induced action; typed unit-counit mate, all simplicial operators and repeated-vertex compatibility without inverting psi.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "proposition-derived-underived",
+      "eid": "E:VOL_III_D_SCHEMES:proposition-derived-underived",
+      "sha256": "c28558f7535d14eddea38305ef1a9396a975ff88729e278a1a7fcc9eef4db50f",
+      "whole_statement_and_proof_read": true,
+      "scope": "Actual coefficient diagram, source-indexed bar faces, ordinary colimit cocones, dimension-one comparison and every total transport; no false coefficient-diagram identification.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "proposition-derived-decalage",
+      "eid": "E:VOL_III_D_SCHEMES:proposition-derived-decalage",
+      "sha256": "68b98a40c01dfaee12a4064426607d65ef12fabd798b7603dca4aae361849948",
+      "whole_statement_and_proof_read": true,
+      "scope": "Explicit one-sided and cartesian hypotheses, flat short-exactness of every d0!, adapted class with arbitrary differentials, finite diagonals and flat-L derived comparison.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "proposition-derived-contraction",
+      "eid": "E:VOL_III_D_SCHEMES:proposition-derived-contraction",
+      "sha256": "fe54dcbea84cfaa57efdd9deb74dc8f0d991d09a397969b257e58cfb6277c7d1",
+      "whole_statement_and_proof_read": true,
+      "scope": "Restricted canonical comparison criterion, full second mate, suffix section, signed prism and augmentation contraction; homotopy versus acyclic cones with explicit flat/exact hypotheses and levelwise scope.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "theorem-nerve",
+      "eid": "E:VOL_III_D_SCHEMES:theorem-nerve",
+      "sha256": "40a5205516a15d89842c677c20146e85c2a3154473063e6e2513aab105598832",
+      "whole_statement_and_proof_read": true,
+      "scope": "All C clauses and dependencies, including coefficient-specific base change, both cones, bounded derived existence and the distinction between levelwise and global homotopies.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "lemma-derived-stars",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-derived-stars",
+      "sha256": "2ee169bdc6a3469234a1d3c90a79261c6f727fa5b3ee2dde64c580d28d849503",
+      "whole_statement_and_proof_read": true,
+      "scope": "Both pointed-star Kan formulas, exactness and pointwise flatness for arbitrary modules over a constant possibly noncommutative ring.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "theorem-star",
+      "eid": "E:VOL_III_D_SCHEMES:theorem-star",
+      "sha256": "146e5d28201464c32bd4f6174bd6df1cdfe13cb4e4b082ecba9cd8ee48ce4086",
+      "whole_statement_and_proof_read": true,
+      "scope": "Unconditional all-degree D construction, goodness, exact flat-preserving transitions, injective-preserving vertices, first set base change, fold, abstract rank obstruction, nonlocalization and integral face-union induction.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "lemma-derived-cells",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-derived-cells",
+      "sha256": "070ab86ea9e725a2cc67d0575c9ebe4d082dd2429eed44cd2b17762839e92d5c",
+      "whole_statement_and_proof_read": true,
+      "scope": "Attached boundaries, simplicial map ell, all-operator closure of the preorder, terminal object and exact low-dimensional categories; goodness and one-sidedness not assumed.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "lemma-derived-connected",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-derived-connected",
+      "sha256": "8febb96043119cc002446027cc9a0e501938d788943473f8642327c1a9d28ab6",
+      "whole_statement_and_proof_read": true,
+      "scope": "All-degree fibre-preserving zigzags including degeneracies, nonempty connected comma categories and the canonical BC_L maps for every abelian group.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "proposition-derived-nonconstant",
+      "eid": "E:VOL_III_D_SCHEMES:proposition-derived-nonconstant",
+      "sha256": "788769da7f8e10baf92e8be225c9aad4f19a136fc97c3539d747fca576e1f98d",
+      "whole_statement_and_proof_read": true,
+      "scope": "All seven comma objects and all generating relations, exclusion of outside-return paths, the flat nonconstant coefficient, primitive fold kernel and explicit dependence on the constant-coefficient lemma.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "theorem-restricted",
+      "eid": "E:VOL_III_D_SCHEMES:theorem-restricted",
+      "sha256": "33e6dc0e185573ebe0df360a9e27f083fbc227580bba01d6718d0a4776334471",
+      "whole_statement_and_proof_read": true,
+      "scope": "Unconditional E construction, full left-adjunction conjugate for every set diagram, terminal last-edge fibres, all constant coefficients and the nonconstant flat fold; no all-transition exactness assertion.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "lemma-derived-slices",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-derived-slices",
+      "sha256": "f6f0d40da2ac0c567fdd525434b0802990b77e9d6945d3741a65096ab2b72ecb",
+      "whole_statement_and_proof_read": true,
+      "scope": "Whole-adjunction mate typing on slices, explicit fibre-product comparison, terminal-slice test, converse pullback argument and no points hypothesis.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "theorem-localization",
+      "eid": "E:VOL_III_D_SCHEMES:theorem-localization",
+      "sha256": "2bd0008ff3a5fbb4f424902ecf2d40ff79e0c9415efb310eb3e87f7dce85b67e",
+      "whole_statement_and_proof_read": true,
+      "scope": "Goodness definition, explicit slice-lemma invocations, n>=1 Segal maps, both adjacent-edge factorizations and forced second base change without points.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "lemma-derived-punctual",
+      "eid": "E:VOL_III_D_SCHEMES:corollary-derived-punctual",
+      "sha256": "d7e380ff7dc3e73a96248029b50b850e80e40c0fa0a2b1ef544e792b5128d36b",
+      "whole_statement_and_proof_read": true,
+      "scope": "Native lemma rendering of paper Corollary 3.7, arbitrary compatible ring cocone, flat-quotient tensor exactness, explicit reference to H, and stronger right-flat-B variant.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "example-derived-C2",
+      "eid": "E:VOL_III_D_SCHEMES:example-derived-C2",
+      "sha256": "6241627ce6506b4a670c025aceeedee6c29bddb6b90744458760091b9b8db562",
+      "whole_statement_and_proof_read": true,
+      "scope": "Separated assertion and proof; sign coinvariants, flat short exact sequence failure, and two distinct exact nonzero rational target constructions.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "example-derived-integral",
+      "eid": "E:VOL_III_D_SCHEMES:example-derived-integral",
+      "sha256": "c1760c366306edc9cdf0d5aa506578c61cc7dcaa422d28fe38f569ed5d5af4b5",
+      "whole_statement_and_proof_read": true,
+      "scope": "Separated assertion and proof; both Kan values, unipotent flat sequence, exact terminal-evaluation total adjoint and failure of source condition F.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "example-derived-circle",
+      "eid": "E:VOL_III_D_SCHEMES:example-derived-circle",
+      "sha256": "3fd04b6d5e67e00a20756747b97019e3680f25e029f4e096ba97e986a505f6dd",
+      "whole_statement_and_proof_read": true,
+      "scope": "Separated assertion and proof; essential structure morphism, monodromy coinvariants, flat locally free sequence and noninjective constant sheaf over every field.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    },
+    {
+      "native_label": "example-derived-integral-sphere",
+      "eid": "E:VOL_III_D_SCHEMES:example-derived-integral-sphere",
+      "sha256": "e41ff11e38c3f5edb7104044961cd281af2bfc44a9a013eba156087012801677",
+      "whole_statement_and_proof_read": true,
+      "scope": "Explicit eight-object face poset, 8/18/12 chain counts, boundary Ui=-c, primitive z, cellular subdivision T0-T1 to -z, ranks 7/11 and integral saturation proving unit Smith invariants.",
+      "outcome": "PASS at the recorded final bytes; no unresolved mathematical or export-format defect."
+    }
+  ],
+  "limitations": [
+    "No fresh external mathematical primary theorem body was opened in this bounded pass. Format instructions and the pinned tag catalogue were read. Source-credit scope was compared with accepted records; their primary-source readings are not relabeled as this worker's own readings.",
+    "The paper's final PDF text, metadata and URLs were inspected, but its page images were not displayed in this pass. The root final page-review receipt reports root's separate viewing of all 25 pages.",
+    "The native harness was inspected, not rerun or visually read by this worker. Its successful local compilation does not establish compilation of a final upstream-style extension chapter through the Stacks Makefile.",
+    "No central table, manuscript, inventory-worker output, other worker file or pre-existing owned immutable record was edited. The event table is staged for authorized import and is not itself a central proof promotion."
+  ],
+  "actual_check_event_ids": [
+    "CE-VOL-III-D-18-native-01-derived-blind",
+    "CE-VOL-III-D-18-native-02-derived-blind",
+    "CE-VOL-III-D-18-native-03-derived-blind",
+    "CE-VOL-III-D-18-native-04-derived-blind",
+    "CE-VOL-III-D-18-native-05-derived-blind",
+    "CE-VOL-III-D-18-native-06-derived-blind",
+    "CE-VOL-III-D-18-native-07-derived-blind",
+    "CE-VOL-III-D-18-native-08-derived-blind",
+    "CE-VOL-III-D-18-native-09-derived-blind",
+    "CE-VOL-III-D-18-native-10-derived-blind",
+    "CE-VOL-III-D-18-native-11-derived-blind",
+    "CE-VOL-III-D-18-native-12-derived-blind",
+    "CE-VOL-III-D-18-native-13-derived-blind",
+    "CE-VOL-III-D-18-native-14-derived-blind",
+    "CE-VOL-III-D-18-native-15-derived-blind",
+    "CE-VOL-III-D-18-native-16-derived-blind",
+    "CE-VOL-III-D-18-native-17-derived-blind",
+    "CE-VOL-III-D-18-native-18-derived-blind",
+    "CE-VOL-III-D-18-native-19-derived-blind",
+    "CE-VOL-III-D-18-native-20-derived-blind",
+    "CE-VOL-III-D-18-native-21-derived-blind",
+    "CE-VOL-III-D-18-native-22-derived-blind",
+    "CE-VOL-III-D-18-native-23-derived-blind",
+    "CE-VOL-III-D-18-native-24-derived-blind",
+    "CE-VOL-III-D-18-native-25-derived-blind",
+    "CE-VOL-III-D-18-native-26-derived-blind",
+    "CE-VOL-III-D-18-native-27-derived-blind",
+    "CE-VOL-III-D-18-native-28-derived-blind",
+    "CE-VOL-III-D-18-native-29-derived-blind"
+  ]
+}

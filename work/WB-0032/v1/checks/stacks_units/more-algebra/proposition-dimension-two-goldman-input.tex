@@ -1,0 +1,46 @@
+% Original text by this volume; CC0-1.0. Known inputs remain cited.
+\begin{proposition}
+\label{proposition-dimension-two-goldman-input}
+For a closed immersion $i:Z\hookrightarrow X$, write $(H_0)$ for
+bijectivity of $\Gamma(X,\mathcal F)\to\Gamma(Z,i^{-1}\mathcal F)$
+for every sheaf of sets on the small \'etale site of $X$.
+All cohomology and inverse images below are on small \'etale sites.
+In particular, inverse image of an abelian sheaf is not tensor-product
+pullback of a module. A torsion sheaf need not have a uniform exponent.
+
+Suppose $(B,\mathfrak m)$ is a normal local domain of dimension
+two, and $0\ne d\in\mathfrak m$ satisfies
+$B[1/d]=\operatorname{Frac}(B)$. If $B$ has two distinct height-one primes,
+there is $h\in B$ such that, for $A=B^{\mathrm{sh}}$,
+the scheme $D(h)\cap V(d)\subset\operatorname{Spec}A$ is nonempty
+and disconnected, and $A$ is a strictly henselian normal local domain
+with $A[1/d]=\operatorname{Frac}(A)$. Its double along $D(h)$,
+with the principal effective Cartier divisor defined by $d$,
+has the properties in Theorem~\ref{theorem-torsion-comparison-counterexample}.
+\end{proposition}
+
+\begin{proof}
+Let $\mathfrak p$ and $\mathfrak q$ be the two primes.
+Every nonzero prime of $B$ contains $d$, since $B[1/d]$ is
+a field. Prime avoidance gives
+$h\in\mathfrak m\setminus(\mathfrak p\cup\mathfrak q)$.
+Every prime of $B_h/dB_h$ comes from a nonzero nonmaximal
+prime of $B$. Such primes have height one: a chain of length
+two ending at one of them could be extended by $\mathfrak m$,
+contradicting $\dim B=2$. They cannot contain one another.
+Thus $\operatorname{Spec}(B_h/dB_h)$ is zero-dimensional and has at least
+the two points induced by $\mathfrak p$ and $\mathfrak q$.
+A zero-dimensional affine spectrum is a profinite space
+(Algebra, Lemma~\ref{algebra-lemma-ring-with-only-minimal-primes}); distinct
+points can be separated
+by a clopen subset. The displayed spectrum is therefore
+disconnected.
+
+Set $A=B^{\mathrm{sh}}$. Normality, the identity
+$A[1/d]=\operatorname{Frac}(A)$, and nonemptiness of both clopen pieces
+follow exactly as in the proof of
+Theorem~\ref{theorem-torsion-comparison-counterexample}, respectively
+from normality under strict henselization, the ind-\'etale
+field argument, and faithful flatness. Apply
+Proposition~\ref{proposition-goldman-double} to $A,d,h$.
+\end{proof}

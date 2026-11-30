@@ -1,0 +1,43 @@
+% Original mathematical exposition; CC0-1.0. Known inputs are cited.
+\begin{example}
+\label{example-nonflat-finite-subgroup}
+Set $A=\mathbf F_2[\epsilon]/(\epsilon^2)$ and
+$B=A[x]/(\epsilon x,x^2)$. The formulas
+$$
+\Delta(x)=x\otimes1+1\otimes x,
+\qquad \varepsilon_B(x)=0,\qquad \iota(x)=x
+$$
+make $B$ a Hopf $A$-algebra. The finite commutative group scheme
+$G=\Spec(B)$ embeds in $\mathrm{GL}_{2,A}$ by the upper
+unitriangular matrix with upper-right entry $x$. It is of finite
+presentation and is not flat over $A$.
+\end{example}
+
+\begin{proof}
+In characteristic two the square of $x\otimes1+1\otimes x$ is
+zero. Multiplication by $\epsilon$ gives zero as well, using
+the balancing relation in $B\otimes_A B$. The counit and
+antipode preserve the two relations. The primitive formula gives
+coassociativity and the counit laws on $x$; the antipode law is
+$x+x=0$. These identities on algebra generators prove the Hopf
+identities. The coproduct is symmetric, so the group is commutative.
+
+The homomorphism
+$$
+A[a,b,c,d,(ad-bc)^{-1}]\longrightarrow B,
+\qquad (a,b,c,d)\longmapsto(1,x,0,1)
+$$
+is surjective. Its quotient by
+$(a-1,c,d-1,\epsilon b,b^2)$ is exactly $B$, and the determinant
+maps to $1$. The corresponding map is a closed immersion.
+Matrix multiplication adds the upper-right entries, so it is a
+group homomorphism. The presentation of $B$ is finite, and
+$1,x$ generate it as an $A$-module; hence $G$ is finite.
+
+To see nonflatness, tensor the injection $(\epsilon)\to A$ with
+$B$. Since $(\epsilon)\simeq A/(\epsilon)$, the resulting source
+is $B/\epsilon B\simeq\mathbf F_2[x]/(x^2)$. The tensor
+$\epsilon\otimes x$ is the nonzero class of $x$ in that source,
+but its image in $B$ is $\epsilon x=0$. Tensoring has destroyed
+injectivity, so $B$ is not flat over $A$.
+\end{proof}

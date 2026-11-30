@@ -1,0 +1,22 @@
+{
+  "status": "PREPARED ONLY; no workbench write",
+  "recorded_at": "2026-11-30T10:41:20.686943+00:00",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "checks/code/VOL_III_D_SCHEMES_refresh_workbench.py",
+    "--max-paper",
+    "20"
+  ],
+  "helper_sha256": "850a5098c0cb1c5c9a06592345235083e36b2523532c3b8b22bf57c13387ced5",
+  "old_versions": 19,
+  "old_statements": 272,
+  "old_payloads_verified": 2948,
+  "old_workbench_metadata_sha256": "fbcbace4548d254ee7a961bfa1d244e1c09ed097e7b08fdb21966835b8745d94",
+  "prior_file_count": 2970,
+  "prior_files_manifest": "records/sa23_audit/PAPER20/workbench/prior19_files.json",
+  "new_expected_versions": 20,
+  "new_expected_statements": 284,
+  "preservation": "Before refresh: full scratch snapshot and durable exact19 prior manifests/metadata. After refresh: every changed or removed old payload copied into excluded workbench history; unchanged bytes remain in the refreshed tree. Receipt gives the exact surviving location and hash of every prior file.",
+  "no_external_deposit_or_push": true,
+  "prior_files_manifest_sha256": "cd8b7ced43626303ec2457c5fb25476ac13cfe516d1918bbf27a2b80842d2ec7"
+}

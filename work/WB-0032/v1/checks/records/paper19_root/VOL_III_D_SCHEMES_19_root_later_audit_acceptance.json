@@ -1,0 +1,39 @@
+{
+  "recorded_at": "2026-11-30T07:39:38.696569+00:00",
+  "reader": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed; root",
+  "whole_comparison_read": "All 718 lines in complete ranges 1–220, 221–440, 441–718; exposure log and manifest read in full. The initially truncated combined read supplied no credit for its missing portion.",
+  "checked_seals": {
+    "VOL_III_D_SCHEMES_19_original_reconstruction.md": {
+      "sha256": "3efdb63e49ca056f15f8ada5ff0b6c171d91a5a12a67d76dd2c6329636ac86c3",
+      "mode": "0444"
+    },
+    "VOL_III_D_SCHEMES_19_exposure_log.md": {
+      "sha256": "07c7418d3ef0bf3832abda39dba3ebeab8b7a2310308b9ba557a3681f3292edf",
+      "mode": "0444"
+    },
+    "VOL_III_D_SCHEMES_19_administrative_record.md": {
+      "sha256": "e7b16830cb0fdf29ca625e1145161fe624033f9b68d7716f4670433b3d5e3487",
+      "mode": "0444"
+    },
+    "VOL_III_D_SCHEMES_19_SHA256SUMS.txt": {
+      "sha256": "785e00dbe598effaec8afeca42142484e747791e81965b0b7598d3a132e7cc18",
+      "mode": "0444"
+    },
+    "VOL_III_D_SCHEMES_19_source_aware_comparison.md": {
+      "sha256": "23c2aaa281e1b5af0d0ab5c24f913ec7299a876fed2bd449b3e3b3f20983e4a1",
+      "mode": "0444"
+    },
+    "VOL_III_D_SCHEMES_19_source_aware_exposure_log.md": {
+      "sha256": "d56352951e2449081dde1a083e0dd8c4756bde90851f737c10a14fa6f69f9deb",
+      "mode": "0444"
+    },
+    "VOL_III_D_SCHEMES_19_source_aware_SHA256SUMS.txt": {
+      "sha256": "bce6c212e7ddecc55f41c764ff38504fb6a6d28feb334333feca6e2228f0a92e",
+      "mode": "0444"
+    }
+  },
+  "original_boundary": "Original reconstruction sealed 07:10:05 UTC; target first exposed to its worker 07:14:12 UTC. Later source-aware audit is separate evidence, not statement-only evidence.",
+  "outcome": "Accepted as a complete same-model proof comparison of V1 A–E and auxiliary results. Its constant-example correction and independently calculated [1]-category sign witness are included in V2. No primary-literature proof verification is inferred from the audit.",
+  "further_root_precision": "Final visual reading of V2 found that the general essential-image lemma must use a bounded roof instead of assuming an injective replacement. V2 is not the final accepted manuscript. A separate V3 change and targeted checks will record that repair.",
+  "mathematical_executable_computation": false
+}

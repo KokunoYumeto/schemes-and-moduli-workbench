@@ -1,0 +1,689 @@
+{
+  "status": "STAGED ONLY; native compile and final review pending",
+  "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+  "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+  "unit_count": 22,
+  "equation_anchor_count": 257,
+  "native_dependency_graph_acyclic": true,
+  "all_references_resolved": true,
+  "native_corollary_conversion": {
+    "corollary-Ext": "lemma-equivariant-relative-Ext"
+  },
+  "all_examples_have_proofs": true,
+  "central_records_written": false,
+  "central_homes_written": false,
+  "existing_accepted_units_written": false,
+  "permanent_tags_minted": false,
+  "generator_sha256": "c024f48b4ead0906372ffb46b0c21c6b081e06b669d4273b7119f2993b886b76",
+  "units": [
+    {
+      "paper_label": "lemma-coinduction",
+      "native_label": "lemma-equivariant-coinduction",
+      "kind": "lemma",
+      "paper_kind": "lemma",
+      "title": "The last-edge evaluation bijection",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-coinduction",
+      "extends_chapter": "sites-cohomology",
+      "staged_file": "native/sites-cohomology/lemma-equivariant-coinduction.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-equivariant-coinduction.tex",
+      "statement_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:489-501",
+      "proof_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:502-553",
+      "native_proof_dependencies": [],
+      "external_proof_inputs": [],
+      "contextual_unit_pointers": [],
+      "unit_sha256": "3c3d3b1e882662064b001c65154462867f78470bc5dd6cf3985da945e93c5514",
+      "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+      "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+      "whole_stacks_relation": "none",
+      "same_as": "",
+      "permanent_tag": "",
+      "native_adaptations": [
+        "repeated local setup; all equation anchors namespaced; custom macros expanded"
+      ],
+      "status": "STAGED ONLY; not central accepted record",
+      "licence": "CC0-1.0"
+    },
+    {
+      "paper_label": "lemma-injectives",
+      "native_label": "lemma-equivariant-injectives",
+      "kind": "lemma",
+      "paper_kind": "lemma",
+      "title": "Enough injectives and their underlying modules",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-injectives",
+      "extends_chapter": "sites-cohomology",
+      "staged_file": "native/sites-cohomology/lemma-equivariant-injectives.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-equivariant-injectives.tex",
+      "statement_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:555-562",
+      "proof_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:563-596",
+      "native_proof_dependencies": [
+        "lemma-equivariant-coinduction"
+      ],
+      "external_proof_inputs": [
+        "stacks:015Z"
+      ],
+      "contextual_unit_pointers": [
+        "lemma-equivariant-coinduction"
+      ],
+      "unit_sha256": "f4a3f7b254d9e9a921741e49f459edab96a0c819a5bace2c8270dee5bfb7ded1",
+      "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+      "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+      "whole_stacks_relation": "none",
+      "same_as": "",
+      "permanent_tag": "",
+      "native_adaptations": [
+        "repeated local setup; all equation anchors namespaced; custom macros expanded"
+      ],
+      "status": "STAGED ONLY; not central accepted record",
+      "licence": "CC0-1.0"
+    },
+    {
+      "paper_label": "lemma-contraction",
+      "native_label": "lemma-equivariant-contraction",
+      "kind": "lemma",
+      "paper_kind": "lemma",
+      "title": "The signed augmented contraction",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-contraction",
+      "extends_chapter": "sites-cohomology",
+      "staged_file": "native/sites-cohomology/lemma-equivariant-contraction.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-equivariant-contraction.tex",
+      "statement_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:598-605",
+      "proof_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:606-672",
+      "native_proof_dependencies": [
+        "lemma-equivariant-coinduction",
+        "lemma-equivariant-injectives"
+      ],
+      "external_proof_inputs": [],
+      "contextual_unit_pointers": [
+        "lemma-equivariant-coinduction"
+      ],
+      "unit_sha256": "1be32913e07a937ada902c4374e8bbf03bd369740cf04357c5a6f9c2ffec74e3",
+      "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+      "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+      "whole_stacks_relation": "none",
+      "same_as": "",
+      "permanent_tag": "",
+      "native_adaptations": [
+        "repeated local setup; all equation anchors namespaced; custom macros expanded"
+      ],
+      "status": "STAGED ONLY; not central accepted record",
+      "licence": "CC0-1.0"
+    },
+    {
+      "paper_label": "theorem-coinduction",
+      "native_label": "theorem-equivariant-coinduction",
+      "kind": "theorem",
+      "paper_kind": "maintheorem",
+      "title": "Coinduction and equivariant acyclicity",
+      "eid": "E:VOL_III_D_SCHEMES:theorem-coinduction",
+      "extends_chapter": "sites-cohomology",
+      "staged_file": "native/sites-cohomology/theorem-equivariant-coinduction.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/theorem-equivariant-coinduction.tex",
+      "statement_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:177-206",
+      "proof_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:674-681",
+      "native_proof_dependencies": [
+        "lemma-equivariant-coinduction",
+        "lemma-equivariant-injectives",
+        "lemma-equivariant-contraction"
+      ],
+      "external_proof_inputs": [],
+      "contextual_unit_pointers": [],
+      "unit_sha256": "0b72db8cbf4754027c1fdfa55660ea078e854b5f9de49760a291ae85d6612cb7",
+      "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+      "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+      "whole_stacks_relation": "none",
+      "same_as": "",
+      "permanent_tag": "",
+      "native_adaptations": [
+        "repeated local setup; all equation anchors namespaced; custom macros expanded"
+      ],
+      "status": "STAGED ONLY; not central accepted record",
+      "licence": "CC0-1.0"
+    },
+    {
+      "paper_label": "lemma-exact-nerves",
+      "native_label": "lemma-equivariant-exact-nerves",
+      "kind": "lemma",
+      "paper_kind": "lemma",
+      "title": "Exactness and the abelian nerves",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-exact-nerves",
+      "extends_chapter": "sites-cohomology",
+      "staged_file": "native/sites-cohomology/lemma-equivariant-exact-nerves.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-equivariant-exact-nerves.tex",
+      "statement_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:453-458",
+      "proof_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:459-487",
+      "native_proof_dependencies": [],
+      "external_proof_inputs": [],
+      "contextual_unit_pointers": [],
+      "unit_sha256": "6d16a51ee873022c4bdcefd10dec57be3db58841c3cce52209fcc67e421837f0",
+      "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+      "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+      "whole_stacks_relation": "none",
+      "same_as": "",
+      "permanent_tag": "",
+      "native_adaptations": [
+        "repeated local setup; all equation anchors namespaced; custom macros expanded"
+      ],
+      "status": "STAGED ONLY; not central accepted record",
+      "licence": "CC0-1.0"
+    },
+    {
+      "paper_label": "lemma-evaluation-adjoints",
+      "native_label": "lemma-equivariant-evaluation-adjoints",
+      "kind": "lemma",
+      "paper_kind": "lemma",
+      "title": "Evaluation adjoints",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-evaluation-adjoints",
+      "extends_chapter": "sites-cohomology",
+      "staged_file": "native/sites-cohomology/lemma-equivariant-evaluation-adjoints.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-equivariant-evaluation-adjoints.tex",
+      "statement_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:739-752",
+      "proof_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:753-780",
+      "native_proof_dependencies": [],
+      "external_proof_inputs": [],
+      "contextual_unit_pointers": [],
+      "unit_sha256": "f0d36d467139f525b90c0bf59740955a8c130c920ed3d81d652477a0459baa74",
+      "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+      "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+      "whole_stacks_relation": "none",
+      "same_as": "",
+      "permanent_tag": "",
+      "native_adaptations": [
+        "repeated local setup; all equation anchors namespaced; custom macros expanded"
+      ],
+      "status": "STAGED ONLY; not central accepted record",
+      "licence": "CC0-1.0"
+    },
+    {
+      "paper_label": "lemma-mixed-model",
+      "native_label": "lemma-equivariant-mixed-model",
+      "kind": "lemma",
+      "paper_kind": "lemma",
+      "title": "The levelwise injective model",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-mixed-model",
+      "extends_chapter": "sites-cohomology",
+      "staged_file": "native/sites-cohomology/lemma-equivariant-mixed-model.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-equivariant-mixed-model.tex",
+      "statement_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:1101-1110",
+      "proof_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:1111-1146",
+      "native_proof_dependencies": [
+        "lemma-equivariant-evaluation-adjoints",
+        "lemma-equivariant-injectives"
+      ],
+      "external_proof_inputs": [],
+      "contextual_unit_pointers": [],
+      "unit_sha256": "aef0ca93d8915c39d1882757f3a2eb35e83399693251c634e7cbc4034acdc74c",
+      "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+      "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+      "whole_stacks_relation": "none",
+      "same_as": "",
+      "permanent_tag": "",
+      "native_adaptations": [
+        "repeated local setup; all equation anchors namespaced; custom macros expanded"
+      ],
+      "status": "STAGED ONLY; not central accepted record",
+      "licence": "CC0-1.0"
+    },
+    {
+      "paper_label": "lemma-telescope",
+      "native_label": "lemma-equivariant-telescope",
+      "kind": "lemma",
+      "paper_kind": "lemma",
+      "title": "Truncation telescopes and Hom",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-telescope",
+      "extends_chapter": "sites-cohomology",
+      "staged_file": "native/sites-cohomology/lemma-equivariant-telescope.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-equivariant-telescope.tex",
+      "statement_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:1211-1224",
+      "proof_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:1225-1289",
+      "native_proof_dependencies": [
+        "lemma-equivariant-exact-nerves",
+        "lemma-equivariant-mixed-model"
+      ],
+      "external_proof_inputs": [
+        "stacks:0949"
+      ],
+      "contextual_unit_pointers": [],
+      "unit_sha256": "d714aa0b3c1881a70e1b0c96cb287dcdc603af236f2bdecb1217ab071d461da8",
+      "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+      "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+      "whole_stacks_relation": "none",
+      "same_as": "",
+      "permanent_tag": "",
+      "native_adaptations": [
+        "repeated local setup; all equation anchors namespaced; custom macros expanded"
+      ],
+      "status": "STAGED ONLY; not central accepted record",
+      "licence": "CC0-1.0"
+    },
+    {
+      "paper_label": "lemma-relative-comparison",
+      "native_label": "lemma-equivariant-relative-comparison",
+      "kind": "lemma",
+      "paper_kind": "lemma",
+      "title": "The relative-acyclic comparison criterion",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-relative-comparison",
+      "extends_chapter": "sites-cohomology",
+      "staged_file": "native/sites-cohomology/lemma-equivariant-relative-comparison.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-equivariant-relative-comparison.tex",
+      "statement_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:965-976",
+      "proof_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:977-1023",
+      "native_proof_dependencies": [],
+      "external_proof_inputs": [
+        "stacks:070J"
+      ],
+      "contextual_unit_pointers": [],
+      "unit_sha256": "4e3c00fd023b953ba6c7e7f6d4c6252a530705b3f66ad6e5981aab30ee0bee11",
+      "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+      "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+      "whole_stacks_relation": "none",
+      "same_as": "",
+      "permanent_tag": "",
+      "native_adaptations": [
+        "repeated local setup; all equation anchors namespaced; custom macros expanded"
+      ],
+      "status": "STAGED ONLY; not central accepted record",
+      "licence": "CC0-1.0"
+    },
+    {
+      "paper_label": "proposition-first-resolution",
+      "native_label": "proposition-equivariant-first-resolution",
+      "kind": "proposition",
+      "paper_kind": "proposition",
+      "title": "The first-nerve resolution",
+      "eid": "E:VOL_III_D_SCHEMES:proposition-first-resolution",
+      "extends_chapter": "sites-cohomology",
+      "staged_file": "native/sites-cohomology/proposition-equivariant-first-resolution.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/proposition-equivariant-first-resolution.tex",
+      "statement_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:782-795",
+      "proof_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:796-877",
+      "native_proof_dependencies": [
+        "lemma-equivariant-evaluation-adjoints",
+        "lemma-equivariant-injectives"
+      ],
+      "external_proof_inputs": [],
+      "contextual_unit_pointers": [],
+      "unit_sha256": "1a88618467ed43af058e4a6152e939142e149bd9307f9d48dc19e94c17dca3e9",
+      "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+      "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+      "whole_stacks_relation": "none",
+      "same_as": "",
+      "permanent_tag": "",
+      "native_adaptations": [
+        "repeated local setup; all equation anchors namespaced; custom macros expanded"
+      ],
+      "status": "STAGED ONLY; not central accepted record",
+      "licence": "CC0-1.0"
+    },
+    {
+      "paper_label": "proposition-second-resolution",
+      "native_label": "proposition-equivariant-second-resolution",
+      "kind": "proposition",
+      "paper_kind": "proposition",
+      "title": "The second-nerve injective resolution",
+      "eid": "E:VOL_III_D_SCHEMES:proposition-second-resolution",
+      "extends_chapter": "sites-cohomology",
+      "staged_file": "native/sites-cohomology/proposition-equivariant-second-resolution.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/proposition-equivariant-second-resolution.tex",
+      "statement_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:879-890",
+      "proof_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:891-941",
+      "native_proof_dependencies": [
+        "lemma-equivariant-evaluation-adjoints",
+        "lemma-equivariant-injectives"
+      ],
+      "external_proof_inputs": [],
+      "contextual_unit_pointers": [],
+      "unit_sha256": "357d115f7dc9dd13da57fde3067ca715d3ffd9959dbbd4da0bb6686d822a9c63",
+      "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+      "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+      "whole_stacks_relation": "none",
+      "same_as": "",
+      "permanent_tag": "",
+      "native_adaptations": [
+        "repeated local setup; all equation anchors namespaced; custom macros expanded"
+      ],
+      "status": "STAGED ONLY; not central accepted record",
+      "licence": "CC0-1.0"
+    },
+    {
+      "paper_label": "corollary-Ext",
+      "native_label": "lemma-equivariant-relative-Ext",
+      "kind": "lemma",
+      "paper_kind": "corollary",
+      "title": "Relative Ext acyclicity",
+      "eid": "E:VOL_III_D_SCHEMES:corollary-Ext",
+      "extends_chapter": "sites-cohomology",
+      "staged_file": "native/sites-cohomology/lemma-equivariant-relative-Ext.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-equivariant-relative-Ext.tex",
+      "statement_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:943-952",
+      "proof_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:953-958",
+      "native_proof_dependencies": [
+        "proposition-equivariant-first-resolution",
+        "proposition-equivariant-second-resolution",
+        "lemma-equivariant-contraction"
+      ],
+      "external_proof_inputs": [],
+      "contextual_unit_pointers": [],
+      "unit_sha256": "7932744a933e11b51f9fe8de0db5aa0b1072278e09d2d99cd1432c2777138707",
+      "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+      "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+      "whole_stacks_relation": "none",
+      "same_as": "",
+      "permanent_tag": "",
+      "native_adaptations": [
+        "corollary exported as lemma",
+        "repeated local setup; all equation anchors namespaced; custom macros expanded"
+      ],
+      "status": "STAGED ONLY; not central accepted record",
+      "licence": "CC0-1.0"
+    },
+    {
+      "paper_label": "lemma-derived-limit",
+      "native_label": "lemma-equivariant-derived-limit",
+      "kind": "lemma",
+      "paper_kind": "lemma",
+      "title": "A product model for the derived limit",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-derived-limit",
+      "extends_chapter": "sites-cohomology",
+      "staged_file": "native/sites-cohomology/lemma-equivariant-derived-limit.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-equivariant-derived-limit.tex",
+      "statement_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:1038-1061",
+      "proof_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:1062-1099",
+      "native_proof_dependencies": [],
+      "external_proof_inputs": [
+        "stacks:064B"
+      ],
+      "contextual_unit_pointers": [],
+      "unit_sha256": "1567afc35262d120722fda650ec39ef62887fff70b9fbb13cc2d62cc23092089",
+      "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+      "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+      "whole_stacks_relation": "none",
+      "same_as": "",
+      "permanent_tag": "",
+      "native_adaptations": [
+        "repeated local setup; all equation anchors namespaced; custom macros expanded"
+      ],
+      "status": "STAGED ONLY; not central accepted record",
+      "licence": "CC0-1.0"
+    },
+    {
+      "paper_label": "proposition-mixed-bounded",
+      "native_label": "proposition-equivariant-mixed-bounded",
+      "kind": "proposition",
+      "paper_kind": "proposition",
+      "title": "The bounded-above mixed comparison",
+      "eid": "E:VOL_III_D_SCHEMES:proposition-mixed-bounded",
+      "extends_chapter": "sites-cohomology",
+      "staged_file": "native/sites-cohomology/proposition-equivariant-mixed-bounded.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/proposition-equivariant-mixed-bounded.tex",
+      "statement_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:1148-1153",
+      "proof_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:1154-1203",
+      "native_proof_dependencies": [
+        "lemma-equivariant-contraction",
+        "lemma-equivariant-derived-limit",
+        "lemma-equivariant-mixed-model"
+      ],
+      "external_proof_inputs": [],
+      "contextual_unit_pointers": [],
+      "unit_sha256": "d8b5444843f0d14e8d790640f66b94226b8cbfaf107a60034c1ce543e3ed7b70",
+      "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+      "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+      "whole_stacks_relation": "none",
+      "same_as": "",
+      "permanent_tag": "",
+      "native_adaptations": [
+        "repeated local setup; all equation anchors namespaced; custom macros expanded"
+      ],
+      "status": "STAGED ONLY; not central accepted record",
+      "licence": "CC0-1.0"
+    },
+    {
+      "paper_label": "proposition-unbounded-first",
+      "native_label": "proposition-equivariant-unbounded-first",
+      "kind": "proposition",
+      "paper_kind": "proposition",
+      "title": "The three comparisons on arbitrary first arguments",
+      "eid": "E:VOL_III_D_SCHEMES:proposition-unbounded-first",
+      "extends_chapter": "sites-cohomology",
+      "staged_file": "native/sites-cohomology/proposition-equivariant-unbounded-first.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/proposition-equivariant-unbounded-first.tex",
+      "statement_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:1291-1297",
+      "proof_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:1298-1342",
+      "native_proof_dependencies": [
+        "lemma-equivariant-telescope",
+        "lemma-equivariant-relative-comparison",
+        "lemma-equivariant-relative-Ext",
+        "lemma-equivariant-mixed-model",
+        "lemma-equivariant-derived-limit",
+        "proposition-equivariant-mixed-bounded"
+      ],
+      "external_proof_inputs": [],
+      "contextual_unit_pointers": [],
+      "unit_sha256": "b6eec2a11ad85336bf4b6130241e4a67c47a7dd16b09f29c6c2aa6458339beb0",
+      "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+      "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+      "whole_stacks_relation": "none",
+      "same_as": "",
+      "permanent_tag": "",
+      "native_adaptations": [
+        "repeated local setup; all equation anchors namespaced; custom macros expanded"
+      ],
+      "status": "STAGED ONLY; not central accepted record",
+      "licence": "CC0-1.0"
+    },
+    {
+      "paper_label": "theorem-ordinary",
+      "native_label": "theorem-equivariant-ordinary-Hom",
+      "kind": "theorem",
+      "paper_kind": "maintheorem",
+      "title": "Both ordinary derived Hom comparisons",
+      "eid": "E:VOL_III_D_SCHEMES:theorem-ordinary",
+      "extends_chapter": "sites-cohomology",
+      "staged_file": "native/sites-cohomology/theorem-equivariant-ordinary-Hom.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/theorem-equivariant-ordinary-Hom.tex",
+      "statement_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:229-247",
+      "proof_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:1344-1386",
+      "native_proof_dependencies": [
+        "proposition-equivariant-unbounded-first",
+        "lemma-equivariant-relative-Ext",
+        "lemma-equivariant-exact-nerves"
+      ],
+      "external_proof_inputs": [],
+      "contextual_unit_pointers": [],
+      "unit_sha256": "4bc71923d7dfc4452827e6522bcc79f077e2931a607edc18cac427818bd75ba0",
+      "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+      "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+      "whole_stacks_relation": "none",
+      "same_as": "",
+      "permanent_tag": "",
+      "native_adaptations": [
+        "repeated local setup; all equation anchors namespaced; custom macros expanded"
+      ],
+      "status": "STAGED ONLY; not central accepted record",
+      "licence": "CC0-1.0"
+    },
+    {
+      "paper_label": "theorem-mixed",
+      "native_label": "theorem-equivariant-mixed-Hom",
+      "kind": "theorem",
+      "paper_kind": "maintheorem",
+      "title": "Mixed derived Hom",
+      "eid": "E:VOL_III_D_SCHEMES:theorem-mixed",
+      "extends_chapter": "sites-cohomology",
+      "staged_file": "native/sites-cohomology/theorem-equivariant-mixed-Hom.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/theorem-equivariant-mixed-Hom.tex",
+      "statement_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:266-298",
+      "proof_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:1344-1386",
+      "native_proof_dependencies": [
+        "proposition-equivariant-unbounded-first",
+        "lemma-equivariant-derived-limit",
+        "lemma-equivariant-mixed-model",
+        "lemma-equivariant-injectives"
+      ],
+      "external_proof_inputs": [],
+      "contextual_unit_pointers": [],
+      "unit_sha256": "f99b5566578fbe398d2cdfb8881d6698bd8884846647c36e19a947ecd6744f91",
+      "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+      "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+      "whole_stacks_relation": "none",
+      "same_as": "",
+      "permanent_tag": "",
+      "native_adaptations": [
+        "repeated local setup; all equation anchors namespaced; custom macros expanded"
+      ],
+      "status": "STAGED ONLY; not central accepted record",
+      "licence": "CC0-1.0"
+    },
+    {
+      "paper_label": "lemma-essential-image",
+      "native_label": "lemma-equivariant-essential-image",
+      "kind": "lemma",
+      "paper_kind": "lemma",
+      "title": "Lifting a finite cohomology extension",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-essential-image",
+      "extends_chapter": "sites-cohomology",
+      "staged_file": "native/sites-cohomology/lemma-equivariant-essential-image.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-equivariant-essential-image.tex",
+      "statement_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:1394-1401",
+      "proof_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:1402-1458",
+      "native_proof_dependencies": [],
+      "external_proof_inputs": [],
+      "contextual_unit_pointers": [],
+      "unit_sha256": "0cf5a769fa4fb2dcad668ecd5dbc18eee61d48cfe231106d4bb42ba4679c289f",
+      "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+      "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+      "whole_stacks_relation": "none",
+      "same_as": "",
+      "permanent_tag": "",
+      "native_adaptations": [
+        "abstract essential-image proof uses bounded roof, no implicit enough-injectives assumption",
+        "repeated local setup; all equation anchors namespaced; custom macros expanded"
+      ],
+      "status": "STAGED ONLY; not central accepted record",
+      "licence": "CC0-1.0"
+    },
+    {
+      "paper_label": "theorem-images",
+      "native_label": "theorem-equivariant-bounded-images",
+      "kind": "theorem",
+      "paper_kind": "maintheorem",
+      "title": "Bounded essential images",
+      "eid": "E:VOL_III_D_SCHEMES:theorem-images",
+      "extends_chapter": "sites-cohomology",
+      "staged_file": "native/sites-cohomology/theorem-equivariant-bounded-images.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/theorem-equivariant-bounded-images.tex",
+      "statement_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:305-312",
+      "proof_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:1460-1466",
+      "native_proof_dependencies": [
+        "lemma-equivariant-essential-image",
+        "lemma-equivariant-exact-nerves",
+        "theorem-equivariant-ordinary-Hom"
+      ],
+      "external_proof_inputs": [],
+      "contextual_unit_pointers": [],
+      "unit_sha256": "355e140e895fcbb34afa4ecbc64706bb156dd38758df7f6e3e4808ee55efbc0e",
+      "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+      "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+      "whole_stacks_relation": "none",
+      "same_as": "",
+      "permanent_tag": "",
+      "native_adaptations": [
+        "repeated local setup; all equation anchors namespaced; custom macros expanded"
+      ],
+      "status": "STAGED ONLY; not central accepted record",
+      "licence": "CC0-1.0"
+    },
+    {
+      "paper_label": "lemma-slice-mates",
+      "native_label": "lemma-equivariant-slice-mates",
+      "kind": "lemma",
+      "paper_kind": "lemma",
+      "title": "Cartesian slice squares",
+      "eid": "E:VOL_III_D_SCHEMES:lemma-slice-mates",
+      "extends_chapter": "sites-cohomology",
+      "staged_file": "native/sites-cohomology/lemma-equivariant-slice-mates.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/lemma-equivariant-slice-mates.tex",
+      "statement_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:1474-1481",
+      "proof_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:1482-1554",
+      "native_proof_dependencies": [],
+      "external_proof_inputs": [
+        "stacks:03DI",
+        "stacks:03DJ"
+      ],
+      "contextual_unit_pointers": [],
+      "unit_sha256": "a30bd42a559bc04978d1633c08a37763cfb948900157ed56c485f0acbd567b42",
+      "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+      "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+      "whole_stacks_relation": "none",
+      "same_as": "",
+      "permanent_tag": "",
+      "native_adaptations": [
+        "repeated local setup; all equation anchors namespaced; custom macros expanded"
+      ],
+      "status": "STAGED ONLY; not central accepted record",
+      "licence": "CC0-1.0"
+    },
+    {
+      "paper_label": "theorem-actions",
+      "native_label": "theorem-equivariant-slice-actions",
+      "kind": "theorem",
+      "paper_kind": "maintheorem",
+      "title": "Group actions in slice topoi",
+      "eid": "E:VOL_III_D_SCHEMES:theorem-actions",
+      "extends_chapter": "sites-cohomology",
+      "staged_file": "native/sites-cohomology/theorem-equivariant-slice-actions.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/theorem-equivariant-slice-actions.tex",
+      "statement_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:319-330",
+      "proof_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:1556-1582",
+      "native_proof_dependencies": [
+        "lemma-equivariant-slice-mates",
+        "lemma-equivariant-injectives",
+        "theorem-equivariant-ordinary-Hom",
+        "theorem-equivariant-mixed-Hom",
+        "theorem-equivariant-bounded-images"
+      ],
+      "external_proof_inputs": [],
+      "contextual_unit_pointers": [],
+      "unit_sha256": "1f5a92b91a47bcd12b35fa3568da92659844724e8b8e14f54a0c6432377b0d9f",
+      "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+      "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+      "whole_stacks_relation": "none",
+      "same_as": "",
+      "permanent_tag": "",
+      "native_adaptations": [
+        "repeated local setup; all equation anchors namespaced; custom macros expanded"
+      ],
+      "status": "STAGED ONLY; not central accepted record",
+      "licence": "CC0-1.0"
+    },
+    {
+      "paper_label": "example-point",
+      "native_label": "example-equivariant-contractions",
+      "kind": "example",
+      "paper_kind": "example",
+      "title": "Two elementary contraction calculations",
+      "eid": "E:VOL_III_D_SCHEMES:example-point",
+      "extends_chapter": "sites-cohomology",
+      "staged_file": "native/sites-cohomology/example-equivariant-contractions.tex",
+      "unit_file": "checks/stacks_units/sites-cohomology/example-equivariant-contractions.tex",
+      "statement_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:683-731",
+      "proof_at": "papers/19_equivariant_cohomology/VOL_III_D_SCHEMES_19_equivariant_cohomology.tex:683-731",
+      "native_proof_dependencies": [
+        "lemma-equivariant-coinduction"
+      ],
+      "external_proof_inputs": [],
+      "contextual_unit_pointers": [],
+      "unit_sha256": "5bdc678a64eeeb1a01c87a4cf8f02dde1db533fdf0f4934a8b0b0eb271e83ca8",
+      "paper_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+      "bibliography_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+      "whole_stacks_relation": "none",
+      "same_as": "",
+      "permanent_tag": "",
+      "native_adaptations": [
+        "example statement separated from complete calculation in proof",
+        "repeated local setup; all equation anchors namespaced; custom macros expanded"
+      ],
+      "status": "STAGED ONLY; not central accepted record",
+      "licence": "CC0-1.0"
+    }
+  ]
+}

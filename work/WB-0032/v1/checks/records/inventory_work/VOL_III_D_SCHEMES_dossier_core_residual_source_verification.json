@@ -1,0 +1,34 @@
+{
+  "verified_at_utc": "2026-11-30T05:34:00.044391+00:00",
+  "authored_routes_source_verified": 7,
+  "physical_files": [
+    {
+      "path": "RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex",
+      "size": 123860097,
+      "sha256": "bf8eea38870b9e758f1eb264e77607cf8a951f283067f1c7873cdb78646e0b8b",
+      "manifest_match": true
+    }
+  ],
+  "preserved_previous_count": 0,
+  "newly_verified_count": 7,
+  "verification_rounds": [
+    {
+      "verified_at_utc": "2026-11-30T05:34:00.044391+00:00",
+      "newly_verified_count": 7,
+      "canonical_ids": [
+        "D11-10035",
+        "MP-D11-015",
+        "SA13-1",
+        "SA13-475",
+        "SA13-476",
+        "SA23-80",
+        "SA23-92"
+      ],
+      "scope": "Exact physical ledger object and line verification for these newly authored identities only; prior object checks retained without repetition."
+    }
+  ],
+  "source_manifest_sha256": "94bb2e411b47b1ee9a7ca4abcd7e305844a9e9aedd350ce23a9dc87160785dd6",
+  "raw_source_text_exported": false,
+  "new_proof_checks": 0,
+  "historical_checks_promoted": 0
+}

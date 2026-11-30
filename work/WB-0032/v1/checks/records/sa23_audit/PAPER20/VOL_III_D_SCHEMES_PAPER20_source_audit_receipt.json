@@ -1,0 +1,24 @@
+{
+  "recorded_utc": "2026-11-30T09:02:12.391851+00:00",
+  "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode, /root/sa23_audit; effort not exposed",
+  "selected_source_identities": 19,
+  "historical_associations": 34,
+  "research_associations": 18,
+  "dossier_associations": 16,
+  "central_mutations": 0,
+  "same_links_committed": 0,
+  "question_settlements": 0,
+  "mathematical_programs_run": 0,
+  "raw_cache_outside_deliverables": "work/paper20/F01_source_records.jsonl",
+  "scope": "Provisional source-only comparison and physical containment audit",
+  "current_manuscript_status": "not supplied/read; target equality not frozen",
+  "outputs": {
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_canonical_objects.tsv": "b19b85ddfba1a51bb252bda5cb7b7294e4b70e3d801871852d0c48c0d9c891fe",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_canonical_questions.tsv": "27270e240f61e5d38fb7e8fec61561078fd323b7a780373ab5b135ec5bbc8620",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_existing_placement_search.json": "5be4a6e1292d21365c23a9e0b44cd0b0be81d7cbf5d1a033cee28b7e9ca573b0",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_historical_check_audit.tsv": "9a4b8683aec9823a88dab124affa874566dfb9032f25728f6b5bd20f19b4f0db",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_identity_map_provisional.tsv": "1a6a29116a21791e3f47fc253bb9e8de16d02dde5d3d421a8171c8c04158212b",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_identity_review_provisional.md": "33a40ecdb11b35a921e21ea48c6d614ac81a7976c58b1ca4b1540e76df424eb7",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_source_witnesses.json": "c36fdb50533748964ca3ea7eae8d961f23d49c2e6dafe80b9b75e462529c85bc"
+  }
+}

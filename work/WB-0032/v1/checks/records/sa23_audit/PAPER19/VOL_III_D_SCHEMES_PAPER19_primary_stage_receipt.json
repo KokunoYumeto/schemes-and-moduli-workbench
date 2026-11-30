@@ -1,0 +1,19 @@
+{
+  "saved_at": "2026-11-30T07:08:42.740207+00:00",
+  "phase": "primary source staging only",
+  "stacks_complete_unit_comparisons": 20,
+  "public_lesson_scope_comparisons": 9,
+  "fresh_primary_read_events": 7,
+  "erratum_candidates": 2,
+  "bibliography_candidate_entries": 8,
+  "central_mutations": 0,
+  "files": {
+    "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_stacks_comparisons.tsv": "358b4b2f1b56a1e5e2711614389fae286f4566dd45f2d9148487bbe117fadcdc",
+    "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_stacks_review.md": "f793b2bdd86d6955431b497e1e827a6bd0fd05ca80094aa3fcd45d1fa44a2334",
+    "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_public_lesson_comparisons.tsv": "945814e57df40633a9a1d42ad4efccfc47d7c4a773183d82ed94b4a97c59d9fe",
+    "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_errata_candidates.tsv": "34425d482293ac48bd838adf5570a02ae36442e8ee786601eeedfbc7755f900a",
+    "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_primary_read_events.tsv": "209154a17227afbf6fdc9441efd1da6610bb38c633d7f71dc1b7a2beefb6b990",
+    "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_literature_log.md": "95366dade9f94e04702a2d3c83fed55ac5274bef5c0712e1fcacb3307664dde5",
+    "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_bibliography_candidates.bib": "0acae46286255548c234a1fc5b809d0aa6c085f8ff66a3e4f8f8045176619660"
+  }
+}

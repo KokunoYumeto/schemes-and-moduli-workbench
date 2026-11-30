@@ -1,0 +1,66 @@
+{
+  "verified_at_utc": "2026-11-30T10:27:32.300834+00:00",
+  "scope": "build",
+  "snapshot": "proposed-222-dbe9635896a3-45ab6e99",
+  "result": "PASS: byte-preserving actual upstream Makefile chapter integration",
+  "guarded_inputs": 438,
+  "assembly_inputs": 260,
+  "upstream_source_files": 154,
+  "pinned_source_files": 154,
+  "accepted_records_preserved": 210,
+  "accepted_units_embedded_exactly": 210,
+  "proposed_units_embedded_exactly": 12,
+  "embedded_byte_intervals": 222,
+  "unique_primary_labels": 222,
+  "unique_secondary_equation_labels": 425,
+  "reference_occurrences_reconciled": 523,
+  "reference_order_constraints": 176,
+  "logical_proof_dag_certified": false,
+  "bibliography_entries_checked": 61,
+  "sealed_stage_files_unchanged": 31,
+  "chapter_sha256": "7a44ac214b7da04925b5211cb71ec3f9a0ada2315fb832aec5365d3d1ae11bb3",
+  "bibliography_sha256": "51bf17de3f0189a44cd5a6e7bbd76044218782bf724524634843afbadbc0eb8e",
+  "initial_trial_artifacts_preserved": 30,
+  "displayed_reference_unit_labels": [
+    "proposition-curve-bundle-stack",
+    "proposition-proper-bundle-stack",
+    "proposition-torsor-cocycles"
+  ],
+  "proposed222_accepted": false,
+  "central_mutations": false,
+  "accepted_unit_mutations": false,
+  "staged_unit_mutations": false,
+  "attached_source_mutations": false,
+  "new_mathematical_checks": 0,
+  "new_same_links": 0,
+  "new_tags": 0,
+  "visual_pages_claimed": [],
+  "current_worker": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed by runtime; 29–30 November2026",
+  "actually_typeset_bibliography_entries": 61,
+  "new_moduli_citation_keys_emitted": [
+    "moduli-paper20--HallRydh2019Hom",
+    "moduli-paper20--HeinlothSchmitt2010",
+    "moduli-paper20--OpenMathsQuotients2026"
+  ],
+  "actual_make_attempts": [
+    {
+      "record": "work/native_assembly/proposed222_visible_refs/proposed-222-dbe9635896a3-45ab6e99/attempts/2026-11-30T10-20-55.757949+00-00/build.json",
+      "make_exit_code": 0,
+      "executed_auxiliary_targets": 118,
+      "pdf_sha256": "fee2e2aa31c8ae8d395123da552becf1c80ca7edb86258ad5f8ea74f3ee8ee90"
+    }
+  ],
+  "auxiliary_prerequisites": 118,
+  "all_prerequisites_actually_executed_across_preserved_attempts": true,
+  "registered_copy_modified_source_paths": [
+    "Makefile",
+    "chapters.tex",
+    "preamble.tex"
+  ],
+  "final_pdf_pages": 188,
+  "final_pdf_sha256": "fee2e2aa31c8ae8d395123da552becf1c80ca7edb86258ad5f8ea74f3ee8ee90",
+  "build_receipt_sha256": "9542bdb86a12903ed872c3b3de92be9e2d13b2e22aef3ab7d7b7aaa52687b0b4",
+  "build_scope": "One registered extension chapter; not a complete book or tagged edition.",
+  "visual_scope": "No page inspection is claimed by this mechanical verifier.",
+  "embedded_table_sha256": "ba609cf10ad6dfaabc6196ded396ec617525a1e423f27ffefe059dfa6f1af0e5"
+}

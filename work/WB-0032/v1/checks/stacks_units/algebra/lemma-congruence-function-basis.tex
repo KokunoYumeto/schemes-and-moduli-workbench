@@ -1,0 +1,43 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{lemma}
+\label{lemma-congruence-function-basis}
+Let $V$ be a discrete valuation ring with uniformizer $\pi$,
+fraction field $K$ and finite residue field of cardinality $q$.
+Let $v$ be its normalized valuation.
+Let $R\subseteq V$ be a subring with the same identity and suppose
+$\pi^mV\subseteq R$ for an integer $m\geq1$. Put
+$J=\pi^mV$, $T=V/J$ and $S=R/J$.
+Put $A=\{f\in K[X]:f(R)\subseteq R\}$ and
+$B=\operatorname{Int}(R,V)=\{f\in K[X]:f(R)\subseteq V\}$.
+For $N\geq1$, let $E_N$ be the image of $R$ in $V/\pi^NV$.
+For a coefficient ring $E$, let $\mathcal F(R,E)$ be the ring of
+functions $R\to E$ factoring through some $E_N$.
+
+The $S$-module $C=\mathcal F(R,S)$ is free of countably infinite rank, and
+the natural map
+\[
+ C\otimes_S T\longrightarrow\mathcal F(R,T)
+\]
+is an isomorphism. The bases over $S$ and over $T$ can be chosen from
+the same family of congruence-class indicator functions.
+\end{lemma}
+
+\begin{proof}
+Start with the one-cell partition of $R$. Whenever a cell splits into
+$d$ nonempty cells at the next congruence level, keep its indicator and
+adjoin the indicators of $d-1$ of its children. The omitted child's
+indicator is the parent indicator minus the sum of the other children.
+This is an invertible integral change of basis, valid over every
+coefficient ring. Induction gives a basis at each finite level, contained
+in the basis at the next level.
+
+Every function in $\mathcal F(R,E)$ occurs at a finite level. A finite linear
+relation among the resulting indicators can also be checked at one
+finite level and has zero coefficients. Thus their union is an
+$E$-basis for any coefficient ring $E$, in particular for $S$ and $T$.
+The family is countable because there are finitely many classes at
+every level. It is infinite: for $N\geq m$, the subset $\pi^mV$ of
+$R$ already meets $q^{N-m}$ classes modulo $\pi^N$.
+The two bases identify the displayed tensor map with the identity on
+a direct sum indexed by this family, proving the assertion.
+\end{proof}

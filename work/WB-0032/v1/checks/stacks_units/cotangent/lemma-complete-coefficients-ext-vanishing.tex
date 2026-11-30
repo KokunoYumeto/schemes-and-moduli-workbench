@@ -1,0 +1,55 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{lemma}
+\label{lemma-complete-coefficients-ext-vanishing}
+All rings are commutative and unital. A ring with the $J$-adic
+topology is complete and separated when it is the inverse limit
+of its quotients by $J^n$. For a discrete ring $R$, formal
+smoothness of a topological $R$-algebra $S$ means that every
+continuous $R$-algebra map $S\to C/K$, with $C$ discrete and
+$K^2=0$, has a continuous $R$-algebra lift to $C$.
+The test algebra and the square-zero kernel are arbitrary.
+
+The ordinary cotangent complex $L_{S/R}$ has cohomological
+degrees at most zero, with $H^0(L_{S/R})=\Omega_{S/R}$ the
+ordinary module of K\"ahler differentials. Write
+\[
+\operatorname{Ext}^i_S(L,N)=\operatorname{Hom}_{D(S)}(L,N[i]),
+\]
+where $D(S)$ is the derived category of $S$-modules.
+
+Let $R\to B$ be a map of Noetherian rings, give $R$ the discrete
+topology, and suppose $B$ is complete and separated for a $J$-adic
+topology and formally smooth over $R$. For every finite
+$B$-module $N$,
+\[
+\operatorname{Ext}^i_B(L_{B/R},N)=0\qquad(i>0).
+\]
+\end{lemma}
+
+\begin{proof}
+Put $B_n=B/J^n$ and $P_n=\Omega_{B/R}\otimes_B B_n$.
+
+By \cite[Tag~00MA]{Stacks}, a finite module over a Noetherian
+complete adic ring is complete:
+$N=\varprojlim_nN/J^nN$. The transition maps are surjective, so this
+limit also computes the derived limit. Derived Hom in its second
+variable preserves derived limits because it is a right adjoint.
+Lemma~\ref{lemma-adic-cotangent-quotient} and
+derived restriction--extension adjunction give
+\[
+\begin{split}
+ \mathbf R\operatorname{Hom}_B(L_{B/R},N)
+ &\simeq \mathbf R\varprojlim_n
+       \mathbf R\operatorname{Hom}_B(L_{B/R},N/J^nN)\\
+ &\simeq \mathbf R\varprojlim_n
+       \operatorname{Hom}_{B_n}(P_n,N/J^nN)[0].
+\end{split}
+\]
+The Hom transition maps are surjective. An element at level $n$
+is a derivation $B\to N/J^nN$; view this target as a
+$B_{n+1}$-module and lift the corresponding map from the projective
+module $P_{n+1}$ through $N/J^{n+1}N\to N/J^nN$.
+This countable tower has surjective transition maps and hence is
+Mittag--Leffler. By \cite[Tag~091D]{Stacks}, its derived limit is
+concentrated in degree zero, proving the assertion.
+\end{proof}

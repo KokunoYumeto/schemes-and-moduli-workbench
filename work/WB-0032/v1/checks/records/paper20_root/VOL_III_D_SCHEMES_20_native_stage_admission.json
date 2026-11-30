@@ -1,0 +1,24 @@
+{
+  "recorded_at": "2026-11-30T10:11:49.170191+00:00",
+  "reader": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed; /root",
+  "status": "ACCEPTED for twelve exact mathematical native units and bounded export metadata",
+  "native_seal_sha256": "c1882a0665ee489aab381192c0e6eee75e6909d6f03e692fee344eae510cee96",
+  "sealed_payloads_verified": 30,
+  "exact_stage_files": 31,
+  "root_complete_native_proof_read_receipt": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_read.json",
+  "root_complete_native_proof_read_receipt_sha256": "91da54abc53d8278991bea65bd4cb087c3152358278494d9d1f7a1e1f6a95641",
+  "root_native_events_sha256": "1e895661ff45ccf446c2aaa4e8cce0e7be7ae674a1e1c542ebed7aaa204350f2",
+  "actual_reading": "All twelve complete native TeX statements and proofs were read before the native seal. The corrected complete cocycle unit was reread after replacing its redundant known proof with the exact cited result. Root subsequently read the complete seal, validation, read receipt (replaying the initially truncated metadata projection), transfer readme and prior-event receipt. All eight prior main TSV rows were read on 2026-11-30 after 10:08 UTC.",
+  "mathematical_checks_added_by_this_record": 0,
+  "identity_qualification": "The exporter proposed RECORDS index_eid and mapping consolidated_ids include broad source/clause associations. This admission does not accept them as whole-statement equalities. Canonical integration must use only the separately admitted geo-Kd/free-GL corollary whole identity, leave all twelve native same_as fields empty, and retain every other source association as qualified clause coverage.",
+  "bibliography_qualification": "Five comments-only bibliography files are empty append inputs; they must never overwrite existing native bibliographies. The three cited moduli entries are admitted at their exact sealed bytes.",
+  "execution_qualification": "The native exporter ran no upstream build or local harness. The separately executed proposed222 upstream Make trial has its own receipt; this record creates no compiler event.",
+  "canonical_mutations": 0,
+  "bindings": {
+    "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_native_read_receipt.json": "eda156bbfef7b85ae088acdf1f0d9802365a671956bca8afdb8472aefad4dc4f",
+    "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_native_validation_receipt.json": "97ac790346e0ab5e2d53252d30086d4c79ebfa4173277b6ba8d95cbe836c0eec",
+    "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_prior_main_check_events.tsv": "dee95f314b1fe3ab6e55376cfaacb95237f209655dce6397501ed62f3587972d",
+    "checks/records/paper20_root/VOL_III_D_SCHEMES_20_mapping_root_admission.json": "482a8001434a21d1c21b48ef1d6c9bf8e7b21c29e2809da57e30fbf0bc255856",
+    "checks/records/paper20_root/VOL_III_D_SCHEMES_20_mapping_root_successor.json": "b2763ab6178abdc914c862fe3ae87f6663e1c94c001b169abf0ff96104c811d3"
+  }
+}

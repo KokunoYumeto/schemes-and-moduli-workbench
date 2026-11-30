@@ -1,0 +1,114 @@
+{
+  "snapshot": "accepted-188-a2076c43d31e",
+  "reviewed_at_utc": "2026-11-30T07:09:38.263819+00:00",
+  "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed by runtime; 29–30 November2026",
+  "pdf_sha256": "bb86b5f4e45971ed1bd27c2a3f63eded858f3789506803d264cb910eec68db77",
+  "pages_total": 137,
+  "pages_actually_viewed": [
+    1,
+    8,
+    28,
+    29,
+    52,
+    53,
+    54,
+    55,
+    61,
+    62,
+    79,
+    80,
+    91,
+    99,
+    136,
+    137
+  ],
+  "page_count_actually_viewed": 16,
+  "whole_pdf_visual_review": false,
+  "render_scale": 1.55,
+  "page_size_pdf_points": [
+    612,
+    792
+  ],
+  "scope": "Targeted layout, glyph, display, margins, equation-number presentation and bibliography review after wrapper-only fixes. No mathematical proof rereading or source-certification event.",
+  "result": "PASS for the 16 actually viewed pages: no observed clipped text, overlapping equations, missing glyphs or margin overflow.",
+  "groups": [
+    {
+      "pages": [
+        1
+      ],
+      "purpose": "Title, introduction, first theorem environments and equation layout."
+    },
+    {
+      "pages": [
+        8
+      ],
+      "purpose": "mathrsfs glyph and accented Lê citation."
+    },
+    {
+      "pages": [
+        28,
+        29
+      ],
+      "purpose": "Henselized Cech obstruction: long display and proof margins."
+    },
+    {
+      "pages": [
+        52,
+        53,
+        54,
+        55
+      ],
+      "purpose": "Cusp and nonopen-locus units: previously overlong displays and continuation pages."
+    },
+    {
+      "pages": [
+        61,
+        62
+      ],
+      "purpose": "Koszul characterization: the newly reflowed exterior-to-Tor bullet and adjacent page."
+    },
+    {
+      "pages": [
+        79,
+        80
+      ],
+      "purpose": "Long smooth-natural-bundle comparison citations and displayed group scheme."
+    },
+    {
+      "pages": [
+        91,
+        99
+      ],
+      "purpose": "Scoped Paper XVIII notation, subordinate equation-number presentation and derived units."
+    },
+    {
+      "pages": [
+        136,
+        137
+      ],
+      "purpose": "Numeric AMS bibliography, protected accented author, long entries and closing page."
+    }
+  ],
+  "page_image_hashes": {
+    "1": "de8c96928c54e597449d4c44fe0f2100ff679ea357f843ba6d33482ef75b4fcc",
+    "8": "e6912a7872b8ac90ab1e167cbeef0c5a1a4bbeb8d34dc4b062ba212941c785d4",
+    "28": "7bb194ccb449f2f0f62dd830f4df3f1b3ca2dde4f640526884fbe8059b8316bd",
+    "29": "a7ed57389221780458a94c6a1717982db07bc90e1fd69199ac09b93cfbb17ee7",
+    "52": "c63a1ef3c3bef26b417b9d63e10e574bc2c895fcc759a94bd2fdef8cab1ac2fc",
+    "53": "728316d90de1f23af15f0e278f8911054a81823320375501f5205e789b6d1393",
+    "54": "acd9abeaa1d5a60301f18b69b986481a269f0d6a07a8a14f37d7cf539f460702",
+    "55": "514071e8a5ca6da27544a8a374a2fd914dd8cde8aa5ac06413eb5dd80cd2b5d4",
+    "61": "1445f137b3e687d4cb7982b9348a7569a56a79086bff334fb8a7dc005f8a1c3d",
+    "62": "511000b9d1b8a8eaedf1b9c0afb897f50469872930d46cdbcae5ef4561f80ebd",
+    "79": "12b86836fbafa0898374e83fbd748cba20579cbfc2d5d2804a23645a675418e2",
+    "80": "d1381779dfa8dece74e625a6914441b8fe6c7b53f5c0ecd415188160e3b7fea6",
+    "91": "b48a4f983fd6dd9489605e5d2d2f970b927a23ac9eef2d66426a0f9c74f19a02",
+    "99": "a5a3209bdeed9dfcbb2b59fb6ea82437147e0a4601ed23dd9fa9315b8c1672da",
+    "136": "6db57fc13636f244b9cdf27be970a066f8d899d83e5e4280d2a05db2f5492f59",
+    "137": "4888aeae79cccff80282f54e62d041a64763137285bc9edac5875880c057907a"
+  },
+  "unreviewed_page_count": 121,
+  "limitations": "Compiler diagnostics cover the whole chapter; visual inspection covers only the listed 16 pages. The earlier attempted four-image output was truncated and provided no review credit; the listed images were then successfully displayed in full at 07:08 UTC.",
+  "new_proof_events": 0,
+  "new_tags": 0
+}

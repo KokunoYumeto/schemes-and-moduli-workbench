@@ -1,0 +1,127 @@
+% Original mathematical exposition; CC0-1.0. Known inputs are cited.
+\begin{theorem}
+\label{theorem-hopf-torsors}
+Let $R$ be a ring and let $B$ be a commutative Hopf $R$-algebra
+finite locally free as an $R$-module. Write $G=\Spec(B)$,
+and write $\Delta$ and $\varepsilon_B$ for the coproduct and
+counit. The coproduct need not be cocommutative. The groupoid
+of right fppf $G$-torsors over $\Spec(R)$ is equivalent,
+contravariantly on coordinate algebras, to the following
+groupoid. Its objects are commutative $R$-algebras $C$, finite
+locally free and faithfully flat over $R$, with a unital
+$R$-algebra homomorphism $\rho:C\to C\otimes_R B$ satisfying
+$$
+(\rho\otimes\mathrm{id}_B)\rho
+=(\mathrm{id}_C\otimes\Delta)\rho,
+\qquad
+(\mathrm{id}_C\otimes\varepsilon_B)\rho=\mathrm{id}_C,
+$$
+such that the map
+$$
+\beta:C\otimes_R C\longrightarrow C\otimes_R B,
+\qquad c\otimes d\longmapsto(c\otimes1)\rho(d)
+$$
+is an isomorphism of $R$-algebras. Its arrows are the
+coaction-preserving $R$-algebra homomorphisms; all are
+isomorphisms. A right fppf torsor means a sheaf fppf locally
+isomorphic to $G$ with its right regular action.
+
+At every prime of $R$ the ranks of $C$ and $B$ agree, and
+the structure map identifies $R$ with
+$C^G=\{c\in [external-host-path] The equivalence commutes
+with arbitrary base change and glues over affine open
+covers of any base scheme. Faithful flatness cannot be
+omitted over a nonempty base: $C=0$ satisfies the displayed
+canonical-map condition but is not a torsor there. No finite
+locally free assertion is made for nonflat group schemes.
+\end{theorem}
+
+\begin{proof}
+The counit splits the unit $R\to B$. Thus the finite locally
+free module $B$ has positive rank at every point and is
+faithfully flat. A torsor $P$ is locally the affine scheme
+$G$, with compatible transition isomorphisms. Descent,
+Lemma \ref{descent-lemma-affine}, represents it by a scheme
+affine over $\Spec(R)$, hence by $\Spec(C)$. Descent,
+Lemma \ref{descent-lemma-finite-locally-free-descends},
+gives finite local freeness of $C$. Its local ranks are
+those of $B$, so they are positive; equivalently, the
+represented torsor is faithfully flat. Its right action
+gives the indicated unital algebra coaction, whose two
+identities express associativity and the identity action.
+
+For a right torsor the map
+$$
+P\times_R G\longrightarrow P\times_R P,
+\qquad(p,g)\longmapsto(p,pg)
+$$
+is an isomorphism. On a trivializing cover its inverse is
+$(h,h')\mapsto(h,h^{-1}h')$, so this assertion also holds
+as a sheaf identity. Its coordinate pullback is precisely
+$\beta$ with the displayed order of factors.
+
+Conversely, let $(C,\rho)$ satisfy the conditions. Taking
+spectra gives a right action on $P=\Spec(C)$. A finite
+locally free algebra is finitely presented as an algebra:
+locally choose a finite module basis, impose its finite
+multiplication table, and impose the expression of the unit
+in that basis. Those relations reduce all polynomials to
+linear combinations of the basis, proving that presentation.
+Hence faithful flatness makes $P\to\Spec(R)$ an fppf cover.
+The map $\beta$ identifies $P\times_R G$ with $P\times_R P$
+over the first factor. After this cover the diagonal section
+gives an equivariant trivialization; equivariance is the
+associativity of the action. Thus $P$ is an fppf torsor.
+
+A coaction-preserving algebra map $C\to C'$ is exactly an
+equivariant morphism $\Spec(C')\to\Spec(C)$. Every such
+torsor map is an isomorphism: choose local sections of its
+source, and use their images as local sections of its
+target. In those trivializations the map is the identity
+on $G$. These observations prove full faithfulness, essential
+surjectivity, and the contravariant direction of the equivalence.
+
+At a prime with residue field $K$, let $m=\dim_K(C\otimes_R K)$
+and $q=\dim_K(B\otimes_R K)$. Tensoring $\beta$ gives
+$m^2=mq$. Since $m>0$ by faithful flatness, $m=q$.
+
+We recall the equalizer argument to identify invariants.
+For any faithfully flat algebra $C$ the complex
+$$
+0\longrightarrow R\longrightarrow C
+\xrightarrow{\delta}C\otimes_R C,
+\qquad \delta(c)=1\otimes c-c\otimes1
+$$
+is exact. After tensoring on the left with $C$, the first
+map is $x\mapsto x\otimes1$, split by multiplication. If
+$\sum x_i\otimes1\otimes y_i=
+\sum x_i\otimes y_i\otimes1$, multiplication of the first
+two factors gives
+$\sum x_i\otimes y_i=(\sum x_iy_i)\otimes1$.
+This proves exactness after tensoring; faithful flatness
+reflects exactness. In particular the structure map is
+injective. Under $\beta$, the two equalizer arrows become
+$c\mapsto\rho(c)$ and $c\mapsto c\otimes1$, so $C^G=R$.
+
+For $R\to R'$, tensoring preserves the Hopf and coaction
+identities and the isomorphism $\beta$. Finite local
+freeness persists. Faithful flatness also persists, since
+for an $R'$-module $M$ one has
+$M\otimes_{R'}(C\otimes_R R')=M\otimes_R C$; tensoring
+remains exact and detects zero modules. This is exactly
+base change of the affine torsor and of its arrows.
+On a general scheme use quasi-coherent algebras on affine
+opens and relative spectra. The algebra maps and their
+identities agree on overlaps, as checked on affine covers
+of those overlaps, and descend. Conversely affineness and
+finite local freeness of a torsor descend by the cited
+lemmas. The two constructions therefore glue and remain
+inverse, without a separatedness assumption on the base.
+
+Finally $0\otimes_R0=0\otimes_R B=0$. The unique coaction
+on zero meets the algebra identities but its spectrum is
+empty. It has no local section over a nonempty base. When
+$R=0$, the base is empty and all assertions instead hold
+vacuously, with its unique torsor. This explains the
+nonempty-base qualification.
+\end{proof}

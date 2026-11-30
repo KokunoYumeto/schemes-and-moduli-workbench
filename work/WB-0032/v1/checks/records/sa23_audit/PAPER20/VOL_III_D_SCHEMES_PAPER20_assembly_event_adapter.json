@@ -1,0 +1,7 @@
+{
+  "before_sha256": "7f247a3c467147cdd75131b772d68f355d0d0d6ab508a01771b887117d2919dd",
+  "after_sha256": "189ab80d779d1c8b60088123d74bdf0fe5894d9a65742d400f1f5824fac88d99",
+  "diff_sha256": "10b796f27b4ba73f54b27ed2524a47231d3940341432d00b8e75567427a13def",
+  "normalization": "Six generic assembly activities use allowed other type and one INDEX anchor, no unit labels, no mathematical/proof status promotion. Original sealed table unchanged.",
+  "central_mutations": 0
+}

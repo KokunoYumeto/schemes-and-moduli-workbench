@@ -1,0 +1,75 @@
+% Original text by this volume; CC0-1.0. Known inputs remain cited.
+\begin{proposition}
+\label{proposition-goldman-double}
+A scheme is strictly local if it is the spectrum of a strictly
+henselian local ring.
+
+For a closed immersion $i:Z\hookrightarrow X$, write $(H_0)$ for
+bijectivity of $\Gamma(X,\mathcal F)\to\Gamma(Z,i^{-1}\mathcal F)$
+for every sheaf of sets on the small \'etale site of $X$.
+All cohomology and inverse images below are on small \'etale sites.
+In particular, inverse image of an abelian sheaf is not tensor-product
+pullback of a module. A torsion sheaf need not have a uniform exponent.
+
+Let $(A,\mathfrak m)$ be a strictly henselian local domain.
+Suppose $0\ne d\in\mathfrak m$, $A[1/d]=\operatorname{Frac}(A)$, and
+$T_0=D(h)\cap V(d)$ is nonempty and disconnected for some
+$h\in A$. Glue two copies of $S=\operatorname{Spec} A$ by the identity on
+$U=D(h)$ to form $X$, and put $Z=V_X(d)$.
+Then $X$ is integral, quasi-compact and quasi-separated,
+$Z$ is a principal effective Cartier divisor, and $(X,Z)$
+satisfies $(H_0)$. For every abelian group $\Lambda$,
+\[
+ H^1(X,\underline\Lambda)=0,\qquad
+ H^1(Z,\underline\Lambda)
+   =\Gamma(T_0,\underline\Lambda)/\Lambda.
+\]
+If $A$ is normal, so is $X$. Any nontrivial clopen partition
+of $T_0$ gives a direct summand $\Lambda$ in the second group.
+\end{proposition}
+
+\begin{proof}
+The two affine charts meet in a nonempty affine open, so $X$
+is integral and quasi-compact quasi-separated. Normality is
+local. The functions $d$ agree on the overlap, and they are
+nonzerodivisors on both domain charts; hence $Z$ has the
+asserted Cartier property. The two closed charts
+$Z_i=\operatorname{Spec}(A/dA)$ are strictly local.
+
+For any sheaf of sets $\mathcal F$ on $X_{\mathrm{\acute et}}$, sections on
+$S_i$ and on $Z_i$ are both its stalk at the same closed
+geometric point (\'Etale Cohomology,
+Lemma~\ref{etale-cohomology-lemma-vanishing-etale-cohomology-strictly-henselian}).
+A section on $Z$ therefore lifts uniquely to sections
+$s_1,s_2$ on $S_1,S_2$, which agree on $T_0$.
+On $U$, the locus where their geometric germs agree is
+open: an equality of germs is witnessed on an \'etale
+neighborhood; its image is open, and equality descends
+along that neighborhood's surjective \'etale cover of
+the image. Call this open locus $E$.
+It contains $T_0$. The complement of $T_0$ in $U$ is
+only the generic point $\eta$, because $A[1/d]$ is a field.
+Since $T_0$ is nonempty, $E$ is a nonempty open of the
+integral scheme $U$ and contains $\eta$. Thus $E=U$.
+The lifted sections agree and glue. Their uniqueness on
+each chart proves injectivity as well, establishing $(H_0)$.
+
+The same strict-local theorem gives zero higher cohomology
+on each $S_i$ and $Z_i$ for every abelian sheaf.
+The schemes $S_i$ and $U$ are connected, so their sections
+of the constant sheaf $\underline\Lambda$ are $\Lambda$.
+Mayer--Vietoris (\'Etale Cohomology,
+Lemma~\ref{etale-cohomology-lemma-mayer-vietoris}) consequently gives
+\[
+ H^1(X,\underline\Lambda)
+  =\operatorname{coker}\bigl(\Lambda^2
+       \xrightarrow{(r,s)\mapsto r-s}\Lambda\bigr)=0
+\]
+and the stated formula for $H^1(Z,\underline\Lambda)$.
+If $T_0=T_1\amalg T_2$ is a partition into two nonempty
+clopen subsets, sending $\lambda$ to the function
+$\lambda$ on $T_1$ and $0$ on $T_2$ gives an injection
+into the quotient by constants. Choose a point in each
+part. Difference of the two evaluations is a retraction,
+so the injection splits.
+\end{proof}

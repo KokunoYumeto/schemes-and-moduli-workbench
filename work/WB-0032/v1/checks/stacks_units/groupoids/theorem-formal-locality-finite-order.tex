@@ -1,0 +1,106 @@
+% Original exposition CC0-1.0; known inputs remain cited.
+\begin{theorem}
+\label{theorem-formal-locality-finite-order}
+Let $S$ be a scheme and let $d\geq0$ be an integer.
+For $n\geq0$ put
+\[
+R_{d,n}=\mathcal{O}_S[t_1,\ldots,t_d]/(t_1,\ldots,t_d)^{n+1},
+\qquad
+G_n=\underline{\operatorname{Aut}}_{\mathrm{aug},\mathcal{O}_S}
+(R_{d,n}).
+\]
+The augmentation sends the variables to zero, and multiplication
+in $G_n$ is composition of algebra automorphisms. In particular,
+$G_0$ is trivial, and every $G_n$ is trivial if $d=0$.
+
+For a smooth morphism $X\to T$ of pure relative dimension $d$,
+where $T$ is an $S$-scheme, let $P^n_{X/T}$ denote its augmented
+principal-parts algebra, with the first-projection structure over $X$.
+It is constructed by the diagonal ideal on affine charts and glued
+under open restriction; the construction applies to nonseparated
+morphisms. Set
+\[
+\mathcal{F}_n(X/T)=
+\underline{\operatorname{Isom}}_{\mathrm{aug},\mathcal{O}_X}
+(R_{d,n}\otimes_{\mathcal{O}_S}\mathcal{O}_X,P^n_{X/T}).
+\]
+Its right action is source composition, $p\cdot g=p\circ g$.
+For a left $G_n$-object $\xi$, the associated object uses the
+relation $(pg,v)\sim(p,gv)$.
+
+A natural bundle assigns an $X$-scheme $\mathcal{B}_{X/T}$
+to every smooth pure-relative-$d$ morphism $X\to T$ and has cartesian
+comparison isomorphisms for all etale $T$-maps in $X$ and all
+base changes $T'\to T$. The identity, composition and interchange
+laws are required. For an etale map $f:X\to Y$, the comparison
+direction is
+\[
+c_f:f^*\mathcal{B}_{Y/T}\longrightarrow\mathcal{B}_{X/T}.
+\]
+Morphisms of natural bundles are families of morphisms over $X$
+compatible with every comparison. The source is the full category
+of these smooth schemes, not an arbitrary chosen subcategory.
+
+A natural bundle is $n$-local at pointed germs if, over every
+$T/S$, for sections $x:T\to X$ and $y:T\to Y$ and two etale
+maps $f,g$ from a common open neighborhood of $x$ to $Y$ with
+$fx=gx=y$, equality on the $n$th infinitesimal neighborhoods of
+the sections implies
+\[
+x^*c_f=x^*c_g:y^*\mathcal{B}_{Y/T}\longrightarrow
+x^*\mathcal{B}_{X/T}.
+\]
+This means equality of morphisms over the entire parameter scheme,
+after every base change; restriction to a smaller common
+neighborhood is permitted.
+
+Write $G_\infty=\varprojlim_nG_n$ for the group of
+augmented formal coordinate changes.
+
+A formally local natural bundle has, in addition, a
+base-change compatible extension to the groupoids of pointed
+formal $d$-disks over every $T/S$, locally isomorphic in the
+Zariski topology to
+$\operatorname{Spf}\mathcal{O}_T[[t_1,\ldots,t_d]]$, with all
+continuous augmented isomorphisms. The completed diagonal disk
+of $X/T$ means the formal disk over $X$ defined locally by its
+compatible principal-parts algebras; it requires no globally
+closed diagonal. The extension's value on this disk is
+$\mathcal{B}_{X/T}$ with the specified comparisons. Formal
+locality is additional data, not an implication of etale
+functoriality alone.
+
+Let $\mathcal{B}$ be a formally local natural bundle, with affine values of
+finite type over
+their parameter bases. There is an open cover of $S$ on each member
+of which $\mathcal{B}$ is associated to a finite coordinate-frame bundle.
+If $S$ is quasi-compact, one integer $n$ works over all of $S$ and
+after every base change. The assertion also holds for finite locally
+free module values with linear actions.
+\end{theorem}
+
+\begin{proof}
+Let $\xi$ be the value of the formal-disk functor on the standard
+disk over $S$. Base-change compatibility identifies its value on
+the standard disk over $T$ with $\xi_T$. Apply the functor to the
+universal formal coordinate change over $G_\infty$. It gives an
+algebraic action on $\xi$; compatibility with composition gives
+the action laws over $G_\infty\times_SG_\infty$.
+
+Trivialize any formal disk on a Zariski cover of its parameter base.
+On overlaps its coordinate changes are elements of $G_\infty$,
+so functoriality identifies its value with the object obtained by
+twisting $\xi$ with the formal-coordinate torsor. Affine descent is effective
+(Descent, Lemma~\ref{descent-lemma-affine}). In particular this applies to the
+completed diagonal
+disk of $X/T$, whose value is $\mathcal{B}_{X/T}$ by formal locality.
+
+Lemma~\ref{lemma-finite-coordinate-action-stage} factors the action
+through $G_n$ locally on $S$, or globally for quasi-compact $S$.
+Transition functions for the formal-coordinate torsor then act
+only through their truncations. The same descent data therefore
+give $\mathcal{F}_n(X/T)\times^{G_n}\xi_T$. This proves the assertion,
+including compatibility with every later base change. The module
+case uses the last clause of the lemma and descent for modules
+(Descent, Lemma~\ref{descent-lemma-zariski-descent-effective}).
+\end{proof}

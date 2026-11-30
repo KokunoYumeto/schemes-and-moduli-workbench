@@ -1,0 +1,113 @@
+{
+  "recorded_at": "2026-11-30T07:43:52.896685+00:00",
+  "target_tex_sha256": "f69fa49d2171bd4457001b45a4821950c5a0cdd42b67a8cea4962afc59528471",
+  "map_reviewed": {
+    "file": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_identity_map_v2.tsv",
+    "sha256": "7a5d380c0dffa30232b043304191731a66cf045fc09343486731143c95d84380"
+  },
+  "actual_reading": "All12 complete source identities, source proofs and canonical envelopes read. Root reread source361–695 and1060–1084 and canonical envelopes888446–888644,888700–888713 after the mapping arrived; earlier root full source read retained. All12 map rows,12 review sections,6 unnumbered scopes and question coverage read untruncated.",
+  "relations": [
+    {
+      "source_eid": "E:OQ1022_Q28:lem-2.1",
+      "target_labels": "lemma-coinduction ; theorem-coinduction",
+      "relation": "proper clause",
+      "proposed_whole_same_target": "",
+      "canonical_body_sha256": "435ec39b2fc1d8f49b04c699d6e7c03fef88dd53673800c930009d16ed3688c8",
+      "full_statement_comparison": "The source adjunction, action, evaluation identity and explicit adjoint formula are all printed/proved. The auxiliary unit additionally states the all-n evaluation bijection; main A also contains contraction and injective clauses. No whole equality to either compound target."
+    },
+    {
+      "source_eid": "E:OQ1022_Q28:lem-2.2",
+      "target_labels": "lemma-injectives ; theorem-coinduction",
+      "relation": "proper clause",
+      "proposed_whole_same_target": "",
+      "canonical_body_sha256": "5805029a04e5483f479dbb0fbd42f0a32f7c0d792abcdb8b2f292d52766b6cfc",
+      "full_statement_comparison": "The source (I)-conditional underlying and all-last-vertex injectivity is exact. The targets additionally contain enough-injectives/retract and left-adjoint equivalence clauses, so only the specified clause is identified."
+    },
+    {
+      "source_eid": "E:OQ1022_Q28:thm-3.1",
+      "target_labels": "lemma-contraction ; theorem-coinduction",
+      "relation": "proper clause",
+      "proposed_whole_same_target": "",
+      "canonical_body_sha256": "5453e0e3a536373390d301af7db03258c9057faaaf3bf177303a684e1650cf6c",
+      "full_statement_comparison": "The source arbitrary-M/arbitrary-J contraction with augmentation degree -1 is retained without goodness, (I), or (E). The printed units are compound and include additional injective and/or adjunction conclusions."
+    },
+    {
+      "source_eid": "E:OQ1022_Q28:cor-3.2",
+      "target_labels": "lemma-contraction ; theorem-coinduction",
+      "relation": "proper clause",
+      "proposed_whole_same_target": "",
+      "canonical_body_sha256": "3bab3ff8221b45491d6a8b66d4e60d328cd0f1b4297b7bcf3ce8d40a7b050c26",
+      "full_statement_comparison": "The source injective-coefficient quasi-isomorphism is retained without goodness or (I), as a retract consequence. It is one proper clause of each compound target."
+    },
+    {
+      "source_eid": "E:OQ1022_Q28:prop-4.1",
+      "target_labels": "proposition-first-resolution",
+      "relation": "same",
+      "proposed_whole_same_target": "proposition-first-resolution",
+      "canonical_body_sha256": "a9794d295314007f36f16420b41a9682fe47f4ab14d7cf0a87870b2dd89ef271",
+      "full_statement_comparison": "Same good one-sided/cartesian-ring setup; arbitrary M; identical P_n, first-face transport, conditional (I) Ext acyclicity, signed RHom identification. The canonical augmentation is explicit in both complete proofs."
+    },
+    {
+      "source_eid": "E:OQ1022_Q28:prop-4.2",
+      "target_labels": "proposition-second-resolution",
+      "relation": "same",
+      "proposed_whole_same_target": "proposition-second-resolution",
+      "canonical_body_sha256": "ed4528b7694b0f3fe03fbeb7aac06d13853c3a112113024b110d92da1fd2642c",
+      "full_statement_comparison": "Same goodness/(I) scope, arbitrary injective I, identical finite-product R^n and injective resolution of N^o I; Hom from every N^o M is the same mixed complex with the same augmentation and cofaces."
+    },
+    {
+      "source_eid": "E:OQ1022_Q28:cor-4.3",
+      "target_labels": "corollary-Ext",
+      "relation": "same",
+      "proposed_whole_same_target": "corollary-Ext",
+      "canonical_body_sha256": "0a03dd935832f1f79b782cefbbf6d889c8a43a4872a7382cf1c290ec3038ddec",
+      "full_statement_comparison": "Same good one-sided/(I) hypotheses and both positive Ext vanishings for every M and injective I. The source coinduced special case is included by this quantifier. The printed degree-zero identification is already explicit in the source proof and the standing fully faithful nerves; no additional class of objects or hypotheses is introduced."
+    },
+    {
+      "source_eid": "E:OQ1022_Q28:thm-5.1",
+      "target_labels": "proposition-mixed-bounded ; theorem-mixed",
+      "relation": "same to bounded proposition; proper clause of main",
+      "proposed_whole_same_target": "proposition-mixed-bounded",
+      "canonical_body_sha256": "8d496ef52af291f3706a06f79340c565bee6e3d7a3db46ff3f605492276537b9",
+      "full_statement_comparison": "The bounded proposition has exactly the source D-minus/D-plus hypotheses, canonical augmentation and product-derived-limit convention. Main C additionally allows an arbitrary first argument and states the Ext spectral sequence, so no whole main-theorem equality."
+    },
+    {
+      "source_eid": "E:OQ1022_Q28:lem-6.1",
+      "target_labels": "lemma-relative-comparison",
+      "relation": "same",
+      "proposed_whole_same_target": "lemma-relative-comparison",
+      "canonical_body_sha256": "aee71a61acb4182db087cdb98d2d29324627aa9abf4a0f2efe93e1ce2281f5a9",
+      "full_statement_comparison": "Both are the exact fully faithful functor criterion between abelian categories with enough injectives, all-M/injective-I Ext acyclicity and the D-minus/D-plus canonical enriched comparison. It is credited as the known specialization of the broader public Lemma1.2."
+    },
+    {
+      "source_eid": "E:OQ1022_Q28:thm-6.2",
+      "target_labels": "theorem-ordinary ; proposition-unbounded-first",
+      "relation": "proper strengthened clause",
+      "proposed_whole_same_target": "",
+      "canonical_body_sha256": "89baecdae604ad57848cbbe0c2773d48b387654987462b840e7998b4c3573938",
+      "full_statement_comparison": "The source gives the two ordinary maps for D-minus/D-plus. Main B strengthens the first bound and also records module Ext and full-faithfulness clauses; the all-three proposition adds mixed comparison. The bounded original is wholly covered but is not a whole target identity."
+    },
+    {
+      "source_eid": "E:OQ1022_Q28:cor-6.3",
+      "target_labels": "proposition-unbounded-first ; theorem-ordinary ; theorem-mixed",
+      "relation": "same to three-comparison proposition; proper clauses of mains",
+      "proposed_whole_same_target": "proposition-unbounded-first",
+      "canonical_body_sha256": "06612da74567e255dc1b2c34d8d431d3f4d5627909a5c69e890b289ebb17e5de",
+      "full_statement_comparison": "The all-three proposition has exactly the source arbitrary first argument, bounded-below second argument, goodness/(I), and genuine unbounded product-limit convention. Main B and main C separately contain further subsidiary conclusions, so no whole equality to either main."
+    },
+    {
+      "source_eid": "E:OQ1022_Q28:cor-10.1",
+      "target_labels": "theorem-images",
+      "relation": "same",
+      "proposed_whole_same_target": "theorem-images",
+      "canonical_body_sha256": "bea449305caeb028f61a5b9f9124ed55961613415e1cb4ad644e0258090f385c",
+      "full_statement_comparison": "The same two bounded derived essential-image equivalences are asserted under the same good one-sided/(I) hypotheses, using the cohomology objects in the corresponding abelian nerve image. No unbounded criterion is added."
+    }
+  ],
+  "source_proof_scope_boundary": "Seven whole source-index equalities to the specified exact target units; five source results are proper or strengthened clauses only. No new whole Q:oq-q28 settlement. LQ1023 identical carrier is not an extra mathematical identity. Native same_as is reserved for Stacks tags and stays empty.",
+  "historical_boundary": "Ten positive historical events retain their exact original actor/date/type/scope. Prop4.2 and Lemma6.1 have no historical event; none is invented. Three negative source results remain in XVIII.",
+  "additional_scopes": "All6 unnumbered source scopes accounted for; application suggestions remain explicitly unproved in section10.1.",
+  "stacks_comparison_reading": "All27 compared rows and22 proposed homes read in bounded untruncated batches. Root additionally read complete pinned units05SQ,06UQ,0FCL,08Q9,08QD,05V8,05V9 with stated context. They are related but not whole matches; no new Stacks equality is asserted.",
+  "native_bytes_gate": "Not yet accepted by this receipt.",
+  "central_mutations": 0
+}

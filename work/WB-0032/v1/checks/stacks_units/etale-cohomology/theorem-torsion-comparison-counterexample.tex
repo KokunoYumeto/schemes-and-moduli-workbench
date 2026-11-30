@@ -1,0 +1,68 @@
+% Original text by this volume; CC0-1.0. Known inputs remain cited.
+\begin{theorem}
+\label{theorem-torsion-comparison-counterexample}
+For a closed immersion $i:Z\hookrightarrow X$, write $(H_0)$ for
+bijectivity of $\Gamma(X,\mathcal F)\to\Gamma(Z,i^{-1}\mathcal F)$
+for every sheaf of sets on the small \'etale site of $X$.
+All cohomology and inverse images below are on small \'etale sites.
+In particular, inverse image of an abelian sheaf is not tensor-product
+pullback of a module. A torsion sheaf need not have a uniform exponent.
+
+There are a normal integral quasi-compact quasi-separated scheme $X$
+and a principal effective Cartier divisor $i:Z\hookrightarrow X$
+satisfying $(H_0)$ such that,
+for every integer $n>1$,
+\[
+ H^1(X,\underline{\mathbf Z/n\mathbf Z})=0,\qquad
+ H^1(Z,\underline{\mathbf Z/n\mathbf Z})\ne0.
+\]
+In fact $\mathbf Z/n\mathbf Z$ is a direct summand of the second group.
+The scheme $X$ can be chosen to be the union of two strictly henselian
+affine schemes along a principal affine open. It is nonseparated
+and non-Noetherian.
+\end{theorem}
+
+\begin{proof}
+Take $R,d,a,b$ from Lemma~\ref{lemma-nagata-fractions}
+and apply Lemma~\ref{lemma-normal-overring-two-branches}.
+Put $h=a+b$ in the resulting normal local domain $B$.
+Both branch primes avoid $h$, while $h$ is in the maximal
+ideal. In $B_h/dB_h$, the element
+\[
+ e=\frac{a}{a+b}
+ \quad\hbox{satisfies}\quad
+ e^2-e=-\frac{ab}{(a+b)^2}=0.
+\]
+It has value $1$ at the prime containing $b$ and value $0$
+at the prime containing $a$. Thus $D(h)\cap V(d)$ has two
+nonempty clopen pieces.
+
+Set $A=B^{\mathrm{sh}}$. It remains a normal local domain
+(More on Algebra, Lemma~\ref{more-algebra-lemma-henselization-normal}). The
+ind-\'etale argument used in
+Lemma~\ref{lemma-nagata-fractions} gives
+$A[1/d]=\operatorname{Frac}(A)$. Faithful flatness preserves nonemptiness
+of each of the two clopen pieces after base change.
+Proposition~\ref{proposition-goldman-double} now constructs
+the normal integral scheme $X$ and its divisor $Z$, proves
+$(H_0)$, and gives the asserted groups and direct summands.
+
+For completeness, the construction is outside the
+separated and Noetherian classes for explicit reasons.
+The two maps $S\to X$ agree on the dense proper open
+$U$, but differ at the closed point. If $X$ were separated,
+their equalizer would be closed, forcing equality on all
+of $S$. Hence $X$ is nonseparated.
+
+The ring $A$ is not Noetherian. Its two lifted branch
+primes give a nonzero prime strictly below its maximal
+ideal. If $A$ were Noetherian, every nonzero prime would
+contain $d$, and the finitely many minimal primes
+$P_1,\ldots,P_r$ over $(d)$ would all have height one
+by the principal ideal theorem. None would be maximal.
+Prime avoidance gives an element $x$ of the maximal
+ideal outside their union. A prime minimal over $(x)$
+is nonzero of height one, contains $d$, and therefore
+contains some $P_i$. The heights force equality,
+contradicting the choice of $x$.
+\end{proof}

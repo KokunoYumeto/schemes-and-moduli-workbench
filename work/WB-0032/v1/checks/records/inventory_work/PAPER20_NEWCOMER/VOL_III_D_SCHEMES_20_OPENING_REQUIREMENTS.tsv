@@ -1,0 +1,9 @@
+requirement	heading	v2_pdf_pages	newcomer_assessment	evidence_and_scope
+1	Title	1	Pass	Names flatness, torsor descent and Grothendieck quotient questions; the archive programme is distinguished from the unresolved working-hand attribution.
+2	Abstract	1	Pass	Begins with the programme, states the quotient criterion and torsor descriptions, names the known inputs and meaning, defines alpha_p, and discloses model/mode/date/unexposed effort/same-model review/no human checking.
+3	Main statements and meaning	2–3	Pass	Four complete A–D statements specify topology, bases, finite presentation, flatness, rigidity and coordinate arrows; adjacent paragraphs explain conclusions and distinguish unnamed programme headings from quantified conjectures.
+4	Why the questions matter	1	Pass	Explains that a quotient sheaf may not be an algebraic space and that isomorphism classes forget automorphisms governing descent and moduli.
+5	Exact credit	2–4	Pass	Names exact Stacks inputs, standard descent/Frobenius facts, Hall–Rydh and Behrend through Heinloth–Schmitt; the table states each relation and explicitly makes no classical-priority claim.
+6	Context	4	Pass	Compares the recent Open Maths quotient/torsor exposition at its stated hypotheses and distinguishes the proper-family and reductive-curve moduli results; source verification remains a separate audit.
+7	Scope	2–4 and 10–11	Pass	Separates flat and nonflat torsors, general-site and field-valued rigidity, groupoids and classes, finite and finite-etale groups, and moduli stacks from unspecified coarse/fine or minimum-base problems.
+8	Proof overview	4	Pass	Section 2 precedes proofs and identifies the classifying-stack reduction, uniqueness and effectivity of descent, faithful flatness, affine additive vanishing and separate moduli hypotheses.

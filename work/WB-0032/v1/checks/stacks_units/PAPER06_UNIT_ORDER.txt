@@ -1,0 +1,14 @@
+checks/stacks_units/algebra/lemma-formal-smoothness-retract.tex
+checks/stacks_units/algebra/lemma-projective-module-principal-separation.tex
+checks/stacks_units/algebra/proposition-coefficient-map-nonsplitting.tex
+checks/stacks_units/algebra/lemma-relative-formal-smoothness-obstruction.tex
+checks/stacks_units/algebra/example-direct-sum-completion-vector.tex
+checks/stacks_units/algebra/proposition-infinite-coefficient-differentials.tex
+checks/stacks_units/fields/lemma-formal-exponential-transcendence.tex
+checks/stacks_units/algebra/theorem-characteristic-zero-power-series-obstruction.tex
+checks/stacks_units/algebra/lemma-frobenius-coefficient-obstruction.tex
+checks/stacks_units/algebra/lemma-coefficient-field-lift-adjustment.tex
+checks/stacks_units/algebra/theorem-positive-characteristic-power-series-criterion.tex
+checks/stacks_units/algebra/lemma-imperfect-base-relative-basis-counterexample.tex
+checks/stacks_units/algebra/example-inseparable-free-differentials.tex
+checks/stacks_units/algebra/proposition-zero-variable-boundary.tex

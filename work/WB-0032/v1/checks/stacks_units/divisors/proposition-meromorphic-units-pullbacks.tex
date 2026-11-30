@@ -1,0 +1,68 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{proposition}
+\label{proposition-meromorphic-units-pullbacks}
+For a sheaf of rings $\mathcal F$, write
+$\mathscr S(\mathcal F)$ for its multiplicative subsheaf of sections
+that are nonzerodivisors on every stalk over their domain.
+For a ringed space $X$, put
+$\mathcal M_X=\mathcal O_X[\mathscr S(\mathcal O_X)^{-1}]$,
+with localization sheafified.
+A Cartier divisor is a global section of the quotient sheaf
+$\mathcal M_X^\times/\mathcal O_X^\times$; write
+$\operatorname{div}(g)$ for the image of a meromorphic unit $g$.
+For $D$ represented locally by $g$, the fractional ideal
+$\mathcal O_X(D)$ is locally $g^{-1}\mathcal O_X$.
+For a ringed space $X$ with this denominator convention,
+\[
+ \mathcal{O}_X\hookrightarrow\mathcal{M}_X,\qquad
+ \mathscr{S}(\mathcal{M}_X)=\mathcal{M}_X^\times,\qquad
+ \mathcal{O}_X\cap\mathcal{M}_X^\times=\mathscr{S}(\mathcal{O}_X).
+\]
+For a morphism of ringed spaces $f:X'\to X$, let $\mathscr{S}_f$ consist
+of the locally regular sections of $\mathcal{O}_X$ whose pullbacks are locally
+regular on $X'$. This is a multiplicative subsheaf, and there is a
+unique map
+\[
+ f^{-1}(\mathcal{O}_X[\mathscr{S}_f^{-1}])\longrightarrow\mathcal{M}_{X'}
+\]
+extending the structure map.
+
+The positive Cartier-divisor sheaf is the image of
+$\mathscr{S}(\mathcal{O}_X)$ in $\mathcal{M}_X^\times/\mathcal{O}_X^\times$.
+If $D|_U=\operatorname{div}(g)$ and $f$ is a meromorphic unit, then
+$\operatorname{div}(f)|_U\geq D|_U$ if and only if
+$f|_U=tg$ for $t\in\mathscr{S}(\mathcal{O}_X)(U)$.
+\end{proposition}
+
+\begin{proof}
+The denominators are nonzerodivisors at every stalk, so localization
+is injective. Locally write a regular section of $\mathcal{M}_X$ as $u=a/t$
+with $t\in\mathscr{S}(\mathcal{O}_X)$. If $a_xb_x=0$ in $\mathcal{O}_{X,x}$,
+then
+$u_xb_x=0$ in $\mathcal{M}_{X,x}$. Regularity of $u_x$ and the injection
+of stalks give $b_x=0$. Thus $a$ is locally regular, and $t/a$ is
+an inverse of $u$. Local inverses agree and glue. Units are regular,
+so this proves the second assertion; the same argument with $t=1$
+proves the intersection equality.
+
+The definition of $\mathscr{S}_f$ is preserved by restriction and gluing.
+Its pullback consists of units in $\mathcal{M}_{X'}$, so the universal
+property of localization gives the unique map. This is the restricted
+denominator formulation of L\^e's correction to IV 20.1.11. For flat
+maps of schemes all locally regular denominators pull back regularly:
+tensoring an injective multiplication map with a flat algebra preserves
+injectivity, as in
+Lemma~\ref{divisors-lemma-pullback-meromorphic-sections-defined}.
+
+Inside $\mathcal{M}_X^\times$ a locally regular section whose reciprocal is
+also a section of $\mathcal{O}_X$ is exactly an $\mathcal{O}_X$-unit. The
+positive
+cone therefore intersects its negative only in zero. On $U$, the
+difference $\operatorname{div}(f)-D$ is represented by $f/g$. It is positive
+exactly when $f/g$ belongs locally to $\mathscr{S}(\mathcal{O}_X)$. Membership
+in a subsheaf is local, so this is equivalent to the single section
+$t=f/g$ belonging to $\mathscr{S}(\mathcal{O}_X)(U)$. These are the
+replacements
+for IV 20.1.4, 20.1.8, 20.1.11 and 21.1.5--21.1.6 prescribed on
+cote~23, scans~045--046 \cite{Le1968}.
+\end{proof}

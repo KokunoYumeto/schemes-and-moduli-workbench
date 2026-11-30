@@ -1,0 +1,28 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{example}
+\label{example-finite-presentation-infinite-kernel}
+Let $k$ be a field.
+Let $M=\bigoplus_{i\geq1}k$ be a $k[x]$-module on which $x$ acts
+as zero, and put $A=k[x]\ltimes M$, with square-zero multiplication
+$(a,m)(b,n)=(ab,an+bm)$. Then
+\[
+ A\longrightarrow A[1/x]=A[T]/(xT-1)
+\]
+is finitely presented but has kernel $0\ltimes M$, which is not
+finitely generated as an ideal. In contrast, a surjective finitely
+presented ring homomorphism has finitely generated kernel.
+\end{example}
+
+\begin{proof}
+The polynomial component has no $x$-power torsion, while $x$ kills
+all of $M$. Hence localization kills exactly $0\ltimes M$ and gives
+$k[x,x^{-1}]$. The displayed presentation has one generator and
+one relation. The ideal action on $M$ factors through $k$, so a
+finite set of ideal generators spans only a finite-dimensional
+$k$-space and cannot generate $M$.
+
+The last assertion is the standard finite-presentation criterion for
+a quotient algebra Lemma~\ref{algebra-lemma-finite-presentation-independent}.
+Its surjectivity hypothesis
+is the one used for a closed immersion.
+\end{proof}

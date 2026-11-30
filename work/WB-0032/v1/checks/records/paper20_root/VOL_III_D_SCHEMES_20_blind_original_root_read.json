@@ -1,0 +1,33 @@
+{
+  "timestamp_utc": "2026-11-30T09:17:05.606242+00:00",
+  "reader": "root, GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed",
+  "read_scope": "Original reconstruction lines 1\u2013892, in five complete untruncated tool displays; complete exposure log and seal manifest. Input-hash file bytes verified, not separately displayed.",
+  "judgment": "A\u2013D and both B supplements accepted as proofs from the explicitly granted background. No source-verification claim attaches to the original blind reconstruction. Additional counterexamples accepted as bounded variants; no extra main theorem check event is inferred.",
+  "artifacts": [
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_original_reconstruction.md",
+      "sha256": "c6ee5429c6ece47d1dff6a7abe55ab166ebcb85d81614de5f4cc482b7f3efd50",
+      "mode": "0o444",
+      "bytes": 57366
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_exposure_log.md",
+      "sha256": "59eb01318c9f53476df24cc700f8b465d7ea259e5e866e9d695d3863428b01b8",
+      "mode": "0o444",
+      "bytes": 2200
+    },
+    {
+      "path": "records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_input_hashes.sha256",
+      "sha256": "3c45e82a96f004894244f5947348545b5e89470fbaf60ea293ef1c56dac06586",
+      "mode": "0o444",
+      "bytes": 505
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_seal_manifest.md",
+      "sha256": "8e88617e165108643cd7e1c5eedac34a818966f34d9b8f49ebc8cf31556a2acb",
+      "mode": "0o444",
+      "bytes": 1922
+    }
+  ],
+  "comparison_exposure_authorized_after_this_receipt": true
+}

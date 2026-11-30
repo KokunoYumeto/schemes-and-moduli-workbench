@@ -1,0 +1,59 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{proposition}
+\label{proposition-coefficient-map-nonsplitting}
+All rings are commutative and unital, with the discrete topology.
+An $R$-algebra $S$ is formally smooth if every $R$-algebra map
+$S\to C/J$ with $J^2=0$ lifts to $S\to C$.
+The module $\Omega_{S/R}$ is the ordinary module of K\"ahler
+differentials, not its separated quotient or completion.
+
+Let $k\subset K$ be fields of any characteristic, let $n\geq1$,
+and let $A=K[[t_1,\ldots,t_n]]$. The natural $A$-linear map
+\[
+ \phi:A\otimes_K\Omega_{K/k}\longrightarrow\Omega_{A/k}
+\]
+is injective. It has an $A$-linear left inverse if and only if
+$\dim_K\Omega_{K/k}$ is finite. Here $A^{(J)}$ denotes the module of
+finite-support
+families indexed by $J$, whereas $A^J$ is the full product.
+\end{proposition}
+
+\begin{proof}
+Choose a $K$-basis $(\omega_j)_{j\in J}$ of $\Omega_{K/k}$, and
+write $\delta_j:K\to K$ for the coordinate derivations. Each
+$\delta_j$ extends coefficient by coefficient to a $k$-derivation
+$\overline\delta_j:A\to A$ which kills all the variables. The
+Leibniz rule holds because the coefficient of each monomial in a
+product of power series is a finite sum. Applying these derivations
+to $\phi$ gives the coordinate inclusion
+$A^{(J)}\hookrightarrow A^J$. This proves injectivity. If the basis is finite,
+its coordinate
+derivations assemble into an $A$-linear map
+$\Omega_{A/k}\to A^{(J)}=A\otimes_K\Omega_{K/k}$ whose composite
+with $\phi$ is the identity. This proves the finite-dimensional
+positive assertion.
+
+Now suppose the basis is infinite and a left inverse $\rho$ exists and set
+$D=\rho\circ d:A\to A^{(J)}$. Its restriction to $K$ is the
+universal coefficient derivation. Put $t=t_1$. The element $D(t)$
+has finite support. Recursively choose $a_i\in K$ and distinct
+$q_i\in J$ for $i\geq1$ such that $q_i$ is outside the supports
+of $D(t),D(a_1),\ldots,D(a_{i-1})$ and
+$\delta_{q_i}(a_i)\ne0$. Such choices are possible because the
+vectors $da$, $a\in K$, span the infinite-dimensional space
+$\Omega_{K/k}$.
+
+Let $D_q$ be the $q$th coordinate of $D$ and put
+$f=\sum_{i\geq1}a_it^i$. For a chosen $q_i$, one has
+$D_{q_i}(t)=0$ and $D_{q_i}(a_l)=0$ for $l<i$.
+Applying the finite product rule to
+$f=\sum_{l<N}a_lt^l+t^Ng_N$ gives
+\[
+ D_{q_i}(f)\equiv\sum_{l=i}^{N-1}\delta_{q_i}(a_l)t^l
+                      \pmod{t^N A}\qquad(N>i).
+\]
+Its coefficient at order $i$ is nonzero. Thus $D(f)$ has a nonzero
+coordinate at every $q_i$, contradicting $D(f)\in A^{(J)}$.
+This completes the finite-support argument sketched in
+Grothendieck's scans~024--025 \cite{Grothendieck22}.
+\end{proof}

@@ -1,0 +1,50 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{lemma}
+\label{lemma-closed-power-tower}
+Let $C$ be a commutative topological ring with a directed fundamental
+system of open ideals $(U_\lambda)_{\lambda\in\Lambda}$. Assume that
+$C_\lambda=C/U_\lambda$ is Artinian for every $\lambda$ and that the
+canonical map $C\to\varprojlim_\lambda C_\lambda$ is an isomorphism
+of topological rings.
+Let $J\subset C$ be a closed ideal whose image in every $C_\lambda$
+is nilpotent. Put $J_n=\overline{J^n}$ for $n\geq1$.
+Then $J_1=J$, $J_n^2\subset J_{n+1}$, and
+\[
+ C\longrightarrow\varprojlim_{n\geq1} C/J_n
+\]
+is an isomorphism of topological rings, with the quotient topology on each
+$C/J_n$.
+\end{lemma}
+
+\begin{proof}
+The equality $J_1=J$ is closedness. For every open ideal $U$ of $C$,
+the image of $\overline{J^n}$ in $C/U$ is the image of $J^n$: indeed
+$\overline{J^n}\subset J^n+U$, and the reverse inclusion of images is
+immediate. Products of images of two elements of $J_n$ therefore lie in
+the image of $J^{2n}$. Intersecting the ideals $J^{2n}+U$ over the
+fundamental open ideals gives
+$J_n^2\subset\overline{J^{2n}}\subset\overline{J^{n+1}}=J_{n+1}$.
+
+For every $\lambda$, choose $n(\lambda)$ with
+$J^{n(\lambda)}\subset U_\lambda$. Because $U_\lambda$ is closed,
+$J_{n(\lambda)}\subset U_\lambda$. Thus the $J_n$ eventually lie
+in each fundamental open ideal and $\bigcap_nJ_n=0$, proving
+injectivity of the displayed map.
+
+For surjectivity, choose representatives $c_n\in C$ of a compatible
+family of classes in $C/J_n$. For $m\geq n$ we have
+$c_m-c_n\in J_n$. Modulo any $U_\lambda$, this sequence is
+eventually constant. The eventual values are compatible as $\lambda$
+varies, so they define $c\in C=\varprojlim C_\lambda$. For fixed
+$n$ and any $\lambda$, choose $m\geq n$ large enough to realize the
+eventual value modulo $U_\lambda$. Then
+$c-c_n\in J_n+U_\lambda$. Intersecting over $\lambda$ and using
+closedness of $J_n$ gives $c-c_n\in J_n$. Thus $c$ represents the
+given family.
+
+The displayed bijection is continuous. Conversely, given $U_\lambda$,
+choose $n$ with $J_n\subset U_\lambda$. The open ideal
+$U_\lambda/J_n$ in $C/J_n$ pulls back to $U_\lambda$ in $C$.
+Thus every fundamental open ideal of $C$ is open for the inverse-limit
+topology. This proves the topological assertion.
+\end{proof}

@@ -1,0 +1,43 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{proposition}
+\label{proposition-equation-twist}
+All rings are commutative with identity. We use the quotient
+convention $\mathbf P(E)=\operatorname{Proj}(\operatorname{Sym}E)$,
+with $\pi^*E\to\mathcal{O}_{\mathbf P(E)}(1)$. Negative tensor powers
+of an invertible sheaf mean powers of its dual.
+
+Let $S$ be a scheme, let $E$ be locally free of constant
+rank $N\geq1$, let $M$ be invertible and let $d\geq2$.
+Write $X$ for the equation locus of $\varphi$ and
+$\pi:\mathbf P(E)\to S$ for the projection. A subbundle
+means a locally split inclusion, equivalently a map whose
+form in every residue fibre is nonzero.
+
+A map $\varphi:M\to\operatorname{Sym}^dE$ defines its equation through
+\[
+ \pi^*M\otimes\mathcal{O}_{\mathbf P(E)}(-d)
+       \longrightarrow\mathcal{O}_{\mathbf P(E)}.
+\]
+If $\varphi$ is a subbundle, this identifies its source with
+the ideal sheaf of $X$. On $\mathbf P^1_k$ over a field,
+$\operatorname{Hom}(\mathcal{O}(1),\mathcal{O})=0$, whereas every nonzero
+linear form
+defines a nonzero map $\mathcal{O}(-1)\to\mathcal{O}$.
+\end{proposition}
+
+\begin{proof}
+Compose $\pi^*\varphi$ with the symmetric power of the
+tautological quotient $\pi^*E\to\mathcal{O}(1)$. This gives
+$\pi^*M\to\mathcal{O}(d)$; tensoring by $\mathcal{O}(-d)$ gives the
+displayed map. Its image is the equation ideal by definition.
+In the subbundle case the relative Cartier assertion used in
+Theorem~\ref{theorem-relative-discriminant} shows that the local equation is a
+nonzerodivisor,
+so the map is injective and identifies the ideal with its source.
+Finally,
+$\operatorname{Hom}(\mathcal{O}(1),\mathcal{O})=H^0(\mathbf
+P^1_k,\mathcal{O}(-1))=0$ by
+EGA~III, Proposition 2.1.12 \cite{EGAIIIone}, while a
+nonzero degree-one polynomial yields the stated negative-twist
+map by the same construction.
+\end{proof}

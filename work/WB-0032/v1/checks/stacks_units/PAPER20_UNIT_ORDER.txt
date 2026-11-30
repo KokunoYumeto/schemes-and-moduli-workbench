@@ -1,0 +1,12 @@
+checks/stacks_units/examples-stacks/lemma-homogeneous-classifying.tex
+checks/stacks_units/groupoids/example-nonflat-finite-subgroup.tex
+checks/stacks_units/criteria/theorem-homogeneous-flatness.tex
+checks/stacks_units/bootstrap/lemma-free-general-linear.tex
+checks/stacks_units/groupoids/example-fixed-point-free-not-free.tex
+checks/stacks_units/stacks/theorem-rigid-descent.tex
+checks/stacks_units/examples-stacks/example-infinitesimal-automorphisms.tex
+checks/stacks_units/moduli/proposition-torsor-cocycles.tex
+checks/stacks_units/groupoids/theorem-hopf-torsors.tex
+checks/stacks_units/groupoids/theorem-alpha-p-groupoid.tex
+checks/stacks_units/moduli/proposition-proper-bundle-stack.tex
+checks/stacks_units/moduli/proposition-curve-bundle-stack.tex

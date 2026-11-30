@@ -1,0 +1,51 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{theorem}
+\label{theorem-algebraic-field-universal-artinian-lifting}
+For every algebraic field extension $K/k$ there is an ordinal
+$\lambda$ and a presentation
+\[
+ K\simeq k[T_\alpha\mid\alpha<\lambda]/
+                  (P_\alpha\mid\alpha<\lambda)
+\]
+with the following property. For every Artinian local ring
+$(A,\mathfrak m)$ with a specified identification $A/\mathfrak m=k$,
+and every family
+\[
+ \widetilde P_\alpha\in A[T_\beta\mid\beta<\lambda]
+ \quad\text{with}\quad
+ \widetilde P_\alpha\bmod\mathfrak m=P_\alpha,
+\]
+the algebra
+\[
+ A[T_\beta\mid\beta<\lambda]/
+                  (\widetilde P_\alpha\mid\alpha<\lambda)
+\]
+is flat, and in fact free, as an $A$-module.
+\end{theorem}
+
+\begin{proof}
+Use the presentation in
+Lemma~\ref{lemma-transfinite-triangular-field-presentation}.
+Fix an Artinian base and any family of lifted polynomials
+as in the theorem. For each finite set of indices $E$,
+the quotient
+\[
+ Q_E=A[T_\beta\mid\beta<\lambda]/
+                         (\widetilde P_\alpha\mid\alpha\in E)
+\]
+is free over $A$ by
+Lemma~\ref{lemma-artinian-lifting-finite-polynomial-sequence}.
+The finite sets are directed by inclusion, and
+\[
+ \varinjlim_E Q_E
+ =A[T_\beta\mid\beta<\lambda]/
+                         (\widetilde P_\alpha\mid\alpha<\lambda).
+\]
+The equality holds because every element of the generated
+ideal is a finite sum of multiples of relations. A filtered
+colimit of flat modules is flat, Tag~05UT, and a flat
+module over an Artinian local ring is free, Tag~051G
+\cite{Stacks}. Neither statement requires finite generation
+of the modules or injectivity of the transition maps.
+This proves both assertions for every chosen family of lifts.
+\end{proof}

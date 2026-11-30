@@ -1,0 +1,57 @@
+[
+  {
+    "eid": "E:RESEARCH_SA23:geo-Ka",
+    "path": "source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_K.tex",
+    "statement_first": 15,
+    "statement_last": 25,
+    "proof_first": 26,
+    "proof_last": 37,
+    "file_sha256": "76af80534038a00e2d42b3b39020efcf787a848dcb7ae5920e3325b364df2a1e",
+    "proof_range_sha256": "ef846594166f77e2bda26f718e6a62767fb76c5188ece64f900a7f32e6c03fdb",
+    "read_scope": "Full current research proof source-aware read; no historical rerun"
+  },
+  {
+    "eid": "E:RESEARCH_SA23:geo-Kc",
+    "path": "source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_K.tex",
+    "statement_first": 126,
+    "statement_last": 133,
+    "proof_first": 134,
+    "proof_last": 166,
+    "file_sha256": "76af80534038a00e2d42b3b39020efcf787a848dcb7ae5920e3325b364df2a1e",
+    "proof_range_sha256": "d68c863a4d26ff786eaf1a538c5fdf75d68124b69ae45502ad333ac84987e625",
+    "read_scope": "Full current research proof source-aware read; no historical rerun"
+  },
+  {
+    "eid": "E:RESEARCH_SA23:geo-Kf",
+    "path": "source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_K.tex",
+    "statement_first": 284,
+    "statement_last": 294,
+    "proof_first": 295,
+    "proof_last": 316,
+    "file_sha256": "76af80534038a00e2d42b3b39020efcf787a848dcb7ae5920e3325b364df2a1e",
+    "proof_range_sha256": "3ed18af6a5ae91fa6bc2797d40bc8aa4ecb518082b36c7feff09e0f6b54e740d",
+    "read_scope": "Full current research proof source-aware read; no historical rerun"
+  },
+  {
+    "eid": "E:RESEARCH_SA23:geo-Kd",
+    "path": "source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_K.tex",
+    "statement_first": 170,
+    "statement_last": 175,
+    "proof_first": 176,
+    "proof_last": 183,
+    "file_sha256": "76af80534038a00e2d42b3b39020efcf787a848dcb7ae5920e3325b364df2a1e",
+    "proof_range_sha256": "e8fe765fcd92e4391bf9218926ee2d0755e6c60812e2db2563c816e3c75ebf87",
+    "read_scope": "Full current research proof source-aware read; no historical rerun"
+  },
+  {
+    "eid": "E:RESEARCH_SA23:geo-Kg",
+    "path": "source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_K.tex",
+    "statement_first": 320,
+    "statement_last": 346,
+    "proof_first": 347,
+    "proof_last": 387,
+    "file_sha256": "76af80534038a00e2d42b3b39020efcf787a848dcb7ae5920e3325b364df2a1e",
+    "proof_range_sha256": "5fb83543cd8fc4930372c503c48f3a20321c777650229efeacd4dba2a0289ad1",
+    "read_scope": "Full current research proof source-aware read; no historical rerun"
+  }
+]

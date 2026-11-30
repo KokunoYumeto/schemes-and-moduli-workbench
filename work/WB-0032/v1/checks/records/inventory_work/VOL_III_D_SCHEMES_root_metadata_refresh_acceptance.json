@@ -1,0 +1,20 @@
+{
+  "verified_at_utc": "2026-11-30T09:19:19.025947+00:00",
+  "reader": "root; GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed",
+  "scope": "Whole 355-line refresh helper, complete HANDOFF, refresh receipt and independent verification read; completion artifact entries parsed and verified, not claimed a full prose reading.",
+  "status": "PASS: independently verified metadata refresh accepted",
+  "papers": 19,
+  "statements": 272,
+  "manifest_payloads": 2948,
+  "credit_fields_changed_per_version_and_master": 215,
+  "unchanged_historical_check_row_occurrences": 1109,
+  "changed_metadata_files": 56,
+  "unchanged_workbench_files": 2914,
+  "preserved_current_metadata_files_verified": 155,
+  "earlier_preservation_files_verified": 75,
+  "protected_origin_paths_verified": 362,
+  "new_mathematical_checks_or_closures": 0,
+  "current_workbench_sha256": "fbcbace4548d254ee7a961bfa1d244e1c09ed097e7b08fdb21966835b8745d94",
+  "refresh_receipt_sha256": "5ebe8fba3b6325163263b9f9616dd2da475bd9e3dc74c0167a345e77bef94658",
+  "completion_receipt_sha256": "0581d5afd3ef33c44037ddeb27947d10ba9cf5ac5f717015dc60bf43364b8da1"
+}

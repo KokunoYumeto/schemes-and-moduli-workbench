@@ -1,0 +1,34 @@
+% Original text by this volume; CC0-1.0. Known inputs remain cited.
+\begin{proposition}
+\label{proposition-henselian-flat-local-properness}
+For a closed immersion $i:Z\hookrightarrow X$, write $(H_0)$ for
+bijectivity of $\Gamma(X,\mathcal F)\to\Gamma(Z,i^{-1}\mathcal F)$
+for every sheaf of sets on the small \'etale site of $X$.
+All cohomology and inverse images below are on small \'etale sites.
+In particular, inverse image of an abelian sheaf is not tensor-product
+pullback of a module. A torsion sheaf need not have a uniform exponent.
+
+Let $(A,\mathfrak m)$ be a henselian Noetherian local ring
+with $\dim A>0$. If $X$ is flat, separated and of finite type
+over $A$, and every closed point of $X$ lies in $X_{\mathfrak m}$,
+then $X$ is proper over $A$. In particular this holds under
+$(H_0)$ for the closed fibre.
+Theorem~\ref{theorem-noetherian-henselian-comparison} also applies to every
+separated finite-type scheme over a henselian discrete
+valuation ring whose closed points lie in the closed fibre,
+without a flatness hypothesis.
+\end{proposition}
+
+\begin{proof}
+Every generic point of $X$ maps to a minimal prime of $A$,
+by going down for a flat map. A minimal prime of a
+positive-dimensional local ring is not its maximal ideal.
+Thus $X\setminus X_{\mathfrak m}$ is dense. The proper
+horizontal union $W$ in Theorem~\ref{theorem-noetherian-henselian-comparison}
+has the same underlying
+space as $X$. Universal closedness of $W$ implies universal
+closedness of $X$, because nilpotent thickenings have the same
+underlying space after every base change. Hence $X$ is proper.
+The discrete-valuation-ring assertion is a direct case of
+Theorem~\ref{theorem-noetherian-henselian-comparison}.
+\end{proof}

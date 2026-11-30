@@ -1,0 +1,31 @@
+% Original text by this volume; CC0-1.0. Known inputs remain cited.
+\begin{lemma}
+\label{lemma-local-curve-avoidance}
+Let $(B,\mathfrak m)$ be a Noetherian local domain and let
+$0\ne h\in\mathfrak m$. There is a prime $\mathfrak p\subset B$
+such that $h\notin\mathfrak p$,
+$\dim(B/\mathfrak p)=1$, and
+$\sqrt{\mathfrak p+(h)}=\mathfrak m$.
+\end{lemma}
+
+\begin{proof}
+Put $d=\dim B$, which is finite for a Noetherian local ring
+(Algebra, Proposition~\ref{algebra-proposition-dimension}). Since $B$ is a
+domain and $h\ne0$,
+every chain in $B/(h)$ can be lengthened by the zero prime in
+$B$. Hence $\dim B/(h)\leq d-1$. Choose at most $d-1$
+elements $x_1,\ldots,x_r$ whose images form a system of
+parameters of $B/(h)$. Thus
+$\sqrt{(x_1,\ldots,x_r,h)}=\mathfrak m$.
+Let $\mathfrak p$ be a minimal prime over $(x_1,\ldots,x_r)$.
+The height theorem (Algebra, Lemma~\ref{algebra-lemma-minimal-over-r}) gives
+$\operatorname{ht}\mathfrak p\leq r\leq d-1$, so
+$\mathfrak p\ne\mathfrak m$. If $h$ belonged to $\mathfrak p$,
+the displayed radical equality would imply
+$\mathfrak p=\mathfrak m$, a contradiction. In $B/\mathfrak p$
+the nonzero nonunit $\bar h$ has maximal radical. The principal
+ideal theorem (Algebra, Lemma~\ref{algebra-lemma-minimal-over-1}) therefore
+makes that
+local domain one-dimensional. The radical assertion follows
+from the same parameter ideal.
+\end{proof}

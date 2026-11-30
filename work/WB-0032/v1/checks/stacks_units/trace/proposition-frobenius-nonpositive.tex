@@ -1,0 +1,89 @@
+% Original exposition CC0-1.0; known inputs remain cited.
+\begin{proposition}
+\label{proposition-frobenius-nonpositive}
+Let $E$ be the projective curve over $\mathbf F_3$ with equation
+$y^2z=x^3-xz^2$ and distinguished point $O=(0:1:0)$.
+Then $E$ is an elliptic curve and $\#E(\mathbf F_3)=4$.
+Its degree-one zeta factor is $P_1(T)=1+3T^2$.
+In a complex realization of the degree-one Frobenius polynomial,
+the normalized Frobenius has eigenvalues $i,-i$.
+No nonzero complex scalar multiple of this Frobenius is positive
+for any positive Hilbert inner product.
+
+Write $E[n]=\operatorname{Ker}([n]:E\longrightarrow E)$ for the
+group scheme of $n$-torsion. Then
+$E[3](\overline{\mathbf F}_3)=\{O\}$, but $E[3]$ has scheme
+length nine. Multiplication by four has one geometric fixed
+point, with total fixed-point length nine.
+\end{proposition}
+
+\begin{proof}
+On the affine chart $z=1$, the polynomial $f=y^2-x^3+x$ has
+$\partial f/\partial x=1$. At $z=0$ the only projective point
+is $(0:1:0)$, where the derivative with respect to $z$ of
+$y^2z-x^3+xz^2$ is $y^2+2xz=1$ in the chart $y=1$.
+These statements hold over the algebraic closure as well.
+The Jacobian criterion
+(Algebra, Lemma
+\ref{algebra-lemma-relative-global-complete-intersection-smooth})
+therefore shows that $E$ is a smooth projective plane cubic.
+By Curves, Lemma \ref{curves-lemma-genus-plane-curve}, applied
+also after algebraic base change,
+$H^0(E_{\overline{\mathbf F}_3},\mathcal O)
+=\overline{\mathbf F}_3$ and the genus is one.
+In particular, the base-changed curve is connected.
+The irreducible components of a smooth curve are disjoint,
+so it is geometrically integral. Together with $O$, these
+facts make it an elliptic curve in the convention of
+Introduction to Stacks, Section
+\ref{stacks-introduction-section-preliminary}.
+
+For every $x\in\mathbf F_3$, one has $x^3-x=0$, and $y=0$
+is the unique solution of $y^2=0$. These three affine points
+and $O$ give the first point count.
+For the second count write $\mathbf F_9=\mathbf F_3[i]$,
+where $i^2=-1$. If $x=a+bi$, then $x^3-x=bi$.
+When $b=0$, there are three choices of $x$ and one $y$ each.
+When $b=1$ or $-1$, the two values $i$ and $-i$ are nonzero
+squares, since $(1-i)^2=i$ and $(1+i)^2=-i$.
+Each of the other six values of $x$ therefore has two
+values of $y$. Hence $\#E(\mathbf F_9)=3+12+1=16$.
+
+By Section \ref{trace-section-L-function-constant-sheaf} and
+Lemma \ref{trace-lemma-count-points-projective}, there are two
+degree-one Frobenius eigenvalues $\alpha,\beta$ satisfying
+\[
+\alpha+\beta=1+3-4=0,\qquad
+\alpha^2+\beta^2=1+9-16=-6.
+\]
+It follows that $\alpha\beta=3$ and
+$P_1(T)=(1-\alpha T)(1-\beta T)=1+3T^2$.
+The characteristic polynomial is $X^2+3$, whose complex
+roots are $i\sqrt 3,-i\sqrt 3$.
+After division by $\sqrt 3$ the eigenvalues are $i,-i$.
+Any nonzero scalar multiple still has two opposite nonzero
+eigenvalues. They cannot both be nonnegative real numbers,
+as positivity would require. A change of positive inner
+product does not change the eigenvalues.
+
+The same curve trace formula gives, for every integer $m\geq1$,
+\[
+\#E(\mathbf F_{3^m})=
+\begin{cases}
+3^m+1,&m\text{ odd},\\
+3^m+1-2(-3)^{m/2},&m\text{ even}.
+\end{cases}
+\]
+Each count is congruent to one modulo three.
+Every geometric point is rational over some finite extension.
+A nonzero geometric point killed by three would therefore
+give an element of order three in one of these finite groups,
+contradicting its order. Thus $E[3](\overline{\mathbf F}_3)=\{O\}$.
+By Groupoid Schemes, Proposition
+\ref{groupoids-proposition-review-abelian-varieties} (5),
+the finite group scheme $E[3]$ has degree $3^{2\dim E}=9$.
+Its only point is the rational point $O$, so this degree
+equals its scheme length.
+The fixed-point scheme of $[4]$ is the kernel of $[4]-[1]=[3]$,
+which proves the last assertion.
+\end{proof}

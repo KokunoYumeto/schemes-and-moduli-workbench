@@ -1,0 +1,195 @@
+% AI-produced original exposition; CC0-1.0.
+% Stacks statements and proofs are cited, not copied.
+\begin{proposition}
+\label{proposition-equivariant-second-resolution}
+All topoi are Grothendieck topoi in a fixed universe. Rings are unital
+and may be noncommutative; modules are left modules. Let $\Delta$ have
+objects $[n]=\{0,\ldots,n\}$, $n\geq0$, and weakly increasing maps.
+A simplicial topos $X$ has geometric morphisms
+$X(\alpha):X_n\to X_m$ for $\alpha:[m]\to[n]$.
+Write $v_i:[0]\to[n]$ for vertex $i$, $e_{ij}:[1]\to[n]$ for the
+edge $(i,j)$, and $d_i=X(\delta^i):X_n\to X_{n-1}$ for omission of
+vertex $i$. Edges with $i=j$ are allowed. Put
+$s=X(v_0):X_1\to X_0$ and $t=X(v_1):X_1\to X_0$; the identity
+degeneracy is $\sigma:X_0\to X_1$.
+
+Fix a ring $\mathcal O_0$ on $X_0$ with an invertible equivariant ring
+structure $s^*\mathcal O_0\simeq t^*\mathcal O_0$. Its unit and cocycle
+identities identify the vertex pullbacks on $X_n$ with a cartesian
+ring $\mathcal O_n$. Set $\mathcal{A}_n=\operatorname{Mod}(\mathcal O_n)$. Thus
+every
+$X(\alpha)^*:\mathcal{A}_m\to\mathcal{A}_n$ is exact inverse image with these
+ring
+identifications. There is no separate, potentially nonflat change of
+scalars in this notation. Coherent inverse-image isomorphisms are understood.
+
+The \emph{one-sided pseudo-category axiom} is that, for $n\geq1$, the
+canonical base-change transformation
+\begin{equation}
+\label{equation-equivariant-second-resolution-one-sided}
+ v_n^*s_*\longrightarrow d_{n+1*}e_{n,n+1}^*
+ \qquad(\mathcal{A}_1\longrightarrow\mathcal{A}_n)
+\end{equation}
+is invertible, as is its counterpart on sheaves of sets. Here and below
+$v_i^*$ abbreviates $X(v_i)^*$. The adjoint of this transformation is
+the pulled-back counit of $s^*\dashv s_*$. Specifying the canonical
+transformation is essential: an unrelated isomorphism of functors is
+not this axiom. The additional, \emph{two-sided} axiom would require
+\begin{equation}
+\label{equation-equivariant-second-resolution-two-sided}
+ t^*v_{0*}\longrightarrow e_{01*}d_0^*
+ \qquad(\mathcal{A}_n\longrightarrow\mathcal{A}_1)
+\end{equation}
+to be invertible for all $n\geq1$, and likewise on sets; the maps on
+the right come from $X_{n+1}$. The two-sided condition is not part of the
+one-sided condition.
+
+An equivariant module $M$ is a module $UM\in\mathcal{A}_0$ with an action
+$a^M:s^*UM\to t^*UM$ satisfying the unit and cocycle identities.
+The action need not be invertible. Denote its category by $\mathcal{A}$.
+For $0\leq i\leq j\leq n$ put
+\[
+ M_i^{(n)}=v_i^*UM,\qquad a^M_{ij}=e_{ij}^*a^M.
+\]
+Repeated vertices are included in the identities
+\begin{equation}
+\label{equation-equivariant-second-resolution-action}
+ a^M_{ii}=1,\qquad a^M_{jk}a^M_{ij}=a^M_{ik},\qquad
+ X(\alpha)^*a^M_{ij}=a^M_{\alpha(i),\alpha(j)}.
+\end{equation}
+
+The topos $X$ is \emph{good} if every transition inverse image on sets
+has a left adjoint. The corresponding module inverse images then have
+left adjoints as well. For good $X$, let $\mathcal{B}$ and
+$\mathcal{B}^{\mathrm o}$ be
+the module categories of the first and second total topoi. An object
+of $\mathcal{B}$ has levels $B_n\in\mathcal{A}_n$ and maps
+$X(\alpha)^*B_m\to B_n$; an object of $\mathcal{B}^{\mathrm o}$ has maps
+$B_n\to X(\alpha)^*B_m$. In both cases the composition identities
+are imposed, exactness is levelwise, and there are enough injectives.
+The two nerve functors are
+\begin{align}
+ (NM)_n&=M_n^{(n)}, & (NM)_\alpha&=a^M_{\alpha(m),n},
+\label{equation-equivariant-second-resolution-nerves}
+\\
+ (N^{\mathrm o}M)_n&=M_0^{(n)}, &
+ (N^{\mathrm o}M)_\alpha&=a^M_{0,\alpha(0)}.\notag
+\end{align}
+The maps have the required directions after the cartesian ring
+identifications. Define condition \textup{(I)} by
+\begin{equation}
+\label{equation-equivariant-second-resolution-I}
+ v_n^*:\mathcal{A}_0\longrightarrow\mathcal{A}_n\text{ preserves injectives for
+}n\geq1.
+\end{equation}
+
+For $M,F\in\mathcal{A}$, define a cosimplicial abelian group by
+\begin{align}
+ C^n(M,F)&=\operatorname{Hom}_{\mathcal{A}_n}(M_0^{(n)},F_n^{(n)}),
+\label{equation-equivariant-second-resolution-C}
+\\
+ C(\alpha)(\varphi)&=
+ a^F_{\alpha(m),n}X(\alpha)^*\varphi\,a^M_{0,\alpha(0)}.
+\label{equation-equivariant-second-resolution-C-action}
+\end{align}
+Its differential is the alternating sum of cofaces. The augmentation
+from $\operatorname{Hom}_{\mathcal{A}}(M,F)$ forgets the action.
+
+Complexes are cohomological. We write
+\begin{align}
+ \operatorname{Hom}^r(E,F)&=\prod_p\operatorname{Hom}(E^p,F^{p+r}),&
+ (d\varphi)^p&=d_F\varphi^p-(-1)^r\varphi^{p+1}d_E,
+\label{equation-equivariant-second-resolution-Hom-sign}
+\\
+ E[1]^r&=E^{r+1},&d_{E[1]}&=-d_E.\notag
+\end{align}
+For $f:E\to F$ our cone is
+\begin{equation}
+\label{equation-equivariant-second-resolution-cone}
+ \operatorname{Cone}(f)^r=F^r\oplus E^{r+1},\qquad
+ d(y,x)=(d_Fy+f x,-d_Ex).
+\end{equation}
+The symbols $D$, $D^+$, $D^-$ and $D^b$ denote the derived category
+and its subcategories with, respectively, bounded-below, bounded-above
+and bounded cohomology. Derived Hom is an object of $D(\mathbf{Ab})$.
+
+Assume that $X$ is good, one-sided, and satisfies condition \textup{(I)}.
+
+
+Write $r_n$ and $r_n^{\mathrm o}$ for evaluation in the two
+total module categories. The explicit functors denoted by
+$r_{n!}$ and $r_{n*}^{\mathrm o}$ are
+\begin{align}
+ (r_{n!}L)_m&=\bigoplus_{\alpha:[n]\to[m]}X(\alpha)^*L,
+\label{equation-equivariant-second-resolution-eval-left}
+\\
+ (r_{n*}^{\mathrm o}L)_m&=
+ \prod_{\alpha:[n]\to[m]}X(\alpha)^*L.
+\label{equation-equivariant-second-resolution-eval-right}
+\end{align}
+
+Under \textup{(I)}, an injective $I\in\mathcal{A}$ has an
+injective resolution
+\[
+ N^{\mathrm o}I\longrightarrow R^\bullet(I),\qquad
+ R^n(I)=r_{n*}^{\mathrm o}(v_n^*UI).
+\]
+For every $M\in\mathcal{A}$, its Hom complex is
+$C^\bullet(M,I)$, including the augmentation from
+$\operatorname{Hom}_{\mathcal{A}}(M,I)$.
+\end{proposition}
+\begin{proof}
+The terms are injective by Lemmas~\ref{lemma-equivariant-injectives}
+and~\ref{lemma-equivariant-evaluation-adjoints}. At level $m$ they are
+\begin{equation}
+\label{equation-equivariant-second-resolution-R-strings}
+ R^n(I)_m=
+ \prod_{0\leq j_0\leq\cdots\leq j_n\leq m}I_{j_n}^{(m)}.
+\end{equation}
+At the component $(j_0,\ldots,j_{n+1})$, the coface
+$d^i$ for $i\leq n$ selects the component obtained
+by deleting $j_i$. The last coface selects
+$(j_0,\ldots,j_n)$ and applies $a^I_{j_nj_{n+1}}$.
+Codegeneracies select a component with a repeated
+vertex. The augmentation has components
+$a^I_{0j}:I_0^{(m)}\to I_j^{(m)}$.
+Equation~\eqref{equation-equivariant-second-resolution-action} verifies both
+the
+cosimplicial identities and their compatibility
+with the second-total transitions.
+
+For fixed $m$, let $h^0$ project to the component
+$j=0$. For $n\geq1$, the component of $h^n$ at
+$(j_0,\ldots,j_{n-1})$ is the old component at
+$(0,j_0,\ldots,j_{n-1})$. There is no sign in this
+definition. In $h^{n+1}d^n$, deleting the initial
+zero contributes the identity; all other deletions
+cancel those of $d^{n-1}h^n$, where
+$d^n=\sum_i(-1)^id^i$. This also includes the last
+coface action, since both cancelling terms apply
+the same $a^I_{j_{n-1}j_n}$. Hence
+\[
+ h^{n+1}d^n+d^{n-1}h^n=1,\qquad h^0d^{-1}=1.
+\]
+At $n=0$, these two summands at component $j$ are
+$c_j-a^I_{0j}c_0$ and $a^I_{0j}c_0$.
+This proves the augmented exactness at every level,
+so $R^\bullet(I)$ is an injective resolution.
+
+By \eqref{equation-equivariant-evaluation-adjoints-eval-right-adjunction}, an
+element
+$\varphi\in C^n(M,I)$ corresponds to the family
+whose $\alpha:[n]\to[m]$ component is
+\[
+ M_0^{(m)}\xrightarrow{a^M_{0,\alpha(0)}}M_{\alpha(0)}^{(m)}
+ \xrightarrow{X(\alpha)^*\varphi}I_{\alpha(n)}^{(m)}.
+\]
+Evaluate a coface of this family at the identity
+simplex in degree $n+1$. The result is
+$(NI)_{\delta^i}X(\delta^i)^*\varphi
+(N^{\mathrm o}M)_{\delta^i}$, namely
+\eqref{equation-equivariant-second-resolution-C-action}. The alternating signs
+are
+those of $d^n$. The augmentation gives the
+underlying map at level zero, as required.
+\end{proof}

@@ -1,0 +1,32 @@
+{
+  "tex_sha256": "deec4c88e54c9139a8a7bcbdd3146226620614a02a0d5b8d6d6068f3fff6ac13",
+  "pdf_sha256": "89fd90ece6577131e95222beeffcf2daa12cec7d8b4ff76f8749e968d9a6d678",
+  "bibliography_sha256": "760b629e49f8dce35638287f5aff767101614f039258d306594887b3c003841a",
+  "independent_record_sha256": "bd7ab14ed0d976752e0236dc952007da2e87eb5c6fb6617319b5cbf41a28f941",
+  "independent_self_audit_sha256": "d201c96c5ee8004f56a94ce3b23fbbea9d7fd6cc6b322f1d18d90c642ebffce9",
+  "review_sha256": "fdaa8d0d20692002eab8f74eeeae08d51d22d6d4750de105c3f4e1ca0d021d38",
+  "recorded_at": "2026-11-29T23:29:52.615576+00:00",
+  "root_all_proofs_read": true,
+  "root_original_and_audit_read": true,
+  "whole_expert_and_newcomer_readings_complete": true,
+  "pages": 10,
+  "final_pages_actually_viewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "source_identity_rows_read": 12,
+  "stacks_full_statement_scope_comparisons_read": 25,
+  "visual_inspection_qualification": "Pages 1,2,4,5,6 were actually viewed before the last wording correction and are byte-identical to the final rasters. Final page 3 and pages 7–10 were actually viewed on 29 November 2026 at 23:28–23:30 UTC. A truncated earlier tool output of pages 3,7,8 was excluded and those images were subsequently displayed successfully.",
+  "paper": "XIII",
+  "publication_gate": "PASS",
+  "units": 11,
+  "whole_same_identity_count": 4
+}

@@ -1,0 +1,81 @@
+% Original mathematical exposition; CC0-1.0. Known inputs are cited.
+\begin{theorem}
+\label{theorem-rigid-descent}
+Let $\mathcal C$ be a site with the fiber products used below,
+let $\mathcal F$ be a stack in groupoids on $\mathcal C$, and
+let $U\to S$ be a covering morphism. Suppose
+$\xi\in\mathcal F(U)$ has trivial automorphism sheaf on the
+slice site over $U$, and its two pullbacks to $U\times_S U$
+are locally isomorphic. Then $\xi$ has exactly one descent
+datum, and it is effective. The groupoid of pairs
+$(\eta,u)$ with $\eta\in\mathcal F(S)$ and
+$[external-host-path] with arrows respecting $u$, is equivalent
+to the terminal groupoid. The descended object has trivial
+automorphism sheaf on the slice over $S$.
+
+For a finite Galois extension $L/k$ and an fppf stack of
+groupoids on schemes, it suffices instead to assume
+$\operatorname{Aut}_{\mathcal F(\Spec L)}(\xi)=\{1\}$ and
+$\sigma^*\xi\simeq\xi$ for all
+$\sigma\in\operatorname{Gal}(L/k)$. Then $\xi$ descends to
+$\Spec k$, and its marked descent groupoid is terminal up to
+equivalence. Its automorphism group over $k$ is trivial; this
+weaker hypothesis asserts no triviality of its whole
+automorphism sheaf. Both assertions concern the indicated
+cover, not a least field or ring among possible definitions.
+\end{theorem}
+
+\begin{proof}
+Put $U_2=U\times_S U$ and $U_3=U\times_S U\times_S U$.
+The presheaf of isomorphisms between two objects of a stack is
+a sheaf. Any two isomorphisms with source a pullback of $\xi$
+differ by an automorphism of that pullback, so they are equal.
+Thus the locally given isomorphisms over $U_2$ agree on
+overlaps and glue to a unique map
+$\alpha:p_1^*\xi\simeq p_2^*\xi$. On $U_3$, the maps
+$p_{23}^*\alpha\circ p_{12}^*\alpha$ and $p_{13}^*\alpha$
+have the same source and target, so coincide. The pullback
+along the diagonal is the identity for the same reason.
+Canonical coherence isomorphisms for iterated pullbacks are
+understood in these formulas. This proves both existence and
+uniqueness of the descent datum.
+
+Effectivity in the stack gives $\eta$ and a marking
+$[external-host-path] For two marked descents $(\eta,u)$ and
+$(\eta',u')$, the only possible compatible map after pullback
+is $(u')^{-1}u$. It respects the descent data because both are
+$\alpha$. Full faithfulness of descent gives a unique arrow
+over $S$. The marked groupoid is nonempty with exactly one
+arrow between any two objects, hence is equivalent to the
+terminal groupoid. For any $T\to S$, an automorphism of
+$\eta_T$ becomes the identity over the cover $T\times_S U$.
+Sheaf separation for isomorphisms makes it the identity on
+$T$. This proves the assertion about the automorphism sheaf.
+
+For the finite Galois assertion put $\Gamma=\operatorname{Gal}(L/k)$.
+The Galois decomposition is
+$$
+L\otimes_k L\simeq\prod_{\sigma\in\Gamma}L,
+\qquad a\otimes b\longmapsto(a\sigma(b))_\sigma.
+$$
+On the $\sigma$-component the pullbacks of $\xi$ are $\xi$
+and $\sigma^*\xi$. The assumed isomorphism is unique, since
+its two choices would differ by an automorphism over $L$.
+The triple tensor product is likewise a product of copies of
+$L$, under $a\otimes b\otimes c\mapsto
+(a\sigma(b)\tau(c))_{\sigma,\tau}$. On each component the
+two sides of the cocycle identity are isomorphisms between
+the same conjugates. Pullback by a field automorphism is an
+equivalence, so those conjugates also have trivial
+automorphism groups over $L$. The sides are therefore equal.
+The identity condition follows on the identity component.
+
+Finite disjoint unions are covers by their components, so the
+stack axioms assemble these unique componentwise maps into a
+descent datum. The finite Galois morphism
+$\Spec L\to\Spec k$ is an fppf cover. Effectivity and the
+same marked-morphism argument give its asserted descent and
+uniqueness. An automorphism over $k$ becomes the identity over
+$L$, hence is the identity by sheaf separation. No arbitrary
+nonreduced test scheme occurs in this last uniqueness argument.
+\end{proof}

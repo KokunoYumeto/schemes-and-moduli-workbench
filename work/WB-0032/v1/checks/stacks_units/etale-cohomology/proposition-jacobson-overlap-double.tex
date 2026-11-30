@@ -1,0 +1,63 @@
+% Original text by this volume; CC0-1.0. Known inputs remain cited.
+\begin{proposition}
+\label{proposition-jacobson-overlap-double}
+For a closed immersion $i:Z\hookrightarrow X$, write $(H_0)$ for
+bijectivity of $\Gamma(X,\mathcal F)\to\Gamma(Z,i^{-1}\mathcal F)$
+for every sheaf of sets on the small \'etale site of $X$.
+All cohomology and inverse images below are on small \'etale sites.
+In particular, inverse image of an abelian sheaf is not tensor-product
+pullback of a module. A torsion sheaf need not have a uniform exponent.
+
+Let $(A,\mathfrak m)$ be a strictly henselian local ring,
+let $I\subseteq\mathfrak m$, and let $h\in A$.
+Suppose $U=\operatorname{Spec} A_h$ is nonempty and connected,
+$IA_h\subseteq\operatorname{Jac}(A_h)$, and
+$T=\operatorname{Spec}(A_h/IA_h)$ is disconnected.
+Let $X$ be the double of $\operatorname{Spec} A$ along $U$, and let
+$Z\subset X$ be obtained by doubling $\operatorname{Spec}(A/I)$ along $T$.
+Then $X$ is quasi-compact quasi-separated, $(X,Z)$ satisfies
+$(H_0)$, and for every abelian group $\Lambda$,
+\[
+ H^1(X,\underline\Lambda)=0,\qquad
+ H^1(Z,\underline\Lambda)=\Gamma(T,\underline\Lambda)/\Lambda.
+\]
+A nontrivial clopen partition of $T$ splits off a copy of
+$\Lambda$ in the second group. No domain hypothesis on $A$
+is required.
+\end{proposition}
+
+\begin{proof}
+Every ideal contained in the maximal ideal of a henselian
+local ring is a henselian ideal (More on Algebra,
+Lemma~\ref{more-algebra-lemma-henselian-henselian-pair}).
+Thus the chart pairs
+$(A,I)$ are henselian. For a finite map $Y\to X$, any
+clopen subset of $Y\times_X Z$ extends uniquely to a
+clopen subset over each of the two affine charts, by the
+idempotent criterion for henselian pairs
+(More on Algebra, Lemma~\ref{more-algebra-lemma-characterize-henselian-pair}).
+
+Write $Y\times_X U=\operatorname{Spec} B$, with $B$ finite over $A_h$.
+Every maximal ideal of $B$ contracts to a maximal ideal
+of $A_h$, so $IB\subseteq\operatorname{Jac}(B)$.
+The symmetric difference of the two chartwise extensions
+is clopen in $\operatorname{Spec} B$ and misses $V(IB)$. If it were
+nonempty, its affine clopen component would have a maximal
+point, which is also a maximal point of $\operatorname{Spec} B$ and
+therefore belongs to $V(IB)$. This contradiction proves
+that the extensions agree. They glue uniquely to a clopen
+subset of $Y$.
+The finite-clopen criterion of
+Proposition~\ref{proposition-known-henselian-criteria}
+gives $(H_0)$; its quasi-compactness and quasi-separatedness
+hypotheses hold because the two affine charts have the
+affine intersection $U$.
+
+Both chart rings $A$ and $A/I$ are strictly henselian
+local. Their higher abelian \'etale cohomology vanishes,
+and $U$ is connected. The two Mayer--Vietoris sequences
+are therefore the same difference sequences used in
+Proposition~\ref{proposition-goldman-double}, and give
+the two displayed groups. The evaluation difference on
+two clopen parts gives the stated splitting, as there.
+\end{proof}

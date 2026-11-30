@@ -1,0 +1,71 @@
+% Original exposition CC0-1.0; known inputs remain cited.
+\begin{lemma}
+\label{lemma-finite-coordinate-action-stage}
+Let $S$ be a scheme and let $d\geq0$ be an integer.
+For $n\geq0$ put
+\[
+R_{d,n}=\mathcal{O}_S[t_1,\ldots,t_d]/(t_1,\ldots,t_d)^{n+1},
+\qquad
+G_n=\underline{\operatorname{Aut}}_{\mathrm{aug},\mathcal{O}_S}
+(R_{d,n}).
+\]
+The augmentation sends the variables to zero, and multiplication
+in $G_n$ is composition of algebra automorphisms. In particular,
+$G_0$ is trivial, and every $G_n$ is trivial if $d=0$.
+
+Write $G_\infty=\varprojlim_nG_n$ for the group of
+augmented formal coordinate changes.
+
+Let $\xi$ be an affine $S$-scheme of finite
+type with an algebraic $G_\infty$-action. Zariski locally on $S$ the
+action factors through some $G_n$. If $S$ is quasi-compact, one $n$
+works globally. The same holds for linear actions on finite locally
+free modules.
+\end{lemma}
+
+\begin{proof}
+The case $d=0$ is immediate. Suppose $d>0$ and work over
+$V=\operatorname{Spec} A\subset S$, with $\xi_V=\operatorname{Spec} B$ and
+$G_{n,V}=\operatorname{Spec} H_n$. For $n\geq1$,
+Lemma~\ref{lemma-truncated-coordinate-frames}
+identifies the transitions with polynomial extensions in the higher
+coefficients. In particular,
+\[
+ H_\infty=\varinjlim_nH_n,
+ \qquad H_n\longrightarrow H_\infty
+\]
+is faithfully flat, as is the corresponding inclusion with two
+copies of the coefficient rings. The left action is a left coaction
+\[
+ \delta:B\longrightarrow H_\infty\otimes_AB.
+\]
+Choose finitely many $A$-algebra generators of $B$. Their images lie
+in $H_n\otimes_AB$ for some $n\geq1$. Because
+$H_n\otimes_AB\to H_\infty\otimes_AB$ is injective, every
+relation between those generators already vanishes at level $n$.
+Thus the chosen images define an $A$-algebra map
+$\delta_n:B\to H_n\otimes_AB$. This argument applies to all
+relations individually; finite presentation of $B$ is unnecessary.
+
+The counit identity follows by applying the counit at the finite
+stage. The two sides of coassociativity become equal in
+$H_\infty\otimes_AH_\infty\otimes_AB$; injectivity of
+\[
+ H_n\otimes_AH_n\otimes_AB
+ \longrightarrow H_\infty\otimes_AH_\infty\otimes_AB
+\]
+makes them equal already at level $n$. Since each $H_n$ is a Hopf
+subalgebra of $H_\infty$, these are exactly the action identities
+for $G_n$.
+
+For quasi-compact $S$, choose finitely many affine opens and take
+the maximum of their bounds. On any intersection the resulting
+$G_n$-actions become the given action after pullback along the
+faithfully flat affine morphism $G_\infty\to G_n$. Equality of
+morphisms is detected by this cover, so the local actions agree
+and glue. This argument does not require the intersections to be
+quasi-compact. For a finite locally free module, trivialize it on
+the affine cover and apply the same argument to the finitely many
+entries of its coaction matrix; the linear action identities descend
+by the same injections.
+\end{proof}

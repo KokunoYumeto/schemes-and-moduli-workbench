@@ -1,0 +1,87 @@
+% AI-produced original exposition; CC0-1.0.
+% Stacks statements and proofs are cited, not copied.
+\begin{lemma}
+\label{lemma-equivariant-relative-comparison}
+Complexes are cohomological. We write
+\begin{align}
+ \operatorname{Hom}^r(E,F)&=\prod_p\operatorname{Hom}(E^p,F^{p+r}),&
+ (d\varphi)^p&=d_F\varphi^p-(-1)^r\varphi^{p+1}d_E,
+\label{equation-equivariant-relative-comparison-Hom-sign}
+\\
+ E[1]^r&=E^{r+1},&d_{E[1]}&=-d_E.\notag
+\end{align}
+For $f:E\to F$ our cone is
+\begin{equation}
+\label{equation-equivariant-relative-comparison-cone}
+ \operatorname{Cone}(f)^r=F^r\oplus E^{r+1},\qquad
+ d(y,x)=(d_Fy+f x,-d_Ex).
+\end{equation}
+The symbols $D$, $D^+$, $D^-$ and $D^b$ denote the derived category
+and its subcategories with, respectively, bounded-below, bounded-above
+and bounded cohomology. Derived Hom is an object of $D(\mathbf{Ab})$.
+
+Let $\Phi:\mathcal{A}\to\mathcal D$ be exact and fully faithful between
+abelian categories with enough injectives. Suppose
+\[
+ \operatorname{Ext}^k_{\mathcal D}(\Phi M,\Phi I)=0
+ \quad(M\in\mathcal{A},\ I\text{ injective},\ k>0).
+\]
+Then the canonical map
+${R\operatorname{Hom}}_{\mathcal{A}}(E,F)\to{R\operatorname{Hom}}_{\mathcal
+D}(\Phi E,\Phi F)$ is
+an isomorphism for $E\in D^-(\mathcal{A})$ and $F\in D^+(\mathcal{A})$.
+\end{lemma}
+\begin{proof}
+Take a bounded-above representative $E$ and a bounded-below
+injective representative $I$ of $F$. Choose a quasi-isomorphism
+$\Phi I\to J$ to a bounded-below injective complex in
+$\mathcal D$. The comparison is represented by
+\begin{equation}
+\label{equation-equivariant-relative-comparison-canonical-ordinary}
+ \operatorname{Hom}_{\mathcal{A}}^\bullet(E,I)\longrightarrow
+ \operatorname{Hom}_{\mathcal D}^\bullet(\Phi E,\Phi I)
+ \longrightarrow\operatorname{Hom}_{\mathcal D}^\bullet(\Phi E,J).
+\end{equation}
+The first arrow is an isomorphism by full faithfulness.
+Set $C=\operatorname{Cone}(\Phi I\to J)$. This is bounded below and
+exact, and $C^q=J^q\oplus\Phi I^{q+1}$ has zero positive
+Ext from every $\Phi M$. For $Z^q=\ker d_C^q$, the sequences
+\[
+ 0\longrightarrow Z^q\longrightarrow C^q
+ \longrightarrow Z^{q+1}\longrightarrow0
+\]
+are exact. Start below the bound, where the cycles are zero.
+The long exact Ext sequence gives inductively
+$\operatorname{Ext}^k(\Phi M,Z^q)=0$ for all $q$ and $k>0$.
+The same sequence then shows that Hom from $\Phi M$
+preserves each displayed short exact sequence. Thus
+$\operatorname{Hom}(\Phi M,C^\bullet)$ is exact.
+
+Apply this to $M=E^p$ for every $p$. If $E^p=0$ for
+$p>p_0$ and $C^q=0$ for $q<q_0$, then in total degree
+$r=q-p$ the index $p$ lies between $q_0-r$ and $p_0$.
+There are only finitely many such indices. The bounded
+filtration of this double complex, after shifting its
+two lower bounds, therefore proves
+$\operatorname{Hom}^\bullet(\Phi E,C)$ exact. With the cone convention
+\eqref{equation-equivariant-relative-comparison-cone}, this is the cone of the
+second arrow
+in \eqref{equation-equivariant-relative-comparison-canonical-ordinary}. That
+arrow is a
+quasi-isomorphism, as required.
+
+Bounded-below complexes of injectives are K-injective
+(Derived Categories,
+Lemma~\ref{derived-lemma-bounded-below-injectives-K-injective}): Hom into them
+sends any acyclic
+complex to an acyclic complex. Hence these Hom models
+compute derived Hom. The usual comparison maps between
+injective representatives are unique up to homotopy
+after passing to their common derived object. The
+construction
+\eqref{equation-equivariant-relative-comparison-canonical-ordinary}
+consequently
+represents the nerve-induced map independently of the
+representatives, rather than merely an abstract
+isomorphism between its source and target.
+\end{proof}

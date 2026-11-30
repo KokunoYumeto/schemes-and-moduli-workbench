@@ -1,0 +1,59 @@
+% Original mathematical exposition; CC0-1.0. Known inputs are cited.
+\begin{lemma}
+\label{lemma-homogeneous-classifying}
+Let $S$ be a scheme and let $G\hookrightarrow H$ be a monomorphism
+of sheaves of groups on the fppf site over $S$. Put $Q=H/G$, the
+fppf sheafification of the presheaf of right cosets, and give $Q$
+its left $H$-action. A right torsor means a sheaf locally isomorphic
+to the group with its right regular action on an fppf covering.
+There is an equivalence between right $G$-torsors and pairs $(E,f)$,
+where $E$ is a right $H$-torsor and $f:E\to Q$ satisfies
+$$
+f(eh)=h^{-1}f(e).
+$$
+The arrows on the second side are equivariant maps commuting with
+$f$. The equivalence is natural on arrows and under base change.
+In particular, $BG\simeq[Q/H]$ as stacks of sheaf torsors, without
+a flatness or representability hypothesis on $G$.
+\end{lemma}
+
+\begin{proof}
+Given a right $G$-torsor $P$ over a test scheme $T$, form the
+sheaf quotient
+$$
+E=P\times^G H=(P\times_T H_T)/G_T,
+\qquad (p,h)g=(pg,g^{-1}h).
+$$
+Right multiplication in the second coordinate defines the right
+$H_T$-action. On a cover with a section $p_0$ of $P$, the map
+$[p_0g,h]\mapsto gh$ is an equivariant identification with $H_T$.
+Thus $E$ is an $H_T$-torsor. Set $f([p,h])=h^{-1}G$. Changing the
+representative replaces this value by $h^{-1}gG=h^{-1}G$, so $f$
+is well defined. Moreover $f([p,h]k)=k^{-1}f([p,h])$. An
+equivariant map of $G_T$-torsors induces a map of these pairs.
+
+Conversely, let $(E,f)$ be such a pair and let $P$ be the fiber of
+$f$ over the identity coset $G$. This is a sheaf with a right
+$G_T$-action. Locally choose a section $e_0$ of $E$. The section
+$f(e_0)$ lifts to $h\in H$ after a further fppf cover, because
+$H\to Q$ is an epimorphism of sheaves. Then $e_0h$ belongs to $P$.
+For two sections $p,p'$ of $P$ over any test object, the torsor
+identity for $E$ gives a unique $h$ with $p'=ph$. Equivariance
+gives $h^{-1}G=G$. This equality means locally that $h$ belongs
+to $G$, and this membership descends because $G$ is a subsheaf
+of $H$. Hence $h\in G$. Local existence and this simple
+transitivity show that $P$ is a $G_T$-torsor. Maps of pairs
+restrict to equivariant maps of their fibers.
+
+For the composite starting with $(E,f)$, the map
+$$
+P\times^G H\longrightarrow E,\qquad [p,h]\longmapsto ph
+$$
+is well defined and respects both the $H$-action and the map to
+$Q$. It is an isomorphism on a cover with a section of $P$, hence
+globally. For the other composite use $p\mapsto[p,1]$. A local
+representative $[p,h]$ in the identity fiber has $h\in G$ and
+equals $[ph,1]$, which supplies its inverse. These isomorphisms
+are natural in all arrows and commute with base change. They
+give the asserted equivalence of stacks.
+\end{proof}

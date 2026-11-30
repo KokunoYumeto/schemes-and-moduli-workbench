@@ -1,0 +1,36 @@
+% AI-produced original exposition; CC0-1.0. Stacks text is cited, not copied.
+\begin{lemma}
+\label{lemma-derived-stars}
+All topoi in this statement are Grothendieck topoi and all index
+categories are small in a fixed universe. Rings are unital, possibly
+noncommutative; modules are left modules and flatness is tested against
+right modules. An essential geometric morphism is one whose inverse
+image on objects has a left adjoint. A punctual topos is equivalent
+to $\Set$.
+
+Let $R$ be a ring and let $C,D$ be small
+pointed star categories: their only nonidentity arrows are $a\to *$
+to a terminal object $*$. Let $f:C\to D$ preserve $*$ and let
+$V:C\to\operatorname{Mod}(R)$ be covariant. Then
+\[
+ (\operatorname{Lan}_fV)(*)=V(*),\qquad
+ (\operatorname{Lan}_fV)(a)=\bigoplus_{[external-host-path]
+ \quad(a\ne *).
+\]
+This left adjoint is exact and preserves objects that are flat
+at every object of the category.
+\end{lemma}
+\begin{proof}
+The comma category $(f\downarrow *)$ has terminal object
+$(*,\id)$, so its colimit is $V(*)$. For $a\ne *$,
+the comma category $(f\downarrow a)$ is the discrete set
+of objects with image $a$. These are the two displayed
+formulas. The structure map to $V(*)$ is the sum of the
+maps $V(x)\to V(*)$.
+Tensor products and exactness in these diagram categories
+are evaluated at objects. A flat diagram therefore has
+flat values: necessity follows by testing against constant
+diagrams of right modules, and sufficiency follows
+pointwise. Exactness of sums and preservation of flatness
+under sums prove the last assertion.
+\end{proof}

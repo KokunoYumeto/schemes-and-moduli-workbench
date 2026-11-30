@@ -1,0 +1,41 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{proposition}
+\label{proposition-integer-valued-tensor-biring-plethory}
+Let $D$ be a one-dimensional Noetherian local domain whose
+integral closure in $\operatorname{Frac}(D)$ is finite over $D$
+and local. Put
+$\operatorname{Int}(D^n)=
+\{f\in\operatorname{Frac}(D)[X_1,\ldots,X_n]:f(D^n)\subseteq D\}$.
+The canonical maps, given by multiplication in disjoint variables,
+\[
+ \operatorname{Int}(D)^{\otimes_D n}\longrightarrow\operatorname{Int}(D^n)
+\]
+are isomorphisms for all $n\geq1$. There is a unique $D$-$D$-biring
+structure on $\operatorname{Int}(D)$ for which
+$D[X]\hookrightarrow\operatorname{Int}(D)$ is a
+biring homomorphism. This extends uniquely to a $D$-plethory with
+unit $D[X]\hookrightarrow\operatorname{Int}(D)$ and ordinary polynomial
+composition.
+Here compatibility means that $D[X]\to\operatorname{Int}(D)$
+preserves the biring operations. A $D$-$D$-biring is a $D$-algebra
+whose represented functor on $D$-algebras lifts from sets to
+$D$-algebras; a $D$-plethory is a monoid for their composition product.
+\end{proposition}
+
+\begin{proof}
+For a domain with free $\operatorname{Int}(D)$, the canonical tensor maps are
+isomorphisms by Elliott's tensor theorem, explicitly recalled in
+\cite[p.~15, paragraph preceding Proposition~5.4]{Elliott2011Bases}.
+Freeness follows from
+Proposition~\ref{proposition-integer-valued-finite-local-normalization}.
+Elliott's biring theorem then supplies
+the unique structure compatible with $D[X]$;
+see \cite[Theorem~4 and Corollary~5, pp.~54--55]{Elliott2010}.
+The isomorphism for two variables identifies its coaddition and
+comultiplication with $f(X+Y)$ and $f(XY)$, and evaluation at $0$, $1$
+and elements of $D$ gives the counits and scalar operations.
+All hypotheses of the cited theorem are satisfied by the tensor
+isomorphisms. Finally \cite[Proposition~13, p.~57]{Elliott2010}
+extends this compatible biring uniquely to a plethory, with ordinary
+polynomial substitution. These are applications of the cited known theorems.
+\end{proof}

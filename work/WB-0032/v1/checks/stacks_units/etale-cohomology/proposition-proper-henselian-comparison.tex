@@ -1,0 +1,33 @@
+% Original text by this volume; CC0-1.0. Known inputs remain cited.
+\begin{proposition}
+\label{proposition-proper-henselian-comparison}
+For a closed immersion $i:Z\hookrightarrow X$, write $(H_0)$ for
+bijectivity of $\Gamma(X,\mathcal F)\to\Gamma(Z,i^{-1}\mathcal F)$
+for every sheaf of sets on the small \'etale site of $X$.
+All cohomology and inverse images below are on small \'etale sites.
+In particular, inverse image of an abelian sheaf is not tensor-product
+pullback of a module. A torsion sheaf need not have a uniform exponent.
+
+Let $(A,I)$ be a henselian ring pair and let $Y$ be proper over $A$.
+Put $Y_0=Y\times_A A/I$. Then $(Y,Y_0)$ satisfies $(H_0)$.
+Restriction is an isomorphism on cohomology for every torsion
+abelian \'etale sheaf and in every degree.
+\end{proposition}
+
+\begin{proof}
+The assertion $(H_0)$ is precisely \'Etale Cohomology,
+Lemma~\ref{etale-cohomology-lemma-h0-proper-over-henselian-pair}.
+The cohomological assertion is the abelian case of
+\cite[Corollary~2.34]{HHW2024}, which allows any henselian
+ring pair and proper scheme over it. More explicitly, apply
+that theorem to the Eilenberg--MacLane sheaf $K(\mathcal F,q)$.
+Every torsion abelian sheaf on a quasi-compact quasi-separated
+scheme is a filtered colimit of constructible abelian sheaves
+(\'Etale Cohomology,
+Lemma~\ref{etale-cohomology-lemma-torsion-colimit-constructible}); consequently
+$K(\mathcal F,q)$ is
+a torsion sheaf of spaces in the sense of their Definition~1.9.
+Taking connected components of the equivalence of section
+spaces gives the stated cohomology isomorphism. This includes
+torsion sheaves without a uniform annihilator.
+\end{proof}

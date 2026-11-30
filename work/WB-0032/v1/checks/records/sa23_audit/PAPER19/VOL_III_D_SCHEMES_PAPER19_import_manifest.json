@@ -1,0 +1,291 @@
+{
+  "status": "READY: actual recorded events only",
+  "recorded_at": "2026-11-30T08:19:31.767633+00:00",
+  "paper_sha256": "f69fa49d2171bd4457001b45a4821950c5a0cdd42b67a8cea4962afc59528471",
+  "own_events": 43,
+  "external_events": 90,
+  "total_events": 133,
+  "types": {
+    "independent-re-proof": 5,
+    "other": 12,
+    "targeted-proof-check": 116
+  },
+  "original_statement_only_reproofs": 5,
+  "historical_events_in_current_CHECK_EVENTS": 0,
+  "historical_index_checks_separate": 10,
+  "source_files": [
+    {
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_exposure_log.md",
+      "sha256": "07c7418d3ef0bf3832abda39dba3ebeab8b7a2310308b9ba557a3681f3292edf"
+    },
+    {
+      "path": "records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/VOL_III_D_SCHEMES_19_V1_V2_delta.diff",
+      "sha256": "97ae096bbd0d3454b3d6450d160a39a1d805bba4d109e6a3ad0781071da6330c"
+    },
+    {
+      "path": "records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/VOL_III_D_SCHEMES_19_V2_V3_delta.diff",
+      "sha256": "08d9c5ff5a46dfcf771f65b1ea46dde0fc032bccec5c59ccd52868241ee8675e"
+    },
+    {
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/VOL_III_D_SCHEMES_19_actual_CHECK_EVENTS.tsv",
+      "sha256": "4631b8bc9292e5590c98da130891f154bdd869024f0cafcdbf10062f6de2a6b3"
+    },
+    {
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/VOL_III_D_SCHEMES_19_export_review.md",
+      "sha256": "4c45037488528cfd9c654d4f7892d475a730fdfc145552e2e23069df62bb2e6a"
+    },
+    {
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/VOL_III_D_SCHEMES_19_native_SHA256SUMS.txt",
+      "sha256": "b34212123b55e167b5fc39e2fc8789fc2076cdd3de6f69658f07cf43b17c9aef"
+    },
+    {
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/VOL_III_D_SCHEMES_19_native_compile.json",
+      "sha256": "391fde50a999cfe3d821e49533c596fc3cc85a921f91c8bbdea608420b08acc3"
+    },
+    {
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/VOL_III_D_SCHEMES_19_native_final_receipt.json",
+      "sha256": "905c8243e4a97d36252a275dfb098692205fcf413c90da451a8f4ea30361771a"
+    },
+    {
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/VOL_III_D_SCHEMES_19_native_validation.json",
+      "sha256": "d06e21f3a46a70ff0652c839ad1c06e38f45f0996439c2375f5289f2523a2656"
+    },
+    {
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/lemma-equivariant-essential-image.tex",
+      "sha256": "c6b73ae7a6c22f436275bc5bfddf9c98e8eeccd093f646e7b3267d9e44054d66"
+    },
+    {
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_exports/native/sites-cohomology/proposition-equivariant-first-resolution.tex",
+      "sha256": "3685beb41c3c4874e1f5a58eefd806df68a1220d243b01fbf67ba0f2b40d6855"
+    },
+    {
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_full_review/VOL_III_D_SCHEMES_19_full_review.json",
+      "sha256": "5b012a10d33cb0ed636ff6814639b2438d17eeb5e7b6faf7ab0ea9f0239db7b6"
+    },
+    {
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_full_review/VOL_III_D_SCHEMES_19_full_review_CHECK_EVENTS.tsv",
+      "sha256": "a30cb951d4178dc2cbc19bf1afae3c7e0b2725858685f2b04d0d7052b0c15540"
+    },
+    {
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_full_review/VOL_III_D_SCHEMES_19_full_review_SHA256SUMS.txt",
+      "sha256": "e54127f600e7e777a016f87ded6155898914066b8c022462745ff556db78bbbb"
+    },
+    {
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_full_review/VOL_III_D_SCHEMES_19_full_review_receipt.json",
+      "sha256": "21d06b28c1a29755dc7d55464ec072eb36637a80fefb4092891392050ae57ba9"
+    },
+    {
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/VOL_III_D_SCHEMES_19_successor_CHECK_EVENTS.tsv",
+      "sha256": "494cad2a4a6c02427ef2b233e057091bfc35d7886e5c6dcbcc6f11002fde26f5"
+    },
+    {
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/VOL_III_D_SCHEMES_19_successor_SHA256SUMS.txt",
+      "sha256": "b77073e555a31019bcc8d4264ffa1b9f0c1090c622e271b1a0e09dfb9f0c5ec7"
+    },
+    {
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/VOL_III_D_SCHEMES_19_successor_change_manifest.json",
+      "sha256": "5b9cca0df221adb45a5393cb5e62f59c3ebfb423b001d510a20f0db360f94153"
+    },
+    {
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/VOL_III_D_SCHEMES_19_successor_compile.json",
+      "sha256": "fd80dea7b548d3d9095bce21ae72f6fbc578932d431c336a62219e9a1e4a40ac"
+    },
+    {
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/VOL_III_D_SCHEMES_19_successor_final_receipt.json",
+      "sha256": "b6597ad258a1d0085e27c2e3c704da61bfb86624088c6e260281c0e879813bf6"
+    },
+    {
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_native_successor/VOL_III_D_SCHEMES_19_successor_verification.json",
+      "sha256": "b4c733051afe211d4bfd69b713943405a81b7a68948dd081f5ef11694e450bc2"
+    },
+    {
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_original_reconstruction.md",
+      "sha256": "3efdb63e49ca056f15f8ada5ff0b6c171d91a5a12a67d76dd2c6329636ac86c3"
+    },
+    {
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_source_aware_comparison.md",
+      "sha256": "23c2aaa281e1b5af0d0ab5c24f913ec7299a876fed2bd449b3e3b3f20983e4a1"
+    },
+    {
+      "path": "checks/records/coinduction_blind/VOL_III_D_SCHEMES_19_source_aware_exposure_log.md",
+      "sha256": "d56352951e2449081dde1a083e0dd8c4756bde90851f737c10a14fa6f69f9deb"
+    },
+    {
+      "path": "checks/records/paper19_root/VOL_III_D_SCHEMES_19_root_V3_visual_and_delta_review.json",
+      "sha256": "99dc02c3f5b345be31042ddde5bf4fedd3dc8dd88d20f9ad6eaa2d37a097807b"
+    },
+    {
+      "path": "checks/records/paper19_root/VOL_III_D_SCHEMES_19_root_actual_events.tsv",
+      "sha256": "7581a621934d53b6957347f99f2543a66f86cbbf9a5bb54c9ba3e6d3883498a0"
+    },
+    {
+      "path": "checks/records/paper19_root/VOL_III_D_SCHEMES_19_root_errata_adjudication.json",
+      "sha256": "b3c0e17ae7953fc6b554d827d0fa1eaf07d327c46a517d2e6622db2bcc1f334e"
+    },
+    {
+      "path": "checks/records/paper19_root/VOL_III_D_SCHEMES_19_root_erratum_08Q8_adjudication.json",
+      "sha256": "4aa91b43925f5712d2e476d492c4dcf9fea756006ee5ef0e45a7006c66fe92ff"
+    },
+    {
+      "path": "checks/records/paper19_root/VOL_III_D_SCHEMES_19_root_later_audit_acceptance.json",
+      "sha256": "7bf727797d7e08cb3710e5b8dce4ee3f2db43be43794eca76e35e173854a6477"
+    },
+    {
+      "path": "checks/records/paper19_root/VOL_III_D_SCHEMES_19_root_literature_addendum.md",
+      "sha256": "1f48f7e5c16c7e70690f12d296331d264c23b72266babbdc99a3bf1a36837804"
+    },
+    {
+      "path": "checks/records/paper19_root/VOL_III_D_SCHEMES_19_root_native_actual_events.tsv",
+      "sha256": "ceb5e9206e5f10ae5d87de5794317f5c587611171f44428fb65747ce53464fcc"
+    },
+    {
+      "path": "checks/records/paper19_root/VOL_III_D_SCHEMES_19_root_native_delta_acceptance.json",
+      "sha256": "8031e0e61707a2c0fba674ae8ce7a0ec40c1c92315053f9a489d4eb76197fb2e"
+    },
+    {
+      "path": "checks/records/paper19_root/VOL_III_D_SCHEMES_19_root_native_initial_review.json",
+      "sha256": "2920ce6ea648def693138df15b51a60a42dcd577522252cbfe0d46e0b8d6aa32"
+    },
+    {
+      "path": "checks/records/paper19_root/VOL_III_D_SCHEMES_19_root_original_review.json",
+      "sha256": "74d06158d9351cc348773aea9a95c34f6a05b9ca25c244511b29e49ade125c54"
+    },
+    {
+      "path": "checks/records/paper19_root/VOL_III_D_SCHEMES_19_root_source_identity_acceptance.json",
+      "sha256": "51516d93f9b22a9811c6a0067ece7e86cd698fd46d7af6b4a26900073d972674"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_approved_errata_v3.tsv",
+      "sha256": "8897ec13d1330a80e7db6ddef8071c31b921b0b9f56a25e03c28021994c853a4"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_delta_events_v2.tsv",
+      "sha256": "78cb787be595502bc1f72d8d2f225bace6c7f5459ac985236c2ae9ca72e12423"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_delta_events_v3.tsv",
+      "sha256": "b2791cb6c40615ac9e3f87379c5d5d453adddfa03f115bb7805a546603384f47"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_delta_receipt_v2.json",
+      "sha256": "8f889c2385e6aee2a2eaedf96191ba0d69377c147a0497e3e49e8e49cc0c6605"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_delta_receipt_v3.json",
+      "sha256": "f6a3bd0ef7247beb22d943d578ebe17c748e77fe976911d8bf3db072e30e72cc"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_delta_review_v2.md",
+      "sha256": "3dfeb7255ecd268009e2457c0d83cb8931b292c459549f98d43963d60e84b11f"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_delta_review_v3.md",
+      "sha256": "0064daec0af1af7c6bd1c3dce6d1aa64b213a6d6ecceb09c5fa89876374c8041"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_expert_review_v1.md",
+      "sha256": "b1ee9dc278aa8d23686b5b282b3f1e5f896086b5bc4e3613bdf081c72cc940b1"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_identity_map_v3.tsv",
+      "sha256": "0f525a143a8db7bddcdff347bbb7b66ad006497ce4cfd0d2373c1201bad796e8"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_identity_review_v3.md",
+      "sha256": "80e6a88aba16a6ec33b13e9e7fdec6b6e21ffa5a5c5e2b4d1f076ed0fd346144"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_index_metadata.json",
+      "sha256": "8fb38a178e0769061e31306ac42cc50e99fa8b9a46b44297a9b339190df43b2a"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_native_initial_reference_gate.json",
+      "sha256": "2549d76b5362bb97b1919465253bef69ddaeb078cb78019275d2fbe7c906af99"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_native_validation.json",
+      "sha256": "2e0668b2d3b053cb7cba211b44d8a6fe975cac62b9640617e643f5ab4f237b8e"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_newcomer_review_v1.md",
+      "sha256": "d941c034503ca422fd1f0626ccdf828a2565a7a3548013dae7f5a20cc725c02e"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_occurrence_receipt.json",
+      "sha256": "5c58eb1b91757fe88f2e83da3126d8b6483a4b1d7b44486a43fda71072766aa0"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_paper_review_events_v1.tsv",
+      "sha256": "89886ff054879460f7c3c26cfa83c7c512919c12f691b3c42dedd877c300d6c0"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_paper_review_receipt_v1.json",
+      "sha256": "b288deec2d70ee462268e1b81587985f4cea7b698f89aea54a721d78ba88c250"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_primary_read_events.tsv",
+      "sha256": "209154a17227afbf6fdc9441efd1da6610bb38c633d7f71dc1b7a2beefb6b990"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_primary_stage_receipt.json",
+      "sha256": "541f267d8f43503f10a91be13c7455d638b1ae10f54d4b8e5f59459118b97eaa"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_source_proof_checks.tsv",
+      "sha256": "dac06c5149fd914ed93b83b82e0d5437767155603cbccd6710f1fe29b2ad475d"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_source_stage_receipt.json",
+      "sha256": "e958e67c008a25f7fe060427a986338ef0635507deac6c007164196222dc629a"
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_stacks_full_comparisons_v3.tsv",
+      "sha256": "d77d69e3c9f70a3b3bdfe58d6c006037f48461595a5e6d00cc6cc55806d83095"
+    },
+    {
+      "path": "research_cache/paper19/IllusieZheng1305.0365v5/quillen.tex",
+      "sha256": "b25c54aea88f96bc653c8ac8d8a618c2cdccf6f04bd41d51e23ffbb908d117f3"
+    },
+    {
+      "path": "research_cache/paper19/OpenAIHikita2026/README.md",
+      "sha256": "4702059fc4da399444e8cf588ada4e87812450de2037d5a93c55c989e63ca504"
+    },
+    {
+      "path": "research_cache/paper19/OpenAIHikita2026/introduction.tex",
+      "sha256": "e33c1de4f8e5388ddffa044b094467ceb9c46d49be7937d834fe76f883cbb7ca"
+    },
+    {
+      "path": "research_cache/paper19/Spaltenstein1988.pdf",
+      "sha256": "481847b39d04c874eec67b2267ce38f7b0c5c7f6c2e58249fc48b5e3a28de99d"
+    },
+    {
+      "path": "research_cache/paper19/cohomology-of-equivariant-modules.md",
+      "sha256": "879f253201d9bc6a58f3e5d5659dfbbed3c9124a84354bbdb47168466de6c224"
+    },
+    {
+      "path": "research_cache/paper19/equivariant-sheaves-on-simplicial-topoi.md",
+      "sha256": "49b1323ff01007d105939befca3c49c23b8eac4b5b7259138423ebc3ec4f2e46"
+    },
+    {
+      "path": "research_cache/paper19/mixed-hom-complexes-and-ext-groups-of-equivariant-modules.md",
+      "sha256": "423c794cec5c64db441e9fa63c622d0b45db9251ab94a08de06b730f4936750d"
+    },
+    {
+      "path": "research_cache/paper19/nerves-of-induced-and-coinduced-modules.md",
+      "sha256": "9baa03505700cd65d100f2a843b6ea2962e9051626779c833c3c38a193da565f"
+    },
+    {
+      "path": "source/latex_sources/SGA4_FR/current/04/04.tex",
+      "sha256": "8e65a0605a3505b829a6c14ccc40f74b5414f1eefdb328f40f461be24b2460b5"
+    },
+    {
+      "path": "source/returns/OQ1022/Q28-solution.md",
+      "sha256": "87c72aba4debd5da8c6e09b9e0bdba54b434c7b5afe936859cd91dd087fc50a2"
+    }
+  ],
+  "unresolved_record_locators": [],
+  "normalization_receipt_sha256": "a5ade11be34da8c97bc770d8c32301ae9e08d5f4f508db6742236a5fc9b47c77",
+  "own_table_sha256": "9313fe753a8c5a2f9774b3c0d2f21fa2bc2c07a2a74bb3066c3615b07e604edc",
+  "external_table_sha256": "eec845c239c946c36b32ee100db7a7b41dfca84d1b9d95e44a8fe803d405fb7b",
+  "central_mutations": 0
+}

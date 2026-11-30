@@ -1,0 +1,19 @@
+native_label	dependency_kind	dependency	long_label	locator	proof_role
+theorem-homogeneous-flatness	native_unit	lemma-homogeneous-classifying		local complete unit	explicit proof reference
+theorem-homogeneous-flatness	native_unit	example-nonflat-finite-subgroup		local complete unit	explicit proof reference
+theorem-homogeneous-flatness	stacks	stacks:06PH	bootstrap-lemma-quotient-free-action	attached pinned source a04446e	exact cited known input
+theorem-homogeneous-flatness	stacks	stacks:06FI	criteria-theorem-flat-groupoid-gives-algebraic-stack	attached pinned source a04446e	exact cited known input
+theorem-homogeneous-flatness	stacks	stacks:06PL	criteria-lemma-BG-algebraic	attached pinned source a04446e	exact cited known input
+lemma-free-general-linear	stacks	stacks:06PH	bootstrap-lemma-quotient-free-action	attached pinned source a04446e	exact cited known input
+proposition-torsor-cocycles	stacks	stacks:03AJ	sites-cohomology-lemma-torsors-h1	attached pinned source a04446e	exact cited known input
+proposition-torsor-cocycles	outside	cite:OpenMathsQuotients2026		Proposition 6.2 and Theorem 7.1, Sections 6 and 7	exact known-source deduction or object-classification input; source read
+theorem-hopf-torsors	stacks	stacks:0245	descent-lemma-affine	attached pinned source a04446e	exact cited known input
+theorem-hopf-torsors	stacks	stacks:05B2	descent-lemma-finite-locally-free-descends	attached pinned source a04446e	exact cited known input
+theorem-alpha-p-groupoid	native_unit	theorem-hopf-torsors		local complete unit	explicit proof reference
+theorem-alpha-p-groupoid	stacks	stacks:03P2	etale-cohomology-theorem-zariski-fpqc-quasi-coherent	attached pinned source a04446e	exact cited known input
+theorem-alpha-p-groupoid	stacks	stacks:01XB	coherent-lemma-quasi-coherent-affine-cohomology-zero	attached pinned source a04446e	exact cited known input
+theorem-alpha-p-groupoid	stacks	stacks:03AJ	sites-cohomology-lemma-torsors-h1	attached pinned source a04446e	exact cited known input
+proposition-proper-bundle-stack	stacks	stacks:06PL	criteria-lemma-BG-algebraic	attached pinned source a04446e	exact cited known input
+proposition-proper-bundle-stack	stacks	stacks:0245	descent-lemma-affine	attached pinned source a04446e	exact cited known input
+proposition-proper-bundle-stack	outside	cite:HallRydh2019Hom		Theorem 1.2, printed page 1634, including part (iii)	exact known-source deduction or object-classification input; source read
+proposition-curve-bundle-stack	outside	cite:HeinlothSchmitt2010		Proposition 2.1.1 and standing assumptions, printed page 426	exact known-source deduction or object-classification input; source read

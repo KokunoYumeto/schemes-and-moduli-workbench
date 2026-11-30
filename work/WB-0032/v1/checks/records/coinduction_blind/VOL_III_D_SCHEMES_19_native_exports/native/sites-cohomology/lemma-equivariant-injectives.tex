@@ -1,0 +1,171 @@
+% AI-produced original exposition; CC0-1.0.
+% Stacks statements and proofs are cited, not copied.
+\begin{lemma}
+\label{lemma-equivariant-injectives}
+All topoi are Grothendieck topoi in a fixed universe. Rings are unital
+and may be noncommutative; modules are left modules. Let $\Delta$ have
+objects $[n]=\{0,\ldots,n\}$, $n\geq0$, and weakly increasing maps.
+A simplicial topos $X$ has geometric morphisms
+$X(\alpha):X_n\to X_m$ for $\alpha:[m]\to[n]$.
+Write $v_i:[0]\to[n]$ for vertex $i$, $e_{ij}:[1]\to[n]$ for the
+edge $(i,j)$, and $d_i=X(\delta^i):X_n\to X_{n-1}$ for omission of
+vertex $i$. Edges with $i=j$ are allowed. Put
+$s=X(v_0):X_1\to X_0$ and $t=X(v_1):X_1\to X_0$; the identity
+degeneracy is $\sigma:X_0\to X_1$.
+
+Fix a ring $\mathcal O_0$ on $X_0$ with an invertible equivariant ring
+structure $s^*\mathcal O_0\simeq t^*\mathcal O_0$. Its unit and cocycle
+identities identify the vertex pullbacks on $X_n$ with a cartesian
+ring $\mathcal O_n$. Set $\mathcal{A}_n=\operatorname{Mod}(\mathcal O_n)$. Thus
+every
+$X(\alpha)^*:\mathcal{A}_m\to\mathcal{A}_n$ is exact inverse image with these
+ring
+identifications. There is no separate, potentially nonflat change of
+scalars in this notation. Coherent inverse-image isomorphisms are understood.
+
+The \emph{one-sided pseudo-category axiom} is that, for $n\geq1$, the
+canonical base-change transformation
+\begin{equation}
+\label{equation-equivariant-injectives-one-sided}
+ v_n^*s_*\longrightarrow d_{n+1*}e_{n,n+1}^*
+ \qquad(\mathcal{A}_1\longrightarrow\mathcal{A}_n)
+\end{equation}
+is invertible, as is its counterpart on sheaves of sets. Here and below
+$v_i^*$ abbreviates $X(v_i)^*$. The adjoint of this transformation is
+the pulled-back counit of $s^*\dashv s_*$. Specifying the canonical
+transformation is essential: an unrelated isomorphism of functors is
+not this axiom. The additional, \emph{two-sided} axiom would require
+\begin{equation}
+\label{equation-equivariant-injectives-two-sided}
+ t^*v_{0*}\longrightarrow e_{01*}d_0^*
+ \qquad(\mathcal{A}_n\longrightarrow\mathcal{A}_1)
+\end{equation}
+to be invertible for all $n\geq1$, and likewise on sets; the maps on
+the right come from $X_{n+1}$. The two-sided condition is not part of the
+one-sided condition.
+
+An equivariant module $M$ is a module $UM\in\mathcal{A}_0$ with an action
+$a^M:s^*UM\to t^*UM$ satisfying the unit and cocycle identities.
+The action need not be invertible. Denote its category by $\mathcal{A}$.
+For $0\leq i\leq j\leq n$ put
+\[
+ M_i^{(n)}=v_i^*UM,\qquad a^M_{ij}=e_{ij}^*a^M.
+\]
+Repeated vertices are included in the identities
+\begin{equation}
+\label{equation-equivariant-injectives-action}
+ a^M_{ii}=1,\qquad a^M_{jk}a^M_{ij}=a^M_{ik},\qquad
+ X(\alpha)^*a^M_{ij}=a^M_{\alpha(i),\alpha(j)}.
+\end{equation}
+
+The topos $X$ is \emph{good} if every transition inverse image on sets
+has a left adjoint. The corresponding module inverse images then have
+left adjoints as well. For good $X$, let $\mathcal{B}$ and
+$\mathcal{B}^{\mathrm o}$ be
+the module categories of the first and second total topoi. An object
+of $\mathcal{B}$ has levels $B_n\in\mathcal{A}_n$ and maps
+$X(\alpha)^*B_m\to B_n$; an object of $\mathcal{B}^{\mathrm o}$ has maps
+$B_n\to X(\alpha)^*B_m$. In both cases the composition identities
+are imposed, exactness is levelwise, and there are enough injectives.
+The two nerve functors are
+\begin{align}
+ (NM)_n&=M_n^{(n)}, & (NM)_\alpha&=a^M_{\alpha(m),n},
+\label{equation-equivariant-injectives-nerves}
+\\
+ (N^{\mathrm o}M)_n&=M_0^{(n)}, &
+ (N^{\mathrm o}M)_\alpha&=a^M_{0,\alpha(0)}.\notag
+\end{align}
+The maps have the required directions after the cartesian ring
+identifications. Define condition \textup{(I)} by
+\begin{equation}
+\label{equation-equivariant-injectives-I}
+ v_n^*:\mathcal{A}_0\longrightarrow\mathcal{A}_n\text{ preserves injectives for
+}n\geq1.
+\end{equation}
+
+For $M,F\in\mathcal{A}$, define a cosimplicial abelian group by
+\begin{align}
+ C^n(M,F)&=\operatorname{Hom}_{\mathcal{A}_n}(M_0^{(n)},F_n^{(n)}),
+\label{equation-equivariant-injectives-C}
+\\
+ C(\alpha)(\varphi)&=
+ a^F_{\alpha(m),n}X(\alpha)^*\varphi\,a^M_{0,\alpha(0)}.
+\label{equation-equivariant-injectives-C-action}
+\end{align}
+Its differential is the alternating sum of cofaces. The augmentation
+from $\operatorname{Hom}_{\mathcal{A}}(M,F)$ forgets the action.
+
+Complexes are cohomological. We write
+\begin{align}
+ \operatorname{Hom}^r(E,F)&=\prod_p\operatorname{Hom}(E^p,F^{p+r}),&
+ (d\varphi)^p&=d_F\varphi^p-(-1)^r\varphi^{p+1}d_E,
+\label{equation-equivariant-injectives-Hom-sign}
+\\
+ E[1]^r&=E^{r+1},&d_{E[1]}&=-d_E.\notag
+\end{align}
+For $f:E\to F$ our cone is
+\begin{equation}
+\label{equation-equivariant-injectives-cone}
+ \operatorname{Cone}(f)^r=F^r\oplus E^{r+1},\qquad
+ d(y,x)=(d_Fy+f x,-d_Ex).
+\end{equation}
+The symbols $D$, $D^+$, $D^-$ and $D^b$ denote the derived category
+and its subcategories with, respectively, bounded-below, bounded-above
+and bounded cohomology. Derived Hom is an object of $D(\mathbf{Ab})$.
+
+For this assertion assume the one-sided base-change axiom.
+
+Write $Q$ for the right adjoint of $U$ constructed in
+Lemma~\ref{lemma-equivariant-coinduction}, with $UQJ=s_*t^*J$,
+$\epsilon:s^*UQJ\to t^*J$, and $\rho=\sigma^*\epsilon$.
+For $J\in\mathcal{A}_0$ set $V=s_*t^*J$ and let
+$\epsilon:s^*V\to t^*J$ be the adjunction counit. For an edge
+$(i,j)$, write $\epsilon_{ij}$ for its pullback. The action
+characterization considered here is
+\begin{equation}
+\label{equation-equivariant-injectives-epsilon-action}
+ \epsilon_{jk}c_{ij}=\epsilon_{ik}\qquad(0\leq i\leq j\leq k).
+\end{equation}
+
+Every $M\in\mathcal{A}$ embeds in $QJ$ for an injective $J\in\mathcal{A}_0$;
+$QJ$ is injective. Every injective $I\in\mathcal{A}$ is a summand of
+such a $QJ$. Under \textup{(I)}, $UI$ and all $v_n^*UI$ are
+injective. For good $X$, \textup{(I)} is equivalent to exactness
+of $v_{n!}$ for each $n\geq1$.
+\end{lemma}
+\begin{proof}
+Choose a monomorphism $j:UM\hookrightarrow J$ with $J$
+injective; the module category $\mathcal{A}_0$ has enough injectives.
+Let $\widetilde j:M\to QJ$ correspond to $j$ under
+\eqref{equation-equivariant-coinduction-evaluation-coind-adjunction}. Its
+underlying composite with
+$\rho$ is $j$, so it is monic. Since $U$ is exact, its right
+adjoint $Q$ preserves injectives: extend a map into $QJ$
+across a monomorphism by adjunction and the injectivity of $J$.
+This proves enough injectives in $\mathcal{A}$. If $M=I$ is injective,
+the monomorphism splits, proving the summand assertion.
+
+Now assume \textup{(I)}. It makes $t^*J$ injective, and $s_*t^*J$
+is injective since $s^*$ is exact. Thus the summand $UI$ is
+injective. Apply \textup{(I)} again for the other last vertices.
+
+For good $X$, the module adjunction $v_{n!}\dashv v_n^*$ exists.
+The adjoint/injective criterion of Homology,
+Lemma~\ref{homology-lemma-adjoint-preserve-injectives} applies:
+its right-adjoint direction uses exactness of the left adjoint,
+and its converse uses enough injectives in $\mathcal{A}_0$.
+More explicitly, if $v_n^*$ preserves injectives, every
+monomorphism $L\hookrightarrow P$ in $\mathcal{A}_n$ induces a
+surjection
+\[
+ \operatorname{Hom}_{\mathcal{A}_0}(v_{n!}P,J)\longrightarrow
+ \operatorname{Hom}_{\mathcal{A}_0}(v_{n!}L,J)
+\]
+for each injective $J$. Embed $v_{n!}L$ in such a $J$;
+the extension forces $v_{n!}L\to v_{n!}P$ to be monic.
+The left adjoint is already right exact, hence exact.
+Conversely, exactness of $v_{n!}$ gives the injective
+extension property for $v_n^*J$ by adjunction. This is the
+claimed equivalence, with enough injectives used in the
+target category of $v_{n!}$.
+\end{proof}

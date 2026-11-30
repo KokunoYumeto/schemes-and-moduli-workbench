@@ -1,0 +1,11 @@
+{
+  "recorded_at": "2026-11-29T21:02:32.029044+00:00",
+  "paper": "X",
+  "publication_gate": "PASS",
+  "pages": 10,
+  "units": 11,
+  "tex_sha256": "7a1f841f3478c62eeb347ca397e4fc2c1406aa4553777c17745eaa04b693618c",
+  "pdf_sha256": "340809ae8195c42a9fc5274c702c4ad4ec37c0c5e79fdd1a86f9da4a309215b3",
+  "bibliography_sha256": "44c7965df5f9c3ad3513042ac3dae2afa3a12acefb47560b14df285c6194af25",
+  "independent_record_sha256": "71218790d483b49dcefbd4632b5d7abc9160f9503cfcec5c79542419dd9c2a3d"
+}

@@ -1,0 +1,48 @@
+{
+  "recorded_at": "2026-11-30T05:31:50.571605+00:00",
+  "actor": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort unavailable",
+  "kind": "root whole expert proof reading of first complete manuscript",
+  "tex_sha256": "e1e5bb820afabbc0d10e6618a2a69490503fa4bd6ec8e45209d9eb381f3fbc68",
+  "tex_lines": 2184,
+  "untruncated_read_ranges": [
+    [
+      1,
+      450
+    ],
+    [
+      451,
+      900
+    ],
+    [
+      901,
+      1350
+    ],
+    [
+      1351,
+      1800
+    ],
+    [
+      1801,
+      2184
+    ]
+  ],
+  "bib_whole_read": true,
+  "bib_sha256": "cdd9eb035f63c3142690389435e71a9864e1b08440e392a46b57feec5ee9c9fd",
+  "main_results": [
+    "A: arbitrary-differential adaptedness, flat-cycle/noncommutative tensor argument, second-total sign, Ext-acyclic Hom cone at D-/D+ bounds, comma-derived comparison",
+    "B: projectivity and exactness before applying adjoint, normalized bar and actual +1 chain comparison, path repair with arbitrary target index",
+    "C: coinduction comparison splitting proves induced-action associativity, all mate transports including repeated vertices, edge-only colimit argument, finite-diagonal derived bar, signed suffix-section contraction and cone tests",
+    "D: essential star transitions and exact Kan formulas, condition(I), explicit right set BC failure, nonlocalization subterminal count, whole element-category/carrier reduction, integral face-union homology induction and field variants",
+    "E: consistent cell attachments, all-degree monotonicity, full-adjunction first-BC test, fibre zigzags, exact seven-object nonconstant comparison",
+    "F: correct whole-adjunction conjugacy, terminal slice test, both Segal factorizations without points"
+  ],
+  "outcome": "No theorem-level proof defect found. Expository corrections remain before final gate.",
+  "corrections_required": [
+    "Attribute comparison sign to explicit lifting chain map, not cohomology groups.",
+    "State abstract nonisomorphism by evaluated ranks2/1.",
+    "State exact cellular subdivision sign -1.",
+    "Define sigma, BG, essential and punctual at first use; specify n>=1 for Segal condition.",
+    "Give exact bounded computational ranges and d=2; distinguish source-aware and blind computational provenance in method note."
+  ],
+  "not_claimed": "This whole TeX read is not final PDF page inspection, a newcomer pass, full reading of every external publication, or central publication acceptance."
+}

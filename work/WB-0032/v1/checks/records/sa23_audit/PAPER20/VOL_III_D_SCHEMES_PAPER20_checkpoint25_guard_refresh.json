@@ -1,0 +1,27 @@
+{
+  "recorded_at": "2026-11-30T10:16:23.760429+00:00",
+  "old_metadata_manifest_sha256": "2d8c56f8fbe939a2d71d8d02aba9e24d1f9550826f0813d7c7dd129818634152",
+  "old_central_input_manifest_preserved_sha256": "67b513054f97e74971a5cc233e843ea7ab50c3345349031a2a25812159c042d8",
+  "exact_known_scheduled_append": [
+    {
+      "path": "VOL_III_D_SCHEMES_report.md",
+      "prior_sha256": "1b56495a3fb4ebc6e522fb134fc8f12b1f036d5248fd6d1261c9e113f7f18074",
+      "current_sha256": "1c83bd4a01345d09f3b4f7491395f4ba60b80aaf932a347a925d704e45e9382c",
+      "added_bytes": 4707,
+      "append_sha256": "3641b8b763648a2fda64bf69f837f0d54fc03c3acc9adbcf67087e66220a6da1",
+      "byte_prefix_preserved": true
+    },
+    {
+      "path": "LEDGER.md",
+      "prior_sha256": "6824d944e78c49868487aefcd9a2dc61b468fddf720ac5cabd832f4463fe5189",
+      "current_sha256": "f55659a279a8a721c4dcd4a152fd3a722676c68a888b01a9018dd3e5175f14a7",
+      "added_bytes": 4707,
+      "append_sha256": "3641b8b763648a2fda64bf69f837f0d54fc03c3acc9adbcf67087e66220a6da1",
+      "byte_prefix_preserved": true
+    }
+  ],
+  "all_other_metadata_guards_unchanged": true,
+  "all_central_table_and_native_file_guards_unchanged": true,
+  "central_mutations": 0,
+  "scope": "Actual read of the complete identical scheduled25 append; guard refresh only, not a proof event."
+}

@@ -1,0 +1,50 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{proposition}
+\label{proposition-two-branches-free}
+For a domain $E$, write
+$\operatorname{Int}(E)=\{f\in\operatorname{Frac}(E)[X]:f(E)\subseteq E\}$.
+
+Let $k$ be an infinite field. Localize $k[t]$ away from the union of the
+prime ideals $(t)$ and $(t-1)$, obtaining a semilocal principal ideal
+domain $U$. Put $J=t(t-1)U$ and $D=k+J\subseteq U$.
+Then $D$ is a one-dimensional Noetherian local domain whose finite
+normalization is $U$, with two maximal ideals. Nevertheless
+$\operatorname{Int}(D)=D[X]$, so $\operatorname{Int}(D)$ is free and has the
+usual compatible biring.
+\end{proposition}
+
+\begin{proof}
+Evaluation at $0$ and $1$ identifies $U/J$ with $k\times k$ and
+identifies $D/J$ with its diagonal copy of $k$. The classes of $1$
+and $t$ span $U/J$ over $k$. Lifting shows that $U=D+Dt$, since the
+remaining difference belongs to $J\subseteq D$. In particular $U$ is
+finite over $D$. A nonzero element of $J$ shows that
+$\operatorname{Frac}(D)=k(t)$:
+if $0\ne s\in J$, then $u=su/s$ for every $u\in U$.
+
+An element $d=c+j$ with $c\ne0$ has nonzero residue at both maximal
+ideals of $U$, so is a unit of $U$. Its inverse has diagonal residue
+$(c^{-1},c^{-1})$, and therefore belongs to $D$. Conversely an element
+of $J$ is not a unit. Thus $D$ is local with maximal ideal $J$ and
+residue field $k$.
+
+For a nonzero ideal $H\subseteq D$, choose $0\ne a\in H$.
+The module $aJ$ is isomorphic to the finite $D$-module $U$, and
+$aJ\subseteq H$. Moreover $U/aJ$ is finite dimensional over $k$:
+after writing $a$ as a fraction in the localization of $k[t]$, this
+quotient is a localization of a quotient of $k[t]$ by a nonzero
+polynomial. Consequently $H/aJ$, being a $k$-subspace, is finite
+dimensional. A basis of that quotient together with generators of
+$aJ$ generates $H$ over $D$. Hence $D$ is Noetherian.
+Every nonzero prime contains an $aJ$, so its quotient is a
+finite-dimensional $k$-domain and is a field. Since $J\ne0$, the
+local domain $D$ has dimension one.
+
+The finite extension $U/D$ is integral and $U$ is integrally closed
+in $k(t)$; it is therefore the normalization, with the stated two
+maximal ideals. Finally the infinite-residue-field criterion
+\cite[\S2.1, p.~8, paragraph preceding Lemma~2.1]{Elliott2011Closure} gives
+$\operatorname{Int}(D)=D[X]$. Polynomial rings have the usual compatible
+biring structure, with coaddition $X\mapsto X+Y$ and comultiplication
+$X\mapsto XY$.
+\end{proof}

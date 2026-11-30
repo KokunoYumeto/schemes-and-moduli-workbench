@@ -1,0 +1,84 @@
+{
+  "saved_at": "2026-11-30T07:08:46.532701+00:00",
+  "phase": "read-only source reconciliation; own records only",
+  "searched_catalogues": [
+    {
+      "source": "source/CANDIDATES.tsv",
+      "sha256": "586e2ea7f9fe50777778930caa7e8806346c61fdb7b943e383520cb4ee1570d4",
+      "query": "Q28|coinduc|mixed hom|equivariant modules|nerves of induced",
+      "matching_physical_lines": []
+    },
+    {
+      "source": "source/stacks/placement/PLACEMENT.tsv",
+      "sha256": "991d84b33b733d1a7f84c95aa86cd52fec1d5fc27534eed677876a06ccd38177",
+      "query": "Q28|coinduc|mixed hom|equivariant modules|nerves of induced",
+      "matching_physical_lines": [
+        7,
+        3174
+      ]
+    },
+    {
+      "source": "source/stacks/placement/PLACEMENT_ROWS.tsv",
+      "sha256": "855674bf9e64a40b80e4e934dcd788b7cfcf45801a2a5cbe7978a8b8d33bd94c",
+      "query": "Q28|coinduc|mixed hom|equivariant modules|nerves of induced",
+      "matching_physical_lines": []
+    },
+    {
+      "source": "source/RESULTS_LEDGER_20261128/tables/ENTRIES.tsv",
+      "sha256": "10ef15d99d2c34a9f275c130958c3356cdc83b6294311e66ba40038a7e89aa34",
+      "query": "Q28|coinduc|mixed hom|equivariant modules|nerves of induced",
+      "matching_physical_lines": [
+        2204,
+        2205,
+        2206,
+        2207,
+        2208,
+        2209,
+        2210,
+        2211,
+        2212,
+        2213,
+        2214,
+        2215,
+        2216,
+        2217,
+        2218
+      ]
+    },
+    {
+      "source": "source/RESULTS_LEDGER_20261128/tables/LINKS.tsv",
+      "sha256": "d3f58a833505141282df38ddc569589eee2ee03a4032f8a4f1ad9fc701f875e7",
+      "query": "Q28|coinduc|mixed hom|equivariant modules|nerves of induced",
+      "matching_physical_lines": []
+    }
+  ],
+  "canonical_q28_entries": 15,
+  "selected_positive_entries": 12,
+  "already_published_negative_entries": 3,
+  "byte_identical_source_carriers": 2,
+  "additional_related_complete_envelopes": 5,
+  "certified_whole_same_links": 0,
+  "target_manuscript_reads": 0,
+  "central_mutations": 0,
+  "independent_reconstruction_exposure": false,
+  "files": {
+    "VOL_III_D_SCHEMES_PAPER19_README.md": "dbbf1f15140c14e851c788a7b37ffb82954ee660956593b38326e2386e4eb355",
+    "VOL_III_D_SCHEMES_PAPER19_bibliography_candidates.bib": "0acae46286255548c234a1fc5b809d0aa6c085f8ff66a3e4f8f8045176619660",
+    "VOL_III_D_SCHEMES_PAPER19_carrier_occurrences.tsv": "b2293e670ae1d21a73f6fb90ac5a64a7c4bba71a6fa8b045e4c7b20281cb03ce",
+    "VOL_III_D_SCHEMES_PAPER19_errata_candidates.tsv": "34425d482293ac48bd838adf5570a02ae36442e8ee786601eeedfbc7755f900a",
+    "VOL_III_D_SCHEMES_PAPER19_historical_check_audit.tsv": "477b3ac81d5d5a8453d07e2fa5b4e45475229fe923469a267df84de08a361d06",
+    "VOL_III_D_SCHEMES_PAPER19_literature_log.md": "95366dade9f94e04702a2d3c83fed55ac5274bef5c0712e1fcacb3307664dde5",
+    "VOL_III_D_SCHEMES_PAPER19_occurrence_review.md": "38fad805327079fe70b48e0df89b68dd46f380e08bda06b13ede379e11de3ae0",
+    "VOL_III_D_SCHEMES_PAPER19_primary_read_events.tsv": "209154a17227afbf6fdc9441efd1da6610bb38c633d7f71dc1b7a2beefb6b990",
+    "VOL_III_D_SCHEMES_PAPER19_primary_stage_receipt.json": "541f267d8f43503f10a91be13c7455d638b1ae10f54d4b8e5f59459118b97eaa",
+    "VOL_III_D_SCHEMES_PAPER19_public_lesson_comparisons.tsv": "945814e57df40633a9a1d42ad4efccfc47d7c4a773183d82ed94b4a97c59d9fe",
+    "VOL_III_D_SCHEMES_PAPER19_question_source.tsv": "5781a239f3c20a1f9bd0c2bc8e698079bf22ded59c04240d2714ef14c988e5cf",
+    "VOL_III_D_SCHEMES_PAPER19_related_occurrence_exclusions.tsv": "4dce829e6b1dcec7cb29187c53414b6285b69fb599fd1100acec47ec18f39897",
+    "VOL_III_D_SCHEMES_PAPER19_source_proof_checks.tsv": "dac06c5149fd914ed93b83b82e0d5437767155603cbccd6710f1fe29b2ad475d",
+    "VOL_III_D_SCHEMES_PAPER19_source_selection.tsv": "d4b2b76189148e449913096d7184a2cdb50766c7c5160d59f6742619f15672f8",
+    "VOL_III_D_SCHEMES_PAPER19_source_stage_receipt.json": "e958e67c008a25f7fe060427a986338ef0635507deac6c007164196222dc629a",
+    "VOL_III_D_SCHEMES_PAPER19_stacks_comparisons.tsv": "358b4b2f1b56a1e5e2711614389fae286f4566dd45f2d9148487bbe117fadcdc",
+    "VOL_III_D_SCHEMES_PAPER19_stacks_review.md": "f793b2bdd86d6955431b497e1e827a6bd0fd05ca80094aa3fcd45d1fa44a2334",
+    "VOL_III_D_SCHEMES_PAPER19_unnumbered_scope.tsv": "882afd4e95cbfbb8ac5cf4c205d1f43792252518695b3a2d1f44eef7a09844c6"
+  }
+}

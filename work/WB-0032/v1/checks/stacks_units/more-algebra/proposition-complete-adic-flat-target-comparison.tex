@@ -1,0 +1,68 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{proposition}
+\label{proposition-complete-adic-flat-target-comparison}
+All rings are commutative and unital. An adic algebra is
+equipped with the topology defined by the powers of an ideal;
+complete and separated means that the natural map to its
+inverse limit of power quotients is an isomorphism.
+
+Let $R$ be a linearly topologized ring with a basis
+$(I_\lambda)$ of open ideals contained in an open topologically
+nilpotent ideal $I$, meaning that every open ideal contains a
+power of $I$. Let $B,C$ be complete separated adic
+$R$-algebras, with continuous structure maps, and suppose all
+$I_\lambda B$ and $I_\lambda C$ are closed. Let
+$u:B\to C$ be a continuous $R$-algebra map.
+Write $B_\lambda=B/I_\lambda B$, $C_\lambda=C/I_\lambda C$,
+and $u_0:B/IB\to C/IC$. Then $u$ is a topological isomorphism
+if and only if every $u_\lambda$ is bijective and $u_0$ is a
+homeomorphism for the quotient topologies. Equivalently, every
+associated-graded map
+$\operatorname{gr}_{I/I_\lambda}(u_\lambda)$ is bijective and
+$u_0$ is a homeomorphism. These conditions are also equivalent
+to bijectivity of $u$ together with $u_0$ being a homeomorphism.
+If each $C_\lambda$
+is flat over $R/I_\lambda$, then $u$ is a topological isomorphism
+if and only if $u_0$ is a homeomorphism.
+\end{proposition}
+
+\begin{proof}
+First, $B\to\varprojlim_\lambda B_\lambda$ is an algebraic
+isomorphism. Injectivity follows from continuity of $R\to B$:
+for every power $Q^n$ of an ideal of definition of $B$, some
+$I_\lambda B$ is contained in $Q^n$. For surjectivity, choose a
+decreasing sequence $I_{\lambda_n}$ with
+$I_{\lambda_n}B\subset Q^n$ and representatives $b_n$ of the
+corresponding components of a compatible family. They form a
+$Q$-adic Cauchy sequence, with a limit $b\in B$.
+For a fixed $\lambda$, compare $b_n$ with a representative at an
+index refining both $\lambda_n$ and $\lambda$. The comparison
+shows that $b$ is in the closure of the required coset modulo
+$I_\lambda B$; closedness gives that coset itself. Thus $b$
+represents the entire family. The same argument applies to $C$.
+Consequently bijectivity of all $u_\lambda$ implies algebraic
+bijectivity of $u$.
+
+It remains to check its inverse topology. Let $Q^m$ be an open
+ideal of $B$. Since $u_0$ is a homeomorphism, there is an open
+ideal $V$ of $C$ such that
+$u^{-1}(V)\subset Q^m+IB$. Topological nilpotence and continuity
+give $I^aB\subset Q^m$ for some $a$. Hence
+\[
+ u^{-1}(V^a)=\bigl(u^{-1}(V)\bigr)^a
+       \subset (Q^m+IB)^a\subset Q^m+I^aB=Q^m.
+\]
+The ideal $V^a$ is open because $C$ is adic. Thus $u^{-1}$ is
+continuous. The converse is immediate by passing to quotients.
+
+Since $I/I_\lambda$ is nilpotent, its filtrations on
+$B_\lambda$ and $C_\lambda$ are finite. An isomorphism of their
+associated graded modules gives an isomorphism at every filtration
+step, by induction on the short exact sequences of consecutive
+steps. This proves the additional equivalence.
+
+Finally $I/I_\lambda$ is nilpotent in $R/I_\lambda$.
+Apply Lemma~\ref{lemma-nilpotent-flat-target-isomorphism} to
+$u_\lambda$ over that ring: its reduction is $u_0$ and its
+target is flat. This proves the last assertion.
+\end{proof}

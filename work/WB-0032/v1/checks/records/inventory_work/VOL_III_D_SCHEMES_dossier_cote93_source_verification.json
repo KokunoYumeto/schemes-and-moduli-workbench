@@ -1,0 +1,75 @@
+{
+  "verified_at_utc": "2026-11-30T05:22:51.326761+00:00",
+  "authored_routes_source_verified": 34,
+  "physical_files": [
+    {
+      "path": "RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex",
+      "size": 123860097,
+      "sha256": "bf8eea38870b9e758f1eb264e77607cf8a951f283067f1c7873cdb78646e0b8b",
+      "manifest_match": true
+    }
+  ],
+  "preserved_previous_count": 23,
+  "newly_verified_count": 11,
+  "verification_rounds": [
+    {
+      "verified_at_utc": "2026-11-30T05:21:22.166043+00:00",
+      "newly_verified_count": 15,
+      "canonical_ids": [
+        "MP-SA23-238",
+        "SA23-207",
+        "SA23-212",
+        "SA23-215",
+        "SA23-221",
+        "SA23-223",
+        "SA23-227",
+        "SA23-228",
+        "SA23-229",
+        "SA23-230",
+        "SA23-231",
+        "SA23-232",
+        "SA23-233",
+        "SA23-234",
+        "SA23-295"
+      ],
+      "scope": "Exact physical ledger object and line verification for these newly authored identities only; prior object checks retained without repetition."
+    },
+    {
+      "verified_at_utc": "2026-11-30T05:22:02.695135+00:00",
+      "newly_verified_count": 8,
+      "canonical_ids": [
+        "MP-SA23-239",
+        "MP-SA23-240",
+        "MP-SA23-241",
+        "MP-SA23-242",
+        "MP-SA23-243",
+        "SA23-206",
+        "SA23-208",
+        "SA23-209"
+      ],
+      "scope": "Exact physical ledger object and line verification for these newly authored identities only; prior object checks retained without repetition."
+    },
+    {
+      "verified_at_utc": "2026-11-30T05:22:51.326761+00:00",
+      "newly_verified_count": 11,
+      "canonical_ids": [
+        "SA23-210",
+        "SA23-211",
+        "SA23-213",
+        "SA23-214",
+        "SA23-216",
+        "SA23-218",
+        "SA23-220",
+        "SA23-224",
+        "SA23-225",
+        "SA23-226",
+        "SA23-235"
+      ],
+      "scope": "Exact physical ledger object and line verification for these newly authored identities only; prior object checks retained without repetition."
+    }
+  ],
+  "source_manifest_sha256": "94bb2e411b47b1ee9a7ca4abcd7e305844a9e9aedd350ce23a9dc87160785dd6",
+  "raw_source_text_exported": false,
+  "new_proof_checks": 0,
+  "historical_checks_promoted": 0
+}

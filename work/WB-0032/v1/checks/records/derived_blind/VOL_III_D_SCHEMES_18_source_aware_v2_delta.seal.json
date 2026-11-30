@@ -1,0 +1,15 @@
+{
+  "time_utc": "2026-11-30T05:35:34.212617+00:00",
+  "target_sha256": "b3f067e792a708c2f8649dce4bd23425f388f6b7f1e9da96a03d2984601e05b9",
+  "bytes": 88118,
+  "lines": 2198,
+  "baseline_sha256": "e1e5bb820afabbc0d10e6618a2a69490503fa4bd6ec8e45209d9eb381f3fbc68",
+  "scope": "Authorized bounded V2 delta only",
+  "external_source_bodies_opened": [],
+  "audit_path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_source_aware_v2_delta.md",
+  "audit_sha256": "a9e3b741e787c88d0ee83c93e8b32e7bcf210a9d2b5dd0414650ea3f929f550b",
+  "sealed_at_utc": "2026-11-30T05:37:13.431465+00:00",
+  "mode": "0444",
+  "outcome": "Accept complete bounded V2 delta; no further A\u2013F repair required.",
+  "original_and_first_audit_reverified_unchanged": true
+}

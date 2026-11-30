@@ -1,0 +1,54 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{theorem}
+\label{theorem-koszul-ext-module-criterion}
+All rings are commutative with identity. A finite module means a
+finitely generated module. For $f=(f_1,\ldots,f_r)$ in $R$,
+$K_R(f)$ is the exterior algebra on $R^r$ in homological degree
+one, with $d(e_i)=f_i$ and the differential extended as a graded
+derivation. The sequence is $M$-Koszul-regular if
+$H_q(K_R(f)\otimes_R M)=0$ for all $q>0$. It is ordinary
+$M$-regular if each $f_i$ acts injectively on
+$M/(f_1,\ldots,f_{i-1})M$ and $M/(f)M\ne0$.
+
+For $I=(f)$, put
+$\operatorname{gr}_I M=\bigoplus_{n\geq0}I^nM/I^{n+1}M$.
+The sequence is $M$-quasi-regular if the canonical map
+$(M/IM)[T_1,\ldots,T_r]\to\operatorname{gr}_I M$, with
+$T_i$ acting through $f_i$, is an isomorphism. The polynomial
+module is the direct sum of copies of $M/IM$ indexed by monomials.
+An $M$-$H_1$-regular sequence means one with
+$H_1(K_R(f)\otimes_R M)=0$.
+
+Let $R$ be any ring, let $I=(f_1,\ldots,f_r)$, and let $M$ be any
+$R$-module. If $\operatorname{Ext}_R^j(R/I,M)=0$ for $0\leq j<r$, then
+$f$ is $M$-Koszul-regular and the canonical map
+\[
+ (M/IM)[T_1,\ldots,T_r]\longrightarrow\operatorname{gr}_I M
+\]
+is an isomorphism. If $R$ is Noetherian local, $I$ is proper,
+and $M$ is finite and nonzero, then $f$ is ordinary $M$-regular.
+\end{theorem}
+
+\begin{proof}
+For a finitely generated ideal $I$, define its Ext grade on $M$
+as $\inf\{j\geq0:\operatorname{Ext}_R^j(R/I,M)\ne0\}$ and its Koszul grade
+as $\inf\{j\geq0:H^j\operatorname{Hom}_R(K_R(f),M)\ne0\}$, with
+$\inf\varnothing=+\infty$.
+\cite[arXiv v2, Definition~2.1 and
+Proposition~\mbox{2.3(iii)}]{AsgharzadehTousi2009}
+identify these grades for arbitrary $R$ and $M$. The hypothesis
+therefore kills the latter cohomology in degrees $j<r$.
+The exterior pairing $\bigwedge^jR^r\otimes
+\bigwedge^{r-j}R^r\to\bigwedge^rR^r\simeq R$ gives Koszul
+self-duality, with the usual differential signs, and hence
+\[
+ H^j\operatorname{Hom}_R(K_R(f),M)
+       \simeq H_{r-j}(K_R(f)\otimes_R M).
+\]
+This is exactly positive Koszul vanishing. The remaining two
+conclusions are Proposition~\ref{proposition-known-koszul-quasi}.
+In the finite local case Nakayama gives $M/IM\ne0$.
+The empty sequence, $M=0$, and the unit ideal cause no exception
+to the unrestricted assertion: its homological and graded
+statements retain their literal meaning in those cases.
+\end{proof}

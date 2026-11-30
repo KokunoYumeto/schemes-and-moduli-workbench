@@ -1,0 +1,27 @@
+% Original mathematical exposition; CC0-1.0. Known inputs are cited.
+\begin{example}
+\label{example-fixed-point-free-not-free}
+Over $\mathbf Q$, let $\mathbf G_m$ act on itself on the right by
+$x\cdot g=xg^2$. No geometric point is fixed by the entire group,
+but the stabilizer group scheme of every point is $\mu_2$.
+The fppf orbit sheaf is $\Spec(\mathbf Q)$, while the projection
+to it is not a $\mathbf G_m$-torsor for this action.
+\end{example}
+
+\begin{proof}
+For an invertible section $x$ over any test scheme, the equation
+$xg^2=x$ is equivalent to $g^2=1$. Thus its stabilizer functor
+is $\mu_2$. Over any geometric field point, $g=2$ changes $x$
+to $4x\ne x$, so there is no point fixed by all group elements.
+
+Given invertible sections $x,y$ on a test scheme, work first on
+an affine open. Adjoining $v$ with $v^2=y/x$ gives a finite free
+faithfully flat algebra of rank two. Its element $v$ is a unit,
+with inverse $v/(y/x)$, and $x\cdot v=y$. These covers show that
+any two local sections have the same image in the fppf orbit
+sheaf. The identity section supplies a representative over every
+test scheme. Hence the orbit sheaf is terminal over $\mathbf Q$.
+The two distinct group sections $1$ and $-1$ act identically.
+The action is not simply transitive, so the projection is not
+a torsor for it.
+\end{proof}

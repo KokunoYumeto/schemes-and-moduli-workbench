@@ -1,0 +1,255 @@
+{
+  "schema": "scoped-newcomer-reading-v1",
+  "recorded_at_utc": "2026-11-30T09:22:26.511012+00:00",
+  "worker_disclosure": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed by runtime; 29–30 November2026",
+  "paper": "XX",
+  "version": "V1",
+  "event_kind": "complete-expository-reading",
+  "source_inputs": [
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_v1/VOL_III_D_SCHEMES_20_quotients_torsors.tex",
+      "bytes": 39508,
+      "sha256": "d6400c20564481c8eca4fde98d5ee5a6c9ebd3c41bb30790dd4679d7ae8324d7",
+      "mode": "0o444"
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_v1/VOL_III_D_SCHEMES_20_references.bib",
+      "bytes": 4051,
+      "sha256": "b7af4c7a85379ca56ffe26cb9682db5386c98992e81641d46abc700ab19cffac",
+      "mode": "0o444"
+    },
+    {
+      "path": "records/paper20_root/VOL_III_D_SCHEMES_20_v1/VOL_III_D_SCHEMES_20_quotients_torsors.pdf",
+      "bytes": 342915,
+      "sha256": "c4432ebc46eb7ca766b580e231107b00a448bcc15d3a0da85b18e133f70d1a42",
+      "mode": "0o444"
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_v1/VOL_III_D_SCHEMES_20_v1_manifest.json",
+      "bytes": 1070,
+      "sha256": "a3ec2a5d235c6de7edb47b1fcf8fa0749f2afc6c887037995cef511f4bde5c46",
+      "mode": "0o444"
+    }
+  ],
+  "prompt": {
+    "path": "upload/PROMPT(20261129-152652).md",
+    "bytes": 36223,
+    "sha256": "257d0e69883ac07f3ee6ad5f2791836bab55c6bb4ededb82c1269d904bb2ce7c",
+    "mode": "0o644"
+  },
+  "prompt_read_scope": "lines 198–265, including all eight opening requirements",
+  "pdf_pages": 11,
+  "whole_pdf_text_read": true,
+  "references_read": "all five printed references, PDF page 11",
+  "full_read_time_boundary": {
+    "known_start_clock_utc": "2026-11-30T09:12:07+00:00",
+    "completion_not_later_than_utc": "2026-11-30T09:19:22+00:00",
+    "per_chunk_timestamps": "not recorded"
+  },
+  "extraction": {
+    "path": "work/paper20_newcomer_v1/text.txt",
+    "bytes": 39242,
+    "sha256": "1fe9d4bd4dd13c8d3b30684fcba8ffc0468897d5c7ed22373c8fee164d1360f8",
+    "mode": "0o644"
+  },
+  "page_text_inputs": [
+    {
+      "path": "work/paper20_newcomer_v1/page-01.txt",
+      "bytes": 3499,
+      "sha256": "b036e260ce88ecf32a32cf96d1c2f6e9515250a93dd7aea871d45a604292af44",
+      "mode": "0o644"
+    },
+    {
+      "path": "work/paper20_newcomer_v1/page-02.txt",
+      "bytes": 3722,
+      "sha256": "f3aa9fa2df5660c85edc88177c87f33699d08fb4289305082242c647c0f349a9",
+      "mode": "0o644"
+    },
+    {
+      "path": "work/paper20_newcomer_v1/page-03.txt",
+      "bytes": 3742,
+      "sha256": "e6fc4ca2a044660d5761e8bde8a0e92b9e1dab189da24e4ea92f5b311939cd72",
+      "mode": "0o644"
+    },
+    {
+      "path": "work/paper20_newcomer_v1/page-04.txt",
+      "bytes": 3613,
+      "sha256": "64e51d3e92e15a21093e04a585f657f74d9ec1634c7aa59409b3aa39370a61bc",
+      "mode": "0o644"
+    },
+    {
+      "path": "work/paper20_newcomer_v1/page-05.txt",
+      "bytes": 4188,
+      "sha256": "a06e17843a9759b7afb5c0c964b18504cd696c360337d224afb7cfe4d9fa7ac1",
+      "mode": "0o644"
+    },
+    {
+      "path": "work/paper20_newcomer_v1/page-06.txt",
+      "bytes": 3716,
+      "sha256": "fa971f1d6e946ca1288476bc20cb74d24652b6752f10d3f318e570bb1e7f2cff",
+      "mode": "0o644"
+    },
+    {
+      "path": "work/paper20_newcomer_v1/page-07.txt",
+      "bytes": 3625,
+      "sha256": "be32d68bb131a3f2576514461cc80957c32d06823dce2dc8d1121cd7432c44d4",
+      "mode": "0o644"
+    },
+    {
+      "path": "work/paper20_newcomer_v1/page-08.txt",
+      "bytes": 3674,
+      "sha256": "613cfae6e576bc9adfdc8b537e440b00aff53fba7696903e6b5244a4057997d4",
+      "mode": "0o644"
+    },
+    {
+      "path": "work/paper20_newcomer_v1/page-09.txt",
+      "bytes": 3892,
+      "sha256": "52f3b4d3951f5d7aad7a55d7f0c1aece74b101f0a01effcd203c2a6cf9c6205a",
+      "mode": "0o644"
+    },
+    {
+      "path": "work/paper20_newcomer_v1/page-10.txt",
+      "bytes": 3758,
+      "sha256": "ca0a02be191c4c33cf67667e272316d299d420235dc6d6ba0f5ce20872e8339d",
+      "mode": "0o644"
+    },
+    {
+      "path": "work/paper20_newcomer_v1/page-11.txt",
+      "bytes": 1802,
+      "sha256": "9df1199899154fda9843e76c14400dbc159e16a941366a81a970253cac69fe92",
+      "mode": "0o644"
+    }
+  ],
+  "bounded_read_chunks": [
+    {
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "reported_output_tokens": 2786,
+      "truncated": false
+    },
+    {
+      "pages": [
+        4,
+        5,
+        6
+      ],
+      "reported_output_tokens": 2925,
+      "truncated": false
+    },
+    {
+      "pages": [
+        7,
+        8,
+        9
+      ],
+      "reported_output_tokens": 2843,
+      "truncated": false
+    },
+    {
+      "pages": [
+        10,
+        11
+      ],
+      "reported_output_tokens": 1421,
+      "truncated": false
+    }
+  ],
+  "visual_pages_actually_displayed_and_read": [
+    1,
+    2,
+    3,
+    11
+  ],
+  "visual_inputs": [
+    {
+      "path": "work/paper20_v1_pages/page-01.png",
+      "bytes": 270972,
+      "sha256": "e10f31bf1ee44f9f2d8fd6ad96c527f1ec7e53d2a71385ef943db2a1e0a5af4a",
+      "mode": "0o644",
+      "pdf_page": 1
+    },
+    {
+      "path": "work/paper20_v1_pages/page-02.png",
+      "bytes": 316440,
+      "sha256": "1397ad7692a9547c3ac94a6251c5803bbb2d40201c00f29a815bd69e72556a7d",
+      "mode": "0o644",
+      "pdf_page": 2
+    },
+    {
+      "path": "work/paper20_v1_pages/page-03.png",
+      "bytes": 297782,
+      "sha256": "6801ac64913c0203fe27a4defd8bbf271e47b63bb10423bc43c66e31db5a697a",
+      "mode": "0o644",
+      "pdf_page": 3
+    },
+    {
+      "path": "work/paper20_v1_pages/page-11.png",
+      "bytes": 172993,
+      "sha256": "ee2192cdd69da475f383485ab76c0772b0c237b6b7262bf95d2ea1773b1c2f7c",
+      "mode": "0o644",
+      "pdf_page": 11
+    }
+  ],
+  "unviewed_visual_pages": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "render_manifest": {
+    "path": "work/paper20_v1_pages/render_manifest.json",
+    "bytes": 1796,
+    "sha256": "0baf777f05b860c7777091901cbcba07f093df55cc90c872ce3292173aced4b9",
+    "mode": "0o644"
+  },
+  "visual_observations": "No clipping or overlap observed on the four displayed pages; opening equations/table and references readable. No whole-PDF visual claim by this worker.",
+  "truncated_attempt": "One combined search/four-image request returned only a truncation notice and received no reading credit. Each credited visual image was subsequently displayed alone.",
+  "selected_tex_read_scope": [
+    "45–63",
+    "122–131",
+    "159–182",
+    "194–215",
+    "243–253",
+    "819–838",
+    "targeted search lines 37–38 and relevant symbol occurrences"
+  ],
+  "whole_tex_read_claim": false,
+  "raw_bib_read_claim": false,
+  "external_literature_verification": false,
+  "hyperlink_scope": "actual TeX href targets checked; destination contents and network availability not checked",
+  "newcomer_finding_count": 5,
+  "substantive_blocker_count": 0,
+  "recommended_first_use_fixes": 4,
+  "optional_wording_fixes": 1,
+  "other_review_reports_not_owned": [
+    "Parent relayed expert affine-over-base clarification and parent's unital-algebra-homomorphism clarification after this full reading."
+  ],
+  "independent_reproof_claim": false,
+  "human_check_claim": false,
+  "mathematical_check_events_added": 0,
+  "central_files_changed": 0,
+  "paper_files_changed": 0,
+  "quotient_blind_contacted": false,
+  "quotient_blind_material_read": false,
+  "scope_limit": "Exposition and presentation of credit and hypotheses, not a mathematical proof or literature-source certification.",
+  "authored_outputs": [
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V1_REVIEW.md",
+      "bytes": 10513,
+      "sha256": "6f8a774f010941d4bcada1a300dbbb8001326235f0358d41d7e38036558306f6",
+      "mode": "0o644"
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V1_FINDINGS.tsv",
+      "bytes": 964,
+      "sha256": "9021fb8f9eb150f9f133e38c0a5c2eb01fba65f5315845cf8138cd94908a3b83",
+      "mode": "0o644"
+    }
+  ]
+}

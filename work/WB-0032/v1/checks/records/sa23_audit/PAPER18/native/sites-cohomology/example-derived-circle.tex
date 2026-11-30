@@ -1,0 +1,39 @@
+% AI-produced original exposition; CC0-1.0. Stacks text is cited, not copied.
+\begin{example}
+\label{example-derived-circle}
+All topoi in this statement are Grothendieck topoi and all index
+categories are small in a fixed universe. Rings are unital, possibly
+noncommutative; modules are left modules and flatness is tested against
+right modules. An essential geometric morphism is one whose inverse
+image on objects has a left adjoint. A punctual topos is equivalent
+to $\Set$.
+
+The structure morphism
+$[external-host-path] is essential, and its module
+left adjoint on local systems is the monodromy-coinvariant functor.
+The unipotent monodromy $T(e_1)=e_1$, $T(e_2)=e_1+e_2$ gives
+a short exact sequence of locally free integral sheaves whose
+image under $p_!$ is not exact. Over every field $k$, the constant
+sheaf $\underline k$ is not injective, so the inverse image from
+the point does not preserve injectives.
+\end{example}
+\begin{proof}
+The structure morphism $[external-host-path]
+is essential: the connected components of an \'etale space
+give its set left adjoint, since the circle is locally connected.
+For a local system with monodromy $T$, maps to a constant
+module $N$ are exactly maps from the coinvariants to $N$.
+Thus $p_!$ on local systems is the coinvariant functor.
+
+The unipotent matrix $T(e_1)=e_1$, $T(e_2)=e_1+e_2$
+gives a short exact sequence of locally free $\Z$-module
+sheaves with end terms $\underline\Z$.
+Its image under $p_!$ is again
+$0\to\Z\xrightarrow0\Z\xrightarrow1\Z\to0$.
+Flatness therefore does not make this left adjoint exact.
+The same construction over any field $k$ also shows that
+$\underline k$ is not injective: a retraction of the inclusion
+of $k e_1$ would give $\rho T=\rho$ and $\rho(e_1)=1$,
+whereas $\rho(Te_2)-\rho(e_2)=1$. Thus this circle inverse
+image does not preserve injectives.
+\end{proof}

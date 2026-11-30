@@ -1,0 +1,17 @@
+{
+  "purpose": "Bind actual receipt page count, not the first trial count; no fixed188 assumption. Receipt file SHA remains separately checked.",
+  "changes": [
+    {
+      "file": "checks/code/VOL_III_D_SCHEMES_twentieth_paper_commit.py",
+      "before_sha256": "1cd24d078504984c548fe1485ee9a2df6ef323e639195d18f4ba3c7754385c09",
+      "after_sha256": "f5117559c908594759ebf96878bb9685b2b9b51504408ae473fc2b3c4c771bbb"
+    },
+    {
+      "file": "checks/code/VOL_III_D_SCHEMES_validate_paper20_integration.py",
+      "before_sha256": "b03a4ff176f4f9ba427696d8cf03a9b9247d58552e7d3cc71db22fa754274451",
+      "after_sha256": "b8c2be3ed5a062226c16b39b938135334757e649e92b923c89ed29f173314e10"
+    }
+  ],
+  "diff_sha256": "c9b51fa8b0f32e3f9a4165c3068ae69c64b9867f42c3eedc5f7fbad74a2f166d",
+  "central_mutations": 0
+}

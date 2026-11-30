@@ -1,0 +1,26 @@
+{
+  "files": [
+    {
+      "file": "checks/code/VOL_III_D_SCHEMES_twentieth_paper_commit.py",
+      "from_sha256": "81cd3fad5220dd671fbe4dfe8ce9d87b68288bbb3b27163f6c7916f1500849a9",
+      "to_sha256": "1cd24d078504984c548fe1485ee9a2df6ef323e639195d18f4ba3c7754385c09",
+      "exact_reconstructed_previous_hash_verified": true
+    },
+    {
+      "file": "checks/code/VOL_III_D_SCHEMES_validate_paper20_integration.py",
+      "from_sha256": "113668dbb6c135e91fc0d62ed7e7df4f38adb8448b07c42b69dfbae98539a1ff",
+      "to_sha256": "b03a4ff176f4f9ba427696d8cf03a9b9247d58552e7d3cc71db22fa754274451",
+      "exact_reconstructed_previous_hash_verified": true
+    },
+    {
+      "file": "checks/code/VOL_III_D_SCHEMES_paper20_prepare_transaction.py",
+      "from_sha256": "7586298b4159efc5599f29958a05b639e139666c192327172063a9964e35594d",
+      "to_sha256": "e7bfbd8983370a20fd0070d573bd2b1fd25d486526b2d615ea5d2152276feee5",
+      "previous_lines": 169,
+      "transformation": "Only the exact main-B provenance replacement and root successor binding; original V2 tag file unchanged."
+    }
+  ],
+  "diff_sha256": "1a2e484192b81d299ed9c86aea7fc32539c7c3e3eebd2f107fce000678473c12",
+  "code_changed_by_this_record": false,
+  "central_mutations": 0
+}

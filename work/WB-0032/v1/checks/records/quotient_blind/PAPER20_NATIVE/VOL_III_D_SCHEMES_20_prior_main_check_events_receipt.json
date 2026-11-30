@@ -1,0 +1,69 @@
+{
+  "materialized_at_utc": "2026-11-30T10:00:40.199886+00:00",
+  "actor": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed; /root/quotient_blind",
+  "purpose": "Exact importer rows for already completed sealed work; no new mathematical events",
+  "actual_original_main_checks": 4,
+  "actual_later_main_comparisons": 4,
+  "new_checks_created_by_materialization": 0,
+  "event_table": "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_prior_main_check_events.tsv",
+  "event_table_sha256": "dee95f314b1fe3ab6e55376cfaacb95237f209655dce6397501ed62f3587972d",
+  "statement_packet_sha256": "ba2e6adf71aa96b7f8b47cbc0e11c4659bfecc5fdea7365fa9e46875d6ef2e3e",
+  "statement_supplement_hashes": [
+    "9885c233cc9435066dea360ac3ecae9483df21a9fe816b585d7b9288f56e81ca",
+    "537f732f3deab60d760228f2884514e689f4bf94d3b6f897b6270c27757da5c1"
+  ],
+  "original_closed_utc": "2026-11-30T09:11:06.078601+00:00",
+  "original_seal_verified_utc": "2026-11-30T09:11:06.079396+00:00",
+  "later_closed_utc": "2026-11-30T09:28:51.009291+00:00",
+  "first_target_exposure_utc": "2026-11-30T09:18:24.243016+00:00",
+  "first_source_exposure_utc": "2026-11-30T09:18:24.245986+00:00",
+  "prior_artifacts_verified_unchanged": [
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_original_reconstruction.md",
+      "sha256": "c6ee5429c6ece47d1dff6a7abe55ab166ebcb85d81614de5f4cc482b7f3efd50",
+      "mode": "0444"
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_exposure_log.md",
+      "sha256": "59eb01318c9f53476df24cc700f8b465d7ea259e5e866e9d695d3863428b01b8",
+      "mode": "0444"
+    },
+    {
+      "path": "records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_input_hashes.sha256",
+      "sha256": "3c45e82a96f004894244f5947348545b5e89470fbaf60ea293ef1c56dac06586",
+      "mode": "0444"
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_seal_manifest.md",
+      "sha256": "8e88617e165108643cd7e1c5eedac34a818966f34d9b8f49ebc8cf31556a2acb",
+      "mode": "0444"
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_later_comparison.md",
+      "sha256": "4236004610ddfd2c1c0faee347dc592f89ec12d78f29eb3bf0fd459389f3692b",
+      "mode": "0444"
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_later_exposure_log.md",
+      "sha256": "74fd949579fe1a77a904e602329fc055716a1323d827b261c162b4f2d80e3924",
+      "mode": "0444"
+    },
+    {
+      "path": "records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_v1_v2_exact.diff",
+      "sha256": "f61d68afb326a3aa33e73fa5a4a8bb5589d70e3d10ec9d6667039185c0cfac76",
+      "mode": "0444"
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_later_comparison_receipt.json",
+      "sha256": "12dbe12611ff103dd98557a085f1bff510229fd50e68bc4bfdbac653e22c14a5",
+      "mode": "0444"
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_later_seal_manifest.md",
+      "sha256": "58d9f6faecabc75c21fd32d0942b017b9bb0139e55ebf253ea5887bb1dde3c4e",
+      "mode": "0444"
+    }
+  ],
+  "all_B_supplements_in_one_main_B_event_per_phase": true,
+  "native_adaptation_events": "Only the twelve existing root events, separately bound in native RECORDS"
+}

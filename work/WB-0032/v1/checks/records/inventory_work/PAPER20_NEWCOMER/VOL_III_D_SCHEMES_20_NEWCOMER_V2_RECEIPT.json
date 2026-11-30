@@ -1,0 +1,201 @@
+{
+  "schema": "scoped-newcomer-reading-v2",
+  "recorded_at_utc": "2026-11-30T09:26:15.760463+00:00",
+  "paper": "XX",
+  "version": "V2",
+  "decision": "PASS: complete newcomer reading; no unresolved expository request",
+  "event_kind": "complete-expository-reading",
+  "worker_disclosure": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed by runtime; 29–30 November2026",
+  "source_inputs": [
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_v2/VOL_III_D_SCHEMES_20_quotients_torsors.tex",
+      "bytes": 39848,
+      "sha256": "036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd",
+      "mode": "0o444"
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_v2/VOL_III_D_SCHEMES_20_references.bib",
+      "bytes": 4051,
+      "sha256": "b7af4c7a85379ca56ffe26cb9682db5386c98992e81641d46abc700ab19cffac",
+      "mode": "0o444"
+    },
+    {
+      "path": "records/paper20_root/VOL_III_D_SCHEMES_20_v2/VOL_III_D_SCHEMES_20_quotients_torsors.pdf",
+      "bytes": 343186,
+      "sha256": "51ed35ce1060c34b1e2b397bcf279aba70026c870dd5fe3dac81249979090db5",
+      "mode": "0o444"
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_v2/VOL_III_D_SCHEMES_20_v2_manifest.json",
+      "bytes": 1067,
+      "sha256": "163fb8b22047d5f93cef2068076456026471c5d49e8bffba4546b87f85d9997c",
+      "mode": "0o444"
+    }
+  ],
+  "extraction": {
+    "path": "work/paper20_newcomer_v2/text.txt",
+    "bytes": 39605,
+    "sha256": "b06b1d16c4e1b3650bee4fb6db9e4f954fecbb0a44f8c561baf4ea583bb6dc5b",
+    "mode": "0o644"
+  },
+  "pdf_pages": 11,
+  "whole_pdf_text_read": true,
+  "references_read": "all five printed references on PDF page 11",
+  "complete_not_later_than_utc": "2026-11-30T09:23:17+00:00",
+  "per_chunk_wall_clock_times": "not recorded",
+  "bounded_read_chunks": [
+    {
+      "pages": [
+        1,
+        2,
+        3
+      ],
+      "reported_output_tokens": 2575,
+      "truncated": false
+    },
+    {
+      "pages": [
+        4,
+        5,
+        6
+      ],
+      "reported_output_tokens": 2823,
+      "truncated": false
+    },
+    {
+      "pages": [
+        7,
+        8,
+        9
+      ],
+      "reported_output_tokens": 2888,
+      "truncated": false
+    },
+    {
+      "pages": [
+        10,
+        11
+      ],
+      "reported_output_tokens": 1669,
+      "truncated": false
+    }
+  ],
+  "page_text_inputs": [
+    {
+      "path": "work/paper20_newcomer_v2/page-01.txt",
+      "bytes": 3458,
+      "sha256": "e1e33e246aefe9b74ce0be28b915ddb0997c76865bdea4dc57834c92fbf7398c",
+      "mode": "0o644"
+    },
+    {
+      "path": "work/paper20_newcomer_v2/page-02.txt",
+      "bytes": 3799,
+      "sha256": "1a7c875976dd28a6b62701fef21de73b213895c4747b8c192b9496e7bd864b0e",
+      "mode": "0o644"
+    },
+    {
+      "path": "work/paper20_newcomer_v2/page-03.txt",
+      "bytes": 2982,
+      "sha256": "44a4747687ca7cf6420540a9b2597d1ef7bc8717488710ce6b4fb64054317d19",
+      "mode": "0o644"
+    },
+    {
+      "path": "work/paper20_newcomer_v2/page-04.txt",
+      "bytes": 3859,
+      "sha256": "230a5eeff2f97b8a3b8baf31cae92fd8476b70dfb1d19dbbe7b5530c9257dacd",
+      "mode": "0o644"
+    },
+    {
+      "path": "work/paper20_newcomer_v2/page-05.txt",
+      "bytes": 3682,
+      "sha256": "cea2ab15a0b16d40addc0807c631a693577a7b38cc8084ecdb20c175ad22cec1",
+      "mode": "0o644"
+    },
+    {
+      "path": "work/paper20_newcomer_v2/page-06.txt",
+      "bytes": 3691,
+      "sha256": "4d98484f570ee33a7f9ead744ae7dc116aa5236a2ea5fec2071d587007e593b8",
+      "mode": "0o644"
+    },
+    {
+      "path": "work/paper20_newcomer_v2/page-07.txt",
+      "bytes": 3475,
+      "sha256": "1e0d2bdec941238e796ac7178ceea7bb16aeb7bb33113ae7c707a3ca1237e613",
+      "mode": "0o644"
+    },
+    {
+      "path": "work/paper20_newcomer_v2/page-08.txt",
+      "bytes": 4029,
+      "sha256": "52a9861c9339b19c76cedaf78ac22c9713d36eb0ed0698711cf329f089865d32",
+      "mode": "0o644"
+    },
+    {
+      "path": "work/paper20_newcomer_v2/page-09.txt",
+      "bytes": 3985,
+      "sha256": "8c047550b2feed9606431bd6543d14123fae0f06f28244ebf6394dc69a942f94",
+      "mode": "0o644"
+    },
+    {
+      "path": "work/paper20_newcomer_v2/page-10.txt",
+      "bytes": 3538,
+      "sha256": "fc398b8783fd9dbaf8004f49e2ae738ade12e030cbda2c2df67d40916a28722e",
+      "mode": "0o644"
+    },
+    {
+      "path": "work/paper20_newcomer_v2/page-11.txt",
+      "bytes": 3096,
+      "sha256": "0cac8a330ff8dbc34f819e8871b3bc56e7c7e9b2304901ed73d09e52e60fd2b3",
+      "mode": "0o644"
+    }
+  ],
+  "v2_visual_pages": [],
+  "unviewed_visual_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "v1_findings_resolved": [
+    "N01",
+    "N02",
+    "N03",
+    "N04",
+    "N05"
+  ],
+  "additional_parent_expert_clarifications_confirmed": [
+    "schemes affine over their base",
+    "coaction is a unital R-algebra homomorphism",
+    "canonical map is an isomorphism of R-algebras"
+  ],
+  "substantive_blockers": 0,
+  "new_expository_requests": 0,
+  "whole_tex_read_claim": false,
+  "raw_bib_read_claim": false,
+  "independent_literature_verification": false,
+  "independent_reproof_claim": false,
+  "human_check_claim": false,
+  "mathematical_check_events_added": 0,
+  "paper_files_changed": 0,
+  "central_files_changed": 0,
+  "quotient_blind_contacted": false,
+  "quotient_blind_material_read": false,
+  "v1_receipt_preserved": {
+    "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V1_RECEIPT.json",
+    "bytes": 8148,
+    "sha256": "0ec4cc5a789bfbf397e36380abd603e1097a36a198abf168c3210d7beb3bb66b",
+    "mode": "0o444"
+  },
+  "authored_review": {
+    "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V2_REVIEW.md",
+    "bytes": 5257,
+    "sha256": "0d135d43b85432012036680e2cd9b6ec2cd8954f5098851105064aa02c145d28",
+    "mode": "0o644"
+  }
+}

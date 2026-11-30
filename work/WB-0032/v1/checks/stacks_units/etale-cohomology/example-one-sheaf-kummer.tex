@@ -1,0 +1,25 @@
+% Original text by this volume; CC0-1.0. Known inputs remain cited.
+\begin{example}
+\label{example-one-sheaf-kummer}
+A scheme is strictly local if it is the spectrum of a strictly
+henselian local ring.
+
+All cohomology below is on small \'etale sites.
+
+Let $X=\operatorname{Spec}\mathbb C[s,s^{-1}]$, let $Z=\{s=1\}$, and let
+$n>1$. Restriction identifies the groups of sections of $\mu_n$, but
+\[
+ H^1(X,\mu_n)\cong\mathbf Z/n\mathbf Z,\qquad H^1(Z,\mu_n)=0.
+\]
+\end{example}
+
+\begin{proof}
+Both schemes are connected and all $n$th roots of unity are in
+$\mathbb C$, so their groups of sections are both $\mu_n(\mathbb C)$.
+The group $H^1(X,\mu_n)$ and its generator, the cover
+$r^n=s$, are precisely \'Etale Cohomology,
+Remark~\ref{etale-cohomology-remark-normalize-H1-Gm} with
+$k=\mathbb C$. The closed point is strictly local, so
+$H^1(Z,\mu_n)=0$ by \'Etale Cohomology,
+Lemma~\ref{etale-cohomology-lemma-vanishing-etale-cohomology-strictly-henselian}.
+\end{proof}

@@ -1,0 +1,50 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{lemma}
+\label{lemma-graded-polynomial-extension}
+All rings are commutative with identity. Let $K$ be a ring,
+let $A,B,C$ be nonnegatively graded $K$-algebras with
+$A_0=B_0=C_0=K$, and let
+$\psi:A\to B$ and $\varphi:B\to C$ be graded algebra maps.
+Let $u:C\to B$ be a graded $K$-linear map with
+$\varphi u=\mathrm{id}_C$. Put
+$A_+=\bigoplus_{n>0}A_n$, and define the graded $A$-module map
+\[
+v_u:A\otimes_K C\longrightarrow B,\qquad
+a\otimes c\longmapsto\psi(a)u(c).
+\]
+The section $u$ is not required to be multiplicative.
+
+Assume $\varphi\psi(A_+)=0$ and let
+$C=K[t_1,\ldots,t_r]$, with each $t_i$ homogeneous of positive
+degree. Then $v_u$ is bijective if and only if
+there is a graded $A$-algebra isomorphism
+\[
+ A[T_1,\ldots,T_r]\xrightarrow{\sim}B
+\]
+where $T_i$ has degree $\deg(t_i)$,
+carrying the constant inclusion to $\psi$ and carrying $\varphi$
+to the quotient map induced by $A\to K$ and $T_i\mapsto t_i$.
+With these polynomial generators fixed, such isomorphisms
+correspond exactly to graded algebra sections $C\to B$ of $\varphi$.
+\end{lemma}
+
+\begin{proof}
+Assume $v_u$ is bijective. Choose homogeneous lifts $b_i\in B$
+of the $t_i$. The map $u_0:C\to B$ defined by $t_i\mapsto b_i$
+is a graded algebra section. Theorem~\ref{theorem-graded-section-hilbert}(ii)
+makes $v_{u_0}$
+bijective. Since $u_0$ is multiplicative and $B$ is commutative,
+$v_{u_0}$ is an $A$-algebra map. The identification
+$A\otimes_K C=A[T_1,\ldots,T_r]$ gives the required isomorphism,
+and augmentation compatibility gives the required quotient map.
+Conversely, such an isomorphism transports the constant
+polynomial section to a section whose comparison map is
+bijective. Theorem~\ref{theorem-graded-section-hilbert}(ii) then gives
+bijectivity for the
+initially chosen graded linear section as well.
+The two constructions are inverse because an
+$A$-algebra map from a polynomial algebra is determined by
+the images of the $T_i$.  Example~
+\ref{example-graded-section-dependence} shows that this
+hypothesis cannot be dropped from the quotient diagram.
+\end{proof}

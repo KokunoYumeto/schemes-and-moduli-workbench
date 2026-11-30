@@ -1,0 +1,46 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{proposition}
+\label{proposition-differential-sign}
+For $A\to B$, set $D=B\otimes_A B$,
+$I=\ker(D\xrightarrow{\mu}B)$, $p_1(b)=b\otimes1$ and
+$p_2(b)=1\otimes b$. Give $I/I^2$ its $B$-module structure through
+$p_1$. The increment convention is
+\[
+ d(b)=p_2(b)-p_1(b)\pmod{I^2}.
+\]
+It is universal for $A$-derivations. The opposite sign is also universal,
+but changes the named differential. Under the canonical isomorphism
+\[
+ \Phi:D/I^2\longrightarrow B\ltimes(I/I^2),\qquad
+ z\longmapsto(\mu z,z-p_1(\mu z)),
+\]
+one has $\Phi p_1(b)=(b,0)$ and $\Phi p_2(b)=(b,d(b))$.
+The first substitution in EGA Err$_{\mathrm{IV}}$~12 has its old and new
+expressions reversed; its second substitution and Err$_{\mathrm{IV}}$~13
+both specify the convention displayed above.
+The square-zero algebra on the right has multiplication
+$(b,\omega)(b',\omega')=(bb',b\omega'+b'\omega)$.
+\end{proposition}
+
+\begin{proof}
+The universal identification of $I/I^2$ with $\Omega_{B/A}$ is the
+construction in EGA $0_{\mathrm{IV}}$, 20.4.1--20.4.8, pp.~123--126
+\cite{EGAIVone}. Multiplying the universal derivation and its
+representing maps by $-1$ preserves the universal property. It remains
+to check the specific convention, which that abstract observation does
+not settle. The ideal $I/I^2$ has square zero, so the displayed $\Phi$
+is a ring isomorphism, with inverse $(b,\omega)\mapsto p_1(b)+\omega$.
+Substitution of $p_1(b)$ and $p_2(b)$ gives the stated two formulas.
+If instead $d_{\mathrm{old}}=p_1-p_2$, the second formula becomes
+$(b,-d_{\mathrm{old}}(b))$.
+
+The original 20.4.6.1 already prints $p_1-p_2$. The first clause of
+Err$_{\mathrm{IV}}$~12 nevertheless asks to replace $p_2-p_1$ by
+$p_1-p_2$. The next clause replaces $x\otimes1-1\otimes x$ by
+$1\otimes x-x\otimes1$, and Err$_{\mathrm{IV}}$~13 replaces
+$p_2=p_1-d$ by $p_1=p_2-d$
+\cite[pp.~347--348]{EGAIVfour}. The latter two are exactly $d=p_2-p_1$.
+Thus reversing the first requested substitution makes all three
+consistent. Deligne's objection concerns this convention, not the
+existence of a universal differential \cite[cote~23, scan~065]{DeligneLetters}.
+\end{proof}

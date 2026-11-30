@@ -1,0 +1,46 @@
+{
+  "recorded_at": "2026-11-30T09:23:16.267040+00:00",
+  "actor": "GPT-6 Astra (OpenAI); ChatGPT Pro mode; effort not exposed; /root/sa23_audit",
+  "scope": "Whole V1 expert read plus bounded complete V2 delta; own records only",
+  "v1_sha256": "d6400c20564481c8eca4fde98d5ee5a6c9ebd3c41bb30790dd4679d7ae8324d7",
+  "v2_sha256": "036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd",
+  "bibliography_sha256": "b7af4c7a85379ca56ffe26cb9682db5386c98992e81641d46abc700ab19cffac",
+  "whole_v1_read_ranges": [
+    [
+      1,
+      230
+    ],
+    [
+      231,
+      440
+    ],
+    [
+      441,
+      565
+    ],
+    [
+      566,
+      690
+    ],
+    [
+      691,
+      839
+    ]
+  ],
+  "numbered_units": 12,
+  "actual_v1_unit_checks": 12,
+  "actual_v2_delta_checks": 1,
+  "computation_runs": 0,
+  "pdf_pages_visually_reviewed": 0,
+  "blind_artifacts_opened": 0,
+  "central_mutations": 0,
+  "manuscript_mutations": 0,
+  "native_exports": 0,
+  "outputs": {
+    "VOL_III_D_SCHEMES_PAPER20_expert_review_v1.md": "341313fba8cf8c082092cf4c8e40ecb390ce22916a8b8c36b3f7d5564db6fe37",
+    "VOL_III_D_SCHEMES_PAPER20_delta_review_v2.md": "ae2cab4ba62ead2c983c70eaa42b6ab27ada0aa003c7d161942cc09491dcecee",
+    "VOL_III_D_SCHEMES_PAPER20_expert_events_v1.tsv": "bc125588c51ffc906c07674f308924f958625446293f40ad29a99e6bccfb2553",
+    "VOL_III_D_SCHEMES_PAPER20_delta_events_v2.tsv": "92c28a0c3716c420e81bad02df9871844d1f514b69d0888c43a369305760d3e0",
+    "VOL_III_D_SCHEMES_PAPER20_v1_v2_reviewed.diff": "0d7f607273fea09b1c77420c3d17292894d1d766091e7783bd57ab2e411d92e8"
+  }
+}

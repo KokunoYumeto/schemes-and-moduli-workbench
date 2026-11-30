@@ -1,0 +1,67 @@
+% Original mathematical exposition; CC0-1.0. Known inputs are cited.
+\begin{proposition}
+\label{proposition-torsor-cocycles}
+\begin{reference}
+The classical cocycle construction and its representability scope are
+also explained in
+\cite[Proposition 6.2 and Theorem 7.1]{OpenMathsQuotients2026}.
+The argument below retains all arrows.
+\end{reference}
+Let $G\to Y$ be an affine group scheme, let $X\to Y$ be a
+scheme, and let $\{U_i\to X\}$ be an fppf cover. Right
+$G_X$-torsors trivializable on this cover form a groupoid
+equivalent to the following cocycle groupoid. Its objects
+are sections $g_{ij}\in G(U_i\times_X U_j)$ satisfying
+$g_{ij}g_{jk}=g_{ik}$ on every triple intersection. An arrow
+from $g$ to $g'$ is a family $h_i\in G(U_i)$ with
+$$
+g'_{ij}=h_i^{-1}g_{ij}h_j.
+$$
+The identity family is $1$, and successive arrows $h,k$
+compose as $h_i k_i$. These torsors are represented by
+schemes affine over $X$. Allowing refinements describes
+every right fppf torsor, even when $G$ is not flat.
+Their isomorphism classes are the nonabelian pointed set
+$H^1_{\mathrm{fppf}}(X,G_X)$. For commutative $G$ this is
+an abelian group and agrees with abelian first cohomology.
+Here a torsor means a sheaf fppf locally isomorphic to the
+group with its right regular action.
+\end{proposition}
+
+\begin{proof}
+Theorem 7.1 cited in the reference gives the classification
+of objects by cocycles; Proposition 6.2 in the same source gives
+representability by schemes affine over $X$. We use their
+fppf versions, which do not assume flatness of $G$.
+For local sections with $s_j=s_i g_{ij}$, normalization
+holds on the diagonal. It does not assert $g_{ii}=1$ on
+the whole self-intersection $U_i\times_X U_i$.
+
+For two cocycles and their chosen sections, the family
+$h$ defines the equivariant map $s_i\mapsto s'_i h_i^{-1}$.
+The overlap condition for this map is
+$$
+h_i^{-1}g_{ij}=g'_{ij}h_j^{-1},
+$$
+which is exactly the stated gauge equation. Every equivariant
+map has a unique such family on these trivializations.
+For successive families $h,k$, the image of $s_i$ is
+$s''_i k_i^{-1}h_i^{-1}=s''_i(h_i k_i)^{-1}$.
+This proves the composition law and full faithfulness;
+local trivializations give essential surjectivity. Each
+equivariant torsor map is an isomorphism, with inverse
+described by $h_i^{-1}$.
+
+Every torsor has such a cover by definition. Two covers
+have a common refinement by fiber products; the same
+arrow calculation identifies isomorphic presentations on
+that refinement. This is the torsor definition of the
+nonabelian pointed set $H^1$. For commutative $G$, products
+and inverses of cocycles respect both equations and gauge
+relations. They give the contracted product group law on
+classes, with the trivial cocycle as zero. Its identification
+with abelian first cohomology is Cohomology on Sites,
+Lemma \ref{sites-cohomology-lemma-torsors-h1}. In the
+noncommutative case pointwise products need not be cocycles,
+so no such group law is asserted.
+\end{proof}

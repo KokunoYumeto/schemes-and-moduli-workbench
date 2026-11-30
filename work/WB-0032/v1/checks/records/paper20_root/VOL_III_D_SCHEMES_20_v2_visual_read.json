@@ -1,0 +1,68 @@
+{
+  "pdf_sha256": "51ed35ce1060c34b1e2b397bcf279aba70026c870dd5fe3dac81249979090db5",
+  "renderer": "Poppler pdftoppm",
+  "dpi": 110,
+  "pages": [
+    {
+      "page": 1,
+      "file": "page-01.png",
+      "sha256": "241e56e54123a7967e2e7baf25d5712fdc6794be57e8fc78de5c481709afd5d1"
+    },
+    {
+      "page": 2,
+      "file": "page-02.png",
+      "sha256": "e4360fb1b70bec973a23b8de0f6064c00f0217e1fb1ab5539b1c31ed03642f33"
+    },
+    {
+      "page": 3,
+      "file": "page-03.png",
+      "sha256": "5cd9d2ef1739a6af3beef093eebae0e93fa825f4d590505ee13fc3cf9d42b566"
+    },
+    {
+      "page": 4,
+      "file": "page-04.png",
+      "sha256": "8b7d3af0d2cd1a75535e1ab1efbff892af9d4a6b8c7f588bdae0702a8cfe600c"
+    },
+    {
+      "page": 5,
+      "file": "page-05.png",
+      "sha256": "3d10b9e6efab8cabef57f5f9069ed480e678e677d68cc2e220a1bfa86331b065"
+    },
+    {
+      "page": 6,
+      "file": "page-06.png",
+      "sha256": "936926a80517b76521b13a7df1e75f5bd15622611d9876caef160f63ea6b4b3c"
+    },
+    {
+      "page": 7,
+      "file": "page-07.png",
+      "sha256": "cd5ac803b765f6abec532b21c3f1ec4070cb7ebc45d516661d78a16647a874a1"
+    },
+    {
+      "page": 8,
+      "file": "page-08.png",
+      "sha256": "ee3b3a2c74e6c0d333de77917b0de8ba2e11b8d0e9aefa6c98906def9f3c9198"
+    },
+    {
+      "page": 9,
+      "file": "page-09.png",
+      "sha256": "a6d5f024c490125a5320982f6c8b80e28ac5374ca4f6ea9976789966d331c250"
+    },
+    {
+      "page": 10,
+      "file": "page-10.png",
+      "sha256": "f495853af7634d9baa55ee607017d7f58a6c258773c0c3a81b1368b90638eee6"
+    },
+    {
+      "page": 11,
+      "file": "page-11.png",
+      "sha256": "4f30e57276b9711f968bc31b85b5bc7153151af5fa9d41d524a7701dd10d2750"
+    }
+  ],
+  "scope": "Rendered only; viewing/read receipts must be recorded separately.",
+  "reader": "root; GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed",
+  "read_completed_utc": "2026-11-30T09:24:30.646393+00:00",
+  "actual_scope": "All eleven V2 PDF pages displayed as images and read in full in four calls: 1\u20133, 4\u20136, 7\u20139, 10\u201311. Mathematical text and references were read, not only layout sampled.",
+  "verdict": "PASS: no clipping, overlap, missing glyph, unreadable formula or broken bibliography observed. Ordinary paragraph/theorem continuations across pages are readable.",
+  "candidate": "V2; receipt binds this exact PDF, not any later rebuild."
+}

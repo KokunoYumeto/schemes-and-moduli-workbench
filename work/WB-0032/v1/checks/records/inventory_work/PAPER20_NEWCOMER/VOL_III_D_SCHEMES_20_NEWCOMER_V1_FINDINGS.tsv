@@ -1,0 +1,6 @@
+finding_id	severity	pdf_page	v1_tex_lines	finding	suggested_change	disposition
+N01	minor-first-use	1	54–55	alpha_p appears in the abstract before definition	Add kernel-of-Frobenius meaning in characteristic p	recommended before final
+N02	minor-first-use	2	125–128	BG appears before explicit meaning	Name the classifying stack of G-torsors	recommended before final
+N03	minor-first-use	2	162–171	Its coproduct has an ambiguous antecedent; Delta and epsilon_B are unnamed	Name B coproduct and counit; state Delta need not be cocommutative	recommended before final
+N04	minor-first-use	3	205–211	First H^1_fppf formula does not explicitly name torsor isomorphism classes	Identify the group of torsor isomorphism classes at this display	recommended before final
+N05	optional-credit-wording	3	244–245	Refines may sound stronger than the declared expository contribution	Use spells out the groupoid underlying or equivalent	optional; no priority defect asserted

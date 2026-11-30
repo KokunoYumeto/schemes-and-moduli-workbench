@@ -1,0 +1,26 @@
+{
+  "status": "PASS; input preservation verified before metadata regeneration",
+  "recorded_at": "2026-11-30T10:30:47.467901+00:00",
+  "metadata_manifest_before_sha256": "9f3d716760bc3d3e6a528a98af7d4a82e2520fe771267760727d137172e63e58",
+  "unchanged_central_input_manifest_sha256": "67b513054f97e74971a5cc233e843ea7ab50c3345349031a2a25812159c042d8",
+  "changed_metadata_prefixes": [
+    {
+      "path": "VOL_III_D_SCHEMES_report.md",
+      "before_sha256": "1c83bd4a01345d09f3b4f7491395f4ba60b80aaf932a347a925d704e45e9382c",
+      "after_sha256": "dde8fb10eaf3579515ef9006239dba7470e34c60e5bdd8151816914ed0132bfe",
+      "appended_bytes": 3830,
+      "appended_sha256": "c94840988bf7694b9a80bf5d9d6c445884ec8b74bf86d3247802761e270ef105"
+    },
+    {
+      "path": "LEDGER.md",
+      "before_sha256": "f55659a279a8a721c4dcd4a152fd3a722676c68a888b01a9018dd3e5175f14a7",
+      "after_sha256": "94971198e007b9bbb88ec77db983ca6ac0ec8f42e6aa2c5b061c9d0d9139690a",
+      "appended_bytes": 3830,
+      "appended_sha256": "c94840988bf7694b9a80bf5d9d6c445884ec8b74bf86d3247802761e270ef105"
+    }
+  ],
+  "all_other_metadata_guards_unchanged": true,
+  "all_central_table_and_native_guards_unchanged": true,
+  "central_mutations": 0,
+  "new_proof_events": 0
+}

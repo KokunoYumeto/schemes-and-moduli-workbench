@@ -1,0 +1,117 @@
+% AI-produced original exposition; CC0-1.0. Stacks text is cited, not copied.
+\begin{proposition}
+\label{proposition-derived-paths}
+All topoi in this statement are Grothendieck topoi and all index
+categories are small in a fixed universe. Rings are unital, possibly
+noncommutative; modules are left modules and flatness is tested against
+right modules. An essential geometric morphism is one whose inverse
+image on objects has a left adjoint. A punctual topos is equivalent
+to $\Set$.
+
+Let $X/I$ and $Y/J$ be good fibred topoi, meaning that every
+geometric transition inverse image has a set left adjoint. Let
+$v:I\to J$ and compatible essential geometric morphisms
+$u_i:X_i\to Y_{v(i)}$ be given. Equip these fibred topoi with
+first-total ring diagrams $A,B$ and compatible level ring maps
+$A_i\to u_i^{-1}B_{v(i)}$. They define the scalar-restriction inverse
+image $u^*$ on first-total module categories. Write $u_{i!}$
+for the corresponding module left adjoints.
+
+For the \emph{first total category}, the ring maps instead have
+the direction $g^{-1}A_{i'}\to A_i$, and
+\begin{equation}
+\label{equation-proposition-derived-paths-first-pullback}
+ g^*N=A_i\otimes_{g^{-1}A_{i'}}g^{-1}N.
+\end{equation}
+A module has maps $g^*E_{i'}\to E_i$. Write $R$ for evaluation on the levels.
+It is exact and
+conservative, and its left adjoint, denoted $E_!$, satisfies
+\begin{equation}
+\label{equation-proposition-derived-paths-first-induction}
+ (E_!P)_j=\bigoplus_{g:j\to i}g^*P_i.
+\end{equation}
+For compatible scalar-restriction inverse images $u_i^*$ with
+left adjoints, the total left adjoint satisfies
+\begin{equation}
+\label{equation-proposition-derived-paths-first-outer}
+ (u_!E_!P)_j=
+ \bigoplus_{i,\,f:j\to v(i)}f^*u_{i!}P_i.
+\end{equation}
+Here the $g^*$ in \eqref{equation-proposition-derived-paths-first-pullback}
+need not be exact.
+
+For general first-total categories, a sufficient repair is exactness
+on all modules of every composite
+\begin{equation}
+\label{equation-proposition-derived-paths-path-hypothesis}
+ f^*u_{i_0!}g_1^*\cdots g_r^*,\qquad
+ i_0\xrightarrow{g_1}\cdots\xrightarrow{g_r}i_r,\quad
+ f:j\to v(i_0),
+\end{equation}
+including $r=0$. Under this hypothesis the bounded-above derived
+functor exists and is computed by the standard bar on every
+bounded-above complex. If every level topos of source and target
+is punctual, exactness of the outer functors $f^*u_{i!}$ already
+implies \eqref{equation-proposition-derived-paths-path-hypothesis}, for
+arbitrary $I,J$.
+The path condition follows if all source $g^*$ and all outer
+$f^*u_{i!}$ are exact, or if the first-total comparison maps are
+invertible and all outer functors are exact.
+\end{proposition}
+\begin{proof}
+The ordinary adjoint is first constructed on induced objects
+by \eqref{equation-proposition-derived-paths-first-outer}; the adjunction
+verifies that formula
+by maps to an arbitrary target module. The counit of induction
+is epic, with identity-arrow summands, and its kernel also has
+an induced presentation. Taking a cokernel of the corresponding
+maps constructs $u_!$ on every module, independently of the
+presentation by its adjunction property.
+
+Let $T_1=E_!R$. Expanding $u_!T_1^{r+1}K$ gives sums of
+the functors in \eqref{equation-proposition-derived-paths-path-hypothesis}
+applied to levels
+of $K$. Thus it is acyclic for every acyclic bounded-above
+$K$, by the path hypothesis and exactness of evaluation and
+sums. The class of all induced objects $E_!W$ surjects onto
+every module and is closed under finite sums. Its bars split
+termwise by the same adjunction identities as
+Simplicial, Lemma~\ref{simplicial-lemma-standard-simplicial-homotopy}. Applying
+the two finite-diagonal
+filtrations to a complex with arbitrary induced terms proves
+that its acyclicity is preserved by $u_!$. Derived Categories,
+Lemma~\ref{derived-lemma-find-existence-computes}
+gives $Lu_!$ on $D^-$.
+
+For any bounded-above $K$, the total of its augmented standard
+bar resolves $K$: after the exact conservative evaluation
+functor the prepended-unit extra degeneracy contracts the
+augmentation. Each term of the total is a finite sum of
+induced objects, so this is a computing resolution.
+It proves the general repaired bar formula.
+
+The two sufficient conditions in the statement follow by
+composition of exact functors, or by using the invertible
+mates to move the source transitions to the target and
+compose them with $f$. We emphasize that the source
+transitions in this paragraph are the $g^*$ of
+\eqref{equation-proposition-derived-paths-first-pullback}.
+
+For punctual topoi, write the rings $A_i,B_j$.
+For a path as in \eqref{equation-proposition-derived-paths-path-hypothesis},
+tensor associativity
+and the ring compatibilities give
+\begin{align*}
+ f^*u_{i_0!}g_1^*\cdots g_r^*N
+ &\simeq B_j\otimes_{A_{i_0}}
+       \bigl(A_{i_0}\otimes_{A_{i_r}}N\bigr)\\
+ &\simeq B_j\otimes_{A_{i_r}}N.
+\end{align*}
+The last functor is the outer functor for the composite
+$j\to v(i_0)\to v(i_r)$. The associativity map sends
+$b\otimes(a\otimes n)$ to $ba\otimes n$ and has inverse
+$b\otimes n\mapsto b\otimes(1\otimes n)$.
+It is valid with the indicated bimodules also for
+noncommutative rings. Exactness of the corresponding outer
+functor proves the path condition for arbitrary target $J$.
+\end{proof}

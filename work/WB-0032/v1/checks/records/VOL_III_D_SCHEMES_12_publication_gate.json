@@ -1,0 +1,25 @@
+{
+  "recorded_at": "2026-11-29T22:43:11.719959+00:00",
+  "paper": "XII",
+  "publication_gate": "PASS",
+  "pages": 7,
+  "units": 9,
+  "tex_sha256": "8234a0ca80deb37e666e05a8aa45ca5a317b80c72730fd53ba8714c44836fe09",
+  "pdf_sha256": "dd2d97797809fc1b082437169ec678a84618e6727a530f13ac1622f942e7a604",
+  "bibliography_sha256": "5e5ec860cd2ab4f7ea7daaf80a05b007a423cc120d972a44e29769c5870b335c",
+  "independent_record_sha256": "0b12b5c88d7159b6506ee54e92051b172833220e78c7912b176e381cad04aed5",
+  "independent_self_audit_sha256": "26b801be68b0ccd1641c71024234199a27a350e1ab87515d5b150eaa813b5345",
+  "review_sha256": "1136ee6624578e3d97862638d9e66c6b7c51e66f24dd80865f11e3d0523b884b",
+  "final_pages_actually_viewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "whole_same_identity_count": 1,
+  "source_identity_rows_read": 14,
+  "Stacks_scope_comparisons_read": 13
+}

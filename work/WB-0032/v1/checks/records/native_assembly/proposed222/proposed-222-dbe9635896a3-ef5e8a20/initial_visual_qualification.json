@@ -1,0 +1,76 @@
+{
+  "recorded_at_utc": "2026-11-30T10:14:15.013824+00:00",
+  "snapshot": "proposed-222-dbe9635896a3-ef5e8a20",
+  "pdf_sha256": "1a85da15ba0295cdfa5863e219a39290f87d3abac4d33afbc47e12591059aac0",
+  "pdf_pages": 188,
+  "actual_displayed_and_read_pages": [
+    178,
+    181,
+    184,
+    188
+  ],
+  "unviewed_page_count": 184,
+  "page_images": [
+    {
+      "page": 178,
+      "path": "work/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/visual/page-178.png",
+      "sha256": "a83f8330176d508f3edac15be3ebfb4afd2b5244d0c3a1e964e416b51d1685a9"
+    },
+    {
+      "page": 181,
+      "path": "work/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/visual/page-181.png",
+      "sha256": "01dce5c35ec5f518daf5e6c82a39d7c61015f58d91bb0704c61ec18f79f9e03f"
+    },
+    {
+      "page": 184,
+      "path": "work/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/visual/page-184.png",
+      "sha256": "175eba1a837c8665e9c43b2c56f8254ba6d587f96eaaddde33c4b443586f3697"
+    },
+    {
+      "page": 188,
+      "path": "work/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/visual/page-188.png",
+      "sha256": "4518745f0d651321802f734d56250672dd0727e44058b011dbf557e9497de841"
+    }
+  ],
+  "renderer": "Poppler pdftoppm",
+  "dpi": 110,
+  "layout_observation": "No clipping, overlap, missing glyph or unreadable equation observed on the four actually displayed pages; ordinary continuations are readable.",
+  "presentation_qualification": "The pinned source preamble suppresses native reference environments as comments. Three newly cited moduli references are preserved in source but not displayed in the PDF or its bibliography, while two native proof texts refer to that hidden reference block. Root requires a wrapper-only successor before final publication acceptance.",
+  "pinned_behavior_at": "source/stacks/source/preamble.tex:7–10",
+  "pinned_preamble_sha256": "21cadae1d6b3311997c617129a7b3f6a1352b0371d28030083577ed7804a9925",
+  "prepared_bibliography_entries": 61,
+  "actually_typeset_bibliography_entries": 58,
+  "suppressed_moduli_entries": [
+    {
+      "home": "moduli-paper20",
+      "original_key": "HallRydh2019Hom",
+      "assembly_key": "moduli-paper20--HallRydh2019Hom",
+      "entry_sha256": "265aa04e462ca2f4808b9209286ff4ad094c3f6e0543afbfee61fa5eac294303",
+      "adapted_entry_sha256": "495daf0b546735fc2a1c194ebd2f6c4600d9af5ed886fdc4f3cc437ec7b2e6d4",
+      "source_file": "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/moduli/moduli.bib"
+    },
+    {
+      "home": "moduli-paper20",
+      "original_key": "HeinlothSchmitt2010",
+      "assembly_key": "moduli-paper20--HeinlothSchmitt2010",
+      "entry_sha256": "574d121a2a80ad271d1214f066b9b1ff5a224f2199c8dc8abc05a8b05a6234a9",
+      "adapted_entry_sha256": "52caa175361a3798ea68c62dc1dc2edec0f25c2c32eb564f2666370470d8b4aa",
+      "source_file": "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/moduli/moduli.bib"
+    },
+    {
+      "home": "moduli-paper20",
+      "original_key": "OpenMathsQuotients2026",
+      "assembly_key": "moduli-paper20--OpenMathsQuotients2026",
+      "entry_sha256": "4d3a163928726a959444f62a1a438403d23e231b569d6e53f80d416c8e2135f5",
+      "adapted_entry_sha256": "ae2a0cc88798f58da2b7244fe2959a2b84fa154f23f1e5c4a683a435e7ec0076",
+      "source_file": "checks/records/quotient_blind/PAPER20_NATIVE/stacks_units/moduli/moduli.bib"
+    }
+  ],
+  "root_decision": "Preserve this successful initial attempt; authorize proposal of a separate wrapper-only successor displaying the three moduli reference blocks. No second build before root reviews that bounded delta.",
+  "visual_review_is_whole_pdf": false,
+  "mathematical_proof_event": false,
+  "native_bytes_changed": 0,
+  "helper_changes": 0,
+  "central_mutations": false,
+  "status": "Initial selected-page layout PASS with open citation-visibility publication gate"
+}

@@ -1,0 +1,27 @@
+{
+  "boundary": "Independent statement-only reconstruction; no later proof exposure before this seal.",
+  "computation": "Newly authored exact integer certificate for D at d=2; not used as a substitute for all-degree proofs.",
+  "external_primary_theorems_opened": [],
+  "future_exposure_rule": "Notify root before opening target/source proofs; write a separate source-aware self-audit; never edit this original.",
+  "inherited_source_proof_readings": false,
+  "initial_math_input": {
+    "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_statement_packet.md",
+    "sha256": "d7f9956d54b10e2e0ecd3b46fa1f61aaa520e05cbb3d757600cec9186d3c42cd"
+  },
+  "model": "Inherited OpenAI GPT-6 Astra runtime, ChatGPT Pro context; reasoning effort not exposed.",
+  "opened_other_workers_records": false,
+  "opened_source_directory": false,
+  "opened_target_manuscript": false,
+  "original_reconstruction": {
+    "bytes": 59331,
+    "mode": "0444",
+    "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_original_reconstruction.md",
+    "sha256": "04e6388c5fe415225fd150e4b9ddd9605bb93a01bfd21413ac2c3f528fd2a3c1"
+  },
+  "other_files_read": "Only this worker's files under work/paper18_blind, and its own artifacts during seal verification.",
+  "recorded_at_utc": "2026-11-30T05:25:54.918692+00:00",
+  "same_model_limitation": "Independence of proof exposure and execution, not different-model replication.",
+  "searched_specific_solution": false,
+  "web_searches": [],
+  "worker": "/root/derived_blind"
+}

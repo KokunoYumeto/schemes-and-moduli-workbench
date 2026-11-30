@@ -1,0 +1,35 @@
+% Original mathematical exposition; CC0-1.0. Known inputs are cited.
+\begin{proposition}
+\label{proposition-curve-bundle-stack}
+\begin{reference}
+This is Behrend's theorem as stated in
+\cite[Proposition 2.1.1, page 426]{HeinlothSchmitt2010}.
+That source credits Behrend's Proposition 4.4.6 and
+Corollary 4.5.2; no new smoothness theorem is claimed here.
+\end{reference}
+Let $S$ be a locally Noetherian scheme, let $C\to S$ be a
+smooth projective curve with geometrically connected
+fibers of genus $g$, and let $G\to S$ be reductive. Let
+$\operatorname{Bun}_G(C/S)$ assign to each $S$-scheme $T$
+the groupoid of right fppf $G_{C_T}$-torsors on
+$C_T=C\times_S T$. This stack is algebraic, smooth and
+locally of finite presentation over $S$. Its relative
+dimension on a geometric fiber $s$ is
+$(g-1)\dim(G_s)$.
+\end{proposition}
+
+\begin{proof}
+The standing assumptions of the proposition cited in the
+reference are a locally Noetherian base, a smooth projective
+curve of genus $g$, and a reductive group over that base.
+They hold here. Its stack of principal bundles is the
+displayed torsor stack; changing left to right conventions
+uses inversion and does not change the stack. The cited
+proposition gives algebraicity, local finite type,
+smoothness and relative dimension $(g-1)\dim(G_s)$.
+Over a locally Noetherian base, local finite type implies
+local finite presentation. It can be checked on smooth
+scheme presentations, where it is the usual finite-type
+algebra statement over a Noetherian ring. This supplies
+the presentation wording and all the claimed conclusions.
+\end{proof}

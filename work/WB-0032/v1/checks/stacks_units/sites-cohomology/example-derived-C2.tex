@@ -1,0 +1,114 @@
+% AI-produced original exposition; CC0-1.0. Stacks text is cited, not copied.
+\begin{example}
+\label{example-derived-C2}
+All index categories are small in a fixed universe, and all topoi are
+Grothendieck topoi. Rings are unital and may be noncommutative. Modules
+are left modules, and flatness is tested against right modules.
+A punctual topos is a topos equivalent to $\Set$.
+For a ring $A$ in a topos and an object $S$ of that topos, $A[S]$
+denotes the free sheaf of modules on $S$.
+
+A fibred topos $X$ over $I$ has a geometric transition
+$g:X_i\to X_{i'}$ for each $g:i\to i'$. It is \emph{good} when
+every set inverse image $g^{-1}$ has a left adjoint; a geometric
+morphism with this property is called \emph{essential}. For the
+\emph{second total category}, the rings have maps
+$A_i\to g^{-1}A_{i'}$. Write $g^*$ for inverse image followed by
+restriction of scalars. This functor is exact. A second-total module
+has maps $E_i\to g^*E_{i'}$, or their adjoints
+$g_!E_i\to E_{i'}$. Exactness is tested at every level.
+
+Let $X/I$ and $Y/J$ be good fibred topoi. A morphism
+$u=(u,v)$ consists of $v:I\to J$, coherent geometric morphisms
+$u_i:X_i\to Y_{v(i)}$, and compatible ring maps
+$A_i\to u_i^{-1}B_{v(i)}$. Thus $u^*$ is exact scalar-restriction
+inverse image on the total module categories, denoted $\A$ and $\B$.
+We use the following two hypotheses:
+\begin{enumerate}
+\item[(L)] Each set inverse image $u_i^{-1}$ has a left adjoint.
+\item[(H)] For every $f:v(i)\to j$, the module functor $f_!u_{i!}$
+preserves every short exact sequence whose three terms are flat.
+\end{enumerate}
+The module left adjoints are those of Lemma~\ref{lemma-derived-free}.
+For comparison, the transition hypothesis
+\begin{equation}
+\label{equation-example-derived-C2-condition-F}
+ g_!\text{ preserves flat objects and short exact sequences of flat objects}
+ \tag{F}
+\end{equation}
+is not part of these assumptions.
+
+Complexes are cohomological. A module $V[r]$ is in degree $-r$,
+and $d_{K[r]}=(-1)^r d_K$. For $f:P\to Q$ we use
+\begin{equation}
+\label{equation-example-derived-C2-cone}
+ \Cone(f)^m=Q^m\oplus P^{m+1},\qquad
+ d(y,x)=(d_Qy+f x,-d_Px).
+\end{equation}
+The Hom differential is
+$d(h)=d_{\rm target}h-(-1)^{\deg h}h d_{\rm source}$.
+A bar chain degree $r$ and internal cochain degree $m$ have total
+degree $m-r$, with differential $\partial+(-1)^r d_{\rm internal}$.
+
+Let $[external-host-path] be evaluation and let $F$ be its
+left adjoint. Thus
+\begin{equation}
+\label{equation-example-derived-C2-second-induction}
+ (FP)_j=\bigoplus_{g:i\to j}g_!P_i.
+\end{equation}
+Put $T=FR$, with counit $\epsilon:T\to\id$.
+The standard bar has term $T^{r+1}E$ in degree $r$ and faces
+$d_a=T^a\epsilon T^{r-a}$, $0\leq a\leq r$.
+The comma category $I/j$ has objects $(i,f:v(i)\to j)$ and arrows
+$g:(i,f)\to(i',f')$ satisfying $f'v(g)=f$.
+
+Let $G=C_2$ and put the essential transition
+$BG\to\Set$ over $I=[a\to b]$, with constant source ring $\Z$.
+There are two distinct target choices: the same indexed topoi
+with ring $\Q$ and identity level morphisms, or a single punctual
+target with ring $\Q$. In both cases all outer functors in
+\textup{(H)} are exact on all modules and the total adjoint is
+exact and nonzero. The source transition fails both flatness
+preservation and preservation of flat short exact sequences:
+the integral sign representation and its inclusion in $\Z[G]$
+give the specified failures. In the first target choice the
+total adjoint is levelwise rationalization; in the second it
+is $E\mapsto\Q\otimes E_b$.
+\end{example}
+\begin{proof}
+Let $G=C_2=\{1,s\}$. The essential structure morphism
+$BG\to\Set$, where $BG$ is the topos of $G$-sets,
+has module left adjoint $V\mapsto V_G$ over
+the constant ring $\Z$. The sign module is flat, but its
+coinvariants are $\Z/2$. The exact sequence
+\begin{equation}
+\label{equation-example-derived-C2-C2-sequence}
+ 0\longrightarrow\Z_{\rm sign}
+ \xrightarrow{\,1\mapsto1-s\,}\Z[G]
+ \xrightarrow{\rm aug}\Z_{\rm triv}\longrightarrow0
+\end{equation}
+has flat terms. Its coinvariants give
+\[
+ 0\longrightarrow\Z/2\xrightarrow{0}\Z
+ \xrightarrow{1}\Z\longrightarrow0.
+\]
+Thus both clauses of \textup{(F)} fail.
+
+Put this transition over $I=[a\to b]$. One may take the
+target to have the same topoi $BG,\Set$ and ring $\Q$,
+with level maps rationalization. The functors in \textup{(H)}
+are rationalization and rational coinvariants. The latter are
+exact: averaging $(1+s)/2$ identifies coinvariants with
+invariants, and averages a lift of an invariant vector through
+any surjection. Hence \textup{(H)} holds on all exact sequences.
+Since the index map is the identity, the total adjoint is
+levelwise rationalization and is exact and nonzero.
+
+Alternatively take the target to be the punctual topos with
+ring $\Q$. Its level adjoints are rational coinvariants at
+$a$ and rationalization at $b$, again exact. The colimit over
+$a\to b$ is its terminal value, so the total adjoint of a
+second-total module $E$ is $\Q\otimes E_b$, also exact and
+nonzero. These are two different target diagrams satisfying
+Theorem~\ref{theorem-derived}, with the same failure of the source condition.
+\end{proof}

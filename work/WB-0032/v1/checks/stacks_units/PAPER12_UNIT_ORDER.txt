@@ -1,0 +1,9 @@
+checks/stacks_units/constructions/theorem-integral-discriminant.tex
+checks/stacks_units/constructions/theorem-relative-discriminant.tex
+checks/stacks_units/constructions/proposition-equation-twist.tex
+checks/stacks_units/constructions/example-characteristic-two-conic.tex
+checks/stacks_units/constructions/example-cubic-degree.tex
+checks/stacks_units/constructions/theorem-cubic-hodge-line.tex
+checks/stacks_units/constructions/remark-weierstrass-sign.tex
+checks/stacks_units/constructions/example-zero-equation.tex
+checks/stacks_units/constructions/proposition-boundary-ranks.tex

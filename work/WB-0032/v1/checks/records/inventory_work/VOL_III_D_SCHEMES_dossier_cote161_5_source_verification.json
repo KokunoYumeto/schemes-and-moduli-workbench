@@ -1,0 +1,151 @@
+{
+  "verified_at_utc": "2026-11-30T04:57:21.946426+00:00",
+  "authored_routes_source_verified": 75,
+  "physical_files": [
+    {
+      "path": "RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex",
+      "size": 123860097,
+      "sha256": "bf8eea38870b9e758f1eb264e77607cf8a951f283067f1c7873cdb78646e0b8b",
+      "manifest_match": true
+    }
+  ],
+  "preserved_previous_count": 66,
+  "newly_verified_count": 9,
+  "verification_rounds": [
+    {
+      "verified_at_utc": "2026-11-30T04:46:33.255097+00:00",
+      "newly_verified_count": 10,
+      "canonical_ids": [
+        "SA23-201",
+        "SA23-202",
+        "SA23-203",
+        "SA23-204",
+        "SA23-205",
+        "SA23-236",
+        "SA23-237",
+        "SA23-238",
+        "SA23-239",
+        "SA23-240"
+      ],
+      "scope": "Exact physical ledger object and line verification for these newly authored identities only; prior object checks retained without repetition."
+    },
+    {
+      "verified_at_utc": "2026-11-30T04:47:09.208876+00:00",
+      "newly_verified_count": 7,
+      "canonical_ids": [
+        "SA23-241",
+        "SA23-242",
+        "SA23-243",
+        "SA23-244",
+        "SA23-245",
+        "SA23-246",
+        "SA23-247"
+      ],
+      "scope": "Exact physical ledger object and line verification for these newly authored identities only; prior object checks retained without repetition."
+    },
+    {
+      "verified_at_utc": "2026-11-30T04:48:11.394937+00:00",
+      "newly_verified_count": 9,
+      "canonical_ids": [
+        "SA23-248",
+        "SA23-249",
+        "SA23-250",
+        "SA23-251",
+        "SA23-252",
+        "SA23-253",
+        "SA23-254",
+        "SA23-255",
+        "SA23-256"
+      ],
+      "scope": "Exact physical ledger object and line verification for these newly authored identities only; prior object checks retained without repetition."
+    },
+    {
+      "verified_at_utc": "2026-11-30T04:49:06.407152+00:00",
+      "newly_verified_count": 9,
+      "canonical_ids": [
+        "SA23-257",
+        "SA23-258",
+        "SA23-259",
+        "SA23-260",
+        "SA23-261",
+        "SA23-262",
+        "SA23-263",
+        "SA23-264",
+        "SA23-265"
+      ],
+      "scope": "Exact physical ledger object and line verification for these newly authored identities only; prior object checks retained without repetition."
+    },
+    {
+      "verified_at_utc": "2026-11-30T04:52:43.232340+00:00",
+      "newly_verified_count": 11,
+      "canonical_ids": [
+        "SA23-266",
+        "SA23-267",
+        "SA23-268",
+        "SA23-269",
+        "SA23-270",
+        "SA23-271",
+        "SA23-272",
+        "SA23-273",
+        "SA23-274",
+        "SA23-275",
+        "SA23-276"
+      ],
+      "scope": "Exact physical ledger object and line verification for these newly authored identities only; prior object checks retained without repetition."
+    },
+    {
+      "verified_at_utc": "2026-11-30T04:53:29.131434+00:00",
+      "newly_verified_count": 11,
+      "canonical_ids": [
+        "SA23-277",
+        "SA23-278",
+        "SA23-279",
+        "SA23-281",
+        "SA23-282",
+        "SA23-283",
+        "SA23-284",
+        "SA23-285",
+        "SA23-286",
+        "SA23-287",
+        "SA23-288"
+      ],
+      "scope": "Exact physical ledger object and line verification for these newly authored identities only; prior object checks retained without repetition."
+    },
+    {
+      "verified_at_utc": "2026-11-30T04:54:16.283708+00:00",
+      "newly_verified_count": 9,
+      "canonical_ids": [
+        "MP-SA23-244",
+        "SA23-289",
+        "SA23-290",
+        "SA23-291",
+        "SA23-293",
+        "SA23-294",
+        "SA23-296",
+        "SA23-298",
+        "SA23-299"
+      ],
+      "scope": "Exact physical ledger object and line verification for these newly authored identities only; prior object checks retained without repetition."
+    },
+    {
+      "verified_at_utc": "2026-11-30T04:57:21.946426+00:00",
+      "newly_verified_count": 9,
+      "canonical_ids": [
+        "MP-SA23-245",
+        "MP-SA23-246",
+        "MP-SA23-247",
+        "MP-SA23-248",
+        "MP-SA23-249",
+        "MP-SA23-250",
+        "MP-SA23-251",
+        "MP-SA23-252",
+        "MP-SA23-253"
+      ],
+      "scope": "Exact physical ledger object and line verification for these newly authored identities only; prior object checks retained without repetition."
+    }
+  ],
+  "source_manifest_sha256": "94bb2e411b47b1ee9a7ca4abcd7e305844a9e9aedd350ce23a9dc87160785dd6",
+  "raw_source_text_exported": false,
+  "new_proof_checks": 0,
+  "historical_checks_promoted": 0
+}

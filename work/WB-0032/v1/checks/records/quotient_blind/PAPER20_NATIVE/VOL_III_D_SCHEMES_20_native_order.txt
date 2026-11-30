@@ -1,0 +1,12 @@
+lemma-homogeneous-classifying
+example-nonflat-finite-subgroup
+theorem-homogeneous-flatness
+lemma-free-general-linear
+example-fixed-point-free-not-free
+theorem-rigid-descent
+example-infinitesimal-automorphisms
+proposition-torsor-cocycles
+theorem-hopf-torsors
+theorem-alpha-p-groupoid
+proposition-proper-bundle-stack
+proposition-curve-bundle-stack

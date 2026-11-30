@@ -1,0 +1,37 @@
+{
+  "recorded_at": "2026-11-30T09:52:28.583297+00:00",
+  "actor": "GPT-6 Astra (OpenAI); ChatGPT Pro mode; effort not exposed; /root/sa23_audit",
+  "scope": "Bounded source-identity/credit qualification only; no paper or proof change",
+  "paper_tex_sha256": "036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd",
+  "accepted_inputs": {
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_identity_map_v2.tsv": "11419c4a2292b88fdee9a71e928f2e16c4db182bbb0e3ee98acd7b6920320fcb",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_unit_outline_v2.tsv": "262e0ef7e63c678304572efe32940ea4eb6bfe06d45106f7459035097f39fe02",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_identity_review_v2.md": "4484372f4e36209c968b6b547266605b2247fcaf815c4a88e3377ccdc5e15907",
+    "checks/records/paper20_root/VOL_III_D_SCHEMES_20_mapping_root_admission.json": "482a8001434a21d1c21b48ef1d6c9bf8e7b21c29e2809da57e30fbf0bc255856"
+  },
+  "source_eid": "E:RESEARCH_SA23:geo-Ka",
+  "target_label": "theorem-rigid-descent",
+  "identity_field_overrides": {
+    "current_coverage": {
+      "old": "General-site descent is retained. The separate Galois conclusion is proved with Aut_L=1, weaker than either natural reading of geometric automorphism triviality; descended universal sheaf triviality is asserted only in the general-site clause.",
+      "new": "The complete general-site descent clause is retained, with descended universal automorphism-sheaf triviality made explicit. The separate finite-Galois supplement is proved under the precise condition Aut_F(L)(ξ)=1, which is weaker than universal automorphism-sheaf triviality. The old geometric-automorphism wording remains qualified; no implication from values on geometric fields alone is asserted for an arbitrary fppf stack."
+    },
+    "scope_boundary": {
+      "old": "No whole same: the Galois hypothesis is deliberately made more precise and weaker; no least ring/field is supplied.",
+      "new": "No whole same: the source’s ambiguous geometric-automorphism phrase is not identified with the full sheaf condition or ordered against Aut_L=1 without additional hypotheses. The qualified strengthening concerns the general-site clause and the independently proved precise Galois supplement. No least ring or field is supplied."
+    }
+  },
+  "unit_field_overrides": {
+    "credit": {
+      "old": "Formal consequence of stack descent axioms, stated for a general site. Earlier RESEARCH_SA23 geo-Ka is qualified at its ambiguous geometric-automorphism phrase; the separate finite-Galois clause here has the weaker precise Aut_L=1 hypothesis.",
+      "new": "Formal consequence of stack descent axioms, stated for a general site. Earlier RESEARCH_SA23 geo-Ka’s general-site clause is retained. The precise finite-Galois Aut_L=1 supplement is weaker than universal sheaf triviality; no comparison from geometric-field-only automorphism data is asserted for arbitrary fppf stacks."
+    }
+  },
+  "qualified_sharpens_map": "Retain all objects, covers, full automorphism-sheaf and local-isomorphism hypotheses of the source’s general-site clause; explicitly conclude triviality of the descended automorphism sheaf. Independently prove the finite-Galois supplement with Aut_F(L)(ξ)=1, a weaker requirement than universal sheaf triviality. This is a qualified clause-level strengthening, not a claim that every interpretation of the older geometric-point phrase implies Aut_L=1, and not a whole equality of the compound source.",
+  "structural_fields_changed": [],
+  "whole_same_count_unchanged": 1,
+  "source_ids_unchanged": 19,
+  "paper_statements_unchanged": 12,
+  "central_mutations": 0,
+  "accepted_V2_files_rewritten": false
+}

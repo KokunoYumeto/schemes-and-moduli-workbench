@@ -1,0 +1,16 @@
+{
+  "saved_at": "2026-11-30T07:22:16.792414+00:00",
+  "version": "V1",
+  "tex_sha256": "0e332da7eca58b0c50930c7ab4cfc09e97c7b3300cd1624ee665afad6be8919b",
+  "expert_complete_read": true,
+  "newcomer_distinct_complete_read": true,
+  "actual_whole_review_events": 2,
+  "manuscript_changes": 0,
+  "central_mutations": 0,
+  "blind_exposure": false,
+  "files": {
+    "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_expert_review_v1.md": "b1ee9dc278aa8d23686b5b282b3f1e5f896086b5bc4e3613bdf081c72cc940b1",
+    "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_newcomer_review_v1.md": "d941c034503ca422fd1f0626ccdf828a2565a7a3548013dae7f5a20cc725c02e",
+    "checks/records/sa23_audit/PAPER19/VOL_III_D_SCHEMES_PAPER19_paper_review_events_v1.tsv": "89886ff054879460f7c3c26cfa83c7c512919c12f691b3c42dedd877c300d6c0"
+  }
+}

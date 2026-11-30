@@ -1,0 +1,48 @@
+{
+  "recorded_at": "2026-11-30T07:40:12.492323+00:00",
+  "actor": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed; /root/sa23_audit",
+  "v1_sha256": "0e332da7eca58b0c50930c7ab4cfc09e97c7b3300cd1624ee665afad6be8919b",
+  "v2_sha256": "3ad078372e5918a2988a3c33921a293191fe31b6b2eba7bb50c45359ccd89def",
+  "v2_bib_sha256": "85662ccea791abdde3acee005087272b43106576abbd28b8d0067b66645aff93",
+  "actual_events": 3,
+  "fresh_whole_v2_read": false,
+  "raster_review": false,
+  "computation_executed": false,
+  "source_reads": {
+    "Hikita README": {
+      "path": "research_cache/paper19/OpenAIHikita2026/README.md",
+      "sha256": "4702059fc4da399444e8cf588ada4e87812450de2037d5a93c55c989e63ca504"
+    },
+    "Hikita introduction 1\u2013115": {
+      "path": "research_cache/paper19/OpenAIHikita2026/introduction.tex",
+      "sha256": "e33c1de4f8e5388ddffa044b094467ceb9c46d49be7937d834fe76f883cbb7ca"
+    },
+    "Hikita PDF pages 1\u20133 textual": {
+      "path": "research_cache/paper19/OpenAIHikita2026/main.pdf",
+      "sha256": "9f66ad939e0e51ecbe116ea72084ecef9f1121c6fea1cc733c7dde6d70b3e47b"
+    },
+    "Illusie\u2013Zheng original v5 TeX 969\u20131123": {
+      "path": "research_cache/paper19/IllusieZheng1305.0365v5/quillen.tex",
+      "sha256": "b25c54aea88f96bc653c8ac8d8a618c2cdccf6f04bd41d51e23ffbb908d117f3"
+    }
+  },
+  "primary_limit": "Hikita statement only; original Illusie VI chapter body remains unavailable; no priority conclusion.",
+  "pending": "V3 bounded-roof correction and final publication binding",
+  "central_mutations": 0,
+  "native_exports": 0,
+  "files": {
+    "VOL_III_D_SCHEMES_PAPER19_stacks_full_comparisons_v2.tsv": "21a2f31c7d44cc05c82713467889fa8a04cc460f3bae90b1a10a2090ec8173ce",
+    "VOL_III_D_SCHEMES_PAPER19_v1_v2_bibliography.diff": "a6d5ef88cfd67b590bb13f3c593e3cfa985bfc127d7ab6affa350816e2ddbb70",
+    "VOL_III_D_SCHEMES_PAPER19_target_mapping_receipt_v2.json": "7f5c9c612ab4f15ec2efa1362e87b55825f89026fe1ae74f68caea462f0561ec",
+    "VOL_III_D_SCHEMES_PAPER19_format_scope_v2.json": "0ce86d900cf34497d6a99f10a49f2d9c217b25aa48bde51f76d41554f0aaba79",
+    "VOL_III_D_SCHEMES_PAPER19_v1_v2_tex.diff": "4abc977e601c39fbf3109a9c54c6601a089e4cc7773017e9bbd218040383c24e",
+    "VOL_III_D_SCHEMES_PAPER19_delta_review_v2.md": "3dfeb7255ecd268009e2457c0d83cb8931b292c459549f98d43963d60e84b11f",
+    "VOL_III_D_SCHEMES_PAPER19_identity_map_v2.tsv": "7a5d380c0dffa30232b043304191731a66cf045fc09343486731143c95d84380",
+    "VOL_III_D_SCHEMES_PAPER19_identity_review_v2.md": "d5b98e6439770cbbc4b14ab374fdafd88df22d52f116154b234313932bf67c12",
+    "VOL_III_D_SCHEMES_PAPER19_unnumbered_coverage_v2.tsv": "a264c3c33177d3d79f8808a158b7c4453098c25671a60ec65af219d4da03c172",
+    "VOL_III_D_SCHEMES_PAPER19_question_coverage_v2.tsv": "4a682ac55d803127685e05a96b8c832ba5be0e5a54dc2d4fde8f27e6e2535cc3",
+    "VOL_III_D_SCHEMES_PAPER19_stacks_homes_proposed_v2.tsv": "a5c5905488883289db50e72a4e3864a136365a32f0c3aec8e4d4cb26cd5bad53",
+    "VOL_III_D_SCHEMES_PAPER19_unit_outline_v2.tsv": "6185bbecd4584d2123db099608ac418c1fd4667aaba9a7f616d4d752e8ec03df",
+    "VOL_III_D_SCHEMES_PAPER19_delta_events_v2.tsv": "78cb787be595502bc1f72d8d2f225bace6c7f5459ac985236c2ae9ca72e12423"
+  }
+}

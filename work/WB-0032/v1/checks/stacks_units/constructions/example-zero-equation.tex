@@ -1,0 +1,34 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{example}
+\label{example-zero-equation}
+All rings are commutative with identity. We use the quotient
+convention $\mathbf P(E)=\operatorname{Proj}(\operatorname{Sym}E)$,
+with $\pi^*E\to\mathcal{O}_{\mathbf P(E)}(1)$. Negative tensor powers
+of an invertible sheaf mean powers of its dual.
+
+The symbol $\operatorname{Disc}$ denotes the integral divided
+discriminant of Theorem~\ref{theorem-integral-discriminant},
+with resultant normalized by
+$\operatorname{Res}(X_1^{e_1},\ldots,X_N^{e_N})=1$.
+Division by the positive integer content is performed in the universal
+integer coefficient ring before specialization to any base ring.
+
+Let $S$ be a nonempty scheme, let $E$ be locally free
+of constant rank $N\geq1$, let $M$ be invertible and let
+$d\geq2$. Let $\varphi:M\to\operatorname{Sym}^dE$ be zero.
+Let $X$ be its equation locus and let
+$\delta_\varphi$ be its divided-discriminant section of
+$M^{-N(d-1)^{N-1}}\otimes(\det E)^{d(d-1)^{N-1}}$.
+This is the section of Theorem~\ref{theorem-relative-discriminant}. Then
+$X=\mathbf P(E)$ is smooth over $S$, but
+$\delta_\varphi=0$ and does not generate its line.
+\end{example}
+
+\begin{proof}
+The ideal of the zero equation is zero, so its equation
+locus is the ambient projective bundle, which is smooth.
+The polynomial $\operatorname{Disc}$ is homogeneous of positive
+coefficient degree $N(d-1)^{N-1}$, and hence evaluates to zero at
+the zero form. On a nonempty base the zero section does
+not generate an invertible sheaf.
+\end{proof}

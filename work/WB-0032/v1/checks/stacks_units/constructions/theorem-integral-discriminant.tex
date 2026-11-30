@@ -1,0 +1,44 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{theorem}
+\label{theorem-integral-discriminant}
+All rings are commutative with identity.
+Let $N\geq1$ and $d\geq2$ be integers, and put
+$U=\mathbf Z[c_\alpha:|\alpha|=d]$ and
+$F=\sum_{|\alpha|=d}c_\alpha X^\alpha$ in $N$ variables.
+Normalize the multivariate resultant by
+$\operatorname{Res}(X_1^{e_1},\ldots,X_N^{e_N})=1$.
+
+For integers $N\geq1$ and $d\geq2$, put
+\[
+a_{N,d}=\frac{(d-1)^N-(-1)^N}{d},\qquad
+D=N(d-1)^{N-1},\qquad w=d(d-1)^{N-1}.
+\]
+
+There is a primitive polynomial
+$\operatorname{Disc}_{N,d}\in U$ characterized by
+\[
+ \operatorname{Res}(\partial_1F,\ldots,\partial_NF)
+   =d^{a_{N,d}}\operatorname{Disc}_{N,d}(F).
+\]
+The positive content of the left side is exactly $d^{a_{N,d}}$.
+For a degree-$d$ form $f$ over any ring $R$, evaluate this
+integral polynomial on its coefficients to define $\operatorname{Disc}(f)$.
+For $\lambda\in R$ and every $N\times N$ matrix $g$ over $R$,
+\[
+ \operatorname{Disc}(\lambda f)=\lambda^D\operatorname{Disc}(f),\qquad
+ \operatorname{Disc}(f\circ g)=\det(g)^w\operatorname{Disc}(f).
+\]
+Evaluation commutes with every ring homomorphism. Over a field,
+$\operatorname{Disc}(f)=0$ if and only if $f$ and all its partial derivatives
+have a common nonzero zero after a finite field extension.
+\end{theorem}
+
+\begin{proof}
+This is the known integral discriminant theorem of
+\cite[\S5, Lemma11, Definition4, Proposition11(a)--(c),(e),
+and Proposition12]{Demazure2012}. The identity is imposed over
+the universal integer coefficient ring, where division by the
+positive content is unambiguous. Over an arbitrary ring the
+resulting integral polynomial is evaluated, rather than dividing
+by an element that might be a zerodivisor.
+\end{proof}

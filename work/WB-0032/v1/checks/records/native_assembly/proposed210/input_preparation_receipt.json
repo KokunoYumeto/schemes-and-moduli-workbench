@@ -1,0 +1,17 @@
+{
+  "prepared_at_utc": "2026-11-30 08:18 UTC",
+  "proposed_metadata_sha256": "34a617170b5832e73c62ad02cea2a79af0e1c51b586e6bb871b90f22ac72cacf",
+  "config_sha256": "f882986484b0d27b08bf0fc734083e521cd4de4e9153a3c1ee2d4ec841c390a7",
+  "accepted188_record_bytes_preserved": true,
+  "accepted_unit_count": 188,
+  "staged_unit_count": 22,
+  "stage_payload_hashes_verified": 52,
+  "successor_payload_hashes_verified": 29,
+  "effective_successor_override_units": 12,
+  "effective_original_units": 10,
+  "guarded_input_paths": 337,
+  "mathematical_unit_bytes_written": 0,
+  "central_files_written": 0,
+  "custom_paper_macros_remaining_in_staged_units": [],
+  "status": "Ready for proposed upstream integration; no build or acceptance claimed."
+}

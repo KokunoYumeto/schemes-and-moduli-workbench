@@ -1,0 +1,36 @@
+{
+  "sealed_at_utc": "2026-11-30T06:20:22.478346+00:00",
+  "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/derived_blind",
+  "scope": "Bounded final paper format and full source-aware review of every native unit, with complete final deltas.",
+  "native_manifest_sha256": "6c2b6cdcc9a32cebeabbf58d45d0bc8ec9a3a066b5b0957cc7953430babd2865",
+  "outcome": "PASS",
+  "actual_check_events": 29,
+  "preserved_preexisting_records": 18,
+  "original_statement_only_status_unchanged": true,
+  "artifacts": [
+    {
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_final_format_native_review.md",
+      "bytes": 18166,
+      "sha256": "7cf84b4490ccc6db4e2435d5eb3e8d9226861a5bd93d774949687d3962c391e7",
+      "mode": "0444"
+    },
+    {
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_final_format_native_review_checks.json",
+      "bytes": 53783,
+      "sha256": "578e78e974da6cb36482f35e4e83b74291083db610c93084ab3f0f582706fc0e",
+      "mode": "0444"
+    },
+    {
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_final_format_native_review_check_events.tsv",
+      "bytes": 25625,
+      "sha256": "9a3f843636a6bf15024b904b8e5065b8a38ef6f87a6d8e18fc1d97b3a9d51a51",
+      "mode": "0444"
+    },
+    {
+      "path": "checks/records/derived_blind/VOL_III_D_SCHEMES_18_final_format_native_review_check.py",
+      "bytes": 9666,
+      "sha256": "5f9859ad54b5be341a78078bd6f322b7f0d0a0fcf85cf55b12a1baa2151b906a",
+      "mode": "0444"
+    }
+  ]
+}

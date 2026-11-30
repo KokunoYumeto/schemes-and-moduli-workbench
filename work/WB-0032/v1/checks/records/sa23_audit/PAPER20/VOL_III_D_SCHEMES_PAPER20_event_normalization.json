@@ -1,0 +1,245 @@
+{
+  "original_external_TSV_rows": 26,
+  "event_splits": 0,
+  "rows": [
+    {
+      "source": "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_prior_main_check_events.tsv",
+      "logical_row": 2,
+      "event_id": "CE-VOL-III-D-20-blind-A",
+      "original_row_sha256": "67a96d3fba4b6dd5820878a4769d62694d8230f5c5740abf606a762ab2a6c0bf",
+      "original_statement_id": "E:VOL_III_D_SCHEMES:theorem-homogeneous-flatness",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:theorem-homogeneous-flatness",
+      "transformation": "Original eight fields unchanged; exact unit association added."
+    },
+    {
+      "source": "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_prior_main_check_events.tsv",
+      "logical_row": 3,
+      "event_id": "CE-VOL-III-D-20-blind-B",
+      "original_row_sha256": "dac937e1f7dc98a2d45420e2a7831fbc9ac58d037b54a14774fed962581e8776",
+      "original_statement_id": "E:VOL_III_D_SCHEMES:theorem-rigid-descent",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:theorem-rigid-descent",
+      "transformation": "Original eight fields unchanged; exact unit association added."
+    },
+    {
+      "source": "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_prior_main_check_events.tsv",
+      "logical_row": 4,
+      "event_id": "CE-VOL-III-D-20-blind-C",
+      "original_row_sha256": "abf96aae866199f05929bea688ce91dce3caf68fb13ff828273722d3dbab5ac3",
+      "original_statement_id": "E:VOL_III_D_SCHEMES:theorem-hopf-torsors",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:theorem-hopf-torsors",
+      "transformation": "Original eight fields unchanged; exact unit association added."
+    },
+    {
+      "source": "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_prior_main_check_events.tsv",
+      "logical_row": 5,
+      "event_id": "CE-VOL-III-D-20-blind-D",
+      "original_row_sha256": "0f38356ac69fe520d736210e71a3235aaced0dedc2c35bd442af5616037f4765",
+      "original_statement_id": "E:VOL_III_D_SCHEMES:theorem-alpha-p-groupoid",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:theorem-alpha-p-groupoid",
+      "transformation": "Original eight fields unchanged; exact unit association added."
+    },
+    {
+      "source": "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_prior_main_check_events.tsv",
+      "logical_row": 6,
+      "event_id": "CE-VOL-III-D-20-later-A",
+      "original_row_sha256": "444b779eb1deeed4e0401b2445e0edb4cde1d151bc7fc34feaaa51e3a89cfc57",
+      "original_statement_id": "E:VOL_III_D_SCHEMES:theorem-homogeneous-flatness",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:theorem-homogeneous-flatness",
+      "transformation": "Original eight fields unchanged; exact unit association added."
+    },
+    {
+      "source": "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_prior_main_check_events.tsv",
+      "logical_row": 7,
+      "event_id": "CE-VOL-III-D-20-later-B",
+      "original_row_sha256": "09f39ef563e07e0ade1fb1e447fdff2260ea3ea84dfe5c4f023d531ab4d374b5",
+      "original_statement_id": "E:VOL_III_D_SCHEMES:theorem-rigid-descent",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:theorem-rigid-descent",
+      "transformation": "Original eight fields unchanged; exact unit association added."
+    },
+    {
+      "source": "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_prior_main_check_events.tsv",
+      "logical_row": 8,
+      "event_id": "CE-VOL-III-D-20-later-C",
+      "original_row_sha256": "7c07afd4dca01d2de61550916af1d996f726a4c3b17d96cbc98d9651bbde5cfa",
+      "original_statement_id": "E:VOL_III_D_SCHEMES:theorem-hopf-torsors",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:theorem-hopf-torsors",
+      "transformation": "Original eight fields unchanged; exact unit association added."
+    },
+    {
+      "source": "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_prior_main_check_events.tsv",
+      "logical_row": 9,
+      "event_id": "CE-VOL-III-D-20-later-D",
+      "original_row_sha256": "728ecd33e22269bcab590dfc094155a9c22cd0e497e3068d97161f150c1db967",
+      "original_statement_id": "E:VOL_III_D_SCHEMES:theorem-alpha-p-groupoid",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:theorem-alpha-p-groupoid",
+      "transformation": "Original eight fields unchanged; exact unit association added."
+    },
+    {
+      "source": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_events.tsv",
+      "logical_row": 2,
+      "event_id": "CE-VOL-III-D-20-native-01-root",
+      "original_row_sha256": "5e6f277a211ca763ff172c098bb7cd8dbc500921cfcbef30b7002be33f7afe0a",
+      "original_statement_id": "E:VOL_III_D_SCHEMES:theorem-homogeneous-flatness",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:theorem-homogeneous-flatness",
+      "transformation": "Original eight fields unchanged; exact unit association added."
+    },
+    {
+      "source": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_events.tsv",
+      "logical_row": 3,
+      "event_id": "CE-VOL-III-D-20-native-02-root",
+      "original_row_sha256": "fd5640ececca30970d870b1e4c5db40a1a810e8af4cb15be07f95ad35ffa257c",
+      "original_statement_id": "E:VOL_III_D_SCHEMES:theorem-rigid-descent",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:theorem-rigid-descent",
+      "transformation": "Original eight fields unchanged; exact unit association added."
+    },
+    {
+      "source": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_events.tsv",
+      "logical_row": 4,
+      "event_id": "CE-VOL-III-D-20-native-03-root",
+      "original_row_sha256": "b583665db03d00fdbbb0120dcf8e300d7286741a956268e83937897f95c25adf",
+      "original_statement_id": "E:VOL_III_D_SCHEMES:theorem-hopf-torsors",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:theorem-hopf-torsors",
+      "transformation": "Original eight fields unchanged; exact unit association added."
+    },
+    {
+      "source": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_events.tsv",
+      "logical_row": 5,
+      "event_id": "CE-VOL-III-D-20-native-04-root",
+      "original_row_sha256": "1ba872567c14b7f84d5d8c7cff1514629fd270db6f0fb25146167d219797cda2",
+      "original_statement_id": "E:VOL_III_D_SCHEMES:theorem-alpha-p-groupoid",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:theorem-alpha-p-groupoid",
+      "transformation": "Original eight fields unchanged; exact unit association added."
+    },
+    {
+      "source": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_events.tsv",
+      "logical_row": 6,
+      "event_id": "CE-VOL-III-D-20-native-05-root",
+      "original_row_sha256": "f57faa7a4b75d11a3db3fd510cb2f2c9bf0ac2483e5a4153ed435dc59aa7d6a7",
+      "original_statement_id": "E:VOL_III_D_SCHEMES:lemma-homogeneous-classifying",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:lemma-homogeneous-classifying",
+      "transformation": "Original eight fields unchanged; exact unit association added."
+    },
+    {
+      "source": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_events.tsv",
+      "logical_row": 7,
+      "event_id": "CE-VOL-III-D-20-native-06-root",
+      "original_row_sha256": "b8250bf7514c526b560e97d5c5214f57107d4cb8fd14bb473d478df0641f6848",
+      "original_statement_id": "E:VOL_III_D_SCHEMES:example-nonflat-finite-subgroup",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:example-nonflat-finite-subgroup",
+      "transformation": "Original eight fields unchanged; exact unit association added."
+    },
+    {
+      "source": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_events.tsv",
+      "logical_row": 8,
+      "event_id": "CE-VOL-III-D-20-native-07-root",
+      "original_row_sha256": "1ba2120c5d81171412cdb82dbe92fbd64f83e052ab274da42b03c80ab1f02df8",
+      "original_statement_id": "E:VOL_III_D_SCHEMES:corollary-free-general-linear",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:corollary-free-general-linear",
+      "transformation": "Original eight fields unchanged; exact unit association added."
+    },
+    {
+      "source": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_events.tsv",
+      "logical_row": 9,
+      "event_id": "CE-VOL-III-D-20-native-08-root",
+      "original_row_sha256": "f27aeb60d8650c547e9495653e532626628f35327229eef8ded775a69b94131a",
+      "original_statement_id": "E:VOL_III_D_SCHEMES:example-fixed-point-free-not-free",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:example-fixed-point-free-not-free",
+      "transformation": "Original eight fields unchanged; exact unit association added."
+    },
+    {
+      "source": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_events.tsv",
+      "logical_row": 10,
+      "event_id": "CE-VOL-III-D-20-native-09-root",
+      "original_row_sha256": "fb906cda562bfe7c3ee2de0e214dc91e12445a9f005ba0a1534d4eb7beceba59",
+      "original_statement_id": "E:VOL_III_D_SCHEMES:example-infinitesimal-automorphisms",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:example-infinitesimal-automorphisms",
+      "transformation": "Original eight fields unchanged; exact unit association added."
+    },
+    {
+      "source": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_events.tsv",
+      "logical_row": 11,
+      "event_id": "CE-VOL-III-D-20-native-10-root",
+      "original_row_sha256": "978dbf5310cad15518f01562d6c239f6b76680c011e57d45667f5bcba86dbe34",
+      "original_statement_id": "E:VOL_III_D_SCHEMES:proposition-torsor-cocycles",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:proposition-torsor-cocycles",
+      "transformation": "Original eight fields unchanged; exact unit association added."
+    },
+    {
+      "source": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_events.tsv",
+      "logical_row": 12,
+      "event_id": "CE-VOL-III-D-20-native-11-root",
+      "original_row_sha256": "e0e8ddf8d3b6a738cd0c9b4dec397b0650c0263a5291f5270e7a5a86032e444a",
+      "original_statement_id": "E:VOL_III_D_SCHEMES:proposition-proper-bundle-stack",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:proposition-proper-bundle-stack",
+      "transformation": "Original eight fields unchanged; exact unit association added."
+    },
+    {
+      "source": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_events.tsv",
+      "logical_row": 13,
+      "event_id": "CE-VOL-III-D-20-native-12-root",
+      "original_row_sha256": "43b1d8a9d5de35100a2ea29a8aac761379ed3d7d02a98b8c7d3a02debeef80d7",
+      "original_statement_id": "E:VOL_III_D_SCHEMES:proposition-curve-bundle-stack",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:proposition-curve-bundle-stack",
+      "transformation": "Original eight fields unchanged; exact unit association added."
+    },
+    {
+      "source": "checks/records/native_assembly/proposed222_event_handoff/VOL_III_D_SCHEMES_proposed222_integration_events.tsv",
+      "logical_row": 2,
+      "event_id": "NATIVE222-MAKE-01",
+      "original_row_sha256": "784df0a160346ab79d2251d1327da67ed64f0764f54afcd1e119558f6e018eee",
+      "original_statement_id": "No statement field: generic assembly activity",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:theorem-homogeneous-flatness",
+      "transformation": "Original ID, time, event type, scope, result, evidence, worker and no-proof-status effect retained; allowed type other; one INDEX anchor and zero unit associations."
+    },
+    {
+      "source": "checks/records/native_assembly/proposed222_event_handoff/VOL_III_D_SCHEMES_proposed222_integration_events.tsv",
+      "logical_row": 3,
+      "event_id": "NATIVE222-BYTES-01",
+      "original_row_sha256": "16091ab305c597006020031675d36828925edcbf68771302bc7bc7cd9c5079ee",
+      "original_statement_id": "No statement field: generic assembly activity",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:theorem-homogeneous-flatness",
+      "transformation": "Original ID, time, event type, scope, result, evidence, worker and no-proof-status effect retained; allowed type other; one INDEX anchor and zero unit associations."
+    },
+    {
+      "source": "checks/records/native_assembly/proposed222_event_handoff/VOL_III_D_SCHEMES_proposed222_integration_events.tsv",
+      "logical_row": 4,
+      "event_id": "NATIVE222-VISUAL-01",
+      "original_row_sha256": "744fce44e626521fcdafe1f4c174c0da0309f8fd1205d33a680b680515d631e3",
+      "original_statement_id": "No statement field: generic assembly activity",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:theorem-homogeneous-flatness",
+      "transformation": "Original ID, time, event type, scope, result, evidence, worker and no-proof-status effect retained; allowed type other; one INDEX anchor and zero unit associations."
+    },
+    {
+      "source": "checks/records/native_assembly/proposed222_event_handoff/VOL_III_D_SCHEMES_proposed222_integration_events.tsv",
+      "logical_row": 5,
+      "event_id": "NATIVE222-MAKE-02",
+      "original_row_sha256": "55961aee39e36c06ffcfa19d7dd080804e7070c357c76e8868bdcf541fa5b13d",
+      "original_statement_id": "No statement field: generic assembly activity",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:theorem-homogeneous-flatness",
+      "transformation": "Original ID, time, event type, scope, result, evidence, worker and no-proof-status effect retained; allowed type other; one INDEX anchor and zero unit associations."
+    },
+    {
+      "source": "checks/records/native_assembly/proposed222_event_handoff/VOL_III_D_SCHEMES_proposed222_integration_events.tsv",
+      "logical_row": 6,
+      "event_id": "NATIVE222-BYTES-02",
+      "original_row_sha256": "0d5f85938caab9861457d4690b865d1ec0780f3e694d9d26f79169a51767cfc9",
+      "original_statement_id": "No statement field: generic assembly activity",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:theorem-homogeneous-flatness",
+      "transformation": "Original ID, time, event type, scope, result, evidence, worker and no-proof-status effect retained; allowed type other; one INDEX anchor and zero unit associations."
+    },
+    {
+      "source": "checks/records/native_assembly/proposed222_event_handoff/VOL_III_D_SCHEMES_proposed222_integration_events.tsv",
+      "logical_row": 7,
+      "event_id": "NATIVE222-VISUAL-02",
+      "original_row_sha256": "63a6e2882979576d14fa5fbf7d176a9df9c102905c5eff38268a3cfc3ff0f179",
+      "original_statement_id": "No statement field: generic assembly activity",
+      "normalized_statement_id": "E:VOL_III_D_SCHEMES:theorem-homogeneous-flatness",
+      "transformation": "Original ID, time, event type, scope, result, evidence, worker and no-proof-status effect retained; allowed type other; one INDEX anchor and zero unit associations."
+    }
+  ],
+  "historical_source_promotions": 0,
+  "prior_same_session_main_rows": 8,
+  "new_checks_from_materialization": 0,
+  "blind_original_body_read_by_mapper": false,
+  "hashing_is_not_proof_exposure": true
+}

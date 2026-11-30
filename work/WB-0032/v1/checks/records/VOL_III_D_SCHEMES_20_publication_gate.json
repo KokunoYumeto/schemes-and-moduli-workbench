@@ -1,0 +1,330 @@
+{
+  "recorded_at": "2026-11-30T10:40:38.796550+00:00",
+  "reader": "/root",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed",
+  "publication_gate": "PASS",
+  "publication_gate_complete": true,
+  "title": "Flatness and torsor descent in Grothendieck's quotient questions",
+  "tex_sha256": "036f547c6999486b037f7ef2b66e8c559e5da9689d7ffff37d8e903e14637ddd",
+  "bibliography_sha256": "b7af4c7a85379ca56ffe26cb9682db5386c98992e81641d46abc700ab19cffac",
+  "pdf_sha256": "51ed35ce1060c34b1e2b397bcf279aba70026c870dd5fe3dac81249979090db5",
+  "printed_units": 12,
+  "main_theorems": 4,
+  "lemmas": 1,
+  "corollaries": 1,
+  "propositions": 3,
+  "examples": 3,
+  "pages": 11,
+  "actually_viewed_final_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "overfull_boxes_above_2pt": 0,
+  "maximum_overfull_pt": 0,
+  "unresolved_references_or_citations": false,
+  "blank_authors": true,
+  "original_exposition_licence": "CC0-1.0",
+  "opening_requirements": "All eight requirements read in the final paper; title and opening credit Grothendieck, main statements are explicit, known sources and scope distinguished, proof overview and AI/mode/date disclosure present. Exact locations are in the deposit and opening table.",
+  "whole_expert_and_newcomer_readings_complete": true,
+  "reader_coverage": "Root complete V1 and V2 paper-image readings, all eleven pages each, with twelve source-aware V2 proof checks. Separate expert complete V1 and bounded V2 delta; distinct newcomer complete V1 and V2 PDF text, with only the originally stated V1 image scope. Versioned readings are not promoted to new whole-file reads.",
+  "root_checks": [
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_blind_original_root_read.json",
+      "sha256": "5451a544ed68f0d9ce9b4bdc04e57897a1d1fb0ddcf3cbe38df056ed07eadc8e",
+      "bytes": 1708
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_root_targeted_review.json",
+      "sha256": "8d793a5f7cd870d51e49730d24782a77dcc9bb98a336aed8e112a27ff75eb452",
+      "bytes": 7160
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_root_review_admission.json",
+      "sha256": "4101e8f1610287e207a14163fd975c4ce615b6ee04ae91b07cf2c3c9e4af3d7c",
+      "bytes": 3810
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_v1_visual_read.json",
+      "sha256": "441d5512b2be397c73f35d80a6f6df5b8935377596de9d43291f4d6afb4fe49f",
+      "bytes": 2343
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_v2_visual_read.json",
+      "sha256": "c71cf5b72353b0830658cddd9b239d72c22fbc468c459838ade1c249d31937c7",
+      "bytes": 2398
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_mapping_root_admission.json",
+      "sha256": "482a8001434a21d1c21b48ef1d6c9bf8e7b21c29e2809da57e30fbf0bc255856",
+      "bytes": 3881
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_mapping_root_successor.json",
+      "sha256": "b2763ab6178abdc914c862fe3ae87f6663e1c94c001b169abf0ff96104c811d3",
+      "bytes": 1645
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_read.json",
+      "sha256": "91da54abc53d8278991bea65bd4cb087c3152358278494d9d1f7a1e1f6a95641",
+      "bytes": 10485
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_stage_admission.json",
+      "sha256": "5dce572c99bc6d07db4873827d73adf1d45276cb27bdd533cf2a14cb326fa5fe",
+      "bytes": 2918
+    },
+    {
+      "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_root_literature.md",
+      "sha256": "8820512baa3ab32ed92556c8bbd17940f4152e11fff5517709a7596adbb3ce68",
+      "bytes": 7900
+    }
+  ],
+  "root_native_events": {
+    "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_native_root_events.tsv",
+    "sha256": "1e895661ff45ccf446c2aaa4e8cce0e7be7ae674a1e1c542ebed7aaa204350f2",
+    "bytes": 9310
+  },
+  "independent_original_scope": "Four main statements reconstructed from statements only in a fresh same-model worker. Original sealed09:11:06 before first target exposure09:18:24. Root read all892 original lines before authorizing exposure. Four later source-aware main comparisons remain separate; supplements belong to Theorem B.",
+  "original_and_later_readings": [
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_original_reconstruction.md",
+      "sha256": "c6ee5429c6ece47d1dff6a7abe55ab166ebcb85d81614de5f4cc482b7f3efd50",
+      "actual_root_scope": "Whole892-line original reconstruction read before laterexposure authorization."
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_later_comparison.md",
+      "sha256": "4236004610ddfd2c1c0faee347dc592f89ec12d78f29eb3bf0fd459389f3692b",
+      "actual_root_scope": "Whole latercomparison read, fourmainchecks only."
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_later_exposure_log.md",
+      "sha256": "74fd949579fe1a77a904e602329fc055716a1323d827b261c162b4f2d80e3924",
+      "actual_root_scope": "Whole later chronology read; originalsealed09:11 beforefirsttarget09:18."
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_later_seal_manifest.md",
+      "sha256": "58d9f6faecabc75c21fd32d0942b017b9bb0139e55ebf253ea5887bb1dde3c4e",
+      "actual_root_scope": "Whole manifest read andall5listedlaterartifacthashes/modes checked."
+    },
+    {
+      "path": "checks/records/quotient_blind/VOL_III_D_SCHEMES_20_quotient_blind_later_comparison_receipt.json",
+      "sha256": "12dbe12611ff103dd98557a085f1bff510229fd50e68bc4bfdbac653e22c14a5",
+      "actual_root_scope": "Whole machine-readable receipt read."
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_expert_review_v1.md",
+      "sha256": "341313fba8cf8c082092cf4c8e40ecb390ce22916a8b8c36b3f7d5564db6fe37",
+      "actual_root_scope": "Whole expert review read;12actualsource-awareunitchecks onV1."
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_delta_review_v2.md",
+      "sha256": "ae2cab4ba62ead2c983c70eaa42b6ab27ada0aa003c7d161942cc09491dcecee",
+      "actual_root_scope": "Whole bounded V2delta reviewread; not secondwholeexpertread."
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V2_REVIEW.md",
+      "sha256": "0d135d43b85432012036680e2cd9b6ec2cd8954f5098851105064aa02c145d28",
+      "actual_root_scope": "Whole finalnewcomerreviewread;11pagesPDFtext, novisualscope byworker."
+    },
+    {
+      "path": "checks/records/inventory_work/PAPER20_NEWCOMER/VOL_III_D_SCHEMES_20_NEWCOMER_V2_RECEIPT.json",
+      "sha256": "f0016252e8baf370c3ebc8efb14112bf11bb38c2e79938c5e2e075d2bab49f3c",
+      "actual_root_scope": "Whole finalnewcomerreceiptread andall3sealedfinalartifacthashes/modesverified."
+    }
+  ],
+  "native_stage": {
+    "path": "checks/records/quotient_blind/PAPER20_NATIVE/VOL_III_D_SCHEMES_20_native_seal.json",
+    "sha256": "c1882a0665ee489aab381192c0e6eee75e6909d6f03e692fee344eae510cee96",
+    "bytes": 10546
+  },
+  "native_stage_files_verified": 31,
+  "native_units": 12,
+  "native_root_scope": "All twelve complete native statements/proofs read; corrected cocycle unit reread wholly. Five empty bibliography inputs are skipped. Exporter broad source associations are clause relations, with only the separately admitted geo-Kd whole equality.",
+  "native_validation": {
+    "path": "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_native_validation.json",
+    "sha256": "42115f5100fbb2f0fa1fa1e9ed27fb42ca49072d7b1bfd3f739670aa58c2989b",
+    "bytes": 11157
+  },
+  "native_local_harness_execution": false,
+  "source_identity_review": {
+    "path": "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_identity_review_v2.md",
+    "sha256": "4484372f4e36209c968b6b547266605b2247fcaf815c4a88e3377ccdc5e15907",
+    "bytes": 20241
+  },
+  "rigidity_scope_successor": {
+    "path": "checks/records/paper20_root/VOL_III_D_SCHEMES_20_mapping_root_successor.json",
+    "sha256": "b2763ab6178abdc914c862fe3ae87f6663e1c94c001b169abf0ff96104c811d3",
+    "bytes": 1645
+  },
+  "source_identities_compared": 19,
+  "whole_source_equalities": 1,
+  "question_settlement_links": 0,
+  "stacks_comparisons": {
+    "path": "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_stacks_comparisons_v2.tsv",
+    "sha256": "9754f09565018a901be0092b42a84929d36aee245ea04f1e1f64eeeb5403603a",
+    "bytes": 18158
+  },
+  "stacks_comparison_rows": 24,
+  "native_same_as_fields": "all blank",
+  "mathematical_execution_scope": "One exact finite characteristic-two Hopf/trivial-torsor execution, limited to that example. No enumeration is evidence for the general theorems; hashes, compilers and integration scripts are administrative.",
+  "actual_current_event_import": {
+    "path": "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_import_manifest.json",
+    "sha256": "3b24af3d7ec694b144bf5ab4649da26413d5e142e5942de6894b58959c05eb83",
+    "bytes": 12321
+  },
+  "actual_current_events_to_import": 75,
+  "current_event_types": {
+    "computation-or-formal-certificate": 1,
+    "independent-re-proof": 4,
+    "other": 29,
+    "targeted-proof-check": 41
+  },
+  "historical_INDEX_only_associations": 34,
+  "historical_promotions": 0,
+  "assembly_generic_events": 6,
+  "upstream_build": {
+    "path": "checks/records/native_assembly/proposed222_visible_refs/proposed-222-dbe9635896a3-45ab6e99/build.json",
+    "sha256": "9542bdb86a12903ed872c3b3de92be9e2d13b2e22aef3ab7d7b7aaa52687b0b4",
+    "bytes": 2848
+  },
+  "upstream_integrity": {
+    "path": "checks/records/native_assembly/proposed222_visible_refs/proposed-222-dbe9635896a3-45ab6e99/final_integrity.json",
+    "sha256": "5fcb103ccbf460476d475c5410ea1aa0124cee75c07f7cf9c7058f250fa07bb0",
+    "bytes": 2790
+  },
+  "upstream_completion": {
+    "path": "checks/records/native_assembly/proposed222_visible_refs/proposed-222-dbe9635896a3-45ab6e99/completion_receipt.json",
+    "sha256": "ff7b024cc52f15f19913f7269fb9961a9e8dba8e1e5e45c67bc7684a56eee16b",
+    "bytes": 7581
+  },
+  "upstream_visual_review": {
+    "path": "checks/records/native_assembly/proposed222_visible_refs/proposed-222-dbe9635896a3-45ab6e99/visual_review.json",
+    "sha256": "89c1228a1d908db6109fe2a128c39dbd7d44c43ee6e787d1cc795c7af7681a26",
+    "bytes": 4343
+  },
+  "upstream_root_integrity_scope": "Root read the complete final handoff, build/integrity/visual receipts and bounded helper deltas; this gate rechecks438 guards,260 inputs,154 pinned sources,222 exact embedded byte intervals and30 initial-trial artifacts. No compiler rerun or root assembly-PDF image inspection is claimed; the earlier multi-image call was truncated and gives no reading credit.",
+  "upstream_worker_visual_scope": "Five pages180,183,184,187,188 actually viewed; other183 pages unviewed. All three reference paragraphs and bibliography items37,41,51 visible. AUX183/printed-heading184 qualification for proper-bundle-stack retained.",
+  "initial_assembly_receipt": {
+    "path": "checks/records/native_assembly/proposed222/proposed-222-dbe9635896a3-ef5e8a20/initial_completion_receipt.json",
+    "sha256": "049ee54c393bd3c500d3d3d3b1cf0675362bbfae6f704b634ca2975f6a4233a9",
+    "bytes": 7807
+  },
+  "initial_assembly_qualification": "Initial successful118-prerequisite build had58/61 bibliography entries visible. A separate wrapper-only successor resolved citation display without changing any native mathematical byte. Initial evidence remains immutable.",
+  "upstream_presentation_decision": "Accept the registered single extension chapter after moduli, preserving every native home assignment and byte. Scoped reference display, numeric AMS bibliography, local grouping and documented width/destination adaptations are wrapper presentation only. No complete-book, permanent-tag or full mathematical dependency-DAG certification is inferred.",
+  "bibliography_entries": 5,
+  "bibliography_verified_with_exact_scope": 5,
+  "source_credit_boundaries": "Finite Galois Aut_L=1 is weaker than universal rigidity, but no comparison from geometric-field-only data to arbitrary fppf stacks is inferred. Behrend credit is through Heinloth–Schmitt Proposition2.1.1, not a claimed original-thesis reading. Attached cote26 reading ambiguities remain explicitly bounded.",
+  "stacks_errata": "06PH group base in the action;06PK two typed map/fibre-product references. Original source files unchanged; no cited theorem is declared false.",
+  "build_record": {
+    "path": "paper/VOL_III_D_SCHEMES_20_quotients_torsors_build.json",
+    "sha256": "1c122797e0bb849d01d0117aaaf4279f4fb6d64927a9d15ea4638c535b5e0f33",
+    "bytes": 418
+  },
+  "build_md": {
+    "path": "paper/BUILD.md",
+    "sha256": "3007d5b069efb3a8bfdd2b67a9678fb9deb49d0d4027f760acc0b22a7b098078",
+    "bytes": 4305
+  },
+  "deposit": {
+    "path": "paper/VOL_III_D_SCHEMES_20_deposit.md",
+    "sha256": "70d5af4fd8a9272ef5dfa2a0954134fa0a50d4cfb4fab7c8a1808d3743dca016",
+    "bytes": 8910
+  },
+  "opening_table": {
+    "path": "papers/20_quotients_torsors/VOL_III_D_SCHEMES_20_opening_requirements.tsv",
+    "sha256": "70790bcd0e7aca250ffef320f6ff87699d508d413ec9d748ddc2e7d4b4b713b9",
+    "bytes": 1811
+  },
+  "final_ready_stage": {
+    "path": "checks/records/sa23_audit/PAPER20/prepublication/VOL_III_D_SCHEMES_PAPER20_ready_stage_hashes.json",
+    "sha256": "7c941ea919e5bf2e41180ace1bd859ebad964e9f810e40f50377c935cdfae64f",
+    "bytes": 4556
+  },
+  "prepublication_snapshot": {
+    "path": "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_prepublication_snapshot.json",
+    "sha256": "4f9037f185e39fb8be77b5b0f8abb4ede82903b2025b97f4861b654ea913d633",
+    "bytes": 1899
+  },
+  "prepublication_validation": [
+    {
+      "path": "checks/records/sa23_audit/PAPER20/prepublication/VOL_III_D_SCHEMES_PAPER20_precommit_summary.json",
+      "sha256": "05db24effbfaef29b732db2d12974425e0a72a5b6892ccbda8412ae50f4d4fbe",
+      "bytes": 6789
+    },
+    {
+      "path": "checks/records/sa23_audit/PAPER20/prepublication/VOL_III_D_SCHEMES_PAPER20_preflight_validation.json",
+      "sha256": "9945cbe1bdfaa1d34c5622d7975dc56a4e71ef74cba04be0952efacd20c1ce3a",
+      "bytes": 538
+    }
+  ],
+  "mutable_receipt_boundary": "The sealed prepublication copies preserve the exact reviewed dry-run and preflight state. Later applier/validator outputs may replace their staging paths; the frozen ready-stage manifest is a dated prepublication snapshot, not a claim that those mutable receipt paths will remain unchanged.",
+  "reviewed_final_code_deltas": [
+    {
+      "path": "records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_assembly_event_adapter.diff",
+      "sha256": "10b796f27b4ba73f54b27ed2524a47231d3940341432d00b8e75567427a13def",
+      "bytes": 1981
+    },
+    {
+      "path": "records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_actual_assembly_count_delta.diff",
+      "sha256": "c9b51fa8b0f32e3f9a4165c3068ae69c64b9867f42c3eedc5f7fbad74a2f166d",
+      "bytes": 1530
+    }
+  ],
+  "reviewed_integration_code": [
+    {
+      "path": "checks/code/VOL_III_D_SCHEMES_paper20_prepare_transaction.py",
+      "sha256": "e7bfbd8983370a20fd0070d573bd2b1fd25d486526b2d615ea5d2152276feee5",
+      "bytes": 15097
+    },
+    {
+      "path": "checks/code/VOL_III_D_SCHEMES_paper20_prepare_metadata.py",
+      "sha256": "27ec38a5b8938ff10cd5247f7660095216055fdd627272336dc449c2858acb89",
+      "bytes": 17609
+    },
+    {
+      "path": "checks/code/VOL_III_D_SCHEMES_paper20_bind_native.py",
+      "sha256": "0e3259e0333a8df6ffa0a1cf84ba00013cd507b1c16aa9e882a9d4119ce276ec",
+      "bytes": 6438
+    },
+    {
+      "path": "checks/code/VOL_III_D_SCHEMES_paper20_import_events.py",
+      "sha256": "189ab80d779d1c8b60088123d74bdf0fe5894d9a65742d400f1f5824fac88d99",
+      "bytes": 10113
+    },
+    {
+      "path": "checks/code/VOL_III_D_SCHEMES_twentieth_paper_commit.py",
+      "sha256": "f5117559c908594759ebf96878bb9685b2b9b51504408ae473fc2b3c4c771bbb",
+      "bytes": 18421
+    },
+    {
+      "path": "checks/code/VOL_III_D_SCHEMES_validate_paper20_integration.py",
+      "sha256": "b8c2be3ed5a062226c16b39b938135334757e649e92b923c89ed29f173314e10",
+      "bytes": 13322
+    },
+    {
+      "path": "checks/code/VOL_III_D_SCHEMES_paper20_refresh_workbench.py",
+      "sha256": "5596ca4db61738efc95240b7228129b46d9e7019852732e8a3d6834b9ebcd352",
+      "bytes": 6596
+    }
+  ],
+  "remaining_mathematical_boundaries": [
+    "The homogeneous quotient criterion assumes a finitely presented closed subgroup of a general linear group.",
+    "Universal rigidity is a sheaf assertion; finite Galois descent uses the separate stated field hypothesis.",
+    "The Hopf group scheme is finite locally free; commutativity of its coordinate algebra does not impose cocommutativity.",
+    "The alpha_p groupoid statement is over an affine characteristic-p base; its polynomial basis refinement assumes a perfect coefficient field.",
+    "Bundle-stack consequences use the exact external finiteness, flatness, properness and geometric hypotheses cited. Broad archive moduli questions are not settled wholesale."
+  ],
+  "central_integration": "Guarded transaction, independent postvalidation and workbench refresh remain separate. This gate changes no central table, paper, bibliography or workbench.",
+  "new_mathematical_checks_from_this_gate": 0,
+  "next_paper_drafted_before_this_gate": false,
+  "whole_volume_complete": false
+}

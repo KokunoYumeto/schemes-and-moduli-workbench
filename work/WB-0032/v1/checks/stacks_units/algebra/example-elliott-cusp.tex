@@ -1,0 +1,37 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{example}
+\label{example-elliott-cusp}
+For a domain $E$, write
+$\operatorname{Int}(E)=\{f\in\operatorname{Frac}(E)[X]:f(E)\subseteq E\}$.
+
+Let $V=\mathbf F_2[[t]]$, $D=\mathbf F_2[[t^2,t^3]]=\mathbf F_2+t^2V$, and
+$M=(t^2,t^3)=t^2V$. For $e\in\{2,4\}$, set
+\[
+ q_0(X)=\frac{X^2+X}{t^2},\qquad
+ h_2=\left(\frac{q_0+q_0^2}{t}\right)^e,\qquad
+ h_1=q_0+t h_2.
+\]
+For either choice, $h_1,h_2\in\operatorname{Int}(D)$ and
+\[
+ X^2+X=t^2h_1+t^3h_2\in M\operatorname{Int}(D),
+\]
+although $q_0\notin\operatorname{Int}(D)$.
+\end{example}
+
+\begin{proof}
+For $x=a+t^2u$, $a\in\mathbf F_2$ and $u\in V$, one has
+\[
+ q_0(x)=u+t^2u^2=u_0+u_1t+O(t^2).
+\]
+Its constant coefficient equals the constant coefficient of its square.
+Consequently $y=(q_0(x)+q_0(x)^2)/t$ belongs to $V$ and has constant
+coefficient $u_1$. Frobenius gives
+$y^e\in\mathbf F_2+t^eV\subseteq D$ with $y^e\equiv u_1\pmod{t^e}$.
+Therefore $h_2(x)\in D$ and
+\[
+ h_1(x)=u_0+u_1t+t u_1+O(t^2)\in\mathbf F_2+t^2V=D.
+\]
+The stated identity follows by substituting $h_1=q_0+t h_2$ and
+cancelling the two $t^3h_2$ terms in characteristic two.
+The value $q_0(t^3)=t+t^4$ does not lie in $D$.
+\end{proof}

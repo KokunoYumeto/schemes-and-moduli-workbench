@@ -1,0 +1,76 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{theorem}
+\label{theorem-deligne-pro-tor-comparison}
+For an ideal $I$ and module $T$, write
+$T^\wedge_I=\varprojlim_{r\geq1}T/I^rT$; no prior separatedness
+is assumed. A finite module means a finitely generated module.
+All rings are commutative and unital. Inverse systems are indexed by
+positive integers. A system $\{Z_r\}_r$ is pro-zero if for every
+$r$ there is $s\geq r$ for which the transition $Z_s\to Z_r$
+is zero. A pro-isomorphism means an isomorphism in the pro-category
+of modules, with the usual allowed changes of index
+\cite[Tag~05PX]{Stacks}; it need not be an isomorphism at each level.
+
+Let $A\to B$ be a local homomorphism of Noetherian local rings,
+let $\mathfrak a\subset A$ be any ideal, let $N$ be a finite
+$A$-module, and let $M$ be a finite $B$-module. For every $p\geq0$
+the canonical map
+\[
+ \left\{\operatorname{Tor}^A_p(N,M)/\mathfrak
+a^r\operatorname{Tor}^A_p(N,M)\right\}_{r\geq1}
+ \longrightarrow
+ \left\{\operatorname{Tor}^A_p(N/\mathfrak a^rN,M)\right\}_{r\geq1}
+\]
+is an isomorphism of pro-$B$-modules. Consequently,
+\[
+ \varprojlim_r\operatorname{Tor}^A_p(N/\mathfrak a^rN,M)
+ \simeq \operatorname{Tor}^A_p(N,M)^{\wedge}_{\mathfrak a}.
+\]
+\end{theorem}
+
+\begin{proof}
+The map induced by $N\to N/\mathfrak a^rN$ factors through
+the indicated quotient because $\mathfrak a^r$ annihilates the
+target Tor group.
+
+First suppose $B$ complete, and choose the factorization
+in Proposition~\ref{proposition-minimal-cohen-graded-fibres}.
+Since $C\twoheadrightarrow B$ is surjective, $M$ is finite
+over $C$. Take a free $C$-resolution $F_\bullet\to M$
+whose terms are finite free; Noetherianity permits this
+construction in every degree. The resolution may be unbounded.
+Since $C$ is flat over $A$, it is also an $A$-flat resolution.
+Put $L_\bullet=F_\bullet\otimes_A N$. Its terms are finite
+$C$-modules and
+\[
+ H_p(L)=\operatorname{Tor}^A_p(N,M),\qquad
+ H_p(L/\mathfrak a^rL)=\operatorname{Tor}^A_p(N/\mathfrak a^rN,M).
+\]
+The second identity follows from
+$L/\mathfrak a^rL=F_\bullet\otimes_A(N/\mathfrak a^rN)$.
+Apply Lemma~\ref{lemma-known-finite-complex-pro-homology}
+over $C$ with $I=\mathfrak aC$. The resulting comparison
+is the canonical one induced by $N\to N/\mathfrak a^rN$.
+Its homology modules carry the natural $B$-action, so the
+pro-isomorphism is one of $B$-modules.
+
+For general $B$, let $\widehat B$ be its maximal-ideal
+completion and $\widehat M=M\otimes_B\widehat B$.
+The ring $\widehat B$ is complete Noetherian local, and
+$B\to\widehat B$ is faithfully flat
+\cite[Tags~00MC and~05GH]{Stacks}. The module $\widehat M$
+is finite over $\widehat B$ and $A\to\widehat B$ is local.
+Using a free $A$-resolution of $N$ with finite free terms shows that
+\[
+ \operatorname{Tor}^A_p(N,M)\otimes_B\widehat B
+ \simeq\operatorname{Tor}^A_p(N,\widehat M).
+\]
+The same argument applies to $N/\mathfrak a^rN$, and
+flat tensor product also commutes with the quotients by
+$\mathfrak a^r$. Thus the completed comparison is exactly
+the base change of the desired comparison. The complete
+case and Lemma~\ref{lemma-faithfully-flat-descent-pro-comparison}
+give the result over $B$. Isomorphic pro-objects have
+isomorphic inverse limits, giving the displayed completion
+identity.
+\end{proof}

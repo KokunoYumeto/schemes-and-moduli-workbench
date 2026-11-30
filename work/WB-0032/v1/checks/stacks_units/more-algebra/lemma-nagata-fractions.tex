@@ -1,0 +1,69 @@
+% Original text by this volume; CC0-1.0. Known inputs remain cited.
+\begin{lemma}
+\label{lemma-nagata-fractions}
+There exist a henselian normal local domain $(R,\mathfrak m)$,
+a nonzero $d\in\mathfrak m$, and $a,b\in\operatorname{Frac}(R)$ such that
+\[
+ R[1/d]=\operatorname{Frac}(R),\qquad ab=d,\qquad
+ a,a^{-1},b,b^{-1}\notin R.
+\]
+\end{lemma}
+
+\begin{proof}
+We specify the published ring and then check the additional fractions.
+Let $K$ be an algebraic closure of $\mathbf Q(t)$ with an extension
+$w$ of the $t$-adic valuation, normalized by $w(t)=1$.
+Its value group is $\mathbf Q$. Indeed an algebraic equation forces
+two terms of least value and hence rational value for an algebraic
+element, while roots of $t$ give every rational value.
+Let $x$ be transcendental over $K$ and set $\alpha=\sqrt2$.
+For $\alpha\leq\lambda\leq2\alpha$ use the Gauss valuation
+\[
+ v_\lambda\left(\sum_j c_jx^j\right)
+       =\min_j\{w(c_j)+j\lambda\},
+\]
+and, for every $e\in K$ with $\alpha<w(e)<2\alpha$, use
+\[
+ v_e\left(\sum_j c_j(x+e)^j\right)
+       =\min_j\{w(c_j)+2j\alpha\}.
+\]
+Extend by quotients and let $N$ be the intersection of these
+valuation rings in $K(x)$.
+\cite[Theorem~1, pp.~29--31]{Nagata1952}, with the corrected
+proof \cite[pp.~209--212]{Nagata1955}, proves that $N$ is
+completely integrally closed and has exactly one nonzero prime.
+This is the precise known theorem used for normality, locality
+and dimension one.
+
+Choose a fourth root $d$ of $t$ in $K$ and set
+\[
+ a=d^8/x=t^2/x,\qquad b=d^{-7}x.
+\]
+All defining valuations take the value $1/4$ on $d$, so it
+is a nonzero nonunit, and $ab=d$. The endpoint values are
+\[
+ \begin{array}{c|cc}
+       &v_\alpha&v_{2\alpha}\\ \hline
+ a&2-\sqrt2>0&2-2\sqrt2<0\\
+ b&\sqrt2-7/4<0&2\sqrt2-7/4>0 .
+ \end{array}
+\]
+Each fraction and its inverse therefore has a negative value
+at an endpoint and does not belong to $N$.
+Also $x\in N$, and for every $c\in K$ some $d^qc$ belongs to
+$N$. Thus $\operatorname{Frac}(N)=K(x)$. Since the only primes of $N$
+are zero and its maximal ideal, $N[1/d]=K(x)$.
+
+Put $R=N^h$. The henselization is a normal local domain and
+$N\to R$ is faithfully flat
+(More on Algebra, Lemma~\ref{more-algebra-lemma-henselization-normal} and More
+on Algebra, Lemma~\ref{more-algebra-lemma-dumb-properties-henselization}). A
+domain that is ind-\'etale
+over a field is a field: each element comes from a finite
+\'etale algebra over that field, whose image in the domain
+factors through one field factor. Applying this after inverting
+$d$ gives $R[1/d]=\operatorname{Frac}(R)$.
+Finally $R\cap\operatorname{Frac}(N)=N$: if $u/v\in R$ with $u,v\in N$,
+then $u\in vR\cap N=vN$ by faithful flatness.
+The four exclusions persist, proving the assertion.
+\end{proof}

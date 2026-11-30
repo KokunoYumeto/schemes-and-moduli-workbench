@@ -1,0 +1,30 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{example}
+\label{example-elliott-residue-extension}
+For a domain $E$, write
+$\operatorname{Int}(E)=\{f\in\operatorname{Frac}(E)[X]:f(E)\subseteq E\}$.
+
+Let $V=\mathbf F_4[[t]]$, write $\mathbf F_4=\mathbf F_2(\omega)$ with
+$\omega^2=\omega+1$, and put $D=\mathbf F_2+tV$, $M=tV$. Set
+\[
+ q_0(X)=\frac{X^2+X}{t},\qquad
+ h_2=q_0+q_0^2,\qquad h_1=q_0+\omega h_2.
+\]
+Then $h_1,h_2\in\operatorname{Int}(D)$ and
+\[
+ X^2+X=t h_1+(\omega t)h_2\in M\operatorname{Int}(D),
+\]
+although $q_0\notin\operatorname{Int}(D)$.
+\end{example}
+
+\begin{proof}
+Write $x=a+tu$ with $a\in\mathbf F_2$, $u\in V$. Then
+$q_0(x)=u+tu^2\in V$. If its constant coefficient is
+$\alpha+\beta\omega$, with $\alpha,\beta\in\mathbf F_2$, the constant
+coefficient of $q_0(x)^2$ is $\alpha+\beta+\beta\omega$.
+Thus $h_2(x)$ has constant coefficient $\beta$, and $h_1(x)$ has
+constant coefficient $\alpha$. Both values belong to $D$.
+The polynomial identity follows from $h_1+\omega h_2=q_0$ in
+characteristic two. Finally
+$q_0(\omega t)=\omega+\omega^2t\notin D$.
+\end{proof}

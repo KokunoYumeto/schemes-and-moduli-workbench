@@ -1,0 +1,23 @@
+{
+  "local_keys": [
+    "Montpellier26Programme",
+    "Stacks",
+    "HallRydh2019Hom",
+    "HeinlothSchmitt2010",
+    "OpenMathsQuotients2026"
+  ],
+  "new_keys": [
+    "HallRydh2019Hom",
+    "HeinlothSchmitt2010",
+    "Montpellier26Programme",
+    "OpenMathsQuotients2026"
+  ],
+  "reused_key": "Stacks",
+  "existing_stacks_entry": "@misc{Stacks,\n author={{The Stacks Project Authors}},year={2026},title={{The Stacks Project}},\n url={https://stacks.math.columbia.edu},\n verification={Verified in pinned source a04446e:0593 projective-free local theorem;032Y(4) finite normalization;00PD DVR criterion;0D2J finite projective patching compared without falsely identifying arbitrary-rank claim.}}",
+  "proposed_stacks_entry": "@misc{Stacks,\n author={{The Stacks Project Authors}},year={2026},title={{The Stacks Project}},\n url={https://stacks.math.columbia.edu},\n verification={Verified in pinned source a04446e:0593 projective-free local theorem;032Y(4) finite normalization;00PD DVR criterion;0D2J finite projective patching compared without falsely identifying arbitrary-rank claim.},\n verification_scope_paper20={PaperXX scoped source union: Pinned source a04446e: complete units and printed proofs at0245,05B2,03AJ,06PH,06PL,03P2,01XB,0BND; action/torsor definitions and immediately related lemmas atgroupoids2025--2231; flat-groupoid theorem06FI read with its surrounding algebraicity argument. Official06PH/06PL pages opened. Dependencies named inside these known proofs are cited standard inputs; this is not a recursive whole-Stacks verification. Reuse existing master key and preserve all earlier verification scope. Mapper additionally read the complete units02ZI,04US,04UT,0CQJ,06PK,0498,0499,049A,049B,049C,0DNP,022Z,07S1,07S2,03AH at the exact ranges in records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_stacks_comparisons_v2.tsv. No recursive all-dependency or original-handwriting check is claimed.}\n}",
+  "old_verification_preserved": true,
+  "new_scope_does_not_claim_whole_Stacks": true,
+  "older_paper_bibliographies_changed": false,
+  "master_before_entries": 128,
+  "projected_master_entries": 132
+}

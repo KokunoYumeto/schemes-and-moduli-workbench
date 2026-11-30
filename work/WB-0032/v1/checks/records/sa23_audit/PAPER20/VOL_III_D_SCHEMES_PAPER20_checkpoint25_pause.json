@@ -1,0 +1,30 @@
+{
+  "recorded_at": "2026-11-30T10:13:00.973734+00:00",
+  "status": "Coherent owned-record pause for checkpoint25; all central tables unchanged",
+  "current_events_staged": 69,
+  "historical_INDEX_only_associations": 34,
+  "source_identities": 19,
+  "printed_units": 12,
+  "native_exports_sealed": true,
+  "initial_upstream_build": "Actual compiler-successful188-page trial preserved ec05a34a; readability gate remains open because three citations are not displayed by the wrapper",
+  "upstream_pending": true,
+  "remaining": "Wait for wrapper-only successor, separate actual build/visual events, root publication gate and explicit APPLY. No local compiler run claimed.",
+  "staging_hashes": {
+    "checks/code/VOL_III_D_SCHEMES_twentieth_paper_commit.py": "1cd24d078504984c548fe1485ee9a2df6ef323e639195d18f4ba3c7754385c09",
+    "checks/code/VOL_III_D_SCHEMES_validate_paper20_integration.py": "b03a4ff176f4f9ba427696d8cf03a9b9247d58552e7d3cc71db22fa754274451",
+    "checks/code/VOL_III_D_SCHEMES_paper20_import_events.py": "cd495a67e57265a4fc16d79c5e7bbdcd7c8a51fc1156beeb22dc924c49ea237a",
+    "checks/code/VOL_III_D_SCHEMES_paper20_bind_native.py": "0e3259e0333a8df6ffa0a1cf84ba00013cd507b1c16aa9e882a9d4119ce276ec",
+    "checks/code/VOL_III_D_SCHEMES_paper20_prepare_transaction.py": "e7bfbd8983370a20fd0070d573bd2b1fd25d486526b2d615ea5d2152276feee5",
+    "checks/code/VOL_III_D_SCHEMES_paper20_prepare_metadata.py": "27ec38a5b8938ff10cd5247f7660095216055fdd627272336dc449c2858acb89",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_precommit_summary.json": "86ad88e0a6231371baacb69929d39ddeade1805284688db1bd18a4421774761c",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_preflight_validation.json": "53d7f4f1adde686ada8fcab913a265405314e3ebef7c038eb8516740a72e10f1",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_native_validation.json": "42115f5100fbb2f0fa1fa1e9ed27fb42ca49072d7b1bfd3f739670aa58c2989b",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_import_manifest.json": "4df7301459ebb8467c1a34a50ae111833056afc3b5eed37506743f7aa4a22604",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_metadata_manifest.json": "2d8c56f8fbe939a2d71d8d02aba9e24d1f9550826f0813d7c7dd129818634152",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_prepared_entries.json": "3dfa0efaa0d306d9aba55f2ee8de97a61fdadc0d4a524f7f30cd5df52c40a510",
+    "checks/records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_index_metadata.json": "dd439cfdc71da12b6188c65fc898e7b1e340f143853ceda94bc22adbe1c4d917",
+    "records/sa23_audit/PAPER20/VOL_III_D_SCHEMES_PAPER20_final_code_delta.diff": "1a2e484192b81d299ed9c86aea7fc32539c7c3e3eebd2f107fce000678473c12"
+  },
+  "central_inventory_sha256": "2b1c0849aa02e651651e0cfa86e24bcb3b9dfbd1176286ea5c8ba3d1af798769",
+  "central_mutations": 0
+}

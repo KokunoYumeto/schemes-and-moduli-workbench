@@ -1,0 +1,68 @@
+% Original text by this volume; CC0-1.0. Known inputs remain cited.
+\begin{proposition}
+\label{proposition-supported-cohomology-obstruction}
+For a closed immersion $i:Z\hookrightarrow X$, write $(H_0)$ for
+bijectivity of $\Gamma(X,\mathcal F)\to\Gamma(Z,i^{-1}\mathcal F)$
+for every sheaf of sets on the small \'etale site of $X$.
+All cohomology and inverse images below are on small \'etale sites.
+In particular, inverse image of an abelian sheaf is not tensor-product
+pullback of a module. A torsion sheaf need not have a uniform exponent.
+
+Let $i:Z\hookrightarrow X$ be a closed immersion satisfying
+$(H_0)$, and let $j:U=X\setminus Z\hookrightarrow X$ be
+the open complement. No quasi-compactness hypothesis is needed for the
+following assertions.
+\begin{enumerate}
+\item Restriction on finite \'etale covers is fully faithful.
+For every \'etale sheaf of groups $\mathcal G$ on $X$,
+the map of pointed sets
+$H^1(X,\mathcal G)\to H^1(Z,i^{-1}\mathcal G)$ is injective.
+\item For every abelian sheaf $\mathcal G$ on $U$,
+$H^0(X,j_!\mathcal G)=H^1(X,j_!\mathcal G)=0$.
+\item All-degree torsion comparison holds for $(X,Z)$ if and
+only if
+\[
+ H^q(X,j_!\mathcal G)=0\qquad(q\geq2)
+\]
+for every torsion abelian sheaf $\mathcal G$ on $U$.
+In particular, it holds if the torsion \'etale cohomological
+dimension of $X$ is at most one.
+\end{enumerate}
+Here $j_!$ denotes extension by zero for abelian sheaves on
+the small \'etale sites.
+\end{proposition}
+
+\begin{proof}
+Part (1) is the degree-zero consequence in
+SGA~4, Expos\'e~XII, Proposition~6.5(i); Remark~6.7(3)
+explicitly removes quasi-compactness and quasi-separatedness
+for this implication \cite{SGA4}.
+For clarity, the mechanism is the sheaf of isomorphisms
+between two torsors: its formation commutes with inverse
+image, and $(H_0)$ lifts its sections uniquely. The same
+argument with the sheaf of morphisms between finite \'etale
+covers proves full faithfulness.
+
+The inverse image $i^{-1}j_!\mathcal G$ is zero.
+Condition $(H_0)$ therefore gives the asserted $H^0$
+vanishing, and (1) gives the $H^1$ vanishing. For any
+abelian $\mathcal F$ on $X$ there is an exact sequence
+(\'Etale Cohomology, Lemma~\ref{etale-cohomology-lemma-ses-associated-to-open})
+\[
+ 0\longrightarrow j_!j^{-1}\mathcal F
+ \longrightarrow\mathcal F
+ \longrightarrow i_*i^{-1}\mathcal F\longrightarrow0.
+\]
+Closed pushforward is exact, and its cohomology is that
+of $Z$ (\'Etale Cohomology,
+Proposition~\ref{etale-cohomology-proposition-finite-higher-direct-image-zero}
+and \'Etale Cohomology,
+Proposition~\ref{etale-cohomology-proposition-closed-immersion-pushforward}).
+The long exact sequence and (2) prove that the vanishing
+in (3) implies every comparison isomorphism. Conversely,
+apply the assumed comparison to $\mathcal F=j_!\mathcal G$.
+Extension by zero preserves torsion, so both directions
+stay inside the indicated coefficient category. The final
+assertion follows from the definition of cohomological
+dimension.
+\end{proof}

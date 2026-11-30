@@ -1,0 +1,76 @@
+% Original text by this volume; CC0-1.0. Known inputs remain cited.
+\begin{proposition}
+\label{proposition-additive-inverse-image-counterexample}
+For a closed immersion $i:Z\hookrightarrow X$, write $(H_0)$ for
+bijectivity of $\Gamma(X,\mathcal F)\to\Gamma(Z,i^{-1}\mathcal F)$
+for every sheaf of sets on the small \'etale site of $X$.
+All cohomology and inverse images below are on small \'etale sites.
+In particular, inverse image of an abelian sheaf is not tensor-product
+pullback of a module. A torsion sheaf need not have a uniform exponent.
+
+Let $R=\mathbb C[[t]]$, $B=(R[x])^h_{(t)}$, $X=\operatorname{Spec} B$, and
+$i:Z=\operatorname{Spec}(B/tB)\hookrightarrow X$. Then
+$Z\cong\mathbb A^1_{\mathbb C}$ and $(X,Z)$ satisfies $(H_0)$.
+For the additive \'etale sheaf $\mathcal O_X$ one has
+\[
+ H^1(X,\mathcal O_X)=0,
+ \qquad H^1(Z,i^{-1}\mathcal O_X)\ne0.
+\]
+Here $i^{-1}\mathcal O_X$ is an inverse image of abelian sheaves on the
+small \'etale sites.
+\end{proposition}
+
+\begin{proof}
+The pair $(B,tB)$ is henselian, so
+Proposition~\ref{proposition-known-henselian-criteria} gives $(H_0)$.
+Quasi-coherent \'etale/Zariski comparison on the affine scheme $X$
+gives $H^1(X,\mathcal O_X)=0$ (\'Etale Cohomology,
+Theorem~\ref{etale-cohomology-theorem-zariski-fpqc-quasi-coherent}).
+
+For $g=x,x-1,x(x-1)$, set
+\[
+ E_g=(R[x,1/g])^h_{(t)},\qquad U_g=D(g)\subset Z.
+\]
+The universal property of henselization identifies
+$E_g\cong(B[1/g])^h_{(t)}$. Thus
+$p_g:\operatorname{Spec} E_g\to X$ is ind-\'etale, and its closed fibre is
+$U_g$. The canonical morphism
+$p_g^{-1}\mathcal O_X\to\mathcal O_{\operatorname{Spec} E_g}$ is an
+isomorphism. To see this
+on a geometric stalk, write $E_g$ as a filtered colimit of \'etale
+$B$-algebras. The corresponding strict localizations at each finite
+stage identify with the strict localization of $B$ at the image
+geometric point. Finite presentation of \'etale neighborhoods
+identifies their filtered colimit with the strict localization of
+$E_g$. Hence the canonical morphism is an isomorphism on every
+geometric stalk.
+
+Let $j_g:U_g\hookrightarrow\operatorname{Spec} E_g$ be the closed immersion.
+The equality $p_gj_g=i|_{U_g}$ and degree-zero comparison for
+$(E_g,tE_g)$ now give, compatibly with restriction,
+\[
+ \Gamma(U_g,i^{-1}\mathcal O_X)
+ =\Gamma(U_g,j_g^{-1}\mathcal O_{\operatorname{Spec} E_g})=E_g.
+\]
+Since $U_x$ and $U_{x-1}$ cover $Z$, their Mayer--Vietoris sequence
+therefore gives an injection
+\[
+ \frac{E_{x(x-1)}}{\operatorname{im}E_x+\operatorname{im}E_{x-1}}
+ \lhook\joinrel\longrightarrow H^1(Z,i^{-1}\mathcal O_X).
+\]
+
+In $E_{x(x-1)}$, Hensel's lemma defines the element
+\[
+ c=1+2w,\qquad
+ w^2+w=\frac{t}{x(x-1)},\qquad w\equiv0\pmod t.
+\]
+On the henselian affine line over $R$, the structure sheaf has
+sections $E_g$ on these same opens. The displayed quotient is
+therefore the two-open \v Cech quotient in
+\cite[Definition~1.3]{GongyoKatoUchiba2026}. Their Theorem~3.2,
+applied to the nonzero parameter $t$ in the characteristic-zero
+henselian discrete valuation ring $R$, says that the class of $c$
+has nonzero image in the cohomology of that henselian scheme.
+In particular its quotient class is nonzero. The preceding
+injection gives $H^1(Z,i^{-1}\mathcal O_X)\ne0$ as required.
+\end{proof}

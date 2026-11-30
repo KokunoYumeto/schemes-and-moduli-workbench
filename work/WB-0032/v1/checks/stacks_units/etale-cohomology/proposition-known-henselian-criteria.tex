@@ -1,0 +1,63 @@
+% Original text by this volume; CC0-1.0. Known inputs remain cited.
+\begin{proposition}
+\label{proposition-known-henselian-criteria}
+For a closed immersion $i:Z\hookrightarrow X$, write $(H_0)$ for
+bijectivity of $\Gamma(X,\mathcal F)\to\Gamma(Z,i^{-1}\mathcal F)$
+for every sheaf of sets on the small \'etale site of $X$.
+All cohomology and inverse images below are on small \'etale sites.
+In particular, inverse image of an abelian sheaf is not tensor-product
+pullback of a module. A torsion sheaf need not have a uniform exponent.
+
+For a scheme $T$, let $\operatorname{Clop}(T)$ be its set of open-and-closed
+subsets.
+For a ring $A$ and an ideal $I$, the pair
+$(\operatorname{Spec} A,\operatorname{Spec}(A/I))$ satisfies $(H_0)$ if and
+only if $(A,I)$
+is henselian. In this case restriction is an isomorphism on all
+torsion abelian \'etale cohomology groups. This applies in particular
+to an $I$-adically complete separated ring and to the henselization
+of a ring along an ideal.
+In the affine equivalence, $(H_0)$ may be replaced by bijectivity
+on sections for every torsion abelian sheaf; it even suffices to
+test every sheaf of $\mathbf F_2$-vector spaces.
+
+For a quasi-compact quasi-separated scheme $X$, a closed pair
+$(X,Z)$ satisfies $(H_0)$ if and only if
+\[
+ \operatorname{Clop}(Y)\longrightarrow\operatorname{Clop}(Y\times_X Z)
+\]
+is bijective for every finite morphism $Y\to X$. Under these
+conditions the ring pair
+\[
+ \left(\Gamma(X,\mathcal O_X),
+ \ker\bigl[\Gamma(X,\mathcal O_X)\to\Gamma(Z,\mathcal O_Z)\bigr]\right)
+\]
+is henselian.
+\end{proposition}
+
+\begin{proof}
+Henselianity implies $(H_0)$ by \'Etale Cohomology,
+Lemma~\ref{etale-cohomology-lemma-h0-henselian-pair};
+the torsion conclusion is Gabber's theorem,
+\'Etale Cohomology, Theorem~\ref{etale-cohomology-theorem-gabber}. Conversely
+$(H_0)$ applied to representable
+\'etale sheaves gives the \'etale-section lifting criterion for
+a henselian pair, More on Algebra,
+Lemma~\ref{more-algebra-lemma-characterize-henselian-pair}.
+The complete and henselized cases are the known
+More on Algebra, Lemma~\ref{more-algebra-lemma-complete-henselian} and More on
+Algebra, Lemma~\ref{more-algebra-lemma-henselization-flat} constructions.
+The geometric equivalence is \cite[Proposition~5.4 and
+Definition~5.5]{HallRydh2023}, and the assertion about global sections
+is \cite[Lemma~8]{Pippi2017}. These are applications with exactly
+the hypotheses in the cited statements.
+For the torsion test in the affine case, apply it to
+$f_*\underline{\mathbf F_2}$ for each finite map
+$f:Y\to\operatorname{Spec} A$. Finite pushforward commutes with base change
+(\'Etale Cohomology,
+Lemma~\ref{etale-cohomology-lemma-finite-pushforward-commutes-with-base-change}),
+and sections of the constant two-element
+sheaf correspond to clopen subsets. The test therefore gives
+the finite-clopen criterion, hence $(H_0)$. The reverse implication
+follows by forgetting the group structure.
+\end{proof}

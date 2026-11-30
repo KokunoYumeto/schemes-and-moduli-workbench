@@ -1,0 +1,8 @@
+{
+  "recorded_at": "2026-11-30T08:14:00.364657+00:00",
+  "actual_scope": "The independent mapper structural validator stopped on the original sealed main C because its declared dependency proposition-equivariant-unbounded-first was only an adjacency phrase, not an explicit native reference. The exact original main C SHA256 is 5020d07a9ef84ce9bbbe34012f28d567a5ecf15ccb474a3cbd2ea13b6bc679cb. The mathematical proof had already been read; this event checks standalone reference sufficiency, not theorem truth.",
+  "outcome": "Original native structural gate failed on that reference. Reported to parent/exporter; a sparse successor was requested while all original53 sealed files remained unchanged. No PASS receipt or central file was written by the failed validation.",
+  "mathematical_refutation": false,
+  "computation_certificate": false,
+  "central_mutations": 0
+}
