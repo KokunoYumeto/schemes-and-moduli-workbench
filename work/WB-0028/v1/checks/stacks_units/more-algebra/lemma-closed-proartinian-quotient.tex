@@ -1,0 +1,36 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{lemma}
+\label{lemma-closed-proartinian-quotient}
+Let $C$ be a commutative topological ring with a directed fundamental
+system of open ideals $(U_\lambda)_{\lambda\in\Lambda}$. Assume that
+$C_\lambda=C/U_\lambda$ is Artinian for every $\lambda$ and that the
+canonical map $C\to\varprojlim_\lambda C_\lambda$ is an isomorphism
+of topological rings. If $D$ is any closed ideal
+of $C$, the canonical map
+\[
+ C/D\longrightarrow\varprojlim_\lambda C/(D+U_\lambda)
+\]
+is an isomorphism of topological rings. In particular, $C/D$ is complete
+with respect to its directed system of Artinian quotients.
+\end{lemma}
+
+\begin{proof}
+Closedness says $D=\bigcap_\lambda(D+U_\lambda)$, which proves
+injectivity. Let $(d_\lambda)$ be a compatible element of the indicated
+inverse limit. Seek elements $c_\lambda\in C/U_\lambda$ with image
+$d_\lambda$, compatible under all transition maps. Both the prescribed
+image equations and the compatibility equations are affine $C$-linear
+equations. Each variable belongs to an Artinian $C$-module, since its module
+structure factors through the Artinian ring $C/U_\lambda$.
+
+A finite subsystem involves only finitely many indices. Choose $\nu$ above
+all of them, choose a representative in $C$ of $d_\nu$, and use its images
+for the variables at those indices. This solves the finite subsystem.
+Lemma~\ref{lemma-artinian-affine-compactness} gives a compatible family
+$(c_\lambda)$. The hypothesis on $C$ identifies it with an element $c\in C$,
+and the class of $c$ gives the desired preimage.
+
+The quotient topology on $C/D$ has fundamental open ideals
+$(D+U_\lambda)/D$. These are precisely the kernels of the coordinate maps
+on the inverse limit. The bijection is therefore a homeomorphism.
+\end{proof}

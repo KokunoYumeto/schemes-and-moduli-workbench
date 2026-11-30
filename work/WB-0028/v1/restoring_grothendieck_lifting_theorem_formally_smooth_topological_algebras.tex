@@ -1,0 +1,486 @@
+% Original text, CC0-1.0.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=27mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,enumitem}
+\usepackage[authoryear,round]{natbib}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{xcolor,fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Cohomology and motives IV: schemes}
+\fancyhead[R]{\small I. Formal smoothness}
+\fancyfoot[C]{\thepage}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{0.25em}
+\setlist{nosep}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Der}{\operatorname{Der}}
+\newcommand{\cl}[1]{\overline{#1}}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\title{Restoring Grothendieck's lifting theorem for formally smooth topological algebras, after Deligne\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}\\[0.6em]
+\large Cohomology and motives IV: schemes, I}
+\author{}
+\date{30 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Grothendieck and Dieudonn\'e's lifting theorem in EGA $0_{\mathrm{IV}}$,
+19.3.12 was withdrawn in the published errata after Deligne observed that its
+proof applied linear compactness to nonlinear sets of algebra homomorphisms.
+We prove the deleted assertion with all its hypotheses. More explicitly,
+continuous maps from a formally smooth topological algebra lift through a
+closed ideal in a complete inverse limit of Artinian rings when that ideal is
+nilpotent in every discrete quotient and squares of open ideals of the source
+are open. The argument solves only affine linear equations at each square-zero
+step and then passes through the closures of the powers of the ideal. It
+allows an arbitrary directed system of Artinian quotients. Deligne's objection
+and polynomial compactness counterexample remain valid.
+\end{abstract}
+
+\section{The volume and the lifting question}
+
+This volume treats schemes, commutative algebra, and the EGA and SGA themes in
+Grothendieck's mathematical notes. Its papers follow the mathematical questions:
+corrections and restorations of EGA; local and global comparison problems from
+SGA; the cotangent complex, derived constructions and deformation theory; and
+integer-valued polynomials and flatness. An assertion of Grothendieck's or a
+correction in a correspondent's letter is distinguished from the argument
+established here. Known theorems are cited at their exact statements. Results
+belonging to motives, crystalline theory, Picard and fundamental groups, or
+homotopy theory are assigned to the corresponding companion volumes when their
+mathematical subject requires it. The present paper is the first EGA
+restoration. Its argument is independent of the other papers.
+
+The question is whether the infinitesimal lifting property survives a complete
+inverse limit whose indexing set need not have a countable cofinal subset.
+Formal smoothness solves each discrete nilpotent lifting problem. Those
+individual solutions need not have been chosen compatibly. The assertion of
+EGA $0_{\mathrm{IV}}$, Proposition 19.3.12, is that Artinian quotients provide
+enough compactness to choose a compatible family
+\citep[pp.~85--86]{EGAIVone}. The proposed proof incorrectly called the sets of
+algebra lifts linear varieties. Deligne identified that error in his letter of
+17 October 1966, Montpellier archive, cote~23, scan~060
+\citep{Deligne1966}. The final erratum deletes the proposition because of this
+error \citep[Err$_{\mathrm{IV}}$~8, p.~347]{EGAIVfour}.
+
+The theorem below restores the lifting assertion. Its relevance is precise:
+it supplies an existence theorem for maps into pro-Artinian targets beyond
+the usual countable adic construction. It does not give a canonical choice of
+lift. The claim of the theorem is Grothendieck and Dieudonn\'e's; the
+observation that distinguishes square-zero from general nilpotent kernels is
+Deligne's. The contribution here is the complete argument that combines that
+observation with a countable tower of closed powers.
+
+\subsection{Conventions and the main theorem}
+
+All rings are commutative with identity, and homomorphisms preserve identity.
+A topological algebra has a continuous structure map; all quotient rings have
+the quotient topology. An open ideal is closed, since its additive cosets are
+open. We use formal smoothness in the sense of EGA $0_{\mathrm{IV}}$, 19.3.1:
+every continuous $A$-algebra map from $B$ to a discrete $A$-algebra modulo a
+nilpotent ideal lifts continuously to that algebra
+\citep[pp.~79--80]{EGAIVone}. It is enough to test square-zero ideals, by
+factoring a nilpotent quotient into its finite sequence of successive powers.
+No linear-topology hypothesis on $A$ or $B$ is needed below. On linearly
+topologized rings the square-zero convention is also
+\citet[Tag 07EB]{Stacks}.
+
+\begin{maintheorem}[The deleted EGA lifting assertion]
+\label{theorem-proartinian-lifting}
+Let $A$ be a topological ring and $B$ a formally smooth topological
+$A$-algebra. Assume that $V^2$ is open in $B$ for every open ideal $V$ of $B$.
+Let $C$ be a topological $A$-algebra with a directed fundamental system of
+open ideals $(U_\lambda)_{\lambda\in\Lambda}$ such that every
+$C_\lambda=C/U_\lambda$ is Artinian and the natural map
+\[
+ C\longrightarrow\varprojlim_{\lambda\in\Lambda} C_\lambda
+\]
+is an isomorphism of topological rings. Let $J\subset C$ be a closed ideal
+whose image in every $C_\lambda$ is nilpotent. Then every continuous
+$A$-algebra homomorphism $u:B\to C/J$ admits a continuous $A$-algebra
+homomorphism $v:B\to C$ whose composite with $C\to C/J$ is $u$.
+\end{maintheorem}
+
+In words, solvability against all discrete infinitesimal tests extends to this
+complete target, with no restriction on the size of the directed set.
+The condition on $J$ says exactly that for every $\lambda$ there exists an
+integer $n(\lambda)\geq1$ such that $J^{n(\lambda)}\subset U_\lambda$.
+Thus powers of $J$ tend to zero. In particular, the topological nilpotence
+hypothesis in the printed EGA statement implies the hypothesis above, under
+either reading: if every element of $J$ is topologically nilpotent in the sense of
+EGA $0_{\mathrm{I}}$, (7.1.1) \citep{EGAI}, the image of $J$ in the Noetherian ring
+$C_\lambda$ is a nil ideal, hence nilpotent. This
+reformulation makes explicit the condition used by the proof; it is not a
+claim of a distinct generalization of the original meaning of topological
+nilpotence.
+
+\subsection{Known statements and the proof given here}
+
+\begin{center}
+\begin{tabular}{@{}p{0.29\textwidth}p{0.63\textwidth}@{}}
+\toprule
+Source & Exact role \\
+\midrule
+EGA $0_{\mathrm{IV}}$, 19.3.12 & The lifting assertion, with its three
+hypotheses; the printed compactness argument is invalid. \\
+Deligne, 17 October 1966 & The nonlinear-lift objection and the infinite-field
+counterexample to polynomial compactness. \\
+EGA IV$_4$, Err$_{\mathrm{IV}}$~8 & The published withdrawal of 19.3.12 on
+the stated proof ground. \\
+Stacks, Tag 07NJ & A lifting theorem for adic targets, without the Artinian
+quotient hypothesis; its full scope and Theorem~A are incomparable. \\
+This paper & A complete proof of the deleted assertion, using affine
+compactness at square-zero stages and closed powers for the remaining stages. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The comparison with Tag~07NJ is substantive. That lemma assumes an adic source
+and a complete adic target, but allows discrete quotients that are not
+Artinian. Theorem~A allows a non-adic system of Artinian quotients. On their
+common range both give the same lifting conclusion. Neither full statement
+contains the other. The compactness lemma used here is the elementary
+Artinian form of linear compactness. It follows from \citet[Lemma~3(i), (iv),
+pp.~751--752]{Bergman2011}; the short deduction below states its exact
+finitary, module-valued formulation. No priority claim is made
+for linear compactness or for the lifting statement itself.
+
+\section{Proof overview}
+
+The difficulty is compatibility: choosing a lift separately in each Artinian
+quotient does not give a map to the inverse limit. When the kernel is
+square-zero, however, the difference between two lifts is a derivation.
+Additivity, the Leibniz rule, the condition on scalars, and compatibility under
+the quotient maps are all affine linear equations. Every finite collection
+of these equations can be solved by lifting at one index above the finitely
+many indices that occur. Artinian compactness then solves all of them
+simultaneously. The open-square hypothesis ensures continuity even though
+the compactness step chooses algebra maps algebraically.
+
+For a general $J$, set $J_n=\cl{J^n}$. Closed quotients of $C$ are again
+complete inverse limits of Artinian rings. Moreover,
+$J_n^2\subset J_{n+1}$, so the successive maps
+$C/J_{n+1}\to C/J_n$ have square-zero kernels. The first part constructs a
+compatible sequence of continuous lifts to these quotients. Nilpotence in
+each discrete quotient says that $J_n$ eventually lies in every $U_\lambda$.
+Completeness and closedness then identify $C$ with the inverse limit of this
+countable tower. This last passage recovers the desired lift.
+
+\section{Affine compactness and closed quotients}
+
+This section isolates the linear statement and proves the quotient property
+needed at every step of the construction.
+
+\begin{lemma}[Artinian affine compactness]
+\label{lemma-artinian-affine-compactness}
+Let $R$ be a ring and $(M_i)_{i\in I}$ a family of Artinian $R$-modules.
+Consider any set of affine $R$-linear equations in variables $z_i\in M_i$.
+Each equation involves finitely many variables and has values in an
+$R$-module. If every finite subsystem has a solution, the whole system has
+a solution.
+\end{lemma}
+\begin{proof}
+Give every $M_i$ its discrete topology. By
+\citet[Lemma~3(i), (iv), pp.~751--752]{Bergman2011}, the product
+$M=\prod_i M_i$ with its product topology is linearly compact. Give each
+value module of an equation the discrete topology as well. The linear part
+of a finite-support equation is continuous on $M$, since it factors through
+a finite product of discrete modules. The solutions of a solvable equation
+are consequently a coset of a closed submodule of $M$. Finite solvability
+is exactly the finite intersection property for these closed cosets.
+The definition of linear compactness
+\citep[Definition~1, p.~750]{Bergman2011} gives their nonempty total
+intersection.
+\end{proof}
+
+\begin{lemma}[Closed quotients]
+\label{lemma-closed-proartinian-quotient}
+Let $C$ and $(U_\lambda)$ be as in Theorem~A. If $D$ is any closed ideal
+of $C$, the canonical map
+\[
+ C/D\longrightarrow\varprojlim_\lambda C/(D+U_\lambda)
+\]
+is an isomorphism of topological rings. In particular, $C/D$ is complete
+with respect to its directed system of Artinian quotients.
+\end{lemma}
+\begin{proof}
+Closedness says $D=\bigcap_\lambda(D+U_\lambda)$, which proves
+injectivity. Let $(d_\lambda)$ be a compatible element of the indicated
+inverse limit. Seek elements $c_\lambda\in C/U_\lambda$ with image
+$d_\lambda$, compatible under all transition maps. Both the prescribed
+image equations and the compatibility equations are affine $C$-linear
+equations. Each variable belongs to an Artinian $C$-module, since its module
+structure factors through the Artinian ring $C/U_\lambda$.
+
+A finite subsystem involves only finitely many indices. Choose $\nu$ above
+all of them, choose a representative in $C$ of $d_\nu$, and use its images
+for the variables at those indices. This solves the finite subsystem.
+Lemma~\ref{lemma-artinian-affine-compactness} gives a compatible family
+$(c_\lambda)$. The hypothesis on $C$ identifies it with an element $c\in C$,
+and the class of $c$ gives the desired preimage.
+
+The quotient topology on $C/D$ has fundamental open ideals
+$(D+U_\lambda)/D$. These are precisely the kernels of the coordinate maps
+on the inverse limit. The bijection is therefore a homeomorphism.
+\end{proof}
+
+\section{The square-zero lifting step}
+
+We now construct a simultaneous lift while imposing only affine linear
+equations.
+
+\begin{proposition}[Square-zero pro-Artinian lifting]
+\label{proposition-square-zero-proartinian}
+Theorem~A holds if $J^2=0$.
+\end{proposition}
+\begin{proof}
+Write $J_\lambda=(J+U_\lambda)/U_\lambda\subset C_\lambda$, and let
+$u_\lambda:B\to C_\lambda/J_\lambda$ be the map induced by $u$.
+The ring $C_\lambda$ is a discrete topological $A$-algebra. Formal
+smoothness gives a continuous $A$-algebra lift
+$w^0_\lambda:B\to C_\lambda$ of $u_\lambda$. Choose one at each
+index; compatibility is not required of these initial choices.
+
+For every $\lambda$ and $b\in B$ introduce a variable
+$z_\lambda(b)\in J_\lambda$. A map
+$w_\lambda=w^0_\lambda+z_\lambda$ is an $A$-algebra homomorphism
+lifting $u_\lambda$ precisely when
+\begin{align*}
+ z_\lambda(b+b')&=z_\lambda(b)+z_\lambda(b'),\\
+ z_\lambda(bb')&=w^0_\lambda(b)z_\lambda(b')
+                  +w^0_\lambda(b')z_\lambda(b),\\
+ z_\lambda(a\cdot1_B)&=0\quad(a\in A),\qquad z_\lambda(1_B)=0.
+\end{align*}
+There is no quadratic term because $J_\lambda^2=0$. Multiplication by
+an element of $C_\lambda$ is a $C$-linear endomorphism of
+$J_\lambda$. Hence these are finite-support linear equations over $C$
+in Artinian $C$-modules. For each transition
+$q_{\lambda\mu}:C_\mu\to C_\lambda$, add
+\[
+ q_{\lambda\mu}\bigl(w^0_\mu(b)+z_\mu(b)\bigr)
+   =w^0_\lambda(b)+z_\lambda(b).
+\]
+The difference of the fixed terms lies in $J_\lambda$, because their
+reductions agree with $u_\lambda$. These too are affine $C$-linear
+equations with values in an Artinian $C$-module.
+
+Every finite subsystem is solvable. Choose an index $\nu$ dominating all
+indices occurring in it. Lift $u_\nu$ to a continuous map
+$w_\nu:B\to C_\nu$, using formal smoothness. At each of the finitely
+many other indices, project $w_\nu$ and subtract $w^0_\lambda$ to
+define the required $z_\lambda(b)$. All equations in the finite
+subsystem hold. Lemma~\ref{lemma-artinian-affine-compactness} now gives
+solutions for all variables, and therefore a compatible family of algebra
+maps $w_\lambda$. Their inverse limit is an $A$-algebra map $v:B\to C$.
+Lemma~\ref{lemma-closed-proartinian-quotient}, applied to $D=J$, shows
+that its reduction is the prescribed $u$.
+
+It remains to check continuity; algebraic compactness alone has not provided
+it. Fix $\lambda$. The kernel $V=\ker(u_\lambda)$ is an open ideal
+of $B$. Since $w_\lambda(V)\subset J_\lambda$ and
+$J_\lambda^2=0$, we have $w_\lambda(V^2)=0$. The ideal $V^2$ is
+open by hypothesis, so the homomorphism $w_\lambda$ to the discrete ring
+$C_\lambda$ is continuous. All coordinate maps of $v$ are continuous.
+The inverse-limit topology on $C$ makes $v$ continuous.
+\end{proof}
+
+\section{Closed powers and the proof of Theorem A}
+
+This section replaces a general topologically nilpotent ideal by a tower of
+closed square-zero extensions.
+
+\begin{lemma}[The closed-power tower]
+\label{lemma-closed-power-tower}
+Let $C,J$ be as in Theorem~A and put $J_n=\cl{J^n}$ for $n\geq1$.
+Then $J_1=J$, $J_n^2\subset J_{n+1}$, and
+\[
+ C\longrightarrow\varprojlim_{n\geq1} C/J_n
+\]
+is an isomorphism of topological rings, with the quotient topology on each
+$C/J_n$.
+\end{lemma}
+\begin{proof}
+The equality $J_1=J$ is closedness. For every open ideal $U$ of $C$,
+the image of $\cl{J^n}$ in $C/U$ is the image of $J^n$: indeed
+$\cl{J^n}\subset J^n+U$, and the reverse inclusion of images is
+immediate. Products of images of two elements of $J_n$ therefore lie in
+the image of $J^{2n}$. Intersecting the ideals $J^{2n}+U$ over the
+fundamental open ideals gives
+$J_n^2\subset\cl{J^{2n}}\subset\cl{J^{n+1}}=J_{n+1}$.
+
+For every $\lambda$, choose $n(\lambda)$ with
+$J^{n(\lambda)}\subset U_\lambda$. Because $U_\lambda$ is closed,
+$J_{n(\lambda)}\subset U_\lambda$. Thus the $J_n$ eventually lie
+in each fundamental open ideal and $\bigcap_nJ_n=0$, proving
+injectivity of the displayed map.
+
+For surjectivity, choose representatives $c_n\in C$ of a compatible
+family of classes in $C/J_n$. For $m\geq n$ we have
+$c_m-c_n\in J_n$. Modulo any $U_\lambda$, this sequence is
+eventually constant. The eventual values are compatible as $\lambda$
+varies, so they define $c\in C=\varprojlim C_\lambda$. For fixed
+$n$ and any $\lambda$, choose $m\geq n$ large enough to realize the
+eventual value modulo $U_\lambda$. Then
+$c-c_n\in J_n+U_\lambda$. Intersecting over $\lambda$ and using
+closedness of $J_n$ gives $c-c_n\in J_n$. Thus $c$ represents the
+given family.
+
+The displayed bijection is continuous. Conversely, given $U_\lambda$,
+choose $n$ with $J_n\subset U_\lambda$. The open ideal
+$U_\lambda/J_n$ in $C/J_n$ pulls back to $U_\lambda$ in $C$.
+Thus every fundamental open ideal of $C$ is open for the inverse-limit
+topology. This proves the topological assertion.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~A]
+Set $J_n=\cl{J^n}$. By
+Lemma~\ref{lemma-closed-proartinian-quotient}, each $C/J_n$ is a
+complete inverse limit of Artinian rings. By
+Lemma~\ref{lemma-closed-power-tower}, the continuous quotient map
+$C/J_{n+1}\to C/J_n$ has square-zero kernel $J_n/J_{n+1}$.
+This kernel is closed: its preimage under $C\to C/J_{n+1}$ is the
+closed ideal $J_n$.
+
+Start with $u_1=u:B\to C/J_1$. Applying
+Proposition~\ref{proposition-square-zero-proartinian} to the target
+$C/J_{n+1}$ and its closed square-zero ideal $J_n/J_{n+1}$ produces
+a continuous lift $u_{n+1}$ of $u_n$. The topology on the further
+quotient is exactly that on $C/J_n$, since successive quotient
+topologies agree. Induction gives a compatible sequence $(u_n)$.
+Its inverse limit, followed by the topological isomorphism of
+Lemma~\ref{lemma-closed-power-tower}, is a continuous $A$-algebra map
+$v:B\to C$. The coordinate at $n=1$ is $u$, as required.
+\end{proof}
+
+\section{Deligne's objection and the exact historical correction}
+
+The purpose of this section is to identify what the invalid proof used and
+why the restored argument does not repeat it.
+
+\begin{example}[A nonlinear set of lifts]
+\label{example-nonlinear-lift-set}
+Let $k$ be a field of characteristic different from $2$, let
+$C=k[t]/(t^3)$ and $J=(t)$, and consider the map $k[x]\to C/J=k$
+which sends $x$ to zero. Its algebra lifts are not an affine subspace
+of the $k$-vector space of all maps $k[x]\to C$.
+\end{example}
+\begin{proof}
+Evaluation at $0$ and evaluation at $t$ are two lifts. Their pointwise
+midpoint sends $x$ to $t/2$ and $x^2$ to $t^2/2$. Since
+$(t/2)^2=t^2/4\neq t^2/2$, the midpoint is not multiplicative.
+This is exactly the quadratic term that disappears for a square-zero
+kernel.
+\end{proof}
+
+\begin{example}[Deligne's polynomial compactness counterexample]
+\label{example-deligne-polynomial-compactness}
+If $k$ is an infinite field, the equations
+\[
+ (x-a)y_a=1\qquad(a\in k)
+\]
+in variables $x$ and $(y_a)_{a\in k}$ are finitely solvable in $k$
+but have no simultaneous solution in $k$.
+\end{example}
+\begin{proof}
+For a finite set of indices, choose $x$ outside that finite set and put
+$y_a=(x-a)^{-1}$ for the indices present. If a simultaneous solution
+existed, the equation indexed by $a=x$ would read $0=1$.
+\end{proof}
+
+\begin{proposition}[The scope of the correction]
+\label{proposition-ega-proof-restored}
+The affine-linearity step in the printed proof of EGA
+$0_{\mathrm{IV}}$, 19.3.12 is invalid for general nilpotent kernels.
+Deligne's polynomial compactness counterexample is valid, but the lifting
+assertion of that proposition is true under its printed hypotheses.
+\end{proposition}
+\begin{proof}
+The counterexample and its argument are Deligne's, at cote~23, scan~060
+\citep{Deligne1966}. His letter specifically points out that the nilpotent
+ideals in the printed argument are not assumed to have square zero.
+Examples~\ref{example-nonlinear-lift-set} and
+\ref{example-deligne-polynomial-compactness} verify the two obstructions
+explicitly. The published erratum, Err$_{\mathrm{IV}}$~8, identifies the sets
+$W_\lambda,U_\lambda,V_\lambda$ in the old proof as non-linear and
+withdraws the proposition \citep[p.~347]{EGAIVfour}. Neither document
+presents a counterexample to the lifting conclusion. Theorem~A proves
+that conclusion under every hypothesis in the original statement.
+\end{proof}
+
+\section{Scope and questions left open}
+
+There is no remaining proof obligation in Theorem~A. Artinianity supplies
+compactness for the simultaneous affine equations; closedness supplies the
+quotient and closed-power comparisons; the nilpotence condition makes those
+powers tend to zero; and openness of squares supplies continuity of the
+algebraic lifts. The adic situation is also covered, under its own hypotheses,
+by the cited Stacks theorem. No claim about lifting for arbitrary complete
+targets without either set of hypotheses is needed for this restoration.
+
+\section*{Method and records}
+
+This paper is AI-produced. GPT-6 Astra (OpenAI), ChatGPT Pro mode, produced
+the present mathematics and text on 29 November 2026. The proof was checked step by step against the
+stated hypotheses and the cited EGA text. A separate worker of the same
+model re-proved Theorem~A from its
+statement without reading the earlier argument. This is a same-model
+re-proof, not a check by a different model family. Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page and added the clause on the two readings of topological nilpotence after Theorem~A; the citations of EGA were checked against the French edition of the EGA, FGA and SGA site
+\url{https://kokunoyumeto.github.io/ega-fga-sga/}.
+No human has checked the
+paper, and no formal verification is claimed. The earlier mathematical
+provenance and each separate check are recorded at \url{\recordurl}.
+The workbench is \url{\workbenchurl}. All our text is dedicated to the
+public domain under CC0 1.0. The cited works retain their own attribution
+and rights.
+
+\begin{thebibliography}{}
+
+\bibitem[Bergman, 2011]{Bergman2011}
+Bergman, G.~M. (2011).
+\newblock Continuity of homomorphisms on pro-nilpotent algebras.
+\newblock {\em Illinois Journal of Mathematics}, 55(3):749--770.
+
+\bibitem[Deligne, 1966]{Deligne1966}
+Deligne, P. (1966).
+\newblock Letter to {A}. {Grothendieck}, 17 {October} 1966.
+\newblock Montpellier archive, cote 23, scan 060.
+
+\bibitem[Grothendieck and Dieudonn{\'e}, 1960]{EGAI}
+Grothendieck, A. and Dieudonn{\'e}, J. (1960).
+\newblock {\'E}l{\'e}ments de g{\'e}om{\'e}trie alg{\'e}brique. {I}: Le langage des sch{\'e}mas.
+\newblock {\em Publications Math{\'e}matiques de l'IH{\'E}S}, 4:5--228.
+
+\bibitem[Grothendieck and Dieudonn{\'e}, 1964]{EGAIVone}
+Grothendieck, A. and Dieudonn{\'e}, J. (1964).
+\newblock {\'E}l{\'e}ments de g{\'e}om{\'e}trie alg{\'e}brique. {IV}: {\'E}tude
+  locale des sch{\'e}mas et des morphismes de sch{\'e}mas, premi{\`e}re partie.
+\newblock {\em Publications Math{\'e}matiques de l'IH{\'E}S}, 20:5--259.
+
+\bibitem[Grothendieck and Dieudonn{\'e}, 1967]{EGAIVfour}
+Grothendieck, A. and Dieudonn{\'e}, J. (1967).
+\newblock {\'E}l{\'e}ments de g{\'e}om{\'e}trie alg{\'e}brique. {IV}: {\'E}tude
+  locale des sch{\'e}mas et des morphismes de sch{\'e}mas, quatri{\`e}me
+  partie.
+\newblock {\em Publications Math{\'e}matiques de l'IH{\'E}S}, 32:5--361.
+
+\bibitem[{The Stacks Project Authors}, 2026]{Stacks}
+{The Stacks Project Authors} (2026).
+\newblock {The Stacks Project}.
+
+\end{thebibliography}
+\end{document}

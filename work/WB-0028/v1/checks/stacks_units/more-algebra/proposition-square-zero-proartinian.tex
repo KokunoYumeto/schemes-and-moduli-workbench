@@ -1,0 +1,69 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{proposition}
+\label{proposition-square-zero-proartinian}
+Let $A$ be a commutative topological ring and $B$ a commutative
+formally smooth topological $A$-algebra. Assume that $V^2$ is open in $B$
+for every open ideal $V$ of $B$.
+Here formal smoothness means the following lifting property: for every
+discrete topological $A$-algebra $T$ and every ideal $I\subset T$ with
+$I^2=0$, every continuous $A$-algebra homomorphism $B\to T/I$ has a
+continuous $A$-algebra lift $B\to T$.
+Let $C$ be a commutative topological $A$-algebra with a directed
+fundamental system of open ideals $(U_\lambda)$, with
+$C_\lambda=C/U_\lambda$ Artinian and
+$C\simeq\varprojlim_\lambda C_\lambda$ as topological rings.
+Let $J\subset C$ be closed with $J^2=0$. Give $C/J$ its quotient
+topology. Every continuous $A$-algebra homomorphism $u:B\to C/J$
+has a continuous $A$-algebra lift $v:B\to C$.
+\end{proposition}
+
+\begin{proof}
+Write $J_\lambda=(J+U_\lambda)/U_\lambda\subset C_\lambda$, and let
+$u_\lambda:B\to C_\lambda/J_\lambda$ be the map induced by $u$.
+The ring $C_\lambda$ is a discrete topological $A$-algebra. Formal
+smoothness gives a continuous $A$-algebra lift
+$w^0_\lambda:B\to C_\lambda$ of $u_\lambda$. Choose one at each
+index; compatibility is not required of these initial choices.
+
+For every $\lambda$ and $b\in B$ introduce a variable
+$z_\lambda(b)\in J_\lambda$. A map
+$w_\lambda=w^0_\lambda+z_\lambda$ is an $A$-algebra homomorphism
+lifting $u_\lambda$ precisely when
+\begin{align*}
+ z_\lambda(b+b')&=z_\lambda(b)+z_\lambda(b'),\\
+ z_\lambda(bb')&=w^0_\lambda(b)z_\lambda(b')
+                  +w^0_\lambda(b')z_\lambda(b),\\
+ z_\lambda(a\cdot1_B)&=0\quad(a\in A),\qquad z_\lambda(1_B)=0.
+\end{align*}
+There is no quadratic term because $J_\lambda^2=0$. Multiplication by
+an element of $C_\lambda$ is a $C$-linear endomorphism of
+$J_\lambda$. Hence these are finite-support linear equations over $C$
+in Artinian $C$-modules. For each transition
+$q_{\lambda\mu}:C_\mu\to C_\lambda$, add
+\[
+ q_{\lambda\mu}\bigl(w^0_\mu(b)+z_\mu(b)\bigr)
+   =w^0_\lambda(b)+z_\lambda(b).
+\]
+The difference of the fixed terms lies in $J_\lambda$, because their
+reductions agree with $u_\lambda$. These too are affine $C$-linear
+equations with values in an Artinian $C$-module.
+
+Every finite subsystem is solvable. Choose an index $\nu$ dominating all
+indices occurring in it. Lift $u_\nu$ to a continuous map
+$w_\nu:B\to C_\nu$, using formal smoothness. At each of the finitely
+many other indices, project $w_\nu$ and subtract $w^0_\lambda$ to
+define the required $z_\lambda(b)$. All equations in the finite
+subsystem hold. Lemma~\ref{lemma-artinian-affine-compactness} now gives
+solutions for all variables, and therefore a compatible family of algebra
+maps $w_\lambda$. Their inverse limit is an $A$-algebra map $v:B\to C$.
+Lemma~\ref{lemma-closed-proartinian-quotient}, applied to $D=J$, shows
+that its reduction is the prescribed $u$.
+
+It remains to check continuity; algebraic compactness alone has not provided
+it. Fix $\lambda$. The kernel $V=\ker(u_\lambda)$ is an open ideal
+of $B$. Since $w_\lambda(V)\subset J_\lambda$ and
+$J_\lambda^2=0$, we have $w_\lambda(V^2)=0$. The ideal $V^2$ is
+open by hypothesis, so the homomorphism $w_\lambda$ to the discrete ring
+$C_\lambda$ is continuous. All coordinate maps of $v$ are continuous.
+The inverse-limit topology on $C$ makes $v$ continuous.
+\end{proof}

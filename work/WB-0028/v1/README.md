@@ -1,0 +1,7 @@
+# Restoring Grothendieck's lifting theorem for formally smooth topological algebras, after Deligne
+
+WB-0028, version 1: [hexagon:2611.01471](https://hexagonmath.org/2611.01471), deposited 30 November 2026.
+
+Grothendieck and Dieudonné's lifting theorem in EGA 0_IV, 19.3.12 was withdrawn in the published errata after Deligne observed that its proof applied linear compactness to nonlinear sets of algebra homomorphisms. We prove the deleted assertion with all its hypotheses. More explicitly, continuous maps from a formally smooth topological algebra lift through a closed ideal in a complete inverse limit of Artinian rings when that ideal is nilpotent in every discrete quotient and squares of open ideals of the source are open. The argument solves only affine linear equations at each square-zero step and then passes through the closures of the powers of the ideal. It allows an arbitrary directed system of Artinian quotients. Deligne's objection and polynomial compactness counterexample remain valid.
+
+Files: the paper (`restoring_grothendieck_lifting_theorem_formally_smooth_topological_algebras.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); the writing run's own records for the paper in `checks/` (its check, statement and source tables, its build and record programs, page review and reconstruction records, and the paper's Stacks-format units).

@@ -1,0 +1,23 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{lemma}
+\label{lemma-artinian-affine-compactness}
+Let $R$ be a ring and $(M_i)_{i\in I}$ a family of Artinian $R$-modules.
+Consider any set of affine $R$-linear equations in variables $z_i\in M_i$.
+Each equation involves finitely many variables and has values in an
+$R$-module. If every finite subsystem has a solution, the whole system has
+a solution.
+\end{lemma}
+
+\begin{proof}
+Give every $M_i$ its discrete topology. By
+\cite[Lemma~3(i), (iv), pp.~751--752]{Bergman2011}, the product
+$M=\prod_i M_i$ with its product topology is linearly compact. Give each
+value module of an equation the discrete topology as well. The linear part
+of a finite-support equation is continuous on $M$, since it factors through
+a finite product of discrete modules. The solutions of a solvable equation
+are consequently a coset of a closed submodule of $M$. Finite solvability
+is exactly the finite intersection property for these closed cosets.
+The definition of linear compactness
+\cite[Definition~1, p.~750]{Bergman2011} gives their nonempty total
+intersection.
+\end{proof}

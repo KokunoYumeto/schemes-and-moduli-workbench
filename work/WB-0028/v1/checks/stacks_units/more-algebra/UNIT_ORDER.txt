@@ -1,0 +1,8 @@
+lemma-artinian-affine-compactness
+lemma-closed-proartinian-quotient
+proposition-square-zero-proartinian
+lemma-closed-power-tower
+theorem-proartinian-lifting
+example-nonlinear-lift-set
+example-deligne-polynomial-compactness
+proposition-ega-proof-restored
