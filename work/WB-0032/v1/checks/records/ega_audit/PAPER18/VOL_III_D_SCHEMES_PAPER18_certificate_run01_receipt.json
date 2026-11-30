@@ -1,9 +1,0 @@
-{
-  "attempt": 1,
-  "returncode": 1,
-  "program_sha256": "5ed777d5c97a08253c6e1666cb2ae920850dba944a298cdc48df40610e64a104",
-  "log_sha256": "68d58167ad56357e9cbbe96b4bf976dcb4e54d444a10608d9866cd156fe2d584",
-  "certificate_created": false,
-  "note": "Development attempt failed before certificate creation: the face-face test incorrectly included degree 1, whose double face would lie in augmented degree -1. The unused command timestamp was invalid and is not a run-time receipt.",
-  "actual_started_at_utc": "2026-11-30 05:06:12 UTC"
-}

@@ -1,9 +1,0 @@
-{
-  "attempt": 2,
-  "started_at_utc": "2026-11-30 05:06:44 UTC",
-  "returncode": 0,
-  "program_sha256": "79a6d1e0596fd4ea6fd7d640fd8606c0af96567c553067e1660b3001dea04e17",
-  "log_sha256": "bdb09d7d43e5a8d1a7d857b4e9d09cd8ba666605ec7aed09116ba1a677ade880",
-  "certificate_created": true,
-  "note": "new source-aware program; separate from absent original-return code"
-}

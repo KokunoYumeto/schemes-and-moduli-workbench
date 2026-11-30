@@ -1,6 +1,0 @@
-{
-  "snapshot": "proposed-222-dbe9635896a3-ef5e8a20",
-  "status": "Upstream Makefile chapter build succeeded; layout and visual-review gates remain separately scoped",
-  "assembly_sha256": "397cdc858b7078936e1ee5dbd0015460515c327d8c85a8963c63bf684234e4b7",
-  "build_sha256": "ec05a34ac9ebff9a6e4ba6702e89921bd5bc85ec43095fee7d4a5c542016b99f"
-}
