@@ -1,0 +1,362 @@
+{
+  "paper": "XIV",
+  "original_sha256": "92284e06b96a01eded4c9a431ac02279ed94c27fcff90487c4f3eda62c7757f2",
+  "original_sealed_utc": "2026-11-30T00:02:26.234755Z",
+  "web_operation_interval_utc": {
+    "start_clock": "2026-11-30 00:03:06 UTC",
+    "end_clock": "2026-11-30 00:04:18 UTC"
+  },
+  "timestamp_note": "Exact per-call timestamps were not separately captured; these clock readings bound all recorded web operations.",
+  "operations": [
+    {
+      "kind": "system1_search_query",
+      "queries": [
+        {
+          "q": "Fack Kosaki generalized s numbers tau measurable operators 1986 trace ideal Holder inequality trace cyclic semifinite",
+          "domains": [
+            "msp.org",
+            "projecteuclid.org",
+            "arxiv.org"
+          ]
+        },
+        {
+          "q": "trace class Fredholm determinant exterior powers entire function continuity determinant eigenvalues arbitrary Hilbert space",
+          "domains": [
+            "arxiv.org"
+          ]
+        },
+        {
+          "q": "Jensen formula holomorphic zero free entire function logarithm lecture notes",
+          "domains": [
+            "math.harvard.edu",
+            "math.mit.edu",
+            "math.stanford.edu"
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "title": "Pacific Journal of",
+          "url": "https://msp.org/pjm/1986/123-2/pjm-v123-n2-p03-s.pdf",
+          "ref": "turn938402079search9",
+          "returned_line_ranges": []
+        },
+        {
+          "title": "Pacific Journal of Mathematics - Author Index",
+          "url": "https://msp.org/index/ail.php?jpath=pjm&l=F",
+          "ref": "turn938402079search0",
+          "returned_line_ranges": []
+        },
+        {
+          "title": "Generalized s-numbers of \u03c4-measurable operators",
+          "url": "https://www.mendeley.com/catalogue/330750cc-3f2c-3ece-aae9-9d3c0682925d/",
+          "ref": "turn938402079search1",
+          "returned_line_ranges": []
+        },
+        {
+          "title": "Generalized s-numbers of -measurable operators - MaRDI portal",
+          "url": "https://portal.mardi4nfdi.de/wiki/Generalized_s-numbers_of_%5C%28%5Ctau%5C%29-measurable_operators",
+          "ref": "turn938402079search2",
+          "returned_line_ranges": []
+        },
+        {
+          "title": "Measurable operators for a trace: examples, convergence and the commutant \u00b7 Traces and noncommutative integration",
+          "url": "https://openmaths.org/courses/traces-and-noncommutative-integration/measurable-operators-for-a-trace-examples-convergence-and-the-commutant.html",
+          "ref": "turn938402079search3",
+          "returned_line_ranges": []
+        },
+        {
+          "title": "Logarithmic submajorization, uniform majorization and H\u00f6lder type inequalities for $\u03c4$-measurable operators",
+          "url": "https://arxiv.org/abs/1910.10874",
+          "ref": "turn938402079academia10",
+          "returned_line_ranges": []
+        },
+        {
+          "title": "RENORMALIZATION OF DETERMINANT LINES IN QFT. 7",
+          "url": "https://www.lqp2.org/sites/default/files/pdf_files/One_loop_revised_version_1_march2020.pdf",
+          "ref": "turn938402079search11",
+          "returned_line_ranges": []
+        },
+        {
+          "title": "Trace Ideals and Fredholm Determinants | QFT\u202f.org",
+          "url": "https://qft.org/mathematical-methods/functional-spectral-analysis/trace-ideals-fredholm-determinants/",
+          "ref": "turn938402079search4",
+          "returned_line_ranges": []
+        },
+        {
+          "title": "Evans function and Fredholm determinants",
+          "url": "https://doi.org/10.1098/rspa.2014.0597",
+          "ref": "turn938402079search5",
+          "returned_line_ranges": []
+        },
+        {
+          "title": "(title absent in returned header)",
+          "url": "https://people.math.harvard.edu/~lurie/205.html",
+          "ref": "turn938402079search6",
+          "returned_line_ranges": []
+        },
+        {
+          "title": "Math 55b: Honors Real and Complex Analysis",
+          "url": "https://people.math.harvard.edu/~elkies/M55b.16/index.html",
+          "ref": "turn938402079search7",
+          "returned_line_ranges": []
+        },
+        {
+          "title": "Math 55b: Honors Real and Complex Analysis",
+          "url": "https://people.math.harvard.edu/~elkies/M55b.10/",
+          "ref": "turn938402079search8",
+          "returned_line_ranges": []
+        }
+      ]
+    },
+    {
+      "kind": "open",
+      "requested": [
+        "https://msp.org/pjm/1986/123-2/pjm-v123-n2-p03-s.pdf",
+        "https://people.math.harvard.edu/~elkies/M55b.16/index.html"
+      ],
+      "returned": [
+        {
+          "title": "Generalized s-numbers of -measurable operators",
+          "url": "https://msp.org/pjm/1986/123-2/pjm-v123-n2-p03-s.pdf",
+          "ref": "turn968917562view0",
+          "returned_line_ranges": [
+            [
+              0,
+              198
+            ]
+          ]
+        },
+        {
+          "title": "Math 55b: Honors Real and Complex Analysis",
+          "url": "https://people.math.harvard.edu/~elkies/M55b.16/index.html",
+          "ref": "turn968917562view1",
+          "returned_line_ranges": [
+            [
+              0,
+              78
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "find",
+      "requested": [
+        {
+          "ref": "turn968917562view0",
+          "pattern": "4.2."
+        },
+        {
+          "ref": "turn968917562view0",
+          "pattern": "2.5."
+        },
+        {
+          "ref": "turn968917562view1",
+          "pattern": "Jensen"
+        },
+        {
+          "ref": "turn968917562view1",
+          "pattern": "logarithm"
+        }
+      ],
+      "returned": [
+        {
+          "title": "Generalized s-numbers of -measurable operators",
+          "url": "https://msp.org/pjm/1986/123-2/pjm-v123-n2-p03-s.pdf",
+          "ref": "turn243771380view0",
+          "returned_line_ranges": [
+            [
+              621,
+              630
+            ],
+            [
+              678,
+              738
+            ],
+            [
+              901,
+              911
+            ]
+          ]
+        },
+        {
+          "title": "Generalized s-numbers of -measurable operators",
+          "url": "https://msp.org/pjm/1986/123-2/pjm-v123-n2-p03-s.pdf",
+          "ref": "turn243771380view1",
+          "returned_line_ranges": [
+            [
+              242,
+              252
+            ],
+            [
+              306,
+              345
+            ],
+            [
+              409,
+              560
+            ],
+            [
+              667,
+              677
+            ],
+            [
+              728,
+              738
+            ],
+            [
+              818,
+              826
+            ],
+            [
+              890,
+              900
+            ]
+          ]
+        },
+        {
+          "title": "Math 55b: Honors Real and Complex Analysis",
+          "url": "https://people.math.harvard.edu/~elkies/M55b.16/index.html",
+          "ref": "turn243771380view2",
+          "returned_line_ranges": [
+            [
+              183,
+              183
+            ],
+            [
+              185,
+              185
+            ],
+            [
+              259,
+              259
+            ]
+          ]
+        },
+        {
+          "title": "Math 55b: Honors Real and Complex Analysis",
+          "url": "https://people.math.harvard.edu/~elkies/M55b.16/index.html",
+          "ref": "turn243771380view3",
+          "returned_line_ranges": [
+            [
+              116,
+              116
+            ],
+            [
+              229,
+              229
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "system2_search_query",
+      "queries": [
+        {
+          "q": "site:math.mit.edu \"Jensen's formula\" \"f(0)\""
+        }
+      ],
+      "returned": [],
+      "result": "Empty search results"
+    },
+    {
+      "kind": "system1_search_query",
+      "queries": [
+        {
+          "q": "\"Jensen\u2019s formula\" \"log\" \"zeros\" lecture notes pdf complex analysis university"
+        },
+        {
+          "q": "\"trace class\" \"exterior\" \"1/n!\" determinant Simon"
+        }
+      ],
+      "returned": [
+        {
+          "title": "(September 16, 2019)",
+          "url": "https://www-users.cse.umn.edu/~garrett/m/mfms/notes_2019-20/05g_Jensen_formula.pdf",
+          "ref": "turn466900410search3",
+          "returned_line_ranges": []
+        },
+        {
+          "title": "Complex Analysis (Princeton Lectures in Analysis, Volume II)",
+          "url": "https://www.fing.edu.uy/~cerminar/Complex_Analysis.pdf",
+          "ref": "turn466900410search4",
+          "returned_line_ranges": []
+        },
+        {
+          "title": "Math 213a - Complex Analysis",
+          "url": "https://dongryul-kim.github.io/harvard_notes/Math213a/Notes_Math213a.pdf",
+          "ref": "turn466900410search5",
+          "returned_line_ranges": []
+        },
+        {
+          "title": "[email omitted].u",
+          "url": "https://www.ucl.ac.uk/~ucahrha/LTCC/CA-LTCC-2012-1.pdf",
+          "ref": "turn466900410search6",
+          "returned_line_ranges": []
+        },
+        {
+          "title": "What's new | Updates on my research and expository papers, discussion of open problems, and other maths-related topics. By Terence Tao | Page 27",
+          "url": "https://terrytao.wordpress.com/page/27/?url=drive-lessons.co.uk",
+          "ref": "turn466900410search0",
+          "returned_line_ranges": []
+        },
+        {
+          "title": "Trace Class Operators",
+          "url": "https://fa.ewi.tudelft.nl/~neerven/FA/JvN-Functional_Analysis.pdf",
+          "ref": "turn466900410search7",
+          "returned_line_ranges": []
+        },
+        {
+          "title": "linear algebra - Origin and use of an identity of formal power series: $\\det(1 - \\psi T) = \\exp \\left(-\\sum_{s=1}^{\\infty} \\text{Tr}(\\psi^{s})T^{s}/s\\right)$ - Mathematics Stack Exchange",
+          "url": "https://math.stackexchange.com/questions/277124/origin-and-use-of-an-identity-of-formal-power-series-det1-psi-t-exp?noredirect=1",
+          "ref": "turn466900410search1",
+          "returned_line_ranges": []
+        },
+        {
+          "title": "ON THE NUMERICAL EVALUATION OF FREDHOLM",
+          "url": "https://paperzz.com/doc/7993519/on-the-numerical-evaluation-of-fredholm",
+          "ref": "turn466900410search2",
+          "returned_line_ranges": []
+        }
+      ]
+    },
+    {
+      "kind": "open",
+      "requested": [
+        "https://www-users.cse.umn.edu/~garrett/m/mfms/notes_2019-20/05g_Jensen_formula.pdf"
+      ],
+      "returned": [
+        {
+          "title": "(title absent in returned header)",
+          "url": "https://www-users.cse.umn.edu/~garrett/m/mfms/notes_2019-20/05g_Jensen_formula.pdf",
+          "ref": "turn142873795view0",
+          "returned_line_ranges": [
+            [
+              0,
+              364
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "exposure_scope": "All returned snippets count as exposure, including secondary and irrelevant results. Only Fack\u2013Kosaki and Garrett are used as substantive post-seal supporting references. The Harvard course page was opened but did not verify the desired Jensen fact. No links from that page were clicked.",
+  "proof_material_exposed": "Fack\u2013Kosaki excerpts included standard semifinite/s-number proofs; Garrett's complete three-page note included proofs. Search snippets also displayed statements and portions of expository determinant/Jensen arguments. None was consulted before original preservation.",
+  "not_opened": [
+    "Paper XIV target manuscript",
+    "sourcegeometry_H",
+    "priorresearchproofs",
+    "H/P14 audits",
+    "research_cache",
+    "other workers' proofs",
+    "van Neerven's full trace-formula proof",
+    "the LQP2 determinant paper beyond its search excerpt"
+  ],
+  "prior_unrelated_exposure": "Paper XIII's separately logged Stacks Project scheme-theoretic pages, already declared in the original.",
+  "local_computation": "One run of VOL_III_D_SCHEMES_14_exact_checks.py, 44 checks (41 mathematical, 3 integrity), all passed. No source-code or documentation inspection of SymPy/Python.",
+  "further_web_operations": "None after the final recorded open.",
+  "received_post_seal_status": "During the audit the parent reported having read the sealed original and reported that source-aware reviewers found no gap. This was a received verdict only; no target proof or reviewer argument was supplied or opened. The audit explicitly discloses this status exposure.",
+  "local_computation_completed_utc": "2026-11-30T00:08:08.367350Z"
+}

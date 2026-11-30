@@ -1,0 +1,15 @@
+{
+  "recorded_at": "2026-11-30T00:15:43.240091+00:00",
+  "paper": "XIV",
+  "tex_sha256": "82fc848e3ffab5a624a40a24c82a6e13ff053c9c0daccec3b1809abdf45f6bc8",
+  "pdf_sha256": "a06cd5387b3d04130bda4b65b1d71c376cb845b0797e0e10b8f13f2d345e980d",
+  "bibliography_sha256": "935e17afd7d3601688abf3361fb1bc3c16f3c85b68e2a1d7d1c4053ed90bca17",
+  "root_proof_events": 16,
+  "root_checks_sha256": "164a8e60fc6ae9cca5f323a9999ec092ca5b324ce7bbb85e5dbc2445327ec472",
+  "root_source_reading_sha256": "4cfd9c52612b25f9f1bc9eea961bdd6d41baf92173e6ad9ad3506203f4396ca5",
+  "page_review_sha256": "f797ecbd4dee75827e991ddc11b3d5f7ef89a64893642b6ba9e1dc13d4313c39",
+  "review_sha256": "2e7413b643aed77ac5b8bb4bdadf2242be4275fac51ba58d26cd11fd6fb2cf83",
+  "independent_original_sha256": "92284e06b96a01eded4c9a431ac02279ed94c27fcff90487c4f3eda62c7757f2",
+  "publication_gate_complete": false,
+  "remaining": "Separate post-seal audit root reading and exact source-identity integration review."
+}

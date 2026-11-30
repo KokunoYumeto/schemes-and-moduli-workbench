@@ -1,0 +1,92 @@
+{
+  "status": "READY: actual scoped records reviewed",
+  "paper_sha256": "82fc848e3ffab5a624a40a24c82a6e13ff053c9c0daccec3b1809abdf45f6bc8",
+  "events": 49,
+  "source_auditor_events": 22,
+  "review_events": 7,
+  "root_events": 16,
+  "page_events": 1,
+  "blind_original_events": 1,
+  "later_source_assisted_audit_events": 1,
+  "exact_computation_events": 1,
+  "mathematical_exact_checks": 41,
+  "integrity_checks": 3,
+  "historical_events_recast": 0,
+  "new_integrator_reruns": 0,
+  "source_files": [
+    {
+      "path": "checks/records/VOL_III_D_SCHEMES_14_page_review.json",
+      "sha256": "f797ecbd4dee75827e991ddc11b3d5f7ef89a64893642b6ba9e1dc13d4313c39"
+    },
+    {
+      "path": "checks/records/VOL_III_D_SCHEMES_14_page_review.md",
+      "sha256": "92770b2e8e18bac2caec45ed0c0c02157d68f0fe3a0c2181ce3e89727197caed"
+    },
+    {
+      "path": "checks/records/VOL_III_D_SCHEMES_14_publication_gate.json",
+      "sha256": "aecb06987daa0fba5c8c9d6d886d5107e0dc0b455f2fbc96dfe7d5d354cfe3da"
+    },
+    {
+      "path": "checks/records/VOL_III_D_SCHEMES_14_root_checks.tsv",
+      "sha256": "164a8e60fc6ae9cca5f323a9999ec092ca5b324ce7bbb85e5dbc2445327ec472"
+    },
+    {
+      "path": "checks/records/VOL_III_D_SCHEMES_14_root_source_reading.md",
+      "sha256": "4cfd9c52612b25f9f1bc9eea961bdd6d41baf92173e6ad9ad3506203f4396ca5"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_CHECKS_PAPER14_REVIEW.tsv",
+      "sha256": "d4bcc7ad39f91b89ad5adc54abe43a98980edb1f3002ce2bffaf93a6c4ddb998"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_CHECKS_PAPER14_SOURCE_CREDIT.tsv",
+      "sha256": "e8834f37aa08df640780d0ad27eb3960a7cb12a5d0521bc3888ce93f405f9d1e"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER14_SOURCE_CREDIT_AUDIT.md",
+      "sha256": "09095693458c3a73c4929d5d0f43780081517ab332d2b450c113e33e3bbb584b"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER14_TWO_PASS_REVIEW.md",
+      "sha256": "2e7413b643aed77ac5b8bb4bdadf2242be4275fac51ba58d26cd11fd6fb2cf83"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER14_finite_checks.json",
+      "sha256": "1594ee4ee261373f6202a6fca741daf5e0ba57a289db07b49141a938b162966d"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER14_finite_checks.py",
+      "sha256": "d1111f0e6a05283846b3ba49daf51effc62944a6652872a80fbd254622ca352e"
+    },
+    {
+      "path": "checks/records/trace_blind/VOL_III_D_SCHEMES_14_audit_seal_manifest.json",
+      "sha256": "fdf6cbc0c9a1afea4d0ad0a12c33115e7b466032917c46135fe61f66fd361996"
+    },
+    {
+      "path": "checks/records/trace_blind/VOL_III_D_SCHEMES_14_exact_checks.py",
+      "sha256": "26ca6145905144e0566be7c07e06fc0a4d02e8dfb39905ce068be216f83b4a0c"
+    },
+    {
+      "path": "checks/records/trace_blind/VOL_III_D_SCHEMES_14_exact_checks_results.json",
+      "sha256": "7edd8b0ea3a8e155752a9ca835a7f9d87db2c84d484c22cd8f71c9cc473257af"
+    },
+    {
+      "path": "checks/records/trace_blind/VOL_III_D_SCHEMES_14_independent_self_audit.md",
+      "sha256": "c993eb55133550fb454dbe1a3b2907cb9e5685dacf9bbde36b6f6471e3c0acdb"
+    },
+    {
+      "path": "checks/records/trace_blind/VOL_III_D_SCHEMES_14_original_reconstruction.md",
+      "sha256": "92284e06b96a01eded4c9a431ac02279ed94c27fcff90487c4f3eda62c7757f2"
+    },
+    {
+      "path": "checks/records/trace_blind/VOL_III_D_SCHEMES_14_original_seal.json",
+      "sha256": "592f8487077f58776ccc948c22ee287e60e5402c68627986a211218b3986a19a"
+    },
+    {
+      "path": "checks/records/trace_blind/VOL_III_D_SCHEMES_14_post_seal_source_exposure.json",
+      "sha256": "400f57aaae9d9940b09cba5f1be90f2f82e2ff0572e15c32669a5a320a275cd4"
+    }
+  ],
+  "importer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit",
+  "limits": "Original actors, versions, requested corrections, unopened originals, OCR-only readings and post-seal exposure preserved. Unit associations give only the exact scope of each event. Original proof was read by parent; integrator read the complete self-audit and manifests, not the original proof."
+}

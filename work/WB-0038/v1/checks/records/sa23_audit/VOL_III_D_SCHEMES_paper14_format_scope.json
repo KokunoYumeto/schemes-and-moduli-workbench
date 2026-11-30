@@ -1,0 +1,15 @@
+{
+  "paper": "paper/VOL_III_D_SCHEMES_14_trace_determinants.tex",
+  "paper_sha256": "82fc848e3ffab5a624a40a24c82a6e13ff053c9c0daccec3b1809abdf45f6bc8",
+  "format_source": "source/format/ITEM_FORMAT.md \u00a7\u00a73\u20134,6",
+  "subject": "Operator theory, entire functions and history; non-AG",
+  "source_identities_checked": 33,
+  "existing_placement_matches": 0,
+  "printed_units": 16,
+  "native_stacks_units_required": 0,
+  "stacks_homes_rows_required": 0,
+  "crosswalk_unit_file": "",
+  "crosswalk_stacks_relation": "",
+  "reason": "No native extension chapter or fabricated relation=none is assigned to an out-of-scope result.",
+  "placement_file_sha256": "855674bf9e64a40b80e4e934dcd788b7cfcf45801a2a5cbe7978a8b8d33bd94c"
+}

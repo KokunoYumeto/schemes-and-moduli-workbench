@@ -1,0 +1,117 @@
+{
+  "completed_utc": "2026-11-29T23:46:10.194569+00:00",
+  "model": "GPT-6 Astra (OpenAI); ChatGPT Pro mode; effort not exposed",
+  "scope": "Finite exact arithmetic only; no infinite-dimensional inference",
+  "checks": [
+    {
+      "name": "finite_cutoff_rank_one",
+      "size": 2,
+      "cutoff": 1,
+      "top_products": [
+        "1",
+        "2",
+        "1"
+      ],
+      "full_products": [
+        "1/2",
+        "2",
+        "1"
+      ]
+    },
+    {
+      "name": "finite_cutoff_rank_one",
+      "size": 3,
+      "cutoff": 2,
+      "top_products": [
+        "1",
+        "2",
+        "1"
+      ],
+      "full_products": [
+        "1/2",
+        "2",
+        "1"
+      ]
+    },
+    {
+      "name": "finite_cutoff_rank_one",
+      "size": 7,
+      "cutoff": 6,
+      "top_products": [
+        "1",
+        "2",
+        "1"
+      ],
+      "full_products": [
+        "1/2",
+        "2",
+        "1"
+      ]
+    },
+    {
+      "name": "exterior_coefficient_combinatorics",
+      "values": [
+        "1"
+      ],
+      "degree": 2,
+      "elementary": "0",
+      "ordered_distinct": "0",
+      "factorial_upper_bound": "1/2"
+    },
+    {
+      "name": "exterior_coefficient_combinatorics",
+      "values": [
+        "1",
+        "2",
+        "3"
+      ],
+      "degree": 2,
+      "elementary": "11",
+      "ordered_distinct": "22",
+      "factorial_upper_bound": "18"
+    },
+    {
+      "name": "exterior_coefficient_combinatorics",
+      "values": [
+        "1",
+        "2",
+        "3"
+      ],
+      "degree": 3,
+      "elementary": "6",
+      "ordered_distinct": "36",
+      "factorial_upper_bound": "36"
+    },
+    {
+      "name": "zero_corner",
+      "zero_corner_determinant": "1",
+      "scalar_determinant": "1/2"
+    },
+    {
+      "name": "diffuse_log_integrals",
+      "n": [
+        2,
+        5,
+        10,
+        100
+      ],
+      "value": -1
+    },
+    {
+      "name": "compact_diagonal_product_identity",
+      "n_range": [
+        1,
+        20
+      ],
+      "identity": "product_(j=1)^n(1-1/(2j)) = binomial(2n,n)/4^n"
+    },
+    {
+      "name": "noncommuting_normalized_regularization",
+      "C": "diag(0,1)",
+      "D": "[[2,1],[1,1]]",
+      "determinant": "epsilon*(epsilon + 2)/(epsilon + 1)**2",
+      "limit": 0
+    }
+  ],
+  "pass": true
+}

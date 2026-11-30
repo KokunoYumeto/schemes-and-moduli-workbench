@@ -25,6 +25,7 @@ Grothendieck and his school.
 | [WB-0035](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0035.md) | [Flatness of graded algebras and Deligne's formal-projectivity criterion](https://hexagonmath.org/2611.01484) | deposited, version 1 | [`work/WB-0035/v1`](work/WB-0035/v1/README.md) |
 | [WB-0036](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0036.md) | [Cohen lifting for Noetherian adic algebras, after Grothendieck](https://hexagonmath.org/2611.01485) | deposited, version 1 | [`work/WB-0036/v1`](work/WB-0036/v1/README.md) |
 | [WB-0037](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0037.md) | [Regular sequences and meromorphic functions in EGA, after Deligne, Lê Dũng Tráng and Kleiman](https://hexagonmath.org/2611.01486) | deposited, version 1 | [`work/WB-0037/v1`](work/WB-0037/v1/README.md) |
+| [WB-0038](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0038.md) | [Lidskii's trace formula in Grothendieck's archive and the Fuglede–Kadison determinant](https://hexagonmath.org/2611.01497) | deposited, version 1 | [`work/WB-0038/v1`](work/WB-0038/v1/README.md) |
 
 ## How this repository works
 
