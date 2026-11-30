@@ -1,0 +1,22 @@
+{
+  "operation": 4,
+  "start_utc": "2026-11-30 01:01:36 UTC",
+  "request": {
+    "open": [
+      {
+        "ref_id": "turn227043492search1"
+      }
+    ],
+    "response_length": "long"
+  },
+  "returned_reference_ids": [
+    "turn649590373view0"
+  ],
+  "returned_line_ranges": [],
+  "returned_text_character_count": 217,
+  "returned_text_sha256": "475a27344c7d333975fda26672e2a885d2d876549657d44317304cba996e7d68",
+  "raw_response_record_sha256": "0217dffcbdd478bb9f8d6a24dee4ab07274534dc55bd1303c4fb793d62230860",
+  "image_exposure": false,
+  "fetch_failed": true,
+  "retention": "Exposure metadata is delivered; full transient tool return is retained separately as a working record, without redistributing source text."
+}

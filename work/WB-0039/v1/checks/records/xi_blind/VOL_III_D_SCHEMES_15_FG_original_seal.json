@@ -1,0 +1,15 @@
+{
+  "record": "Paper XV F-G independent original reconstruction",
+  "path": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_FG_original_reconstruction.md",
+  "sha256": "510916abd70aa24090d2666a65a8d27c1ab9b2e4cb95aa3488a95c2508476727",
+  "sealed_utc": "2026-11-30T00:56:15.534605Z",
+  "mode": "0444",
+  "bytes": 37521,
+  "words": 5039,
+  "lines": 766,
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "effort": "not exposed by runtime",
+  "external_paper_xv_source_or_proof_exposure_before_seal": false,
+  "prior_AE_original_sha256": "1ac13c17e9c14f8f5f8d0fd9ebb2e386ad8ec9941232809a75a5a2ef33266c86",
+  "statement_addendum_sha256": "9aa75b6eb8a1289700fb9b5d5f4936f56010f1d3d2c5cecef4d3b5732e52d0c4"
+}

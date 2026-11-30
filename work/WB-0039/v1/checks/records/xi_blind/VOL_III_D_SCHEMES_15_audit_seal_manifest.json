@@ -1,0 +1,122 @@
+{
+  "record": "Paper XV independent reconstruction and separate self-audit seal manifest",
+  "sealed_utc": "2026-11-30T01:14:10.657051Z",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed",
+  "audit_originals_unchanged": true,
+  "target_manuscript_read": false,
+  "checks": {
+    "total": 66,
+    "mathematical": 60,
+    "preservation": 6,
+    "all_passed": true,
+    "successful_runs": 1,
+    "initial_nonexecuting_attempt": "A syntax error in the unsealed test harness was corrected before the successful run."
+  },
+  "records": [
+    {
+      "file": "VOL_III_D_SCHEMES_15_FG_original_reconstruction.md",
+      "path": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_FG_original_reconstruction.md",
+      "sha256": "510916abd70aa24090d2666a65a8d27c1ab9b2e4cb95aa3488a95c2508476727",
+      "bytes": 37521,
+      "mode": "0444"
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_15_FG_original_seal.json",
+      "path": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_FG_original_seal.json",
+      "sha256": "896b9160bdbbe74dbca82b3c70105bc76d776cb5911d0a66a995e755ff467de0",
+      "bytes": 744,
+      "mode": "0444"
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_15_exact_checks.py",
+      "path": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_exact_checks.py",
+      "sha256": "192a8a7378e6de9623c03ee57af0e6b8a5a25104c27567c160ea36ea530e96fe",
+      "bytes": 9078,
+      "mode": "0444"
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_15_exact_checks_results.json",
+      "path": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_exact_checks_results.json",
+      "sha256": "ec8e45d61c26cee6b419817840f246f48fd33059f43ab642b280d25ee05a64ae",
+      "bytes": 13489,
+      "mode": "0444"
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_15_independent_self_audit.md",
+      "path": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_independent_self_audit.md",
+      "sha256": "ccb806fcd91fddce59ff01bb0bfd5aafd2932c6fc1740b6c46ff0acf7e41404b",
+      "bytes": 34028,
+      "mode": "0444"
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_15_original_reconstruction.md",
+      "path": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_original_reconstruction.md",
+      "sha256": "1ac13c17e9c14f8f5f8d0fd9ebb2e386ad8ec9941232809a75a5a2ef33266c86",
+      "bytes": 22622,
+      "mode": "0444"
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_15_original_seal.json",
+      "path": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_original_seal.json",
+      "sha256": "0bb8fe55c02107640b6bdab3480d1009a62a1f50330611ede351671188ace470",
+      "bytes": 798,
+      "mode": "0444"
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_15_post_seal_source_exposure.json",
+      "path": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_post_seal_source_exposure.json",
+      "sha256": "78d3598430450a400d57d93eaf998e930d5c0e01df344c1550bc01c97f4326af",
+      "bytes": 13404,
+      "mode": "0444"
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_15_post_seal_web_01.json",
+      "path": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_post_seal_web_01.json",
+      "sha256": "df75ba603985b00c7008b1abcabdee49d301d1c6acbfa7642ebe612c2c3aa424",
+      "bytes": 982,
+      "mode": "0444"
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_15_post_seal_web_02.json",
+      "path": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_post_seal_web_02.json",
+      "sha256": "f61d28a73fda1eabfa0dd70cc7a95b713ad3a7825552186a46118b6f05b233a4",
+      "bytes": 985,
+      "mode": "0444"
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_15_post_seal_web_03.json",
+      "path": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_post_seal_web_03.json",
+      "sha256": "8ef1cac89ec500d6c825e901383981a44857e3660b408f6dcdd07d40a2eada14",
+      "bytes": 830,
+      "mode": "0444"
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_15_post_seal_web_04.json",
+      "path": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_post_seal_web_04.json",
+      "sha256": "76325e7b23c1a234d711ed18b39df6b953f0a8820489225dd9697d09c636f152",
+      "bytes": 723,
+      "mode": "0444"
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_15_post_seal_web_05.json",
+      "path": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_post_seal_web_05.json",
+      "sha256": "b82be0e67844faeb6804bf60f63e9950eef98bf7069977eaf5f8ee002770409b",
+      "bytes": 783,
+      "mode": "0444"
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_15_post_seal_web_06.json",
+      "path": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_post_seal_web_06.json",
+      "sha256": "97b51886bb74914ae7d1d121c20d9d9cdecc23117d0b769554df33fd7132ebd3",
+      "bytes": 828,
+      "mode": "0444"
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_15_post_seal_web_07.json",
+      "path": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_post_seal_web_07.json",
+      "sha256": "8dabb798bc8cbb8608eacf12eb16e2a45b628c6994c7c93e2d57dbd7aa51ae8d",
+      "bytes": 935,
+      "mode": "0444"
+    }
+  ]
+}

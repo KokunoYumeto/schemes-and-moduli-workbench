@@ -1,0 +1,20 @@
+{
+  "recorded_at": "2026-11-30T01:09:51.141980+00:00",
+  "pdf_sha256": "0e9e4ccfd081da01baeccc54dd3097c16c6063ab6f5fd0efbd3a499270c7803c",
+  "actual_viewed_pages": [
+    1,
+    2
+  ],
+  "rendered_pages": 19,
+  "page_hashes": [
+    {
+      "page": 1,
+      "sha256": "59b3001d19f7bc6a1bd6c6bd110868dccd82d518e2f02e24a7bf0a8627f5b976"
+    },
+    {
+      "page": 2,
+      "sha256": "541c8e776ca40e4cc4f218a79f03216f973fc86ecb2d53dc9c2d0e11f1710dbf"
+    }
+  ],
+  "outcome": "Pages1and2 actually viewed and text/layout inspected; no clipping, overlap or unreadable formula found. This is a partial first-draft inspection, not the final publication certificate."
+}

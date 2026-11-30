@@ -1,0 +1,47 @@
+{
+  "recorded_utc": "2026-11-30 01:45:03 UTC",
+  "task": "PaperXV metadata preparation only",
+  "mode": "exclusive creation; existing targets would abort",
+  "printed_findings": 16,
+  "opening_requirements": 8,
+  "checks_reported": {
+    "successful_runs": 1,
+    "mathematical": 60,
+    "preservation": 6,
+    "metadata_preparer_reran_checks": false
+  },
+  "blind_metadata_read": [
+    "original_seal.json",
+    "FG_original_seal.json",
+    "audit_seal_manifest.json",
+    "exact_checks_results.json top-level metadata",
+    "exact_checks.py I/O and preservation scaffolding"
+  ],
+  "blind_proof_or_audit_prose_read": false,
+  "immutable_hashes_recomputed_without_semantic_opening": true,
+  "central_files_changed": false,
+  "manuscript_or_bib_changed": false,
+  "publication_or_central_integration_declared": false,
+  "files": [
+    {
+      "path": "paper/BUILD.md",
+      "bytes": 4742,
+      "sha256": "5213890fdc8a4257c21471de6b0ea8855c42b1972abf8cfd0bf18ac920af96b7"
+    },
+    {
+      "path": "paper/VOL_III_D_SCHEMES_15_deposit.md",
+      "bytes": 15839,
+      "sha256": "d1175508a970a92e641ef2558c48cd8857d505f2c6e37e581d4a12302b052935"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER15_NOTATION_APPEND.md",
+      "bytes": 4719,
+      "sha256": "9a0041a7c02371f9ed84927bf706516c491ed1968e7f1e9404b245e0691619c2"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER15_DICTIONARY_APPEND.md",
+      "bytes": 7542,
+      "sha256": "65f661cba57b69e4404b46e99ea600c0a43db7348199a5f3ffedba39a98d63b2"
+    }
+  ]
+}

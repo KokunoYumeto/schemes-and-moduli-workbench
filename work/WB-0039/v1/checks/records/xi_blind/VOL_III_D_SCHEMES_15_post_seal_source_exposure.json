@@ -1,0 +1,313 @@
+{
+  "record": "Paper XV complete post-preservation source-exposure log",
+  "created_utc": "2026-11-30T01:08:27.289251Z",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed",
+  "AE_original_seal_utc": "2026-11-30T00:37:28.523903Z",
+  "AE_original_sha256": "1ac13c17e9c14f8f5f8d0fd9ebb2e386ad8ec9941232809a75a5a2ef33266c86",
+  "FG_original_seal_utc": "2026-11-30T00:56:15.534605Z",
+  "FG_original_sha256": "510916abd70aa24090d2666a65a8d27c1ab9b2e4cb95aa3488a95c2508476727",
+  "pre_seal_Paper_XV_external_lookup": false,
+  "target_manuscript_read": false,
+  "TRACE_DET_source_read": false,
+  "research_cache_read": false,
+  "other_worker_proof_read": false,
+  "prior_exposure": "Prior Papers XIII and XIV mathematics and their post-seal source exposures remain prior knowledge. Paper XIV had twenty search snippets and opened Fack-Kosaki, an Elkies course page, and Garrett on Jensen. The exact prior log is preserved with that paper; its audit SHA is c993eb55133550fb454dbe1a3b2907cb9e5685dacf9bbde36b6f6471e3c0acdb. No claim of global mathematical blindness is made.",
+  "web_summary": {
+    "tool_calls": 7,
+    "search_calls": 2,
+    "search_results_returned": 9,
+    "retrieval_commands": 6,
+    "successful_distinct_documents_opened": 2,
+    "failed_document_fetches": 1,
+    "screenshot_requests": 1,
+    "screenshot_images_actually_delivered": 0,
+    "first_lookup_utc": "2026-11-30 01:01:00 UTC",
+    "last_lookup_utc": "2026-11-30 01:02:43 UTC",
+    "successful_documents": [
+      "https://math.caltech.edu/simon/biblio.html",
+      "https://math.caltech.edu/SimonPapers/74.pdf"
+    ],
+    "failed_document": "https://www.sciencedirect.com/science/article/pii/0001870877900573 (403)",
+    "mathematical_source_exposure": "The primary Simon PDF returned lines 0-317 and 345-352,354-669. These include the complete Theorem 4.1 proof and surrounding determinant material, not merely bibliographic metadata. The earlier automatic Scribd result also exposed theorem/proof text. All were after both seals. No resulting theorem proof was inserted into either original."
+  },
+  "search_results": [
+    {
+      "operation": 1,
+      "ref": "turn227043492search0",
+      "url": "https://math.caltech.edu/simon/biblio.html",
+      "kind": "author bibliography snippet"
+    },
+    {
+      "operation": 1,
+      "ref": "turn227043492search1",
+      "url": "https://www.sciencedirect.com/science/article/pii/0001870877900573",
+      "kind": "publisher metadata and abstract snippet"
+    },
+    {
+      "operation": 1,
+      "ref": "turn227043492search2",
+      "url": "https://www.scribd.com/document/348295991/74",
+      "kind": "automatically returned long secondary transcription, including Simon theorem/proof material through Section 4; not opened and not used as the final supporting authority"
+    },
+    {
+      "operation": 1,
+      "ref": "turn227043492search3",
+      "url": "https://oamonitor.ireland.openaire.eu/rpo/tcd/search/publication?pid=10.1016%2F0001-8708%2877%2990057-3",
+      "kind": "bibliographic/abstract snippet"
+    },
+    {
+      "operation": 1,
+      "ref": "turn227043492search4",
+      "url": "https://spdes-bib.readthedocs.io/en/latest/bib_entries/simon%3A77%3Anotes.html",
+      "kind": "bibliographic snippet"
+    },
+    {
+      "operation": 1,
+      "ref": "turn227043492search5",
+      "url": "https://www.ams.org/books/surv/120/surv120-endmatter.pdf",
+      "kind": "bibliographic snippet"
+    },
+    {
+      "operation": 3,
+      "ref": "turn590492933search0",
+      "url": "https://math.caltech.edu/simon/biblio.html",
+      "kind": "expanded author-bibliography search result"
+    },
+    {
+      "operation": 3,
+      "ref": "turn590492933search1",
+      "url": "https://www.math.caltech.edu/simon/biblio.html",
+      "kind": "expanded www-alias author-bibliography search result"
+    },
+    {
+      "operation": 3,
+      "ref": "turn590492933search2",
+      "url": "https://barrysimon.caltech.edu/documents/26419/bsimon_biblio.pdf",
+      "kind": "author-bibliography PDF snippet"
+    }
+  ],
+  "operations": [
+    {
+      "operation": 1,
+      "start_utc": "2026-11-30 01:01:00 UTC",
+      "request": {
+        "system1_search_query": [
+          {
+            "q": "Barry Simon 1977 \"Notes on infinite determinants\" \"Theorem 4.1\"",
+            "domains": [
+              "caltech.edu"
+            ]
+          }
+        ],
+        "response_length": "long"
+      },
+      "returned_reference_ids": [
+        "turn227043492search0",
+        "turn227043492search1",
+        "turn227043492search2",
+        "turn227043492search3",
+        "turn227043492search4",
+        "turn227043492search5"
+      ],
+      "returned_line_ranges": [],
+      "returned_text_character_count": 15559,
+      "returned_text_sha256": "5afa6a819fea11a714c4ac7d49b818e1560f686c93d2e9822acccc86dbed3349",
+      "raw_response_record_sha256": "733fa226d89fa2f7b976ca16b5a64ed665d750f0eb75028f8c7431cde3fbfbbe",
+      "image_exposure": false,
+      "fetch_failed": false,
+      "retention": "Exposure metadata is delivered; full transient tool return is retained separately as a working record, without redistributing source text."
+    },
+    {
+      "operation": 2,
+      "start_utc": "2026-11-30 01:01:17 UTC",
+      "request": {
+        "open": [
+          {
+            "ref_id": "turn227043492search0"
+          }
+        ],
+        "find": [
+          {
+            "ref_id": "turn227043492search0",
+            "pattern": "Notes on infinite determinants"
+          }
+        ],
+        "response_length": "long"
+      },
+      "returned_reference_ids": [
+        "turn724065327view0",
+        "turn724065327view1"
+      ],
+      "returned_line_ranges": [
+        [
+          0,
+          169
+        ],
+        [
+          352,
+          367
+        ],
+        [
+          459,
+          478
+        ]
+      ],
+      "returned_text_character_count": 23504,
+      "returned_text_sha256": "7773b2ec23c2ddb0cd3040654f573f75ebb64971cb5a8978f825f3976577f208",
+      "raw_response_record_sha256": "3a654a7959e695bf72fa7853902bd192606a75d8c2abc4d73e9856c39d8cda6d",
+      "image_exposure": false,
+      "fetch_failed": false,
+      "retention": "Exposure metadata is delivered; full transient tool return is retained separately as a working record, without redistributing source text."
+    },
+    {
+      "operation": 3,
+      "start_utc": "2026-11-30 01:01:28 UTC",
+      "request": {
+        "system2_search_query": [
+          {
+            "q": "site:caltech.edu \"Notes on infinite determinants\" pdf"
+          }
+        ],
+        "response_length": "long"
+      },
+      "returned_reference_ids": [
+        "turn590492933search0",
+        "turn590492933search1",
+        "turn590492933search2"
+      ],
+      "returned_line_ranges": [],
+      "returned_text_character_count": 26580,
+      "returned_text_sha256": "c6a3ff283167d6d2d080ba6d89d9626274dd5b72f60dee000251298efc194613",
+      "raw_response_record_sha256": "94acee487b53798b8b9a7aa8185e8de99b46127cbf638192a9f228b754094bf5",
+      "image_exposure": false,
+      "fetch_failed": false,
+      "retention": "Exposure metadata is delivered; full transient tool return is retained separately as a working record, without redistributing source text."
+    },
+    {
+      "operation": 4,
+      "start_utc": "2026-11-30 01:01:36 UTC",
+      "request": {
+        "open": [
+          {
+            "ref_id": "turn227043492search1"
+          }
+        ],
+        "response_length": "long"
+      },
+      "returned_reference_ids": [
+        "turn649590373view0"
+      ],
+      "returned_line_ranges": [],
+      "returned_text_character_count": 217,
+      "returned_text_sha256": "475a27344c7d333975fda26672e2a885d2d876549657d44317304cba996e7d68",
+      "raw_response_record_sha256": "0217dffcbdd478bb9f8d6a24dee4ab07274534dc55bd1303c4fb793d62230860",
+      "image_exposure": false,
+      "fetch_failed": true,
+      "retention": "Exposure metadata is delivered; full transient tool return is retained separately as a working record, without redistributing source text."
+    },
+    {
+      "operation": 5,
+      "start_utc": "2026-11-30 01:02:01 UTC",
+      "request": {
+        "open": [
+          {
+            "ref_id": "https://math.caltech.edu/SimonPapers/74.pdf"
+          }
+        ],
+        "response_length": "long"
+      },
+      "returned_reference_ids": [
+        "turn659861078view0"
+      ],
+      "returned_line_ranges": [
+        [
+          0,
+          317
+        ]
+      ],
+      "returned_text_character_count": 21256,
+      "returned_text_sha256": "e734e87b8d32562c56cc013daf76690ad56986bb045be90b3b400d196be451c5",
+      "raw_response_record_sha256": "8b83c0c12d0976909f23e07d9bf2b4c78e400d6ef679f88744d2bdf9bb71c455",
+      "image_exposure": false,
+      "fetch_failed": false,
+      "retention": "Exposure metadata is delivered; full transient tool return is retained separately as a working record, without redistributing source text."
+    },
+    {
+      "operation": 6,
+      "start_utc": "2026-11-30 01:02:23 UTC",
+      "request": {
+        "find": [
+          {
+            "ref_id": "turn659861078view0",
+            "pattern": "THEOREM 4.1"
+          }
+        ],
+        "response_length": "long"
+      },
+      "returned_reference_ids": [
+        "turn357145021view0"
+      ],
+      "returned_line_ranges": [
+        [
+          345,
+          352
+        ],
+        [
+          354,
+          669
+        ]
+      ],
+      "returned_text_character_count": 18768,
+      "returned_text_sha256": "78187715622c66525f539ebce38ade1962b6aa58a233066b9f2b615f42771fc6",
+      "raw_response_record_sha256": "7d130dceeba97ce3397879a2a7d900dbf79d9808931ddb0b7f3e8d44a1882d2e",
+      "image_exposure": false,
+      "fetch_failed": false,
+      "retention": "Exposure metadata is delivered; full transient tool return is retained separately as a working record, without redistributing source text."
+    },
+    {
+      "operation": 7,
+      "start_utc": "2026-11-30 01:02:43 UTC",
+      "request": {
+        "screenshot": [
+          {
+            "ref_id": "turn659861078view0",
+            "pageno": 13
+          }
+        ],
+        "response_length": "short"
+      },
+      "returned_reference_ids": [
+        "turn432874175view0"
+      ],
+      "returned_line_ranges": [],
+      "returned_text_character_count": 111,
+      "returned_text_sha256": "e56299b43242ebf06f3ddc95872759da41581d2df50cee888744a141fed7bb2e",
+      "raw_response_record_sha256": "fc56ee53c9f027655ae55750e7f188367ed8611aa9ff894edb4536b75eb34d62",
+      "image_exposure": false,
+      "fetch_failed": false,
+      "retention": "Exposure metadata is delivered; full transient tool return is retained separately as a working record, without redistributing source text.",
+      "screenshot_requested": true,
+      "screenshot_result": "The tool returned an ImageDisplayed text marker only; no image content block or viewable raster was delivered to this worker."
+    }
+  ],
+  "parent_message_exposure": [
+    {
+      "when": "after both original seals, before first Paper XV web lookup; exact receipt timestamp unavailable",
+      "content": "Parent flagged the final Paper XIV Lemma 3.2 coefficient-majorant scope, supplied Simon 1977 Theorem 4.1 pp.257-258 as the stronger reference, and specified conjugate-linear-first inner products, requiring <phi_j,f> in the sine expansion. Parent authorized target-manuscript inspection only after preservation of own audit reasoning. No target manuscript was opened."
+    },
+    {
+      "when": "after web call 4 and before web call 5",
+      "content": "Parent supplied https://math.caltech.edu/SimonPapers/74.pdf and stated that it had been verified in the separate Paper XIV work. Parent also described non-main manuscript additions (cyclic determinant trace, signed/reflection-even realization, primitive-character scalar transform, archive norms/domains/order) and reported a source auditor finding about Grothendieck scan 114. No formulas, target proof, source page, or source-auditor record was opened by this worker."
+    },
+    {
+      "when": "after completion of the seven web calls and before this audit was sealed",
+      "content": "Parent reported that the full manuscript built without overfull boxes or unresolved references, that parent was reading F-G, that the 66 checks would be counted as 60 mathematical and 6 preservation checks, and that a checkpoint was due at 01:10 UTC. This is status/convention exposure, not target-proof reading."
+    },
+    {
+      "when": "after the complete self-audit text was written and before its seal; checkpoint hold and release were both received before any further mutations",
+      "content": "Parent reported reading all 766 lines of the F-G original with no substantive defect found, a clean 19-page draft build, and completion of checkpoint 13. The mathematical audit conclusions were already written. No target manuscript or source-auditor record was opened."
+    }
+  ],
+  "scope_exclusion": "This log does not claim coverage of the 58 archival source bodies or of later non-main manuscript clauses. No later target/source reading is silently included.",
+  "raw_return_handling": "Exact request metadata, source IDs, displayed-line ranges, text digests and raw-return digests are delivered. Full returned source text is a transient working record outside deliverables, to avoid republishing long copyrighted extracts."
+}

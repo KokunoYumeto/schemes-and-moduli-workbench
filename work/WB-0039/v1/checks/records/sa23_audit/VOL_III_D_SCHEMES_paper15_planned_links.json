@@ -1,0 +1,140 @@
+[
+  {
+    "a": "E:VOL_III_D_SCHEMES:proposition-one-sided-ramp",
+    "kind": "same",
+    "b": "E:TRACE_DET:lemma-152afcef",
+    "map": "Full hypothesis, definition and conclusion comparison agrees; historical checks are not transferred into current events."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:proposition-li-traces",
+    "kind": "same",
+    "b": "E:TRACE_DET:eq:litrace",
+    "map": "Full hypothesis, definition and conclusion comparison agrees; historical checks are not transferred into current events."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-xi-determinants",
+    "kind": "sharpens",
+    "b": "E:TRACE_DET:eq:Bdet",
+    "map": "Retains the whole designated B determinant and continuous-kernel realization, and additionally states C, positivity, resolvent and arbitrary-realization boundaries."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-weighted-family",
+    "kind": "generalizes",
+    "b": "E:TRACE_DET:eq:DET18det",
+    "map": "The primitive completed-character construction is a specialization of the explicit paired order-at-most-one entire-function hypotheses; the character section verifies that specialization. Central multiplicities and scaling remain explicit."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-weighted-family",
+    "kind": "generalizes",
+    "b": "E:TRACE_DET:eq:DET18integrality",
+    "map": "The exact ordinary-determinant divisor criterion is retained for the broader paired entire-function family, including half the central order and denominator obstruction."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:proposition-positive-approximation",
+    "kind": "sharpens",
+    "b": "E:TRACE_DET:proposition-3ecc6280",
+    "map": "The common-Hilbert positive trace-norm limit and local determinant convergence are retained; the target also supplies the explicit uniform error bound and conditional RH consequence."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:proposition-explicit-kernel",
+    "kind": "sharpens",
+    "b": "E:TRACE_DET:STEP6-02",
+    "map": "The complete unconditional ramp/cosine formula, endpoint, both b-bounds and RH square-root bound are retained, together with the kernel normalization and maximal normal-domain statement."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-xi-determinants",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:theorem-hilbert-trace-product",
+    "map": "The existing Paper XIV Hilbert Fredholm product/trace theorem is used. The normalized genus-zero theorem is the stronger Simon Theorem 4.1 cited directly, not the narrower Paper XIV coefficient-majorant lemma."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-arithmetic-kernel",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:theorem-xi-determinants",
+    "map": "Uses the exact explicit kernel and the one-sided criterion for boundedness=>RH, then A for determinant normalization. Cyclic simplicity is separate from full integer-multiplicity reconstruction. The proof does not assume the later cyclic proposition."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-arithmetic-kernel",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:proposition-explicit-kernel",
+    "map": "Uses the exact explicit kernel and the one-sided criterion for boundedness=>RH, then A for determinant normalization. Cyclic simplicity is separate from full integer-multiplicity reconstruction. The proof does not assume the later cyclic proposition."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-arithmetic-kernel",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:proposition-one-sided-ramp",
+    "map": "Uses the exact explicit kernel and the one-sided criterion for boundedness=>RH, then A for determinant normalization. Cyclic simplicity is separate from full integer-multiplicity reconstruction. The proof does not assume the later cyclic proposition."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-weighted-family",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:theorem-hilbert-trace-product",
+    "map": "The direct Simon normalized genus-zero theorem and Jensen are outside known inputs. The Paper XIV product theorem identifies the constructed diagonal determinant. Central pullback doubles zero order; positivity alone does not exclude real off-center zeros."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-determinant-obstructions",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:theorem-hilbert-trace-product",
+    "map": "Only the exact ordinary trace-class Fredholm zero/product and eigenvalue summability input from Paper XIV is used. The zero-count estimates are classical external inputs; no Bessel realization, PNT or RH is assumed."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:proposition-li-traces",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:theorem-xi-determinants",
+    "map": "Uses the C normalization from A and the known paired Li formula from Voros. Every trace is of one polynomial with zero constant term."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:proposition-explicit-kernel",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:theorem-xi-determinants",
+    "map": "Uses A for the paired operators and LI for the Li normalization. The corrected Ramare formula is a separately credited known input. The maximal diagonal domain and cosine estimate are verified directly."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:proposition-explicit-kernel",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:proposition-li-traces",
+    "map": "Uses A for the paired operators and LI for the Li normalization. The corrected Ramare formula is a separately credited known input. The maximal diagonal domain and cosine estimate are verified directly."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:proposition-cyclic-traces",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:theorem-arithmetic-kernel",
+    "map": "Uses only the specified spectral measure and integer multiplicities already established in B. Ordinary cyclic trace counts distinct atoms; it is not the mass-weighted trace."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:proposition-weil-indicators",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:theorem-xi-determinants",
+    "map": "Uses A for its paired operators/conditional positivity and EX for the exact kernel and k(0). Real amplitude is essential for the displayed plus/minus inequalities and Hilbert-Schmidt expression."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:proposition-weil-indicators",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:proposition-explicit-kernel",
+    "map": "Uses A for its paired operators/conditional positivity and EX for the exact kernel and k(0). Real amplitude is essential for the displayed plus/minus inequalities and Hilbert-Schmidt expression."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:corollary-inverse-family",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:theorem-weighted-family",
+    "map": "Same standing finite paired-family definitions as C. The involution must identify the analytic dual up to a nonzero scalar and preserve weights."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:proposition-character-transform",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:theorem-weighted-family",
+    "map": "Uses the zeta Mellin formula proved inside OS and the weighted resolvent from C. Primitive character completion and Dirichlet series inputs are cited separately. Source-window declarations are not equated with the global one-sided criterion."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:proposition-character-transform",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:proposition-one-sided-ramp",
+    "map": "Uses the zeta Mellin formula proved inside OS and the weighted resolvent from C. Primitive character completion and Dirichlet series inputs are cited separately. Source-window declarations are not equated with the global one-sided criterion."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:proposition-positive-approximation",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:theorem-xi-determinants",
+    "map": "The mixed coefficient estimate is cited directly to Grothendieck 1956 and was recorded as a known verified input in the proof of Paper XIV C. It is not deduced from the conditional hypothesis of that theorem. The final implication uses the zero coordinates of A."
+  }
+]

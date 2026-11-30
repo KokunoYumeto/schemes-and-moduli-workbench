@@ -1,0 +1,27 @@
+{
+  "operation": 5,
+  "start_utc": "2026-11-30 01:02:01 UTC",
+  "request": {
+    "open": [
+      {
+        "ref_id": "https://math.caltech.edu/SimonPapers/74.pdf"
+      }
+    ],
+    "response_length": "long"
+  },
+  "returned_reference_ids": [
+    "turn659861078view0"
+  ],
+  "returned_line_ranges": [
+    [
+      0,
+      317
+    ]
+  ],
+  "returned_text_character_count": 21256,
+  "returned_text_sha256": "e734e87b8d32562c56cc013daf76690ad56986bb045be90b3b400d196be451c5",
+  "raw_response_record_sha256": "8b83c0c12d0976909f23e07d9bf2b4c78e400d6ef679f88744d2bdf9bb71c455",
+  "image_exposure": false,
+  "fetch_failed": false,
+  "retention": "Exposure metadata is delivered; full transient tool return is retained separately as a working record, without redistributing source text."
+}

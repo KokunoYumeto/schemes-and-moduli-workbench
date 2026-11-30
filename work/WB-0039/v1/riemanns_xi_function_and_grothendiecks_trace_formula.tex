@@ -1,0 +1,1569 @@
+% Original exposition and mathematical formulations, CC0-1.0.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=27mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,longtable}
+\usepackage[authoryear,round]{natbib}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Cohomology and motives IV: schemes}
+\fancyhead[R]{\small XV. Riemann's xi function}
+\fancyfoot[C]{\thepage}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{0.25em}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\RH}{\mathrm{RH}}
+\newcommand{\Sone}{\mathcal S_1}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\title{Riemann's xi function and Grothendieck's trace formula\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}\\[0.6em]
+\large Cohomology and motives IV: schemes, XV}
+\author{}
+\date{30 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Grothendieck's determinant theory and the classical product for Riemann's
+xi function provide trace-class realizations whose positivity is exactly
+the Riemann hypothesis. We give the complete normalization, compare the
+resulting trace polynomials with Voros's formulas for Li's coefficients,
+and reconstruct the same spectra from an arithmetic cosine kernel.
+The kernel's cyclic representation has one dimension at each distinct
+frequency; its atomic masses recover the integer zero multiplicities
+needed by the ordinary Fredholm determinant. For finite rationally
+weighted completed families, we prove the precise divisor integrality
+criterion, including the halving of a central multiplicity under the
+quadratic change of variable. A positive prime-weighted family with the
+correct logarithmic-derivative trace nevertheless has the wrong zero
+count for the xi determinant. These are operator realizations and
+criteria, using classical analytic inputs; the recent externally
+certified theorem of Alp\"oge is identified separately and is not
+reproved here.
+\end{abstract}
+
+\section{The determinant and its arithmetic meaning}
+
+This fifteenth paper of \emph{Cohomology and motives IV: schemes}
+continues the trace-formula strand of Grothendieck's Montpellier cote~1.
+Paper XIV \citep{VolumeXIV}, Theorem~A, gives the ordinary Fredholm determinant and
+Lidskii's trace formula, with the exact historical and analytic
+qualifications. Here we ask what those tools say about Riemann's xi
+function and about finite weighted families of completed $L$-functions.
+The distinction between a determinant, a positive operator and a cyclic
+representation is essential: none determines the other two without
+additional information.
+
+We work over complex Hilbert spaces, with inner products conjugate-linear
+in the first variable. A positive operator is bounded, self-adjoint and
+nonnegative. The trace-class ideal is $\Sone$, with norm
+$\|T\|_1=\Tr|T|$. All determinants are ordinary Fredholm determinants,
+with sign convention $\det(I-wT)$. Eigenvalues are counted with
+algebraic multiplicity. Put
+\[
+ \xi(s)=\tfrac12s(s-1)\pi^{-s/2}\Gamma(s/2)\zeta(s),\quad
+ \Xi(t)=\xi(\tfrac12+it),\quad
+ G(w)=\frac{\Xi(\sqrt w)}{\Xi(0)}.
+\]
+The function $\Xi$ is even, so $G$ is single-valued and entire.
+The Riemann hypothesis means that every zero $\rho$ of $\xi$ has
+$\Re\rho=1/2$. We use the classical facts that $\xi$ has order one,
+$\xi(s)=\xi(1-s)$, $\xi(0)=\xi(1)=1/2$, its zeros lie in
+$0<\Re s<1$, it has no real zero, and
+\begin{equation}\label{eq-zero-count}
+ N(T):=\sum_{\substack{\xi(\rho)=0\\0<\Im\rho\leq T}}\ord_\rho\xi
+ =\frac{T}{2\pi}\log\frac{T}{2\pi}-\frac{T}{2\pi}+O(\log T).
+\end{equation}
+The entire-function and product inputs are in
+\citet[\S\S2.11--2.12, pp.~28--31]{Titchmarsh1986}; the count is
+Theorem~9.4, equations (9.4.2)--(9.4.4), pp.~214--215.
+The boundary nonvanishing needed for the open strip also follows from
+\citet[Theorems 3.8, 3.10 and 3.11]{KedlayaANT}.
+None of these inputs assumes the Riemann hypothesis or simple zeros.
+
+\begin{maintheorem}[The two xi determinants]\label{theorem-xi-determinants}
+Choose one member $\gamma_j$ of each pair $\{\gamma,-\gamma\}$ of
+zeros of $\Xi$, repeating it according to its multiplicity. On
+$\ell^2(J)$ define $Be_j=\gamma_j^{-2}e_j$ and
+$C=B(I+B/4)^{-1}$. Both operators are normal and trace class, and
+\begin{equation}\label{eq-two-determinants}
+ \det(I-wB)=G(w),\qquad
+ \det(I-s(1-s)C)=2\xi(s).
+\end{equation}
+The inverse in the definition of $C$ exists. The following conditions
+are equivalent: the Riemann hypothesis; $B\geq0$; and $0\leq C\leq4I$.
+Under these conditions $B$ is injective, but $0$ belongs to its
+spectrum and no positive constant $\varepsilon$ satisfies
+$B\geq\varepsilon I$.
+Away from the zeros of $\xi$,
+\begin{equation}\label{eq-xi-resolvent}
+ \frac{\xi'(s)}{\xi(s)}
+ =(2s-1)\Tr\bigl(C(I-s(1-s)C)^{-1}\bigr).
+\end{equation}
+Every trace-class operator with determinant $G$ has the same power
+traces as $B$, but it need not be positive, even when the Riemann
+hypothesis holds. There is also a realization of $B$ on $L^2(0,1)$
+with continuous integral kernel
+$2\sum_{j\geq1}\gamma_j^{-2}\sin(\pi jx)\sin(\pi jy)$.
+\end{maintheorem}
+
+The product for the second determinant is classical:
+\citet[equations (2)--(4)]{Voros2006} writes exactly the normalized
+product in the variable $s(1-s)$. Theorem~\ref{theorem-xi-determinants}
+spells out its operator realization and the scope of its positivity
+assertion. In particular, introducing a diagonal operator from the
+zeros does not give an independent arithmetic proof that its spectrum
+is positive.
+
+Let $\Lambda$ be the von Mangoldt function and $\gamma_E$ Euler's
+constant. For $X\geq1$ define
+\begin{align}
+ G_\zeta(X)&=\sum_{n\leq X}\Lambda(n)(X/n-1)
+             -X\log X+(1+\gamma_E)X,\label{eq-prime-ramp}\\
+ b(X)&=\log(2\pi)-\sum_{n\geq1}\frac{X^{-2n}}{2n(2n+1)},\label{eq-b}\\
+ k(t)&=e^{-|t|/2}\{G_\zeta(e^{|t|})-b(e^{|t|})\}.
+ \label{eq-kernel}
+\end{align}
+Positive definiteness means that
+$\sum_{i,j}\overline{c_i}c_j k(t_j-t_i)\geq0$ for every finite
+choice of complex $c_i$ and real $t_i$.
+
+\begin{maintheorem}[The arithmetic kernel and full multiplicities]
+\label{theorem-arithmetic-kernel}
+The function $k$ is continuous, real and even. The Riemann hypothesis,
+boundedness of $k$ on $\mathbb R$, and positive definiteness of $k$
+are equivalent. Under these conditions its unique finite positive
+Fourier measure is
+\[
+ \mu_K=\sum_{\gamma>0}\frac{m_\gamma}{\gamma^2+1/4}
+                 (\delta_\gamma+\delta_{-\gamma}),
+\]
+where $\gamma$ runs through distinct positive ordinates and
+$m_\gamma$ is the multiplicity of $1/2+i\gamma$. For every real
+$\lambda$ the limit
+\[
+ a_K(\lambda)=\lim_{T\to\infty}\frac1{2T}
+                 \int_{-T}^T k(t)e^{-i\lambda t}\,dt
+\]
+exists and equals $\mu_K(\{\lambda\})$. Thus
+$\Gamma_K=\{\lambda>0:a_K(\lambda)>0\}$ and
+$m_K(\lambda)=(\lambda^2+1/4)a_K(\lambda)$ recover the ordinates
+and their positive integer multiplicities from the arithmetic function.
+
+On $H_K=\bigoplus_{\lambda\in\Gamma_K}\mathbb C^{m_K(\lambda)}$
+let $A_K$ be maximal multiplication by $\lambda$, and set
+$B_K=A_K^{-2}$ and $C_K=(A_K^2+1/4)^{-1}$. Then
+\[
+ \Tr C_K=\tfrac12k(0)=1+\tfrac12\gamma_E-\tfrac12\log(4\pi),\quad
+ k(t)=2\Tr(C_K\cos(tA_K)),
+\]
+and $B_K,C_K$ have the determinants in \eqref{eq-two-determinants}.
+In contrast, the cyclic representation of $k$ has one dimension per
+distinct signed atom. The determinant of the inverse square of its
+positive-frequency generator equals $G$ if and only if all zeros are
+simple. Finally, $k$ does not tend to zero at infinity, whether or not
+the Riemann hypothesis is assumed.
+\end{maintheorem}
+
+The explicit formula carrying this theorem is Ramar\'e's corrected
+Lemma~2.1, pp.~1--2 of the corrigendum to the paper whose original
+Lemma~2.2 it corrects \citep{Ramare2013,RamareCorr}.
+Positivity criteria for arithmetic kernels have substantial prior
+literature. Suzuki's screw function uses the increment kernel of an
+integrated function with weights $\gamma^{-2}$; his Theorems~1.2,
+1.6 and 1.7 give positivity, boundedness and sign criteria
+\citep{Suzuki2023}. The kernel here is stationary and has weights
+$(\gamma^2+1/4)^{-1}$. Suzuki's Weil-form Hilbert space and its
+model-space realization provide a further precise comparison
+\citep[Theorem 1.1]{SuzukiWeil}. We claim no priority for the general
+strategy of expressing the Riemann hypothesis as positivity. The
+point requiring care here is the passage from atomic mass to the
+integer multiplicity in an ordinary determinant.
+
+The next theorem applies without assuming that each individual
+completed function is invariant under $s\mapsto1-s$.
+Let $I$ be finite and let $F_i,F_i^\vee$ be nonzero entire functions
+of order at most one, nonvanishing at $0,1$, with all zeros in the
+open critical strip. Suppose
+\[
+ F_i(s)=\epsilon_iF_i^\vee(1-s),\qquad
+ F_i^\vee(s)=\epsilon_i^\vee F_i(1-s),\qquad
+ \epsilon_i\epsilon_i^\vee=1.
+\]
+Set $F_0=2\xi$, choose $\alpha_i\in\mathbb Q_{>0}$, and define
+\begin{align}
+ L(s)&=\frac{F_0'}{F_0}(s)+\sum_{i\in I}\frac{\alpha_i}{2}
+       \left(\frac{F_i'}{F_i}(s)+\frac{(F_i^\vee)'}{F_i^\vee}(s)\right),
+       \label{eq-family-L}\\
+ S_\rho&=\ord_\rho F_0+\sum_{i\in I}\frac{\alpha_i}{2}
+       (\ord_\rho F_i+\ord_\rho F_i^\vee).
+       \label{eq-family-S}
+\end{align}
+
+\begin{maintheorem}[Weighted families and the central multiplicity]
+\label{theorem-weighted-family}
+For any positive integer $M$ such that $b_i=M\alpha_i/2$ is integral,
+put
+\[
+ P_M(s)=F_0(s)^M\prod_{i\in I}
+       \left(\frac{F_i(s)F_i^\vee(s)}{F_i(0)F_i^\vee(0)}\right)^{b_i}.
+\]
+There is a diagonal normal trace-class operator $C_M$ such that
+\begin{align}
+ \det(I-s(1-s)C_M)&=P_M(s),\label{eq-family-det}\\
+ L(s)&=\frac{2s-1}{M}
+       \Tr\bigl(C_M(I-s(1-s)C_M)^{-1}\bigr).
+       \label{eq-family-resolvent}
+\end{align}
+For each unordered pair $\{\rho,1-\rho\}$ with $\rho\ne1/2$, the
+eigenvalue $[\rho(1-\rho)]^{-1}$ occurs $MS_\rho$ times. The
+eigenvalue $4$ occurs $MS_{1/2}/2$ times. The latter number is an
+integer. The condition $0\leq C_M\leq4I$ is equivalent to every
+zero of $F_0$ and of all $F_i,F_i^\vee$, $i\in I$, lying
+on the critical line.
+
+An ordinary trace-class determinant $D(v)=\det(I-vT)$ satisfying
+$L(s)=\frac{d}{ds}\log D(s(1-s))$ exists exactly when
+\[
+ S_\rho\in\mathbb Z_{\geq0}\quad(\rho\ne1/2),\qquad
+ S_{1/2}/2\in\mathbb Z_{\geq0}.
+\]
+The least positive integer multiplier of $L$ for which this holds
+is the least common multiple of the denominators of these numbers
+in lowest terms. If, for an integer $d\geq1$, every $\alpha_i$
+is $1$ or $1/d$, then $M=2d$ suffices. When $M>1$ and
+$C_M$ is positive and nonzero, the scalar
+$1/M$ in \eqref{eq-family-resolvent} cannot be absorbed by replacing
+$C_M$ by $C_M/M$.
+\end{maintheorem}
+
+This is a divisor integrality theorem. The central half-multiplicity
+comes from ramification of $s\mapsto s(1-s)$ at $1/2$. Positivity
+alone does not exclude a real zero off the critical line: such a
+zero would give an eigenvalue greater than $4$. This explains the
+upper bound in the theorem.
+
+\begin{maintheorem}[Two obstructions to determinant identification]
+\label{theorem-determinant-obstructions}
+There are no $T\in\Sone$, $a\in\mathbb C$ and $c\ne0$ such that
+$\Xi(t)=c\det(I+(t-a)T)$ for all $t$.
+
+On any Hilbert space with mutually orthogonal rank-one projections
+$P_n$, $n\geq2$, set
+\[
+ A(s)=\sum_{n\geq2}\Lambda(n)n^{-s}P_n\qquad(\Re s>1).
+\]
+This is a normal trace-class family with
+$\Tr A(s)=-\zeta'(s)/\zeta(s)$ and determinant
+$D_s(w)=\prod_{n\geq2}(1-w\Lambda(n)n^{-s})$.
+For real $s>1$ it is positive and its finite sums converge in trace
+norm. Nevertheless $D_2(aw)$, for any $a\ne0$, cannot equal $G(w)$
+times a zero-free entire function.
+\end{maintheorem}
+
+The first obstruction is the divergent reciprocal mass of the zeros
+in the linear variable. The second is more specific: positive prime
+weights and the correct first trace do not determine the required
+spectral multiplicities or the determinant. Both obstructions follow
+from \eqref{eq-zero-count}, without the prime number theorem.
+
+\subsection*{Known results and the contribution here}
+
+\begin{center}\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{.28\textwidth}>{\raggedright\arraybackslash}p{.64\textwidth}}
+\toprule
+Input and attribution & Relation to this paper\\
+\midrule
+Riemann's product; Titchmarsh, \S2.12; Voros, (3)
+& The xi product is known. We specify its trace-class realizations,
+variables and multiplicities.\\[.4em]
+Grothendieck; Lidskii; Simon, Theorems 2.3, 3.4 and 4.1--4.2
+& Determinant convergence, eigenvalue summability and the normalized
+genus-zero theorem are known analytic inputs.\\[.4em]
+Voros, (1), (7)--(9)
+& Li's coefficients and their power-sum formulas are known; the
+Chebyshev trace expression below is their operator reformulation.\\[.4em]
+Ramar\'e, corrected Lemma 2.1; Landau's theorem
+& The explicit formula and positive Laplace-transform principle are
+known. We check their exact normalization for $G_\zeta$ and $k$.\\[.4em]
+Suzuki, Theorems 1.2 and 1.1 in the two cited works
+& Earlier positivity and Hilbert-space realizations are compared;
+the ordinary determinant requires separate integer multiplicities.\\[.4em]
+Paired finite families
+& The proof here states the divisor criterion and its central
+ramification explicitly, without treating a weighted trace as an
+ordinary determinant.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Alp\"oge's theorem has a publicly reported formal verification.
+The joint Lean FRO and Mathlib Initiative report identifies the
+Riemann-hypothesis statement and checks the exported proof with
+independent kernels \citep{LeanCertification2026}. The original
+formal endpoint for primitive characters is discussed in
+Section~\ref{sec-character-family}, with its finite-family
+definitions. This paper does not rerun that formal verification.
+Its equivalences and constructions are proved from the classical
+inputs above, so the source and role of the recent theorem stay
+separate from the determinant arguments.
+
+\section{Proof overview}
+
+Squaring the xi variable halves the order of the entire function.
+The zero count makes the reciprocal squared zeros summable, and
+the normalized genus-zero theorem then gives the determinant.
+Changing from $t^2$ to $s(1-s)$ fixes the normalization at $s=0$
+and replaces each reciprocal square by $1/(\gamma^2+1/4)$.
+The derivative of this quadratic variable accounts for the factor
+$2s-1$ in the resolvent trace.
+
+The arithmetic part starts with the corrected explicit formula.
+On the critical line it is the Fourier transform of a finite
+positive atomic measure. Conversely, boundedness of the kernel
+gives a square-root bound for the prime ramp. Landau's theorem
+turns a one-sided bound into a zero-free half-plane because the
+continued Mellin transform has no real singularity beyond the
+claimed exponent. The Laurent terms at $s=1$ must cancel exactly.
+Fourier averaging then reads each atom's mass directly from the
+arithmetic kernel. The mass, multiplied by $\gamma^2+1/4$, is a
+zero multiplicity; using merely the dimension of the cyclic
+frequency space would lose that information.
+
+For a finite weighted family, a common denominator first produces
+an entire reflection-invariant product. Such a product descends
+through $s(1-s)$, again to order at most one half. Away from the
+central point the quotient identifies two zeros without changing
+their order. At the central point the quadratic local parameter
+halves the order. These local divisor calculations prove both
+necessity and sufficiency of the integrality criterion.
+
+The final obstructions use different growth scales. The ordinary
+determinant in a linear variable would require summability of
+reciprocal zeros, which fails. The prime-weighted determinant does
+have summable eigenvalues, but its zeros grow too sparsely to be
+those of $G$. Positivity and the first trace therefore leave a
+concrete missing identification step.
+
+\section{The xi operators and Li's coefficients}
+
+We first establish all operator normalizations in
+Theorem~\ref{theorem-xi-determinants}.
+
+\begin{proof}[Proof of Theorem~\ref{theorem-xi-determinants}]
+Write a zero of $\xi$ as $\rho=\beta+i\tau$, and put
+$\gamma=(\rho-1/2)/i=\tau+i(1/2-\beta)$. Thus
+$|\Im\gamma|<1/2$, and the reflection $\rho\mapsto1-\rho$
+corresponds to $\gamma\mapsto-\gamma$. There is no zero at
+$\gamma=0$. On dyadic height ranges, \eqref{eq-zero-count} gives
+$O(2^k(k+1))$ zeros and $|\gamma|\gg2^k$. Hence
+$\sum_j|\gamma_j|^{-2}<\infty$. The diagonal $B$ is therefore
+normal and trace class.
+
+Evenness gives an entire $G$ of order at most $1/2$, with $G(0)=1$.
+Its zeros are $\gamma_j^2$, with exactly the listed multiplicities;
+the map is locally unramified at each nonzero $\gamma_j$.
+Consequently $G$ has minimal exponential type and summable
+reciprocal zeros. The normalized genus-zero theorem
+\citep[Theorem 4.1, pp.~257--258]{Simon1977} gives
+$G(w)=\prod_j(1-w/\gamma_j^2)$.
+The Fredholm product theorem, Paper XIV, Theorem~A, identifies this
+with $\det(I-wB)$.
+
+An enumeration by $j\geq1$ gives the real orthonormal sine basis
+$\phi_j(x)=\sqrt2\sin(\pi jx)$ of $L^2(0,1)$. The series
+$K(x,y)=\sum_j\gamma_j^{-2}\phi_j(x)\phi_j(y)$ converges
+absolutely and uniformly on $[0,1]^2$, because $|\phi_j|\leq\sqrt2$.
+For $f\in L^2(0,1)\subset L^1(0,1)$, uniform convergence permits
+termwise integration. Thus
+\[
+ \int_0^1K(x,y)f(y)\,dy
+  =\sum_j\gamma_j^{-2}\phi_j(x)\langle\phi_j,f\rangle.
+\]
+This is precisely the unitary image of $B$.
+
+The diagonal $I+B/4$ has no zero entry: a zero entry would give
+$\gamma=\pm i/2$, hence a zero of $\xi$ at $0$ or $1$. Its entries
+tend to $1$, so its inverse is bounded. Therefore
+\[
+ Ce_j=\frac1{\gamma_j^2+1/4}e_j
+     =\frac1{\rho_j(1-\rho_j)}e_j
+\]
+is normal and trace class. With $v=s(1-s)$, multiplicativity of
+Fredholm determinants gives
+\[
+ \det(I-vC)
+ =\frac{\det(I+(s-1/2)^2B)}{\det(I+B/4)}
+ =\frac{\xi(s)}{\xi(0)}=2\xi(s).
+\]
+The logarithmic derivative of the locally normally convergent
+product proves \eqref{eq-xi-resolvent}, as a meromorphic identity.
+
+If $B\geq0$, every $\gamma_j^{-2}$ is positive real, so every
+$\gamma_j$ is real; the converse is immediate. If $0\leq C\leq4I$,
+each nonzero eigenvalue $c$ satisfies $c^{-1}\geq1/4$. For
+$\rho=\beta+i\tau$, the imaginary part of $\rho(1-\rho)$ is
+$\tau(1-2\beta)$. Nonreal zeros have $\tau\ne0$, so its reality
+forces $\beta=1/2$. Conversely the critical line gives
+$c=(\tau^2+1/4)^{-1}\in(0,4)$. This proves the equivalences.
+Every diagonal value of $B$ is nonzero, so $B$ is injective.
+Infinitely many of its values tend to zero by
+\eqref{eq-zero-count}. The unit eigenvectors then rule out
+$B\geq\varepsilon I$ and exhibit $0$ as a spectral limit point.
+
+For sufficiently small $w$, every $T\in\Sone$ satisfies
+\[
+ \log\det(I-wT)=-\sum_{n\geq1}\frac{w^n}{n}\Tr(T^n).
+\]
+Equality of determinants therefore gives equality of all power
+traces. Under the Riemann hypothesis these are
+$\sum_j\gamma_j^{-2n}>0$. To see why this is not positivity of
+$T$, let $N$ on $\mathbb C^2$ have matrix
+$\left(\begin{smallmatrix}0&1\\0&0\end{smallmatrix}\right)$.
+Then $T=B\oplus N$ is trace class, has the same determinant and
+power traces, and is not self-adjoint. This construction is
+unaffected by any repetitions among the zeros.
+\end{proof}
+
+\begin{proposition}[Li coefficients as trace polynomials]
+\label{proposition-li-traces}
+For $n\geq1$ define
+\[
+ \lambda_n=\left.\frac1{(n-1)!}\frac{d^n}{ds^n}
+                   (s^{n-1}\log\xi(s))\right|_{s=1},\qquad
+ P_n(x)=2-2T_n(1-x/2),
+\]
+where $T_n$ is the Chebyshev polynomial of the first kind. Then
+\[
+ \lambda_n=\Tr P_n(C)=\Tr\bigl(2I-2T_n(I-C/2)\bigr).
+\]
+The expression inside the last trace is one trace-class polynomial;
+the two terms are not traced separately. Under the Riemann
+hypothesis $P_n(C)\geq0$ and $\lambda_n>0$.
+\end{proposition}
+\begin{proof}
+We use the known paired-zero formula for $\lambda_n$ in
+\citet[equations (1), (7)--(9)]{Voros2006}. For a pair
+$\rho,1-\rho$, set $q=1-1/\rho$ and $c=[\rho(1-\rho)]^{-1}$.
+The second zero contributes $q^{-1}$, and
+$q+q^{-1}=2-c$. The polynomial identity
+$q^n+q^{-n}=2T_n((q+q^{-1})/2)$ shows that this pair contributes
+$P_n(c)$. Since $P_n(0)=0$, $P_n(C)$ is trace class and the sum
+converges absolutely. This proves the stated reformulation of
+Voros's identity, without assuming simplicity.
+
+Under the Riemann hypothesis, $0<c<4$ and
+$1-c/2\in[-1,1]$, where $|T_n|\leq1$. Every diagonal value
+$P_n(c)$ is nonnegative. Furthermore $P_n'(0)=n^2>0$, so
+$P_n(c)>0$ for all sufficiently small positive $c$. There are
+infinitely many zeros by \eqref{eq-zero-count}; their $c$ values
+tend to zero. Thus the trace is strictly positive.
+\end{proof}
+
+For example $P_1(x)=x$ and $P_2(x)=4x-x^2$, so
+$\lambda_1=\Tr C$ and $\lambda_2=4\Tr C-\Tr C^2$.
+These equalities illustrate why the polynomial's vanishing
+constant term matters on an infinite-dimensional Hilbert space.
+
+\begin{example}[Positive power traces without positivity]
+\label{example-positive-power-traces}
+On $\mathbb C^2$, the self-adjoint operator
+$T=\operatorname{diag}(1,-1/2)$ is not positive, but
+$\Tr(T^n)=1+(-1/2)^n>0$ for every integer $n\geq1$.
+Indeed its second coordinate has negative quadratic form,
+whereas the displayed trace is at least $1-2^{-n}>0$.
+Its determinant is $(1-w)(1+w/2)$, so it has the
+negative zero $w=-2$ as well as the positive zero $w=1$.
+For $|w|<1$ its negative logarithm has the convergent
+series $\sum_{n\geq1}(1+(-1/2)^n)w^n/n$, all of whose
+coefficients are positive. A positive-real first
+singularity therefore does not locate every spectral
+zero. A cohomological no-cancellation argument would
+need its degree, weight and factorization hypotheses
+separately; none is furnished by these coefficient signs.
+Thus even reality of the spectrum and positivity of every
+power trace do not imply positivity of the operator.
+\end{example}
+
+\section{The arithmetic cosine kernel}
+
+This section derives the kernel from the prime ramp and proves
+Theorem~\ref{theorem-arithmetic-kernel}, including the multiplicity
+statement.
+
+\begin{proposition}[The normalized explicit formula]
+\label{proposition-explicit-kernel}
+With distinct zeros $\rho$ and multiplicities $N_\rho=\ord_\rho\xi$,
+\begin{align}
+ G_\zeta(X)&=b(X)+\sum_\rho
+                 \frac{N_\rho X^\rho}{\rho(1-\rho)},\quad X\geq1,
+                 \label{eq-explicit-ramp}\\
+ k(t)&=\sum_\rho\frac{N_\rho e^{(\rho-1/2)t}}{\rho(1-\rho)},
+                 \quad t\in\mathbb R.\label{eq-k-spectral}
+\end{align}
+Both sums converge absolutely and locally uniformly. In particular
+$k$ is continuous, real and even, and
+\begin{equation}\label{eq-k0}
+ k(0)=2+\gamma_E-\log(4\pi)=2\Tr C=2\lambda_1.
+\end{equation}
+If $A$ is maximal diagonal multiplication by the possibly complex
+$\gamma_j$ used in Theorem~\ref{theorem-xi-determinants}, then
+$\cos(tA)$ is bounded for real $t$ and
+$k(t)=2\Tr(C\cos(tA))$, without assuming the Riemann hypothesis.
+Its domain is $\{v:\sum_j|\gamma_j|^2|v_j|^2<\infty\}$; it
+is normal. Equivalently,
+$G_\zeta(X)=b(X)+2\sqrt X\Tr(C\cos(A\log X))$ for $X\geq1$.
+Moreover $\log(4\pi)-1\leq b(X)<\log(2\pi)$ for finite
+$X\geq1$. Under the Riemann hypothesis,
+$|G_\zeta(X)-b(X)|\leq2\lambda_1\sqrt X$.
+\end{proposition}
+\begin{proof}
+Write $\psi(X)=\sum_{n\leq X}\Lambda(n)$ and
+$\widetilde\psi(X)=\sum_{n\leq X}\Lambda(n)/n$ as in
+\citet[p.~113]{Ramare2013}. The corrected Lemma~2.1 states, for
+$X>1$,
+\[
+ \widetilde\psi(X)=\log X-\gamma_E+\frac{\psi(X)-X}{X}
+ -\sum_\rho\frac{N_\rho X^{\rho-1}}{\rho(\rho-1)}
+ +\frac{B(X)}X,
+\]
+where
+\[
+ B(X)=\log(2\pi)+\tfrac12\log(1-X^{-2})
+       +\tfrac12\left(X\log\frac{X+1}{X-1}-2\right).
+\]
+Expanding the two logarithms in powers of $X^{-1}$ gives
+$B(X)=b(X)$ for $X>1$. Multiplication by $X$ and subtraction of
+$\psi(X)$ give \eqref{eq-explicit-ramp} with exactly the signs
+in \eqref{eq-prime-ramp}. The zero count implies
+$\sum_\rho N_\rho/|\rho(1-\rho)|<\infty$. Since
+$0<\Re\rho<1$, this proves absolute local uniform convergence
+on $X\geq1$. Each summand of the finite prime ramp is continuous
+at $X=n$, because its new term is zero there. Thus the identity
+extends to $X=1$.
+
+For $t\geq0$, \eqref{eq-k-spectral} follows directly; reflection
+of the zero multiset proves the same expression for $t<0$ and
+its evenness. Conjugation symmetry makes it real.
+Finally
+\[
+ \sum_{n\geq1}\frac1{2n(2n+1)}=1-\log2,
+ \qquad b(1)=\log(4\pi)-1,
+\]
+where the first equality is the convergent alternating harmonic
+sum after pairing terms. As $G_\zeta(1)=1+\gamma_E$, this gives
+the first equality in \eqref{eq-k0}. At $t=0$, pairing the zeros
+in \eqref{eq-k-spectral} gives $2\Tr C$. Proposition
+\ref{proposition-li-traces} with $n=1$ proves the last equality.
+More generally the same pairing gives $2\Tr(C\cos(tA))$.
+The bound $|\Im\gamma_j|<1/2$ implies
+$|\cos(t\gamma_j)|\leq e^{|t|/2}$, so this diagonal cosine is
+bounded and its product with $C$ is trace class. This also
+justifies the trace formula without a self-adjointness hypothesis.
+Testing the adjoint on the coordinate vectors shows that
+$A^*$ has diagonal $\overline\gamma_j$ on the same weighted
+domain. This gives closedness and normality of $A$.
+The nonnegative terms subtracted in \eqref{eq-b} decrease
+as $X$ increases, and their sum is strictly positive for
+finite $X$, proving both bounds for $b$. Under the
+Riemann hypothesis, $C\geq0$ and the self-adjoint $A$
+has $\|\cos(tA)\|\leq1$; its diagonal trace is bounded
+in modulus by $\Tr C=\lambda_1$. The cosine formula
+then gives the square-root bound.
+\end{proof}
+
+\begin{proposition}[A one-sided prime-ramp criterion]
+\label{proposition-one-sided-ramp}
+Let $0<\theta<1$. Either eventual inequality
+\[
+ G_\zeta(X)\geq-KX^\theta
+ \quad\hbox{or}\quad
+ G_\zeta(X)\leq KX^\theta
+\]
+for a finite $K\geq0$ excludes every zero $\rho$ with
+$\Re\rho>\theta$.
+\end{proposition}
+\begin{proof}
+Termwise integration in the absolutely convergent half-plane
+$\Re s>1$ gives
+\begin{equation}\label{eq-ramp-mellin}
+ H(s):=\int_1^\infty G_\zeta(X)X^{-s-1}\,dX
+ =-\frac{\zeta'(s)/\zeta(s)}{s(s-1)}
+   -\frac1{(s-1)^2}+\frac{1+\gamma_E}{s-1}.
+\end{equation}
+Indeed the integral of the $n$th ramp is
+$n^{-s}/[s(s-1)]$. The elementary bound
+$\Lambda(n)\leq\log n$ suffices for the exchanges and gives
+$G_\zeta(X)=O(X\log^2(2X))$.
+
+The right side extends meromorphically to $\Re s>0$. At $s=1$,
+$-\zeta'/\zeta=(s-1)^{-1}-\gamma_E+O(s-1)$, so the double
+and simple poles cancel. There are no other real poles for $s>0$:
+$\zeta$ has no zero on $(0,1)$ and none on $(1,\infty)$.
+At a nonreal zero $\rho$ the residue of $H$ is
+$N_\rho/[\rho(1-\rho)]\ne0$.
+
+Choose the sign so that $KX^\theta\pm G_\zeta(X)$ is eventually
+nonnegative. Adding a bounded function of compact support makes
+it nonnegative everywhere on $[1,\infty)$. With $X=e^u$, its
+Mellin transform is the Laplace transform of a nonnegative,
+locally bounded function. Its continuation has the form
+\[
+ \frac{K}{s-\theta}\pm H(s)+E(s),
+\]
+where $E$ is entire. Its abscissa of convergence $\sigma_c$ is
+at most $1$. If there were a zero with real part $\beta>\theta$,
+its nonremovable pole would imply $\sigma_c\geq\beta$; otherwise
+the integral would be holomorphic at that pole, contrary to
+uniqueness of meromorphic continuation from $\Re s>1$.
+In particular $\sigma_c$ would be finite and greater than
+$\theta$. But the displayed continuation is holomorphic in a
+neighborhood of the real point $\sigma_c$. This contradicts the
+Pringsheim--Landau theorem for a nonnegative Laplace transform
+\citep[Lemma 2.5, p.~5]{PitukLandau}. That known theorem states
+that a finite real abscissa of convergence is a singularity; its
+hypotheses have all been checked here. The same principle in the
+unsmoothed prime-counting setting is explained in
+\citet[\S1, Lemma 1.1]{Rubinstein2026}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{theorem-arithmetic-kernel}]
+Under the Riemann hypothesis, pair the signed ordinates in
+\eqref{eq-k-spectral}. The result is
+\begin{equation}\label{eq-cosine-measure}
+ k(t)=2\sum_{\gamma>0}\frac{m_\gamma\cos(\gamma t)}{\gamma^2+1/4}
+     =\int_{\mathbb R}e^{ixt}\,d\mu_K(x).
+\end{equation}
+The measure is finite and positive by reciprocal-square
+summability. Its Fourier transform is bounded and positive
+definite: every Gram sum is the integral of
+$|\sum_jc_je^{ixt_j}|^2$.
+Conversely, positive definiteness of the $2\times2$ Gram matrix
+implies $|k(t)|\leq k(0)$, so it implies boundedness.
+If $k$ is bounded, \eqref{eq-kernel} and boundedness of $b$ give
+$G_\zeta(X)=O(X^{1/2})$. Proposition
+\ref{proposition-one-sided-ramp} with $\theta=1/2$ excludes zeros
+to the right of the critical line. Reflection excludes zeros to
+the left. This proves the three equivalences.
+
+For the coefficient formula, average \eqref{eq-cosine-measure}:
+\[
+ \frac1{2T}\int_{-T}^T k(t)e^{-i\lambda t}\,dt
+ =\int_{\mathbb R}\frac{\sin(T(x-\lambda))}{T(x-\lambda)}
+                       \,d\mu_K(x),
+\]
+with the quotient interpreted as $1$ at $x=\lambda$.
+The integrand is bounded by $1$ and tends to
+$\mathbf1_{\{\lambda\}}(x)$. Dominated convergence proves
+$a_K(\lambda)=\mu_K(\{\lambda\})$.
+This also proves uniqueness among finite positive Fourier
+measures without any continuous-spectrum assumption: another
+such measure has the same mass at every atom just computed, and
+these masses already sum to its total mass $k(0)$. No residual
+mass remains. Realness and evenness, followed by $X=e^t$, give
+the equivalent formula
+\begin{equation}\label{eq-arithmetic-mass}
+ a_K(\lambda)=\lim_{Y\to\infty}\frac1{\log Y}
+ \int_1^Y(G_\zeta(X)-b(X))X^{-3/2}\cos(\lambda\log X)\,dX.
+\end{equation}
+For $\lambda\in\Gamma_K$ it follows from the explicit measure,
+and not from abstract positive definiteness, that
+$(\lambda^2+1/4)a_K(\lambda)=m_\lambda\in\mathbb Z_{>0}$.
+
+To describe the cyclic space precisely, start with formal vectors
+$e_t$, identify zero-norm vectors for the Gram form
+$\langle e_u,e_v\rangle=k(v-u)$, and complete. The map
+$e_t\mapsto(x\mapsto e^{ixt})$ is isometric into $L^2(\mu_K)$.
+Its range is dense. Indeed, if $f$ is orthogonal to every such
+exponential, the finite complex atomic measure
+$\overline f\,d\mu_K$ has zero Fourier transform; it is finite
+by Cauchy--Schwarz. The same averaging calculation recovers each
+of its atom masses as zero, so $f=0$ almost everywhere.
+Translations become multiplication by $e^{ixt}$. Their
+self-adjoint generator is maximal multiplication by $x$, on
+$\{f:xf\in L^2(\mu_K)\}$. This domain follows directly from
+the difference quotient: dominated convergence proves the
+derivative on that domain, and Fatou's lemma proves necessity
+when an $L^2$ derivative exists.
+
+There is exactly one dimension at each distinct signed atom,
+regardless of its mass. The positive-frequency generator thus
+has one eigenvector of eigenvalue $\lambda$ for each
+$\lambda\in\Gamma_K$. Its inverse square is trace class and
+has determinant
+\[
+ G_{\mathrm{red}}(w)=\prod_{\lambda\in\Gamma_K}(1-w/\lambda^2).
+\]
+It equals $G$ exactly when every $m_\lambda=1$, by comparison
+of the orders of the nonzero zeros. On the full signed space
+the corresponding determinant is $G_{\mathrm{red}}(w)^2$.
+
+On $H_K$ the maximal domain of $A_K$ is
+\[
+ \left\{(v_\lambda):\sum_\lambda\lambda^2\|v_\lambda\|^2
+                                       <\infty\right\}.
+\]
+The block dimensions $m_K(\lambda)$ now give the full zero
+multiplicities. The operators $B_K,C_K$ are positive trace
+class by the same convergent sums as before, and
+\[
+ B_K=C_K(I-C_K/4)^{-1}.
+\]
+The inverse is bounded: there is a positive lower bound on
+$\Gamma_K$, since zeros are discrete and $\xi(1/2)\ne0$;
+hence the eigenvalues of $C_K$ are uniformly less than $4$.
+The trace formulas follow from \eqref{eq-cosine-measure} and
+\eqref{eq-k0}; the determinants follow by comparing the
+diagonals with those in Theorem~\ref{theorem-xi-determinants}.
+The full-multiplicity diagonal construction is unique up to
+unitary identification of the fibers, which have the prescribed
+eigenvalues and dimensions. It is a separate construction from
+the cyclic space.
+
+Finally, suppose $k(t)\to0$ as $|t|\to\infty$. Continuity then
+makes it bounded, and the already proved equivalence gives the
+Riemann hypothesis. But a bounded function tending to zero has
+zero Fourier--Ces\`aro coefficient at every frequency, whereas
+$a_K(\gamma)=m_\gamma/(\gamma^2+1/4)>0$ for any zero. There
+are zeros by \eqref{eq-zero-count}. This contradiction proves
+the unconditional nondecay assertion.
+\end{proof}
+
+\begin{proposition}[Cyclic traces and the signed realization]
+\label{proposition-cyclic-traces}
+Under the equivalent conditions of Theorem
+\ref{theorem-arithmetic-kernel}, let $A_{\rm cyc}$ and $U_t$ be
+the generator and translations on $L^2(\mu_K)$. Multiplication
+by $a_K(\lambda)$ defines a positive trace-class operator $D_K$,
+and
+\[
+ k(t)=\langle1,U_t1\rangle=\Tr(D_KU_t).
+\]
+For a trace-class $f(A_{\rm cyc})$ its ordinary trace is the sum
+of $f(\lambda)$ over distinct signed atoms, each counted once.
+Reflection-even restriction of $A_{\rm cyc}^{-2}$ has determinant
+$G_{\rm red}$.
+
+Alternatively put $\mathbb C^{m_K(|\lambda|)}$ at every signed
+atom and let $\widetilde A$ multiply that fiber by $\lambda$.
+The vector with every coordinate equal to
+$(\lambda^2+1/4)^{-1/2}$ has matrix coefficient $k(t)$ for
+$e^{it\widetilde A}$. Its cyclic space has one constant-vector
+line in each fiber. The determinant of $\widetilde A^{-2}$ is
+$G^2$; restriction to one sign or to the reflection-even
+subspace gives a unitary copy of $B_K$ and determinant $G$.
+\end{proposition}
+\begin{proof}
+The normalized atom indicators form an orthonormal basis of
+$L^2(\mu_K)$. On it, $D_K$ has eigenvalues $a_K(\lambda)>0$
+with sum $k(0)$, and $U_t$ has eigenvalues $e^{i\lambda t}$.
+This proves the weighted trace formula and the unweighted
+ordinary trace assertion. Reflection pairs the two one-dimensional
+atoms at $\lambda$ and $-\lambda$; their even line contributes
+one eigenvalue $\lambda^{-2}$ to the inverse square.
+
+In the enlarged signed space the proposed vector has squared
+norm $\sum_{\lambda}m_K(|\lambda|)/(\lambda^2+1/4)=k(0)$.
+Its matrix coefficient is the absolutely convergent zero sum.
+Fourier averaging isolates its constant-vector direction at
+each atom, and no translate has any component orthogonal to
+that direction. Thus these directions give exactly its cyclic
+space. The inverse square has each eigenvalue $\lambda^{-2}$
+with multiplicity $2m_K(\lambda)$, whereas either one-sign or
+even restriction has multiplicity $m_K(\lambda)$. These
+diagonal counts prove the determinant statements. The signed
+generator itself exchanges the even and odd subspaces; it is
+the inverse square, not the generator, that restricts to the
+even subspace.
+\end{proof}
+
+\begin{proposition}[The two-indicator Weil form]
+\label{proposition-weil-indicators}
+For $t\in\mathbb R$, let
+$q_t(x)=e^{-t/2}\mathbf1_{(0,e^t]}(x)$, $x>0$.
+On their finite complex linear span define the Mellin transform
+$\mathcal Mf(s)=\int_0^\infty f(x)x^s\,dx/x$ for $\Re s>0$
+and the sesquilinear form
+\[
+ W(f,h)=\sum_\rho N_\rho\,
+       \overline{\mathcal Mf(1-\overline\rho)}\,
+       \mathcal Mh(\rho).
+\]
+The sum is absolutely convergent and $W(q_u,q_v)=k(v-u)$.
+For real $\eta$, $X=e^t\geq1$ and $a=X^{\eta-1/2}$,
+\begin{align*}
+ W(q_0\pm aq_{-t},q_0\pm aq_{-t})
+ &=2\lambda_1(1+X^{2\eta-1})\\
+ &\quad{}\pm2X^{\eta-1}(G_\zeta(X)-b(X)).
+\end{align*}
+In particular,
+\begin{align*}
+ W(q_0+aq_{-t},q_0+aq_{-t})\geq0
+ &\iff G_\zeta(X)\geq b(X)-\lambda_1(X^{1-\eta}+X^\eta),\\
+ W(q_0-aq_{-t},q_0-aq_{-t})\geq0
+ &\iff G_\zeta(X)\leq b(X)+\lambda_1(X^{1-\eta}+X^\eta).
+\end{align*}
+At $X=1$ the two quadratic values are $8\lambda_1$ and $0$.
+Thus positivity of this specified Weil form is equivalent to
+positive definiteness of $k$ on the finite span.
+Under the Riemann hypothesis, $A$ is self-adjoint and, for
+$F_\pm=I\pm ae^{itA}$, the same value is
+$2\Tr(CF_\pm^*F_\pm)=2\|F_\pm C^{1/2}\|_2^2$.
+\end{proposition}
+\begin{proof}
+Direct integration gives
+$\mathcal Mq_t(s)=e^{(s-1/2)t}/s$. Consequently the summand in
+$W(q_u,q_v)$ is
+$N_\rho e^{(\rho-1/2)(v-u)}/[\rho(1-\rho)]$.
+Absolute convergence follows from the proof of Proposition
+\ref{proposition-explicit-kernel}; finite linear combinations
+preserve it. This proves the Gram identity with the stated
+inner-product convention. Expanding the two-indicator form
+gives $k(0)(1+a^2)\pm2ak(t)$, and
+\eqref{eq-kernel}--\eqref{eq-k0} give the displayed formula,
+also at $X=1$. If $a$ is complex, the correct expression is
+$k(0)(1+|a|^2)\pm2\Re(a)k(t)$ instead. The Gram identity proves
+the final equivalence.
+The two inequalities follow by dividing the real-amplitude
+formula by $2X^{\eta-1}>0$. At $X=1$, the two vectors are
+$2q_0$ and zero, proving the endpoint values directly.
+Under the Riemann hypothesis, $1-\overline\rho=\rho$, so
+$W(f,f)=\sum_\rho N_\rho|\mathcal Mf(\rho)|^2$.
+Also $F_\pm^*F_\pm=(1+a^2)I\pm2a\cos(tA)$ for the real
+$a$ in the statement. The trace formula just proved and
+the trace-class cyclic identity give the stated
+Hilbert--Schmidt norm, since $C^{1/2}$ is Hilbert--Schmidt.
+\end{proof}
+
+The form just defined is completely specified by its Mellin
+normalization. It does not identify an unspecified historical
+symbol $W$ merely because that symbol also occurs beside a
+positivity assertion.
+
+\section{Finite weighted completed families}
+\label{sec-weighted-family}
+
+We now prove the divisor assertion of
+Theorem~\ref{theorem-weighted-family} and explain its application
+to primitive Dirichlet characters.
+
+\begin{proof}[Proof of Theorem~\ref{theorem-weighted-family}]
+The product $F_i(s)F_i^\vee(s)$ is invariant under reflection,
+by the two functional equations and
+$\epsilon_i\epsilon_i^\vee=1$. Hence $P_M(1-s)=P_M(s)$ and
+$P_M(0)=1$. It is entire of order at most one. In the local
+variable $u=s-1/2$ it is even, so there is an entire function
+$f_M$ satisfying
+\[
+ f_M(v)=P_M(s),\qquad v=s(1-s)=1/4-u^2.
+\]
+Even Taylor series give entireness at the branch value $1/4$;
+away from it the two inverse branches agree by reflection.
+For each $v$ choose a root with
+$|s|\leq1/2+\sqrt{|v|+1/4}$. The growth of $P_M$ implies that
+$f_M$ has order at most $1/2$, and $f_M(0)=1$.
+
+For clarity, reciprocal summability here does not assume a
+Riemann--von Mangoldt asymptotic for the other functions.
+Choose $p$ with $1/2<p<1$. The growth bound for $f_M$ and
+Jensen's formula give $n(r)=O(r^p)$ for its zero count; the
+bound follows by comparing the Jensen integral at $2r$ with
+$n(r)\log2$. Summing on dyadic annuli gives
+$\sum_v\ord_v(f_M)/|v|<\infty$.
+The normalized genus-zero theorem
+\citep[Theorem 4.1]{Simon1977} therefore gives
+\[
+ f_M(v)=\prod_j(1-v/v_j),
+\]
+with zeros repeated according to multiplicity. Define $C_M$
+diagonally by the entries $v_j^{-1}$. It is normal and trace
+class and has determinant $f_M$.
+
+At a noncentral zero $\rho$, the derivative of $s(1-s)$ is
+$1-2\rho\ne0$. Thus the corresponding order of $f_M$ is
+$MS_\rho$, the order of $P_M$ at either member of the
+reflection pair. At the central point, evenness makes that
+order even; since $v-1/4=-u^2$, the order of $f_M$ is
+$MS_{1/2}/2$. This proves all multiplicities and their
+integrality. Differentiating the product gives
+\eqref{eq-family-resolvent}. At the central point one must
+keep the factor $2s-1$: a block of dimension $r$ with
+eigenvalue $4$ contributes
+\[
+ \frac{2s-1}{M}\frac{4r}{1-4s(1-s)}
+       =\frac{2r/M}{s-1/2},
+\]
+whose residue is $S_{1/2}$ as required.
+
+Positive weights ensure that a zero of any member of the
+family is a zero of the product, with no cancellation. If all
+zeros lie on the critical line, then
+$[\rho(1-\rho)]^{-1}=(1/4+(\Im\rho)^2)^{-1}\in(0,4]$.
+Conversely, for $\rho=\beta+i\tau$, the imaginary part of
+$\rho(1-\rho)$ is $\tau(1-2\beta)$. A positive reciprocal
+forces either $\beta=1/2$ or $\tau=0$. In the latter case an
+off-center $\beta\in(0,1)$ has
+$\beta(1-\beta)<1/4$, whose reciprocal exceeds $4$. The
+upper bound therefore excludes it.
+
+Suppose an ordinary determinant $D$ has the logarithmic
+derivative in the theorem. The residue of a logarithmic
+derivative at a zero is its nonnegative integral order.
+Composition with $s(1-s)$ preserves that order off the
+central point and doubles it at the central point. Its
+residues must equal $S_\rho$, proving necessity of the
+integrality conditions. It also follows that $D$ cannot
+have additional zeros: each complex $v$ has a preimage
+under the quadratic map, and an extra zero would give an
+extra pole with positive integral residue.
+
+The central obstruction is visible with a single additional
+pair $F_1(s)=s-1/2$, $F_1^\vee(s)=1/2-s$ and weight
+$\alpha_1=1$. Its normalized pair product is
+$1-4s(1-s)$, but $S_{1/2}=1$ because $F_0(1/2)\ne0$.
+Thus no ordinary determinant represents $L$ with multiplier
+one, although this central residue is an integer. The
+multiplier $M=2$ gives one central eigenvalue $4$; its
+quadratic pullback has zero order two, as required.
+
+Conversely, suppose those conditions hold. For every
+noncentral reflection pair use $[\rho(1-\rho)]^{-1}$ with
+multiplicity $S_\rho$, and use $4$ with multiplicity
+$S_{1/2}/2$. This defines a trace-class diagonal operator
+$T$, since its reciprocal-zero mass is $1/M$ times that
+of $C_M$. Its normalized product satisfies
+$\det(I-vT)^M=f_M(v)$, by the products just proved.
+Logarithmic differentiation after composition proves the
+desired identity for $L$.
+
+All $S_\rho$ have denominators dividing one common finite
+integer, because only finitely many rational weights occur.
+The same is true after central halving. An integer multiplier
+is admissible exactly when it clears every such denominator;
+its least possible value is their least common multiple.
+Only finitely many different denominators can occur, so this
+least common multiple is finite even when the zero set is
+infinite. For weights $1$ and $1/d$, $M=2d$ gives integral
+$b_i$ and hence an admissible product.
+
+Finally expand near $v=0$:
+\[
+ \frac1M\Tr(C_M(I-vC_M)^{-1})
+   =\frac{\Tr C_M}{M}+v\frac{\Tr C_M^2}{M}+\cdots,
+\]
+whereas replacing $C_M$ by $C_M/M$ gives coefficient
+$\Tr C_M^2/M^2$ at $v$. A nonzero positive trace-class
+operator has $\Tr C_M^2>0$. The two series differ when
+$M>1$, proving the last assertion.
+\end{proof}
+
+\begin{corollary}[Inverse-closed families]
+\label{corollary-inverse-family}
+Suppose $I$ has an involution $i\mapsto i^\vee$,
+$F_i^\vee$ is a nonzero scalar multiple of $F_{i^\vee}$,
+and $\alpha_{i^\vee}=\alpha_i$. Then
+\[
+ S_\rho=\ord_\rho F_0+\sum_{i\in I}\alpha_i\ord_\rho F_i,
+ \qquad
+ L=F_0'/F_0+\sum_{i\in I}\alpha_iF_i'/F_i.
+\]
+\end{corollary}
+\begin{proof}
+Reindex each term involving $i^\vee$ by the involution.
+The constant scalar factors disappear from orders and
+logarithmic derivatives, and the invariant weights make
+the two half-sums equal.
+\end{proof}
+
+\subsection{Primitive Dirichlet families and the scalar endpoint}
+\label{sec-character-family}
+
+For a primitive nonprincipal Dirichlet character $\chi$ of
+conductor $q$, choose $\kappa\in\{0,1\}$ with
+$\chi(-1)=(-1)^\kappa$ and use the
+completion
+\[
+ F_\chi(s)=(q/\pi)^{(s+\kappa)/2}
+            \Gamma((s+\kappa)/2)L(s,\chi).
+\]
+The dual is $F_{\overline\chi}$. The classical functional
+equation gives reciprocal root numbers for the pair
+\citep[\S25.15(i), equations (25.15.5)--(25.15.6)]{DLMF}.
+These are entire functions with nonvanishing values at $0,1$;
+all their zeros lie in the open critical strip. Nonvanishing
+at $1$ and on its boundary is as in
+\citet[Theorems 3.8, 3.10 and 3.11]{KedlayaANT}, and reflection
+gives the other boundary. The theta-integral argument in
+\citet[\S\S6.1--6.2]{KedlayaANT} also supplies their order
+bound. Explicitly, if
+\[
+ \vartheta_\chi(t)=\sum_{n\in\mathbb Z}
+              n^\kappa\chi(n)e^{-\pi n^2t/q},
+\]
+the usual split integral is
+\begin{align*}
+ F_\chi(s)&=\tfrac12\int_1^\infty
+       \vartheta_\chi(t)t^{(s+\kappa)/2}\,\frac{dt}{t}\\
+ &\quad+\tfrac{\epsilon_\chi}{2}\int_1^\infty
+       \vartheta_{\overline\chi}(t)t^{(1-s+\kappa)/2}\,
+                                                 \frac{dt}{t}.
+\end{align*}
+Both theta series are $O(e^{-ct})$ on $t\geq1$ for some
+$c>0$. On $|s|\leq r$ the integrals are bounded by gamma
+integrals of index $O(r)$, hence by $\exp(O(r\log(r+2)))$.
+This verifies the order-at-most-one hypothesis used here.
+
+For a finite family $I$ of such characters with positive
+rational weights $\alpha_\chi$, define the complex prime ramp
+and its real weighted sum by
+\begin{align}
+ G_\chi(X)&=\sum_{n\leq X}\Lambda(n)\chi(n)(X/n-1)
+       +\frac{L'}L(1,\chi)X,\label{eq-character-ramp}\\
+ G_I(X)&=G_\zeta(X)+\sum_{\chi\in I}\alpha_\chi\Re G_\chi(X).
+\end{align}
+Let $L_I(s)$ be \eqref{eq-family-L} for these completions, and put
+\begin{align*}
+ A_\zeta(s)&=\frac1s+\frac1{s-1}-\tfrac12\log\pi
+                               +\tfrac12\psi_\Gamma(s/2),\\
+ A_\chi(s)&=\tfrac12\log(q/\pi)
+                    +\tfrac12\psi_\Gamma((s+\kappa)/2),\\
+ A_I(s)&=A_\zeta(s)+\sum_{\chi\in I}\frac{\alpha_\chi}{2}
+                         (A_\chi(s)+A_{\overline\chi}(s)),\\
+ b_I&=1+\gamma_E+\sum_{\chi\in I}\frac{\alpha_\chi}{2}
+           \left(\frac{L'}L(1,\chi)+\frac{L'}L(1,\overline\chi)\right),
+\end{align*}
+where $\psi_\Gamma=\Gamma'/\Gamma$.
+
+\begin{proposition}[The weighted scalar transform]
+\label{proposition-character-transform}
+For $\Re s>1$,
+\begin{align}
+ \Phi_I(s)&:=\int_1^\infty G_I(X)X^{-s-1}\,dX\notag\\
+ &=\frac{A_I(s)-L_I(s)}{s(s-1)}
+              -\frac1{(s-1)^2}+\frac{b_I}{s-1}\notag\\
+ &=\frac{A_I(s)-\frac{2s-1}{M}
+            \Tr(C_M(I-s(1-s)C_M)^{-1})}{s(s-1)}
+              -\frac1{(s-1)^2}+\frac{b_I}{s-1}.
+              \label{eq-character-resolvent}
+\end{align}
+At a zero $\rho$ in the open strip its continued meromorphic
+transform has residue $S_\rho/[\rho(1-\rho)]\ne0$.
+The residue is positive real when $\rho$ is real; no such
+real-order assertion is made for a nonreal pole.
+\end{proposition}
+\begin{proof}
+Absolute convergence of the Dirichlet logarithmic-derivative
+series and of the ramp integrals gives
+\[
+ \int_1^\infty G_\chi(X)X^{-s-1}\,dX
+ =-\frac{L'/L(s,\chi)}{s(s-1)}
+                  +\frac{L'/L(1,\chi)}{s-1}.
+\]
+For real $X$, conjugation of the character conjugates
+$G_\chi(X)$, including its constant term. Thus its real part
+is half the sum of the two dual ramps. Add these formulas
+to \eqref{eq-ramp-mellin}, and use
+$F_\chi'/F_\chi=A_\chi+L'/L(\cdot,\chi)$ and
+$F_0'/F_0=A_\zeta+\zeta'/\zeta$. This proves the first two
+lines, while Theorem~\ref{theorem-weighted-family} proves
+the last. In the open strip the gamma logarithmic derivatives
+have no poles, and $s(s-1)\ne0$. The residue of $L_I$ is
+$S_\rho>0$, because all weights are positive and at least one
+multiplicity is positive. The stated residue and its
+qualifications follow.
+\end{proof}
+
+The exact finite family appearing in Alp\"oge's original
+development is a useful specialization, not an extra
+operator hypothesis. Its structure \texttt{KSet} has a finite
+set of primitive characters containing the unit and closed
+under inverse. An optional distinguished character is odd
+and real. For a level integer $o\geq0$, its nonunit weights
+are $1$ on that distinguished character, when present, and
+$1/(3o+1)$ on the others. The unit has weight $1$.
+These are the definitions \texttt{Level.Nt}, \texttt{Level.wt}
+and \texttt{Level.Gm}, and the construction
+\texttt{level\_family} in the pinned original source
+\citep{Alpoge2026OriginalLean}. The precise source locators are
+\texttt{PrimePairSizeCondition}, definitions \texttt{PChar}
+and \texttt{KSet}; \texttt{ExplicitFormulaErrorOfHostConditions},
+definitions \texttt{Level.wt} and \texttt{Level.Gm}; and
+\texttt{PrimitiveCosets/LevelFamily}, theorem
+\texttt{level\_family}.
+
+A real character is self-inverse. Consequently the optional
+distinguished weight cannot occur on just one member of a
+nontrivial inverse pair, and all weights are inverse-invariant.
+Corollary~\ref{corollary-inverse-family} applies, and
+$M=2(3o+1)$ is sufficient. General \texttt{CharFamily} has
+positivity and admissibility hypotheses but does not itself
+require primitive characters or inverse closure; those
+properties belong to this specialization.
+The original declarations \texttt{mellin\_Gchi\_of\_ne\_one}
+and \texttt{mellin\_Gchi\_modOne}, in the respective
+\texttt{LandauTheorems} files, state exactly the Mellin
+normalizations above on $\Re s>1$. The source's zero-free
+endpoint uses a scalar one-sided window bound and a scalar
+meromorphic transform. Positive character weights establish
+noncancellation of the pole numerator. They do not identify
+that scalar function with a positive operator. Equation
+\eqref{eq-character-resolvent} is the separate determinant
+translation proved here.
+
+The closed declarations \texttt{allChi} and \texttt{critAll} in
+\texttt{Supplements/Kernels/MainTheorems} provide the
+Dirichlet zero theorem, with external verification reported
+by \citet{Sutherland2026OriginalRH} and
+\citet{Rubinstein2026OriginalGRH}. Applied as that known input,
+they imply $0\leq C_M\leq4I$ for the primitive Dirichlet
+families just described. The analytic construction itself
+does not establish a theorem for arbitrary Hecke or
+automorphic $L$-functions.
+
+\section{Positive approximations and two obstructions}
+
+This section identifies the additional work required when a
+positive approximation is proposed as an xi determinant.
+
+\begin{proposition}[Positive trace-norm approximation]
+\label{proposition-positive-approximation}
+Suppose positive finite-rank operators $A_N$ on one Hilbert
+space converge in trace norm to $T$. Then $T\geq0$, and for
+$|w|\leq R$,
+\[
+ |\det(I-wA_N)-\det(I-wT)|
+ \leq R\|A_N-T\|_1
+         \exp\!\bigl(R\max(\|A_N\|_1,\|T\|_1)\bigr).
+\]
+The determinants therefore converge locally uniformly. If
+their limit is separately shown to be $G$, the Riemann
+hypothesis follows. Trace-norm convergence alone does not
+make that identification.
+\end{proposition}
+\begin{proof}
+Trace-norm convergence implies operator-norm convergence, so
+\[
+ \langle f,Tf\rangle=\lim_N\langle f,A_Nf\rangle\geq0;
+\]
+self-adjointness passes to the same limit.
+For the determinant bound, interpolate between $A_N$ and
+$T$. The mixed Hilbert-space coefficient estimate of
+\citet[Chapter I, \S2, equations (1)--(4), p.~328;
+Chapter II, \S2, Proposition 1, pp.~346--348]{Groth1956Fredholm},
+recorded in the proof of Paper XIV, Theorem~C,
+bounds the derivative of its degree-$n$
+coefficient by
+$\|A_N-T\|_1 K^{n-1}/(n-1)!$, where
+$K=\max(\|A_N\|_1,\|T\|_1)$; the trace norm of every
+interpolated operator is at most $K$ by convexity. Integrate
+on the unit interval, multiply by $|w|^n$, and sum the
+exponential series. This gives the displayed bound.
+If $\det(I-wT)=G(w)$, every zero of $G$ is the reciprocal
+of a positive eigenvalue. Thus each $\gamma_j^2$ is
+positive real, which makes each $\gamma_j$ real and proves
+the Riemann hypothesis.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{theorem-determinant-obstructions}]
+Suppose first that $\Xi(t)=c\det(I+(t-a)T)$.
+A zero $\gamma$ must be different from $a$, since the
+determinant is $1$ there. It contributes the nonzero
+eigenvalue $1/(a-\gamma)$ of $T$ with the same algebraic
+multiplicity. Every trace-class operator has absolutely
+summable eigenvalues, by Paper XIV, Theorem~A. But the
+zero count \eqref{eq-zero-count} gives, for all sufficiently
+large integers $k$, at least $c_1 2^k k$ zeros with
+$2^k<\Re\gamma\leq2^{k+1}$, counted with multiplicity,
+where $c_1>0$. Since $|\Im\gamma|<1/2$, each of these
+contributes at least $1/(|a|+2^{k+1}+1)$ to the reciprocal
+sum. The contribution of that shell is at least $c_2k$.
+The sum diverges, a contradiction. Finite shifts and
+repeated zeros have both been included in the argument.
+
+For the second assertion, the mutually orthogonal ranges
+of the $P_n$ give a diagonal orthogonal sum, with zero
+action on their common orthogonal complement. Since
+$\Lambda(n)\leq\log n$,
+$\sum_{n\geq2}\Lambda(n)n^{-\sigma}<\infty$ for $\sigma>1$.
+Consequently $A(s)$ is normal and trace class, and
+\[
+ \|A(s)-A_N(s)\|_1
+      =\sum_{n>N}\Lambda(n)n^{-\Re s},\qquad
+ A_N(s)=\sum_{2\leq n\leq N}\Lambda(n)n^{-s}P_n.
+\]
+Its trace is the classical absolutely convergent series
+$-\zeta'(s)/\zeta(s)$, and its determinant is the displayed
+product, by the diagonal Fredholm theorem. Real $s>1$
+makes every coefficient nonnegative.
+
+Let $Z_D(R)$ count zeros of $D_2$ in $|w|\leq R$, with
+multiplicity. They are $n^2/\Lambda(n)$ for
+$\Lambda(n)>0$. The condition $n^2/\Lambda(n)\leq R$
+implies $n^2\leq R\log n$. For large $R$, the increasing
+function $x^2/\log x$ on $x\geq2$ shows that $n<R$;
+then $n\leq\sqrt{R\log R}$. Thus
+\[
+ Z_D(R)=O(\sqrt{R\log R}).
+\]
+The zeros of $G$ are $\gamma_j^2$, with one representative
+having $\Re\gamma_j>0$ from each reflection pair. Because
+$|\Im\gamma_j|<1/2$, the count in $|\gamma_j^2|\leq R$
+is bracketed by $N(\sqrt{R-1/4})$ and $N(\sqrt R)$.
+Equation~\eqref{eq-zero-count} therefore gives
+\[
+ Z_G(R)=\frac{\sqrt R}{4\pi}\log R+O(\sqrt R).
+\]
+Multiplying the variable of $D_2$ by a fixed nonzero scalar
+preserves its smaller order of zero count. Multiplication
+by a zero-free entire function changes no zeros or their
+multiplicities. The two counts are incompatible, proving
+the second obstruction.
+\end{proof}
+
+The counterexample uses only orthogonal rank-one
+projections. A particular convolution or Bessel realization
+requires its own hypotheses; those are independent of the
+zero-count argument. The arithmetic kernel supplies
+the needed multiplicities once its positivity is known,
+whereas the prime weights $\Lambda(n)n^{-2}$ do not.
+
+\section{Three clarifications of Grothendieck's analytic notes}
+
+We record the remaining order, norm and domain qualifications
+in the trace-formula leaves. The locators below are the
+Montpellier cote~1 scan numbers of the transcription, with
+the public archive as the bibliographic source
+\citep{ArchiveTrace}.
+
+\begin{proposition}[The order on scans 110 and 114]
+\label{proposition-order-correction}
+For $\alpha>1$, the entire function
+$P_\alpha(z)=\prod_{n\geq1}(1-z/n^\alpha)$ has genus zero
+and order $1/\alpha$. The expression $e^{z^\omega}$, for
+real $\omega$, gives an entire function of the stated
+order and genus $\omega$ when $\omega$ is a nonnegative
+integer; the nonintegral and negative integral cases do
+not give an entire function on the plane.
+\end{proposition}
+\begin{proof}
+The product is genus zero because $\sum n^{-\alpha}<\infty$.
+Put $N=\lfloor r^{1/\alpha}\rfloor$. At $z=-r$ the first
+$N$ factors are at least $2$, so
+$\log M_{P_\alpha}(r)\geq N\log2$. For the reverse bound,
+\[
+ \log M_{P_\alpha}(r)
+ \leq\sum_{n\leq N}\log(1+r/n^\alpha)
+                   +r\sum_{n>N}n^{-\alpha}.
+\]
+The first sum is at most
+$N\log(2r)-\alpha\log(N!)=O_\alpha(N)$, using
+$\log(N!)\geq N\log N-N$ and $r<(N+1)^\alpha$.
+The tail integral bounds the second sum by
+$rN^{1-\alpha}/(\alpha-1)=O_\alpha(N)$.
+Thus $\log M_{P_\alpha}(r)$ is bounded above and below
+by positive multiples of $r^{1/\alpha}$, proving its order.
+
+For an integer $m>0$, $M_{e^{z^m}}(r)=e^{r^m}$;
+its order and the degree of its exponential polynomial
+are $m$, so its genus is $m$. For $m=0$ it is constant,
+of order and genus zero. A nonintegral real power changes
+by $e^{2\pi i\omega}$ on continuation around zero.
+If exponentiation canceled this change identically,
+$(e^{2\pi i\omega}-1)z^\omega$ would take values in the
+discrete set $2\pi i\mathbb Z$ on an open set, which is
+impossible for this nonconstant function. A negative
+integer power gives an essential singularity after
+exponentiation at zero.
+\end{proof}
+
+Scan~110, lines 2--3, tentatively gives order $1$ for the
+product, adding ``sauf erreur.'' Grothendieck already
+asserts the correct reciprocal order and gives a
+head-and-tail upper bound on scan~114, lines 2--22,
+using $\beta$ for the exponent. The proof above makes
+both bounds explicit in the present notation. The
+undated leaves do not establish a revision chronology.
+The first line's exponential example needs the integer
+qualification. These mathematical conclusions do not
+replace uncertain ink readings by certainty.
+
+\begin{proposition}[Exterior-power norm conventions]
+\label{proposition-exterior-norms}
+If $u$ is a trace-class Hilbert-space operator, then
+\[
+ \|\bigwedge^n u\|_1
+  =\sum_{i_1<\cdots<i_n}s_{i_1}(u)\cdots s_{i_n}(u)
+  =\Tr\bigwedge^n|u|.
+\]
+If $u$ is Hilbert--Schmidt, then
+$\|\bigwedge^n u\|_2^2=\Tr\bigwedge^n(u^*u)$.
+In scan~078, formula (16) therefore uses
+$|u|=(u^*u)^{1/2}$, and formula (17) uses the
+Hilbert--Schmidt norm. The mixed estimate (15) uses
+trace norms, not operator norms.
+\end{proposition}
+\begin{proof}
+The first identity is the known exterior coefficient
+identity of \citet[Lemma 3.1]{Simon1977}, also Paper XIV,
+Proposition~3.1. For the second, the singular-value
+decomposition gives singular values
+$s_{i_1}\cdots s_{i_n}$ on the exterior basis, first for
+finite-rank truncations and then for the compact operator.
+Their squared sum is the elementary symmetric sum in
+$s_i^2$, which is finite because $\sum s_i^2<\infty$.
+It is precisely $\Tr\bigwedge^n(u^*u)$.
+At $n=1$ and $u=I_2$, the square root of the latter trace
+is $\sqrt2$, whereas the trace norm is $2$; reading a
+trace-norm subscript there would be false. Similarly,
+at $n=1$ and $u=I_N$, an operator-norm reading of the
+mixed trace estimate would assert $N\leq1$.
+These tests establish the necessary conventions, not
+the presence of an unprinted subscript in the manuscript.
+\end{proof}
+
+\begin{proposition}[The domain on scan 081]
+\label{proposition-convex-domain}
+Let $f$ be a finite convex function on an open convex
+set $U\subset\mathbb R^d$. Suppose for each $a\in U$
+an affine supporting function $L_a$ satisfies
+$L_a\leq f$ on $U$ and $L_a(a)=f(a)$. Then
+$f(x)=\sup_{a\in U}L_a(x)$ for $x\in U$, and the
+supremum is attained there. Without an extension,
+$f(x)$ is undefined outside $U$; even the natural
+extension $\sup_aL_a$ need not attain its supremum
+at such a point.
+\end{proposition}
+\begin{proof}
+For $x\in U$, the inequalities give
+$\sup_aL_a(x)\leq f(x)$, while the choice $a=x$
+gives equality and attainment. For the failure outside,
+take $U=(0,\infty)$ and $f(x)=1/x$. Its tangent at
+$a>0$ is $L_a(x)=2/a-x/a^2$, which supports $f$.
+At $x=0$, $\sup_{a>0}L_a(0)=+\infty$, and no one
+of the finite values $2/a$ attains it.
+\end{proof}
+
+Thus item 3 of scan~081 requires $x\in U$ for the
+stated function and attainment assertion. This corrects
+the domain of that sentence; it does not dispute the
+supporting-hyperplane argument on the open convex set.
+
+\section{What remains open}
+
+The constructions here identify the xi determinants
+exactly. A proposed independent family of finite
+positive matrices must still be proved to converge
+in trace norm and to have the specific determinant
+$G$. Proposition~\ref{proposition-positive-approximation}
+separates these two tasks, and Theorem
+\ref{theorem-determinant-obstructions} shows concretely
+that the first task and the correct first trace do not
+settle the second. This is a gate for such a proposed
+construction, not a claim that the Riemann hypothesis
+remains unproved in the presence of the separately
+cited formal theorem.
+
+\subsection*{Results not yet established: historical source correspondence}
+
+An exact identification of every informal determinant
+or Weil-form label with a particular finite matrix
+or declaration is not established. Alp\"oge's explanatory
+announcement qualifies parts of its chronology as
+provisional paraphrase \citep[p.~3, footnote 4]{Alpoge2026Announcement}.
+The scalar endpoint and its character weights have the
+precise correspondence stated in Section
+\ref{sec-character-family}. The two-indicator computation
+in Proposition~\ref{proposition-weil-indicators} further
+fixes a concrete Mellin normalization, sign, amplitude
+and quadratic convention. A historical identification
+with a differently named form still requires those
+normalizations and the exact character or window to
+match. Finite interpolation, Wronskian and period
+determinants alone do not specify that match.
+No conclusion about the validity of an independently
+verified formal theorem follows from this narrower
+source-correspondence gap.
+
+\section*{Method and records}
+
+The mathematics and text are AI-produced by GPT-6 Astra
+(OpenAI), ChatGPT Pro mode, on 29--30 November 2026.
+The main statements were reconstructed and attacked
+from statement-only packets in a separate use of the
+same model before exposure to their source proofs.
+The original reconstructions and subsequent source-aware
+audits are distinguished in the records. Complete
+expert and newcomer readings, primary-source comparisons,
+and the typesetting inspection are also recorded.
+Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page, confirmed that the cited 2026 announcement and verification reports are online at their addresses, and compared the definitions and declarations named in Section~\ref{sec-character-family} with the pinned source.
+No human has checked this paper. The external Lean
+verification reports are attributed to their authors;
+no Lean kernel replay is claimed here.
+Our text is dedicated to the public domain under
+CC0 1.0. The accompanying original programs and records
+are prepared for the \href{\workbenchurl}{schemes and
+moduli workbench}; the permanent records address is
+\href{\recordurl}{mathematics workbenches}.
+
+\begin{thebibliography}{19}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Alp{\"o}ge(2026{\natexlab{a}})]{Alpoge2026Announcement}
+Levent Alp{\"o}ge.
+\newblock {[Announcement of a Lean proof of the Riemann Hypothesis and
+  Dirichlet GRH]}.
+\newblock Four-page author announcement, November 2026{\natexlab{a}}.
+\newblock URL \url{https://alpo.ge/remark.pdf}.
+\newblock Descriptive title for the untitled author announcement accompanying
+  the original release.
+
+\bibitem[Alp{\"o}ge(2026{\natexlab{b}})]{Alpoge2026OriginalLean}
+Levent Alp{\"o}ge.
+\newblock {[Original Lean development for the Riemann Hypothesis and GRH for
+  Dirichlet L-functions]}.
+\newblock Source code, original release of 20 November 2026, November
+  2026{\natexlab{b}}.
+\newblock URL
+  \url{https://github.com/homeowmorphism/riemann-hypothesis-original/tree/40e56bab026552e089d7afcfeff08d2defb9c005/src}.
+\newblock Original-source mirror, as-published commit
+  40e56bab026552e089d7afcfeff08d2defb9c005. The title is descriptive.
+
+\bibitem[{Cohomology and motives IV: schemes}(2026)]{VolumeXIV}
+{Cohomology and motives IV: schemes}.
+\newblock Lidskii's trace formula in {Grothendieck}'s archive and the
+  {Fuglede--Kadison} determinant, 2026.
+\newblock Paper XIV of this series, hexagon:2611.01497.
+\newblock URL \url{https://hexagonmath.org/2611.01497}.
+
+\bibitem[Grothendieck(1956)]{Groth1956Fredholm}
+Alexander Grothendieck.
+\newblock La th{\'e}orie de {Fredholm}.
+\newblock \emph{Bulletin de la Soci{\'e}t{\'e} Math{\'e}matique de France},
+  84:\penalty0 319--384, 1956.
+\newblock \doi{10.24033/bsmf.1476}.
+\newblock URL \url{https://www.numdam.org/article/BSMF_1956__84__319_0.pdf}.
+
+\bibitem[Grothendieck(n.d.)]{ArchiveTrace}
+Alexander Grothendieck.
+\newblock Montpellier archive, cote 1: trace and determinant notes.
+\newblock Undated manuscript, Universit{\'e} de Montpellier, n.d.
+\newblock URL \url{https://grothendieck.umontpellier.fr/1.pdf}.
+
+\bibitem[Kedlaya(n.d.)]{KedlayaANT}
+Kiran~S. Kedlaya.
+\newblock Notes on analytic number theory, n.d.
+\newblock URL \url{https://kskedlaya.org/ant/}.
+
+\bibitem[{Lean FRO and Mathlib Initiative}(2026)]{LeanCertification2026}
+{Lean FRO and Mathlib Initiative}.
+\newblock Lean verification of the {Riemann} hypothesis, November 2026.
+\newblock URL
+  \url{https://leanprover-community.github.io/blog/posts/riemann-hypothesis/}.
+
+\bibitem[{National Institute of Standards and Technology}(n.d.)]{DLMF}
+{National Institute of Standards and Technology}.
+\newblock {NIST} digital library of mathematical functions, n.d.
+\newblock URL \url{https://dlmf.nist.gov/25.15}.
+
+\bibitem[Pituk(2012)]{PitukLandau}
+Mih{\'a}ly Pituk.
+\newblock A limit boundary value problem for a nonlinear difference equation.
+\newblock Author manuscript, 2012.
+\newblock URL \url{https://real.mtak.hu/43879/1/limit_bvp.pdf}.
+
+\bibitem[Ramar{\'e}(2013)]{Ramare2013}
+Olivier Ramar{\'e}.
+\newblock Explicit estimates for the summatory function of {\(\Lambda(n)/n\)}
+  from the one of {\(\Lambda(n)\)}.
+\newblock \emph{Acta Arithmetica}, 159\penalty0 (2):\penalty0 113--122, 2013.
+\newblock \doi{10.4064/aa159-2-2}.
+\newblock URL
+  \url{https://www.impan.pl/shop/en/publication/transaction/download/product/82334}.
+
+\bibitem[Ramar{\'e}(n.d.)]{RamareCorr}
+Olivier Ramar{\'e}.
+\newblock Corrigendum to: Explicit estimates for the summatory function of
+  {\(\Lambda(n)/n\)} from the one of {\(\Lambda(n)\)}, n.d.
+\newblock URL
+  \url{https://ramare-olivier.github.io/Maths/Corrigendum-PsiTildeSimple-Acta-02.pdf}.
+
+\bibitem[Rubinstein(2026{\natexlab{a}})]{Rubinstein2026OriginalGRH}
+Michael Rubinstein.
+\newblock {An independent check of the Lean proof of RH and GRH}.
+\newblock Primary verification report, November 2026{\natexlab{a}}.
+\newblock URL \url{https://mrubinst.github.io/grh-lean-verification/}.
+
+\bibitem[Rubinstein(2026{\natexlab{b}})]{Rubinstein2026}
+Michael~O. Rubinstein.
+\newblock An outline of the shortened proof of the {Riemann} hypothesis.
+\newblock Author exposition, 2026{\natexlab{b}}.
+\newblock URL
+  \url{https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.tex}.
+
+\bibitem[Simon(1977)]{Simon1977}
+Barry Simon.
+\newblock Notes on infinite determinants of {Hilbert} space operators.
+\newblock \emph{Advances in Mathematics}, 24:\penalty0 244--273, 1977.
+\newblock \doi{10.1016/0001-8708(77)90057-3}.
+\newblock URL \url{https://math.caltech.edu/SimonPapers/74.pdf}.
+
+\bibitem[Sutherland(2026)]{Sutherland2026OriginalRH}
+Andrew~V. Sutherland.
+\newblock {Verification files for the Lean proof of the Riemann Hypothesis}.
+\newblock MIT primary verification report, updated 27 November 2026, November
+  2026.
+\newblock URL \url{https://math.mit.edu/~drew/grh/}.
+
+\bibitem[Suzuki(2023)]{Suzuki2023}
+Masatoshi Suzuki.
+\newblock Aspects of the screw function corresponding to the {Riemann}
+  zeta-function.
+\newblock \emph{Journal of the London Mathematical Society}, 108\penalty0
+  (4):\penalty0 1448--1487, 2023.
+\newblock \doi{10.1112/jlms.12785}.
+\newblock URL \url{https://arxiv.org/abs/2206.03682}.
+
+\bibitem[Suzuki(2025)]{SuzukiWeil}
+Masatoshi Suzuki.
+\newblock On the {Hilbert} space derived from the {Weil} distribution.
+\newblock \emph{Canadian Journal of Mathematics}, 2025.
+\newblock \doi{10.4153/S0008414X25101739}.
+\newblock URL \url{https://arxiv.org/abs/2301.00421}.
+
+\bibitem[Titchmarsh(1986)]{Titchmarsh1986}
+Edward~Charles Titchmarsh.
+\newblock \emph{The Theory of the Riemann Zeta-Function}.
+\newblock Clarendon Press, Oxford, 2 edition, 1986.
+
+\bibitem[Voros(2006)]{Voros2006}
+Andr{\'e} Voros.
+\newblock Sharpenings of {Li}'s criterion for the {Riemann} hypothesis.
+\newblock \emph{Mathematical Physics, Analysis and Geometry}, 9:\penalty0
+  53--63, 2006.
+\newblock \doi{10.1007/s11040-005-9002-8}.
+\newblock URL \url{https://arxiv.org/abs/math/0506326}.
+
+\end{thebibliography}
+\end{document}
+
+

@@ -1,0 +1,8 @@
+{
+  "read_completed_at": "2026-11-30T01:08:50.012014+00:00",
+  "file": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_FG_original_reconstruction.md",
+  "sha256": "510916abd70aa24090d2666a65a8d27c1ab9b2e4cb95aa3488a95c2508476727",
+  "read_scope": "All766lines, in contiguous bounded displays1\u2013160,161\u2013325,326\u2013485,486\u2013650,651\u2013766",
+  "reader": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed by runtime;30November2026",
+  "outcome": "All F\u2013G arguments checked; no substantive defect found. Real eta and positive integer multiplier quantifiers already explicit in manuscript. Original remains unchanged and read-only. Separate later audit not yet fully read."
+}

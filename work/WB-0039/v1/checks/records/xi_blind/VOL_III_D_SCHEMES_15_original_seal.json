@@ -1,0 +1,12 @@
+{
+  "scope": "Original packet A\u2013E only; F\u2013G addendum announced after this text was completed, but not yet read. A distinct F\u2013G original will follow.",
+  "original_path": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_original_reconstruction.md",
+  "sha256": "1ac13c17e9c14f8f5f8d0fd9ebb2e386ad8ec9941232809a75a5a2ef33266c86",
+  "sealed_utc": "2026-11-30T00:37:28.523903Z",
+  "mode": "0o444",
+  "bytes": 22622,
+  "packet_sha256": "a0276cb11697e12e93d664b44c7f361152872d9ee21bebaf1b7b750a2ec06898",
+  "paper15_pre_seal_external_source_exposure": "None",
+  "target_or_other_worker_proofs_opened": "None",
+  "prior_knowledge": "Paper XIV mathematics and its fully logged later source exposure; prior scheme-theoretic work as declared in original."
+}

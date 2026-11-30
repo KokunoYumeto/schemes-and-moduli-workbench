@@ -1,0 +1,474 @@
+{
+  "completed_utc": "2026-11-30T01:00:28.126051Z",
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "total_checks": 66,
+  "mathematical_checks": 60,
+  "preservation_checks": 6,
+  "all_passed": true,
+  "scope": "Exact finite algebra/sign/coefficient checks and original-integrity checks; not numerical evidence for RH or a replacement for the infinite-dimensional proofs.",
+  "checks": [
+    {
+      "name": "AE original digest before",
+      "kind": "preservation",
+      "passed": true,
+      "inputs": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_original_reconstruction.md",
+      "evidence": "1ac13c17e9c14f8f5f8d0fd9ebb2e386ad8ec9941232809a75a5a2ef33266c86"
+    },
+    {
+      "name": "AE original read-only mode",
+      "kind": "preservation",
+      "passed": true,
+      "inputs": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_original_reconstruction.md",
+      "evidence": "0o444"
+    },
+    {
+      "name": "FG original digest before",
+      "kind": "preservation",
+      "passed": true,
+      "inputs": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_FG_original_reconstruction.md",
+      "evidence": "510916abd70aa24090d2666a65a8d27c1ab9b2e4cb95aa3488a95c2508476727"
+    },
+    {
+      "name": "FG original read-only mode",
+      "kind": "preservation",
+      "passed": true,
+      "inputs": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_FG_original_reconstruction.md",
+      "evidence": "0o444"
+    },
+    {
+      "name": "quadratic zero coordinate",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "rho symbolic",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "completed scalar factor",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "b,s symbolic",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "inverse completion",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "b symbolic",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "completed logarithmic derivative sign",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "c,s symbolic",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "completed endpoint zero",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "s=0",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "completed endpoint one",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "s=1",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "nilpotent determinant",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "N=[[0,1],[0,0]]",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "nilpotent power traces",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "n=1,...,6",
+      "evidence": "all six traces are zero"
+    },
+    {
+      "name": "nilpotent non-selfadjoint",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "N=[[0,1],[0,0]]",
+      "evidence": "N differs from its adjoint"
+    },
+    {
+      "name": "paired Li derivative n=1",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "n=1, c symbolic",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "paired Li derivative n=2",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "n=2, c symbolic",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "paired Li derivative n=3",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "n=3, c symbolic",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "paired Li derivative n=4",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "n=4, c symbolic",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "paired Li derivative n=5",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "n=5, c symbolic",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "paired Li derivative n=6",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "n=6, c symbolic",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "single-zero Li sign n=1",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "n=1, rho symbolic",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "single-zero Li sign n=2",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "n=2, rho symbolic",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "single-zero Li sign n=3",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "n=3, rho symbolic",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "single-zero Li sign n=4",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "n=4, rho symbolic",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "Li slope at zero",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "n=1,...,8",
+      "evidence": "P_n derivative at zero equals n^2"
+    },
+    {
+      "name": "Li P1",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "c symbolic",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "Li P2",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "c symbolic",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "Li P3",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "c symbolic",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "finite completed normalized product",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "frequencies 2,2,3",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "finite trace and first Li",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "frequencies 2,2,3",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "finite Li trace n=2",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "frequencies 2,2,3",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "finite Li trace n=3",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "frequencies 2,2,3",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "finite Li trace n=4",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "frequencies 2,2,3",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "nilpotent direct-sum determinant",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "N direct-sum diag(1/4,1/4,1/9)",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "atomic full-multiplicity recovery",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "masses 8/17 and 4/37",
+      "evidence": "recovered multiplicities 2 and 1"
+    },
+    {
+      "name": "cyclic reduced product loses repeated multiplicity",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "frequencies 2,2,3",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "full signed cyclic determinant",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "signed distinct atoms -3,-2,2,3",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "positive definite noninteger mass example",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "k(t)=cos(t)",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "Weil conjugation and difference variable",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "rho=beta+i tau; u,v real",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "Weil complex coefficient sign 1",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "a=x+i y; real k0,kt",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "Weil complex coefficient sign -1",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "a=x+i y; real k0,kt",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "Weil real coefficient",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "real a",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "Weil endpoint plus",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "a=1, kt=k0",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "Weil endpoint minus",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "a=1, kt=k0",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "arithmetic Fourier mean Jacobian",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "X=e^t, dt=dX/X",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "endpoint b-series finite identity",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "N=10; finite exact harmonic identity",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "Laplace transform prime summand",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "Re z>1 transform of 1_(t>=log n)(e^t/n-1)",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "noncentral symmetric normalized factor",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "r symbolic",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "central normalized factor",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "central pair",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "central ramification",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "z=s-1/2",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "central resolvent double pole",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "one eigenvalue 4",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "noncentral logarithmic residue",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "r != 1/2",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "central normalized residue M2",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "M=2, central eigenvalue 4 of multiplicity 1",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "critical eigenvalue",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "rho=1/2+2i",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "real off-center positive eigenvalue",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "rho=1/3",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "nonreal off-center eigenvalue",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "rho=1/3+2i",
+      "evidence": "171/740 - 27*I/740"
+    },
+    {
+      "name": "uniform rational exponent clearing",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "d=3; alpha=1,1/3",
+      "evidence": "b=3,1"
+    },
+    {
+      "name": "integer divisor denominator lcm",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "noncentral 2,3/2,5/6; central half-order 1/4",
+      "evidence": "least positive integer multiplier 12"
+    },
+    {
+      "name": "central odd residue obstruction",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "S_center=1",
+      "evidence": "S_center/2=1/2"
+    },
+    {
+      "name": "inverse-closed weight simplification",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "two dual indices, equal weight a1",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "finite-family sufficiency product",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "M=3; noncentral S=2; central S=4",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "finite-family sufficiency log derivative",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "M=3; same divisor model",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "resolvent scaling constant match",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "C=diag(1/2,1/3), M=2",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "resolvent scaling first-coefficient difference",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "C=diag(1/2,1/3), M=2",
+      "evidence": "exact difference = 0"
+    },
+    {
+      "name": "resolvent scaling difference nonzero",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "same exact rational model",
+      "evidence": "13/144"
+    },
+    {
+      "name": "AE original digest after",
+      "kind": "preservation",
+      "passed": true,
+      "inputs": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_original_reconstruction.md",
+      "evidence": "1ac13c17e9c14f8f5f8d0fd9ebb2e386ad8ec9941232809a75a5a2ef33266c86"
+    },
+    {
+      "name": "FG original digest after",
+      "kind": "preservation",
+      "passed": true,
+      "inputs": "checks/records/xi_blind/VOL_III_D_SCHEMES_15_FG_original_reconstruction.md",
+      "evidence": "510916abd70aa24090d2666a65a8d27c1ab9b2e4cb95aa3488a95c2508476727"
+    }
+  ]
+}

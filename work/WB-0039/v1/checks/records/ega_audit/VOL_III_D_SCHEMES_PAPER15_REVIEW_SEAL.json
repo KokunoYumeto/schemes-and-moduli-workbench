@@ -1,0 +1,53 @@
+{
+  "recorded_utc": "2026-11-30 01:32:20 UTC",
+  "status": "PASS",
+  "model": "GPT-6 Astra (OpenAI)",
+  "mode": "ChatGPT Pro",
+  "effort": "not exposed",
+  "whole_expert_source": {
+    "sha256": "3c558e801db51a30a9e26a9de8997743f4ff8b99cbdf8fd17c45275596429e6b",
+    "lines": "1-1394",
+    "bibliography_sha256": "7d890a0fcb5986d89f20670c7778bce1602663c143b850462d2042274fcd1480",
+    "bibliography_lines": "1-150"
+  },
+  "whole_newcomer_pdf": {
+    "sha256": "853819237cb9f1279de8c92702dd5c2464688d0b5d770951bfab31cc4aeecc53",
+    "pages": "1-19"
+  },
+  "final_confirmed": {
+    "tex_sha256": "bd145bbe828fdf9faccca90e5213b43711088e4c4d96e8a5926c89638bd2aaa8",
+    "bib_sha256": "88fc34eae07b3c69165be4d2ac1d54a02df6ae6933fde7e53315cfbf74059847",
+    "pdf_sha256": "6171febe407b2fa757d43e576c21baec09f9390a5e1120c6fcad8b16faf32eb1",
+    "confirmation_scope": "complete original readings plus every changed source/bibliography passage and targeted rendered-text checks"
+  },
+  "numbered_units_reviewed": 16,
+  "review_events": 7,
+  "source_comparison_rows": 16,
+  "blind_records_opened": false,
+  "own_lean_execution": false,
+  "own_page_image_review": false,
+  "central_or_manuscript_edits": false,
+  "manifest_self_excluded": true,
+  "files": [
+    {
+      "path": "VOL_III_D_SCHEMES_PAPER15_EXPERT_REVIEW.md",
+      "bytes": 16077,
+      "sha256": "734f20ca3c66736ce25c20086855f6a2c0355db509083d571a6aa462b1fff1ae"
+    },
+    {
+      "path": "VOL_III_D_SCHEMES_PAPER15_NEWCOMER_REVIEW.md",
+      "bytes": 6654,
+      "sha256": "9334f7f89d357597f89de1fd52eaa9aa08433f3b9c1c3f82f9b126826d422d61"
+    },
+    {
+      "path": "VOL_III_D_SCHEMES_PAPER15_CHECKS.tsv",
+      "bytes": 4459,
+      "sha256": "6980c285f0795b8013791cb27cd637af25da13d6017e30c31a3ff106f588772a"
+    },
+    {
+      "path": "VOL_III_D_SCHEMES_PAPER15_SOURCE_COMPARISONS.tsv",
+      "bytes": 4910,
+      "sha256": "b13918ece71155778c25156cf8ea0408ea5c42f51e517747422ef70a9222e406"
+    }
+  ]
+}

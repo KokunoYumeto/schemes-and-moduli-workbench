@@ -1,0 +1,20 @@
+{
+  "status": "PASS: current staging consistency; no central mutation",
+  "recorded_at": "2026-11-30T01:44:24.024296+00:00",
+  "paper_sha256": "bd145bbe828fdf9faccca90e5213b43711088e4c4d96e8a5926c89638bd2aaa8",
+  "bibliography_sha256": "88fc34eae07b3c69165be4d2ac1d54a02df6ae6933fde7e53315cfbf74059847",
+  "comparisons": 34,
+  "units": 16,
+  "whole_same": 2,
+  "questions": 5,
+  "native_units_proposed": 0,
+  "central_tables_unchanged": true,
+  "argument_locations_complete": 16,
+  "references_closed": 25,
+  "citation_keys_closed": 18,
+  "identity_review_sha256": "1bf3b87d38d9241052317628b4147ba5b1aa2c0bc735285648e4a1badcab3af1",
+  "identity_map_sha256": "8689a49b93f5b3280a74d36d654eae746e4e6bb29dfab4c63fd43cc3aff7fbac",
+  "unit_outline_sha256": "2c99459bd10e9b0376be3a84af9b60b5d3c28da857809a6710cf3ed295629d4a",
+  "prepared_entries_sha256": "9d9bd50a87d7a2c98408a5877991a70d1370e05253536ae43b1f053f2a55de76",
+  "limitations": "Staging integrity only; publication and explicit parent APPLY still required. No mathematical computation or proof is rerun."
+}

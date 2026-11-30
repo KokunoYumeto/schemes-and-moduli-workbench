@@ -1,0 +1,24 @@
+{
+  "operation": 3,
+  "start_utc": "2026-11-30 01:01:28 UTC",
+  "request": {
+    "system2_search_query": [
+      {
+        "q": "site:caltech.edu \"Notes on infinite determinants\" pdf"
+      }
+    ],
+    "response_length": "long"
+  },
+  "returned_reference_ids": [
+    "turn590492933search0",
+    "turn590492933search1",
+    "turn590492933search2"
+  ],
+  "returned_line_ranges": [],
+  "returned_text_character_count": 26580,
+  "returned_text_sha256": "c6a3ff283167d6d2d080ba6d89d9626274dd5b72f60dee000251298efc194613",
+  "raw_response_record_sha256": "94acee487b53798b8b9a7aa8185e8de99b46127cbf638192a9f228b754094bf5",
+  "image_exposure": false,
+  "fetch_failed": false,
+  "retention": "Exposure metadata is delivered; full transient tool return is retained separately as a working record, without redistributing source text."
+}

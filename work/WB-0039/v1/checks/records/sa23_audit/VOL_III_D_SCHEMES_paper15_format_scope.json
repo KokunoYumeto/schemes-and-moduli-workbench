@@ -1,0 +1,17 @@
+{
+  "paper": "paper/VOL_III_D_SCHEMES_15_xi_determinants.tex",
+  "paper_sha256": "bd145bbe828fdf9faccca90e5213b43711088e4c4d96e8a5926c89638bd2aaa8",
+  "source_identities_checked": 34,
+  "existing_placement_matches": 0,
+  "all_TRACE_placement_matches": 0,
+  "subject": "NON-AG",
+  "proposed_native_units": 0,
+  "proposed_stacks_home_rows": 0,
+  "native_stacks_units_required": 0,
+  "stacks_homes_rows_required": 0,
+  "unit_file": "",
+  "stacks_relation": "",
+  "parent_format_decision": "Accepted explicitly in the parent task authorizing preparation of the Paper XV transaction; no central commit authorized yet.",
+  "reason": "Same operator/entire-function format boundary as Paper XIV; ITEM_FORMAT sections 3,4,6 read completely for this preparation; no native Stacks comparison is fabricated.",
+  "placement_sha256": "855674bf9e64a40b80e4e934dcd788b7cfcf45801a2a5cbe7978a8b8d33bd94c"
+}
