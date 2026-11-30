@@ -1,0 +1,65 @@
+{
+  "status": "READY: actual scoped records reviewed",
+  "paper_sha256": "deec4c88e54c9139a8a7bcbdd3146226620614a02a0d5b8d6d6068f3fff6ac13",
+  "events": 41,
+  "source_files": [
+    {
+      "path": "checks/records/VOL_III_D_SCHEMES_13_publication_gate.json",
+      "sha256": "36198290c9f488cefa1e8b27e059b11ff1484387c68eba66b2289675eead5b2f"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_CHECKS_PAPER13_SOURCE_CREDIT.tsv",
+      "sha256": "d0e05ea5d0be3b1f37821b380424bcfc5c06f41921e950edcd3cccd7be904534"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_CHECKS_PAPER13_REVIEW.tsv",
+      "sha256": "226429d6e214dfe19c00b90ab1ce67acce0cc20e9a4ff98d97d428d7b5916808"
+    },
+    {
+      "path": "checks/records/VOL_III_D_SCHEMES_13_root_checks.tsv",
+      "sha256": "b982bfb6a03d2b9754a0104c922b90f4f472ffbaca1edf419dcd45bfd0dfce8d"
+    },
+    {
+      "path": "checks/records/VOL_III_D_SCHEMES_13_page_review.md",
+      "sha256": "50f3b7744951c574435c9d8d4a1009307567da7148e2e74e064d8f3ee8b1d593"
+    },
+    {
+      "path": "checks/records/jets_blind/VOL_III_D_SCHEMES_13_original_reconstruction.md",
+      "sha256": "bd7ab14ed0d976752e0236dc952007da2e87eb5c6fb6617319b5cbf41a28f941"
+    },
+    {
+      "path": "checks/records/jets_blind/VOL_III_D_SCHEMES_13_original_seal.json",
+      "sha256": "2c77dde00137d23f97fbcc527efc90e3611d0e6a9f83f6e0c9f43da7564b862b"
+    },
+    {
+      "path": "checks/records/jets_blind/VOL_III_D_SCHEMES_13_independent_self_audit.md",
+      "sha256": "d201c96c5ee8004f56a94ce3b23fbbea9d7fd6cc6b322f1d18d90c642ebffce9"
+    },
+    {
+      "path": "checks/records/jets_blind/VOL_III_D_SCHEMES_13_audit_seal_manifest.json",
+      "sha256": "4f3db7899325aba61345cf6cb46e22ebb2056692785888d6d53d8d2669d53ee2"
+    },
+    {
+      "path": "checks/records/jets_blind/VOL_III_D_SCHEMES_13_post_seal_source_exposure.json",
+      "sha256": "7fddbdd02e3f505551d41b839c4e5a5e096f3e4c014f06bea751c44d41ff2779"
+    },
+    {
+      "path": "checks/records/jets_blind/VOL_III_D_SCHEMES_13_exact_checks.py",
+      "sha256": "f01748022e57b0e1e1f37f7323e814aeaa1e9dec1aeba57b0b010744103b6370"
+    },
+    {
+      "path": "checks/records/jets_blind/VOL_III_D_SCHEMES_13_exact_checks_results.json",
+      "sha256": "58483480774434e86c7d02abf188c881ffeaf5c6663ca3f4aa2b15fef8e97782"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER13_SOURCE_CREDIT_AUDIT.md",
+      "sha256": "d7136665dcc83cce5968c21f11ccdca205618dd0fd6c248aa9e3ddea4f413a12"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER13_TWO_PASS_REVIEW.md",
+      "sha256": "fdaa8d0d20692002eab8f74eeeae08d51d22d6d4750de105c3f4e1ca0d021d38"
+    }
+  ],
+  "importer_provenance": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit",
+  "import_scope": "Metadata-preserving import after publication gate; original proof fully read by parent. Integrator read manifest, exposure, results and self-audit; no new blind or original-proof reading event is fabricated."
+}

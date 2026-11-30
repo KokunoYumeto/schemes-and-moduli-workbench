@@ -1,0 +1,28 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{proposition}
+\label{proposition-deligne-filtered-criterion}
+Let $M=F_0M\supset F_1M\supset\cdots$ be a filtered $R$-module,
+let $f=(f_1,\ldots,f_r)$, and put $I=(f)$,
+$G_nM=\sum_{i=0}^n I^iF_{n-i}M$ and $X=\operatorname{gr}_F M$.
+If the canonical graded map
+\[
+ (X/IX)[T_1,\ldots,T_r]\longrightarrow\operatorname{gr}_G M,
+ \qquad [m]T^\alpha\longmapsto[f^\alpha m]
+\]
+is an isomorphism, then $f$ is $X$-quasi-regular. For $[m]\in X_p$
+the target degree is $p+|\alpha|$. No separatedness assumption is needed.
+Here $X$-quasi-regularity means that
+$(X/IX)[U_1,\ldots,U_r]\to\operatorname{gr}_I X$ is an
+isomorphism for the $I$-adic grading.
+\end{proposition}
+
+\begin{proof}
+Apply the implication (b)$\Rightarrow$(c) of
+\cite[IV, Theorem 19.5.5, pp.~206--209]{EGAIVfour}. Its coefficient
+ring is $R$, its filtration $M_p$ is $F_pM$, its ideal $\mathfrak J$
+is $I$, and its combined filtration $M'_n$ is $G_nM$.
+Condition (b) is exactly the assumed total-graded isomorphism;
+condition (c) is exactly $X$-quasi-regularity.
+That implication imposes no separation condition. The footnote on
+p.~207 attributes the implication and its proof to Deligne.
+\end{proof}

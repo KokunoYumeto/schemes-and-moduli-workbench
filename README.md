@@ -20,6 +20,11 @@ Grothendieck and his school.
 | [WB-0030](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0030.md) | [Grothendieck's SGA 2 questions on local cohomology and homotopical depth](https://hexagonmath.org/2611.01476) | deposited, version 1 | [`work/WB-0030/v1`](work/WB-0030/v1/README.md) |
 | [WB-0031](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0031.md) | [Formal smoothness of power-series rings, after Grothendieck](https://hexagonmath.org/2611.01477) | deposited, version 1 | [`work/WB-0031/v1`](work/WB-0031/v1/README.md) |
 | [WB-0032](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0032.md) | [Flatness and torsor descent in Grothendieck's quotient questions](https://hexagonmath.org/2611.01478) | deposited, version 1 | [`work/WB-0032/v1`](work/WB-0032/v1/README.md) |
+| [WB-0033](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0033.md) | [Regular immersions and filtered regularity, after Grothendieck and Berthelot](https://hexagonmath.org/2611.01482) | deposited, version 1 | [`work/WB-0033/v1`](work/WB-0033/v1/README.md) |
+| [WB-0034](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0034.md) | [Algebraic natural bundles and the finite-jet question in Grothendieck's archive](https://hexagonmath.org/2611.01483) | deposited, version 1 | [`work/WB-0034/v1`](work/WB-0034/v1/README.md) |
+| [WB-0035](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0035.md) | [Flatness of graded algebras and Deligne's formal-projectivity criterion](https://hexagonmath.org/2611.01484) | deposited, version 1 | [`work/WB-0035/v1`](work/WB-0035/v1/README.md) |
+| [WB-0036](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0036.md) | [Cohen lifting for Noetherian adic algebras, after Grothendieck](https://hexagonmath.org/2611.01485) | deposited, version 1 | [`work/WB-0036/v1`](work/WB-0036/v1/README.md) |
+| [WB-0037](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0037.md) | [Regular sequences and meromorphic functions in EGA, after Deligne, Lê Dũng Tráng and Kleiman](https://hexagonmath.org/2611.01486) | deposited, version 1 | [`work/WB-0037/v1`](work/WB-0037/v1/README.md) |
 
 ## How this repository works
 

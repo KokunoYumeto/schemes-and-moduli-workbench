@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "coefficient_ring": "F2[epsilon]/(epsilon^2), encoded by coefficient pairs",
+  "group": "(u,v) means a=1+u*epsilon, b=v*epsilon",
+  "affine_orbits": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  ],
+  "linear_orbits": [
+    [
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  ],
+  "affine_kernel": [
+    [
+      0,
+      0
+    ]
+  ],
+  "linear_kernel": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "bijections_checked": 24,
+  "equivariant_bijections": 0,
+  "scope": "Finite nonreduced-test certificate for the two actions; after source exposure."
+}

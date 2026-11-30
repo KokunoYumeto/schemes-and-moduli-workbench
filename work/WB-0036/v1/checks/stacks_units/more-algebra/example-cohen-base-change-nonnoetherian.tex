@@ -1,0 +1,56 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{example}
+\label{example-cohen-base-change-nonnoetherian}
+A topological module over a discrete ring is formally
+projective if continuous linear maps to discrete modules lift
+through every surjection of discrete modules. It is strictly
+formally projective if it has a basis of open submodules with
+projective quotients. These are the discrete-base forms of
+\cite[$0_{\mathrm{IV}}$, 19.2.1 and 19.2.3]{EGAIVone}.
+
+All rings are commutative and unital. A ring with the $J$-adic
+topology is complete and separated when it is the inverse limit
+of its quotients by $J^n$. For a discrete ring $R$, formal
+smoothness of a topological $R$-algebra $S$ means that every
+continuous $R$-algebra map $S\to C/K$, with $C$ discrete and
+$K^2=0$, has a continuous $R$-algebra lift to $C$.
+The test algebra and the square-zero kernel are arbitrary.
+
+Let $k=\mathbf Q$ and $K=k(t_1,t_2,\ldots)$, a rational function field
+in countably many algebraically independent variables. With discrete
+topologies, $B=K$ is a Noetherian complete formally smooth
+$k$-algebra satisfying both topological module conditions. The
+same holds for the base extension $A'=K$. Nevertheless,
+\[
+ B\widehat\otimes_k A'=K\otimes_k K
+\]
+is not Noetherian. Thus unrestricted completed base change need
+not stay within the draft's category of Cohen algebras.
+\end{example}
+
+\begin{proof}
+The field extension is formally smooth by
+\cite[Tag~0321]{Stacks}; the module conditions hold because a
+vector space is free. The tensor-product topology is discrete,
+so completion leaves the tensor product unchanged. Put
+$\delta_i=t_i\otimes1-1\otimes t_i$ and
+$H_n=(\delta_1,\ldots,\delta_n)$. For each $n$, the derivation
+$\partial_{t_{n+1}}:K\to K$ gives a ring map
+\[
+ \phi_n:K\otimes_kK\longrightarrow K[\epsilon]/(\epsilon^2),
+ \qquad
+ a\otimes b\longmapsto ab+\epsilon a\partial_{t_{n+1}}b.
+\]
+The quotient rule defines the derivation on every rational function,
+and Leibniz's rule proves multiplicativity. The map kills $H_n$
+but sends $\delta_{n+1}$ to $-\epsilon\ne0$.
+Hence $H_n\subsetneq H_{n+1}$ for every $n$, disproving
+Noetherianness.
+
+The failure of Noetherianity of tensor products of field
+extensions is a known phenomenon: a positive-characteristic
+example is in \cite[Section~1, p.~235]{MagarianMott1972}.
+The displayed characteristic-zero ideal chain is the witness
+used here for the unrestricted archival base-change assertion
+\cite[cote~22, scan~014]{Grothendieck22}.
+\end{proof}

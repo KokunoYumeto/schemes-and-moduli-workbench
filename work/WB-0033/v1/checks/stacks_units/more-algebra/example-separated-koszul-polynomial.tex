@@ -1,0 +1,41 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{example}
+\label{example-separated-koszul-polynomial}
+All rings are commutative with identity. A finite module means a
+finitely generated module. For $f=(f_1,\ldots,f_r)$ in $R$,
+$K_R(f)$ is the exterior algebra on $R^r$ in homological degree
+one, with $d(e_i)=f_i$ and the differential extended as a graded
+derivation. The sequence is $M$-Koszul-regular if
+$H_q(K_R(f)\otimes_R M)=0$ for all $q>0$. It is ordinary
+$M$-regular if each $f_i$ acts injectively on
+$M/(f_1,\ldots,f_{i-1})M$ and $M/(f)M\ne0$.
+
+A descending filtration $F_0M=M\supset F_1M\supset\cdots$
+is by $R$-submodules. Put
+$\operatorname{gr}_F M=\bigoplus_{n\geq0}F_nM/F_{n+1}M$;
+$R$ acts on it in filtration degree zero. The filtration is
+separated when $\bigcap_nF_nM=0$, and complete and separated
+when $M\to\varprojlim_nM/F_nM$ is an isomorphism. A quotient
+has the induced image filtration.
+
+Let $k$ be any field, let $A=M=k[t]$, put $F_nM=t^nM$, and take $f=(0,1-t)$.
+The filtrations on $M$ and $M/f_1M$ are separated. The sequence
+is Koszul-regular on $\operatorname{gr}_F M$, but
+$H_1(K_A(f)\otimes_A M)\simeq k\ne0$.
+\end{example}
+
+\begin{proof}
+The intersection of all powers $t^nk[t]$ is zero, and the first
+quotient is unchanged because $f_1=0$. On each graded piece,
+$t$ acts as zero and $1-t$ as the identity. Hence the Koszul
+complex there is that of $(0,1)$, which is contracted by exterior
+multiplication by the basis vector of its second entry.
+On the original module, the differentials are
+\[
+ 0\longrightarrow A
+ \xrightarrow{c\mapsto(-(1-t)c,0)} A^2
+ \xrightarrow{(a,b)\mapsto(1-t)b} A\longrightarrow0.
+\]
+Since $1-t$ is a nonzerodivisor, the first homology is
+$A/(1-t)A\simeq k$. The ideal $(1-t)$ is proper.
+\end{proof}

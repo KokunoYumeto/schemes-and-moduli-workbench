@@ -1,0 +1,10 @@
+{
+  "time_utc": "2026-11-29T20:34:25.958421+00:00",
+  "actor": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root",
+  "errata_count": 10,
+  "errata_input_sha256": "a9d80324a0f93d39127f35506c18a2eae60fe116b0d3ba0c7fec201ec861bd23",
+  "errata_output_sha256": "f78a508e68f1a8836f1539a86fd0f17ee7ed11186715b42ca4b1458d81c1b747",
+  "source_files_modified": false,
+  "root_record": "checks/records/VOL_III_D_SCHEMES_10_root_source_reading.md",
+  "publication_gate": "Paper X source and proof checking in progress; no finished manuscript claim"
+}

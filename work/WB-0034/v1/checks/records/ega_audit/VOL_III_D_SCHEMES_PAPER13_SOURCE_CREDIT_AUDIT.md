@@ -1,0 +1,95 @@
+# Paper XIII: finite-jet natural bundles, source and proof audit
+
+## Scope and actual exposure
+
+29 November 2026. GPT-6 Astra (OpenAI), ChatGPT Pro mode, agent `ega_audit`; effort setting not exposed. Source-aware audit, not blind reconstruction, human review or formal verification. Work began at the 22:44:17 UTC clock check. No eventual independent worker proof has been opened. No manuscript or central inventory has been edited. External copies and images are only in `research_cache/paper13/`.
+
+The first coherent version was saved before the scheduled checkpoint pause; work resumed after the parent's 22:55:14 UTC checkpoint release. The completed source gate and its explicit limits are recorded below. This remains separate from any future manuscript review.
+
+All **354 lines** of `geometry_F.tex` were read, including every statement and supplied proof. Source SHA-256: `f777198a0f16ab5fb2a52769cf20bdf4e2ef8bc223aac771fddfb001ecd671dd`. The seven units are fixed-order equivalence, augmentation counterexample, categorical extension, descent counterexample, finite order under formal locality, infinite-order/non-quasi-compact examples, and the smooth natural-bundle comparison.
+
+## Original leaves and canonical scope
+
+Both complete transcriptions `23_scan040.tex` and `23_scan041.tex` were read. Both original institutional PDF pages were rendered and actually viewed: physical scans 040–041, manuscript footer pages 39–40. Image hashes are `39b84676cbc8dcc483be2ddc7480837d9b35d88d66dda7b966418f1f073f796d` and `b6818d35f5f1c1064fb9f04b4676d7866dc56c4d51bda91089f92e905b65cada`, respectively. The source PDF is the already cached official cote23 document used in Papers IX–XII.
+
+The entire canonical object **C-SA23-ega-045** was read. It points to **SA23-1302**, an aggregate covering other preceding jet/action leaves as well. The fixed-order claim is the precise current target; the whole aggregate is not automatically settled by this paper.
+
+The surviving archive question asks to characterize the functors obtained from the stated finite-jet action. It does **not** assert that every cartesian functor has a finite order. The target category is unqualified, and the reconstruction diagram is cancelled. No signature or date identifying the working hand is visible on either read page. Supported attribution is an unsigned construction question in the Grothendieck archive, with working hand unconfirmed.
+
+Augmentation must be attributed carefully: scan040 explicitly describes the principal-parts example in augmented algebras. The later automorphism notation does not repeat that qualifier; an augmentation note appears within the cancelled reconstruction on scan041. The correct result uses augmented automorphisms, and the counterexample shows what fails if that condition is removed. It should not be presented as refuting an unambiguous archival assertion that augmentation is unnecessary.
+
+## Source-proof checks completed
+
+The fixed-order proof has the correct basic structure. Translation by the universal point trivializes the whole value on affine space, not only its geometric fibres. The universal truncated polynomial represents an étale map on a neighborhood of the zero section. Requiring locality after every base change makes equality of actions an equality of scheme morphisms, including on nonreduced parameter schemes. For coordinate overlaps, one can compare the centered second coordinate map with the truncated polynomial representative composed with the first coordinate map on the same pointed étale neighborhood; no Zariski inverse of an étale chart is assumed.
+
+The algebra-automorphism convention reverses geometric composition. The inverse cartesian comparison used in the source therefore gives the required left action. The relation `(pg,v)~(p,gv)` is consistent with the right source-composition frame torsor. In dimension one at order one, the weight-one algebra-coordinate action yields the cotangent line; this confirms the orientation used in the descent counterexample.
+
+The zero cases are sound. For dimension zero, the structure map is itself étale, so the functor is forced to be the pullback of its value on the identity object. For order zero, pointed maps induce the same zeroth neighborhood, and locality identifies every centered coordinate transition. The resulting object is pulled back from the base.
+
+The categorical extension explicitly assumes effective Zariski descent for both objects and morphisms. It uses only pullbacks, cartesian comparisons, equalities, and descent. No finite-presentation hypothesis on these categorical objects is required for the fixed-order statement. The arbitrary-fibred-target counterexample is valid: the cotangent line on the projective line has nontrivial normal bundle at its zero section, whereas a section of the trivial affine line has trivial normal bundle. Thus the restricted fibred category of trivial affine lines cannot contain the glued object.
+
+The finite-order proof uses a substantive formal-locality hypothesis: all augmented formal coordinate changes over every parameter scheme act algebraically on a finite-presentation value. The coaction uses finitely many coefficient variables. For positive dimension one should first choose a level **n≥1**, because transitions above that level are polynomial extensions; the map from level zero also involves the general linear group. The resulting injections force the defining relations and action identities already at the finite level. A finite affine cover of a quasi-compact base supplies one common bound; faithful-flat descent of equality glues the local actions. No quasi-separatedness of the base is required for this last equality check.
+
+The disjoint-union counterexample can retain **affine finite-presentation** values, not merely local finite presentation. Affineness is local on the target, and every quasi-compact open in the disjoint union meets only finitely many components. Each finite-order frame bundle is finitely presented, so these local conditions give a finitely presented morphism even though its jet orders are globally unbounded. This strengthening was sent to and accepted by the parent; a separate worker will check it independently.
+
+## Exact Stacks units actually opened
+
+| Tag | Pinned source unit read with its complete supplied proof | Role and qualification |
+|---|---|---|
+| 0H8Z | `algebra.tex` 34904–34927 | Principal parts commute with arbitrary coefficient base change; the source explicitly omits the final uniqueness verification. |
+| 0H90 | `algebra.tex` 34929–34971 | Principal parts equal the diagonal quotient, with the first algebra factor giving the module structure; supplied inverse check is left to the reader. |
+| 0H93 | `algebra.tex` 41288–41316, and official page | Exact formally étale diagonal-algebra invariance. One undefined `R′` in the ideal definition must be `R`; the displayed isomorphism and proof use the correct base. |
+| 0H94 | `algebra.tex` 41319–41358, and official page | Module statement has an incorrect tensor base and related proof slips. Not used literally; separate candidate-erratum note supplies an order-zero counterexample. |
+| 054L | `morphisms.tex` 8542–8598 | Smooth morphisms have Zariski open charts with an étale map to affine space over an affine base open. No Noetherian or separatedness hypothesis. |
+| 023E | `descent.tex` 175–192 | Effective Zariski descent and full faithfulness for quasi-coherent modules; suitable for the algebra/sheaf gluing framework. |
+| 0245 | `descent.tex` 9147–9203 | Effective fpqc descent of affine morphisms, complete supplied proof. |
+
+The full literal principal-parts source defects, pinned SHA, official HTML receipts and the unaffected neighboring input are preserved in `VOL_III_D_SCHEMES_PAPER13_CANDIDATE_ERRATUM_0H94.md`. The parent subsequently read and integrated the four local corrections in its own central receipt. This auditor made no central mutation.
+
+## Actual fresh computations
+
+Both complete source scripts were read and freshly executed at **22:49:19 UTC**. `geometry_augmented_check.py` returned zero: four unaugmented automorphisms of the sixteen-element dual-number algebra, the two actions, and all 24 possible bijections are checked; none intertwines the actions. Its script SHA is `968a34fb6dc8b357b52f1dff1067d749977dc50eafa03bc1d17ea97f50540004` and output SHA is `c83d3108c056441a45897fd18c2b3093ae6345443eba0538f79585bd2383df38`.
+
+`geometry_finite_checks.py` also returned zero and checked the formal coordinate maps for orders 1–8. Script SHA: `2fbbe81d1238e9c0f317206459234b2294a72d0d4d577c95bd5978a010b0b2e2`; output SHA: `b34502544cab8b8d818a673ff98d0520739a292221ccc7256ac62520b14c6714`. This shared script also executes examples outside Paper XIII; those outputs are retained honestly but are not counted as newly certified P13 claims. The symbolic coefficient argument in the written source proves the all-orders assertion. Independent implementation remains pending.
+
+## Retrieval boundaries at the first save
+
+Palais–Terng's publisher PDF and Elsevier API, and Epstein–Thurston's publisher PDF, each returned HTTP403 in fresh attempts at 22:48:37 UTC. The official Epstein–Thurston bibliographic page was opened, but no standalone proof reading is claimed. Author bibliographies confirm Palais–Terng's volume16, not the erroneous19 in Celebratio. The latter's Read-PDF link is an empty `/media/` placeholder, not an accessible original article.
+
+At the first save, the author-hosted primary comparison, independent finite implementation and nonseparated-scheme check were pending. Their completion is recorded next. The blocked original Palais–Terng and Epstein–Thurston retrievals remain blocked; no later reading of another source is represented as reading those articles.
+
+## Completed primary comparison after the checkpoint
+
+Kolář, Michor, and Slovák's author-hosted *Natural Operations in Differential Geometry* was downloaded from `https://www.mat.univie.ac.at/~michor/kmsbookh.pdf` at 22:56:18 UTC. PDF SHA-256 is `0ca36a4a106a6f8998134aebf5fac8c3c2be9c671f0ebfdb99efc86723da0511`. The complete text of §§14.1–14.12, including every supplied proof, was read after 22:59:30 UTC. The local text spans 7752–7988, with the final proof ending in the following displayed paragraph.
+
+The precise known fixed-order classification is §14.6, printed p.140. The linear/vector version is §14.8, p.141. Section14.11, p.142, proves that natural transformations cover the identity; the equivalence on morphisms is **§14.12**, pp.142–143. Sections14.1–14.5 supply the regularity convention, translation trivialization, finite-order definition, polynomial representatives and associated-bundle construction. These units concern smooth finite-dimensional manifolds and smooth actions. They do not state the arbitrary-base algebraic theorem or make the formal-locality hypothesis automatic. Their proofs should be credited as the smooth structural model, not reproduced as a newly proved smooth theorem.
+
+The original arXiv source of Navarro, Navarro, and Tejero Prieto, *Natural operations on holomorphic forms*, arXiv:1610.04559v1, was also downloaded successfully at 23:01:03 UTC. Archive SHA is `6d1918314cfa2342ac2ddf1a0c77192a46f005383607225931080109f7533a6c`; expanded TeX SHA is `76f93e508a97c3683bd35be06fc5347ef472ef899ea5266fa41ed5482b072aff`. The title/author block, abstract, introduction's exact comparison passage, and all of §1 through the functorial-equivalence proof were read. Exact loci are lines155–174 and180–463. Theorem `TeoremaEquivalencia` and Proposition `EquivalenciaDefiniciones` give the fixed-order holomorphic associated-bundle equivalences. They assume holomorphic parameter regularity. The introduction raises automatic finite order and automatic regularity as separate questions in that paper's historical setting; this is not evidence of their current unresolved status. This is optional comparative literature, not an input to the algebraic argument. The original TeX was read before any PDF dependence.
+
+## Arbitrary schemes and the precise principal-parts input
+
+The attached French EGA transcription `ega4-16-fr.tex` was read in full for 16.1.1–16.1.5 (lines17–175), 16.3.1–16.3.2 (765–813), and16.3.7 (887–928). Its SHA is `ee9a17029be6f566b8272246352459d781135b6fecc4cbb1ced86a460b8e23ad`. The already cached original EGA IV4 PDF, SHA `b4277fb99c6edf8feec5b01f54368e4b8521bcd52871316c0edf6ff4ae69389e`, was independently inspected as images at printed pp.14–15 (physical pages13–14). Those images confirm the exact prescheme, augmentation, locality and affine-quotient statements. Printed p.6 was also actually viewed for the separate transition-formula candidate; no inspection of all360 original pages is claimed.
+
+EGA defines principal parts on the underlying space through the normal invariant of the diagonal, then gives its two quasi-coherent augmented algebra structures and restriction to open subschemes. Consequently a nonseparated smooth morphism is covered without asserting that its diagonal is globally a closed immersion. One may construct the algebra on coordinate charts and use the canonical étale identifications to glue it. The argument requires neither a globally closed diagonal nor a separated base. The directly relevant affine formula is the first-factor algebra `(B tensor_A B)/I^(n+1)` of16.3.7.
+
+Additional complete Stacks units actually read were 0H1D (`algebra.tex`, formally étale lifting of infinitesimal neighborhoods, lines41257–41286), 0G3S and0G3T (`modules.tex`, lines5228–5294), and01ZM (`limits.tex`, lines2369–2550, including all three proof parts). Source hashes for `modules.tex` and `limits.tex` are `21904d1c30c4560bbe16c62f827f39917fd12a9d5eff84ced8ac765e59d1e8d3` and `1957de475b47e434589f24ba0182a0e46818549371e1e7a56330a771924c60ac`. Tag01ZM is a finite-presentation limit theorem over quasi-compact quasi-separated stages. It is relevant background, but it is not an exact substitute for the finite-type-only action argument or a reason to impose quasi-separatedness on the paper's base. Tag0G3S constructs the universal sheaf of principal parts for arbitrary ringed topological data; the scheme-algebra identification is supplied separately by EGA and0H90.
+
+## Finite type, global bounds, and source-category limits
+
+The source's finite-presentation action-factorization proof actually needs only **finite type for the affine value**. On an affine base let `B` be generated by finitely many elements over `A`. Choose `n>=1` containing their coaction coefficients. For the given left action use the left coaction `B -> H_infinity tensor B`; using `B tensor H_infinity` instead requires the inverse right action or the opposite coproduct. Above order1, `H_infinity` is a polynomial extension of `H_n`. Thus `H_n tensor B -> H_infinity tensor B` and the analogous double tensor map are injective for arbitrary `B`. Every algebra relation, even an infinite set of them, vanishes already at that level. The same injections verify the identity and coassociativity laws. No finite-presentation descent theorem is needed for this deduction. A finite affine cover of a quasi-compact base supplies one common level, and faithful flatness checks equality of the local actions on every overlap without a quasi-separatedness assumption. Dimension0 is the trivial-group case. The manuscript review subsequently requested and confirmed this explicit left-coaction convention.
+
+If the fixed-order scheme category is defined with finite-presentation values, a finite-type-only version of the automatic-order conclusion must explicitly refer to the associated construction in the affine finite-type category (or to the categorical extension). It must not infer finite presentation from finite type. This consistency point was sent to the parent before manuscript review.
+
+The archive allows an arbitrary selected **full** fibred source subcategory `C`; the next phrase is transcribed as usually taking the whole category, with the abbreviation for "whole" marked uncertain. The present source proof uses the **full category of smooth schemes of fixed relative dimension**, with all required base changes and étale maps. Availability of affine space, translations and universal coordinate changes is part of that chosen setting. Therefore the theorem is a precise formulation of the archival construction question, not a proof for every permitted arbitrary source subcategory. An empty or inadequately closed source category would already invalidate a blanket equivalence assertion. No unproved extension to those categories is claimed.
+
+The entire canonical mathematical-problem record **MP-SA23-036** was independently read after SA23 supplied its exact ID. Its historical alias is `MP-SA23-ega-17`; its current question identity is `Q:dossier-ega-sga-mp-sa23-036`. The direct question cue is scan041. Its references to scans029–033 are whole-claim context and do not make those earlier claims consequences of the present theorem. The canceled diagrams, unsigned hand and exploratory category choices remain part of the source qualification. The full aggregate SA23-1302 and the arbitrary-source-category question are not declared wholly settled.
+
+## Independent finite certificate
+
+An original implementation, written after source exposure, was executed at **23:01:47.696015–23:01:47.712259 UTC** and returned zero. It uses coefficient pairs over `F2[epsilon]/epsilon^2`, rather than the source script's encoding. It computes the affine and linear action orbit partitions as `[2,2]` and `[1,1,2]`, and their kernels as sets of sizes1 and2. Either invariant prohibits an equivariant bijection. All24 possible bijections were also checked and none intertwines the actions.
+
+The code is `VOL_III_D_SCHEMES_PAPER13_independent_augmentation.py`, SHA `4ed890a175377491d30ba0751031130818b16b3a7df0f790b25cd357eaed92e8`; its JSON result SHA is `07ba357bb9b5de7f5e7fa848ea21b33e9045346376b2bcaeb58bf14127b3078c`. This is independent implementation, not a claim of a blind mathematical proof. The displayed group-scheme argument remains the full mathematical reason that the two actions cannot be equivariantly isomorphic.
+
+## Source-credit gate conclusion
+
+The seven supplied units have been read and their arguments checked with the corrections and scope qualifications above. Primary principal-parts, coordinate and descent inputs, and the exact smooth fixed-order comparison, are open and usable. Bounded arXiv, journal, author, ECCC, Hexagon and recent AI searches are logged separately. No matching whole arbitrary-base algebraic theorem was established by those bounded searches; this is not a novelty or nonexistence claim. The original Palais–Terng and Epstein–Thurston proof-access gates remain explicitly unresolved, and neither is needed as an unopened dependency when KMS is cited at its exact scope. Future whole-manuscript readings and the separately assigned blind reconstruction remain distinct gates.

@@ -1,0 +1,87 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{theorem}
+\label{theorem-graded-section-hilbert}
+All rings are commutative with identity. Let $K$ be a ring,
+let $A,B,C$ be nonnegatively graded $K$-algebras with
+$A_0=B_0=C_0=K$, and let
+$\psi:A\to B$ and $\varphi:B\to C$ be graded algebra maps.
+Let $u:C\to B$ be a graded $K$-linear map with
+$\varphi u=\mathrm{id}_C$. Put
+$A_+=\bigoplus_{n>0}A_n$, and define the graded $A$-module map
+\[
+v_u:A\otimes_K C\longrightarrow B,\qquad
+a\otimes c\longmapsto\psi(a)u(c).
+\]
+The section $u$ is not required to be multiplicative.
+
+Suppose $\varphi\psi(A_+)=0$ holds,
+without initially assuming $v_u$ bijective.
+\begin{enumerate}
+\renewcommand{\labelenumi}{(\roman{enumi})}
+\item $\ker\varphi=\psi(A_+)B$ if and only if $v_u$ is surjective.
+\item If $v_u$ is bijective for one graded $K$-linear section,
+it is bijective for every such section.
+\item Suppose all $A_n,B_n,C_n$ are finite projective over $K$,
+and $v_u$ is surjective. For $x\in\operatorname{Spec} K$, put
+\[
+ P_{D,x}(T)=\sum_{n\geq0}
+ \dim_{\kappa(x)}(D_n\otimes_K\kappa(x))T^n
+ \quad(D=A,B,C).
+\]
+Then $P_{B,x}\leq P_{A,x}P_{C,x}$ coefficientwise.
+The map $v_u$ is bijective if and only if equality holds for
+every $x$. If $K$ is local, equality at its closed point suffices.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Assume first $\ker\varphi=\psi(A_+)B$. For $b\in B_n$,
+the difference $b-u\varphi(b)$ lies in this kernel. Taking
+homogeneous components, write it as a finite sum
+$\sum_j\psi(a_j)b_j$ with $\deg a_j>0$ and
+$\deg b_j<n$. In degree zero the map $v_u$ is the identity.
+Induction on $n$ expresses each $b_j$ as an image of $v_u$,
+and its $A$-linearity expresses $b$ as such an image too.
+Thus $v_u$ is surjective.
+
+Conversely, by augmentation compatibility,
+\[
+ \varphi v_u=(\epsilon_A\otimes\mathrm{id}_C):
+ A\otimes_K C\longrightarrow C,
+\]
+where $\epsilon_A:A\to K$ is the augmentation. If $v_u$ is
+surjective and $b\in\ker\varphi$, choose $z$ with $v_u(z)=b$.
+The displayed projection identity says the $A_0\otimes C$
+component of $z$ is zero. All its other components have
+positive $A$-degree, so $b\in\psi(A_+)B$. The reverse
+inclusion follows from the augmentation compatibility hypothesis. This proves
+(i).
+
+For (ii), suppose $v_u$ is bijective and let $u'$ be another
+graded section. Put $w=v_u^{-1}v_{u'}=1+N$, an $A$-linear
+endomorphism of $A\otimes_K C$. For a homogeneous $c\in C_j$,
+the difference $u'(c)-u(c)$ belongs to $\ker\varphi$.
+By the displayed projection identity, its inverse image under $v_u$ has
+only positive $A$-degrees, hence only $C$-degrees less than $j$.
+$A$-linearity then shows that $N$ strictly lowers $C$-degree
+on every summand $A_i\otimes C_j$. On total degree $n$,
+$N^{n+1}=0$. The inverse of $1+N$ in that degree is
+$1-N+N^2-\cdots+(-N)^n$. The inverses in all degrees give
+a graded inverse, proving that $v_{u'}$ is bijective.
+
+For (iii), the map in each degree is a surjection from the
+finite projective module $\bigoplus_{i+j=n}A_i\otimes_K C_j$ onto $B_n$.
+Tensoring with
+$\kappa(x)$ preserves surjectivity and gives the asserted
+inequality of dimensions. If equality holds, the surjection
+splits because $B_n$ is projective. Its kernel is a finite
+projective direct summand of the source and has rank zero
+at every prime, so is zero by the finite locally free
+description, Algebra, Lemma~\ref{algebra-lemma-finite-projective}. Thus every
+$v_{u,n}$ is an
+isomorphism. The converse follows by taking dimensions.
+When $K$ is local, equality at its closed point says that
+this finite kernel has zero residue module; Nakayama's
+lemma (Algebra, Lemma~\ref{algebra-lemma-NAK}) already makes it zero. This
+proves the last assertion.
+\end{proof}

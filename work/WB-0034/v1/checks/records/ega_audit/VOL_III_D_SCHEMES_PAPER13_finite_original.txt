@@ -1,0 +1,17 @@
+Nonflat Hopf algebra: |A|=4; |B|=8; F2-dimension(B)=3.
+Associativity checked on all 512 triples; coproduct multiplicativity on all 64 pairs.
+Coassociativity checked by two independent substitution maps on all 8 elements.
+Both counit laws and the antipode law checked on all 8 elements.
+Multiplication by epsilon: image size 2, kernel size 4; flatness fails.
+Formal coordinate maps t+t^(n+1): identity n-jet, nonidentity (n+1)-jet, n=1,...,8.
+Real elliptic twist: gcd(u^4-1,u^6+1)= u**2 + 1 ; discriminants both -496.
+P1 extension parameter 0 : connecting-map rank 0
+P1 extension parameter 1 : connecting-map rank 1
+P1 extension parameter 2 : connecting-map rank 1
+P1 extension parameter -1 : connecting-map rank 1
+alpha_p classes t^m outside Frobenius image, p= 2 : [1, 3, 5, 7, 9, 11, 13, 15]
+alpha_p classes t^m outside Frobenius image, p= 3 : [1, 2, 4, 5, 7, 8, 10, 11, 13, 14]
+alpha_p classes t^m outside Frobenius image, p= 5 : [1, 2, 3, 4, 6, 7, 8, 9, 11, 12, 13, 14]
+alpha_p classes t^m outside Frobenius image, p= 7 : [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15]
+Square-theorem omitted base bundle degree: 2
+Elapsed seconds: 0.03634456600047997

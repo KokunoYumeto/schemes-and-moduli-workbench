@@ -1,0 +1,34 @@
+{
+  "paper": "verify_paper10_units.tex",
+  "command": "latexmk -pdf -interaction=nonstopmode -halt-on-error -g verify_paper10_units.tex",
+  "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+  "task_local_cache_repair": false,
+  "exit_code": 0,
+  "pdf_exists": true,
+  "overfull_pt": [],
+  "overfull_above_2pt": 0,
+  "unresolved_references_or_citations": false,
+  "source_sha256": "7a1f841f3478c62eeb347ca397e4fc2c1406aa4553777c17745eaa04b693618c",
+  "bibliography_sha256": "44c7965df5f9c3ad3513042ac3dae2afa3a12acefb47560b14df285c6194af25",
+  "unit_sha256": {
+    "koszul-noetherian-characterization": "71d7b25126228cb9b89f7e3a7230d675cde0cc4c27a1319949f53ad0cf0ce666",
+    "koszul-ext-module-criterion": "2587d0c61379a92a156fe361d09835bc1bbcde5bf850ca3d20fb28548be94392",
+    "koszul-local-transitivity-counterexample": "0917f1cdb83cde2b5f1749dfc7bfd42cfb3f02494606cd82a86f0d120e635afc",
+    "koszul-filtered-lifting-boundary": "4caaa25ee49a7b17a4c551d0dd8c9635ed9fef215b5ba808d1a27f57c5fca56e",
+    "proposition-known-koszul-quasi": "099cf128065b73949cfae2ee996180202012ebdab044dd8174905112abd74107",
+    "proposition-known-koszul-permanence": "c7b46862dc08b8788a0b78ce3e714cba0fd42aa5937056dcda3ed4e2b002bb5a",
+    "proposition-known-converse-transitivity": "eb52f5e21b8039e11244fb53f696144b6709dd4bbd18a92a7a54d42c1abd33f4",
+    "example-global-regular-nonpermutation": "eda115e04bc26d1ad29a7c3351761c1db8925812f68aa009b425c8b4e9f9f3d8",
+    "proposition-finite-prefix-koszul": "f437817cc35079fbcdd5a58b44e27056983e58c0ee61ca60f032b5891bf70f99",
+    "example-separated-koszul-polynomial": "bff343be5511b744c788145a75e6976d0400afa2b5fce81624388f2ab6ae0147",
+    "proposition-archival-degree-zero": "8f2d3fc9c01c6081a6de647043cb1c161ffd6b580eb61c2e5daf9b95dfca39b8"
+  },
+  "invoked_by": "python checks/code/VOL_III_D_SCHEMES_build.py work/unit_checks/paper10/verify_paper10_units.tex --scratch work/tex_build; final invocation explicitly used the already prepared task-local TEXMF, TEXMFVAR and TEXMFCONFIG paths under work/tex_build",
+  "date": "2026-11-29",
+  "native_format": "Harness no longer loads enumitem; the three lists use ordinary LaTeX enumerate plus labelenumi. No other unit text changes.",
+  "previous_unit_sha256": {
+    "E:VOL_III_D_SCHEMES:koszul-noetherian-characterization": "b2a50399c10a8eb8201c99f79766da24b2ced74e2d7b483d75df78f0c616c576",
+    "E:VOL_III_D_SCHEMES:koszul-filtered-lifting-boundary": "b64c61118c5f5b09aceb9d9c7c4a2bc0b35917aa5f3646af7c854acb3cf6d282",
+    "E:VOL_III_D_SCHEMES:proposition-known-koszul-permanence": "7f8867caf2f1632de947e6dc714485431c6561bd6b995ebbc33213ad8671978b"
+  }
+}

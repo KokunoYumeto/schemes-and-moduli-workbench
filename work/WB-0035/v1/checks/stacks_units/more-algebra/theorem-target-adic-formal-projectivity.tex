@@ -1,0 +1,135 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{theorem}
+\label{theorem-target-adic-formal-projectivity}
+All rings are commutative with identity, and finite means
+finitely generated. A topological $A$-module $M$ is formally
+projective if, for every open ideal $J\subset A$, every
+surjection $P\twoheadrightarrow Q$ of arbitrary discrete
+$A/J$-modules and every continuous $A$-linear map $M\to Q$,
+there is a continuous $A$-linear lift $M\to P$.
+This is \cite[0$_{\mathrm{IV}}$, Definition~19.2.1]{EGAIVone}.
+
+An inverse sequence $(V_r)_{r\geq1}$ is pro-zero if, for
+every $r$, a transition $V_s\to V_r$ is zero for some $s\geq r$.
+This is vanishing as a pro-object, rather than only vanishing
+of the ordinary inverse limit; see Categories,
+Remark~\ref{categories-remark-pro-category}.
+
+Let $(A,\mathfrak m)\to(B,\mathfrak n)$ be a local homomorphism
+of Noetherian local rings and let $M$ be a finite $B$-module.
+Give $A$ its $\mathfrak m$-adic topology and $M$ its
+$\mathfrak n$-adic topology. Then $M$ is formally projective
+over $A$ if and only if it is flat over $A$.
+\end{theorem}
+
+\begin{proof}
+For $s\geq1$, put $A_s=A/\mathfrak m^s$,
+$B_s=B/\mathfrak m^sB$ and $M_s=M/\mathfrak m^sM$.
+Give $M_s$ its quotient $\mathfrak n$-adic topology.
+An $A$-linear map from $M$ to an $A_s$-module factors
+through $M_s$, and it is continuous exactly when the induced
+map from $M_s$ is continuous. Every open ideal of $A$
+contains a power of $\mathfrak m$. The lifting definition
+therefore says that $M$ is formally projective precisely
+when every $M_s$ is formally projective over the discrete
+Artinian local ring $A_s$.
+
+Likewise, flatness of $M$ implies flatness of all $M_s$
+by base change. Conversely, if all $M_s$ are flat over
+$A_s$, Algebra, Lemma~\ref{algebra-lemma-flat-module-powers}, applied with the
+ideal
+$\mathfrak m\subset A$ and the finite $B$-module $M$,
+gives flatness after localization at every prime of $B$
+containing $\mathfrak mB$. In particular it gives flatness
+at $\mathfrak n$; since $B$ is local, this is $M$ itself.
+It is enough to prove the theorem when $A$ is Artinian.
+
+Assume now that $(A,\mathfrak m)$ is Artinian local, and
+write $k=A/\mathfrak m$. For $r\geq1$, put
+$X_r=M/\mathfrak n^rM$, and, for any $A$-module $N$, put
+\[
+ T^i(N)=\varinjlim_r\operatorname{Ext}_A^i(X_r,N).
+\]
+The continuous Ext criterion in \cite[Theorem~{B}(i), proof]{VolumeVII} gives
+\[
+ M\text{ formally projective over }A
+ \quad\Longleftrightarrow\quad T^1(N)=0
+ \text{ for every }A\text{-module }N.
+\]
+It applies here because the source ring is discrete and
+$\mathfrak n^rM$ is a decreasing basis of open submodules.
+Explicitly, $T^0(N)=\operatorname{Hom}_{A,\mathrm{cont}}(M,N)$, and the
+criterion
+is the lifting condition read in the long exact Ext sequence;
+the converse uses an embedding into an injective module.
+
+There is a finite integer $h$ with $\mathfrak m^h=0$.
+Every $A$-module $N$, however large, has the finite filtration
+\[
+ N\supset\mathfrak mN\supset\cdots\supset\mathfrak m^hN=0,
+\]
+whose quotients are $k$-vector spaces. Filtered colimits of
+modules are exact. The long exact Ext sequences of these
+successive extensions show that $T^1$ vanishes on every
+$A$-module if and only if it vanishes on every $k$-vector
+space. No finite-length assumption on $N$ is used.
+
+For a $k$-vector space $N$, and any $A$-module $X$, there
+is a natural isomorphism
+\[
+ \operatorname{Ext}_A^1(X,N)\simeq
+ \operatorname{Hom}_k\bigl(\operatorname{Tor}_1^A(X,k),N\bigr).
+\]
+This is the field-valued form of derived tensor--restriction
+adjunction, More on Algebra, Lemma~\ref{more-algebra-lemma-tensor-hom-adjoint}.
+To check this form directly,
+take a free $A$-resolution $F_\bullet\to X$.
+The complexes $\operatorname{Hom}_A(F_\bullet,N)$ and
+$\operatorname{Hom}_k(F_\bullet\otimes_A k,N)$ are naturally equal,
+and the exactness of $\operatorname{Hom}_k(-,N)$ identifies their first
+cohomology with Hom from the first homology of
+$F_\bullet\otimes_A k$. This argument also proves
+naturality for the transition maps $X_s\to X_r$.
+Consequently the continuous Ext criterion above, finite filtration,
+and Lemma~\ref{lemma-prozero-vector-space-test} give
+\[
+ M\text{ formally projective}
+ \quad\Longleftrightarrow\quad
+ \bigl\{\operatorname{Tor}_1^A(X_r,k)\bigr\}_r\text{ is pro-zero}.
+\]
+The vector spaces in the lemma may be infinite-dimensional;
+testing the identity of each one is what yields a zero
+transition uniformly on the whole space.
+
+Choose a free resolution $P_\bullet\to k$ over $A$ with
+each $P_i$ finite free, possible because $A$ is Noetherian
+and $k$ is finite. The three-term complex
+\[
+ P_2\otimes_A M\longrightarrow P_1\otimes_A M
+ \longrightarrow P_0\otimes_A M
+\]
+consists of finite $B$-modules. Its middle homology is
+$H=\operatorname{Tor}_1^A(M,k)$, also finite over the Noetherian ring $B$.
+Reduction of this complex modulo $\mathfrak n^r$ has middle
+homology $\operatorname{Tor}_1^A(X_r,k)$. Apply the known Artin--Rees
+homology comparison, More on Algebra,
+Lemma~\ref{more-algebra-lemma-consequence-Artin-Rees}, with coefficient
+ring $B$ and ideal $\mathfrak n$. It gives an isomorphism
+of pro-modules
+\[
+ \bigl\{\operatorname{Tor}_1^A(X_r,k)\bigr\}_r
+ \simeq \{H/\mathfrak n^rH\}_r.
+\]
+The two systems are therefore pro-zero simultaneously.
+All transition maps on the right are surjective. If that
+system is pro-zero, some transition onto $H/\mathfrak nH$
+is zero, and therefore $H/\mathfrak nH=0$. Nakayama's
+lemma (Algebra, Lemma~\ref{algebra-lemma-NAK}) gives $H=0$. Conversely, $H=0$
+plainly makes the
+system pro-zero. Thus formal projectivity is equivalent to
+$\operatorname{Tor}_1^A(M,k)=0$. By the local criterion for flatness,
+Algebra, Lemma~\ref{algebra-lemma-local-criterion-flatness}, this is equivalent
+to $A$-flatness of
+the finite $B$-module $M$. The reduction to the Artinian
+quotients already proved now finishes the general case.
+\end{proof}

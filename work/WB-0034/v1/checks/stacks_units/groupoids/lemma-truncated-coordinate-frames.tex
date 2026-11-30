@@ -1,0 +1,90 @@
+% Original exposition CC0-1.0; known inputs remain cited.
+\begin{lemma}
+\label{lemma-truncated-coordinate-frames}
+Let $S$ be a scheme and let $d\geq0$ be an integer.
+For $n\geq0$ put
+\[
+R_{d,n}=\mathcal{O}_S[t_1,\ldots,t_d]/(t_1,\ldots,t_d)^{n+1},
+\qquad
+G_n=\underline{\operatorname{Aut}}_{\mathrm{aug},\mathcal{O}_S}
+(R_{d,n}).
+\]
+The augmentation sends the variables to zero, and multiplication
+in $G_n$ is composition of algebra automorphisms. In particular,
+$G_0$ is trivial, and every $G_n$ is trivial if $d=0$.
+
+For a smooth morphism $X\to T$ of pure relative dimension $d$,
+where $T$ is an $S$-scheme, let $P^n_{X/T}$ denote its augmented
+principal-parts algebra, with the first-projection structure over $X$.
+It is constructed by the diagonal ideal on affine charts and glued
+under open restriction; the construction applies to nonseparated
+morphisms. Set
+\[
+\mathcal{F}_n(X/T)=
+\underline{\operatorname{Isom}}_{\mathrm{aug},\mathcal{O}_X}
+(R_{d,n}\otimes_{\mathcal{O}_S}\mathcal{O}_X,P^n_{X/T}).
+\]
+Its right action is source composition, $p\cdot g=p\circ g$.
+For a left $G_n$-object $\xi$, the associated object uses the
+relation $(pg,v)\sim(p,gv)$.
+
+If $d,n\geq1$, the group scheme $G_n$ is affine and finitely presented;
+its underlying scheme is
+\[
+ \operatorname{GL}_{d,S}\times_S\mathbf{A}_S^{q_{d,n}},\qquad
+ q_{d,n}=d\left(\binom{d+n}{n}-1-d\right).
+\]
+For $m\geq n\geq1$, truncation $G_m\to G_n$ is faithfully flat,
+and as a morphism of schemes it is a projection with affine-space
+factor. The map $G_m\to G_0$ is faithfully flat too; when $d,m>0$
+its fibre is $\operatorname{GL}_d$ times an affine space.
+For smooth $X/T$ of pure relative dimension $d$, the displayed frame object
+is a Zariski locally trivial right $G_n$-torsor. It commutes with
+arbitrary base change in $T$ and with \'{e}tale maps in $X$.
+\end{lemma}
+
+\begin{proof}
+An augmented endomorphism of $R_{d,n}$ is specified by $d$ polynomials
+of degree at most $n$ with zero constant terms. It is invertible exactly
+when its linear coefficient matrix is invertible. Necessity follows
+on the augmentation ideal modulo its square. For sufficiency, invert
+the linear matrix and then solve successively for the homogeneous
+terms of the inverse in degrees $2,\ldots,n$; at each step the already
+known lower terms leave a linear equation with that invertible matrix.
+No integer is divided out. Substitution and truncation give the group
+law, and this recursion gives its inverse morphism. Counting monomials
+gives $q_{d,n}$.
+
+Truncation above level one forgets only higher coefficient variables.
+Its coordinate-ring map is a polynomial extension, hence faithfully
+flat. At level zero the target is $S$ and the source is the displayed
+product with $\operatorname{GL}_d$; it is flat and has the identity section,
+hence
+is faithfully flat. If $d=0$ or $n=0$, both the algebra and group have
+the stated trivial form.
+
+Smooth morphisms admit Zariski open charts with an \'{e}tale map
+$u:U\to\mathbf{A}^d_V$, where $V$ is open in $T$
+(Morphisms of Schemes,
+Lemma~\ref{morphisms-lemma-smooth-etale-over-affine-space}). The
+principal-parts diagonal description,
+arbitrary base-change formula and formally \'{e}tale invariance
+(Algebra, Lemma~\ref{algebra-lemma-principal-parts-diagonal}; Algebra,
+Lemma~\ref{algebra-lemma-principal-parts-base-change}; Algebra,
+Lemma~\ref{algebra-lemma-formally-etale-omega}) identify $P^n_{U/V}$ with
+the truncated polynomial algebra on the differences
+$u_i(\text{second point})-u_i(\text{first point})$.
+Here the common coefficient ring in Algebra,
+Lemma~\ref{algebra-lemma-formally-etale-omega} is $R$ throughout.
+These are augmented isomorphisms, hence local sections of the frame
+torsor. Two such frames differ uniquely by source composition with
+$G_n$, which proves the torsor assertion.
+
+The cited maps are functorial, so their base-change and \'{e}tale
+identifications respect overlaps. In particular, the same argument
+glues the affine-chart definitions of $P^n$ under open restriction.
+It does not require the diagonal to be closed in all of $X\times_T X$,
+nor $X/T$ to be separated. The universal isomorphism sheaf is
+represented by the locally trivial affine torsor obtained from these
+transition maps. This proves all the claimed compatibilities.
+\end{proof}

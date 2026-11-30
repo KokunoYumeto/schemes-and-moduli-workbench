@@ -1,0 +1,7 @@
+# Regular immersions and filtered regularity, after Grothendieck and Berthelot
+
+WB-0033, version 1: [hexagon:2611.01482](https://hexagonmath.org/2611.01482), deposited 30 November 2026.
+
+Grothendieck's EGA and Berthelot's treatment in SGA 6 distinguish ordinary regular sequences from the Koszul condition needed for regular immersions over non-Noetherian bases. An undated postscript in Grothendieck's archive anticipates this change and proposes a broader replacement in filtered arguments. We identify the established positive results precisely, including Quillen's conormal-Tor criterion and the arbitrary-module Ext criterion obtained from known grade comparison. We give a local counterexample to reverse transitivity despite a split conormal sequence, and a finite-module counterexample to the proposed filtered replacement. Completeness of the filtered module restores the latter implication by classical complete convergence; separatedness alone does not. We prove the counterexamples and give the precise applications of the known positive criteria.
+
+Files: the paper (`regular_immersions_and_filtered_regularity_after_grothendieck_and_berthelot.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); the writing run's own records for the paper in `checks/` (its check, statement and source tables, its build and record programs, page review and reconstruction records, and the paper's Stacks-format units).

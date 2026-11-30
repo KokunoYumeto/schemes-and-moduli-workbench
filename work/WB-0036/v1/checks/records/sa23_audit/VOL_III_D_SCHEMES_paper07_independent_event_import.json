@@ -1,0 +1,80 @@
+{
+  "source_table": "checks/records/adic_cohen_blind/VOL_III_D_SCHEMES_ADIC_COHEN_CHECK_EVENTS.tsv",
+  "source_hashes": {
+    "checks/records/adic_cohen_blind/VOL_III_D_SCHEMES_ADIC_COHEN_INDEPENDENT_ATTEMPT.md": "c0fe07132a372c48b9b1ebb532ccf213d8ed3c659abb2f30a224f0e549ebed89",
+    "checks/records/adic_cohen_blind/VOL_III_D_SCHEMES_ADIC_COHEN_POST_PRESERVATION_COMPLETION.md": "1a7396179409e6fbf757d74c915e3ef97af57fc8a7b78f21afacfd986aeedb6c",
+    "checks/records/adic_cohen_blind/VOL_III_D_SCHEMES_ADIC_COHEN_CHECK_EVENTS.tsv": "ec9bcc308395f7f9a5f6b06c1c3f1ef9b8be2f2967f05e4084929b7b4e1d5e11"
+  },
+  "events": [
+    {
+      "event_id": "CE-VOL-III-D-07-INDEPENDENT-01",
+      "statement_id": "E:VOL_III_D_SCHEMES:theorem-noetherian-adic-cohen-lifting",
+      "date": "2026-11-29",
+      "who": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed by runtime; worker /root/power_series_blind",
+      "type": "other",
+      "scope": "Initial same-model statement-only attempt: existence remained unresolved; only conditional uniqueness, automorphisms and module consequences were complete. Not a successful complete reconstruction of A. The original exposure log includes a public Stacks section opening after the preliminary reconstruction. Original event type: same-model independent attempt; no human review; not formal verification. Original statement identity: PROVISIONAL:VOL_III_D_SCHEMES:adic-cohen-lifting.",
+      "outcome": "partial: uniqueness, automorphisms, and module consequences proved; existence unresolved at first preservation. VOL_III_D_SCHEMES_ADIC_COHEN_INDEPENDENT_ATTEMPT.md Sections 1-2 and 7-10; source exposure precisely logged; no target proof opened. Imported once with original exposure boundaries; no reproof by the integrating worker is claimed.",
+      "record_at": "checks/records/adic_cohen_blind/VOL_III_D_SCHEMES_ADIC_COHEN_INDEPENDENT_ATTEMPT.md ; checks/records/adic_cohen_blind/VOL_III_D_SCHEMES_ADIC_COHEN_CHECK_EVENTS.tsv",
+      "record_sha256": {
+        "checks/records/adic_cohen_blind/VOL_III_D_SCHEMES_ADIC_COHEN_INDEPENDENT_ATTEMPT.md": "c0fe07132a372c48b9b1ebb532ccf213d8ed3c659abb2f30a224f0e549ebed89",
+        "checks/records/adic_cohen_blind/VOL_III_D_SCHEMES_ADIC_COHEN_CHECK_EVENTS.tsv": "ec9bcc308395f7f9a5f6b06c1c3f1ef9b8be2f2967f05e4084929b7b4e1d5e11"
+      },
+      "applicable_units": [
+        "theorem-noetherian-adic-cohen-lifting"
+      ]
+    },
+    {
+      "event_id": "CE-VOL-III-D-07-INDEPENDENT-02",
+      "statement_id": "E:VOL_III_D_SCHEMES:theorem-topological-projectivity-preservation",
+      "date": "2026-11-29",
+      "who": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed by runtime; worker /root/power_series_blind",
+      "type": "independent-reproof",
+      "scope": "Same-model statement-only reconstruction of the whole standalone B, preserved before target proof exposure; the module argument was reconstructed before any mathematical source reading. No locality or formal-smoothness assumption was added. Original event type: same-model independent reproof; no human review; not formal verification. Original statement identity: PROVISIONAL:VOL_III_D_SCHEMES:square-zero-topological-module-projectivity.",
+      "outcome": "reproved as stated. VOL_III_D_SCHEMES_ADIC_COHEN_INDEPENDENT_ATTEMPT.md Sections 3-6 and 10; Artin-Rees pro-Tor argument; projective-factor product construction; explicit continuity of inverse. Imported once with original exposure boundaries; no reproof by the integrating worker is claimed.",
+      "record_at": "checks/records/adic_cohen_blind/VOL_III_D_SCHEMES_ADIC_COHEN_INDEPENDENT_ATTEMPT.md ; checks/records/adic_cohen_blind/VOL_III_D_SCHEMES_ADIC_COHEN_CHECK_EVENTS.tsv",
+      "record_sha256": {
+        "checks/records/adic_cohen_blind/VOL_III_D_SCHEMES_ADIC_COHEN_INDEPENDENT_ATTEMPT.md": "c0fe07132a372c48b9b1ebb532ccf213d8ed3c659abb2f30a224f0e549ebed89",
+        "checks/records/adic_cohen_blind/VOL_III_D_SCHEMES_ADIC_COHEN_CHECK_EVENTS.tsv": "ec9bcc308395f7f9a5f6b06c1c3f1ef9b8be2f2967f05e4084929b7b4e1d5e11"
+      },
+      "applicable_units": [
+        "theorem-topological-projectivity-preservation"
+      ]
+    },
+    {
+      "event_id": "CE-VOL-III-D-07-INDEPENDENT-03",
+      "statement_id": "E:VOL_III_D_SCHEMES:theorem-noetherian-adic-cohen-lifting",
+      "date": "2026-11-29",
+      "who": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed by runtime; worker /root/power_series_blind",
+      "type": "independent-reproof",
+      "scope": "Post-preservation same-model reconstruction of all of A with independently consulted published inputs, including Popescu and the cotangent obstruction theorem. The worker reports no exposure to the central target proof; this is source-assisted, not source-free. The earlier incomplete attempt remains separately recorded. Original event type: same-model source-assisted independent reconstruction after preserved partial attempt; no human review; not formal verification. Original statement identity: PROVISIONAL:VOL_III_D_SCHEMES:adic-cohen-lifting.",
+      "outcome": "proved as stated, relative to explicitly cited general published inputs; first partial event retained. VOL_III_D_SCHEMES_ADIC_COHEN_POST_PRESERVATION_COMPLETION.md Sections 1-9 and 11-13; full cotangent fiber, projective-reduction and inverse-limit argument; arbitrary targets and nonlocal scope checked; no central target proof opened. Imported once with original exposure boundaries; no reproof by the integrating worker is claimed.",
+      "record_at": "checks/records/adic_cohen_blind/VOL_III_D_SCHEMES_ADIC_COHEN_POST_PRESERVATION_COMPLETION.md ; checks/records/adic_cohen_blind/VOL_III_D_SCHEMES_ADIC_COHEN_CHECK_EVENTS.tsv",
+      "record_sha256": {
+        "checks/records/adic_cohen_blind/VOL_III_D_SCHEMES_ADIC_COHEN_POST_PRESERVATION_COMPLETION.md": "1a7396179409e6fbf757d74c915e3ef97af57fc8a7b78f21afacfd986aeedb6c",
+        "checks/records/adic_cohen_blind/VOL_III_D_SCHEMES_ADIC_COHEN_CHECK_EVENTS.tsv": "ec9bcc308395f7f9a5f6b06c1c3f1ef9b8be2f2967f05e4084929b7b4e1d5e11"
+      },
+      "applicable_units": [
+        "theorem-noetherian-adic-cohen-lifting"
+      ]
+    },
+    {
+      "event_id": "CE-VOL-III-D-07-INDEPENDENT-04",
+      "statement_id": "E:VOL_III_D_SCHEMES:theorem-topological-projectivity-preservation",
+      "date": "2026-11-29",
+      "who": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed by runtime; worker /root/power_series_blind",
+      "type": "targeted-proof-check",
+      "scope": "Recheck by the same worker of its already preserved B proof, mechanically reproduced unchanged. This is not a second independent reviewer or a second independent reconstruction. Original event type: same-model recheck of own previously preserved independent reproof; no additional independent reviewer; no human review; not formal verification. Original statement identity: PROVISIONAL:VOL_III_D_SCHEMES:square-zero-topological-module-projectivity.",
+      "outcome": "rechecked as stated; original independent proof mechanically reproduced unchanged. VOL_III_D_SCHEMES_ADIC_COHEN_POST_PRESERVATION_COMPLETION.md Section 10 and Section 12.2; original record hash c0fe07132a372c48b9b1ebb532ccf213d8ed3c659abb2f30a224f0e549ebed89; standalone proof uses no formal smoothness. Imported once with original exposure boundaries; no reproof by the integrating worker is claimed.",
+      "record_at": "checks/records/adic_cohen_blind/VOL_III_D_SCHEMES_ADIC_COHEN_POST_PRESERVATION_COMPLETION.md ; checks/records/adic_cohen_blind/VOL_III_D_SCHEMES_ADIC_COHEN_CHECK_EVENTS.tsv",
+      "record_sha256": {
+        "checks/records/adic_cohen_blind/VOL_III_D_SCHEMES_ADIC_COHEN_POST_PRESERVATION_COMPLETION.md": "1a7396179409e6fbf757d74c915e3ef97af57fc8a7b78f21afacfd986aeedb6c",
+        "checks/records/adic_cohen_blind/VOL_III_D_SCHEMES_ADIC_COHEN_CHECK_EVENTS.tsv": "ec9bcc308395f7f9a5f6b06c1c3f1ef9b8be2f2967f05e4084929b7b4e1d5e11"
+      },
+      "applicable_units": [
+        "theorem-topological-projectivity-preservation"
+      ]
+    }
+  ],
+  "importer_read_scope": "Integrator opened the entire four-row check table, the original Sections0-2 and initial proof excerpt, the completed Sections0-2 and initial proof excerpt, and both exact supplied statements. The parent owns full independent-proof review. No new full reading of that reconstruction or independent check by the integrator is asserted.",
+  "date": "2026-11-29"
+}

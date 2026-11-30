@@ -1,0 +1,18 @@
+{
+  "status": "PASS: current target-exact staging only",
+  "utc": "2026-11-29T23:28:16.069332+00:00",
+  "source_identities": 12,
+  "source_records": 18,
+  "exclusions": 6,
+  "target_units": 11,
+  "full_Stacks_comparisons": 25,
+  "proposed_whole_same_count": 4,
+  "central_same_links_written": 0,
+  "paper_sha256": "deec4c88e54c9139a8a7bcbdd3146226620614a02a0d5b8d6d6068f3fff6ac13",
+  "bibliography_sha256": "760b629e49f8dce35638287f5aff767101614f039258d306594887b3c003841a",
+  "central_inventory_sha256_observed": "64f01a18b4709efff4084d8c2213df13ad9eeee6c5cc7fadb6a0ca4f6185b2ed",
+  "central_errata_sha256_observed": "5299b16d347d84b49ef47615f819b4a52fe0b11ae2fbeeb1ca3ffd7cbc5a733c",
+  "central_mutations": 0,
+  "blind_exposure": "none",
+  "gate": "Parent publication gate and final source synchronization remain required."
+}

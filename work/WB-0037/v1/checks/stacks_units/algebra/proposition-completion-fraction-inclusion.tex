@@ -1,0 +1,60 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{proposition}
+\label{proposition-completion-fraction-inclusion}
+Let $A$ be a Noetherian local domain whose maximal-ideal-adic completion
+$\widehat A$
+is a domain. Put $K=\operatorname{Frac}(A)$ and
+$K'=\operatorname{Frac}(\widehat A)$.
+Then
+\[
+ K\otimes_A\widehat A=(A\setminus\{0\})^{-1}\widehat A
+ \ \subset\ K'.
+\]
+Equality holds if and only if the localization on the left is a field,
+equivalently if the only prime of $\widehat A$ contracting to zero in
+$A$ is zero. The inclusion can be strict, even for
+$A=\mathbb Q[x,y]_{(x,y)}$. The assertion of EGA III 4.3.6 that an
+analytically integral Noetherian local domain is unibranch remains true.
+\end{proposition}
+
+\begin{proof}
+The tensor identity is localization, and faithful flatness of completion
+embeds $A$ in $\widehat A$
+Lemma~\ref{algebra-lemma-completion-faithfully-flat}. A localization of
+a domain has its fraction field precisely when it is a field. The
+prime correspondence for localization gives the criterion concerning
+primes over zero.
+
+For strictness, write $\widehat A=\mathbb Q[[x,y]]$ and
+$h(x)=\exp(x)-1\in x\mathbb Q[[x]]$. The series $\exp(x)$ is
+transcendental over $\mathbb Q(x)$. Here is a short algebraic
+verification. If its monic minimal polynomial were
+$P(T)=T^d+\sum_{j<d}a_j(x)T^j$, its constant coefficient $a_0$ would
+be nonzero. Differentiate $P(\exp(x))=0$ and subtract
+$dP(\exp(x))=0$. The resulting polynomial in $\exp(x)$ has degree
+less than $d$, so every coefficient vanishes. In particular
+$a_0'=d a_0$. Writing $a_0=u/v$ with nonzero polynomials gives
+$u'v-uv'=duv$, impossible by degree in characteristic zero.
+Thus $h$ also is transcendental.
+
+The substitution $y\mapsto h(x)$ gives a surjection
+$\mathbb Q[[x,y]]\to\mathbb Q[[x]]$ with kernel $(y-h(x))$.
+Indeed the formal change of coordinates $y\mapsto y+h(x)$ is
+invertible. The kernel is a nonzero prime and contracts to zero in
+$A$: a polynomial relation would contradict transcendence, and a
+denominator outside $(x,y)$ substitutes to a unit. This prime survives
+in $(A\setminus0)^{-1}\widehat A$, which is therefore not a field.
+Explicitly, $1/(y-h(x))$ cannot be $b/a$ with $b\in\widehat A$ and
+$0\ne a\in A$, since then $a=b(y-h(x))$ belongs to the zero
+contraction of that prime.
+
+The unibranch conclusion is the known theorem EGA III 4.3.6,
+pp.~132--133 \cite{EGAIIIone}. Its second-part errata, chapter
+p.~218, replace the erroneous equality by the inclusion used above
+\cite{EGAIIItwo}. The proof needs that inclusion alone: a finite
+$A$-subalgebra of $K$, after extension to $\widehat A$, embeds in
+$K'$; its completed algebra is a domain and thus cannot decompose
+into two nonzero local factors. This identifies why the published
+correction preserves the theorem, without asserting a new unibranch
+result.
+\end{proof}

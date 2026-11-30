@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "unit_records": 95,
+  "current_check_events": 599,
+  "inventory_rows": 7567,
+  "crosswalk_rows": 95,
+  "paper07_units": 14,
+  "paper07_events": 101,
+  "paper07_whole_same_links": 5,
+  "paper07_self_dependencies": 0,
+  "stacks_errata": 4,
+  "stored_unit_hashes_checked": 60,
+  "all_stored_unit_hashes_match": true,
+  "all_unit_files_exist": true,
+  "all_unit_references_resolve_to_returned_units_or_attached_stacks": true,
+  "all_check_references_resolve": true,
+  "all_none_home_targets_blank": true,
+  "rejected_polish_sa17_link_absent": true,
+  "validation_note": "Earlier Papers I-III records do not store unit_sha256 in provenance; no retrospective hashes invented. All14 P7 unit hashes verified. Known external Stacks labels are resolved against the supplied STACKS_UNITS.tsv."
+}

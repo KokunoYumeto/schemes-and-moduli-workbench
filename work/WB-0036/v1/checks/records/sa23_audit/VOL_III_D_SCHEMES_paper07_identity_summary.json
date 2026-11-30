@@ -1,0 +1,18 @@
+{
+  "identities": 29,
+  "core_research_identities": 6,
+  "exact_polish_statement": 1,
+  "exclusions": 11,
+  "qualified_note_occurrences": 2,
+  "rejected_source_links": 1,
+  "manuscript_sha256": "e7ca19202806ea5e9b494f91ec768a8576ccee43b11d440c9be0a00583dab6d6",
+  "current_status": "coverage audit only; no Paper VII central integration; SA23-131 separately proved by the explicit parameter-quotient corollary",
+  "whole_same_candidates": [
+    "SA23-A-14",
+    "SA23-A-15",
+    "SA23-A-16",
+    "Polish thm:adic@workbench_papers_paper_04_main",
+    "SA23-127 (contextual dual-number example)"
+  ],
+  "date": "2026-11-29"
+}

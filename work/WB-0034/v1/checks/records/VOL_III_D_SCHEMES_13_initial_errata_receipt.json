@@ -1,0 +1,12 @@
+{
+  "recorded_at": "2026-11-29T22:53:54.483642+00:00",
+  "previous_rows": 11,
+  "new_rows": 4,
+  "total_rows": 15,
+  "previous_sha256": "f5e9f33c24071a32b36138af92de2ea6b90bf4eba39ade86482c8eb3135a0a19",
+  "output_sha256": "e68eb15bfa3d223a31f894e8f9d2dde1e53693444c3d31341a05f7e3bd2d1a77",
+  "source_files_modified": false,
+  "external_submission": false,
+  "audit": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER13_CANDIDATE_ERRATUM_0H94.md",
+  "mathematical_scope": "One false literal module statement at0H94, repaired by the intended tensor base; three related undefined/inconsistent subscript slips. The correct diagonal-algebra theorem0H93 is the P13 input."
+}

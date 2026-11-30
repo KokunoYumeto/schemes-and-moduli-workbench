@@ -1,0 +1,6 @@
+A_elements 4 R_elements 16 H_automorphisms 4
+addition_checks 1024 multiplication_checks 1024
+composition_checks 16 action_law_checks 128
+bijections_checked 24 equivariant_bijections 0
+nonaugmented_translation_t_to_t_plus_e verified
+elapsed_seconds 0.0041

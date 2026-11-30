@@ -1,0 +1,12 @@
+{
+  "recorded_at": "2026-11-29T20:57:43.893227+00:00",
+  "known_input": "Weibel1994, Theorem5.5.10(2)",
+  "source_proof_read": true,
+  "source_images_actually_viewed": [
+    139,
+    140
+  ],
+  "application_hypotheses_verified": true,
+  "OpenAI_scope": "Complete characteristic-zero section and front matter only",
+  "publication_gate": "Final build, final page review and final confirmation still separate"
+}

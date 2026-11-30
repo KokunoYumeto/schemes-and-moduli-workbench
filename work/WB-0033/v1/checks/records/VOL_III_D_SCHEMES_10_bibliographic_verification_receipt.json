@@ -1,0 +1,27 @@
+{
+  "verification_date": "2026-11-29",
+  "AT_publisher_metadata": {
+    "authors": [
+      "Mohsen Asgharzadeh",
+      "Massoud Tousi"
+    ],
+    "title": "On the notion of Cohen–Macaulayness for non-Noetherian rings",
+    "journal": "Journal of Algebra",
+    "volume": "322",
+    "issue": "7",
+    "pages": "2297–2320",
+    "date": "2009-10-01",
+    "doi": "10.1016/j.jalgebra.2009.06.017",
+    "publisher_url": "https://www.sciencedirect.com/science/article/pii/S0021869309003871",
+    "access": "Publisher metadata read through indexed publisher record; direct HTML/PDF403",
+    "mathematical_source": "Official arXiv0809.1228v2 TeX and PDF; Proposition2.3 pp6–7"
+  },
+  "Quillen": {
+    "title": "Homology of commutative rings",
+    "year": "1968",
+    "format": "MIT mimeographed notes",
+    "institutional_metadata_url": "https://www.sas.rochester.edu/mth/sites/doug-ravenel/papers.html",
+    "linked_original_listing": "https://math.mit.edu/~hrm/manuscripts.html",
+    "actual_reading": "Definition8.4 and full Proposition8.13 proof; originalpages8.1–8.2,8.5–8.7"
+  }
+}

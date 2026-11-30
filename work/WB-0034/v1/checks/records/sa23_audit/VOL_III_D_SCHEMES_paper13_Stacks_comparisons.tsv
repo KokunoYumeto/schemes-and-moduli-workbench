@@ -1,0 +1,379 @@
+tag	label	origin	source_file	statement_at	proof_at	complete_statement	full_scope_comparison	relation_to_whole_paper_result	read_scope	source_sha256	exact_source_url	checker	date
+09CK	algebra-lemma-module-principal-parts	stacks@a04446e	source/stacks/source/algebra.tex	source/stacks/source/algebra.tex:34700-34709		"\begin{lemma}
+\label{lemma-module-principal-parts}
+Let $R \to S$ be a ring map. Let $M$ be an $S$-module.
+Let $k \geq 0$. There exists an $S$-module $P^k_{S/R}(M)$
+and a canonical isomorphism
+$$
+\text{Diff}^k_{S/R}(M, N) = \Hom_S(P^k_{S/R}(M), N)
+$$
+functorial in the $S$-module $N$.
+\end{lemma}"	For every ring map R->S, every S-module M and k>=0, the universal principal-parts module represents all R-linear differential operators of order at most k. It is an exact construction input, not the jet-frame classification. The following universal-factorization paragraph has the reversed composition D=D_univ o alpha; it should read D=alpha o D_univ. This minor typo was verified on current official section09CH and is staged separately, not centrally added.	proper known input or related theorem; no whole matching unit	Complete pinned definition and required surrounding setup read.	fdbe752528ebb5c0487904cc2655b99710d3dd18c21363ac1363953128123ed4	https://stacks.math.columbia.edu/tag/09CK	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+0H8Z	algebra-lemma-principal-parts-base-change	stacks@a04446e	source/stacks/source/algebra.tex	source/stacks/source/algebra.tex:34904-34911	source/stacks/source/algebra.tex:34913-34927	"\begin{lemma}
+\label{lemma-principal-parts-base-change}
+Suppose that we have ring maps $A \to A'$ and $A \to B$ and a
+$B$-module $M$. Set $B' = B \otimes_A A'$ and view $M' = M \otimes_A A'$
+as a $B'$-module.
+The map of Remark \ref{remark-functoriality-principal-parts}
+induces an isomorphism $P^k_{B/A}(M) \otimes_A A' = P^k_{B'/A'}(M')$.
+\end{lemma}"	For arbitrary A->A prime and A->B with M a B-module, principal parts commute with the corresponding tensor base change. This gives the base-change compatibility needed by the frame construction. It does not assert that frames exist, that the action classifies natural assignments, or that an action has finite order.	proper known input or related theorem; no whole matching unit	Complete pinned statement, surrounding setup and supplied proof read.	fdbe752528ebb5c0487904cc2655b99710d3dd18c21363ac1363953128123ed4	https://stacks.math.columbia.edu/tag/0H8Z	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+0H90	algebra-lemma-principal-parts-diagonal	stacks@a04446e	source/stacks/source/algebra.tex	source/stacks/source/algebra.tex:34929-34940	source/stacks/source/algebra.tex:34942-34970	"\begin{lemma}
+\label{lemma-principal-parts-diagonal}
+Let $R \to S$ be a ring map. Let $M$ be an $S$-module.
+Let $J = \Ker(S \otimes_R S \to S)$ be the kernel of the multiplication map. 
+There is a canonical isomorphism of $S$-modules
+$$
+P^k_{S/R}(M) \longrightarrow (S \otimes_R M)/J^{k + 1}(S \otimes_R M)
+$$
+where $s \in S$ acts on the target via multiplication by $s \otimes 1$
+and such that the universal differential operators of order $k$
+to the map given by $m \mapsto \text{class of }1 \otimes m$.
+\end{lemma}"	For any ring map R->S and module M, P^k(M) is (S tensor_R M)/J^(k+1)(S tensor_R M), with the S structure from the first tensor factor and J the multiplication kernel. This is the affine principal-parts model, not by itself a global closed diagonal assumption; nonseparated global formation is covered by EGA16.1/16.3.	proper known input or related theorem; no whole matching unit	Complete pinned statement, surrounding setup and supplied proof read. Any reader verification or omitted calculation in the supplied proof remains an explicit source omission.	fdbe752528ebb5c0487904cc2655b99710d3dd18c21363ac1363953128123ed4	https://stacks.math.columbia.edu/tag/0H90	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+0H93	algebra-lemma-formally-etale-omega	stacks@a04446e	source/stacks/source/algebra.tex	source/stacks/source/algebra.tex:41290-41303	source/stacks/source/algebra.tex:41305-41317	"\begin{lemma}
+\label{lemma-formally-etale-omega}
+Let $R \to S \to S'$ be ring maps. Let $J$, resp.\ $J'$ be the
+kernel of the multiplication map
+$S \otimes_R S \to S$, resp.\ $S' \otimes_{R'} S' \to S'$.
+If $S \to S'$ is formally \'etale, then the map
+$$
+S' \otimes_S \left((S \otimes_R S)/J^{k + 1}\right)
+\longrightarrow
+(S' \otimes_R S')/(J')^{k + 1}
+$$
+is an isomorphism for all $k \geq 0$. In particular, the map
+$S' \otimes_S \Omega_{S/R} \to \Omega_{S'/R}$ is an isomorphism.
+\end{lemma}"	For R->S->S prime with S->S prime formally etale, the truncated diagonal algebras are isomorphic after base change. The literal undefined R prime in the printed J prime formula is one of the parent-verified P13 errata. The corrected statement is an exact known local input, not a classification theorem.	proper known input or related theorem; no whole matching unit	Complete pinned statement, surrounding setup and supplied proof read.	fdbe752528ebb5c0487904cc2655b99710d3dd18c21363ac1363953128123ed4	https://stacks.math.columbia.edu/tag/0H93	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+0H94	algebra-lemma-formally-etale-principal-parts	stacks@a04446e	source/stacks/source/algebra.tex	source/stacks/source/algebra.tex:41319-41331	source/stacks/source/algebra.tex:41333-41358	"\begin{lemma}
+\label{lemma-formally-etale-principal-parts}
+Let $R \to S \to S'$ be ring maps with $S \to S'$ formally \'etale
+(for example \'etale).
+Let $M$ be an $S$-module. Set $M' = S' \otimes_R M$. Then we have
+$$
+S' \otimes_S P^k_{S/R}(M) = P^k_{S'/R}(M')
+$$
+It follows that for any $S$-module $N$ and any
+finite order differential operator $D : M \to N$
+there exists a unique extension $D' : M' \to S' \otimes_S N$
+of $D$ to a differential operator (of the same or lesser order).
+\end{lemma}"	For R->S->S prime formally etale, the correct module base change is M prime=S prime tensor_S M, and principal parts and operators extend uniquely as stated after that correction. The printed tensor_R and undefined R prime are not adopted as hypotheses. Parent has already recorded the relevant exact errata; no duplicate rows are generated here.	proper known input or related theorem; no whole matching unit	Complete pinned statement, surrounding setup and supplied proof read.	fdbe752528ebb5c0487904cc2655b99710d3dd18c21363ac1363953128123ed4	https://stacks.math.columbia.edu/tag/0H94	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+054L	morphisms-lemma-smooth-etale-over-affine-space	stacks@a04446e	source/stacks/source/morphisms.tex	source/stacks/source/morphisms.tex:8542-8559	source/stacks/source/morphisms.tex:8561-8598	"\begin{lemma}
+\label{lemma-smooth-etale-over-affine-space}
+\begin{slogan}
+Smooth schemes are \'etale-locally like affine spaces.
+\end{slogan}
+Let $\varphi : X \to Y$ be a morphism of schemes. Let $x \in X$.
+Let $V \subset Y$ be an affine open neighbourhood of $\varphi(x)$.
+If $\varphi$ is smooth at $x$, then there exists an integer $d \geq 0$
+and an affine open $U \subset X$ with $x \in U$ and
+$\varphi(U) \subset V$ such that there exists a commutative diagram
+$$
+\xymatrix{
+X \ar[d] & U \ar[l] \ar[d] \ar[r]_-\pi & \mathbf{A}^d_V \ar[ld] \\
+Y & V \ar[l]
+}
+$$
+where $\pi$ is \'etale.
+\end{lemma}"	A smooth morphism at a point admits, after choosing affine neighbourhoods, an etale map to relative affine d-space. For a pure relative-d smooth scheme this supplies the coordinate charts used by A/B. It does not say an etale coordinate map has a Zariski-local inverse, and the proof must use common etale neighbourhoods when comparing charts.	proper known input or related theorem; no whole matching unit	Complete pinned statement, surrounding setup and supplied proof read.	2609ef10df87edc05541e672b57fbffe67367f413e3f776c4e7fba149f72ac68	https://stacks.math.columbia.edu/tag/054L	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+026F	stacks-definition-stack	stacks@a04446e	source/stacks/source/stacks.tex	source/stacks/source/stacks.tex:567-583		"\begin{definition}
+\label{definition-stack}
+Let $\mathcal{C}$ be a site. A {\it stack} over $\mathcal{C}$
+is a category $p : \mathcal{S} \to \mathcal{C}$ over $\mathcal{C}$ which
+satisfies the following conditions:
+\begin{enumerate}
+\item $p : \mathcal{S} \to \mathcal{C}$ is a fibred category, see
+Categories, Definition \ref{categories-definition-fibred-category},
+\item for any $U \in \Ob(\mathcal{C})$ and any $x, y \in \mathcal{S}_U$
+the presheaf $\mathit{Mor}(x, y)$ (see
+Definition \ref{definition-mor-presheaf}) is a sheaf on
+the site $\mathcal{C}/U$, and
+\item for any covering $\mathcal{U} = \{f_i : U_i \to U\}_{i \in I}$
+of the site $\mathcal{C}$, any descent datum in $\mathcal{S}$
+relative to $\mathcal{U}$ is effective.
+\end{enumerate}
+\end{definition}"	A stack in categories requires both a sheaf of morphisms and effective object descent for each cover. This is the exact categorical hypothesis used in B. It is a definition for categories, not only groupoids, and imposes no affine or finite-presentation condition on objects.	proper known input or related theorem; no whole matching unit	Complete pinned definition and required surrounding setup read.	e3b7a14379f8498b74a5a25330752903c07e65f718cb0446eb7fa67fb79fcbde	https://stacks.math.columbia.edu/tag/026F	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+02ZF	stacks-lemma-stack-equivalences	stacks@a04446e	source/stacks/source/stacks.tex	source/stacks/source/stacks.tex:596-611	source/stacks/source/stacks.tex:613-615	"\begin{lemma}
+\label{lemma-stack-equivalences}
+Let $\mathcal{C}$ be a site.
+Let $p : \mathcal{S} \to \mathcal{C}$ be a fibred category
+over $\mathcal{C}$. The following are equivalent
+\begin{enumerate}
+\item $\mathcal{S}$ is a stack over $\mathcal{C}$, and
+\item for any covering $\mathcal{U} = \{f_i : U_i \to U\}_{i \in I}$
+of the site $\mathcal{C}$ the functor
+$$
+\mathcal{S}_U \longrightarrow DD(\mathcal{U})
+$$
+which associates to an
+object its canonical descent datum is an equivalence.
+\end{enumerate}
+\end{lemma}"	A fibred category is a stack precisely when restriction to each cover gives an equivalence with its descent-data category. This is the known gluing criterion used in B, not a statement identifying jet-equivariant objects or natural assignments. The supplied proof is explicitly omitted.	proper known input or related theorem; no whole matching unit	Complete pinned statement, surrounding setup and supplied proof read. The supplied proof is explicitly omitted; no absent proof is represented as read.	e3b7a14379f8498b74a5a25330752903c07e65f718cb0446eb7fa67fb79fcbde	https://stacks.math.columbia.edu/tag/02ZF	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+04TU	stacks-lemma-substack	stacks@a04446e	source/stacks/source/stacks.tex	source/stacks/source/stacks.tex:617-634	source/stacks/source/stacks.tex:636-645	"\begin{lemma}
+\label{lemma-substack}
+Let $p : \mathcal{S} \to \mathcal{C}$ be a stack over the site $\mathcal{C}$.
+Let $\mathcal{S}'$ be a subcategory of $\mathcal{S}$.
+Assume
+\begin{enumerate}
+\item if $\varphi : y \to x$ is a strongly cartesian
+morphism of $\mathcal{S}$ and
+$x$ is an object of $\mathcal{S}'$, then $y$ is isomorphic to an
+object of $\mathcal{S}'$,
+\item $\mathcal{S}'$ is a full subcategory of $\mathcal{S}$, and
+\item if $\{f_i : U_i \to U\}$ is a covering of $\mathcal{C}$,
+and $x$ an object of $\mathcal{S}$ over $U$ such that $f_i^*x$
+is isomorphic to an object of $\mathcal{S}'$ for each $i$,
+then $x$ is isomorphic to an object of $\mathcal{S}'$.
+\end{enumerate}
+Then $\mathcal{S}' \to \mathcal{C}$ is a stack.
+\end{lemma}"	A full subcategory closed under pullback is a substack when membership is local on the base. The counterexample target of globally trivial affine lines fails the local-membership condition. The lemma does not assert arbitrary fibred subcategories admit twisting.	proper known input or related theorem; no whole matching unit	Complete pinned statement, surrounding setup and supplied proof read. Any reader verification or omitted calculation in the supplied proof remains an explicit source omission.	e3b7a14379f8498b74a5a25330752903c07e65f718cb0446eb7fa67fb79fcbde	https://stacks.math.columbia.edu/tag/04TU	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+0245	descent-lemma-affine	stacks@a04446e	source/stacks/source/descent.tex	source/stacks/source/descent.tex:9147-9156	source/stacks/source/descent.tex:9158-9204	"\begin{lemma}
+\label{lemma-affine}
+Let $S$ be a scheme.
+Let $\{X_i \to S\}_{i\in I}$ be an fpqc covering, see
+Topologies, Definition \ref{topologies-definition-fpqc-covering}.
+Let $(V_i/X_i, \varphi_{ij})$ be a descent datum
+relative to $\{X_i \to S\}$. If each morphism
+$V_i \to X_i$ is affine, then the descent datum is
+effective.
+\end{lemma}"	Affine morphisms satisfy effective fpqc descent. Its complete algebra/gluing proof supplies a stronger topology than the Zariski descent required for affine associated bundles. It neither imposes nor proves a finite-order action statement.	proper known input or related theorem; no whole matching unit	Complete pinned statement, surrounding setup and supplied proof read.	0450e50f96ece0b3acad28fb02ca1bf8a91d62eefd5f0652f4e1c04de6f33b54	https://stacks.math.columbia.edu/tag/0245	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+023E	descent-lemma-zariski-descent-effective	stacks@a04446e	source/stacks/source/descent.tex	source/stacks/source/descent.tex:175-184	source/stacks/source/descent.tex:186-191	"\begin{lemma}
+\label{lemma-zariski-descent-effective}
+Let $S$ be a scheme.
+Let $S = \bigcup U_i$ be an open covering.
+Any descent datum on quasi-coherent sheaves
+for the family $\mathcal{U} = \{U_i \to S\}$ is
+effective. Moreover, the functor from the category of
+quasi-coherent $\mathcal{O}_S$-modules to the category
+of descent data with respect to $\mathcal{U}$ is fully faithful.
+\end{lemma}"	Zariski descent of quasi-coherent modules is effective and fully faithful. This is a known module-valued instance of the categorical hypothesis and supports the finite locally free clause once local properties are retained. It is not the whole linear finite-order assertion.	proper known input or related theorem; no whole matching unit	Complete pinned statement, surrounding setup and supplied proof read.	0450e50f96ece0b3acad28fb02ca1bf8a91d62eefd5f0652f4e1c04de6f33b54	https://stacks.math.columbia.edu/tag/023E	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+0498	groupoids-definition-pseudo-torsor	stacks@a04446e	source/stacks/source/groupoids.tex	source/stacks/source/groupoids.tex:2120-2135		"\begin{definition}
+\label{definition-pseudo-torsor}
+Let $S$ be a scheme.
+Let $(G, m)$ be a group scheme over $S$.
+Let $X$ be a scheme over $S$, and let
+$a : G \times_S X \to X$ be an action of $G$ on $X$.
+\begin{enumerate}
+\item We say $X$ is a {\it pseudo $G$-torsor} or that $X$ is
+{\it formally principally homogeneous under $G$} if the induced
+morphism of schemes $G \times_S X \to X \times_S X$,
+$(g, x) \mapsto (a(g, x), x)$ is an isomorphism of schemes over $S$.
+\item A pseudo $G$-torsor $X$ is called {\it trivial} if there exists
+an $G$-equivariant isomorphism $G \to X$ over $S$ where $G$ acts on
+$G$ by left multiplication.
+\end{enumerate}
+\end{definition}"	A pseudo G-torsor is a G-object whose action comparison G times X->X times X is an isomorphism. This is part of the frame-torsor setup; local nonemptiness is separately required for a torsor.	proper known input or related theorem; no whole matching unit	Complete pinned definition and required surrounding setup read.	296814154b529894700567c426241a65b79e3bc4334a9bb55684fa50c8870fc4	https://stacks.math.columbia.edu/tag/0498	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+0499	groupoids-lemma-characterize-trivial-pseudo-torsors	stacks@a04446e	source/stacks/source/groupoids.tex	source/stacks/source/groupoids.tex:2142-2153	source/stacks/source/groupoids.tex:2155-2157	"\begin{lemma}
+\label{lemma-characterize-trivial-pseudo-torsors}
+In the situation of
+Definition \ref{definition-pseudo-torsor}.
+\begin{enumerate}
+\item The scheme $X$ is a pseudo $G$-torsor if and only if for every scheme
+$T$ over $S$ the set $X(T)$ is either empty or the action of the group $G(T)$
+on $X(T)$ is simply transitive.
+\item A pseudo $G$-torsor $X$ is trivial if and only if the morphism
+$X \to S$ has a section.
+\end{enumerate}
+\end{lemma}"	The pointwise pseudo-torsor criterion and section/trivialization equivalence identify a pseudo-torsor with G after a section is given. Smooth coordinate charts supply such sections for the frame object. The original proof is omitted.	proper known input or related theorem; no whole matching unit	Complete pinned statement, surrounding setup and supplied proof read. The supplied proof is explicitly omitted; no absent proof is represented as read.	296814154b529894700567c426241a65b79e3bc4334a9bb55684fa50c8870fc4	https://stacks.math.columbia.edu/tag/0499	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+049A	groupoids-definition-principal-homogeneous-space	stacks@a04446e	source/stacks/source/groupoids.tex	source/stacks/source/groupoids.tex:2159-2183		"\begin{definition}
+\label{definition-principal-homogeneous-space}
+Let $S$ be a scheme.
+Let $(G, m)$ be a group scheme over $S$.
+Let $X$ be a pseudo $G$-torsor over $S$.
+\begin{enumerate}
+\item We say $X$ is a {\it principal homogeneous space}
+or a {\it $G$-torsor} if there exists a fpqc covering\footnote{This means
+that the default type of torsor is a pseudo torsor which is trivial on an
+fpqc covering. This is the definition in \cite[Expos\'e IV, 6.5]{SGA3}.
+It is a little bit inconvenient for us as we most often work in the fppf
+topology.}
+$\{S_i \to S\}_{i \in I}$ such that each
+$X_{S_i} \to S_i$ has a section (i.e., is a trivial pseudo $G_{S_i}$-torsor).
+\item Let $\tau \in \{Zariski, \etale, smooth, syntomic, fppf\}$.
+We say $X$ is a {\it $G$-torsor in the $\tau$ topology}, or a
+{\it $\tau$ $G$-torsor}, or simply a {\it $\tau$ torsor}
+if there exists a $\tau$ covering $\{S_i \to S\}_{i \in I}$
+such that each $X_{S_i} \to S_i$ has a section.
+\item If $X$ is a $G$-torsor, then we say that it is
+{\it quasi-isotrivial} if it is a torsor for the \'etale topology.
+\item If $X$ is a $G$-torsor, then we say that it is
+{\it locally trivial} if it is a torsor for the Zariski topology.
+\end{enumerate}
+\end{definition}"	The definitions distinguish fpqc, fppf, etale and Zariski torsors and locally trivial torsors. The truncated coordinate-frame torsor is Zariski locally trivial because one chooses etale maps on Zariski opens. No claim that every group torsor is Zariski trivial is made.	proper known input or related theorem; no whole matching unit	Complete pinned definition and required surrounding setup read.	296814154b529894700567c426241a65b79e3bc4334a9bb55684fa50c8870fc4	https://stacks.math.columbia.edu/tag/049A	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+049B	groupoids-lemma-torsor	stacks@a04446e	source/stacks/source/groupoids.tex	source/stacks/source/groupoids.tex:2192-2201	source/stacks/source/groupoids.tex:2203-2205	"\begin{lemma}
+\label{lemma-torsor}
+Let $S$ be a scheme.
+Let $(G, m)$ be a group scheme over $S$.
+Let $X$ be a scheme over $S$, and let
+$a : G \times_S X \to X$ be an action of $G$ on $X$.
+Let $\tau \in \{Zariski, \etale, smooth, syntomic, fppf\}$.
+Then $X$ is a $G$-torsor in the $\tau$-topology if and only if
+$\underline{X}$ is a $\underline{G}$-torsor on $(\Sch/S)_\tau$.
+\end{lemma}"	A scheme pseudo-torsor is a torsor for a chosen topology exactly when its represented sheaf is a torsor in that topology. This is a bridge between scheme and sheaf conventions, not an associated-object classification. Its supplied proof is omitted.	proper known input or related theorem; no whole matching unit	Complete pinned statement, surrounding setup and supplied proof read. The supplied proof is explicitly omitted; no absent proof is represented as read.	296814154b529894700567c426241a65b79e3bc4334a9bb55684fa50c8870fc4	https://stacks.math.columbia.edu/tag/049B	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+022Z	groupoids-definition-action-group-scheme	stacks@a04446e	source/stacks/source/groupoids.tex	source/stacks/source/groupoids.tex:2025-2040		"\begin{definition}
+\label{definition-action-group-scheme}
+Let $S$ be a scheme. Let $(G, m)$ be a group scheme over $S$.
+\begin{enumerate}
+\item An {\it action of $G$ on the scheme $X/S$} is
+a morphism $a : G \times_S X \to X$ over $S$ such that
+for every $T/S$ the map $a : G(T) \times X(T) \to X(T)$
+defines the structure of a $G(T)$-set on $X(T)$.
+\item Suppose that $X$, $Y$ are schemes over $S$ each endowed
+with an action of $G$. An {\it equivariant} or more precisely
+a {\it $G$-equivariant} morphism $\psi : X \to Y$
+is a morphism of schemes over $S$ such
+that for every $T/S$ the map $\psi : X(T) \to Y(T)$ is
+a morphism of $G(T)$-sets.
+\end{enumerate}
+\end{definition}"	The action and equivariant-morphism definitions quantify all T/S, and equivalently require the usual identity, multiplication and equivariance diagrams. They justify using equality of morphisms rather than equality only on geometric points. The algebra-automorphism convention in P13 additionally reverses geometric composition.	proper known input or related theorem; no whole matching unit	Complete pinned definition and required surrounding setup read.	296814154b529894700567c426241a65b79e3bc4334a9bb55684fa50c8870fc4	https://stacks.math.columbia.edu/tag/022Z	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+0APE	groupoids-lemma-characterize-cartesian-schemes	stacks@a04446e	source/stacks/source/groupoids.tex	source/stacks/source/groupoids.tex:4005-4022	source/stacks/source/groupoids.tex:4024-4064	"\begin{lemma}
+\label{lemma-characterize-cartesian-schemes}
+Let $S$ be a scheme. Let $(U, R, s, t, c)$ be a groupoid scheme over $S$.
+The category of groupoid schemes cartesian over $(U, R, s, t, c)$
+is equivalent to the category of pairs $(V, \varphi)$ where $V$ is a
+scheme over $U$ and
+$$
+\varphi :
+V \times_{U, t} R
+\longrightarrow
+R \times_{s, U} V
+$$
+is an isomorphism over $R$ such that $e^*\varphi = \text{id}_V$ and such that
+$$
+c^*\varphi = \text{pr}_1^*\varphi \circ \text{pr}_0^*\varphi
+$$
+as morphisms of schemes over $R \times_{s, U, t} R$.
+\end{lemma}"	For a fixed groupoid in schemes, cartesian groupoids over it are described by an object over its object scheme and a cocycle isomorphism over its arrow scheme. This is a known descent-data formalism. It neither constructs truncated coordinate groups nor proves the natural-bundle inverse functor.	proper known input or related theorem; no whole matching unit	Complete pinned statement, surrounding setup and supplied proof read. Any reader verification or omitted calculation in the supplied proof remains an explicit source omission.	296814154b529894700567c426241a65b79e3bc4334a9bb55684fa50c8870fc4	https://stacks.math.columbia.edu/tag/0APE	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+0APF	groupoids-lemma-cartesian-equivalent-descent-datum	stacks@a04446e	source/stacks/source/groupoids.tex	source/stacks/source/groupoids.tex:4073-4089	source/stacks/source/groupoids.tex:4091-4096	"\begin{lemma}
+\label{lemma-cartesian-equivalent-descent-datum}
+Let $S$ be a scheme. Let $f : X \to Y$ be a morphism of schemes over $S$.
+The construction of Lemma \ref{lemma-characterize-cartesian-schemes}
+determines an equivalence
+$$
+\begin{matrix}
+\text{category of groupoid schemes} \\
+\text{cartesian over } (X, X \times_Y X, \ldots)
+\end{matrix}
+\longrightarrow
+\begin{matrix}
+\text{ category of descent data} \\
+\text{ relative to } X/Y
+\end{matrix}
+$$
+\end{lemma}"	For the relation groupoid (X,X times_Y X), cartesian groupoids are equivalent to scheme descent data for X->Y. This is related formal descent, not the full jet-frame equivalence; its proof is the explicit citation to0APE and the descent-data definition.	proper known input or related theorem; no whole matching unit	Complete pinned statement, surrounding setup and supplied proof read.	296814154b529894700567c426241a65b79e3bc4334a9bb55684fa50c8870fc4	https://stacks.math.columbia.edu/tag/0APF	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+07TV	groupoids-lemma-colimit-finite-type	stacks@a04446e	source/stacks/source/groupoids.tex	source/stacks/source/groupoids.tex:3076-3088	source/stacks/source/groupoids.tex:3090-3122	"\begin{lemma}
+\label{lemma-colimit-finite-type}
+Let $(U, R, s, t, c)$ be a groupoid scheme over $S$.
+Assume that
+\begin{enumerate}
+\item $U$, $R$ are affine,
+\item there exist $e_i \in \mathcal{O}_R(R)$ such that
+every element $g \in \mathcal{O}_R(R)$ can be uniquely written as
+$\sum s^*(f_i)e_i$ for some $f_i \in \mathcal{O}_U(U)$.
+\end{enumerate}
+Then every quasi-coherent module $(\mathcal{F}, \alpha)$ on $(U, R, s, t, c)$
+is a filtered colimit of finite type quasi-coherent modules.
+\end{lemma}"	For an affine groupoid whose coordinate ring is free over that of the object scheme with a specified basis, every equivariant quasi-coherent module is a filtered colimit of finite-type equivariant modules. This is a finite-submodule result. It does not assert that an action of an inverse-limit group on a finite-type affine scheme factors through one quotient, so it is not an exact match to C.	proper known input or related theorem; no whole matching unit	Complete pinned statement, surrounding setup and supplied proof read. Any reader verification or omitted calculation in the supplied proof remains an explicit source omission.	296814154b529894700567c426241a65b79e3bc4334a9bb55684fa50c8870fc4	https://stacks.math.columbia.edu/tag/07TV	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+01ZC	limits-proposition-characterize-locally-finite-presentation	stacks@a04446e	source/stacks/source/limits.tex	source/stacks/source/limits.tex:1284-1309	source/stacks/source/limits.tex:1311-1444	"\begin{proposition}
+\label{proposition-characterize-locally-finite-presentation}
+\begin{reference}
+\cite[IV, Proposition 8.14.2]{EGA}
+\end{reference}
+Let $f : X \to S$ be a morphism of schemes.
+The following are equivalent:
+\begin{enumerate}
+\item The morphism $f$ is locally of finite presentation.
+\item For any directed set $I$, and any
+inverse system $(T_i, f_{ii'})$ of $S$-schemes over $I$
+with each $T_i$ affine, we have
+$$
+\Mor_S(\lim_i T_i, X) =
+\colim_i \Mor_S(T_i, X)
+$$
+\item For any directed set $I$, and any
+inverse system $(T_i, f_{ii'})$ of $S$-schemes over $I$
+with each $f_{ii'}$ affine and every $T_i$ quasi-compact and
+quasi-separated as a scheme, we have
+$$
+\Mor_S(\lim_i T_i, X) =
+\colim_i \Mor_S(T_i, X)
+$$
+\end{enumerate}
+\end{proposition}"	Local finite presentation is equivalent to the indicated Hom functor commuting with inverse limits of affine schemes, or the stated qcqs affine-transition systems. This is known finite-presentation limit theory. C uses finite algebra generators plus faithfully flat coordinate-ring injections and therefore has an affine finite-type conclusion beyond the direct use of this criterion; no equality is assigned.	proper known input or related theorem; no whole matching unit	Complete pinned statement, surrounding setup and supplied proof read.	1957de475b47e434589f24ba0182a0e46818549371e1e7a56330a771924c60ac	https://stacks.math.columbia.edu/tag/01ZC	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+01ZM	limits-lemma-descend-finite-presentation	stacks@a04446e	source/stacks/source/limits.tex	source/stacks/source/limits.tex:2369-2399	source/stacks/source/limits.tex:2401-2545	"\begin{lemma}
+\label{lemma-descend-finite-presentation}
+Let $I$ be a directed set.
+Let $(S_i, f_{ii'})$ be an inverse system of schemes over $I$.
+Assume
+\begin{enumerate}
+\item the morphisms $f_{ii'} : S_i \to S_{i'}$ are affine,
+\item the schemes $S_i$ are quasi-compact and quasi-separated.
+\end{enumerate}
+Let $S = \lim_i S_i$. Then we have the following:
+\begin{enumerate}
+\item For any morphism of finite presentation $X \to S$
+there exists an index $i \in I$ and a morphism of finite
+presentation $X_i \to S_i$ such that $X \cong X_{i, S}$ as
+schemes over $S$.
+\item Given an index $i \in I$, schemes
+$X_i$, $Y_i$ of finite presentation over $S_i$, and a morphism
+$\varphi : X_{i, S} \to Y_{i, S}$ over $S$, there exists an index
+$i' \geq i$ and a morphism
+$\varphi_{i'} : X_{i, S_{i'}} \to Y_{i, S_{i'}}$
+whose base change to $S$ is $\varphi$.
+\item Given an index $i \in I$, schemes $X_i$, $Y_i$ of finite presentation
+over $S_i$ and a pair of morphisms $\varphi_i, \psi_i : X_i \to Y_i$
+whose base changes $\varphi_{i, S} = \psi_{i, S}$ are equal,
+there exists an index $i' \geq i$ such that
+$\varphi_{i, S_{i'}} = \psi_{i, S_{i'}}$.
+\end{enumerate}
+In other words, the category of schemes of finite presentation over
+$S$ is the colimit over $I$ of the categories of schemes of finite
+presentation over $S_i$.
+\end{lemma}"	For a directed inverse system of qcqs schemes with affine transitions, finitely presented schemes, their morphisms and eventual equalities descend to finite stages. This is a related finite-presentation mechanism. C does not assume S quasi-separated and does not use this general theorem to justify the weaker finite-type hypothesis.	proper known input or related theorem; no whole matching unit	Complete pinned statement, surrounding setup and supplied proof read.	1957de475b47e434589f24ba0182a0e46818549371e1e7a56330a771924c60ac	https://stacks.math.columbia.edu/tag/01ZM	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+00HO	algebra-lemma-easy-ff	stacks@a04446e	source/stacks/source/algebra.tex	source/stacks/source/algebra.tex:9096-9106	source/stacks/source/algebra.tex:9108-9121	"\begin{lemma}
+\label{lemma-easy-ff}
+Let $R$ be a ring.
+Let $M$ be an $R$-module.
+The following are equivalent
+\begin{enumerate}
+\item $M$ is faithfully flat, and
+\item $M$ is flat and for all $R$-module homomorphisms $\alpha : N \to N'$
+we have $\alpha = 0$ if and only if $\alpha \otimes \text{id}_M = 0$.
+\end{enumerate}
+\end{lemma}"	For a flat module, faithful flatness is equivalent to detecting whether any module map is zero after tensoring. Applied to H_n->H_infinity and its base changes, it detects relations and equality of action laws. Together with the explicit polynomial coordinate extension this is the exact descent input; finite generation of the coordinate algebra is the separate ingredient in C.	proper known input or related theorem; no whole matching unit	Complete pinned statement, surrounding setup and supplied proof read.	fdbe752528ebb5c0487904cc2655b99710d3dd18c21363ac1363953128123ed4	https://stacks.math.columbia.edu/tag/00HO	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+01XT	coherent-lemma-cohomology-projective-space-over-ring	stacks@a04446e	source/stacks/source/coherent.tex	source/stacks/source/coherent.tex:1602-1622	source/stacks/source/coherent.tex:1624-1840	"\begin{lemma}
+\label{lemma-cohomology-projective-space-over-ring}
+\begin{reference}
+\cite[III Proposition 2.1.12]{EGA}
+\end{reference}
+Let $R$ be a ring.
+Let $n \geq 0$ be an integer.
+We have
+$$
+H^q(\mathbf{P}^n, \mathcal{O}_{\mathbf{P}^n_R}(d)) =
+\left\{
+\begin{matrix}
+(R[T_0, \ldots, T_n])_d & \text{if} & q = 0,\ d \geq 0 \\
+\left(\frac{1}{T_0 \ldots T_n} R[\frac{1}{T_0}, \ldots, \frac{1}{T_n}]\right)_d
+& \text{if} & q = n,\ d < 0 \\
+0 & \text{if} & q, n, d\text{ not as above}
+\end{matrix}
+\right.
+$$
+as $R$-modules.
+\end{lemma}"	For any ring and projective dimension n>=0, the complete projective-space cohomology formula gives H0(P1_Q,O(-2))=0 and H0(P1_Q,O)=Q. These distinguish the cotangent line from the trivial line in the noneffective-target example. The full supplied Cech proof was reread for this comparison; no general bundle-classification conclusion follows.	proper known input or related theorem; no whole matching unit	Complete pinned statement, surrounding setup and supplied proof read.	d18d3d9a08988d3094be0b36bf7e4db743f86f9b808d08cf500d0e74c13fb407	https://stacks.math.columbia.edu/tag/01XT	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+0FMH	derham-lemma-euler-sequence	stacks@a04446e	source/stacks/source/derham.tex	source/stacks/source/derham.tex:1376-1382	source/stacks/source/derham.tex:1384-1418	"\begin{lemma}
+\label{lemma-euler-sequence}
+There exists a short exact sequence
+$$
+0 \to \Omega \to \mathcal{O}(-1)^{\oplus n + 1} \to \mathcal{O} \to 0
+$$
+\end{lemma}"	With the complete ambient setup P^n_A over an arbitrary ring and n>=1, the Euler sequence gives Omega_P1/Q=O(-2). This is a proper known input to the target counterexample. The supplied proof gives the maps and explicitly omits the final exactness verification; no omitted verification is represented as a printed proof.	proper known input or related theorem; no whole matching unit	Complete pinned statement, surrounding setup and supplied proof read. Any reader verification or omitted calculation in the supplied proof remains an explicit source omission.	324f0d4eccc882a66628c24a329bc3689bfadece749400b868ce4d752e692f00	https://stacks.math.columbia.edu/tag/0FMH	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+09CN	algebra-lemma-sequence-of-principal-parts	stacks@a04446e	source/stacks/source/algebra.tex	source/stacks/source/algebra.tex:34786-34794	source/stacks/source/algebra.tex:34796-34870	"\begin{lemma}
+\label{lemma-sequence-of-principal-parts}
+Let $R \to S$ be a ring map. Let $M$ be an $S$-module. There is a
+canonical short exact sequence
+$$
+0 \to \Omega_{S/R} \otimes_S M \to P^1_{S/R}(M) \to M \to 0
+$$
+functorial in $M$ called the {\it sequence of principal parts}.
+\end{lemma}"	For every R->S and every S-module M, the first-principal-parts sequence 0->Omega_(S/R) tensor_S M->P1_(S/R)(M)->M->0 is functorial and exact. For M=S this describes the diagonal first-neighborhood transition kernel J/J^2. It is only the special diagonal n=0,m=1 case, not the whole arbitrary sheaf-of-rings C, ideal I and0<=n<=m correction to EGA16.1.2. The complete supplied proof and adjacent09CM splitting were read.	proper known input or related theorem; no whole matching unit	Complete pinned statement, surrounding setup and supplied proof read. Any reader verification or omitted calculation in the supplied proof remains an explicit source omission.	fdbe752528ebb5c0487904cc2655b99710d3dd18c21363ac1363953128123ed4	https://stacks.math.columbia.edu/tag/09CN	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29

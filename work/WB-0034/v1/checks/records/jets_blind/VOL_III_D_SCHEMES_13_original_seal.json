@@ -1,0 +1,14 @@
+{
+  "original_path": "checks/records/jets_blind/VOL_III_D_SCHEMES_13_original_reconstruction.md",
+  "sha256": "bd7ab14ed0d976752e0236dc952007da2e87eb5c6fb6617319b5cbf41a28f941",
+  "sealed_utc": "2026-11-29T23:09:13.539669Z",
+  "mode": "0o444",
+  "bytes": 44068,
+  "pre_seal_external_source_exposure": "None",
+  "pre_seal_other_worker_proof_exposure": "None",
+  "mathematical_inputs": [
+    "Statement-only packet",
+    "Pre-preservation statement-only affine finite-type question",
+    "Pre-preservation statement-only local-versus-global scope request"
+  ]
+}

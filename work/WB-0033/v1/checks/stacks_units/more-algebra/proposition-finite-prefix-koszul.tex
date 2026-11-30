@@ -1,0 +1,40 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{proposition}
+\label{proposition-finite-prefix-koszul}
+All rings are commutative with identity. A finite module means a
+finitely generated module. For $f=(f_1,\ldots,f_r)$ in $R$,
+$K_R(f)$ is the exterior algebra on $R^r$ in homological degree
+one, with $d(e_i)=f_i$ and the differential extended as a graded
+derivation. The sequence is $M$-Koszul-regular if
+$H_q(K_R(f)\otimes_R M)=0$ for all $q>0$. It is ordinary
+$M$-regular if each $f_i$ acts injectively on
+$M/(f_1,\ldots,f_{i-1})M$ and $M/(f)M\ne0$.
+
+Let $(R,\mathfrak m)$ be a nonzero local ring and let
+$f_1,\ldots,f_r\in\mathfrak m$. Assume that, for each prefix
+$(f_1,\ldots,f_i)$, every positive Koszul homology module is
+finite over $R$. If the full sequence is Koszul-regular, it is
+ordinary regular.
+\end{proposition}
+
+\begin{proof}
+For $r=0$ the empty sequence has final quotient $R\ne0$.
+For $r>0$, write $C=K_R(f_1,\ldots,f_{r-1})$. The full Koszul
+complex is the cone of multiplication by $f_r$ on $C$.
+Its homology exact sequence contains, for every $q>0$,
+\[
+ H_q(C)\xrightarrow{f_r}H_q(C)\longrightarrow H_q(K_R(f))=0.
+\]
+Thus $f_rH_q(C)=H_q(C)$. The module $H_q(C)$ is finite by
+hypothesis and $f_r\in\mathfrak m$, so Nakayama gives
+$H_q(C)=0$. In degree one, the same sequence gives
+\[
+ 0=H_1(K_R(f))\longrightarrow H_0(C)
+          \xrightarrow{f_r}H_0(C),
+\]
+so $f_r$ is injective on
+$H_0(C)=R/(f_1,\ldots,f_{r-1})$. The prefix satisfies all
+the hypotheses with smaller length; induction makes it ordinary
+regular. The final quotient is nonzero because all the $f_i$
+lie in the maximal ideal. This proves the assertion.
+\end{proof}

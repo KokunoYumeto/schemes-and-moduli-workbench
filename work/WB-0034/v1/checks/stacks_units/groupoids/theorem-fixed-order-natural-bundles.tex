@@ -1,0 +1,170 @@
+% Original exposition CC0-1.0; known inputs remain cited.
+\begin{theorem}
+\label{theorem-fixed-order-natural-bundles}
+Let $S$ be a scheme and let $d\geq0$ be an integer.
+For $n\geq0$ put
+\[
+R_{d,n}=\mathcal{O}_S[t_1,\ldots,t_d]/(t_1,\ldots,t_d)^{n+1},
+\qquad
+G_n=\underline{\operatorname{Aut}}_{\mathrm{aug},\mathcal{O}_S}
+(R_{d,n}).
+\]
+The augmentation sends the variables to zero, and multiplication
+in $G_n$ is composition of algebra automorphisms. In particular,
+$G_0$ is trivial, and every $G_n$ is trivial if $d=0$.
+
+For a smooth morphism $X\to T$ of pure relative dimension $d$,
+where $T$ is an $S$-scheme, let $P^n_{X/T}$ denote its augmented
+principal-parts algebra, with the first-projection structure over $X$.
+It is constructed by the diagonal ideal on affine charts and glued
+under open restriction; the construction applies to nonseparated
+morphisms. Set
+\[
+\mathcal{F}_n(X/T)=
+\underline{\operatorname{Isom}}_{\mathrm{aug},\mathcal{O}_X}
+(R_{d,n}\otimes_{\mathcal{O}_S}\mathcal{O}_X,P^n_{X/T}).
+\]
+Its right action is source composition, $p\cdot g=p\circ g$.
+For a left $G_n$-object $\xi$, the associated object uses the
+relation $(pg,v)\sim(p,gv)$.
+
+A natural bundle assigns an $X$-scheme $\mathcal{B}_{X/T}$
+to every smooth pure-relative-$d$ morphism $X\to T$ and has cartesian
+comparison isomorphisms for all etale $T$-maps in $X$ and all
+base changes $T'\to T$. The identity, composition and interchange
+laws are required. For an etale map $f:X\to Y$, the comparison
+direction is
+\[
+c_f:f^*\mathcal{B}_{Y/T}\longrightarrow\mathcal{B}_{X/T}.
+\]
+Morphisms of natural bundles are families of morphisms over $X$
+compatible with every comparison. The source is the full category
+of these smooth schemes, not an arbitrary chosen subcategory.
+
+A natural bundle is $n$-local at pointed germs if, over every
+$T/S$, for sections $x:T\to X$ and $y:T\to Y$ and two etale
+maps $f,g$ from a common open neighborhood of $x$ to $Y$ with
+$fx=gx=y$, equality on the $n$th infinitesimal neighborhoods of
+the sections implies
+\[
+x^*c_f=x^*c_g:y^*\mathcal{B}_{Y/T}\longrightarrow
+x^*\mathcal{B}_{X/T}.
+\]
+This means equality of morphisms over the entire parameter scheme,
+after every base change; restriction to a smaller common
+neighborhood is permitted.
+
+For every scheme $S$ and $d,n\geq0$, the assignment
+\[
+ (\xi,\rho:G_n\times_S\xi\to\xi)
+ \longmapsto
+ \bigl\{\mathcal{F}_n(X/T)\times^{G_n}\xi_T\bigr\}_{X/T}
+\]
+is an equivalence between affine finitely presented $S$-schemes with
+algebraic left $G_n$-action and $n$-local natural bundles with affine
+finitely presented values. Equivariant maps correspond to natural
+transformations. The associated bundle uses
+$(pg,v)\sim(p,gv)$, and the inverse recovers
+$\xi=0^*\mathcal{B}_{\mathbf{A}^d_S/S}$.
+For $n=0$ these bundles are precisely pullbacks of $S$-schemes.
+For $d=0$ every natural bundle has order zero.
+\end{theorem}
+
+\begin{proof}
+Given a left $G_n$-scheme $\xi$, trivialize the right torsor $\mathcal{F}_n$
+on coordinate charts. Its transition maps act on $\xi$, and the
+torsor cocycle gives descent data on the schemes $U\times_S\xi$.
+Affine descent is effective (Descent, Lemma~\ref{descent-lemma-affine});
+affineness and
+finite presentation are local on the target for these Zariski charts.
+The gluing produces the associated bundle. The compatibilities in
+Lemma~\ref{lemma-truncated-coordinate-frames} make it natural.
+On a fibre at a section its comparison depends only on the induced
+map on the truncated algebra, so it is $n$-local.
+
+Conversely, let $\mathcal{B}$ be $n$-local and put
+$\xi=0^*\mathcal{B}_{\mathbf{A}^d_S/S}$. Translation gives a canonical
+isomorphism
+\[
+ \mathcal{B}_{\mathbf{A}^d_S/S}\simeq\mathbf{A}^d_S\times_S\xi.
+\]
+To see that this is an isomorphism over the whole affine space, use
+the parameter scheme $T=\mathbf{A}^d_S$, with universal point $a$, and the
+automorphism $z\mapsto z+a$ of $\mathbf{A}^d_T$. Pulling its cartesian
+comparison back to the zero section identifies the fibre at $a$
+with the fibre at zero. Base-change compatibility identifies these
+with the two sides of the displayed translation trivialization; translation
+by $-a$ supplies the inverse. The construction is compatible with
+all further base changes.
+
+Assume first $d,n\geq1$. Over $G_n$, represent its universal element
+$g$ by polynomials $P_g$ of degrees at most $n$, with zero constant
+terms. The map $P_g:\mathbf{A}^d_{G_n}\to\mathbf{A}^d_{G_n}$ is \'{e}tale on
+the open set where its Jacobian determinant is invertible; that set
+contains the zero section. The restricted comparison $c_{P_g}$ at
+zero, and the displayed translation trivialization, give a morphism
+\[
+ \rho:G_n\times_S\xi\longrightarrow\xi.
+\]
+If another polynomial or \'{e}tale representative has the same
+$n$-jet, $n$-locality makes the two maps equal. This equality holds
+over the parameter scheme, not just at its geometric points.
+
+For clarity about multiplication, write $gh=g\circ h$ as algebra
+automorphisms. On geometric maps, $P_{gh}$ has the same $n$-jet as
+$P_h\circ P_g$. The cartesian composition law reads
+$c_{P_h\circ P_g}=c_{P_g}\circ P_g^*c_{P_h}$. Apply $n$-locality
+over $G_n\times_SG_n$ on the common open neighborhood of zero
+where the compositions are \'{e}tale. Pullback to zero gives
+\[
+ \rho(gh,-)=\rho(g,-)\circ\rho(h,-).
+\]
+The identity representative gives the identity map. Thus $\rho$ is
+an algebraic left action with precisely the convention in the theorem.
+
+For a relative coordinate chart $u:U\to\mathbf{A}^d_T$, the comparison
+$c_u$ and the displayed translation trivialization give
+\[
+ \theta_u:U\times_S\xi\xrightarrow{\ \sim\ }\mathcal{B}_{U/T}.
+\]
+We check its transition as a morphism over an overlap $W$ of two
+charts $u,v$. Make $W$ the parameter base and center both coordinate
+maps at its universal point. They give frames $p_u,p_v$ of
+$P^n$ over $W$. Write $p_v=p_u g$ for their unique transition
+$g:W\to G_n$. The maps $v$ and $P_g\circ u$, after centering,
+have the same $n$-jet at the diagonal section. Both are \'{e}tale
+on a common open neighborhood of that section. Locality therefore
+gives the transition below. The comparison for each centered chart,
+pulled back to the diagonal section, is exactly $\theta_u$ or
+$\theta_v$: centering composes the chart with translation by the
+negative universal point, and the translation trivialization was
+defined by that same comparison. Thus
+\[
+ \theta_v=\theta_u\circ\rho(g,-)
+ \quad\hbox{over }W.
+\]
+There is no use of a Zariski inverse to an \'{e}tale chart.
+The centered-overlap identity is exactly the relation
+$(p_u g,v_0)\sim(p_u,g v_0)$ for the associated bundle. The local
+isomorphisms glue and respect all naturality comparisons, because
+the same argument applies after every base change and \'{e}tale map.
+
+For $n=0$, the translation trivialization still exists. Every pair
+of centered pointed maps has the same zeroth neighborhood, namely
+the parameter scheme itself. Zero-locality makes every centered
+overlap transition the identity. Hence the local pullbacks of
+$\xi$ glue to $X\times_S\xi$. No polynomial representative of
+a zero-jet is needed. For $d=0$, the smooth structure map $X\to T$
+is \'{e}tale. Naturality gives
+$\mathcal{B}_{X/T}\simeq X\times_T\mathcal{B}_{T/T}$, and base change from
+$S/S$ identifies the latter with $X\times_S\mathcal{B}_{S/S}$.
+
+Finally, a natural transformation restricts at zero to a map between
+the fibres $\xi$. Naturality for the universal polynomial coordinate
+change makes it equivariant. Conversely, an equivariant map gives
+compatible maps on all associated bundles. Translations determine
+the transformation on affine space from its zero fibre, and coordinate
+charts then determine it everywhere. These operations are mutually
+inverse on morphisms. They also identify the recovered action of an
+associated bundle with its original action, proving the equivalence.
+\end{proof}

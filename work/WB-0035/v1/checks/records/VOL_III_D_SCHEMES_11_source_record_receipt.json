@@ -1,0 +1,40 @@
+{
+  "time_utc": "2026-11-29T21:52:44.344520+00:00",
+  "actor": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root",
+  "record": "checks/records/VOL_III_D_SCHEMES_11_root_source_reading.md",
+  "record_sha256": "a1a9589d144bc6998d3ea7da7b0d30d2859506bf9cefe615b4c930c1828a29b3",
+  "sources": [
+    {
+      "path": "source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/algebra_G.tex",
+      "bytes": 7122,
+      "sha256": "cd5c8e5ea28870974de668b01335ef09f1836b824253516f7996aa521ba15b2a"
+    },
+    {
+      "path": "source/latex_sources/EGA_FR/source/ega4/ega0-19-fr.tex",
+      "bytes": 178161,
+      "sha256": "08fafaa8a1fda880a3db69689244db3de2a2a9494c6eceab04a09f2eb9eb189e"
+    },
+    {
+      "path": "research_cache/paper09/Grothendieck_cote23.pdf",
+      "bytes": 38145060,
+      "sha256": "4e34450a12349194215f837a7d683c4fc45255ebd60a69ffa09dd5ff12420a6c"
+    },
+    {
+      "path": "research_cache/paper11/Hexagon2611.00125v3.zip",
+      "bytes": 2016352,
+      "sha256": "d4daedc47b2537c89d6464a10e638d4ec66a004e0257e43a3684e925727ea748"
+    },
+    {
+      "path": "research_cache/paper10/OpenAI_Artinian_characteristic_zero.tex",
+      "bytes": 3960,
+      "sha256": "df418ecc3c0e345d304444e5ea8af068d5a7dbf9840f837aaf1188201ba31fe2"
+    },
+    {
+      "path": "research_cache/paper10/OpenAI_Artinian_main.tex",
+      "bytes": 2198,
+      "sha256": "2bc21f5becd1bc0b482232fae97edc4c5014680b5735da044d4023b8f3946102"
+    }
+  ],
+  "source_bytes_in_deliverables": false,
+  "publication_gate": "PENDING final two readings and final page inspection"
+}

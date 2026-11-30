@@ -1,0 +1,32 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{lemma}
+\label{lemma-complete-adic-smooth-flat}
+All rings are commutative and unital. A ring with the $J$-adic
+topology is complete and separated when it is the inverse limit
+of its quotients by $J^n$. For a discrete ring $R$, formal
+smoothness of a topological $R$-algebra $S$ means that every
+continuous $R$-algebra map $S\to C/K$, with $C$ discrete and
+$K^2=0$, has a continuous $R$-algebra lift to $C$.
+The test algebra and the square-zero kernel are arbitrary.
+
+Let $R\to B$ be a map of Noetherian rings. If $B$ is complete
+and separated for the $J$-adic topology and is formally smooth
+over discrete $R$, then $B$ is flat over $R$.
+\end{lemma}
+
+\begin{proof}
+Completeness gives $J\subset\operatorname{rad}(B)$, the Jacobson
+radical: for $j\in J$
+and $b\in B$, the series $\sum_{r\geq0}(jb)^r$ inverts $1-jb$.
+Let $\mathfrak q$ be a maximal ideal of $B$ and
+$\mathfrak p=\mathfrak q\cap R$. A maximal-adically continuous
+square-zero test on $B_{\mathfrak q}$ restricts to a $J$-adically
+continuous test on $B$, since $J\subset\mathfrak q$.
+Lift that test on $B$. Elements outside $\mathfrak q$ lift to
+units, so the lift extends to $B_{\mathfrak q}$. Its continuity
+follows by squaring a power of $\mathfrak q$ killed by the test
+map. Thus $R_{\mathfrak p}\to B_{\mathfrak q}$ is formally
+smooth for the maximal-adic topology and is flat by
+\cite[Tag~07NP]{Stacks}. Flatness is local on the two rings,
+so $B$ is $R$-flat.
+\end{proof}

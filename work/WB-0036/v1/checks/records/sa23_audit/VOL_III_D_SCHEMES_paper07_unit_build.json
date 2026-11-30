@@ -1,0 +1,32 @@
+{
+  "paper": "verify_paper07_units.tex",
+  "command": "latexmk -pdf -interaction=nonstopmode -halt-on-error -g verify_paper07_units.tex",
+  "invoked_by": "python checks/code/VOL_III_D_SCHEMES_build.py work/unit_checks/paper07/verify_paper07_units.tex --scratch work/tex_build",
+  "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+  "task_local_cache_repair": true,
+  "exit_code": 0,
+  "pdf_exists": true,
+  "overfull_pt": [],
+  "overfull_above_2pt": 0,
+  "unresolved_references_or_citations": false,
+  "source_sha256": "e7ca19202806ea5e9b494f91ec768a8576ccee43b11d440c9be0a00583dab6d6",
+  "date": "2026-11-29",
+  "source_update": "All fourteen units are byte-identical between a8fd1c0f and the e7ca1920 final candidate; metadata alone was refreshed. The clean build checks precisely those unit bytes.",
+  "unit_sha256": {
+    "lemma-complete-adic-smooth-flat": "028da044d2f5e32cabe14ac2a902b986fd0aae1fa6f02ad5f394e761e81b1083",
+    "lemma-adic-cotangent-quotient": "e64cf35286d5af0b0d70934f970057eb603ea9c9e877679eaf078b5098e577b4",
+    "lemma-complete-coefficients-ext-vanishing": "9a583c94dd5ffda41e1caea2b7627e50f3c4a9ffa03a04064bd45cfeac952653",
+    "proposition-known-tensor-product-criteria": "9a06e9854813007ea1750fadf325af044ed83512b1334286ee37b8a3b75c8174",
+    "corollary-countable-projective-tower-flat": "fe098c2338ade7e052f41725ced2aca279101d58d482141ca6330ceb26282497",
+    "theorem-topological-projectivity-preservation": "e53af3137472d2edea5826016d3ced685d2a9d5c4a14a6796dd774f438958dc1",
+    "theorem-noetherian-adic-cohen-lifting": "321fe209b88a784841d08eee137a054242fb52cbcbbb41f0f536cc2b1d9f3442",
+    "lemma-nilpotent-flat-target-isomorphism": "8094bc219dd6c067ec12f7360d4fb9cac46cb56eb6d60dd55015636db56e52b2",
+    "proposition-complete-adic-flat-target-comparison": "9fc38f4c2e7742cfb478a6024c9678a10b5d13564769850cb96cde32eb82ed4d",
+    "example-archive-cohen-comparison-source-target": "70991cf89b8f1d19ddaccc926ddef730cd34bfcf47a6d61771a06dc815d60326",
+    "example-flat-smooth-not-topologically-projective": "9e048d73ad94fe6c305b423427190b51e372e31f309d2fe458fdab79df25cd20",
+    "example-cohen-base-change-nonnoetherian": "5ca1b1bcff6df4d6264b77118376cd5849118556a54457534cb0d8be772e68bb",
+    "corollary-cohen-base-change-noetherian-fibre": "814c7e26f29a99b095156e9241883cf333a3c935c123d0cc09a97477fe80498b",
+    "corollary-artinian-base-regular-sequence-projective-quotients": "cd19c69bf5cd22794ebd8d811bc1a87f904f0faadbb64398f95edc615d17d968"
+  },
+  "scope": "Combined unit build only; the original paper visual review belongs to root, and no additional complete visual reading of the harness PDF is claimed."
+}

@@ -1,0 +1,44 @@
+{
+  "record_type": "same-model-statement-only-reconstruction-and-internal-audit",
+  "completed_at_utc": "2026-11-29T21:37:28.834997+00:00",
+  "model_attribution": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "effort_setting": "not exposed by runtime",
+  "original_sha256": "e73d168c015ab3fa4cb0bbe50cccfb309b0703b38673b3224698acb93635e1c0",
+  "original_unchanged": true,
+  "audit_sha256": "38eb982df0f396732eed82320b27411a0fc06902d9fee562e81e2c5934b06db8",
+  "verdict": "Pass: no mathematical correction found to supplied assertions or examples",
+  "covered_assertions": [
+    "A: injectivity",
+    "A.1",
+    "A.2",
+    "A.3",
+    "A.4 flat",
+    "A.4 projective",
+    "A.4 finite projective",
+    "A dual-number example",
+    "B.1",
+    "B.2",
+    "B.3 all primes",
+    "B.3 local closed point",
+    "B(a)",
+    "B(b)",
+    "B(c)",
+    "B(d)",
+    "C flat implies formal projectivity",
+    "C formal projectivity implies flat"
+  ],
+  "focused_audit": "Lemma 5.5 valid: finite-flag adapted bases, correct exponent direction and Artin-Rees range, h-fold nilpotence iteration, and openness of an R-submodule kernel were checked.",
+  "strengthening": "For each fixed open J, M/JM has cofinal open A/J-submodules with free A/J quotients. Kernels need not be B-submodules; no compatible choices across J or A-free quotients are asserted.",
+  "mathematical_inputs_before_original_preservation": [
+    "designated statement packet only"
+  ],
+  "inputs_after_original_preservation": [
+    "own preserved original",
+    "statement packet",
+    "parent request to scrutinize own Lemma 5.5"
+  ],
+  "external_literature_or_other_proof_opened": false,
+  "human_verification": false,
+  "formal_verification": false,
+  "source_paper_proof_reviewed": false
+}

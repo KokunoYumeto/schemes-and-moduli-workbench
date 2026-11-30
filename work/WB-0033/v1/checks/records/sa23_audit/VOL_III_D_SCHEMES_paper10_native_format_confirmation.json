@@ -1,0 +1,22 @@
+{
+  "changes": {
+    "E:VOL_III_D_SCHEMES:koszul-noetherian-characterization": {
+      "old_sha256": "b2a50399c10a8eb8201c99f79766da24b2ced74e2d7b483d75df78f0c616c576",
+      "new_sha256": "71d7b25126228cb9b89f7e3a7230d675cde0cc4c27a1319949f53ad0cf0ce666",
+      "unit_file": "checks/stacks_units/more-algebra/theorem-koszul-noetherian-characterization.tex"
+    },
+    "E:VOL_III_D_SCHEMES:koszul-filtered-lifting-boundary": {
+      "old_sha256": "b64c61118c5f5b09aceb9d9c7c4a2bc0b35917aa5f3646af7c854acb3cf6d282",
+      "new_sha256": "4caaa25ee49a7b17a4c551d0dd8c9635ed9fef215b5ba808d1a27f57c5fca56e",
+      "unit_file": "checks/stacks_units/more-algebra/theorem-koszul-filtered-lifting-boundary.tex"
+    },
+    "E:VOL_III_D_SCHEMES:proposition-known-koszul-permanence": {
+      "old_sha256": "7f8867caf2f1632de947e6dc714485431c6561bd6b995ebbc33213ad8671978b",
+      "new_sha256": "c7b46862dc08b8788a0b78ce3e714cba0fd42aa5937056dcda3ed4e2b002bb5a",
+      "unit_file": "checks/stacks_units/divisors/proposition-known-koszul-permanence.tex"
+    }
+  },
+  "new_events": 0,
+  "inventory_unchanged": "63372b466b7e827ddac4033fe393105cd6516c9cac03742f450a330e24a3c8cc",
+  "build": "PASS without enumitem; exact format differences read"
+}

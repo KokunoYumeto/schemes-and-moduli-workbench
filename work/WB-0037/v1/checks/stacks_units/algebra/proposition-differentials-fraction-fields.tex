@@ -1,0 +1,28 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{proposition}
+\label{proposition-differentials-fraction-fields}
+For domains $A\subset B$, write $K=\operatorname{Frac}(A)$ and
+$L=\operatorname{Frac}(B)$.
+There is a canonical isomorphism
+\[
+ L\otimes_B\Omega_{B/A}\simeq\Omega_{L/K}.
+\]
+Consequently $\Omega_{B/A}$ is torsion as a $B$-module if and only if
+$\Omega_{L/K}=0$. It is torsion when $L/K$ is algebraic and separable.
+Neither normality of $A$ nor integrality of $B/A$ is required for
+these statements.
+\end{proposition}
+
+\begin{proof}
+The localization property of differentials identifies derivations from
+$B$ to an $L$-vector space with derivations from $L$: the extension is
+$d(b/s)=(s\,db-b\,ds)/s^2$. An $A$-derivation kills $K$, so the
+representing modules give the displayed isomorphism. Localization at
+$B\setminus\{0\}$ kills a module exactly when each of its elements
+is killed by a nonzero scalar. Finally, differentiating the minimal
+polynomial of a separable algebraic element gives zero differential,
+because its derivative is nonzero. These observations prove the exact
+formulation for arbitrary inclusions of domains. The removal of
+normality from EGA $0_{\mathrm{IV}}$, 20.4.13(iv), was already made
+in Err$_{\mathrm{IV}}$~14, p.~348 \cite{EGAIVfour}.
+\end{proof}

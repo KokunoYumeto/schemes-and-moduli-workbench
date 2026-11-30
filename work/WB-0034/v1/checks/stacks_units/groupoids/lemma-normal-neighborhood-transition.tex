@@ -1,0 +1,25 @@
+% Original exposition CC0-1.0; known inputs remain cited.
+\begin{lemma}
+\label{lemma-normal-neighborhood-transition}
+All rings are commutative with identity, and sheaf quotients and ideal powers
+are formed as sheaves.
+
+For a sheaf of rings $C$ with ideal $I$ and $0\leq n\leq m$, the
+kernel of $C/I^{m+1}\to C/I^{n+1}$ is
+\[
+ I^{n+1}/I^{m+1}=\bigl(I/I^{m+1}\bigr)^{n+1}
+ \quad\hbox{in }C/I^{m+1}.
+\]
+This corrects the transition paragraph following EGA IV, 16.1.2,
+printed p.~6 \cite{EGAIVfour}.
+\end{lemma}
+
+\begin{proof}
+The inverse image of zero is $I^{n+1}$, modulo the source's quotient
+ideal $I^{m+1}$. Multiplication in the quotient identifies this ideal
+with the displayed power of the source augmentation ideal. The printed
+expression instead takes the $m$th power of $I/I^{n+1}$ and refers
+to the target ring. For $C=k[t]$, $I=(t)$ and $n=m=1$, the transition
+is the identity of $k[t]/(t^2)$, so its kernel is zero; the printed
+first power is nonzero. The corrected square is zero, as required.
+\end{proof}

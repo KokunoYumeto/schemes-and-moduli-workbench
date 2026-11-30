@@ -1,0 +1,31 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{example}
+\label{example-graded-section-dependence}
+All rings are commutative with identity.
+
+For a diagram $A\xrightarrow{\psi}B\xrightarrow{\varphi}C$
+of graded $K$-algebras and a section $w:C\to B$, write
+$v_w:A\otimes_K C\to B$ for the comparison map
+$a\otimes c\mapsto\psi(a)w(c)$. Write
+$A_+=\bigoplus_{n>0}A_n$; augmentation compatibility means
+$\varphi\psi(A_+)=0$.
+
+Let $K$ be a field, $A=K[x]$, $B=K[x,t]$, $C=K[t]$, with
+each variable in degree one. Put $\psi(x)=x$ and
+$\varphi(x)=\varphi(t)=t$. Both $u(t)=t$ and $u'(t)=x$
+are graded algebra sections of $\varphi$. The map $v_u$
+is an isomorphism, but $v_{u'}$ is neither injective nor
+surjective. Every graded component is finite free over $K$.
+\end{example}
+
+\begin{proof}
+Identify $A\otimes_K C$ with $K[X,T]$. The first map sends
+$X$ to $x$ and $T$ to $t$, and is the usual polynomial
+isomorphism. The second sends both $X$ and $T$ to $x$.
+Its image is $K[x]$, which omits $t$, and its kernel contains
+the nonzero polynomial $X-T$. Each section is a right inverse
+because $\varphi(x)=\varphi(t)=t$. In total degree $n$, the
+dimensions of $A_n,C_n$ are one and that of $B_n$ is $n+1$.
+Thus finite projectivity does not repair section independence
+when augmentation compatibility is absent.
+\end{proof}

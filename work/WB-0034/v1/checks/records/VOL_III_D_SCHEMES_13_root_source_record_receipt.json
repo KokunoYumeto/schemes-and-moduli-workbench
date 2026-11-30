@@ -1,0 +1,31 @@
+{
+  "recorded_at": "2026-11-29T22:49:39.993409+00:00",
+  "scope": "Root readings exactly as described in companion MD; no paper13 manuscript yet",
+  "sources": [
+    {
+      "path": "source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_F.tex",
+      "sha256": "f777198a0f16ab5fb2a52769cf20bdf4e2ef8bc223aac771fddfb001ecd671dd"
+    },
+    {
+      "path": "source/his_text/23/23_scan040.tex",
+      "sha256": "7c19be6b4b4300e7cfa46022ea867463e9092c87fa8b199cddae7e33f2a544a6"
+    },
+    {
+      "path": "source/his_text/23/23_scan041.tex",
+      "sha256": "e7b789b767c52ee941ba13f1df2e4e8b7073a55b67982070036c769942fb4a7a"
+    },
+    {
+      "path": "research_cache/paper13/cote23_scan040_ega_audit.png",
+      "sha256": "39b84676cbc8dcc483be2ddc7480837d9b35d88d66dda7b966418f1f073f796d"
+    },
+    {
+      "path": "research_cache/paper13/cote23_scan041_ega_audit.png",
+      "sha256": "b6818d35f5f1c1064fb9f04b4676d7866dc56c4d51bda91089f92e905b65cada"
+    },
+    {
+      "path": "research_cache/paper13/Frenkel2001v4/bourdoc5.tex",
+      "sha256": "e4bbf8401ebb647fc0fed224ab23dc64dcc8852670f62edde3a0e1a1abd0653b"
+    }
+  ],
+  "record_sha256": "b41d49c8bd6e1def01693a73002a56e491e32bf6377fb5fd884a6c060ec33b2f"
+}

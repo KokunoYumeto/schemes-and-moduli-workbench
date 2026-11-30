@@ -1,0 +1,842 @@
+% Original exposition and deductions, CC0-1.0.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=27mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,enumitem}
+\usepackage[authoryear,round]{natbib}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Cohomology and motives IV: schemes}
+\fancyhead[R]{\small X. Regular immersions}
+\fancyfoot[C]{\thepage}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{0.25em}
+\setlist{nosep}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Ext}{\operatorname{Ext}}
+\newcommand{\Tor}{\operatorname{Tor}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\gr}{\operatorname{gr}}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\title{Regular immersions and filtered regularity,\\
+after Grothendieck and Berthelot\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}\\[0.6em]
+\large Cohomology and motives IV: schemes, X}
+\author{}
+\date{30 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Grothendieck's EGA and Berthelot's treatment in SGA~6 distinguish
+ordinary regular sequences from the Koszul condition needed for
+regular immersions over non-Noetherian bases. An undated postscript
+in Grothendieck's archive anticipates this change and proposes a
+broader replacement in filtered arguments. We identify the established
+positive results precisely, including Quillen's conormal--Tor
+criterion and the arbitrary-module Ext criterion obtained from
+known grade comparison. We give a local counterexample to reverse
+transitivity despite a split conormal sequence, and a finite-module
+counterexample to the proposed filtered replacement. Completeness
+of the filtered module restores the latter implication by classical
+complete convergence; separatedness alone does not. We prove the
+counterexamples and give the precise applications of the known
+positive criteria.
+\end{abstract}
+
+\section{The change of regularity and its limits}
+
+This tenth paper of \emph{Cohomology and motives IV: schemes} treats
+the regular-sequence questions adjoining the local-algebra passages
+of Deligne's letter considered in Paper~IX. The undated postscript
+in Grothendieck's archive, cote~23, scans~053--054, proposes using
+positive Koszul homology to define regular immersions, and forecasts
+a corresponding revision of EGA's filtered criteria. Its discussion
+explicitly mentions work of Berthelot. We compare that forecast with
+the final EGA remark and Berthelot's theorems in SGA~6
+\citep{ArchivePostscript,SGA6VII,EGAIVfour}.
+
+All rings are commutative with identity. A \emph{finite module}
+means a finitely generated module. For $f=(f_1,\ldots,f_r)$ in a ring
+$R$, the Koszul complex $K_R(f)$ is the exterior algebra on
+$R^r$ in homological degree one, with $d(e_i)=f_i$ and differential
+extended as a graded derivation. We call $f$ \emph{$M$-Koszul-regular}
+if $H_q(K_R(f)\otimes_R M)=0$ for every $q>0$. Ordinary
+\emph{$M$-regularity} means successive injectivity on
+$M/(f_1,\ldots,f_{i-1})M$, and also $M/(f)M\ne0$.
+These conventions distinguish the acyclicity condition from
+the nonzero-quotient convention.
+
+Write $I=(f)$ and
+$\gr_I M=\bigoplus_{n\geq0} I^nM/I^{n+1}M$.
+The sequence is \emph{$M$-quasi-regular} if the canonical map
+$(M/IM)[T_1,\ldots,T_r]\to\gr_I M$, with $T_i$ acting through
+$f_i$, is an isomorphism. Here a polynomial module is the direct
+sum of copies of $M/IM$ indexed by monomials. For an ideal, the
+conormal module is $I/I^2$. The canonical map from its exterior
+algebra to $\Tor^R_*(R/I,R/I)$ extends
+$I/I^2\simeq\Tor^R_1(R/I,R/I)$ multiplicatively.
+
+\begin{samepage}
+\begin{maintheorem}[Quillen's conormal criterion and its local Ext form]
+\label{koszul-noetherian-characterization}
+Let $R$ be Noetherian and $I\subset R$ an ideal. The following
+conditions are equivalent:
+\begin{enumerate}[label=(\roman*)]
+\item $I/I^2$ is projective over $R/I$, and
+$\Sym_{R/I}(I/I^2)\to\gr_I R$ is an isomorphism;
+\item $I/I^2$ is projective over $R/I$, and the canonical map
+$\bigwedge_{R/I}(I/I^2)\to\Tor^R_*(R/I,R/I)$ is an isomorphism
+of graded algebras;
+\item for every prime $\mathfrak p\supset I$, the ideal
+$IR_{\mathfrak p}$ is generated by an ordinary regular sequence
+in $R_{\mathfrak p}$.
+\end{enumerate}
+If $R$ is local, $I$ is proper, and $f_1,\ldots,f_r$ minimally
+generate $I$, these are also equivalent to $K_R(f)$ resolving
+$R/I$, and to $\Ext_R^j(R/I,R)=0$ for $0\leq j<r$.
+\end{maintheorem}
+\end{samepage}
+
+The first three conditions are the known theorem of
+\citet[Definition~8.4 and Proposition~8.13]{Quillen1968}.
+In fact, his criterion requires only surjectivity of the exterior
+map in degree two, together with projectivity of the conormal module.
+The local Ext formulation follows from the next known grade
+criterion. This identifies the Noetherian conormal characterization
+in Deligne's letter, cote~23, scan~063, without assigning it a new
+priority \citep{Deligne1966}.
+
+\begin{samepage}
+\begin{maintheorem}[Ext vanishing for arbitrary module coefficients]
+\label{koszul-ext-module-criterion}
+Let $R$ be any ring, let $I=(f_1,\ldots,f_r)$, and let $M$ be any
+$R$-module. If $\Ext_R^j(R/I,M)=0$ for $0\leq j<r$, then
+$f$ is $M$-Koszul-regular and the canonical map
+\[
+ (M/IM)[T_1,\ldots,T_r]\longrightarrow\gr_I M
+\]
+is an isomorphism. If $R$ is Noetherian local, $I$ is proper,
+and $M$ is finite and nonzero, then $f$ is ordinary $M$-regular.
+\end{maintheorem}
+\end{samepage}
+
+This is the self-dual form of the known equality of Ext grade and
+Koszul grade for finitely generated ideals, stated by
+\citet[arXiv v2, Proposition~\mbox{2.3(iii)}]{AsgharzadehTousi2009} with credit to
+Strooker. Its quasi-regular conclusion is Stacks, Tag~062I, and its
+finite local conclusion is Tag~09CC. It gives the auxiliary
+implication in Deligne's scans~063--064 under their Noetherian
+hypotheses, and specifies what remains true with arbitrary
+coefficients. Neither a coherence hypothesis nor a minimality
+hypothesis is needed in Theorem~\ref{koszul-ext-module-criterion}.
+
+An ideal is \emph{Koszul-regular} if it is locally generated by a
+finite Koszul-regular sequence; a Koszul-regular immersion is one
+defined locally by such an ideal. For $I\subset J\subset R$, the
+conormal sequence in question is
+\begin{equation}\label{eq-conormal-sequence}
+ 0\longrightarrow I/IJ\longrightarrow J/J^2
+ \longrightarrow J/(I+J^2)\longrightarrow0.
+\end{equation}
+Its displayed initial zero asserts injectivity, which is not
+automatic for arbitrary ideals.
+
+\begin{samepage}
+\begin{maintheorem}[A local failure of reverse transitivity]
+\label{koszul-local-transitivity-counterexample}
+For any field $k$, let $D=k[x,y]_{(x,y)}$ and let $V=k(x)$ be a
+$D$-module through $y\mapsto0$. Put $R=D\ltimes V$, with
+$(a,v)(b,w)=(ab,aw+bv)$, and write $x,y$ for $(x,0),(y,0)$.
+Then $R$ is local, $(x,y)$ is ordinary regular, and $(y,x)$
+is Koszul-regular but not ordinary regular. For $I=(y)$ and
+$J=(x,y)$, both $J\subset R$ and $J/I\subset R/I$ are
+Koszul-regular, and \eqref{eq-conormal-sequence} is split exact,
+but $I\subset R$ is not Koszul-regular.
+\end{maintheorem}
+\end{samepage}
+
+Thus knowing the regularity of an immersion into a closed subscheme
+and of its composite does not recover regularity of the intermediate
+immersion over an arbitrary base. SGA~6 retains Noetherianity for
+this direction of transitivity. Its other two directions hold
+without that hypothesis \citep[VII, Proposition~1.7]{SGA6VII}.
+The failure of permutation for ordinary sequences is already known;
+Stacks, Tag~00LH, gives a different local example. Theorem~
+\ref{koszul-local-transitivity-counterexample} provides one explicit
+ring in which the split conormal sequence can also be computed.
+
+For a descending filtration $F_0M=M\supset F_1M\supset\cdots$
+by $R$-submodules, write
+$\gr_F M=\bigoplus_{n\geq0}F_nM/F_{n+1}M$.
+The filtration is \emph{separated} if $\bigcap_nF_nM=0$, and
+\emph{complete and separated} if the canonical map
+$M\to\varprojlim_n M/F_nM$ is an isomorphism. Elements of $R$
+act on this associated graded module in filtration degree zero.
+
+\begin{samepage}
+\begin{maintheorem}[The boundary of filtered Koszul lifting]
+\label{koszul-filtered-lifting-boundary}
+\leavevmode
+\begin{enumerate}[label=(\roman*)]
+\item Let $A=k[s,t]$, $M=A/(s)\oplus A$,
+$f=(s,1-t)$, $F_0M=M$, and
+$F_nM=t^n(A/(s))\oplus0$ for $n\geq1$.
+The filtrations on $M$ and $M/sM$ are separated, and $f$ is
+Koszul-regular on $\gr_F M$, with
+$H_0(K_A(f)\otimes_A\gr_F M)\simeq k\ne0$.
+Nevertheless $H_1(K_A(f)\otimes_A M)\simeq k\ne0$.
+\item Let $R$ be any ring, let $M$ have a complete separated
+descending filtration by $R$-submodules with $F_0M=M$, and let
+$f$ be any finite sequence in $R$. If $f$ is Koszul-regular
+on $\gr_F M$, then it is Koszul-regular on $M$.
+\end{enumerate}
+\end{maintheorem}
+\end{samepage}
+
+Part~(i) refutes the postscript's proposed unrestricted replacement
+of ordinary regularity by Koszul regularity in EGA's filtered
+criterion, even with a Noetherian ring and a finite module.
+The printed theorem, EGA~$0_{\mathrm{IV}}$, Proposition~15.1.19,
+assumes ordinary regularity on the associated graded module, with
+separated quotient filtrations, and is unaffected \citep{EGAIVone}. Part~(ii) gives a precise sufficient
+repair, by the complete convergence theorem of
+\citet[Theorem~5.5.10(2), pp.~139--140]{Weibel1994}.
+It requires no adic filtration and no finite generation
+of $M$; it does not claim that completeness is necessary.
+
+\subsection{Credit, context and scope}
+
+The change from ordinary sequences to positive Koszul acyclicity
+is the subject of the archival postscript and of Berthelot's
+SGA~6 exposition. EGA~IV, 19.1.8 explicitly points to
+Grothendieck's 1966 seminar. The postscript has neither a visible
+signature nor a date: its first-person seminar and editorial
+references suggest Grothendieck, but we do not turn that internal
+evidence into a documentary certainty. The dated Deligne letter
+is a separate source for the conormal and Ext assertions.
+
+\begin{center}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.43\linewidth}
+                >{\raggedright\arraybackslash}p{0.51\linewidth}@{}}
+\toprule
+Assertion & Exact credit and treatment here\\
+\midrule
+Conormal, symmetric algebra and canonical Tor &
+Quillen, Definition~8.4 and Proposition~8.13; stated with its local Ext consequence.\\
+Arbitrary-module Ext and quasi-regularity &
+Asgharzadeh--Tousi, Proposition~2.3(iii), and Stacks~062I; only the short self-duality application is given.\\
+Generators, descent and valid transitivity &
+Berthelot, SGA~6 VII, 1.3--1.7; stated with exact modern locators.\\
+Limits and sufficient repairs &
+Explicit local and filtered examples and a finite-prefix homology
+criterion; complete filtered lifting follows from Weibel, Theorem~5.5.10.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Quillen's terminology in Definition~8.4 uses a flat conormal module
+and exterior Tor to define a quasi-regular ideal. We use the EGA
+associated-graded terminology specified above; the Noetherian
+equivalence in his Proposition~8.13 is the exact comparison needed
+here. A recent preprint of \citet{Martin2026} studies splitting of
+the exterior map associated with free conormal summands. That is
+a neighbouring question: Theorem~\ref{koszul-noetherian-characterization}
+requires an isomorphism of the full canonical algebra map. No
+splitting assertion from that preprint is used here.
+
+The characteristic-zero field-descent argument in
+\citet[section ``Arbitrary regular-sequence length and
+characteristic-zero fields'']{OpenAI2026Artinian} uses faithful
+flatness for ordinary regularity and Koszul base change for
+graded Tor. This is a contemporary application of the permanence
+principles below in finite homogeneous algebra. That section
+does not address the non-Noetherian or incomplete filtered
+counterexamples here, and its paper's principal theorem is
+not an input to our arguments.
+
+The examples make no priority claim for the failure of ordinary
+permutation or for the complete-filtered-complex method. Their role
+is to decide the precise archival claims. The filtered assertion
+here concerns EGA~$0_{\mathrm{IV}}$,15.1.19; the correction in
+Paper~II, Theorem~A, concerns the different graded assertion
+EGA~IV, 19.5.6(ii). No implication between those two corrections is
+needed \citep{VolumeII}.
+
+\section{Proof overview}
+
+The positive structural statements are established theorems.
+Quillen's criterion identifies the Noetherian conormal conditions;
+grade comparison and the self-duality of a length-$r$ Koszul complex
+turn low-degree Ext vanishing into positive homological acyclicity.
+The arbitrary-module quasi-regular conclusion and the finite local
+ordinary-regular conclusion are then the precise Stacks results.
+
+The local counterexample inserts a square-zero module on which
+$x$ is invertible and $y$ is zero. Quotienting first by $x$
+removes that module, whereas starting with $y$ detects its
+annihilator. Computing the ideals and their products shows that
+even the additional split-conormal condition does not repair
+reverse transitivity. A finite-prefix-homology assumption repairs
+the relevant Nakayama step.
+
+For filtered modules, multiplication by $1-t$ is a unit on every
+graded piece of a $t$-adic filtration but need not be invertible
+on the original polynomial module. Adding a summand with an
+ordinary regular sequence makes the final graded quotient nonzero
+without removing the obstruction. In the complete case, the
+Koszul spectral sequence is concentrated in total degree zero
+from its first homology page. We verify the regularity and boundedness
+hypotheses of Weibel's complete convergence theorem. Its separated,
+exhaustive filtration on homology then forces positive homology
+to vanish.
+
+\section{The established positive statements}
+
+This section records the known implications at exactly the scope
+used in the archival comparison.
+
+\begin{proposition}[Koszul and quasi-regularity: known]
+\label{proposition-known-koszul-quasi}
+Let $R$ be a ring, $M$ an arbitrary $R$-module, and
+$I=(f_1,\ldots,f_r)$. An ordinary $M$-regular sequence is
+$M$-Koszul-regular. If merely $H_1(K_R(f)\otimes_R M)=0$,
+then $f$ is $M$-quasi-regular. In particular, for $M=R$,
+$I/I^2$ is free on the displayed generators over $R/I$ and
+$\Sym_{R/I}(I/I^2)\to\gr_I R$ is an isomorphism.
+For a finite nonzero module over a Noetherian local ring and
+a sequence in the maximal ideal, ordinary, Koszul,
+$H_1$-, and quasi-regularity are equivalent.
+\end{proposition}
+
+These are Stacks, Tags~062F, 062I and~09CC
+\citep{Stacks}. The ring quasi-regularity implication is also
+SGA~6 VII, Proposition~1.3 \citep{SGA6VII}.
+
+\begin{proof}[Derivation of Theorem~\ref{koszul-ext-module-criterion}]
+For a finitely generated ideal $I$, define its Ext grade on $M$
+as $\inf\{j\geq0:\Ext_R^j(R/I,M)\ne0\}$ and its Koszul grade
+as $\inf\{j\geq0:H^j\Hom_R(K_R(f),M)\ne0\}$, with
+$\inf\varnothing=+\infty$.
+\citet[arXiv v2, Definition~2.1 and Proposition~\mbox{2.3(iii)}]{AsgharzadehTousi2009}
+identify these grades for arbitrary $R$ and $M$. The hypothesis
+therefore kills the latter cohomology in degrees $j<r$.
+The exterior pairing $\bigwedge^jR^r\otimes
+\bigwedge^{r-j}R^r\to\bigwedge^rR^r\simeq R$ gives Koszul
+self-duality, with the usual differential signs, and hence
+\[
+ H^j\Hom_R(K_R(f),M)
+       \simeq H_{r-j}(K_R(f)\otimes_R M).
+\]
+This is exactly positive Koszul vanishing. The remaining two
+conclusions are Proposition~\ref{proposition-known-koszul-quasi}.
+In the finite local case Nakayama gives $M/IM\ne0$.
+The empty sequence, $M=0$, and the unit ideal cause no exception
+to the unrestricted assertion: its homological and graded
+statements retain their literal meaning in those cases.
+\end{proof}
+
+\begin{proof}[Local Ext clause of Theorem~\ref{koszul-noetherian-characterization}]
+Quillen's Proposition~8.13 gives the first three equivalences.
+In a local ring a minimal generating sequence of a regular ideal
+is regular, by the same-length generators result and the finite
+local equivalence in Proposition~\ref{proposition-known-koszul-quasi}.
+Thus its Koszul complex resolves $R/I$. Conversely such a resolution
+makes the sequence Koszul-regular, hence ordinary regular by that
+equivalence. If the stated Ext groups vanish, Theorem~
+\ref{koszul-ext-module-criterion} with $M=R$ applies.
+In the reverse direction, self-duality of the Koszul resolution
+identifies those Ext groups with its positive homology, which is
+zero. For $I=0$ use the empty sequence. For $I=R$ the first three
+conditions hold with zero conormal and empty $V(I)$; the additional
+local assertion was explicitly restricted to proper ideals.
+\end{proof}
+
+\begin{proposition}[Generators, descent and composition: known]
+\label{proposition-known-koszul-permanence}
+Let $R$ be a ring and $I$ an ideal generated by a Koszul-regular
+sequence of length $r$.
+\begin{enumerate}[label=(\roman*)]
+\item Every other length-$r$ generating sequence of $I$ is
+Koszul-regular. In particular, permutations preserve the property.
+\item Under a flat map $R\to R'$, $M$-Koszul-regularity of a
+fixed sequence ascends to $M\otimes_RR'$. If the map is faithfully
+flat, it also descends. This holds for arbitrary $M$.
+\item Koszul-regularity of ideals and immersions descends under
+faithfully flat and quasi-compact (fpqc) coverings.
+\item If $f$ generates $I$ and is Koszul-regular in $R$, and
+the images of $g=(g_1,\ldots,g_s)$ are Koszul-regular in $R/I$,
+then $(f,g)$ is Koszul-regular in $R$. Consequently compositions
+of Koszul-regular immersions are Koszul-regular. For $J=(f,g)$,
+the conormal sequence \eqref{eq-conormal-sequence} is locally
+split exact.
+\end{enumerate}
+\end{proposition}
+
+These are the established statements of SGA~6 VII, 1.4.2--1.5
+and Proposition~1.7(i). Modern exact locators are Stacks~066A
+for (i), 062H for the flat complex identity in (ii), 068N for
+faithfully flat ideal descent, and 067Q and~063N for (iv)
+\citep{SGA6VII,Stacks}. In (ii), faithful descent follows directly
+from that identity and the fact that a module with zero faithfully
+flat base change is zero. The references give the proofs of the
+known assertions.
+
+\begin{proposition}[The valid converse transitivity: known]
+\label{proposition-known-converse-transitivity}
+Let $R$ be local and let $I\subset J$ be finitely generated proper
+ideals. If $I$ and $J$ are Koszul-regular and
+\eqref{eq-conormal-sequence} is split exact over $R/J$, then
+$J/I$ is Koszul-regular in $R/I$. This implication holds locally
+for immersions without a Noetherian hypothesis.
+\end{proposition}
+
+This is SGA~6 VII, Proposition~1.7(ii), and Stacks~068Z(3)
+\citep{SGA6VII,Stacks}. Finite generation is included: for the
+associated closed immersion it is the local finite-presentation
+hypothesis in the latter statement. The other converse, recovering
+$I$ from $J/I$ and $J$, is covered in the Noetherian setting, at the
+points of $V(J)$, by SGA~6 VII, Proposition~1.7(iii), or Stacks~0690. Its unrestricted
+failure is Theorem~\ref{koszul-local-transitivity-counterexample}.
+
+\section{The local counterexample and the finiteness boundary}
+
+This section computes the local example completely and isolates
+the Nakayama step that requires a finiteness hypothesis.
+
+\begin{proof}[Proof of Theorem~\ref{koszul-local-transitivity-counterexample}]
+The map $D\to k(x)$ is defined: a polynomial outside $(x,y)$
+has nonzero constant term, so its image after setting $y=0$ is
+a nonzero polynomial in $x$. On $V=k(x)$, multiplication by
+$x$ is bijective and multiplication by $y$ is zero.
+
+An element $(a,v)$ of $R$ is a unit exactly when $a$ is a unit
+of $D$. Necessity follows by projection to $D$, and sufficiency
+follows from the inverse $(a^{-1},-a^{-2}v)$. Thus $R$ is local,
+with maximal ideal $(x,y)D\oplus V$ and residue field $k$.
+Multiplication by $x$ is injective on both $D$ and $V$, and
+$xV=V$ gives
+\[
+ R/xR\simeq D/xD\simeq k[y]_{(y)}.
+\]
+The image of $y$ is a nonzerodivisor there and its quotient is
+$k$. Hence $(x,y)$ is ordinary regular. Permuting the exterior
+basis gives an isomorphism of its Koszul complex with the one
+for $(y,x)$, including the determinant sign in degree two.
+The latter sequence is therefore Koszul-regular. It is not
+ordinary regular, since
+\[
+ (0:_R y)=0\oplus V\ne0.
+\]
+Indeed, $y(a,v)=(ya,0)$, and $D$ is a domain.
+
+Write $\mathfrak m_D=(x,y)D$. Direct multiplication gives
+\[
+\begin{aligned}
+ I&=yD\oplus0,& I^2&=y^2D\oplus0,& IJ&=y\mathfrak m_D\oplus0,\\
+ J&=\mathfrak m_D\oplus V,&
+ J^2&=\mathfrak m_D^2\oplus V.
+\end{aligned}
+\]
+For the last equality, $\mathfrak m_DV=V$, and every $(0,v)$
+is the product $(x,0)(0,x^{-1}v)$ of two elements of $J$.
+The quotient ring is
+\[
+ R/I\simeq k[x]_{(x)}\ltimes k(x).
+\]
+Multiplication by $x$ is injective in this ring and has quotient
+$k$, so $J/I$ is generated by an ordinary regular element.
+The ideal $J$ was already generated by the regular pair $(x,y)$.
+
+The classes of $x$ and $y$ form a basis of
+$\mathfrak m_D/\mathfrak m_D^2$ over $k$. In particular,
+$yD\cap\mathfrak m_D^2=y\mathfrak m_D$: if $ya$ lies in
+$\mathfrak m_D^2$, its linear part is the residue of $a$
+times $y$, so that residue is zero. Consequently $I\cap J^2=IJ$,
+and the conormal sequence is exactly
+\[
+ 0\longrightarrow k\cdot[y]
+ \longrightarrow k\cdot[x]\oplus k\cdot[y]
+ \longrightarrow k\cdot[x]\longrightarrow0.
+\]
+The arrows are inclusion and projection, with the evident
+$R/J=k$-linear splitting. This checks injectivity as well as
+the dimensions of all three terms.
+
+Finally, $H_1(K_R(y))=0\oplus V$ is nonzero. To exclude an
+alternative Koszul-regular generating family for the ideal $I$,
+observe that $I/I^2\simeq k[x]_{(x)}$ as a module over
+$R/I=k[x]_{(x)}\ltimes V$. This nonzero conormal module is
+annihilated by the nonzero ideal $0\oplus V$. Any Koszul-regular
+generating family at the closed point would make it a nonzero
+finite free module, by Proposition~\ref{proposition-known-koszul-quasi}.
+Such a free module is faithful, a contradiction. Thus the ideal
+itself is not Koszul-regular. Every calculation works over an
+arbitrary field.
+\end{proof}
+
+The ring is non-Noetherian. Its action on the square-zero ideal
+$V$ factors through $D$, so finite generation of $V$ over $R$
+would be equivalent to finite generation over $D$. If $V$ were
+finite over the local ring $D$, the equality $xV=V$ would force
+$V=0$ by Nakayama. This is the finiteness obstruction visible
+in the counterexample.
+
+\begin{example}[Locality cannot be omitted for ordinary sequences]
+\label{example-global-regular-nonpermutation}
+In the Noetherian ring $R=k[x,y]\times k[x,y]$, put
+$a=(x,1)$ and $b=(y,0)$. Then $(a,b)$ is ordinary regular,
+with final quotient $k$, whereas $(b,a)$ is not.
+\end{example}
+
+\begin{proof}
+Multiplication by $a$ is injective on both factors. Its image
+ideal is $(x)\times k[x,y]$, so $R/aR\simeq k[y]$; there $b$
+acts as $y$, injectively, with quotient $k$. In the reverse order,
+$b(0,1)=0$ with $(0,1)\ne0$. Thus the finite local equivalence
+cannot be turned into an assertion about ordinary sequences over
+an arbitrary Noetherian ring.
+\end{proof}
+
+\begin{proposition}[Finite homology of the prefixes]
+\label{proposition-finite-prefix-koszul}
+Let $(R,\mathfrak m)$ be a nonzero local ring and let
+$f_1,\ldots,f_r\in\mathfrak m$. Assume that, for each prefix
+$(f_1,\ldots,f_i)$, every positive Koszul homology module is
+finite over $R$. If the full sequence is Koszul-regular, it is
+ordinary regular.
+\end{proposition}
+
+\begin{proof}
+For $r=0$ the empty sequence has final quotient $R\ne0$.
+For $r>0$, write $C=K_R(f_1,\ldots,f_{r-1})$. The full Koszul
+complex is the cone of multiplication by $f_r$ on $C$.
+Its homology exact sequence contains, for every $q>0$,
+\[
+ H_q(C)\xrightarrow{f_r}H_q(C)\longrightarrow H_q(K_R(f))=0.
+\]
+Thus $f_rH_q(C)=H_q(C)$. The module $H_q(C)$ is finite by
+hypothesis and $f_r\in\mathfrak m$, so Nakayama gives
+$H_q(C)=0$. In degree one, the same sequence gives
+\[
+ 0=H_1(K_R(f))\longrightarrow H_0(C)
+          \xrightarrow{f_r}H_0(C),
+\]
+so $f_r$ is injective on
+$H_0(C)=R/(f_1,\ldots,f_{r-1})$. The prefix satisfies all
+the hypotheses with smaller length; induction makes it ordinary
+regular. The final quotient is nonzero because all the $f_i$
+lie in the maximal ideal. This proves the assertion.
+\end{proof}
+
+Noetherian local rings meet the prefix-finiteness hypothesis.
+The proposition is the exact finite-homology version of the
+usual cone and Nakayama argument; it does not assert that
+the unrestricted reverse transitivity of immersions becomes
+valid without checking the corresponding finiteness assumptions.
+
+\section{Separated failure and complete filtered lifting}
+
+This section first computes the smallest filtered example and
+then proves both parts of Theorem~\ref{koszul-filtered-lifting-boundary}.
+
+\begin{example}[A separated polynomial module]
+\label{example-separated-koszul-polynomial}
+Let $A=M=k[t]$, put $F_nM=t^nM$, and take $f=(0,1-t)$.
+The filtrations on $M$ and $M/f_1M$ are separated. The sequence
+is Koszul-regular on $\gr_F M$, but
+$H_1(K_A(f)\otimes_A M)\simeq k\ne0$.
+\end{example}
+
+\begin{proof}
+The intersection of all powers $t^nk[t]$ is zero, and the first
+quotient is unchanged because $f_1=0$. On each graded piece,
+$t$ acts as zero and $1-t$ as the identity. Hence the Koszul
+complex there is that of $(0,1)$, which is contracted by exterior
+multiplication by the basis vector of its second entry.
+On the original module, the differentials are
+\[
+ 0\longrightarrow A
+ \xrightarrow{c\mapsto(-(1-t)c,0)} A^2
+ \xrightarrow{(a,b)\mapsto(1-t)b} A\longrightarrow0.
+\]
+Since $1-t$ is a nonzerodivisor, the first homology is
+$A/(1-t)A\simeq k$. The ideal $(1-t)$ is proper.
+\end{proof}
+
+In this small example the final graded quotient is zero.
+The next calculation shows that allowing that zero quotient
+is not the cause of the failure.
+
+\begin{proof}[Proof of Theorem~\ref{koszul-filtered-lifting-boundary}(i)]
+Put $N=A/(s)=k[t]$, so $M=N\oplus A$. The filtration is by
+$A$-submodules because $sN=0$ and every $t^nN$ is stable under
+$A$. Its intersection is zero. Since $sM=0\oplus sA$,
+\[
+ M/sM\simeq N\oplus N,
+\]
+and its induced filtration in every positive degree is
+$t^nN\oplus0$. That filtration is also separated.
+
+The graded pieces are
+\[
+ \gr_F^0 M=(N/tN)\oplus A\simeq k\oplus A,
+ \qquad
+ \gr_F^n M=t^nN/t^{n+1}N\simeq k\quad(n\geq1).
+\]
+On each indicated $k$ summand, $s$ and $t$ act as zero;
+therefore $(s,1-t)$ acts as $(0,1)$ and its Koszul complex is
+contractible. On $A$, the sequence $(s,1-t)$ is ordinary
+regular, since $A/(s)=k[t]$ and $1-t$ is a nonzerodivisor,
+with quotient $k$. Finite Koszul terms commute with the displayed
+direct sum, and homology commutes with direct sums of modules.
+The positive graded Koszul homology is consequently zero and
+the degree-zero homology is $k$, in filtration degree zero.
+
+On the original first summand $N$, the sequence acts as
+$(0,1-t)$. The computation in
+Example~\ref{example-separated-koszul-polynomial} gives first
+homology $N/(1-t)N\simeq k$ and second homology zero.
+The $A$ summand has zero positive homology. Thus
+$H_1(K_A(f)\otimes_A M)\simeq k$ as asserted.
+For $n\geq1$ one also has
+\[
+ M/F_nM\simeq (k[t]/t^n)\oplus A,
+ \qquad \varprojlim_n M/F_nM\simeq k[[t]]\oplus A.
+\]
+The canonical map from $M=k[t]\oplus A$ is not surjective:
+the compatible partial sums of $1+t+t^2+\cdots$ have no
+polynomial limit. The example is therefore separated but not
+complete, despite $A$ being Noetherian and $M$ finite.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{koszul-filtered-lifting-boundary}(ii)]
+Put $C=K_R(f)\otimes_R M$ with the termwise filtration $F_nC$.
+Each term is a finite direct sum of copies of $M$, so it is
+complete, and the differential preserves the filtration.
+To use the increasing-filtration convention of
+\citet[Definitions~5.2.9--5.2.11 and Theorem~5.5.10]{Weibel1994}, set
+$G_pC=F_{-p}C$ for $p\leq0$ and $G_pC=C$ for $p\geq0$.
+This filtration is complete and exhaustive. Its spectral sequence has
+\[
+ E^1_{p,q}=H_{p+q}(G_pC/G_{p-1}C).
+\]
+For $p\leq0$ the graded complexes have no positive homology by
+hypothesis, and no negative homology because $C$ has no negative
+terms. For $p>0$ they are zero. Thus $E^1$ is supported in total
+degree zero and in filtration degrees $p\leq0$.
+
+Every later differential lowers total degree by one, so all are
+zero. The spectral sequence is therefore regular, and it is
+bounded above because its terms with $p>0$ vanish. The complete
+convergence theorem gives an exhaustive, separated filtration
+on $H_n(C)$ whose associated graded is $E^\infty$ in total
+degree $n$. For $n>0$ every graded quotient is zero, so that
+filtration is constant; exhaustiveness and separatedness force
+$H_n(C)=0$. This also covers the empty sequence and the zero
+module. No finite generation of $M$ or adic assumption enters.
+\end{proof}
+
+The separated counterexample shows why the convergence hypothesis
+cannot simply be omitted: vanishing positive graded homology
+does not by itself make the induced homology filtration separated.
+
+\section{The archival wording and the published formulation}
+
+This section separates the mathematical correction from the
+historical attribution.
+
+\begin{proposition}[The literal degree-zero reading]
+\label{proposition-archival-degree-zero}
+For a ring Koszul complex $K_R(f)$, vanishing of its degree-zero
+homology is equivalent to $(f)=R$. Vanishing of its degree-zero
+term is equivalent to $R=0$. Neither condition is the
+positive-homology regularity condition for a proper ideal in a
+nonzero ring.
+\end{proposition}
+
+\begin{proof}
+The degree-zero term is $R$, and the image of the incoming
+differential is the ideal $(f)$. Therefore
+$H_0(K_R(f))=R/(f)$, proving each assertion.
+\end{proof}
+
+The original postscript on scan~053 visibly places a zero after
+the words describing vanishing in degrees, without a recoverable
+inequality sign. We do not claim to read an invisible sign.
+The intended positive-homology condition is instead fixed
+mathematically by EGA~IV, 19.1.8 and by SGA~6 VII, 1.1
+\citep{ArchivePostscript,EGAIVfour,SGA6VII}.
+
+The remaining identification is exact. SGA~6 VII, 1.1 defines
+Koszul acyclicity in positive degrees; 1.3 proves quasi-regularity;
+1.4 defines the ideals and immersions; 1.5 gives faithfully flat
+descent; and 1.7 proves the two unrestricted transitivity
+statements, while retaining Noetherianity in its third part.
+The complete statements and proofs occupy pp.~416--424.
+EGA~IV, 19.1.8, the last remark of \S19.1, appears on p.~189 and refers explicitly
+to Grothendieck's 1966 seminar. These are documentary matches
+with the postscript's mathematical programme, independently
+of any proposed chronology of discovery.
+
+\subsection{What remains unestablished}
+
+The postscript's broad filtered prediction is false by
+Theorem~\ref{koszul-filtered-lifting-boundary}(i), and its unrestricted
+reverse-transitivity expectation is false by Theorem~
+\ref{koszul-local-transitivity-counterexample}. The exact sufficient
+filtered replacement is the complete-convergence specialization
+above. The positive
+structural and Ext statements are the known theorems cited above;
+there is no remaining mathematical gap in these stated assertions.
+
+The unsigned postscript does not establish its own date, a claim
+of priority, or a causal route from this particular document to
+the published terminology. It reports ongoing seminar work and
+says that Berthelot had already checked a transitivity statement.
+That evidence supports a connection with the development recorded
+in SGA~6, but does not settle the stronger historical assertions.
+A signed or dated independent documentary source would be needed
+to settle them.
+
+\section*{Method and records}
+
+The mathematics and text are AI-produced by GPT-6 Astra (OpenAI),
+ChatGPT Pro mode, on 29 November 2026. The four main statements were separately
+reconstructed from their statements by the same model before
+that reconstruction was compared with the source proofs.
+Source-aware checking read the complete relevant arguments and
+the exact published inputs. These checks are neither independent
+human review nor formal verification. Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page and checked the statement of Quillen's Proposition~8.13 against his notes; the citations of EGA and SGA~6 were checked against the French edition of the EGA, FGA and SGA site
+\url{https://kokunoyumeto.github.io/ega-fga-sga/}.
+No human has checked this
+paper. Our original text is dedicated to the public domain under
+CC0~1.0. The source and check records are available through the
+\href{\workbenchurl}{schemes and moduli workbench}; their permanent
+record address is \url{\recordurl}.
+
+\clearpage
+\begingroup\small
+\begin{thebibliography}{12}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[{Archives Alexander Grothendieck}(n.d.)]{ArchivePostscript}
+{Archives Alexander Grothendieck}.
+\newblock Undated postscript concerning regular immersions, n.d.
+\newblock URL \url{https://grothendieck.umontpellier.fr/23.pdf}.
+\newblock Montpellier archive, cote 23, scans 053--054; unsigned and undated;
+  archive footer pages 52--53.
+
+\bibitem[Asgharzadeh and Tousi(2009)]{AsgharzadehTousi2009}
+Mohsen Asgharzadeh and Massoud Tousi.
+\newblock On the notion of {Cohen--Macaulayness} for non-{Noetherian} rings.
+\newblock \emph{Journal of Algebra}, 322\penalty0 (7):\penalty0 2297--2320,
+  2009.
+\newblock \doi{10.1016/j.jalgebra.2009.06.017}.
+\newblock URL \url{https://arxiv.org/abs/0809.1228v2}.
+\newblock Definition 2.1 and Proposition 2.3(iii), arXiv:0809.1228v2, pp. 4--7.
+
+\bibitem[Berthelot(1971)]{SGA6VII}
+Pierre Berthelot.
+\newblock Immersions r\'eguli\`eres et calcul du {$K^{\circ}$} d'un sch\'ema
+  \'eclat\'e.
+\newblock In Pierre Berthelot, Alexander Grothendieck, and Luc Illusie,
+  editors, \emph{Th\'eorie des intersections et th\'eor\`eme de {Riemann--Roch}
+  ({SGA} 6)}, volume 225 of \emph{Lecture Notes in Mathematics}, pages
+  416--465. Springer, 1971.
+\newblock URL \url{https://library.slmath.org/nonmsri/sga/sga/pdf/sga6.pdf}.
+\newblock Expos\'e VII, 1.1--1.7; complete relevant statements and proofs, pp.
+  416--424.
+
+\bibitem[{Cohomology and motives IV: schemes}(2026)]{VolumeII}
+{Cohomology and motives IV: schemes}.
+\newblock Regular sequences and meromorphic functions in {EGA}, after
+  {Deligne}, {L\^e D\~ung Tr\'ang} and {Kleiman}, 2026.
+\newblock Paper II of this series, Theorem A.
+
+\bibitem[Deligne(1966)]{Deligne1966}
+Pierre Deligne.
+\newblock Letter to {Alexander Grothendieck}, 17 {October} 1966, 1966.
+\newblock URL \url{https://grothendieck.umontpellier.fr/23.pdf}.
+\newblock Montpellier archive, cote 23, scans 063--064; archive footer pages
+  62--63.
+
+\bibitem[Grothendieck and Dieudonn{\'e}(1964)]{EGAIVone}
+Alexander Grothendieck and Jean Dieudonn{\'e}.
+\newblock {\'E}l{\'e}ments de g{\'e}om{\'e}trie alg{\'e}brique. {IV}: {\'E}tude
+  locale des sch{\'e}mas et des morphismes de sch{\'e}mas, premi{\`e}re partie.
+\newblock \emph{Publications Math{\'e}matiques de l'IH{\'E}S}, 20:\penalty0
+  5--259, 1964.
+\newblock \doi{10.1007/BF02684747}.
+\newblock URL \url{https://www.numdam.org/item/PMIHES_1964__20__5_0/}.
+
+\bibitem[Grothendieck and Dieudonn{\'e}(1967)]{EGAIVfour}
+Alexander Grothendieck and Jean Dieudonn{\'e}.
+\newblock {\'E}l{\'e}ments de g{\'e}om{\'e}trie alg{\'e}brique. {IV}: {\'E}tude
+  locale des sch{\'e}mas et des morphismes de sch{\'e}mas, quatri{\`e}me
+  partie.
+\newblock \emph{Publications Math{\'e}matiques de l'IH{\'E}S}, 32:\penalty0
+  5--361, 1967.
+\newblock \doi{10.1007/BF02732123}.
+\newblock URL \url{https://www.numdam.org/item/PMIHES_1967__32__5_0/}.
+
+\bibitem[Martin(2026)]{Martin2026}
+Desiree Martin.
+\newblock Relating the exterior algebra of the conormal module to the {Tor}
+  algebra, 2026.
+\newblock URL \url{https://arxiv.org/abs/2608.09010v1}.
+
+\bibitem[{OpenAI}(2026)]{OpenAI2026Artinian}
+{OpenAI}.
+\newblock The {Artinian Lex-Plus-Powers Betti Theorem}.
+\newblock OpenAI mathematics repository, September 2026.
+\newblock URL
+  \url{https://github.com/openai/math/tree/main/preprints/The-Artinian-Lex-Plus-Powers-Betti-Theorem-September-23-2026}.
+\newblock 23 September; section ``Arbitrary regular-sequence length and
+  characteristic-zero fields''.
+
+\bibitem[Quillen(1968)]{Quillen1968}
+Daniel Quillen.
+\newblock Homology of commutative rings.
+\newblock MIT mimeographed notes, 1968.
+\newblock URL
+  \url{https://math.mit.edu/~hrm/manuscripts/quillen-commutative-algebra.pdf}.
+\newblock Definition 8.4 and Proposition 8.13, pp. 8.1--8.2 and 8.5--8.7.
+
+\bibitem[{The Stacks Project Authors}(2026)]{Stacks}
+{The Stacks Project Authors}.
+\newblock The {Stacks} project, 2026.
+\newblock URL \url{https://stacks.math.columbia.edu}.
+
+\bibitem[Weibel(1994)]{Weibel1994}
+Charles~A. Weibel.
+\newblock \emph{An introduction to homological algebra}, volume~38 of
+  \emph{Cambridge Studies in Advanced Mathematics}.
+\newblock Cambridge University Press, 1994.
+\newblock \doi{10.1017/CBO9781139644136}.
+\newblock Complete Convergence Theorem 5.5.10, pp. 139--140.
+
+\end{thebibliography}
+\endgroup
+\end{document}

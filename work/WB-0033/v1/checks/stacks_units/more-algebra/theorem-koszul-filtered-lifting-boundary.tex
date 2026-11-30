@@ -1,0 +1,104 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{theorem}
+\label{theorem-koszul-filtered-lifting-boundary}
+All rings are commutative with identity. A finite module means a
+finitely generated module. For $f=(f_1,\ldots,f_r)$ in $R$,
+$K_R(f)$ is the exterior algebra on $R^r$ in homological degree
+one, with $d(e_i)=f_i$ and the differential extended as a graded
+derivation. The sequence is $M$-Koszul-regular if
+$H_q(K_R(f)\otimes_R M)=0$ for all $q>0$. It is ordinary
+$M$-regular if each $f_i$ acts injectively on
+$M/(f_1,\ldots,f_{i-1})M$ and $M/(f)M\ne0$.
+
+A descending filtration $F_0M=M\supset F_1M\supset\cdots$
+is by $R$-submodules. Put
+$\operatorname{gr}_F M=\bigoplus_{n\geq0}F_nM/F_{n+1}M$;
+$R$ acts on it in filtration degree zero. The filtration is
+separated when $\bigcap_nF_nM=0$, and complete and separated
+when $M\to\varprojlim_nM/F_nM$ is an isomorphism. A quotient
+has the induced image filtration.
+
+\leavevmode
+\begin{enumerate}
+\renewcommand{\labelenumi}{(\roman{enumi})}
+\item Let $k$ be any field and let $A=k[s,t]$, $M=A/(s)\oplus A$,
+$f=(s,1-t)$, $F_0M=M$, and
+$F_nM=t^n(A/(s))\oplus0$ for $n\geq1$.
+The filtrations on $M$ and $M/sM$ are separated, and $f$ is
+Koszul-regular on $\operatorname{gr}_F M$, with
+$H_0(K_A(f)\otimes_A\operatorname{gr}_F M)\simeq k\ne0$.
+Nevertheless $H_1(K_A(f)\otimes_A M)\simeq k\ne0$.
+\item Let $R$ be any ring, let $M$ have a complete separated
+descending filtration by $R$-submodules with $F_0M=M$, and let
+$f$ be any finite sequence in $R$. If $f$ is Koszul-regular
+on $\operatorname{gr}_F M$, then it is Koszul-regular on $M$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+\emph{Part (i).} Put $N=A/(s)=k[t]$, so $M=N\oplus A$. The filtration is by
+$A$-submodules because $sN=0$ and every $t^nN$ is stable under
+$A$. Its intersection is zero. Since $sM=0\oplus sA$,
+\[
+ M/sM\simeq N\oplus N,
+\]
+and its induced filtration in every positive degree is
+$t^nN\oplus0$. That filtration is also separated.
+
+The graded pieces are
+\[
+ \operatorname{gr}_F^0 M=(N/tN)\oplus A\simeq k\oplus A,
+ \qquad
+ \operatorname{gr}_F^n M=t^nN/t^{n+1}N\simeq k\quad(n\geq1).
+\]
+On each indicated $k$ summand, $s$ and $t$ act as zero;
+therefore $(s,1-t)$ acts as $(0,1)$ and its Koszul complex is
+contractible. On $A$, the sequence $(s,1-t)$ is ordinary
+regular, since $A/(s)=k[t]$ and $1-t$ is a nonzerodivisor,
+with quotient $k$. Finite Koszul terms commute with the displayed
+direct sum, and homology commutes with direct sums of modules.
+The positive graded Koszul homology is consequently zero and
+the degree-zero homology is $k$, in filtration degree zero.
+
+On the original first summand $N$, the sequence acts as
+$(0,1-t)$. The computation in
+Example~\ref{example-separated-koszul-polynomial} gives first
+homology $N/(1-t)N\simeq k$ and second homology zero.
+The $A$ summand has zero positive homology. Thus
+$H_1(K_A(f)\otimes_A M)\simeq k$ as asserted.
+For $n\geq1$ one also has
+\[
+ M/F_nM\simeq (k[t]/t^n)\oplus A,
+ \qquad \varprojlim_n M/F_nM\simeq k[[t]]\oplus A.
+\]
+The canonical map from $M=k[t]\oplus A$ is not surjective:
+the compatible partial sums of $1+t+t^2+\cdots$ have no
+polynomial limit. The example is therefore separated but not
+complete, despite $A$ being Noetherian and $M$ finite.
+
+\emph{Part (ii).} Put $C=K_R(f)\otimes_R M$ with the termwise filtration
+$F_nC$.
+Each term is a finite direct sum of copies of $M$, so it is
+complete, and the differential preserves the filtration.
+To use the increasing-filtration convention of
+\cite[Definitions~5.2.9--5.2.11 and Theorem~5.5.10]{Weibel1994}, set
+$G_pC=F_{-p}C$ for $p\leq0$ and $G_pC=C$ for $p\geq0$.
+This filtration is complete and exhaustive. Its spectral sequence has
+\[
+ E^1_{p,q}=H_{p+q}(G_pC/G_{p-1}C).
+\]
+For $p\leq0$ the graded complexes have no positive homology by
+hypothesis, and no negative homology because $C$ has no negative
+terms. For $p>0$ they are zero. Thus $E^1$ is supported in total
+degree zero and in filtration degrees $p\leq0$.
+
+Every later differential lowers total degree by one, so all are
+zero. The spectral sequence is therefore regular, and it is
+bounded above because its terms with $p>0$ vanish. The complete
+convergence theorem gives an exhaustive, separated filtration
+on $H_n(C)$ whose associated graded is $E^\infty$ in total
+degree $n$. For $n>0$ every graded quotient is zero, so that
+filtration is constant; exhaustiveness and separatedness force
+$H_n(C)=0$. This also covers the empty sequence and the zero
+module. No finite generation of $M$ or adic assumption enters.
+\end{proof}

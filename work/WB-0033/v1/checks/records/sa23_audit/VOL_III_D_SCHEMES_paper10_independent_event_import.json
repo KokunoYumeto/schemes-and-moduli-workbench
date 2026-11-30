@@ -1,0 +1,197 @@
+{
+  "source_table": "checks/records/koszul_blind/VOL_III_D_SCHEMES_check_events.tsv",
+  "source_hashes": {
+    "checks/records/koszul_blind/VOL_III_D_SCHEMES_reconstruction_original.md": "71218790d483b49dcefbd4632b5d7abc9160f9503cfcec5c79542419dd9c2a3d",
+    "checks/records/koszul_blind/VOL_III_D_SCHEMES_check_events.tsv": "96f1b31d0edcbc9d1a512e5f81d42fe419f06d29435a16f07f205d1d663a6d6d",
+    "checks/records/koszul_blind/VOL_III_D_SCHEMES_exposure_note.md": "a63f9f1b0c13a053349e569f66502b9d058985ea51e6cd6184beb9a50f6ed0e7",
+    "checks/records/koszul_blind/VOL_III_D_SCHEMES_internal_audit_supplement.md": "f3f857cf87ec356b6ae220ae199be10640a100f4ce8522d1b1b27a3c09a969ca",
+    "checks/records/koszul_blind/VOL_III_D_SCHEMES_preservation_manifest.json": "463859a60a32c824888f4662733ffa00438a1014b4c9197784eddb72b3eed13c"
+  },
+  "events": [
+    {
+      "event_id": "CE-VOL-III-D-10-INDEPENDENT-01",
+      "statement_id": "E:VOL_III_D_SCHEMES:koszul-ext-module-criterion",
+      "date": "2026-11-29",
+      "who": "GPT-6 Astra (OpenAI); ChatGPT Pro; effort not exposed; worker /root/koszul_blind",
+      "type": "independent-reproof",
+      "scope": "statement-only-reconstruction. Original event VOL_III_D_SCHEMES-BLIND-001; original scope koszul-ext-module-criterion. Preserved statement-only chronology and unchanged no-source exposure are documented in the exposure note and separate internal supplement. This is one worker, not eight independent attempts.",
+      "outcome": "Proved arbitrary-module Ext detection by a first-quadrant double complex; proved Koszul-to-associated-graded implication by polynomial-ring Tor induction; checked empty family, zero module, proper local finite conclusion, and nonminimal families. Imported once. Root read the complete preserved reconstruction. The integrator read the event table, exposure note, full internal supplement and preservation manifest, and verified the original bytes, without claiming a full reading or reconstruction of the original32KB proof. Metadata/preservation events are not mathematical proof certifications.",
+      "record_at": "checks/records/koszul_blind/VOL_III_D_SCHEMES_reconstruction_original.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_check_events.tsv ; checks/records/koszul_blind/VOL_III_D_SCHEMES_exposure_note.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_internal_audit_supplement.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_preservation_manifest.json",
+      "record_sha256": {
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_reconstruction_original.md": "71218790d483b49dcefbd4632b5d7abc9160f9503cfcec5c79542419dd9c2a3d",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_check_events.tsv": "96f1b31d0edcbc9d1a512e5f81d42fe419f06d29435a16f07f205d1d663a6d6d",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_exposure_note.md": "a63f9f1b0c13a053349e569f66502b9d058985ea51e6cd6184beb9a50f6ed0e7",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_internal_audit_supplement.md": "f3f857cf87ec356b6ae220ae199be10640a100f4ce8522d1b1b27a3c09a969ca",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_preservation_manifest.json": "463859a60a32c824888f4662733ffa00438a1014b4c9197784eddb72b3eed13c"
+      },
+      "applicable_units": [
+        "koszul-ext-module-criterion"
+      ],
+      "original_event_type": "statement-only-reconstruction",
+      "original_record_at": "checks/records/koszul_blind/VOL_III_D_SCHEMES_reconstruction_original.md#2-main-b-the-arbitrary-module-ext-criterion"
+    },
+    {
+      "event_id": "CE-VOL-III-D-10-INDEPENDENT-02",
+      "statement_id": "E:VOL_III_D_SCHEMES:koszul-noetherian-characterization",
+      "date": "2026-11-29",
+      "who": "GPT-6 Astra (OpenAI); ChatGPT Pro; effort not exposed; worker /root/koszul_blind",
+      "type": "independent-reproof",
+      "scope": "statement-only-reconstruction. Original event VOL_III_D_SCHEMES-BLIND-002; original scope koszul-noetherian-characterization. Preserved statement-only chronology and unchanged no-source exposure are documented in the exposure note and separate internal supplement. This is one worker, not eight independent attempts.",
+      "outcome": "Proved all global and local equivalences; constructed canonical multiplicative exterior-to-Tor map; used a degreewise finite Tate resolution and finite-free Nakayama instead of assuming finite projective dimension; checked zero and unit ideals. Imported once. Root read the complete preserved reconstruction. The integrator read the event table, exposure note, full internal supplement and preservation manifest, and verified the original bytes, without claiming a full reading or reconstruction of the original32KB proof. Metadata/preservation events are not mathematical proof certifications.",
+      "record_at": "checks/records/koszul_blind/VOL_III_D_SCHEMES_reconstruction_original.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_check_events.tsv ; checks/records/koszul_blind/VOL_III_D_SCHEMES_exposure_note.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_internal_audit_supplement.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_preservation_manifest.json",
+      "record_sha256": {
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_reconstruction_original.md": "71218790d483b49dcefbd4632b5d7abc9160f9503cfcec5c79542419dd9c2a3d",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_check_events.tsv": "96f1b31d0edcbc9d1a512e5f81d42fe419f06d29435a16f07f205d1d663a6d6d",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_exposure_note.md": "a63f9f1b0c13a053349e569f66502b9d058985ea51e6cd6184beb9a50f6ed0e7",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_internal_audit_supplement.md": "f3f857cf87ec356b6ae220ae199be10640a100f4ce8522d1b1b27a3c09a969ca",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_preservation_manifest.json": "463859a60a32c824888f4662733ffa00438a1014b4c9197784eddb72b3eed13c"
+      },
+      "applicable_units": [
+        "koszul-noetherian-characterization"
+      ],
+      "original_event_type": "statement-only-reconstruction",
+      "original_record_at": "checks/records/koszul_blind/VOL_III_D_SCHEMES_reconstruction_original.md#5-main-a-the-noetherian-regular-ideal-characterization"
+    },
+    {
+      "event_id": "CE-VOL-III-D-10-INDEPENDENT-03",
+      "statement_id": "E:VOL_III_D_SCHEMES:koszul-local-transitivity-counterexample",
+      "date": "2026-11-29",
+      "who": "GPT-6 Astra (OpenAI); ChatGPT Pro; effort not exposed; worker /root/koszul_blind",
+      "type": "independent-reproof",
+      "scope": "statement-only-counterexample-check. Original event VOL_III_D_SCHEMES-BLIND-003; original scope koszul-local-transitivity-counterexample. Preserved statement-only chronology and unchanged no-source exposure are documented in the exposure note and separate internal supplement. This is one worker, not eight independent attempts.",
+      "outcome": "Computed locality, annihilators, quotients, ideal powers, intersection I∩J²=IJ, and split conormal maps explicitly over every field; verified the failed reverse transitivity. Imported once. Root read the complete preserved reconstruction. The integrator read the event table, exposure note, full internal supplement and preservation manifest, and verified the original bytes, without claiming a full reading or reconstruction of the original32KB proof. Metadata/preservation events are not mathematical proof certifications.",
+      "record_at": "checks/records/koszul_blind/VOL_III_D_SCHEMES_reconstruction_original.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_check_events.tsv ; checks/records/koszul_blind/VOL_III_D_SCHEMES_exposure_note.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_internal_audit_supplement.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_preservation_manifest.json",
+      "record_sha256": {
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_reconstruction_original.md": "71218790d483b49dcefbd4632b5d7abc9160f9503cfcec5c79542419dd9c2a3d",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_check_events.tsv": "96f1b31d0edcbc9d1a512e5f81d42fe419f06d29435a16f07f205d1d663a6d6d",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_exposure_note.md": "a63f9f1b0c13a053349e569f66502b9d058985ea51e6cd6184beb9a50f6ed0e7",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_internal_audit_supplement.md": "f3f857cf87ec356b6ae220ae199be10640a100f4ce8522d1b1b27a3c09a969ca",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_preservation_manifest.json": "463859a60a32c824888f4662733ffa00438a1014b4c9197784eddb72b3eed13c"
+      },
+      "applicable_units": [
+        "koszul-local-transitivity-counterexample"
+      ],
+      "original_event_type": "statement-only-counterexample-check",
+      "original_record_at": "checks/records/koszul_blind/VOL_III_D_SCHEMES_reconstruction_original.md#6-main-c-the-local-idealization-counterexample"
+    },
+    {
+      "event_id": "CE-VOL-III-D-10-INDEPENDENT-04",
+      "statement_id": "E:VOL_III_D_SCHEMES:koszul-filtered-lifting-boundary",
+      "date": "2026-11-29",
+      "who": "GPT-6 Astra (OpenAI); ChatGPT Pro; effort not exposed; worker /root/koszul_blind",
+      "type": "independent-reproof",
+      "scope": "statement-only-counterexample-and-repair. Original event VOL_III_D_SCHEMES-BLIND-004; original scope koszul-filtered-lifting-boundary. Preserved statement-only chronology and unchanged no-source exposure are documented in the exposure note and separate internal supplement. This is one worker, not eight independent attempts.",
+      "outcome": "Computed both separated filtrations, associated graded module, nonzero graded H0, actual H1=k, and incompleteness; proved complete filtered lifting with explicit continuity, compatible residues, convergence, and separation. Imported once. Root read the complete preserved reconstruction. The integrator read the event table, exposure note, full internal supplement and preservation manifest, and verified the original bytes, without claiming a full reading or reconstruction of the original32KB proof. Metadata/preservation events are not mathematical proof certifications.",
+      "record_at": "checks/records/koszul_blind/VOL_III_D_SCHEMES_reconstruction_original.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_check_events.tsv ; checks/records/koszul_blind/VOL_III_D_SCHEMES_exposure_note.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_internal_audit_supplement.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_preservation_manifest.json",
+      "record_sha256": {
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_reconstruction_original.md": "71218790d483b49dcefbd4632b5d7abc9160f9503cfcec5c79542419dd9c2a3d",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_check_events.tsv": "96f1b31d0edcbc9d1a512e5f81d42fe419f06d29435a16f07f205d1d663a6d6d",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_exposure_note.md": "a63f9f1b0c13a053349e569f66502b9d058985ea51e6cd6184beb9a50f6ed0e7",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_internal_audit_supplement.md": "f3f857cf87ec356b6ae220ae199be10640a100f4ce8522d1b1b27a3c09a969ca",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_preservation_manifest.json": "463859a60a32c824888f4662733ffa00438a1014b4c9197784eddb72b3eed13c"
+      },
+      "applicable_units": [
+        "koszul-filtered-lifting-boundary"
+      ],
+      "original_event_type": "statement-only-counterexample-and-repair",
+      "original_record_at": "checks/records/koszul_blind/VOL_III_D_SCHEMES_reconstruction_original.md#7-main-d-separated-filtered-failure"
+    },
+    {
+      "event_id": "CE-VOL-III-D-10-INDEPENDENT-05",
+      "statement_id": "E:VOL_III_D_SCHEMES:koszul-noetherian-characterization",
+      "date": "2026-11-29",
+      "who": "GPT-6 Astra (OpenAI); ChatGPT Pro; effort not exposed; worker /root/koszul_blind",
+      "type": "other",
+      "scope": "exposure-preservation. Original event VOL_III_D_SCHEMES-BLIND-005; original scope all-four-main-statements. Preserved statement-only chronology and unchanged no-source exposure are documented in the exposure note and separate internal supplement. This is one worker, not eight independent attempts.",
+      "outcome": "Original complete reconstruction preserved before any target proof, other audit, or mathematical literature exposure; no finite-example computation substituted for proof. Imported once. Root read the complete preserved reconstruction. The integrator read the event table, exposure note, full internal supplement and preservation manifest, and verified the original bytes, without claiming a full reading or reconstruction of the original32KB proof. Metadata/preservation events are not mathematical proof certifications.",
+      "record_at": "checks/records/koszul_blind/VOL_III_D_SCHEMES_reconstruction_original.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_check_events.tsv ; checks/records/koszul_blind/VOL_III_D_SCHEMES_exposure_note.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_internal_audit_supplement.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_preservation_manifest.json",
+      "record_sha256": {
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_reconstruction_original.md": "71218790d483b49dcefbd4632b5d7abc9160f9503cfcec5c79542419dd9c2a3d",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_check_events.tsv": "96f1b31d0edcbc9d1a512e5f81d42fe419f06d29435a16f07f205d1d663a6d6d",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_exposure_note.md": "a63f9f1b0c13a053349e569f66502b9d058985ea51e6cd6184beb9a50f6ed0e7",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_internal_audit_supplement.md": "f3f857cf87ec356b6ae220ae199be10640a100f4ce8522d1b1b27a3c09a969ca",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_preservation_manifest.json": "463859a60a32c824888f4662733ffa00438a1014b4c9197784eddb72b3eed13c"
+      },
+      "applicable_units": [
+        "koszul-noetherian-characterization",
+        "koszul-ext-module-criterion",
+        "koszul-local-transitivity-counterexample",
+        "koszul-filtered-lifting-boundary"
+      ],
+      "original_event_type": "exposure-preservation",
+      "original_record_at": "checks/records/koszul_blind/VOL_III_D_SCHEMES_exposure_note.md"
+    },
+    {
+      "event_id": "CE-VOL-III-D-10-INDEPENDENT-06",
+      "statement_id": "E:VOL_III_D_SCHEMES:koszul-local-transitivity-counterexample",
+      "date": "2026-11-29",
+      "who": "GPT-6 Astra (OpenAI); ChatGPT Pro; effort not exposed; worker /root/koszul_blind",
+      "type": "targeted-proof-check",
+      "scope": "internal-quantifier-audit. Original event VOL_III_D_SCHEMES-BLIND-006; original scope koszul-local-transitivity-counterexample. Preserved statement-only chronology and unchanged no-source exposure are documented in the exposure note and separate internal supplement. This is one worker, not eight independent attempts.",
+      "outcome": "Proved that no alternative finite generating family can make I Koszul-regular: its conormal module is not free over the local quotient. Imported once. Root read the complete preserved reconstruction. The integrator read the event table, exposure note, full internal supplement and preservation manifest, and verified the original bytes, without claiming a full reading or reconstruction of the original32KB proof. Metadata/preservation events are not mathematical proof certifications.",
+      "record_at": "checks/records/koszul_blind/VOL_III_D_SCHEMES_reconstruction_original.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_check_events.tsv ; checks/records/koszul_blind/VOL_III_D_SCHEMES_exposure_note.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_internal_audit_supplement.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_preservation_manifest.json",
+      "record_sha256": {
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_reconstruction_original.md": "71218790d483b49dcefbd4632b5d7abc9160f9503cfcec5c79542419dd9c2a3d",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_check_events.tsv": "96f1b31d0edcbc9d1a512e5f81d42fe419f06d29435a16f07f205d1d663a6d6d",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_exposure_note.md": "a63f9f1b0c13a053349e569f66502b9d058985ea51e6cd6184beb9a50f6ed0e7",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_internal_audit_supplement.md": "f3f857cf87ec356b6ae220ae199be10640a100f4ce8522d1b1b27a3c09a969ca",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_preservation_manifest.json": "463859a60a32c824888f4662733ffa00438a1014b4c9197784eddb72b3eed13c"
+      },
+      "applicable_units": [
+        "koszul-local-transitivity-counterexample"
+      ],
+      "original_event_type": "internal-quantifier-audit",
+      "original_record_at": "checks/records/koszul_blind/VOL_III_D_SCHEMES_internal_audit_supplement.md#1-the-failure-of-koszul-regularity-for-i-in-main-c-is-intrinsic-to-the-ideal"
+    },
+    {
+      "event_id": "CE-VOL-III-D-10-INDEPENDENT-07",
+      "statement_id": "E:VOL_III_D_SCHEMES:koszul-noetherian-characterization",
+      "date": "2026-11-29",
+      "who": "GPT-6 Astra (OpenAI); ChatGPT Pro; effort not exposed; worker /root/koszul_blind",
+      "type": "targeted-proof-check",
+      "scope": "internal-quantifier-and-proof-audit. Original event VOL_III_D_SCHEMES-BLIND-007; original scope all-four-main-statements. Preserved statement-only chronology and unchanged no-source exposure are documented in the exposure note and separate internal supplement. This is one worker, not eight independent attempts.",
+      "outcome": "Checked nonminimal families, reordered filtered example, multiplicative-resolution construction, both splitting steps, spectral convergence, and inverse-limit lifting; no correction to the preserved original was needed. Imported once. Root read the complete preserved reconstruction. The integrator read the event table, exposure note, full internal supplement and preservation manifest, and verified the original bytes, without claiming a full reading or reconstruction of the original32KB proof. Metadata/preservation events are not mathematical proof certifications.",
+      "record_at": "checks/records/koszul_blind/VOL_III_D_SCHEMES_reconstruction_original.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_check_events.tsv ; checks/records/koszul_blind/VOL_III_D_SCHEMES_exposure_note.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_internal_audit_supplement.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_preservation_manifest.json",
+      "record_sha256": {
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_reconstruction_original.md": "71218790d483b49dcefbd4632b5d7abc9160f9503cfcec5c79542419dd9c2a3d",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_check_events.tsv": "96f1b31d0edcbc9d1a512e5f81d42fe419f06d29435a16f07f205d1d663a6d6d",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_exposure_note.md": "a63f9f1b0c13a053349e569f66502b9d058985ea51e6cd6184beb9a50f6ed0e7",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_internal_audit_supplement.md": "f3f857cf87ec356b6ae220ae199be10640a100f4ce8522d1b1b27a3c09a969ca",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_preservation_manifest.json": "463859a60a32c824888f4662733ffa00438a1014b4c9197784eddb72b3eed13c"
+      },
+      "applicable_units": [
+        "koszul-noetherian-characterization",
+        "koszul-ext-module-criterion",
+        "koszul-local-transitivity-counterexample",
+        "koszul-filtered-lifting-boundary"
+      ],
+      "original_event_type": "internal-quantifier-and-proof-audit",
+      "original_record_at": "checks/records/koszul_blind/VOL_III_D_SCHEMES_internal_audit_supplement.md"
+    },
+    {
+      "event_id": "CE-VOL-III-D-10-INDEPENDENT-08",
+      "statement_id": "E:VOL_III_D_SCHEMES:koszul-noetherian-characterization",
+      "date": "2026-11-29",
+      "who": "GPT-6 Astra (OpenAI); ChatGPT Pro; effort not exposed; worker /root/koszul_blind",
+      "type": "other",
+      "scope": "record-format-and-preservation-check. Original event VOL_III_D_SCHEMES-BLIND-008; original scope all-four-main-statements. Preserved statement-only chronology and unchanged no-source exposure are documented in the exposure note and separate internal supplement. This is one worker, not eight independent attempts.",
+      "outcome": "Confirmed the check-event TSV has exactly eight fields per row and recorded a SHA-256 digest of the preserved original reconstruction. Imported once. Root read the complete preserved reconstruction. The integrator read the event table, exposure note, full internal supplement and preservation manifest, and verified the original bytes, without claiming a full reading or reconstruction of the original32KB proof. Metadata/preservation events are not mathematical proof certifications.",
+      "record_at": "checks/records/koszul_blind/VOL_III_D_SCHEMES_reconstruction_original.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_check_events.tsv ; checks/records/koszul_blind/VOL_III_D_SCHEMES_exposure_note.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_internal_audit_supplement.md ; checks/records/koszul_blind/VOL_III_D_SCHEMES_preservation_manifest.json",
+      "record_sha256": {
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_reconstruction_original.md": "71218790d483b49dcefbd4632b5d7abc9160f9503cfcec5c79542419dd9c2a3d",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_check_events.tsv": "96f1b31d0edcbc9d1a512e5f81d42fe419f06d29435a16f07f205d1d663a6d6d",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_exposure_note.md": "a63f9f1b0c13a053349e569f66502b9d058985ea51e6cd6184beb9a50f6ed0e7",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_internal_audit_supplement.md": "f3f857cf87ec356b6ae220ae199be10640a100f4ce8522d1b1b27a3c09a969ca",
+        "checks/records/koszul_blind/VOL_III_D_SCHEMES_preservation_manifest.json": "463859a60a32c824888f4662733ffa00438a1014b4c9197784eddb72b3eed13c"
+      },
+      "applicable_units": [
+        "koszul-noetherian-characterization",
+        "koszul-ext-module-criterion",
+        "koszul-local-transitivity-counterexample",
+        "koszul-filtered-lifting-boundary"
+      ],
+      "original_event_type": "record-format-and-preservation-check",
+      "original_record_at": "checks/records/koszul_blind/VOL_III_D_SCHEMES_preservation_manifest.json"
+    }
+  ]
+}

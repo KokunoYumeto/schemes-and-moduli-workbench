@@ -1,0 +1,51 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{proposition}
+\label{proposition-canonical-cartier-coefficient}
+Let $X$ be a ringed space.
+For a sheaf of rings $\mathcal F$, write
+$\mathscr S(\mathcal F)$ for its multiplicative subsheaf of sections
+that are nonzerodivisors on every stalk over their domain.
+For a ringed space $X$, put
+$\mathcal M_X=\mathcal O_X[\mathscr S(\mathcal O_X)^{-1}]$,
+with localization sheafified.
+A Cartier divisor is a global section of the quotient sheaf
+$\mathcal M_X^\times/\mathcal O_X^\times$; write
+$\operatorname{div}(g)$ for the image of a meromorphic unit $g$.
+For $D$ represented locally by $g$, the fractional ideal
+$\mathcal O_X(D)$ is locally $g^{-1}\mathcal O_X$.
+Let $\mathcal J\subset\mathcal{M}_X$ be an invertible fractional ideal.
+The canonical map
+\[
+ \mu:\mathcal J\otimes_{\mathcal{O}_X}\mathcal{M}_X\longrightarrow\mathcal{M}_X
+\]
+is multiplication. On an open where $\mathcal J=\mathcal{O}_X f$, its
+coefficient expression is $a\mapsto fa$, not $a\mapsto f^{-1}a$.
+For a Cartier divisor $D$, the meromorphic section
+$s_D=\mu^{-1}(1)$ of $\mathcal{O}_X(D)$ satisfies $\operatorname{div}(s_D)=D$.
+\end{proposition}
+
+\begin{proof}
+First a local generator $f$ of the invertible submodule
+$\mathcal J\subset\mathcal{M}_X$ is a meromorphic unit. Localizing the
+injection $\mathcal{O}_X\xrightarrow{f}\mathcal{M}_X$ gives injective
+multiplication
+by $f$ on $\mathcal{M}_X$, and
+Proposition~\ref{proposition-meromorphic-units-pullbacks}
+then makes $f$ a unit. The inclusion $\mathcal J\hookrightarrow\mathcal{M}_X$
+induces
+$j\otimes a\mapsto ja$. In the basis $f$ a section with coefficient
+$a$ is $f\otimes a$, so its image is $fa$. Since $f$ is a meromorphic
+unit this is an isomorphism. On $\operatorname{Spec}\mathbb Q[z]$ with
+$\mathcal J=z\mathcal{O}_X$, the coefficient $1$ maps to $z$, immediately
+distinguishing it from the reciprocal formula.
+
+If $D|_U=\operatorname{div}(g)$, then
+$\mathcal{O}_X(D)|_U=\mathcal{O}_Ug^{-1}$.
+The preimage of $1$ under multiplication has coefficient $g$ in
+the basis $g^{-1}$, because $g^{-1}g=1$. The divisor of a meromorphic
+section of an invertible module is the divisor of its coefficient
+in a regular local basis. It is therefore $D|_U$, and these local
+identities glue. This is L\^e's correction on scan~046 of the
+explanation in EGA IV 21.2.9, p.~261; the final displayed conclusion
+there is already correct \cite{Le1968,EGAIVfour}.
+\end{proof}

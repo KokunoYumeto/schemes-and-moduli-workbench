@@ -1,0 +1,961 @@
+% Original exposition and deductions, CC0-1.0.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=27mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,enumitem}
+\usepackage[authoryear,round]{natbib}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Cohomology and motives IV: schemes}
+\fancyhead[R]{\small XI. Flatness and projectivity}
+\fancyfoot[C]{\thepage}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{0.25em}
+\setlist{nosep}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Ext}{\operatorname{Ext}}
+\newcommand{\Tor}{\operatorname{Tor}}
+\newcommand{\cont}{\mathrm{cont}}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\title{Flatness of graded algebras and\\
+Deligne's formal-projectivity criterion\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}\\[0.6em]
+\large Cohomology and motives IV: schemes, XI}
+\author{}
+\date{30 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Unsigned graded-algebra notes in the Grothendieck archive and Deligne's letter of
+17 October 1966 ask how a module decomposition or a continuous
+lifting property can detect flatness. We answer the three graded
+flatness questions in the notes and identify the hypotheses needed
+for their section and Hilbert-series assertions. A split graded
+quotient in the proposed decomposition is flat over the middle
+algebra only in the degenerate case where the first algebra has
+no positive degrees. We also write out Deligne's equivalence
+between flatness and formal projectivity for a finite module over
+a Noetherian local target, with the target's maximal-ideal topology.
+A constructive refinement gives strict formal projectivity through
+cofinal free quotients over Artinian base quotients.
+The proofs use elementary graded decomposition, the local criterion
+for flatness and Artin--Rees.
+\end{abstract}
+
+\section{Two ways to recognize flatness}
+
+This eleventh paper of \emph{Cohomology and motives IV: schemes}
+continues the local algebra of Papers VII, IX and X. It treats two
+questions in Grothendieck's cote 23: the graded-algebra assertions
+on scans 096--099, and the formal-projectivity proposition stated
+by Deligne on scans 064--065 of his letter of 17 October 1966
+\citep{ArchiveGraded,Deligne1966}. In the graded problem, the issue
+is which module structures a tensor-product decomposition controls.
+In the topological problem, the issue is whether continuous lifting
+against all discrete modules detects ordinary flatness.
+
+All rings are commutative with identity, and a finite module means
+a finitely generated module. Let $K$ be a ring and let $A,B,C$ be
+nonnegatively graded $K$-algebras with $A_0=B_0=C_0=K$. Their
+structure maps and all algebra homomorphisms below preserve degrees.
+Write $A_+=\bigoplus_{n>0}A_n$ for the augmentation ideal. Given
+\[
+ A\xrightarrow{\psi}B\xrightarrow{\varphi}C,
+ \qquad \varphi u=\mathrm{id}_C,
+\]
+where $u:C\to B$ is graded and $K$-linear, define
+\begin{equation}\label{eq-graded-map}
+ v_u:A\otimes_K C\longrightarrow B,
+ \qquad a\otimes c\longmapsto\psi(a)u(c).
+\end{equation}
+This is a map of graded $A$-modules; the section $u$ need not
+be multiplicative. The graded notes call the splitting and the
+bijectivity of $v_u$ the good conditions on scan 098.
+
+\begin{maintheorem}[The graded flatness classification]
+\label{theorem-graded-flatness-classification}
+Suppose $v_u$ is an isomorphism. Then $\psi$ is injective, and
+\begin{align*}
+ B\text{ is flat over }A
+ &\quad\Longleftrightarrow\quad C\text{ is flat over }K,\\
+ B\text{ is flat over }K
+ &\quad\Longleftrightarrow\quad A\text{ and }C\text{ are flat over }K,\\
+ C\text{ is flat over }B
+ &\quad\Longleftrightarrow\quad A=K.
+\end{align*}
+For each of the properties flat, projective and finite projective,
+every $B_n$ has that property over $K$ if and only if every $A_n$
+and every $C_n$ has it. No finiteness assumption on the graded
+components and no condition on $\varphi\psi(A_+)$ is required.
+\end{maintheorem}
+
+This proves the second and third implications asked for on scan 098
+and replaces the first by its exact boundary. Even when every
+component is finite free, flatness of $A$ over $K$ does not imply
+flatness of $C$ over $B$: the dual numbers over $\mathbf F_2$ give
+an example in Section~\ref{section-graded-flatness}.
+The injectivity and componentwise assertions restore the positive
+claims on scans 097--098. They are elementary consequences of the
+decomposition, rather than new general flatness criteria.
+
+The related assertions about changing $u$ require a further
+hypothesis. Say that the two algebra maps are
+\emph{compatible with the augmentation} if
+\begin{equation}\label{eq-augmentation}
+ \varphi\psi(A_+)=0.
+\end{equation}
+This condition is not written in the diagram on scan 096.
+
+\begin{maintheorem}[Sections and the Hilbert-series test]
+\label{theorem-graded-section-hilbert}
+In the graded setting above, suppose \eqref{eq-augmentation} holds,
+without initially assuming $v_u$ bijective.
+\begin{enumerate}[label=(\roman*)]
+\item $\ker\varphi=\psi(A_+)B$ if and only if $v_u$ is surjective.
+\item If $v_u$ is bijective for one graded $K$-linear section,
+it is bijective for every such section.
+\item Suppose all $A_n,B_n,C_n$ are finite projective over $K$,
+and $v_u$ is surjective. For $x\in\Spec K$, put
+\[
+ P_{D,x}(T)=\sum_{n\geq0}
+ \dim_{\kappa(x)}(D_n\otimes_K\kappa(x))T^n
+ \quad(D=A,B,C).
+\]
+Then $P_{B,x}\leq P_{A,x}P_{C,x}$ coefficientwise.
+The map $v_u$ is bijective if and only if equality holds for
+every $x$. If $K$ is local, equality at its closed point suffices.
+\end{enumerate}
+\end{maintheorem}
+
+Part (i) corrects the proposed kernel criterion on scan 096;
+part (ii) answers the question in the margin of scan 097;
+part (iii) gives the Hilbert-series test with its necessary
+surjectivity hypothesis. Section~\ref{section-sections} proves
+that omitting these hypotheses makes the corresponding statements
+false. In particular, over a field, the two algebra sections
+$t\mapsto t$ and $t\mapsto x$ of
+$K[x,t]\to K[t]$, $x,t\mapsto t$, give different answers to
+bijectivity in \eqref{eq-graded-map}. Every graded piece in that
+example is finite free.
+
+For the local question, let $(A,\mathfrak m)\to(B,\mathfrak n)$
+be a local homomorphism and give a $B$-module $M$ its
+$\mathfrak n$-adic topology. The definition of formal projectivity
+over the $\mathfrak m$-adically topologized ring $A$ is the
+following: for every open ideal $J\subset A$, every surjection
+$P\twoheadrightarrow Q$ of discrete $A/J$-modules, and every
+continuous $A$-linear map $M\to Q$, there is a continuous
+$A$-linear lift $M\to P$. This is EGA~$0_{\mathrm{IV}}$,
+Definition 19.2.1 \citep{EGAIVone}. The modules $P,Q$ can be
+arbitrarily large.
+
+\begin{samepage}
+\begin{maintheorem}[Deligne's formal-projectivity criterion]
+\label{theorem-target-adic-formal-projectivity}
+Let $(A,\mathfrak m)\to(B,\mathfrak n)$ be a local homomorphism
+of Noetherian local rings and let $M$ be a finite $B$-module.
+Give $A$ its $\mathfrak m$-adic topology and $M$ its
+$\mathfrak n$-adic topology. Then $M$ is formally projective
+over $A$ if and only if it is flat over $A$.
+\end{maintheorem}
+\end{samepage}
+
+This is Deligne's proposition and proof outline on scans 064--065,
+with the uniform-vanishing step written explicitly. His letter
+points to EGA~$0_{\mathrm{IV}}$, 19.7.1.1, as a special case.
+That argument obtains strict formal projectivity from regularity
+of the closed fibre, deduced there from its formal smoothness.
+Theorem~C requires
+neither a regular closed fibre nor completeness. It does not
+identify the $\mathfrak n$-adic topology with the
+$\mathfrak mB$-adic topology; those topologies can differ.
+Corollary~\ref{corollary-target-adic-strict-projectivity} gives a
+constructive strengthening: suitable open $A$-submodule quotients
+are free over the Artinian quotients of $A$. This proves strict
+formal projectivity as defined in EGA~$0_{\mathrm{IV}}$, 19.2.3,
+without requiring these open submodules to be $B$-submodules.
+
+\subsection*{Credit and context}
+
+The graded questions, the proposed section criterion and the
+Hilbert-series argument occur on unsigned pages in the
+Grothendieck archive. Their placement there does not by itself
+identify the working hand. The local theorem and
+its route through Ext, Tor and Artin--Rees are Deligne's. Our
+contribution is the complete exposition of these assertions at
+their stated scope, the explicit counterexamples, the polynomial
+corollary of scan 099 with its hypotheses and normalization
+made explicit, and the quantifier check in Deligne's
+passage from Ext to pro-Tor. The cofinal-quotient argument in
+Section~5 also gives a constructive proof of the implication
+from flatness to formal projectivity, with the stronger
+strict-projectivity conclusion.
+No priority claim is made for these elementary deductions.
+
+The flatness facts used in Theorem~A are base change and
+composition of flat maps, Stacks, Tags 00HI and 00HC.
+For Theorem~B, finite projectivity is used through the equivalent
+finite locally free description, Tag 00NX. Theorem~C uses the
+local criterion for flatness, Tag 00MK, its reduction modulo all
+powers, Tag 0523, and the Artin--Rees comparison of homology
+systems, Tag 0EGU \citep{Stacks}. These known theorems are used
+with their exact hypotheses and are not reproved.
+
+Paper VII, Theorem B(i), treats preservation of formal
+projectivity under a square-zero extension and proves the
+continuous Ext criterion used below \citep{VolumeVII}.
+Paper IX, Theorem A, treats the associated comparison of pro-Tor
+systems \citep{VolumeIX}. Here the
+finite complex is formed directly over the target ring, so it
+applies to its maximal-ideal topology. The difference in topology
+is part of the mathematical statement.
+
+As a recent neighbouring use of graded base change, the
+characteristic-zero section of OpenAI's \emph{Artinian
+Lex-Plus-Powers Betti Theorem} uses a finitely generated
+coefficient field, extension of scalars and faithful-flat
+descent of regular sequences \citep{OpenAI2026Artinian}.
+Theorem~B isolates a more elementary issue that arises before a
+numerical Hilbert comparison can detect an isomorphism:
+the comparison map must already be surjective. We use no
+Lex-Plus-Powers assertion here.
+
+\section{Proof overview}
+
+The graded decomposition gives $B$ as an induced $A$-module.
+Base change along $A\to K$ recovers $C$, and the degree-zero
+summands recover $A$ and $C$ as $K$-module retracts of $B$.
+These observations explain the first two flatness equivalences
+and the componentwise statements. The last equivalence uses a
+different fact: a flat quotient has zero conormal module. A
+homogeneous ideal with no degree-zero part cannot equal its
+square unless it vanishes. Nonnegative grading is essential to
+that induction.
+
+Augmentation compatibility makes $\varphi v_u$ the projection
+onto the summand $K\otimes C$. A change of section then changes
+the inverse decomposition by an operator that strictly lowers
+the $C$-degree. Its geometric-series inverse is finite in every
+total degree. No finite generation is needed for this argument.
+Finite projectivity enters only when equal Hilbert coefficients
+are used to turn an existing surjection into an isomorphism.
+
+For the local theorem, first reduce the source ring modulo all
+powers of its maximal ideal. Over an Artinian source, formal
+projectivity is the vanishing of a filtered colimit of Ext groups
+against every module. A finite filtration reduces the test
+modules to residue-field vector spaces. Duality identifies their
+Ext groups with Hom out of Tor. Testing against the entire Tor
+space and its identity map makes the vanishing uniform. Finally,
+Artin--Rees compares this pro-Tor system with the reductions of
+one finite module. Nakayama's lemma and the local flatness
+criterion finish the proof. Finiteness over $B$, rather than
+over $A$, is exactly what makes that last module finite.
+
+For the strict form, work over a local base with nilpotent maximal
+ideal. Artin--Rees supplies a finite sequence of target-adic
+neighbourhoods. A residue-field basis adapted to their images
+lifts to a basis of the flat module. The span of the chosen
+deep basis vectors has free quotient; repeated Artin--Rees
+reduction makes this span open after finitely many steps.
+Applying this construction to the Artinian quotients of the
+original base gives the required cofinal free quotients.
+
+\section{The graded flatness classification}\label{section-graded-flatness}
+
+This section proves Theorem~A and exhibits the failed implication
+in the first flatness question on scan 098.
+
+\begin{proof}[Proof of Theorem~A]
+The degree-zero component of $u$ is the identity of $K$, since
+$\varphi_0$ is the identity. Thus the restriction of $v_u$ to
+$A\otimes_K C_0=A$ is $\psi$, and $\psi$ is injective.
+
+By hypothesis $B\simeq A\otimes_K C$ as an $A$-module. If $C$
+is $K$-flat, base change makes $B$ flat over $A$. Conversely,
+base change of an $A$-flat $B$ along the augmentation $A\to K$
+gives the flat $K$-module
+\[
+ K\otimes_A B\simeq K\otimes_A(A\otimes_K C)\simeq C.
+\]
+This uses Stacks, Tag 00HI. If both $A$ and $C$ are $K$-flat,
+the same base change and composition of flatness, Tag 00HC,
+show that $A\otimes_K C$ is $K$-flat. Conversely,
+$A\otimes_K C_0$ and $A_0\otimes_K C$ are direct summands
+of $A\otimes_K C$ as $K$-modules, so their flatness follows
+from that of $B$.
+
+More precisely, in each degree
+\begin{equation}\label{eq-graded-decomposition}
+ B_n\simeq\bigoplus_{i+j=n} A_i\otimes_K C_j.
+\end{equation}
+The two endpoint summands are $A_n$ and $C_n$ when $n>0$,
+and the degree-zero statement is $K\simeq K\otimes_K K$.
+Direct summands preserve each of flatness, projectivity and
+finite projectivity. Conversely, tensor products of two flat
+modules are flat; tensor products of two projective modules
+are projective, since each is a direct summand of a free
+module; and in the finite projective case the free modules
+can be taken finite. The sum in \eqref{eq-graded-decomposition}
+is finite. Applying these standard module properties gives all
+three componentwise equivalences. The projective descriptions
+are Stacks, Tags 05CF and 00NX.
+
+It remains to determine when $C$ is $B$-flat. Set
+$I=\ker\varphi$. Since $\varphi$ is split surjective, $C=B/I$;
+the ideal $I$ is homogeneous and $I_0=0$. Flatness of $C$
+would make $I\otimes_B C\to B\otimes_B C$ injective.
+This map is zero, so $I/I^2=0$, equivalently $I=I^2$.
+The same calculation is the conormal form of Stacks, Tag 00M6.
+In degree one, $(I^2)_1=0$, so $I_1=0$. If $I_d=0$ for
+$d<n$, every product contributing to $(I^2)_n$ has two
+positive degrees less than $n$, and is zero. Induction gives
+$I=0$. Thus $\varphi$ is an isomorphism and $u=\varphi^{-1}$.
+
+For $a\in A_n$ with $n>0$, set $c=\varphi\psi(a)\in C_n$.
+Then
+\[
+ v_u(a\otimes1-1\otimes c)=\psi(a)-u(c)=0.
+\]
+The two terms lie in distinct direct summands of
+\eqref{eq-graded-decomposition}. Injectivity of $v_u$ therefore
+gives $a=0$. Hence $A=K$. Conversely, if $A=K$, then $v_u=u$
+is an isomorphism and $\varphi=u^{-1}$; consequently $C$ is
+free of rank one as a $B$-module.
+\end{proof}
+
+\begin{example}[A good decomposition with a nonflat quotient]
+\label{example-graded-dual-number-nonflat}
+Let $K=\mathbf F_2$, $A=B=K[e]/(e^2)$ with $e$ in degree one,
+$C=K$, $\psi=\mathrm{id}$, $\varphi(e)=0$, and $u$ the
+constant section. Then $v_u:A\otimes_K K\to A$ is an
+isomorphism. All graded pieces are finite free: their ranks
+are $1,1,0,\ldots$ for $A,B$ and $1,0,0,\ldots$ for $C$.
+Nevertheless $C$ is not flat over $B$.
+\end{example}
+\begin{proof}
+Let $I=(e)$. The injection $I\hookrightarrow B$ becomes
+\[
+ I\otimes_B C=I/I^2\longrightarrow B\otimes_B C=C.
+\]
+Its source is one-dimensional over $K$ and its target image is
+zero, because $e$ maps to zero in $C$. Thus tensoring with $C$
+does not preserve this injection. This checks the proposed
+implication under even the finite-projective good conditions.
+\end{proof}
+
+\section{Sections, kernels and Hilbert series}\label{section-sections}
+
+This section proves the corrected section criterion and shows
+which hypotheses each archival assertion needs.
+
+\begin{proof}[Proof of Theorem~B]
+Assume first $\ker\varphi=\psi(A_+)B$. For $b\in B_n$,
+the difference $b-u\varphi(b)$ lies in this kernel. Taking
+homogeneous components, write it as a finite sum
+$\sum_j\psi(a_j)b_j$ with $\deg a_j>0$ and
+$\deg b_j<n$. In degree zero the map $v_u$ is the identity.
+Induction on $n$ expresses each $b_j$ as an image of $v_u$,
+and its $A$-linearity expresses $b$ as such an image too.
+Thus $v_u$ is surjective.
+
+Conversely, by augmentation compatibility,
+\begin{equation}\label{eq-projection}
+ \varphi v_u=(\epsilon_A\otimes\mathrm{id}_C):
+ A\otimes_K C\longrightarrow C,
+\end{equation}
+where $\epsilon_A:A\to K$ is the augmentation. If $v_u$ is
+surjective and $b\in\ker\varphi$, choose $z$ with $v_u(z)=b$.
+Equation~\eqref{eq-projection} says the $A_0\otimes C$
+component of $z$ is zero. All its other components have
+positive $A$-degree, so $b\in\psi(A_+)B$. The reverse
+inclusion follows from \eqref{eq-augmentation}. This proves (i).
+
+For (ii), suppose $v_u$ is bijective and let $u'$ be another
+graded section. Put $w=v_u^{-1}v_{u'}=1+N$, an $A$-linear
+endomorphism of $A\otimes_K C$. For a homogeneous $c\in C_j$,
+the difference $u'(c)-u(c)$ belongs to $\ker\varphi$.
+By \eqref{eq-projection}, its inverse image under $v_u$ has
+only positive $A$-degrees, hence only $C$-degrees less than $j$.
+$A$-linearity then shows that $N$ strictly lowers $C$-degree
+on every summand $A_i\otimes C_j$. On total degree $n$,
+$N^{n+1}=0$. The inverse of $1+N$ in that degree is
+$1-N+N^2-\cdots+(-N)^n$. The inverses in all degrees give
+a graded inverse, proving that $v_{u'}$ is bijective.
+
+For (iii), the map in each degree is a surjection from the
+finite projective module on the right of
+\eqref{eq-graded-decomposition} onto $B_n$. Tensoring with
+$\kappa(x)$ preserves surjectivity and gives the asserted
+inequality of dimensions. If equality holds, the surjection
+splits because $B_n$ is projective. Its kernel is a finite
+projective direct summand of the source and has rank zero
+at every prime, so is zero by the finite locally free
+description, Stacks, Tag 00NX. Thus every $v_{u,n}$ is an
+isomorphism. The converse follows by taking dimensions.
+When $K$ is local, equality at its closed point says that
+this finite kernel has zero residue module; Nakayama's
+lemma already makes it zero. This proves the last assertion.
+\end{proof}
+
+\begin{corollary}[The degree-one form of the kernel criterion]
+\label{corollary-graded-degree-one-kernel}
+In the graded setting of Section~1, suppose $A$ is generated
+as a $K$-algebra by $A_1$. Then $\ker\varphi=\psi(A_+)B$
+if and only if $\ker(\varphi_1)=\psi(A_1)$ and the ideal
+$\ker\varphi$ is generated by its degree-one part.
+\end{corollary}
+\begin{proof}
+Generation of $A$ in degree one gives
+$\psi(A_+)B=\psi(A_1)B$. The degree-one component of this
+ideal is exactly $\psi(A_1)$, since $B_0=K$ and $B$ has
+no negative degrees. The kernel equality therefore implies
+both conditions. Conversely, those two conditions give
+$\ker\varphi=\ker(\varphi_1)B=\psi(A_1)B=\psi(A_+)B$.
+This proves the marginal refinement on scan 096; it needs
+no additional compatibility assumption.
+\end{proof}
+
+\begin{example}[Surjectivity without the kernel equality]
+\label{example-graded-kernel-missing-augmentation}
+Without augmentation compatibility, Theorem~B(i) fails. Take
+$K=\mathbf F_2$, $A=B=C=K[e]/(e^2)$, and let both maps
+and the section be the identity. Then $v_u$ is surjective
+but $\ker\varphi\ne\psi(A_+)B$.
+\end{example}
+\begin{proof}
+Here $v_u$ is multiplication, which is surjective because
+$1\otimes b$ maps to $b$. On the other hand,
+$\ker\varphi=0$, whereas $\psi(A_+)B=(e)\ne0$.
+The omitted condition would have required $e$ to map to zero
+under $\varphi\psi$; it maps to itself.
+\end{proof}
+
+\begin{example}[A change of algebra section destroys bijectivity]
+\label{example-graded-section-dependence}
+Let $K$ be a field, $A=K[x]$, $B=K[x,t]$, $C=K[t]$, with
+each variable in degree one. Put $\psi(x)=x$ and
+$\varphi(x)=\varphi(t)=t$. Both $u(t)=t$ and $u'(t)=x$
+are graded algebra sections of $\varphi$. The map $v_u$
+is an isomorphism, but $v_{u'}$ is neither injective nor
+surjective. Every graded component is finite free over $K$.
+\end{example}
+\begin{proof}
+Identify $A\otimes_K C$ with $K[X,T]$. The first map sends
+$X$ to $x$ and $T$ to $t$, and is the usual polynomial
+isomorphism. The second sends both $X$ and $T$ to $x$.
+Its image is $K[x]$, which omits $t$, and its kernel contains
+the nonzero polynomial $X-T$. Each section is a right inverse
+because $\varphi(x)=\varphi(t)=t$. In total degree $n$, the
+dimensions of $A_n,C_n$ are one and that of $B_n$ is $n+1$.
+Thus finite projectivity does not repair section independence
+when augmentation compatibility is absent.
+\end{proof}
+
+\begin{example}[Splitting gives no Hilbert upper bound]
+\label{example-graded-splitting-no-hilbert-bound}
+Let $K=\mathbf F_2$, $A=C=K$, $B=K[e]/(e^2)$, and use
+the augmentation $B\to C$ and constant inclusions for
+$\psi,u$. All graded pieces are finite free, but
+$P_B=1+T$ and $P_AP_C=1$. Hence the coefficientwise upper
+bound fails in degree one.
+\end{example}
+\begin{proof}
+The constant section splits the augmentation. The only
+positive-degree piece in these three algebras is $B_1=Ke$,
+so the stated Hilbert series follow directly. The map
+$v_u:K\to B$ has image the constants, and is not surjective.
+\end{proof}
+
+\begin{example}[Equal Hilbert series give no surjectivity]
+\label{example-graded-hilbert-equality-no-surjectivity}
+Let $K=\mathbf F_2$, $A=B=K[e]/(e^2)$, $C=K$, and let
+both $\psi:A\to B$ and $\varphi:B\to C$ kill $e$.
+Use the constant section $u$. Augmentation compatibility
+holds, all graded pieces are finite free, and
+$P_A=P_B=1+T$, $P_C=1$. Nevertheless $v_u$ is not bijective.
+\end{example}
+\begin{proof}
+The map $\psi$ is the composite of augmentation and inclusion
+of constants, so is a graded algebra map. Under
+$A\otimes_K K=A$, the map $v_u$ is this same $\psi$.
+It has image $K\subsetneq B$ and kernel $Ke\ne0$.
+The Hilbert identity therefore does not supply the missing
+surjectivity, even with the other stated hypotheses.
+\end{proof}
+
+\begin{samepage}
+\begin{corollary}[The polynomial-extension conclusion]
+\label{corollary-graded-polynomial-extension}
+Assume augmentation compatibility and let
+$C=K[t_1,\ldots,t_r]$, with each $t_i$ homogeneous of positive
+degree. The good conditions of Section~1 hold if and only if
+there is a graded $A$-algebra isomorphism
+\[
+ A[T_1,\ldots,T_r]\xrightarrow{\sim}B
+\]
+carrying the constant inclusion to $\psi$ and carrying $\varphi$
+to the quotient map induced by $A\to K$ and $T_i\mapsto t_i$.
+With these polynomial generators fixed, such isomorphisms
+correspond exactly to graded algebra sections $C\to B$ of $\varphi$.
+\end{corollary}
+\end{samepage}
+\begin{proof}
+Under the good conditions, choose homogeneous lifts $b_i\in B$
+of the $t_i$. The map $u_0:C\to B$ defined by $t_i\mapsto b_i$
+is a graded algebra section. Theorem~B(ii) makes $v_{u_0}$
+bijective. Since $u_0$ is multiplicative and $B$ is commutative,
+$v_{u_0}$ is an $A$-algebra map. The identification
+$A\otimes_K C=A[T_1,\ldots,T_r]$ gives the required isomorphism,
+and augmentation compatibility gives the required quotient map.
+Conversely, such an isomorphism transports the constant
+polynomial section to a section whose comparison map is
+bijective. Theorem~B(ii) then gives bijectivity for the
+initially chosen graded linear section as well.
+The two constructions are inverse because an
+$A$-algebra map from a polynomial algebra is determined by
+the images of the $T_i$. This proves Corollary 2 on scan 099
+with its augmentation hypothesis explicit. Example~
+\ref{example-graded-section-dependence} shows that this
+hypothesis cannot be dropped from the quotient diagram.
+\end{proof}
+
+\begin{proposition}[Normalizing lifts of indecomposables]
+\label{proposition-graded-indecomposable-normalization}
+Let $\varphi:B\twoheadrightarrow C=K[t_1,\ldots,t_r]$ be
+a surjective map of the connected graded algebras of Section~1,
+with $\deg(t_i)>0$. Let $\sigma:C_+/C_+^2\to B_+$ be a graded
+$K$-linear right inverse of the map induced by $\varphi$.
+Define $u_0:C\to B$ by $u_0(t_i)=\sigma(\overline t_i)$.
+Then $\theta=\varphi u_0$ is a graded algebra automorphism
+of $C$, and $u_0\theta^{-1}$ is a graded algebra section of
+$\varphi$. The map $u_0$ itself need not be a section, and
+the normalization need not be injective as a function of $\sigma$.
+\end{proposition}
+\begin{proof}
+The classes $\overline t_i$ are a homogeneous $K$-basis of
+$C_+/C_+^2$. The right-inverse condition gives
+$\theta(t_i)=t_i+p_i$, where $p_i\in C_+^2$ is homogeneous
+of degree $\deg(t_i)$. Every monomial in $p_i$ has at least
+two positive-degree factors; each variable occurring in it
+therefore has degree strictly less than $\deg(t_i)$.
+Order the variables by degree. Recursively replacing
+$t_i$ by $t_i-p_i$ expressed in the already inverted
+lower-degree variables constructs a graded inverse of $\theta$.
+Both composite substitutions fix every generator, by induction
+on degree, so this is a two-sided inverse over any $K$.
+It follows that $\varphi u_0\theta^{-1}=\mathrm{id}_C$.
+
+For the failure of the unnormalized assertion, take a field $K$,
+$B=C=K[x,y]$, $\varphi=\mathrm{id}$, $\deg x=1$ and
+$\deg y=2$. The choices $\sigma(\overline x)=x$ and
+$\sigma(\overline y)=y+x^2$ define the required graded
+linear lift. They give $u_0(x)=x$, $u_0(y)=y+x^2$, so
+$\varphi u_0\ne\mathrm{id}$. Its normalization is the
+identity, which is also the normalization of the standard
+lift $\overline x\mapsto x$, $\overline y\mapsto y$.
+Thus every such lift yields a section after normalization,
+but raw indecomposable lifts do not parameterize sections
+bijectively as the final bracket on scan 099 suggests.
+\end{proof}
+
+The four finite examples over $\mathbf F_2$ are also checked by the
+program \emph{Graded flatness checks}, available through the
+workbench. It forms the balanced tensor relations for the
+nonflat quotient and checks the finite algebra maps and ranks.
+The written calculations above are the proofs of the examples.
+
+\section{Formal projectivity and the target topology}
+
+This section gives Deligne's argument with the uniform
+vanishing and finite-module hypotheses made explicit.
+
+For an inverse system $(V_r)$ of modules, say it is
+\emph{pro-zero} if, for every $r$, some transition
+$V_s\to V_r$ with $s\geq r$ is the zero map. This is
+stronger than the vanishing of its ordinary inverse limit.
+The following elementary test identifies the quantifier
+needed in the proof. It is the zero-object, vector-space
+specialization of the pro-object description in Stacks,
+Tag 0G2X; the short identity test is written out here.
+
+\begin{lemma}[Testing all vector-space targets]
+\label{lemma-prozero-vector-space-test}
+Let $k$ be a field and $(V_r)$ an inverse sequence of
+$k$-vector spaces. Then $(V_r)$ is pro-zero if and only if
+\[
+ \varinjlim_r\Hom_k(V_r,N)=0
+ \quad\text{for every }k\text{-vector space }N.
+\]
+\end{lemma}
+\begin{proof}
+If a transition $V_s\to V_r$ is zero, precomposition kills
+every map $V_r\to N$. Thus pro-zero implies all the displayed
+colimits vanish. Conversely, fix $r$ and take $N=V_r$.
+The class of $\mathrm{id}_{V_r}$ must die in the filtered
+colimit. At some $s\geq r$, its image is the transition
+$V_s\to V_r$, so that transition is zero. Since $r$ was
+arbitrary, the inverse system is pro-zero.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~C]
+For $s\geq1$, put $A_s=A/\mathfrak m^s$,
+$B_s=B/\mathfrak m^sB$ and $M_s=M/\mathfrak m^sM$.
+Give $M_s$ its quotient $\mathfrak n$-adic topology.
+An $A$-linear map from $M$ to an $A_s$-module factors
+through $M_s$, and it is continuous exactly when the induced
+map from $M_s$ is continuous. Every open ideal of $A$
+contains a power of $\mathfrak m$. The lifting definition
+therefore says that $M$ is formally projective precisely
+when every $M_s$ is formally projective over the discrete
+Artinian local ring $A_s$.
+
+Likewise, flatness of $M$ implies flatness of all $M_s$
+by base change. Conversely, if all $M_s$ are flat over
+$A_s$, Stacks, Tag 0523, applied with the ideal
+$\mathfrak m\subset A$ and the finite $B$-module $M$,
+gives flatness after localization at every prime of $B$
+containing $\mathfrak mB$. In particular it gives flatness
+at $\mathfrak n$; since $B$ is local, this is $M$ itself.
+It is enough to prove the theorem when $A$ is Artinian.
+
+Assume now that $(A,\mathfrak m)$ is Artinian local, and
+write $k=A/\mathfrak m$. For $r\geq1$, put
+$X_r=M/\mathfrak n^rM$, and, for any $A$-module $N$, put
+\[
+ T^i(N)=\varinjlim_r\Ext_A^i(X_r,N).
+\]
+The continuous Ext criterion in the proof of Paper VII,
+Theorem B(i) \citep{VolumeVII}, gives
+\begin{equation}\label{eq-formal-ext-test}
+ M\text{ formally projective over }A
+ \quad\Longleftrightarrow\quad T^1(N)=0
+ \text{ for every }A\text{-module }N.
+\end{equation}
+It applies here because the source ring is discrete and
+$\mathfrak n^rM$ is a decreasing basis of open submodules.
+Explicitly, $T^0(N)=\Hom_{A,\cont}(M,N)$, and the criterion
+is the lifting condition read in the long exact Ext sequence;
+the converse uses an embedding into an injective module.
+
+There is a finite integer $h$ with $\mathfrak m^h=0$.
+Every $A$-module $N$, however large, has the finite filtration
+\[
+ N\supset\mathfrak mN\supset\cdots\supset\mathfrak m^hN=0,
+\]
+whose quotients are $k$-vector spaces. Filtered colimits of
+modules are exact. The long exact Ext sequences of these
+successive extensions show that $T^1$ vanishes on every
+$A$-module if and only if it vanishes on every $k$-vector
+space. No finite-length assumption on $N$ is used.
+
+For a $k$-vector space $N$, and any $A$-module $X$, there
+is a natural isomorphism
+\begin{equation}\label{eq-ext-tor-duality}
+ \Ext_A^1(X,N)\simeq
+ \Hom_k\bigl(\Tor_1^A(X,k),N\bigr).
+\end{equation}
+This is the field-valued form of derived tensor--restriction
+adjunction, Stacks, Tag 0GMT. To check this form directly,
+take a free $A$-resolution $F_\bullet\to X$.
+The complexes $\Hom_A(F_\bullet,N)$ and
+$\Hom_k(F_\bullet\otimes_A k,N)$ are naturally equal,
+and the exactness of $\Hom_k(-,N)$ identifies their first
+cohomology with Hom from the first homology of
+$F_\bullet\otimes_A k$. This argument also proves
+naturality for the transition maps $X_s\to X_r$.
+Consequently \eqref{eq-formal-ext-test}, finite filtration,
+and Lemma~\ref{lemma-prozero-vector-space-test} give
+\begin{equation}\label{eq-formal-protor-test}
+ M\text{ formally projective}
+ \quad\Longleftrightarrow\quad
+ \bigl\{\Tor_1^A(X_r,k)\bigr\}_r\text{ is pro-zero}.
+\end{equation}
+The vector spaces in the lemma may be infinite-dimensional;
+testing the identity of each one is what yields a zero
+transition uniformly on the whole space.
+
+Choose a free resolution $P_\bullet\to k$ over $A$ with
+each $P_i$ finite free, possible because $A$ is Noetherian
+and $k$ is finite. The three-term complex
+\[
+ P_2\otimes_A M\longrightarrow P_1\otimes_A M
+ \longrightarrow P_0\otimes_A M
+\]
+consists of finite $B$-modules. Its middle homology is
+$H=\Tor_1^A(M,k)$, also finite over the Noetherian ring $B$.
+Reduction of this complex modulo $\mathfrak n^r$ has middle
+homology $\Tor_1^A(X_r,k)$. Apply the known Artin--Rees
+homology comparison, Stacks, Tag 0EGU, with coefficient
+ring $B$ and ideal $\mathfrak n$. It gives an isomorphism
+of pro-modules
+\begin{equation}\label{eq-homology-pro-comparison}
+ \bigl\{\Tor_1^A(X_r,k)\bigr\}_r
+ \simeq \{H/\mathfrak n^rH\}_r.
+\end{equation}
+The two systems are therefore pro-zero simultaneously.
+All transition maps on the right are surjective. If that
+system is pro-zero, some transition onto $H/\mathfrak nH$
+is zero, and therefore $H/\mathfrak nH=0$. Nakayama's
+lemma gives $H=0$. Conversely, $H=0$ plainly makes the
+system pro-zero. Thus formal projectivity is equivalent to
+$\Tor_1^A(M,k)=0$. By the local criterion for flatness,
+Stacks, Tag 00MK, this is equivalent to $A$-flatness of
+the finite $B$-module $M$. The reduction to the Artinian
+quotients already proved now finishes the general case.
+\end{proof}
+
+\begin{lemma}[Cofinal free quotients over a nilpotent local base]
+\label{lemma-cofinal-free-artinian-base}
+Let $(R,\mathfrak a)$ be a local ring with $\mathfrak a^h=0$
+for some $h\geq1$, let $(S,\mathfrak t)$ be a Noetherian local
+$R$-algebra, and let $N$ be a finite $S$-module that is flat
+over $R$. For every $r\geq1$ there are an $R$-submodule $G$
+and an integer $s\geq r$ such that
+\[
+ \mathfrak t^sN\subseteq G\subseteq\mathfrak t^rN,
+ \qquad N/G\text{ is free over }R.
+\]
+The submodule $G$ is open in the $\mathfrak t$-adic topology;
+it need not be an $S$-submodule.
+\end{lemma}
+\begin{proof}
+The submodule $\mathfrak aN$ is a finite $S$-module because
+$N$ is finite and $S$ is Noetherian. Artin--Rees, Stacks,
+Tag 00IN, gives $c\geq1$ such that
+\[
+ \mathfrak t^jN\cap\mathfrak aN
+ \subseteq\mathfrak a\mathfrak t^{j-c}N
+ \quad(j\geq c).
+\]
+Set $r_i=r+(h-i)c$ for $0\leq i\leq h$, and put
+\[
+ V_i=(\mathfrak t^{r_i}N+\mathfrak aN)/\mathfrak aN
+ \subseteq N/\mathfrak aN.
+\]
+These vector spaces over $k=R/\mathfrak a$ form a finite
+increasing flag $V_0\subseteq\cdots\subseteq V_h$.
+Extend bases successively to choose a basis of
+$N/\mathfrak aN$ adapted to this entire finite flag.
+For a basis vector in $V_h$, lift it in
+$\mathfrak t^{r_i}N$ for the smallest $i$ such that it
+belongs to $V_i$. Lift the remaining basis vectors arbitrarily.
+Since $r_i$ decreases with $i$, all the lifts of the basis
+vectors spanning $V_i$ lie in $\mathfrak t^{r_i}N$.
+The basis-lifting theorem over a local ring with nilpotent
+maximal ideal, Stacks, Tag 051F, says that these lifts form
+a free $R$-basis of $N$. It applies in arbitrary rank.
+
+Let $G$ be the span of the lifted basis vectors belonging
+to $V_h$, and let $\pi:N\to F=N/G$ be the quotient.
+The module $F$ is free and $G\subseteq\mathfrak t^rN$.
+If $z\in\mathfrak t^{r_i}N$ with $i<h$, choose a finite
+$R$-linear combination $g$ of the lifted basis vectors for
+$V_i$ with the same image as $z$ modulo $\mathfrak aN$.
+Then $g\in G\cap\mathfrak t^{r_i}N$, and
+\[
+ z-g\in\mathfrak t^{r_i}N\cap\mathfrak aN
+ \subseteq\mathfrak a\mathfrak t^{r_{i+1}}N.
+\]
+Consequently
+$\pi(\mathfrak t^{r_i}N)\subseteq
+\mathfrak a\pi(\mathfrak t^{r_{i+1}}N)$.
+Iterating exactly $h$ times gives
+$\pi(\mathfrak t^{r_0}N)\subseteq\mathfrak a^hF=0$.
+Thus $\mathfrak t^{r_0}N\subseteq G$, proving the result
+with $s=r_0$. Only an $R$-linear projection was used.
+\end{proof}
+
+\begin{corollary}[Strict formal projectivity in the local criterion]
+\label{corollary-target-adic-strict-projectivity}
+Under the hypotheses of Theorem~C, the following are equivalent:
+$M$ is $A$-flat; $M$ is formally projective for the specified
+topologies; and $M$ is strictly formally projective.
+More precisely, if these conditions hold, then for every
+$q\geq r\geq1$ there is an open $A$-submodule $W\subset M$
+such that
+\[
+ \mathfrak m^qM\subseteq W\subseteq\mathfrak n^rM,
+ \qquad M/W\text{ is free over }A/\mathfrak m^q.
+\]
+\end{corollary}
+\begin{proof}
+Assume $M$ is $A$-flat. Apply
+Lemma~\ref{lemma-cofinal-free-artinian-base} to
+$R=A/\mathfrak m^q$, $S=B/\mathfrak m^qB$ and
+$N=M/\mathfrak m^qM$. Let $W$ be the inverse image of $G$.
+It is open, contains $\mathfrak m^qM$, and satisfies
+\[
+ W\subseteq\mathfrak m^qM+\mathfrak n^rM
+ =\mathfrak n^rM,
+\]
+where the equality uses $q\geq r$ and locality. Its quotient
+is the free $R$-module $N/G$. Taking the pairs of open
+ideals $\mathfrak m^q$ and open submodules $W$ for all
+$q\geq r$ gives simultaneously cofinal systems in the two
+topologies. Their projective quotients are precisely the
+condition called strict formal projectivity in
+EGA~$0_{\mathrm{IV}}$, 19.2.3. That same paragraph proves
+strict formal projectivity implies formal projectivity.
+Theorem~C then gives flatness, completing the equivalence.
+No compatibility of the chosen free bases as $q$ varies
+is required or asserted.
+\end{proof}
+
+\section{The archival statements and their scope}
+
+This section records exactly which assertions of the two
+sources are answered. In scans 096--099, the direction of
+the displayed map $u:C\to B$ and the stated surjectivity
+mean that $u$ is a right inverse of $\varphi$, although the
+wording calls it a left inverse. We use the displayed
+splitting condition $\varphi u=\mathrm{id}$.
+
+On scan 096, the kernel criterion implies surjectivity by
+degree induction, while the converse needs augmentation
+compatibility. Corollary~\ref{corollary-graded-degree-one-kernel}
+also proves its marginal refinement when $A$ is generated in
+degree one. On scan 097, injectivity of $\psi$ and the
+componentwise flat/projective equivalences hold under the
+literal bijectivity hypothesis. Its marginal section
+question has the positive answer in Theorem~B(ii), and
+Example~\ref{example-graded-section-dependence} shows why
+the additional compatibility cannot be omitted.
+
+The Hilbert passage on scan 097 explicitly invokes only the
+splitting assumption for its inequality. That reading is
+refuted by Example~\ref{example-graded-splitting-no-hilbert-bound}.
+The proposed converse from Hilbert equality, and hence the
+corresponding equivalence in Corollary 1 on scan 098,
+also need surjectivity. Example~\ref{example-graded-hilbert-equality-no-surjectivity}
+checks this even under augmentation compatibility.
+With surjectivity restored, the finite-projective
+equivalences and the local closed-point test follow from
+Theorems A and B. The page contains deletions and marginal
+revisions; the examples address the written hypotheses,
+without assigning an unrecorded final intention to their author.
+
+Corollary~\ref{corollary-graded-polynomial-extension} proves the
+polynomial-extension conclusion on scan 099 with augmentation
+compatibility. Proposition~\ref{proposition-graded-indecomposable-normalization}
+distinguishes exact polynomial-generator lifts from arbitrary
+lifts modulo decomposables and gives the normalization required
+for the last bracket of that page.
+
+For Deligne's proposition on scans 064--065, Theorem~C
+proves both directions for exactly the two specified
+maximal-ideal topologies. Lemma~\ref{lemma-prozero-vector-space-test}
+replaces the abbreviated passage through products of Ext
+groups by a direct test against arbitrary vector spaces.
+The Artin--Rees step concerns finite $B$-modules obtained
+from a resolution over $A$ with finite free terms, so it needs no
+assumption that $M$ be finite over $A$.
+
+\subsection*{What remains open}
+
+No assertion of the two graded flatness and formal-projectivity
+families treated here is left with a proof gap. This paper
+does not address Deligne's distinct simplification proposals
+for EGA~$0_{\mathrm{IV}}$, 19.4.6--19.4.7, on the remainder
+of scan 065. The Noetherian and finite-module hypotheses
+are not removed. Strict formal projectivity concerns suitable
+open $A$-submodules; it does not assert that the usual
+quotients $M/\mathfrak n^rM$ are flat over $A$.
+
+\subsection*{Method and availability}
+
+The mathematics and text were produced by GPT-6 Astra
+(OpenAI), ChatGPT Pro mode, on 29 November 2026. The three main statements
+were reconstructed from their statements alone by a separate
+instance of the same model, and the resulting proofs were
+reviewed in full. The finite calculations were rerun
+and independently implemented. These are same-model checks.
+Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page; the citations of EGA were checked against the French edition of the EGA, FGA and SGA site
+\url{https://kokunoyumeto.github.io/ega-fga-sga/}.
+No human or proof assistant has verified this paper.
+Our text is dedicated to the public domain under CC0 1.0.
+Programs and check records are available at
+\href{\workbenchurl}{the schemes and moduli workbench};
+the permanent address of the records is
+\href{\recordurl}{the mathematics workbenches register}.
+
+\begingroup
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\begin{thebibliography}{7}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[{Cohomology and motives IV: schemes}(2026{\natexlab{a}})]{VolumeIX}
+{Cohomology and motives IV: schemes}.
+\newblock Pro-{Tor} comparison and algebraic residue-field lifting, after
+  {Deligne}, 2026{\natexlab{a}}.
+\newblock Paper IX of this series, hexagon:2611.01474, Theorem A.
+
+\bibitem[{Cohomology and motives IV: schemes}(2026{\natexlab{b}})]{VolumeVII}
+{Cohomology and motives IV: schemes}.
+\newblock {Cohen} lifting for {Noetherian} adic algebras, after {Grothendieck},
+  2026{\natexlab{b}}.
+\newblock Paper VII of this series, Theorem B(i) and its proof.
+
+\bibitem[Deligne(1966)]{Deligne1966}
+Pierre Deligne.
+\newblock Letter to {Alexander Grothendieck}, 17 {October} 1966, 1966.
+\newblock URL \url{https://grothendieck.umontpellier.fr/23.pdf}.
+\newblock Montpellier archive, cote 23, scans 060--065; archive footer pages
+  59--64.
+
+\bibitem[Grothendieck and Dieudonn{\'e}(1964)]{EGAIVone}
+Alexander Grothendieck and Jean Dieudonn{\'e}.
+\newblock {\'E}l{\'e}ments de g{\'e}om{\'e}trie alg{\'e}brique. {IV}: {\'E}tude
+  locale des sch{\'e}mas et des morphismes de sch{\'e}mas, premi{\`e}re partie.
+\newblock \emph{Publications Math{\'e}matiques de l'IH{\'E}S}, 20:\penalty0
+  5--259, 1964.
+\newblock \doi{10.1007/BF02684747}.
+\newblock URL \url{https://www.numdam.org/item/PMIHES_1964__20__5_0/}.
+
+\bibitem[{Montpellier Grothendieck Archive}(n.d.)]{ArchiveGraded}
+{Montpellier Grothendieck Archive}.
+\newblock Notes on graded algebras and flatness.
+\newblock Montpellier mathematical archive, cote 23, n.d.
+\newblock URL \url{https://grothendieck.umontpellier.fr/23.pdf}.
+\newblock Unsigned graded-algebra notes, working hand unconfirmed; scans
+  096--099; manuscript footer pages 95--98.
+
+\bibitem[{OpenAI}(2026)]{OpenAI2026Artinian}
+{OpenAI}.
+\newblock The {Artinian Lex-Plus-Powers Betti Theorem}.
+\newblock OpenAI mathematics repository, September 2026.
+\newblock URL
+  \url{https://github.com/openai/math/tree/main/preprints/The-Artinian-Lex-Plus-Powers-Betti-Theorem-September-23-2026}.
+\newblock 23 September; section ``Arbitrary regular-sequence length and
+  characteristic-zero fields''.
+
+\bibitem[{The Stacks Project Authors}(2026)]{Stacks}
+{The Stacks Project Authors}.
+\newblock {The Stacks Project}, 2026.
+\newblock URL \url{https://stacks.math.columbia.edu}.
+
+\end{thebibliography}
+\endgroup
+\end{document}

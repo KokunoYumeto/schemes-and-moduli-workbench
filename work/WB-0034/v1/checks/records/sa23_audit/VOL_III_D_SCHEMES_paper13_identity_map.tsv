@@ -1,0 +1,383 @@
+existing_id	source_kind	source_statement	full_available_mathematical_text	statement_at	proof_at	ledger_at	aliases	question_ids	provisional_target_role	relation	comparison	target_label	whole_same_link	reviewer	date	target_coverage	paper_sha256
+E:RESEARCH_SA23:geo-F-fixed	theorem	"\begin{theorem}[Proved: fixed-order algebraic natural-bundle theorem]
+\label{geo-F-fixed}
+The functor
+\[
+ (\xi,\rho:G_n\times_S\xi\to\xi)
+ \longmapsto
+ \bigl\{\mathcal F_n(X/T)\mathbin{\times^{G_n}}\xi_T\bigr\}_{X/T}
+\]
+is an equivalence from affine finitely presented $S$-schemes with algebraic
+$G_n$-action and equivariant morphisms to $n$-local natural bundles and
+natural transformations. Here the associated bundle uses the relation
+$(p g,v)\sim(p,g v)$. The inverse recovers
+$\xi=0^*F_{\mathbf A^d_S/S}$ and its action. Thus the ambiguity in the
+classification is equivariant isomorphism, exactly corresponding to natural
+isomorphism of functors. For $n=0$ the classification says precisely that
+$F_{X/T}$ is the pullback of an $S$-object. For $d=0$, every natural bundle
+has order zero and is determined by $F_{S/S}$.
+\end{theorem}"	"\begin{theorem}[Proved: fixed-order algebraic natural-bundle theorem]
+\label{geo-F-fixed}
+The functor
+\[
+ (\xi,\rho:G_n\times_S\xi\to\xi)
+ \longmapsto
+ \bigl\{\mathcal F_n(X/T)\mathbin{\times^{G_n}}\xi_T\bigr\}_{X/T}
+\]
+is an equivalence from affine finitely presented $S$-schemes with algebraic
+$G_n$-action and equivariant morphisms to $n$-local natural bundles and
+natural transformations. Here the associated bundle uses the relation
+$(p g,v)\sim(p,g v)$. The inverse recovers
+$\xi=0^*F_{\mathbf A^d_S/S}$ and its action. Thus the ambiguity in the
+classification is equivariant isomorphism, exactly corresponding to natural
+isomorphism of functors. For $n=0$ the classification says precisely that
+$F_{X/T}$ is the pullback of an $S$-object. For $d=0$, every natural bundle
+has order zero and is determined by $F_{S/S}$.
+\end{theorem}
+\begin{proof}
+First dispose of the zero cases. For $d=0$, every smooth $X\to T$ of
+relative dimension zero is \'etale. Its structure map is a morphism to
+the object $T/T$ of the same category, so cartesian functoriality gives
+$F_{X/T}\simeq X\times_TF_{T/T}$, and base change identifies $F_{T/T}$
+with the pullback of $F_{S/S}$. All these comparisons are forced by the
+functor's coherence laws. Thus every such bundle has order zero.
+For $d>0,n=0$, the translation trivialization used below still applies.
+At a pointed germ every map induces the same map on the zeroth
+infinitesimal neighbourhood $T$. Hence zero-locality identifies the fibre
+comparisons of any two pointed coordinate changes. Centering coordinate
+charts at their universal point therefore makes every overlap comparison
+the identity on the pullback of $\xi=0^*F_{\mathbf A^d_S/S}$.
+These pullbacks glue to $X\times_S\xi$, and the same argument on morphisms
+gives full faithfulness. No polynomial representative of order zero is
+needed. We may now assume $d,n\geq1$.
+
+For a $G_n$-scheme $\xi$, the associated bundle is obtained by gluing
+$U\times_S\xi$ on coordinate charts using the transition functions of
+$\mathcal F_n$. The cocycle identity for the torsor proves that the gluing
+is effective and independent, up to a unique compatible isomorphism, of the
+chosen charts. Affineness and finite presentation descend under these local
+trivializations. Formation of principal-parts algebras commutes with the
+stated base changes and \'{e}tale pullbacks, so the bundle is natural.
+Its action on the fibre at a section depends only on the induced coordinate
+change in $G_n$; hence it is $n$-local.
+
+Conversely take $F$ and set $\xi=0^*F_{\mathbf A^d_S/S}$. Translations of
+$\mathbf A^d$ by its universal point, together with compatibility under
+base change, give a canonical trivialization
+$F_{\mathbf A^d_S/S}\simeq\mathbf A^d_S\times_S\xi$. This is a statement
+about the whole scheme over $\mathbf A^d_S$: use the parameter scheme
+$T=\mathbf A^d_S$ and the translation automorphism of $\mathbf A^d_T$,
+then pull back along its zero section.
+
+The universal element of $G_n$ is represented by $d$ polynomials of degrees
+at most $n$, with zero constant terms and invertible linear term. Their map
+$\mathbf A^d_{G_n}\to\mathbf A^d_{G_n}$ is \'{e}tale on the open locus of
+invertibility of its Jacobian, which contains the zero section. Apply $F$
+and pull back to that section. We use the cartesian comparison from the
+target fibre to the source fibre; equivalently, we invert the comparison
+induced in the direction of the geometric map. This convention is needed
+because $G_n$ was defined as automorphisms of the coordinate algebra,
+whose composition reverses geometric composition. It gives a morphism
+$G_n\times_S\xi\to\xi$. The $n$-locality condition makes it independent
+of any alternative polynomial representative or common smaller
+neighbourhood. Composition of two representatives has the same $n$-jet as
+the representative of their product in $G_n$. Naturality and $n$-locality
+therefore give the action law as a morphism over $G_n\times_S G_n$.
+The identity jet similarly acts identically. This constructs the algebraic
+action on $\xi$.
+
+Choose relative \'{e}tale coordinates $u:U\to\mathbf A^d_T$. Cartesian
+functoriality identifies $F_{U/T}$ with $U\times_S\xi$. On an overlap,
+centre both coordinate systems at the universal point of that overlap by
+translation. Their $n$-jet transition is the transition element of
+$\mathcal F_n(X/T)$. The maps need not be inverse as maps on Zariski
+neighbourhoods; use their common pointed \'{e}tale neighbourhood, on which
+both cartesian identifications are defined. Equality of their induced
+$n$-jet maps, followed by $n$-locality, identifies the transition for $F$
+with the action just constructed. The local identifications thus glue to
+$F_{X/T}\simeq\mathcal F_n(X/T)\times^{G_n}\xi_T$.
+
+A natural transformation restricts at zero to a map of the recovered
+$\xi$'s. Its naturality for the universal polynomial coordinate change
+forces equivariance. Conversely an equivariant morphism glues on associated
+bundles. The translation trivializations and coordinate charts show that
+these operations are inverse on morphisms as well as objects.
+\end{proof}"	source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_F.tex:63-80	source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_F.tex:81-149	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:70286-70318	RESEARCH_SA23:geo-F-fixed ; POLISH_ALGEBRAIC_GEOMETRY:geo-F-fixed	Q:area-algebraic-geometry	A: fixed-order affine finitely presented classification	same complete mathematical scope, including explicit witnesses and morphisms; proposed link awaits publication gate	Full scheme-valued category equivalence for every scheme S and d,n>=0, including morphisms, zero-order and dimension-zero clauses. Values are affine finitely presented; locality is equality after every test-scheme base change, not only geometric points. The archived full subcategory C is more general than the full smooth category used in this precise formulation. Target-exact comparison is source-aware and uses the complete current manuscript; no blind reconstruction claim.	theorem-fixed-order-natural-bundles	PROPOSED ONLY: E:VOL_III_D_SCHEMES:theorem-fixed-order-natural-bundles	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29	theorem-fixed-order-natural-bundles	deec4c88e54c9139a8a7bcbdd3146226620614a02a0d5b8d6d6068f3fff6ac13
+E:RESEARCH_SA23:geo-F-augmentation	counterexample	"\begin{example}[Refuted: unaugmented automorphisms give the same classification]
+\label{geo-F-augmentation}
+The augmentation condition cannot be suppressed over nonreduced test
+schemes. Over $k=\mathbf F_2$, let $D=\operatorname{Spec}k[t]/(t^2)$.
+In the geometric composition convention, its unaugmented automorphism
+group $H$ consists on a $k$-algebra $A$ of transformations
+$v\mapsto av+b$, with $a\in A^\times$ and $b^2=0$.
+The subgroup fixing the zero section is $G=\mathbf G_m$.
+On $\xi=\mathbf A^1_k$ there are two $H$-actions:
+\[
+ (a,b)\cdot v=av+b,\qquad (a,b)\cdot v=av.
+\]
+Both restrict to the same $G$-action. They are not $H$-equivariantly
+isomorphic: the subgroup $a=1$, namely $\alpha_2$, acts nontrivially on
+the first and trivially on the second. An equivariant isomorphism would
+force these actions to agree. Algebra-automorphism conventions give the
+same example by inversion.
+
+The unaugmented frame torsor is obtained from the augmented one by
+extension of structure group $G\to H$. Thus its associated object for
+either of the displayed actions is the same natural bundle, obtained
+from their common restricted $G$-action. The construction consequently
+cannot be an equivalence: it sends two nonisomorphic $H$-actions to
+isomorphic natural bundles. This explains exactly
+why pointed jets use augmented automorphisms.
+For a finite certificate take $A=k[\epsilon]/(\epsilon^2)$.
+The automorphism $t\mapsto t+\epsilon$ of $A[t]/(t^2)$ does not preserve
+augmentation. The program \texttt{geometry\_augmented\_check.py}
+checks all four such automorphisms on this sixteen-element algebra,
+both actions on the four-element set $A$, and all twenty-four possible
+bijections between those sets; none is $H(A)$-equivariant.
+\end{example}"	"\begin{example}[Refuted: unaugmented automorphisms give the same classification]
+\label{geo-F-augmentation}
+The augmentation condition cannot be suppressed over nonreduced test
+schemes. Over $k=\mathbf F_2$, let $D=\operatorname{Spec}k[t]/(t^2)$.
+In the geometric composition convention, its unaugmented automorphism
+group $H$ consists on a $k$-algebra $A$ of transformations
+$v\mapsto av+b$, with $a\in A^\times$ and $b^2=0$.
+The subgroup fixing the zero section is $G=\mathbf G_m$.
+On $\xi=\mathbf A^1_k$ there are two $H$-actions:
+\[
+ (a,b)\cdot v=av+b,\qquad (a,b)\cdot v=av.
+\]
+Both restrict to the same $G$-action. They are not $H$-equivariantly
+isomorphic: the subgroup $a=1$, namely $\alpha_2$, acts nontrivially on
+the first and trivially on the second. An equivariant isomorphism would
+force these actions to agree. Algebra-automorphism conventions give the
+same example by inversion.
+
+The unaugmented frame torsor is obtained from the augmented one by
+extension of structure group $G\to H$. Thus its associated object for
+either of the displayed actions is the same natural bundle, obtained
+from their common restricted $G$-action. The construction consequently
+cannot be an equivalence: it sends two nonisomorphic $H$-actions to
+isomorphic natural bundles. This explains exactly
+why pointed jets use augmented automorphisms.
+For a finite certificate take $A=k[\epsilon]/(\epsilon^2)$.
+The automorphism $t\mapsto t+\epsilon$ of $A[t]/(t^2)$ does not preserve
+augmentation. The program \texttt{geometry\_augmented\_check.py}
+checks all four such automorphisms on this sixteen-element algebra,
+both actions on the four-element set $A$, and all twenty-four possible
+bijections between those sets; none is $H(A)$-equivariant.
+\end{example}"	source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_F.tex:151-182		source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:70320-70362	RESEARCH_SA23:geo-F-augmentation ; POLISH_ALGEBRAIC_GEOMETRY:geo-F-augmentation	Q:area-algebraic-geometry	unaugmented dual-number counterexample	same complete mathematical scope, including explicit witnesses and morphisms; proposed link awaits publication gate	The two actions of H=Aut(F2[t]/t^2), v->av+b and v->av, agree on the augmented Gm subgroup and give isomorphic associated natural bundles, but are not H-equivariantly isomorphic. All nilpotent test rings matter. The old sixteen-element computation is historical, not a current execution. Target-exact comparison is source-aware and uses the complete current manuscript; no blind reconstruction claim.	example-unaugmented-jet-actions	PROPOSED ONLY: E:VOL_III_D_SCHEMES:example-unaugmented-jet-actions	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29	example-unaugmented-jet-actions	deec4c88e54c9139a8a7bcbdd3146226620614a02a0d5b8d6d6068f3fff6ac13
+E:RESEARCH_SA23:geo-F-categorical	corollary	"\begin{corollary}[Proved: the categorical target in the manuscript]
+\label{geo-F-categorical}
+Let $\Phi\to(\mathrm{Sch}/S)$ be a category fibred in categories with
+effective Zariski descent for objects and morphisms. Replace scheme-valued
+natural bundles above by cartesian assignments $F_{X/T}\in\Phi(X)$, and
+interpret $n$-locality as equality of the two induced comparison morphisms
+in $\Phi(T)$. Then the same construction is an equivalence between
+$G_n$-equivariant objects of $\Phi(S)$ and $n$-local cartesian assignments.
+No finite-presentation or affineness hypothesis on the objects of $\Phi$
+is required for this fixed-order assertion.
+\end{corollary}"	"\begin{corollary}[Proved: the categorical target in the manuscript]
+\label{geo-F-categorical}
+Let $\Phi\to(\mathrm{Sch}/S)$ be a category fibred in categories with
+effective Zariski descent for objects and morphisms. Replace scheme-valued
+natural bundles above by cartesian assignments $F_{X/T}\in\Phi(X)$, and
+interpret $n$-locality as equality of the two induced comparison morphisms
+in $\Phi(T)$. Then the same construction is an equivalence between
+$G_n$-equivariant objects of $\Phi(S)$ and $n$-local cartesian assignments.
+No finite-presentation or affineness hypothesis on the objects of $\Phi$
+is required for this fixed-order assertion.
+\end{corollary}
+\begin{proof}
+A $G_n$-action on $\xi\in\Phi(S)$ means a compatible family of
+automorphisms of $\xi_T$ indexed by $G_n(T)$, natural in $T$, with the
+identity and multiplication laws. Equivalently it is the universal
+automorphism over $G_n$, satisfying those laws over $S$ and $G_n\times_SG_n$.
+Trivialize the frame torsor on relative coordinate charts. The action turns
+its transition functions into isomorphisms between the corresponding
+pullbacks of $\xi$. The cocycle law and effective descent give an object
+of $\Phi(X)$; descent for morphisms makes it independent of the chart
+cover and compatible with every required pullback.
+
+In the converse construction of Theorem~\ref{geo-F-fixed}, every operation
+before the last gluing is a pullback in a fibred category, a cartesian
+comparison isomorphism, or an equality of such morphisms. Thus the
+translation trivialization, the universal polynomial coordinate change,
+and the verification of the action law apply unchanged. On each chart the
+given object is identified with the pullback of $\xi$; $n$-locality
+identifies its overlap maps with the action maps. Effective descent
+identifies it with the associated object. Descent for morphisms and the
+universal-coordinate argument give full faithfulness exactly as above.
+\end{proof}"	source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_F.tex:184-194	source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_F.tex:195-215	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:70364-70386	RESEARCH_SA23:geo-F-categorical ; POLISH_ALGEBRAIC_GEOMETRY:geo-F-categorical	Q:area-algebraic-geometry	B: categorical fixed-order classification	same complete mathematical scope, including explicit witnesses and morphisms; proposed link awaits publication gate	Arbitrary category fibred in categories with effective Zariski descent for objects and morphisms. There is no affine, finite-type or finite-presentation restriction on its objects. Morphism descent is part of full faithfulness. The same full smooth source category and all test-scheme locality are required. Target-exact comparison is source-aware and uses the complete current manuscript; no blind reconstruction claim.	theorem-categorical-natural-bundles	PROPOSED ONLY: E:VOL_III_D_SCHEMES:theorem-categorical-natural-bundles	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29	theorem-categorical-natural-bundles	deec4c88e54c9139a8a7bcbdd3146226620614a02a0d5b8d6d6068f3fff6ac13
+E:RESEARCH_SA23:geo-F-descent	counterexample	"\begin{example}[Refuted: an arbitrary fibred target automatically permits twisting]
+\label{geo-F-descent}
+Effective descent is a necessary correction to the unqualified target in
+23/040. Over $S=\operatorname{Spec}\mathbf Q$, let $\Phi(T)$ be the full
+category of $T$-schemes isomorphic to $\mathbf A^1_T$, with their usual
+pullbacks. This is a fibred category. The object $\mathbf A^1_S$ carries
+the one-dimensional representation $\rho(a,v)=av$ of $G_1=\mathbf G_m$ that associates
+to the first coordinate-frame torsor the cotangent line. On
+$X=\mathbf P^1_S$ the resulting local objects glue, in the category of
+all schemes, to the total space of $\Omega^1_X=\mathcal O_X(-2)$.
+It does not belong to $\Phi(X)$.
+
+Indeed, if that total space were $X$-isomorphic to $\mathbf A^1_X$, the
+zero section would map to a section of the trivial affine line. Its normal
+bundle would then be trivial, since every section of a trivial affine
+line has normal bundle $\mathcal O_X$. The normal bundle of the zero
+section of the total space of $\mathcal O_X(-2)$ is $\mathcal O_X(-2)$,
+whose degree is $-2$. This is a contradiction. Thus the frame construction
+need not take values in an arbitrary fibred target. The descent hypothesis
+of Corollary~\ref{geo-F-categorical} supplies precisely the missing
+effectiveness needed by that construction.
+\end{example}"	"\begin{example}[Refuted: an arbitrary fibred target automatically permits twisting]
+\label{geo-F-descent}
+Effective descent is a necessary correction to the unqualified target in
+23/040. Over $S=\operatorname{Spec}\mathbf Q$, let $\Phi(T)$ be the full
+category of $T$-schemes isomorphic to $\mathbf A^1_T$, with their usual
+pullbacks. This is a fibred category. The object $\mathbf A^1_S$ carries
+the one-dimensional representation $\rho(a,v)=av$ of $G_1=\mathbf G_m$ that associates
+to the first coordinate-frame torsor the cotangent line. On
+$X=\mathbf P^1_S$ the resulting local objects glue, in the category of
+all schemes, to the total space of $\Omega^1_X=\mathcal O_X(-2)$.
+It does not belong to $\Phi(X)$.
+
+Indeed, if that total space were $X$-isomorphic to $\mathbf A^1_X$, the
+zero section would map to a section of the trivial affine line. Its normal
+bundle would then be trivial, since every section of a trivial affine
+line has normal bundle $\mathcal O_X$. The normal bundle of the zero
+section of the total space of $\mathcal O_X(-2)$ is $\mathcal O_X(-2)$,
+whose degree is $-2$. This is a contradiction. Thus the frame construction
+need not take values in an arbitrary fibred target. The descent hypothesis
+of Corollary~\ref{geo-F-categorical} supplies precisely the missing
+effectiveness needed by that construction.
+\end{example}"	source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_F.tex:217-238		source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:70388-70419	RESEARCH_SA23:geo-F-descent ; POLISH_ALGEBRAIC_GEOMETRY:geo-F-descent	Q:area-algebraic-geometry	noneffective-target counterexample	same complete mathematical scope, including explicit witnesses and morphisms; proposed link awaits publication gate	The fibred category of schemes isomorphic over T to A1_T is not closed under the relevant descent: the first-frame Gm character produces the cotangent line O(-2) over P1_Q. Its total space cannot be the trivial A1-bundle, by the normal bundle of a section. This is a precise failure of an arbitrary fibred target, not a failure of effective descent in all schemes. Target-exact comparison is source-aware and uses the complete current manuscript; no blind reconstruction claim.	example-ineffective-natural-bundle-descent	PROPOSED ONLY: E:VOL_III_D_SCHEMES:example-ineffective-natural-bundle-descent	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29	example-ineffective-natural-bundle-descent	deec4c88e54c9139a8a7bcbdd3146226620614a02a0d5b8d6d6068f3fff6ac13
+E:RESEARCH_SA23:geo-F-finite	theorem	"\begin{theorem}[Proved under stated hypotheses: finite order]
+\label{geo-F-finite}
+If $S$ is quasi-compact and a natural bundle is formally local in the
+preceding sense, it has finite order: there is one integer $n$ for which it
+is of the form in Theorem~\ref{geo-F-fixed}. The same conclusion holds for
+finite locally free module values and linear actions.
+\end{theorem}"	"\begin{theorem}[Proved under stated hypotheses: finite order]
+\label{geo-F-finite}
+If $S$ is quasi-compact and a natural bundle is formally local in the
+preceding sense, it has finite order: there is one integer $n$ for which it
+is of the form in Theorem~\ref{geo-F-fixed}. The same conclusion holds for
+finite locally free module values and linear actions.
+\end{theorem}
+\begin{proof}
+The value on the standard formal disk is an affine finitely presented
+$S$-scheme $\xi$. Applying the functor to the universal formal coordinate
+change over $G_\infty$ gives an algebraic action
+$G_\infty\times_S\xi\to\xi$. Local trivializations of a formal disk,
+and effectiveness of affine descent, recover every value as an associated
+bundle for its formal coordinate torsor.
+
+Over an affine open $V=\operatorname{Spec}A$ of $S$, write
+$\xi_V=\operatorname{Spec}B$ and $G_{n,V}=\operatorname{Spec}H_n$.
+Then $H_\infty=\varinjlim_nH_n$. The action is a coaction
+$B\to B\otimes_AH_\infty$. Choose finitely many algebra generators of
+$B$. Their images involve only finitely many coefficients, so belong to
+$B\otimes_AH_n$ for some $n$. The map $H_n\to H_\infty$ is faithfully
+flat (it adjoins all higher coefficient variables), hence
+$B\otimes_AH_n\to B\otimes_AH_\infty$ is injective. The defining
+relations, the identity law, and the coaction law therefore hold already
+at level $n$; alternatively the finitely many defining relations descend
+after increasing $n$. We have an action of $G_n$ on $\xi_V$.
+
+Take a finite affine cover of $S$ and the maximum of its finitely many
+integers $n$. The local actions agree on intersections: their pullbacks
+along the faithfully flat map $G_\infty\to G_n$ are the given action.
+They therefore glue. The associated formal-coordinate bundle for an action
+factoring through $G_n$ is precisely the associated truncated-frame bundle.
+This proves the assertion and supplies a single order valid after arbitrary
+base change. For a finite locally free module the same argument applies to
+the finitely many entries of its coaction matrix.
+\end{proof}"	source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_F.tex:254-260	source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_F.tex:261-289	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:70421-70439	RESEARCH_SA23:geo-F-finite ; POLISH_ALGEBRAIC_GEOMETRY:geo-F-finite	Q:area-algebraic-geometry	C: automatic finite order for affine finite-type formally local values	proper special case of the planned finite-type strengthening	The old formal-locality definition requires affine finitely presented values. Its proof already uses finite algebra generators and faithful-flat injectivity to descend every relation; finitely many relations are unnecessary. The planned affine finite-type theorem strictly relaxes the finiteness hypothesis. Quasi-compactness of S and the separate formal-disk functor remain essential hypotheses. Finite locally free module values are a separate retained clause. The current theorem additionally states local finite order on an arbitrary base, with a single order under quasi-compactness. Target-exact comparison is source-aware and uses the complete current manuscript; no blind reconstruction claim.	theorem-formal-locality-finite-order		GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29	theorem-formal-locality-finite-order	deec4c88e54c9139a8a7bcbdd3146226620614a02a0d5b8d6d6068f3fff6ac13
+E:RESEARCH_SA23:geo-F-infinite	counterexample	"\begin{example}[Refuted: finite order with no finiteness hypothesis]
+\label{geo-F-infinite}
+Over $\mathbf Q$, take $d=1$ and assign the full formal coordinate torsor
+$\mathcal F_\infty(X/T)=\varprojlim_n\mathcal F_n(X/T)$. It is an affine
+$X$-scheme, locally an infinite polynomial extension of $\mathbf G_m$;
+its construction commutes with base change and \'{e}tale pullback. Thus it
+is a cartesian section of the type allowed on 23/040. It is not of finite
+order. For every $n\geq1$ the map $t\mapsto t+t^{n+1}$ is \'{e}tale on
+a neighbourhood of zero and has the identity $n$-jet, but acts nontrivially
+on formal frames (already on their $(n+1)$st jet). This directly violates
+$n$-locality for every $n$. Its fibre has infinitely many algebraically
+independent coordinate coefficients, so it is not finitely presented.
+The coefficient calculation for orders $1$ through $8$ is checked in
+\texttt{code/geometry\_finite\_checks.py}; the displayed coefficient
+$t^{n+1}$ proves the assertion for every $n$.
+
+A uniform order also needs a global boundedness condition on the base. On
+$S=\coprod_{m\geq1}\operatorname{Spec}\mathbf Q$, prescribe the order-$m$
+frame torsor on the $m$th component. Its values are locally of finite
+presentation and formally local; no single $n$ works on all components.
+This does not contradict the quasi-compact-base theorem.
+\end{example}"	"\begin{example}[Refuted: finite order with no finiteness hypothesis]
+\label{geo-F-infinite}
+Over $\mathbf Q$, take $d=1$ and assign the full formal coordinate torsor
+$\mathcal F_\infty(X/T)=\varprojlim_n\mathcal F_n(X/T)$. It is an affine
+$X$-scheme, locally an infinite polynomial extension of $\mathbf G_m$;
+its construction commutes with base change and \'{e}tale pullback. Thus it
+is a cartesian section of the type allowed on 23/040. It is not of finite
+order. For every $n\geq1$ the map $t\mapsto t+t^{n+1}$ is \'{e}tale on
+a neighbourhood of zero and has the identity $n$-jet, but acts nontrivially
+on formal frames (already on their $(n+1)$st jet). This directly violates
+$n$-locality for every $n$. Its fibre has infinitely many algebraically
+independent coordinate coefficients, so it is not finitely presented.
+The coefficient calculation for orders $1$ through $8$ is checked in
+\texttt{code/geometry\_finite\_checks.py}; the displayed coefficient
+$t^{n+1}$ proves the assertion for every $n$.
+
+A uniform order also needs a global boundedness condition on the base. On
+$S=\coprod_{m\geq1}\operatorname{Spec}\mathbf Q$, prescribe the order-$m$
+frame torsor on the $m$th component. Its values are locally of finite
+presentation and formally local; no single $n$ works on all components.
+This does not contradict the quasi-compact-base theorem.
+\end{example}"	source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_F.tex:291-312		source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:70441-70473	RESEARCH_SA23:geo-F-infinite ; POLISH_ALGEBRAIC_GEOMETRY:geo-F-infinite	Q:area-algebraic-geometry	infinite-formal-frame example ; non-quasi-compact-base example	compound source split into two target units; no whole equality to either	The first clause uses the full formal frame torsor over Q and t->t+t^(n+1) for every n; its fibre is not finite type. The second takes the disjoint union of points with order m on component m. Its values are actually affine finitely presented over the base: those properties are local on the base and the morphism is affine. This strengthens the old locally-finitely-presented wording, while no global order exists. Neither clause removes the formal-locality hypothesis from C. Target-exact comparison is source-aware and uses the complete current manuscript; no blind reconstruction claim.	example-infinite-formal-frame-bundle ; example-unbounded-jet-orders		GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29	example-infinite-formal-frame-bundle ; example-unbounded-jet-orders	deec4c88e54c9139a8a7bcbdd3146226620614a02a0d5b8d6d6068f3fff6ac13
+E:RESEARCH_SA23:geo-F-comparison	proposition	"\begin{proposition}[Known comparison: the natural-bundle lead, with its scope corrected]
+\label{geo-F-comparison}
+The finite-jet associated-bundle equivalence on 23/040--041 is the
+algebraic analogue of the fixed-order classification in Palais--Terng.
+Their automatic finite-order theorem does not, by itself, establish finite
+order for the arbitrary fibred targets of the manuscript, or establish
+automatic formal locality for algebraic natural bundles.
+\end{proposition}"	"\begin{proposition}[Known comparison: the natural-bundle lead, with its scope corrected]
+\label{geo-F-comparison}
+The finite-jet associated-bundle equivalence on 23/040--041 is the
+algebraic analogue of the fixed-order classification in Palais--Terng.
+Their automatic finite-order theorem does not, by itself, establish finite
+order for the arbitrary fibred targets of the manuscript, or establish
+automatic formal locality for algebraic natural bundles.
+\end{proposition}
+\begin{proof}[Derivation from the opened source]
+We have opened the original article text through OCR reproductions,
+\cite[Definition 0.1, Proposition 0.2, Main Theorem 0.3,
+Propositions 0.5--0.6, and \S4.3]{PalaisTerng1977}. Its objects are smooth
+manifolds and smooth bundles with finite-dimensional fibres. Definition 0.1
+includes smooth dependence on parameterized local diffeomorphisms.
+Proposition 0.2 identifies all values locally with a fixed typical fibre.
+Main Theorem 0.3 gives finite order; Propositions 0.5--0.6 identify bundles
+of specified order with smooth actions of the corresponding finite jet
+group. Section 4.3 identifies the equivalence on natural transformations.
+Replacing smooth coordinate frames by the principal-parts frame torsor is
+exactly the construction proved in Theorem~\ref{geo-F-fixed} and
+Corollary~\ref{geo-F-categorical}.
+
+The article's added-in-revision note after Definition 0.1 attributes
+automatic parameter regularity to Epstein--Thurston in that smooth
+category. The hypotheses and conclusion contain no algebraic category or
+formal-disk functor. Thus the cited theorem supplies the claimed structural
+analogy, but no implication removing the hypotheses of
+Theorem~\ref{geo-F-finite}. The unrestricted implication is moreover
+disproved by Example~\ref{geo-F-infinite}. We make no numerical order-bound
+claim from the uncertain OCR exponent. The publisher scan has not been
+opened, and the standalone Epstein--Thurston paper's bibliographic record
+alone does not count as verification of its proof.
+\end{proof}"	source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_F.tex:322-329	source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_F.tex:330-354	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:70475-70497	RESEARCH_SA23:geo-F-comparison ; POLISH_ALGEBRAIC_GEOMETRY:geo-F-comparison	Q:area-algebraic-geometry	known smooth-manifold comparison and credit discussion	known comparison retained with primary-source version and category scope	The source compares smooth finite-dimensional natural bundles and finite jet-group actions, and expressly disclaims an algebraic formal-locality consequence. Its recorded Palais-Terng opening was through OCR; publisher-scan and Epstein-Thurston proof checks were not performed there. Current primary openings belong to the source auditor and must be cited by their actual scope. This entry is not a new algebraic theorem or a priority claim. Target-exact comparison is source-aware and uses the complete current manuscript; no blind reconstruction claim.	remark-smooth-natural-bundle-comparison		GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29	remark-smooth-natural-bundle-comparison	deec4c88e54c9139a8a7bcbdd3146226620614a02a0d5b8d6d6068f3fff6ac13
+E:DOSSIER_EGA_SGA:C-SA23-ega-045	claim	On smooth relative-d schemes with étale maps, a finite-order natural construction should descend from the frame torsor of truncated coordinates, under the automorphism group of the truncated polynomial algebra. The text asks for a characterization of the image.	"{""id"": ""C-SA23-ega-045"", ""title"": ""Finite-order differential functors and coordinate frames"", ""source"": ""sources/DOSSIER_EGA_SGA_texts/23"", ""cote"": ""23"", ""scans"": ""040, 041"", ""lines"": [""sources/DOSSIER_EGA_SGA_texts/23/23_scan040.tex:4–17"", ""sources/DOSSIER_EGA_SGA_texts/23/23_scan041.tex:4–17""], ""his_words"": ""foncteur différentiel d’ordre n ... caractériser"", ""his_statement"": ""foncteur différentiel d’ordre n ... caractériser"", ""modern_statement"": ""On smooth relative-d schemes with étale maps, a finite-order natural construction should descend from the frame torsor of truncated coordinates, under the automorphism group of the truncated polynomial algebra. The text asks for a characterization of the image."", ""statement"": ""On smooth relative-d schemes with étale maps, a finite-order natural construction should descend from the frame torsor of truncated coordinates, under the automorphism group of the truncated polynomial algebra. The text asks for a characterization of the image."", ""source_author"": ""Grothendieck or unattributed working hand"", ""items"": [""SA23-1302""], ""refs"": [""EGAIV4"", ""KolarMichorSlovak1993"", ""D11_PalaisTerng1977""], ""historical_loci"": [{""source"": ""sources/texts/codex/K23-02_transcription.tex"", ""scans"": ""39–41"", ""lines"": ""140–180""}]}"	source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:416686-416701		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:416686-416701	DOSSIER_EGA_SGA:C-SA23-ega-045	Q:area-algebraic-geometry	A and B: precise fixed-order essential image; examples delimit unqualified variants	source question answered under stated category/locality/descent conventions	The source asks which constructions arise at a fixed n. It does not claim every natural construction automatically has finite order. Scan040 allows a full fibred subcategory C, while the precise proof uses the full smooth category with affine-space charts, translations and arbitrary base changes. Thus no equivalence for arbitrary C is silently asserted. Effective target descent and augmentation are explicit necessary corrections. The unsigned working hand is unconfirmed. Target-exact comparison is source-aware and uses the complete current manuscript; no blind reconstruction claim.	theorem-fixed-order-natural-bundles ; theorem-categorical-natural-bundles ; example-unaugmented-jet-actions ; example-ineffective-natural-bundle-descent ; theorem-formal-locality-finite-order ; example-infinite-formal-frame-bundle ; example-unbounded-jet-orders		GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29	theorem-fixed-order-natural-bundles ; theorem-categorical-natural-bundles ; example-unaugmented-jet-actions ; example-ineffective-natural-bundle-descent ; theorem-formal-locality-finite-order ; example-infinite-formal-frame-bundle ; example-unbounded-jet-orders	deec4c88e54c9139a8a7bcbdd3146226620614a02a0d5b8d6d6068f3fff6ac13
+E:DOSSIER_EGA_SGA:SA23-1302	claim	Finite-order jets, prolonged actions and natural constructions	"{""id"": ""SA23-1302"", ""cote"": [""23""], ""scans"": [""24–27"", ""28–32"", ""33"", ""38"", ""39–41""], ""lines"": [""sources/DOSSIER_EGA_SGA_texts/23/23_scan024.tex:24–51"", ""sources/DOSSIER_EGA_SGA_texts/23/23_scan025.tex:6–29"", ""sources/DOSSIER_EGA_SGA_texts/23/23_scan026.tex:4–48"", ""sources/DOSSIER_EGA_SGA_texts/23/23_scan027.tex:5–27"", ""sources/DOSSIER_EGA_SGA_texts/23/23_scan028.tex:22"", ""sources/DOSSIER_EGA_SGA_texts/23/23_scan029.tex:14–45"", ""sources/DOSSIER_EGA_SGA_texts/23/23_scan030.tex:3–30"", ""sources/DOSSIER_EGA_SGA_texts/23/23_scan031.tex:3–18"", ""sources/DOSSIER_EGA_SGA_texts/23/23_scan032.tex:3–25"", ""sources/DOSSIER_EGA_SGA_texts/23/23_scan033.tex:3–22"", ""sources/DOSSIER_EGA_SGA_texts/23/23_scan038.tex:3–15"", ""sources/DOSSIER_EGA_SGA_texts/23/23_scan039.tex:3"", ""sources/DOSSIER_EGA_SGA_texts/23/23_scan040.tex:4–17"", ""sources/DOSSIER_EGA_SGA_texts/23/23_scan041.tex:4–17""], ""his_words"": ""P^n ... d^n ... epsilon ..."", ""statement"": ""Finite-order jets, prolonged actions and natural constructions"", ""source_author"": ""Grothendieck or unattributed working hand; Unidentified reused typescript"", ""claims"": [""C-SA23-ega-039"", ""C-SA23-ega-040"", ""C-SA23-ega-041"", ""C-SA23-ega-044"", ""C-SA23-ega-045""], ""historical_loci"": [{""scans"": [""24–27"", ""28–32"", ""33"", ""38"", ""39–41""], ""lines"": [""sources/texts/codex/K23-01_transcription.tex:193–353"", ""sources/texts/codex/K23-01_transcription.tex:359–557"", ""sources/texts/codex/K23-02_transcription.tex:3–22"", ""sources/texts/codex/K23-02_transcription.tex:123–138"", ""sources/texts/codex/K23-02_transcription.tex:140–180""]}, {""source"": null, ""scans"": [""24–27"", ""28–32"", ""33"", ""38"", ""39–41""], ""lines"": [""sources/texts/codex/K23-01_transcription.tex:193–353"", ""sources/texts/codex/K23-01_transcription.tex:359–557"", ""sources/texts/codex/K23-02_transcription.tex:3–22"", ""sources/texts/codex/K23-02_transcription.tex:123–138"", ""sources/texts/codex/K23-02_transcription.tex:140–180""], ""locus_status"": ""Historical combined transcription or earlier shorthand; not a current per-scan physical-line range.""}]}"	source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:394370-394406		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:394370-394406	DOSSIER_EGA_SGA:SA23-1302	Q:area-algebraic-geometry	only C-ega045 and the finite-order/natural-functor note clauses	proper clauses of a broad aggregate; remaining claims preserved	This item also contains C-ega039/040/041/044: principal-parts representability, compatible transformation/connection data, product laws and reused species-of-structures text. P13 does not settle those whole assertions. Historical K23-02 notes5/11/17/32 are retained as note occurrences, not newly minted exact result identities. Target-exact comparison is source-aware and uses the complete current manuscript; no blind reconstruction claim.	theorem-fixed-order-natural-bundles ; theorem-categorical-natural-bundles ; example-unaugmented-jet-actions ; example-ineffective-natural-bundle-descent ; theorem-formal-locality-finite-order ; example-infinite-formal-frame-bundle ; example-unbounded-jet-orders		GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29	theorem-fixed-order-natural-bundles ; theorem-categorical-natural-bundles ; example-unaugmented-jet-actions ; example-ineffective-natural-bundle-descent ; theorem-formal-locality-finite-order ; example-infinite-formal-frame-bundle ; example-unbounded-jet-orders	deec4c88e54c9139a8a7bcbdd3146226620614a02a0d5b8d6d6068f3fff6ac13
+E:DOSSIER_EGA_SGA:MP-SA23-036	claim	Characterize the natural finite-order constructions obtained from the jet/principal-parts action, retaining the source locality and base assumptions.	"{""id"": ""MP-SA23-036"", ""title"": ""Natural finite-order differential constructions"", ""lines"": [{""file"": ""23/23_scan029.tex"", ""cote"": ""23"", ""scan"": 29, ""start"": 14, ""end"": 45, ""scope"": ""Reviewed whole-claim context. This inherited claim locus may cover an entire read leaf; it is not asserted to pinpoint the problem cue.""}, {""file"": ""23/23_scan030.tex"", ""cote"": ""23"", ""scan"": 30, ""start"": 3, ""end"": 30, ""scope"": ""Reviewed whole-claim context. This inherited claim locus may cover an entire read leaf; it is not asserted to pinpoint the problem cue.""}, {""file"": ""23/23_scan031.tex"", ""cote"": ""23"", ""scan"": 31, ""start"": 3, ""end"": 18, ""scope"": ""Reviewed whole-claim context. This inherited claim locus may cover an entire read leaf; it is not asserted to pinpoint the problem cue.""}, {""file"": ""23/23_scan032.tex"", ""cote"": ""23"", ""scan"": 32, ""start"": 3, ""end"": 25, ""scope"": ""Reviewed whole-claim context. This inherited claim locus may cover an entire read leaf; it is not asserted to pinpoint the problem cue.""}, {""file"": ""23/23_scan033.tex"", ""cote"": ""23"", ""scan"": 33, ""start"": 3, ""end"": 22, ""scope"": ""Reviewed whole-claim context. This inherited claim locus may cover an entire read leaf; it is not asserted to pinpoint the problem cue.""}, {""file"": ""23/23_scan040.tex"", ""cote"": ""23"", ""scan"": 40, ""start"": 4, ""end"": 17, ""scope"": ""Reviewed whole-claim context. This inherited claim locus may cover an entire read leaf; it is not asserted to pinpoint the problem cue.""}, {""file"": ""23/23_scan041.tex"", ""cote"": ""23"", ""scan"": 41, ""start"": 4, ""end"": 17, ""scope"": ""Reviewed whole-claim context. This inherited claim locus may cover an entire read leaf; it is not asserted to pinpoint the problem cue.""}], ""as_he_states"": ""Characterize the natural finite-order constructions obtained from the jet/principal-parts action, retaining the source locality and base assumptions."", ""plausible_today"": ""An equivalence with suitable jet-group/frame-bundle data requires a fixed dimension, category of spaces, regularity and naturality conditions; the leaf does not determine one unrestricted theorem."", ""source_author"": ""Grothendieck or unattributed working hand"", ""claims"": [""C-SA23-ega-040"", ""C-SA23-ega-041"", ""C-SA23-ega-045""], ""refs"": [""StacksWeilRestriction"", ""EGAIV4"", ""KolarMichorSlovak1993""], ""source_cue"": ""On veut caractériser les foncteurs obtenus de cette façon explicitly introduces the classification task; the earlier diagrams supply its setting."", ""why_open"": ""The source expressly seeks a characterization, but its category, order and locality conventions remain exploratory.""}"	source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:429100-429108		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:429100-429108	DOSSIER_EGA_SGA:MP-SA23-036	Q:area-algebraic-geometry ; Q:dossier-ega-sga-mp-sa23-036	fixed-order essential-image answer, with explicit formulation qualifications	existing question retained; not a new question or unrestricted theorem	Canonical question Q:dossier-ega-sga-mp-sa23-036. The source cue is On veut caractériser les foncteurs obtenus de cette façon on scan041. The earlier scans029-033 are claim context, not each an explicit question cue. Historical alias MP-SA23-ega-17 is retained. The full source problem leaves category and locality exploratory; the full smooth-category theorem answers the precise stated version. Target-exact comparison is source-aware and uses the complete current manuscript; no blind reconstruction claim.	theorem-fixed-order-natural-bundles ; theorem-categorical-natural-bundles ; example-unaugmented-jet-actions ; example-ineffective-natural-bundle-descent		GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29	theorem-fixed-order-natural-bundles ; theorem-categorical-natural-bundles ; example-unaugmented-jet-actions ; example-ineffective-natural-bundle-descent	deec4c88e54c9139a8a7bcbdd3146226620614a02a0d5b8d6d6068f3fff6ac13
+E:DOSSIER_EGA_SGA:ref-D11_PalaisTerng1977	bibliographic source record	"{""id"": ""D11_PalaisTerng1977"", ""title"": ""Natural bundles have finite order"", ""author"": ""Richard S. Palais and Chuu-Lian Terng"", ""year"": ""1977"", ""url"": ""https://paperzz.com/doc/6922340/natural-bundles-have-finite-order"", ""doi"": """", ""verification"": ""verified"", ""scope"": ""Definition0.1,Theorem0.3,Propositions0.5–0.6,§4.3. Primary article text via OCR mirror; smooth manifolds and finite-dimensional smooth target. Topology16,271–277,DOI10.1016/0040-9383(77)90008-8. Received8Dec1976; not an arbitrary-base algebraic theorem."", ""records"": [""shards/ega_research/references.bib""]},"	"{""id"": ""D11_PalaisTerng1977"", ""title"": ""Natural bundles have finite order"", ""author"": ""Richard S. Palais and Chuu-Lian Terng"", ""year"": ""1977"", ""url"": ""https://paperzz.com/doc/6922340/natural-bundles-have-finite-order"", ""doi"": """", ""verification"": ""verified"", ""scope"": ""Definition0.1,Theorem0.3,Propositions0.5–0.6,§4.3. Primary article text via OCR mirror; smooth manifolds and finite-dimensional smooth target. Topology16,271–277,DOI10.1016/0040-9383(77)90008-8. Received8Dec1976; not an arbitrary-base algebraic theorem."", ""records"": [""shards/ega_research/references.bib""]},"	source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:434395-434404		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:434395-434404	DOSSIER_EGA_SGA:reference:D11_PalaisTerng1977	Q:area-algebraic-geometry	known smooth-manifold background	category-qualified analogy and exact credit only	Historical reference to the smooth-manifold finite-order theorem and fixed-order classification. The old record includes OCR-based verification, which is not promoted to a current primary-source check. The complete geo-F-comparison statement and proof were read; the source auditor separately owns current primary openings. Target-exact comparison is source-aware and uses the complete current manuscript; no blind reconstruction claim.	remark-smooth-natural-bundle-comparison		GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29	remark-smooth-natural-bundle-comparison	deec4c88e54c9139a8a7bcbdd3146226620614a02a0d5b8d6d6068f3fff6ac13
+E:DOSSIER_EGA_SGA:ref-KolarMichorSlovak1993	bibliographic source record	"{""id"": ""KolarMichorSlovak1993"", ""title"": ""Natural Operations in Differential Geometry"", ""author"": ""Ivan Kolár and Peter W. Michor and Jan Slovák"", ""year"": ""1993"", ""url"": ""https://www.mat.univie.ac.at/~michor/kmsbookh.pdf"", ""doi"": """", ""verification"": ""unverified"", ""scope"": ""Historical citation from the attached first round. No fresh opening or proof check implied; current exact-scope sources are identified in the claim/source-check records. Author-hosted corrected online version2005 opened. §§14.6,14.8 pp.140–141: finite-order natural smooth bundles and jet-group actions. Different category from the archive’s arbitrary-base scheme question."", ""records"": [""attached DOSSIER_EGA_SGA_previous/SA23/SA23_work/SA23_references.bib""]},"	"{""id"": ""KolarMichorSlovak1993"", ""title"": ""Natural Operations in Differential Geometry"", ""author"": ""Ivan Kolár and Peter W. Michor and Jan Slovák"", ""year"": ""1993"", ""url"": ""https://www.mat.univie.ac.at/~michor/kmsbookh.pdf"", ""doi"": """", ""verification"": ""unverified"", ""scope"": ""Historical citation from the attached first round. No fresh opening or proof check implied; current exact-scope sources are identified in the claim/source-check records. Author-hosted corrected online version2005 opened. §§14.6,14.8 pp.140–141: finite-order natural smooth bundles and jet-group actions. Different category from the archive’s arbitrary-base scheme question."", ""records"": [""attached DOSSIER_EGA_SGA_previous/SA23/SA23_work/SA23_references.bib""]},"	source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:436650-436660		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:436650-436660	DOSSIER_EGA_SGA:reference:KolarMichorSlovak1993	Q:area-algebraic-geometry	known smooth-manifold background	category-qualified analogy and exact credit only	Historical reference to Natural Operations in Differential Geometry, especially14.6 and14.8 in the corrected author-hosted edition. Its canonical record contains both an inherited unverified label and a later bounded opening history; preserve both rather than normalizing historical status. This integrator has now independently read the complete cached author-hosted14.1-14.12, including all supplied proofs, pp138-143. The exact morphism equivalence is14.12. The regularity, locality, base projection and finite-dimensional smooth conventions are retained. Target-exact comparison is source-aware and uses the complete current manuscript; no blind reconstruction claim.	remark-smooth-natural-bundle-comparison		GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29	remark-smooth-natural-bundle-comparison	deec4c88e54c9139a8a7bcbdd3146226620614a02a0d5b8d6d6068f3fff6ac13

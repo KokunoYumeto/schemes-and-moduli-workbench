@@ -1,0 +1,229 @@
+{
+  "run_utc": "2026-11-29T23:12:53.701985Z",
+  "sympy_version": "1.14.0",
+  "source_exposure": "Local exact symbolic computation only; no network or other-worker proof.",
+  "expected_original_sha256": "bd7ab14ed0d976752e0236dc952007da2e87eb5c6fb6617319b5cbf41a28f941",
+  "number_of_checks": 38,
+  "all_passed": true,
+  "checks": [
+    {
+      "name": "sealed_original_hash_before",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "sealed_original_read_only",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "nilpotent_inverse_left_n1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "nilpotent_inverse_right_n1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "pointed_n_jet_identity_n1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "infinite_frame_coefficient_n1",
+      "passed": true,
+      "details": {
+        "coordinate": "a2",
+        "pullback": "-a1*eps + a2"
+      }
+    },
+    {
+      "name": "nilpotent_inverse_left_n2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "nilpotent_inverse_right_n2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "pointed_n_jet_identity_n2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "infinite_frame_coefficient_n2",
+      "passed": true,
+      "details": {
+        "coordinate": "a3",
+        "pullback": "-a1*eps + a3"
+      }
+    },
+    {
+      "name": "nilpotent_inverse_left_n3",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "nilpotent_inverse_right_n3",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "pointed_n_jet_identity_n3",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "infinite_frame_coefficient_n3",
+      "passed": true,
+      "details": {
+        "coordinate": "a4",
+        "pullback": "-a1*eps + a4"
+      }
+    },
+    {
+      "name": "nilpotent_inverse_left_n4",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "nilpotent_inverse_right_n4",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "pointed_n_jet_identity_n4",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "infinite_frame_coefficient_n4",
+      "passed": true,
+      "details": {
+        "coordinate": "a5",
+        "pullback": "-a1*eps + a5"
+      }
+    },
+    {
+      "name": "nilpotent_inverse_left_n5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "nilpotent_inverse_right_n5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "pointed_n_jet_identity_n5",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "infinite_frame_coefficient_n5",
+      "passed": true,
+      "details": {
+        "coordinate": "a6",
+        "pullback": "-a1*eps + a6"
+      }
+    },
+    {
+      "name": "nilpotent_inverse_left_n6",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "nilpotent_inverse_right_n6",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "pointed_n_jet_identity_n6",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "infinite_frame_coefficient_n6",
+      "passed": true,
+      "details": {
+        "coordinate": "a7",
+        "pullback": "-a1*eps + a7"
+      }
+    },
+    {
+      "name": "zero_order_inverse",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "zero_order_frame_coefficient",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "noncommuting_coordinate_example",
+      "passed": true,
+      "details": {
+        "algebra_g_after_h_equals_geometric_h_after_g": [
+          "x + y**2",
+          "x**2 + 2*x*y**2 + y"
+        ],
+        "reverse_composition": [
+          "2*x**2*y + x + y**2",
+          "x**2 + y"
+        ]
+      }
+    },
+    {
+      "name": "composition_degree3_first",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "composition_degree3_second",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "matrix_anti_action",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "matrix_wrong_orientation_is_detected",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "geometric_H_left_action_law",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "algebra_H_naive_formula_is_not_left_action",
+      "passed": true,
+      "details": {
+        "defect_in_characteristic_two": "a*e + b*c + b + e"
+      }
+    },
+    {
+      "name": "alpha2_translation_is_nontrivial",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "alpha2_relation_is_preserved_mod_v2_b2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "sealed_original_hash_after",
+      "passed": true,
+      "details": null
+    }
+  ]
+}

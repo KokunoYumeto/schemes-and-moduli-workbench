@@ -1,0 +1,38 @@
+{
+  "audit_sealed_utc": "2026-11-29T23:21:31.911420Z",
+  "original_unchanged": true,
+  "original_sha256": "bd7ab14ed0d976752e0236dc952007da2e87eb5c6fb6617319b5cbf41a28f941",
+  "audit_result": "No substantive mathematical correction required. Original unchanged. Clarifications and all post-sealing exposure are recorded separately.",
+  "exact_check_count": {
+    "total": 38,
+    "mathematical_sign_coefficient": 35,
+    "preservation_integrity": 3,
+    "all_passed": true
+  },
+  "files": [
+    {
+      "path": "checks/records/jets_blind/VOL_III_D_SCHEMES_13_independent_self_audit.md",
+      "sha256": "d201c96c5ee8004f56a94ce3b23fbbea9d7fd6cc6b322f1d18d90c642ebffce9",
+      "bytes": 33234,
+      "mode": "0o444"
+    },
+    {
+      "path": "checks/records/jets_blind/VOL_III_D_SCHEMES_13_exact_checks.py",
+      "sha256": "f01748022e57b0e1e1f37f7323e814aeaa1e9dec1aeba57b0b010744103b6370",
+      "bytes": 4179,
+      "mode": "0o444"
+    },
+    {
+      "path": "checks/records/jets_blind/VOL_III_D_SCHEMES_13_exact_checks_results.json",
+      "sha256": "58483480774434e86c7d02abf188c881ffeaf5c6663ca3f4aa2b15fef8e97782",
+      "bytes": 4914,
+      "mode": "0o444"
+    },
+    {
+      "path": "checks/records/jets_blind/VOL_III_D_SCHEMES_13_post_seal_source_exposure.json",
+      "sha256": "7fddbdd02e3f505551d41b839c4e5a5e096f3e4c014f06bea751c44d41ff2779",
+      "bytes": 5163,
+      "mode": "0o444"
+    }
+  ]
+}

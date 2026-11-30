@@ -1,0 +1,16 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{lemma}
+\label{lemma-nilpotent-flat-target-isomorphism}
+Let $R$ be a ring, let $I\subset R$ be nilpotent, and let
+$u:M\to N$ be a map of $R$-modules. If $N$ is flat over $R$
+and $u$ induces an isomorphism $M/IM\to N/IN$, then $u$ is
+an isomorphism. No finite-generation assumption is needed.
+\end{lemma}
+
+\begin{proof}
+The cokernel $C$ satisfies $C=IC$ and hence is zero by nilpotence.
+With $T=\ker u$, the exact sequence
+$0\to T\to M\to N\to0$ and flatness of $N$ give an injection
+$T/IT\to M/IM$. Its image is the kernel of the assumed isomorphism,
+so $T/IT=0$. Nilpotence again gives $T=0$.
+\end{proof}

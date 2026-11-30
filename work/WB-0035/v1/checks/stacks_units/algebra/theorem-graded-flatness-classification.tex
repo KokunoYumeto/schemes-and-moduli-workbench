@@ -1,0 +1,92 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{theorem}
+\label{theorem-graded-flatness-classification}
+All rings are commutative with identity. Let $K$ be a ring,
+let $A,B,C$ be nonnegatively graded $K$-algebras with
+$A_0=B_0=C_0=K$, and let
+$\psi:A\to B$ and $\varphi:B\to C$ be graded algebra maps.
+Let $u:C\to B$ be a graded $K$-linear map with
+$\varphi u=\mathrm{id}_C$. Put
+$A_+=\bigoplus_{n>0}A_n$, and define the graded $A$-module map
+\[
+v_u:A\otimes_K C\longrightarrow B,\qquad
+a\otimes c\longmapsto\psi(a)u(c).
+\]
+The section $u$ is not required to be multiplicative.
+
+Suppose $v_u$ is an isomorphism. Then $\psi$ is injective, and
+\begin{align*}
+ B\text{ is flat over }A
+ &\quad\Longleftrightarrow\quad C\text{ is flat over }K,\\
+ B\text{ is flat over }K
+ &\quad\Longleftrightarrow\quad A\text{ and }C\text{ are flat over }K,\\
+ C\text{ is flat over }B
+ &\quad\Longleftrightarrow\quad A=K.
+\end{align*}
+For each of the properties flat, projective and finite projective,
+every $B_n$ has that property over $K$ if and only if every $A_n$
+and every $C_n$ has it. No finiteness assumption on the graded
+components and no condition on $\varphi\psi(A_+)$ is required.
+\end{theorem}
+
+\begin{proof}
+The degree-zero component of $u$ is the identity of $K$, since
+$\varphi_0$ is the identity. Thus the restriction of $v_u$ to
+$A\otimes_K C_0=A$ is $\psi$, and $\psi$ is injective.
+
+By hypothesis $B\simeq A\otimes_K C$ as an $A$-module. If $C$
+is $K$-flat, base change makes $B$ flat over $A$. Conversely,
+base change of an $A$-flat $B$ along the augmentation $A\to K$
+gives the flat $K$-module
+\[
+ K\otimes_A B\simeq K\otimes_A(A\otimes_K C)\simeq C.
+\]
+This uses Algebra, Lemma~\ref{algebra-lemma-flat-base-change}. If both $A$ and
+$C$ are $K$-flat,
+the same base change and composition of flatness, Algebra,
+Lemma~\ref{algebra-lemma-composition-flat},
+show that $A\otimes_K C$ is $K$-flat. Conversely,
+$A\otimes_K C_0$ and $A_0\otimes_K C$ are direct summands
+of $A\otimes_K C$ as $K$-modules, so their flatness follows
+from that of $B$.
+
+More precisely, in each degree
+\[
+ B_n\simeq\bigoplus_{i+j=n} A_i\otimes_K C_j.
+\]
+The two endpoint summands are $A_n$ and $C_n$ when $n>0$,
+and the degree-zero statement is $K\simeq K\otimes_K K$.
+Direct summands preserve each of flatness, projectivity and
+finite projectivity. Conversely, tensor products of two flat
+modules are flat; tensor products of two projective modules
+are projective, since each is a direct summand of a free
+module; and in the finite projective case the free modules
+can be taken finite. The sum in the degreewise decomposition
+is finite. Applying these standard module properties gives all
+three componentwise equivalences. The projective descriptions
+are Algebra, Lemma~\ref{algebra-lemma-characterize-projective} and Algebra,
+Lemma~\ref{algebra-lemma-finite-projective}.
+
+It remains to determine when $C$ is $B$-flat. Set
+$I=\ker\varphi$. Since $\varphi$ is split surjective, $C=B/I$;
+the ideal $I$ is homogeneous and $I_0=0$. Flatness of $C$
+would make $I\otimes_B C\to B\otimes_B C$ injective.
+This map is zero, so $I/I^2=0$, equivalently $I=I^2$.
+The same calculation is the conormal form of Algebra,
+Remark~\ref{algebra-remark-Tor-ring-mod-ideal}.
+In degree one, $(I^2)_1=0$, so $I_1=0$. If $I_d=0$ for
+$d<n$, every product contributing to $(I^2)_n$ has two
+positive degrees less than $n$, and is zero. Induction gives
+$I=0$. Thus $\varphi$ is an isomorphism and $u=\varphi^{-1}$.
+
+For $a\in A_n$ with $n>0$, set $c=\varphi\psi(a)\in C_n$.
+Then
+\[
+ v_u(a\otimes1-1\otimes c)=\psi(a)-u(c)=0.
+\]
+The two terms lie in distinct direct summands of
+the degreewise decomposition. Injectivity of $v_u$ therefore
+gives $a=0$. Hence $A=K$. Conversely, if $A=K$, then $v_u=u$
+is an isomorphism and $\varphi=u^{-1}$; consequently $C$ is
+free of rank one as a $B$-module.
+\end{proof}

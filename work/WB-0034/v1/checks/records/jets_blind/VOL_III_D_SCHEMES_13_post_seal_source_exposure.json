@@ -1,0 +1,138 @@
+{
+  "audit_scope": "Post-preservation source-assisted self-audit; no target manuscript/source-return/auditor/other-worker proof opened.",
+  "original_sealed_utc": "2026-11-29T23:09:13.539669Z",
+  "original_sha256": "bd7ab14ed0d976752e0236dc952007da2e87eb5c6fb6617319b5cbf41a28f941",
+  "operation_time_bounds_utc": {
+    "after": "2026-11-29T23:09:13.539669Z",
+    "before": "2026-11-29T23:11:26Z"
+  },
+  "timing_note": "Exact per-web-call clock timestamps were not separately captured; these are recorded bounds, not invented timestamps.",
+  "search_operation": {
+    "engine": "system1_search_query",
+    "response_length": "long",
+    "queries": [
+      "site:stacks.math.columbia.edu diagonal morphism schemes immersion locally closed diagonal locally separated",
+      "site:stacks.math.columbia.edu affine morphism locally finite presentation finite presentation quasi compact quasi separated",
+      "site:stacks.math.columbia.edu smooth morphism etale affine space coordinates formally etale infinitesimal"
+    ],
+    "returned_snippets": [
+      {
+        "ref": "turn698811601search0",
+        "tag": "04XQ",
+        "title": "Properties of diagonals",
+        "url": "https://stacks.math.columbia.edu/tag/04XQ",
+        "used": false
+      },
+      {
+        "ref": "turn698811601search1",
+        "tag": "02X3",
+        "title": "Separation conditions on algebraic spaces",
+        "url": "https://stacks.math.columbia.edu/tag/02X3",
+        "used": false
+      },
+      {
+        "ref": "turn698811601search2",
+        "tag": "01KH",
+        "title": "Separation axioms",
+        "url": "https://stacks.math.columbia.edu/tag/01KH",
+        "used": true
+      },
+      {
+        "ref": "turn698811601search3",
+        "tag": "01TO",
+        "title": "Morphisms of finite presentation",
+        "url": "https://stacks.math.columbia.edu/tag/01TO",
+        "used": true
+      },
+      {
+        "ref": "turn698811601search4",
+        "tag": "07SP",
+        "title": "Finite type closed in finite presentation",
+        "url": "https://stacks.math.columbia.edu/tag/07SP",
+        "used": false
+      },
+      {
+        "ref": "turn698811601search5",
+        "tag": "03XO",
+        "title": "Morphisms of finite presentation (algebraic spaces)",
+        "url": "https://stacks.math.columbia.edu/tag/03XO",
+        "used": false
+      },
+      {
+        "ref": "turn698811601search6",
+        "tag": "081R",
+        "title": "Lemma 38.31.1",
+        "url": "https://stacks.math.columbia.edu/tag/081R",
+        "used": false
+      },
+      {
+        "ref": "turn698811601search7",
+        "tag": "049R",
+        "title": "Formally smooth morphisms",
+        "url": "https://stacks.math.columbia.edu/tag/049R",
+        "used": false
+      },
+      {
+        "ref": "turn698811601search8",
+        "tag": "054L",
+        "title": "Lemma 29.37.21",
+        "url": "https://stacks.math.columbia.edu/tag/054L",
+        "used": true
+      },
+      {
+        "ref": "turn698811601search9",
+        "tag": "02HF",
+        "title": "Formally etale morphisms",
+        "url": "https://stacks.math.columbia.edu/tag/02HF",
+        "used": true
+      }
+    ]
+  },
+  "open_operation": {
+    "response_length": "long",
+    "opened_pages": [
+      {
+        "ref": "turn422147657view0",
+        "tag": "01KH",
+        "url": "https://stacks.math.columbia.edu/tag/01KH",
+        "returned_line_window": "0-62",
+        "role": "Confirms every scheme diagonal is an immersion and the closed-diagonal open-neighborhood construction; page proof was exposed."
+      },
+      {
+        "ref": "turn422147657view1",
+        "tag": "01TO",
+        "url": "https://stacks.math.columbia.edu/tag/01TO",
+        "returned_line_window": "0-54",
+        "role": "Confirms finite-presentation definition, local criterion, and base-change stability; page proofs were exposed."
+      },
+      {
+        "ref": "turn422147657view2",
+        "tag": "054L",
+        "url": "https://stacks.math.columbia.edu/tag/054L",
+        "returned_line_window": "0-83",
+        "role": "Confirms Zariski source opens admitting etale coordinates; proof and two comments were exposed."
+      },
+      {
+        "ref": "turn422147657view3",
+        "tag": "02HF",
+        "url": "https://stacks.math.columbia.edu/tag/02HF",
+        "returned_line_window": "0-73",
+        "role": "Confirms unique infinitesimal lifting and its extension beyond affine tests; page proofs were exposed."
+      }
+    ]
+  },
+  "other_exposure": [
+    "Own sealed original, own partial checkpoint, own exact-check script and results.",
+    "Post-seal parent message stated that the parent read the original and asked to label the extra module-valued counterexample as optional; it supplied no external proof.",
+    "Python and SymPy were used for local symbolic computation, without opening their source or documentation."
+  ],
+  "not_exposed": [
+    "Target manuscript",
+    "Source/returns files",
+    "Source-auditor records",
+    "Other worker proofs",
+    "External natural-bundle classification or finite-order proofs"
+  ],
+  "further_web_operations": "None as of log creation.",
+  "log_created_utc": "2026-11-29T23:15:55Z"
+}

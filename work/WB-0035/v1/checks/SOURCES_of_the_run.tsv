@@ -1,0 +1,8 @@
+citation_key	author	title	year	publication	doi	url	arxiv	source_sha256	used_scope	source_copy_included
+EGAIVone	Grothendieck, Alexander and Dieudonn{\'e}, Jean	{\'E}l{\'e}ments de g{\'e}om{\'e}trie alg{\'e}brique. {IV}: {\'E}tude locale des sch{\'e}mas et des morphismes de sch{\'e}mas, premi{\`e}re partie	1964	Publications Math{\'e}matiques de l'IH{\'E}S	10.1007/BF02684747	https://www.numdam.org/item/PMIHES_1964__20__5_0/				no
+Stacks	{The Stacks Project Authors}	{The Stacks Project}	2026			https://stacks.math.columbia.edu				no
+Deligne1966	Deligne, Pierre	Letter to {Alexander Grothendieck}, 17 {October} 1966	1966			https://grothendieck.umontpellier.fr/23.pdf			Montpellier archive, cote 23, scans 060--065; archive footer pages 59--64	no
+OpenAI2026Artinian	{OpenAI}	The {Artinian Lex-Plus-Powers Betti Theorem}	2026	OpenAI mathematics repository		https://github.com/openai/math/tree/main/preprints/The-Artinian-Lex-Plus-Powers-Betti-Theorem-September-23-2026			23 September; section ``Arbitrary regular-sequence length and characteristic-zero fields''	no
+ArchiveGraded	{Montpellier Grothendieck Archive}	Notes on graded algebras and flatness	n.d.	Montpellier mathematical archive, cote 23		https://grothendieck.umontpellier.fr/23.pdf			Unsigned graded-algebra notes, working hand unconfirmed; scans 096--099; manuscript footer pages 95--98	no
+VolumeVII	{Cohomology and motives IV: schemes}	{Cohen} lifting for {Noetherian} adic algebras, after {Grothendieck}	2026						Paper VII of this series, Theorem B(i) and its proof	no
+VolumeIX	{Cohomology and motives IV: schemes}	Pro-{Tor} comparison and algebraic residue-field lifting, after {Deligne}	2026						Paper IX of this series, Theorem A	no

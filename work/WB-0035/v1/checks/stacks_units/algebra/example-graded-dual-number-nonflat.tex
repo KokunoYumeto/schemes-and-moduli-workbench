@@ -1,0 +1,29 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{example}
+\label{example-graded-dual-number-nonflat}
+All rings are commutative with identity.
+
+For a diagram $A\xrightarrow{\psi}B\xrightarrow{\varphi}C$
+of graded $K$-algebras and a section $w:C\to B$, write
+$v_w:A\otimes_K C\to B$ for the comparison map
+$a\otimes c\mapsto\psi(a)w(c)$. Write
+$A_+=\bigoplus_{n>0}A_n$; augmentation compatibility means
+$\varphi\psi(A_+)=0$.
+
+Let $K=\mathbf F_2$, $A=B=K[e]/(e^2)$ with $e$ in degree one,
+$C=K$, $\psi=\mathrm{id}$, $\varphi(e)=0$, and $u$ the
+constant section. Then $v_u:A\otimes_K K\to A$ is an
+isomorphism. All graded pieces are finite free: their ranks
+are $1,1,0,\ldots$ for $A,B$ and $1,0,0,\ldots$ for $C$.
+Nevertheless $C$ is not flat over $B$.
+\end{example}
+
+\begin{proof}
+Let $I=(e)$. The injection $I\hookrightarrow B$ becomes
+\[
+ I\otimes_B C=I/I^2\longrightarrow B\otimes_B C=C.
+\]
+Its source is one-dimensional over $K$ and its target image is
+zero, because $e$ maps to zero in $C$. Thus tensoring with $C$
+does not preserve this injection. 
+\end{proof}

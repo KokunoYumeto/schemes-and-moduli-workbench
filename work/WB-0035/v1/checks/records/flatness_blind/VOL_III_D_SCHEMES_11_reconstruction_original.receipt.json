@@ -1,0 +1,14 @@
+{
+  "record_type": "first-preservation-receipt",
+  "preserved_at_utc": "2026-11-29T21:32:15.730580+00:00",
+  "model_attribution": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "effort_setting": "not exposed by runtime",
+  "status": "same-model statement-only reconstruction; not human or formal verification",
+  "original_file": "checks/records/flatness_blind/VOL_III_D_SCHEMES_11_reconstruction_original.md",
+  "original_sha256": "e73d168c015ab3fa4cb0bbe50cccfb309b0703b38673b3224698acb93635e1c0",
+  "original_bytes": 29511,
+  "authorized_mathematical_input": "checks/records/VOL_III_D_SCHEMES_11_statement_packet.md",
+  "statement_packet_sha256": "c27ab080fe01a610e0778e05b347cd2e618115a48cc50a2562802e5a4af31e5b",
+  "read_access_declaration": "Before preservation, only the designated statement packet was opened as mathematical input. No literature, source proof, other reconstruction, paper, or central record was inspected. Administrative checkpoint messages contained no mathematical input.",
+  "audit_state": "No subsequent internal audit or source comparison has yet been conducted. The original is to remain unchanged."
+}

@@ -1,0 +1,10 @@
+{
+  "record": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER11_STRICT_PROJECTIVITY_STATEMENT_ONLY.md",
+  "preserved_at_utc": "2026-11-29T21:44:52.499519+00:00",
+  "sha256": "c68d1d14dee647dd15611e6317e6a0978b707cc3b4ea6865b3143688e6669660",
+  "bytes": 10193,
+  "exposure": "Statement-only for the new auxiliary assertion; previously reviewed formal Theorem C and previously opened EGA19.2.3 used; separate worker proof and new manuscript proof unopened; own earlier unverified minimal-free-cover idea disclosed.",
+  "model": "GPT-6 Astra (OpenAI)",
+  "mode": "ChatGPT Pro",
+  "effort": "not exposed"
+}

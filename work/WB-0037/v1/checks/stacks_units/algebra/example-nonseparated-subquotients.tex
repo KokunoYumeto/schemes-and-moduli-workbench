@@ -1,0 +1,24 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{example}
+\label{example-nonseparated-subquotients}
+Let $k$ be a field.
+Even for a homogeneous positive-degree generator, not every module
+quotient is separated. For $R=k[T]$ and $I=(T)$, the nonzero quotient
+$R/(T-1)$ satisfies $I(R/(T-1))=R/(T-1)$.
+Relative Noetherian finiteness also does not imply separatedness of
+arbitrary subquotients over the smaller ring: if
+$A=k[x]_{(x)}$, $B=A[[T]]$ and $M=B$, then an $A$-subquotient of $M$
+is $k(x)$, on which $x$ is invertible.
+\end{example}
+
+\begin{proof}
+The first quotient identifies $T$ with $1$. For the second, take the
+$A$-submodule $A[T]\subset A[[T]]$ and its quotient by $(xT-1)$.
+Evaluation $T\mapsto x^{-1}$ identifies this quotient with
+$A[1/x]=k(x)$. The intersection of its $x$-power multiples is itself.
+The submodule being factored out is only an $A$-submodule of $M$;
+it need not be a $B$-submodule. Thus this example does not contradict
+the Krull-intersection theorem for finite modules over a Noetherian
+ring with the ideal in its Jacobson radical
+Lemma~\ref{algebra-lemma-intersection-powers-ideal-module}(2).
+\end{proof}

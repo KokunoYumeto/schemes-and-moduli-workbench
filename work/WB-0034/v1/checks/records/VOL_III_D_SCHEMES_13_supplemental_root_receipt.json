@@ -1,0 +1,52 @@
+{
+  "completed_at": "2026-11-29T23:13:25.998976+00:00",
+  "root_reads": [
+    {
+      "path": "research_cache/paper13/KolarMichorSlovak_author_edition.pdf",
+      "url": "https://www.mat.univie.ac.at/~michor/kmsbookh.pdf",
+      "scope": "Root complete title and author block and §§14.1–14.12 including all supplied proofs; text7752–7988; classification14.6, vector14.8, transformations14.12. Publisher DOI and official author metadata opened.",
+      "sha256": "0ca36a4a106a6f8998134aebf5fac8c3c2be9c671f0ebfdb99efc86723da0511"
+    },
+    {
+      "path": "research_cache/paper13/NavarroNavarroTejero1610.04559v1/source.tex",
+      "url": "https://arxiv.org/src/1610.04559v1",
+      "scope": "Root title/author block, introduction and full §1 definitions, Theorem1.6 and Proposition1.11 with all supplied proofs; source1–465. DML-CZ journal metadata and final PDF opened separately to confirm2018 publication and theorem numbering. No current status inferred from2016 open questions.",
+      "sha256": "76f93e508a97c3683bd35be06fc5347ef472ef899ea5266fa41ed5482b072aff"
+    },
+    {
+      "path": "source/latex_sources/EGA_FR/source/ega4/ega4-16-fr.tex",
+      "url": "https://www.numdam.org/item/PMIHES_1967__32__5_0/",
+      "scope": "Root full16.1.1–16.1.5,16.3.1–16.3.2,16.3.7. Also read16.2.3 and context but no full-check claim for16.2.2. Original printed p6 actually viewed; corrected transition kernel proved and added as PaperXIII Lemma3.2. Original printed pp14–15 inspected by source auditor, not claimed as root image review.",
+      "sha256": "ee9a17029be6f566b8272246352459d781135b6fecc4cbb1ced86a460b8e23ad"
+    },
+    {
+      "path": "source/stacks/source/algebra.tex",
+      "url": "https://stacks.math.columbia.edu/tag/09CH",
+      "scope": "Root full09CK statement, following explanatory paragraph and generator proof through\\end{proof}; separate read across context continuity. The universal-composition order is a local misprint.",
+      "sha256": "fdbe752528ebb5c0487904cc2655b99710d3dd18c21363ac1363953128123ed4"
+    },
+    {
+      "path": "research_cache/paper13/EGAIV4_physical005.png",
+      "url": "https://www.numdam.org/item/PMIHES_1967__32__5_0/",
+      "scope": "Root actually viewed whole original printed p6, confirming the wrong transition exponent and target augmentation wording; no whole-book image-review claim.",
+      "sha256": "1783b5f67a9e4cdb1e317ab874548673ee00818e48f3af4435595b295f9055db"
+    },
+    {
+      "path": "checks/records/jets_blind/VOL_III_D_SCHEMES_13_original_reconstruction.md",
+      "url": null,
+      "scope": "Root read all578 lines after sealing, in three consecutive full chunks1–195,196–420,421–578. It uses the inverse comparison direction from the manuscript, with consistent corresponding inversions. It independently provesA/B/C and boundary examples, including finite-type local/global strengthening. Self-audit remains a separate gate.",
+      "sha256": "bd7ab14ed0d976752e0236dc952007da2e87eb5c6fb6617319b5cbf41a28f941"
+    }
+  ],
+  "stacks_errata_previous_rows": 15,
+  "stacks_errata_new_rows": 1,
+  "stacks_errata_total_rows": 16,
+  "previous_errata_sha256": "e68eb15bfa3d223a31f894e8f9d2dde1e53693444c3d31341a05f7e3bd2d1a77",
+  "errata_sha256": "5299b16d347d84b49ef47615f819b4a52fe0b11ae2fbeeb1ca3ffd7cbc5a733c",
+  "original_code_copy": {
+    "source": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER13_independent_augmentation.py",
+    "target": "checks/code/VOL_III_D_SCHEMES_finite_jet_action_checks.py",
+    "sha256": "4ed890a175377491d30ba0751031130818b16b3a7df0f790b25cd357eaed92e8"
+  },
+  "publication_gate_complete": false
+}

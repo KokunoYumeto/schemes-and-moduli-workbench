@@ -1,0 +1,29 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{example}
+\label{example-graded-splitting-no-hilbert-bound}
+All rings are commutative with identity.
+
+For a diagram $A\xrightarrow{\psi}B\xrightarrow{\varphi}C$
+of graded $K$-algebras and a section $w:C\to B$, write
+$v_w:A\otimes_K C\to B$ for the comparison map
+$a\otimes c\mapsto\psi(a)w(c)$. Write
+$A_+=\bigoplus_{n>0}A_n$; augmentation compatibility means
+$\varphi\psi(A_+)=0$.
+
+For a graded algebra $D$ with finite-dimensional components
+over a field $K$, its Hilbert series means
+$P_D(T)=\sum_{n\geq0}(\dim_K D_n)T^n$.
+
+Let $K=\mathbf F_2$, $A=C=K$, $B=K[e]/(e^2)$, with $e$ in degree one, and use
+the augmentation $B\to C$ and constant inclusions for
+$\psi,u$. All graded pieces are finite free, but
+$P_B=1+T$ and $P_AP_C=1$. Hence the coefficientwise upper
+bound fails in degree one.
+\end{example}
+
+\begin{proof}
+The constant section splits the augmentation. The only
+positive-degree piece in these three algebras is $B_1=Ke$,
+so the stated Hilbert series follow directly. The map
+$v_u:K\to B$ has image the constants, and is not surjective.
+\end{proof}

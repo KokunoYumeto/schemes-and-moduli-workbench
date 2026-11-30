@@ -1,0 +1,149 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{theorem}
+\label{theorem-topological-projectivity-preservation}
+A topological module over a discrete ring is formally
+projective if continuous linear maps to discrete modules lift
+through every surjection of discrete modules. It is strictly
+formally projective if it has a basis of open submodules with
+projective quotients. These are the discrete-base forms of
+\cite[$0_{\mathrm{IV}}$, 19.2.1 and 19.2.3]{EGAIVone}.
+
+All rings are commutative and unital. A ring with the $J$-adic
+topology is complete and separated when it is the inverse limit
+of its quotients by $J^n$. For a discrete ring $R$, formal
+smoothness of a topological $R$-algebra $S$ means that every
+continuous $R$-algebra map $S\to C/K$, with $C$ discrete and
+$K^2=0$, has a continuous $R$-algebra lift to $C$.
+The test algebra and the square-zero kernel are arbitrary.
+
+Let $A$ be Noetherian, let $I^2=0$, and put $A_0=A/I$.
+Let $B$ be a Noetherian flat $A$-algebra with the $Q$-adic
+topology, and give $B_0=B/IB$ its quotient topology.
+\begin{enumerate}
+\renewcommand{\labelenumi}{(\roman{enumi})}
+\item If $B_0$ is formally projective as a topological
+$A_0$-module, then $B$ is formally projective as a topological
+$A$-module.
+\item If in addition $B$ is complete and separated, and $B_0$
+is strictly formally projective over $A_0$, then $B$ is strictly
+formally projective over $A$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+We prove (i).
+
+For a linearly topologized $R$-module $V$ with a decreasing basis
+$(V_n)$ of open submodules, put
+\[
+ T^i_V(M)=\varinjlim_n\operatorname{Ext}^i_R(V/V_n,M).
+\]
+In particular $T^0_V(M)=\operatorname{Hom}_{R,\mathrm{cont}}(V,M)$
+for $M$ discrete. The module $V$ is formally projective if and
+only if $T^1_V(M)=0$ for every $M$. In one direction the long
+exact sequence of Ext, followed by the exact filtered colimit,
+gives the continuous lifting property. Conversely embed $M$ in
+an injective $R$-module $E$. Surjectivity of
+$T^0_V(E)\to T^0_V(E/M)$ and
+$\operatorname{Ext}^1_R(V/V_n,E)=0$ imply $T^1_V(M)=0$.
+
+For an $A_0$-module $M$, the low-degree change-of-rings exact
+sequence, natural in $B/Q^n$, contains
+\[
+\begin{split}
+0\longrightarrow
+ \operatorname{Ext}^1_{A_0}(B/(IB+Q^n),M)
+ &\longrightarrow\operatorname{Ext}^1_A(B/Q^n,M)\\
+ &\longrightarrow
+ \operatorname{Hom}_{A_0}
+ (\operatorname{Tor}_1^A(B/Q^n,A_0),M).
+\end{split}
+\]
+One obtains this sequence by applying derived Hom to the
+degree-zero truncation of
+$(B/Q^n)\otimes_A^{\mathbf L}A_0$; its degree-minus-one
+cohomology is the displayed Tor module. Flatness of $B$ gives
+\[
+ \operatorname{Tor}_1^A(B/Q^n,A_0)
+   =(IB\cap Q^n)/(IQ^n).
+\]
+Artin--Rees \cite[Tag~00IN]{Stacks} for the
+finite $B$-submodule $IB\subset B$ gives a
+constant $c$ such that $IB\cap Q^{n+c}\subset Q^nIB=IQ^n$.
+Consequently the transition from index $n+c$ to $n$ in this Tor
+system is zero. The filtered colimit of the Hom terms is therefore
+zero. The colimit of the left-hand Ext terms is zero by the
+formal projectivity of $B_0$. Exactness proves
+$T^1_B(M)=0$ whenever $IM=0$.
+
+For an arbitrary $A$-module $M$, both $IM$ and $M/IM$ are
+$A_0$-modules. The long exact sequences of Ext for
+$0\to IM\to M\to M/IM\to0$, followed by filtered colimit,
+give $T^1_B(M)=0$. The criterion just proved gives the desired
+formal projectivity. No finite generation over $A$ has been used.
+
+We prove (ii).
+
+Write $J=QB_0$. The quotient $B_0$ is complete because $B$
+is complete and Noetherian, by \cite[Tag~00MA]{Stacks}.
+Put $V_0=B_0$ and choose successively open submodules
+$V_1\supset V_2\supset\cdots$ of $B_0$, with
+$V_n\subset J^nB_0$ and each $B_0/V_n$ projective over $A_0$.
+The surjections $B_0/V_{n+1}\to B_0/V_n$ split. Put
+$D_{0,n}=\ker(B_0/V_{n+1}\to B_0/V_n)$ for $n\geq0$.
+These modules are projective, so completeness identifies $B_0$, topologically
+and $A_0$-linearly, with a product
+$\prod_{n\geq0}D_{0,n}$ of projective discrete modules, whose
+tail starting at index $n$ maps exactly onto $V_n\subset J^nB_0$.
+This follows by
+choosing a splitting at each step and writing the inverse limit
+of the resulting finite products as the full product.
+
+Every projective $A_0$-module lifts to a projective $A$-module
+by \cite[Tag~07LV]{Stacks}, with no restriction on its rank.
+We use this known nilpotent-lifting theorem here.
+
+Lift each $D_{0,n}$ to $D_n$. Projectivity lifts its specified
+map into $J^nB_0$ through the surjection $Q^nB\to J^nB_0$,
+giving $f_n:D_n\to Q^nB$. Completeness permits the continuous
+$A$-linear sum
+\[
+ h:P=\prod_{n\geq0}D_n\longrightarrow B,
+ \qquad h((x_n))=\sum_{n\geq0}f_n(x_n).
+\]
+Because $I$ is finitely generated,
+$IP=\prod_n ID_n$; hence $P/IP=\prod_nD_{0,n}$ and the
+reduction of $h$ is the chosen isomorphism to $B_0$. The cokernel
+of $h$ equals its product with $I$, and therefore is zero since
+$I^2=0$. Let $T=\ker h$. Flatness of $B$ makes
+$T/IT\to P/IP$ injective. The reduction of $h$ is an
+isomorphism, so $T/IT=0$, and again nilpotence gives $T=0$.
+Thus $h$ is an algebraic isomorphism.
+
+We verify continuity of the inverse rather than assume an open
+mapping theorem. Let $P_{\geq n}$ be a tail of the product. Choose
+$u$ such that $J^uB_0$ lies in the reduction of
+$h(P_{\geq n})$. Artin--Rees gives $r$ such that
+$IB\cap Q^r\subset IQ^u$. Choose $m\geq\max(n,r)$, so that
+$h(P_{\geq m})\subset Q^r$, and then choose $s\geq r$ such
+that $J^sB_0$ lies in the reduction of $h(P_{\geq m})$.
+For $b\in Q^s$ choose $x\in P_{\geq m}$ with
+$b-h(x)\in IB$. This difference also lies in $Q^r$, and hence
+in $IQ^u$. Every $z\in Q^u$ has the same reduction as
+$h(y)$ for some $y\in P_{\geq n}$; since $I^2=0$, this implies
+$Iz\subset h(IP_{\geq n})$. Consequently
+$b\in h(P_{\geq n})$. We have proved
+$Q^s\subset h(P_{\geq n})$, which proves the inverse is
+continuous.
+
+There is also a verification of inverse continuity using part~(i).
+Each continuous coordinate map $B\to B_0\to D_{0,n}$ lifts
+through $D_n\twoheadrightarrow D_{0,n}$ to a continuous
+$A$-linear map $B\to D_n$. Their product is a continuous map
+$U:B\to P$ with $Uh=1+\Delta$, where $\Delta(P)\subset IP$.
+By $A$-linearity and $I^2=0$, one has $\Delta^2=0$.
+Consequently $h^{-1}=(1-\Delta)U$ is continuous.
+The images of the tails form the required open
+submodules, and their quotients are the finite products of the
+projective modules $D_n$.
+\end{proof}

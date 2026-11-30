@@ -1,0 +1,96 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{lemma}
+\label{lemma-adic-cotangent-quotient}
+The ordinary cotangent complex $L_{S/R}$ has cohomological
+degrees at most zero, with $H^0(L_{S/R})=\Omega_{S/R}$ the
+ordinary module of K\"ahler differentials. Write
+\[
+\operatorname{Ext}^i_S(L,N)=\operatorname{Hom}_{D(S)}(L,N[i]),
+\]
+where $D(S)$ is the derived category of $S$-modules.
+
+All rings are commutative and unital. A ring with the $J$-adic
+topology is complete and separated when it is the inverse limit
+of its quotients by $J^n$. For a discrete ring $R$, formal
+smoothness of a topological $R$-algebra $S$ means that every
+continuous $R$-algebra map $S\to C/K$, with $C$ discrete and
+$K^2=0$, has a continuous $R$-algebra lift to $C$.
+The test algebra and the square-zero kernel are arbitrary.
+
+Let $R\to B$ be a map of noetherian rings, give $R$ the discrete
+topology and $B$ the $J$-adic topology, and suppose it is formally
+smooth for these topologies. For every $n\geq1$, put $B_n=B/J^n$.
+Then
+\[
+ L_{B/R}\otimes_B^{\mathbf L}B_n
+ \simeq(\Omega_{B/R}\otimes_B B_n)[0],
+ \qquad \Omega_{B/R}\otimes_B B_n\text{ is projective over }B_n.
+\]
+No finite generation of this projective module is asserted.
+\end{lemma}
+
+\begin{proof}
+We use localization, transitivity and Tor-independent base change
+of the cotangent complex in \cite[Tags~08SF, 08QX, 08QQ]{Stacks}.
+
+Set $P_n=\Omega_{B/R}\otimes_B B_n$. Given a surjection $M\to N$
+of $B_n$-modules, an $R$-derivation $d:B\to N$ kills $J^{n+1}$:
+Leibniz's formula expresses its value on a product of $n+1$ elements
+of $J$ as a sum in $J^nN=0$. The map
+\[
+ B\longrightarrow B_n\ltimes N,\qquad b\longmapsto(\bar b,d(b))
+\]
+is therefore continuous when the square-zero extension on the right
+is discrete. Lift it through $B_n\ltimes M\to B_n\ltimes N$ by formal
+smoothness. Its first coordinate is necessarily $b\mapsto\bar b$,
+so its second coordinate is a lifted $R$-derivation. The representing
+property of $P_n$ proves projectivity.
+
+We calculate the derived fibre at every prime $\mathfrak q\supset J$
+of $B$, with $\mathfrak p=\mathfrak q\cap R$ and
+$\ell=\kappa(\mathfrak q)$. The local map
+$R_{\mathfrak p}\to B_{\mathfrak q}$ is formally smooth for the
+maximal-ideal topology of the target. Indeed a continuous map from
+$B_{\mathfrak q}$ to a discrete square-zero quotient restricts to a
+$J$-adically continuous map from $B$. A lift on $B$ sends every
+element outside $\mathfrak q$ to a unit, because its reduction is a
+unit and the kernel is nilpotent. It extends to $B_{\mathfrak q}$.
+Continuity follows by squaring an ideal killed by the original map.
+
+Let $\widehat R_{\mathfrak p}$ and $\widehat B_{\mathfrak q}$ be the
+maximal-adic completions. Completion preserves this formal
+smoothness by \cite[Tag~07ED]{Stacks}, and
+the resulting map of complete local rings is regular by
+\cite[Tag~07PM]{Stacks}.
+For a noetherian local ring $(T,\mathfrak m)$, flat base change gives
+\[
+ L_{\widehat T/T}\otimes_{\widehat T}^{\mathbf L}T/\mathfrak m
+ \simeq L_{(T/\mathfrak m)/(T/\mathfrak m)}=0,
+\]
+because $\widehat T\otimes_T T/\mathfrak m=T/\mathfrak m$ and
+$T\to\widehat T$ is flat
+\cite[Tags~00MB, 08QQ]{Stacks}.
+Apply this to $R_{\mathfrak p}$ and
+$B_{\mathfrak q}$ and then use transitivity and localization:
+\[
+ L_{B/R}\otimes_B^{\mathbf L}\ell
+ \simeq
+ L_{\widehat B_{\mathfrak q}/\widehat R_{\mathfrak p}}
+       \otimes_{\widehat B_{\mathfrak q}}^{\mathbf L}\ell .
+\]
+The cotangent complex of a regular map of noetherian rings is a flat
+module in degree zero, by Andr\'e's theorem as stated in
+\cite[Theorem~2.10]{BlickleFink2025}. Hence this fibre is
+concentrated in degree zero.
+
+Put $E_n=L_{B/R}\otimes_B^{\mathbf L}B_n$. Its zeroth cohomology
+is $P_n$. Projectivity supplies a map $P_n[0]\to E_n$ inducing the
+identity on $H^0$: represent $E_n$ by a nonpositive complex and lift
+$P_n$ through its degree-zero cycles onto its zeroth cohomology.
+Let $C_n$ be its cone. At every prime of $B_n$ this map becomes an
+isomorphism by the preceding fibre calculation, so all derived
+residue-field fibres of $C_n$ vanish. Neeman's Lemma 2.12
+\cite[p.~527]{Neeman1992} implies $C_n=0$. Thus $E_n\simeq P_n[0]$. No
+finite-generation assumption on the
+projective module or boundedness assumption on its cone is needed.
+\end{proof}

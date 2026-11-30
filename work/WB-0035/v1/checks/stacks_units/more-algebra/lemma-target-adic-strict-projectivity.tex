@@ -1,0 +1,57 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{lemma}
+\label{lemma-target-adic-strict-projectivity}
+All rings are commutative with identity, and finite means
+finitely generated. A topological $A$-module $M$ is formally
+projective if, for every open ideal $J\subset A$, every
+surjection $P\twoheadrightarrow Q$ of arbitrary discrete
+$A/J$-modules and every continuous $A$-linear map $M\to Q$,
+there is a continuous $A$-linear lift $M\to P$.
+This is \cite[0$_{\mathrm{IV}}$, Definition~19.2.1]{EGAIVone}.
+
+Strict formal projectivity means that there are systems
+$(J_\lambda)$ of open ideals of $A$ and $(W_\lambda)$ of
+open $A$-submodules of $M$, indexed together and simultaneously
+cofinal among neighborhoods of zero, such that
+$J_\lambda M\subseteq W_\lambda$ and $M/W_\lambda$ is a
+projective $A/J_\lambda$-module for every $\lambda$;
+see \cite[0$_{\mathrm{IV}}$, 19.2.3]{EGAIVone}.
+
+Let $(A,\mathfrak m)\to(B,\mathfrak n)$ be a local
+homomorphism of Noetherian local rings and let $M$ be a finite
+$B$-module. Give $A$ its $\mathfrak m$-adic topology and $M$
+its $\mathfrak n$-adic topology. The following are equivalent:
+$M$ is $A$-flat; $M$ is formally projective for the specified
+topologies; and $M$ is strictly formally projective.
+More precisely, if these conditions hold, then for every
+$q\geq r\geq1$ there is an open $A$-submodule $W\subset M$
+such that
+\[
+ \mathfrak m^qM\subseteq W\subseteq\mathfrak n^rM,
+ \qquad M/W\text{ is free over }A/\mathfrak m^q.
+\]
+\end{lemma}
+
+\begin{proof}
+Assume $M$ is $A$-flat. Apply
+Lemma~\ref{lemma-cofinal-free-artinian-base} to
+$R=A/\mathfrak m^q$, $S=B/\mathfrak m^qB$ and
+$N=M/\mathfrak m^qM$. Let $W$ be the inverse image of $G$.
+It is open, contains $\mathfrak m^qM$, and satisfies
+\[
+ W\subseteq\mathfrak m^qM+\mathfrak n^rM
+ =\mathfrak n^rM,
+\]
+where the equality uses $q\geq r$ and locality. Its quotient
+is the free $R$-module $N/G$. Taking the pairs of open
+ideals $\mathfrak m^q$ and open submodules $W$ for all
+$q\geq r$ gives simultaneously cofinal systems in the two
+topologies. Their projective quotients are precisely the
+condition called strict formal projectivity in
+\cite[0$_{\mathrm{IV}}$, 19.2.3]{EGAIVone}. That same paragraph proves
+strict formal projectivity implies formal projectivity.
+Theorem~\ref{theorem-target-adic-formal-projectivity} then gives flatness,
+completing the equivalence.
+No compatibility of the chosen free bases as $q$ varies
+is required or asserted.
+\end{proof}

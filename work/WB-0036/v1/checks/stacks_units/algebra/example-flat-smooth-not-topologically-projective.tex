@@ -1,0 +1,35 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{example}
+\label{example-flat-smooth-not-topologically-projective}
+A topological module over a discrete ring is formally
+projective if continuous linear maps to discrete modules lift
+through every surjection of discrete modules. It is strictly
+formally projective if it has a basis of open submodules with
+projective quotients. These are the discrete-base forms of
+\cite[$0_{\mathrm{IV}}$, 19.2.1 and 19.2.3]{EGAIVone}.
+
+All rings are commutative and unital. A ring with the $J$-adic
+topology is complete and separated when it is the inverse limit
+of its quotients by $J^n$. For a discrete ring $R$, formal
+smoothness of a topological $R$-algebra $S$ means that every
+continuous $R$-algebra map $S\to C/K$, with $C$ discrete and
+$K^2=0$, has a continuous $R$-algebra lift to $C$.
+The test algebra and the square-zero kernel are arbitrary.
+
+With discrete topologies, $\mathbf Q$ is a Noetherian flat formally
+smooth $\mathbf Z$-algebra, but is not formally projective as a
+$\mathbf Z$-module.
+\end{example}
+
+\begin{proof}
+Flatness is the usual flatness of localization, and formal
+smoothness follows from formal \`etaleness of localization
+\cite[Tag~04EG]{Stacks}. Every homomorphism $\mathbf Q\to\mathbf Z$ is
+zero: the image of any rational is divisible by every positive
+integer. Therefore $\mathbf Q$ cannot inject into a free $\mathbf Z$-module,
+since every coordinate homomorphism would vanish. A projective module is a
+direct summand of a free module by \cite[Tag~05CF]{Stacks}, so $\mathbf Q$ is
+not
+projective. For discrete modules the continuous lifting property
+is precisely ordinary projectivity.
+\end{proof}

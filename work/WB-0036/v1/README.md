@@ -1,0 +1,7 @@
+# Cohen lifting for Noetherian adic algebras, after Grothendieck
+
+WB-0036, version 1: [hexagon:2611.01485](https://hexagonmath.org/2611.01485), deposited 30 November 2026.
+
+Grothendieck's Montpellier draft asks whether a complete formally smooth Noetherian algebra can be lifted across a square-zero extension of its base. His published EGA theorem treats complete local rings. We prove the general Noetherian adic assertion, with no locality or finite-type assumption: a flat complete lift exists, its isomorphism class is unique, and its automorphisms are derivations into the infinitesimal kernel. Both topological formal projectivity and the stronger projective-quotient condition are preserved. The essential calculation places the cotangent complex in projective degree zero on every adic quotient; finite complete coefficient modules then have no positive obstruction groups. We also separate the two module conditions relevant to the draft, correct a source-target error in its comparison theorem, and identify its established local specializations.
+
+Files: the paper (`cohen_lifting_for_noetherian_adic_algebras_after_grothendieck.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); the writing run's own records for the paper in `checks/` (its check, statement and source tables, its build and record programs, page review and reconstruction records, and the paper's Stacks-format units).

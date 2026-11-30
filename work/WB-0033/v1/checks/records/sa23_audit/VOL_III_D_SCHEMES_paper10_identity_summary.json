@@ -1,0 +1,34 @@
+{
+  "status": "STAGED ONLY; no central records changed",
+  "paper_source": "paper/VOL_III_D_SCHEMES_10_regular_immersions.tex",
+  "paper_sha256": "7a1f841f3478c62eeb347ca397e4fc2c1406aa4553777c17745eaa04b693618c",
+  "source_sha256": "5408b9fd5bd738147379bf3f299435385a16c5e71f533d6e51bf48695d3f0ec5",
+  "identity_rows": 20,
+  "proposed_whole_mathematical_same_ids": [
+    "E:RESEARCH_SA23:SA23-C-3",
+    "E:RESEARCH_SA23:SA23-C-4",
+    "E:RESEARCH_SA23:SA23-C-5",
+    "E:RESEARCH_SA23:SA23-C-7"
+  ],
+  "stack_unit_comparisons": 15,
+  "valid_section_locators": 4,
+  "related_exclusions": 31,
+  "existing_questions": 3,
+  "note_occurrences": 6,
+  "current_numbered_unit_labels": [
+    "koszul-noetherian-characterization",
+    "koszul-ext-module-criterion",
+    "koszul-local-transitivity-counterexample",
+    "koszul-filtered-lifting-boundary",
+    "proposition-known-koszul-quasi",
+    "proposition-known-koszul-permanence",
+    "proposition-known-converse-transitivity",
+    "example-global-regular-nonpermutation",
+    "proposition-finite-prefix-koszul",
+    "example-separated-koszul-polynomial",
+    "proposition-archival-degree-zero"
+  ],
+  "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit",
+  "date": "2026-11-29",
+  "final_publication_gate": "Parent publication gate passed21:02:32UTC at source7a1f841f; this mapping script does not integrate central records"
+}

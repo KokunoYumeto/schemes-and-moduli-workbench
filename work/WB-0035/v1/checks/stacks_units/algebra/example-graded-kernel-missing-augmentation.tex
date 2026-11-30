@@ -1,0 +1,25 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{example}
+\label{example-graded-kernel-missing-augmentation}
+All rings are commutative with identity.
+
+For a diagram $A\xrightarrow{\psi}B\xrightarrow{\varphi}C$
+of graded $K$-algebras and a section $w:C\to B$, write
+$v_w:A\otimes_K C\to B$ for the comparison map
+$a\otimes c\mapsto\psi(a)w(c)$. Write
+$A_+=\bigoplus_{n>0}A_n$; augmentation compatibility means
+$\varphi\psi(A_+)=0$.
+
+Take
+$K=\mathbf F_2$, $A=B=C=K[e]/(e^2)$, with $e$ in degree one, and let both maps
+and the section be the identity. Then $v_u$ is surjective
+but $\ker\varphi\ne\psi(A_+)B$.
+\end{example}
+
+\begin{proof}
+Here $v_u$ is multiplication, which is surjective because
+$1\otimes b$ maps to $b$. On the other hand,
+$\ker\varphi=0$, whereas $\psi(A_+)B=(e)\ne0$.
+The omitted condition would have required $e$ to map to zero
+under $\varphi\psi$; it maps to itself.
+\end{proof}

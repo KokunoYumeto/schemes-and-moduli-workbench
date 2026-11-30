@@ -1,0 +1,45 @@
+% Original text by this volume; CC0-1.0. No Stacks text is copied.
+\begin{example}
+\label{example-kleiman-stalk-obstruction}
+For a sheaf of rings $\mathcal F$, write
+$\mathscr S(\mathcal F)$ for its multiplicative subsheaf of sections
+that are nonzerodivisors on every stalk over their domain.
+For a ringed space $X$, put
+$\mathcal M_X=\mathcal O_X[\mathscr S(\mathcal O_X)^{-1}]$,
+with localization sheafified.
+Let $k$ be infinite, $R=k[x,y]$,
+$N=\bigoplus_{a\in k}R/(x,y-a)$ and $A=R\ltimes N$.
+For $X=\operatorname{Spec} A$ and $\mathfrak p=(x)\ltimes N$,
+\[
+ \mathcal{O}_{X,\mathfrak p}=R_{(x)},\qquad
+ \mathscr{S}(\mathcal{O}_X)_{\mathfrak p}=R_{(x)}^\times,
+ \qquad \mathcal{M}_{X,\mathfrak p}=R_{(x)}\subsetneq k(x,y).
+\]
+In particular the regular germ $x$ is not a locally regular
+denominator germ.
+The square-zero multiplication in $A=R\ltimes N$ is
+$(r,n)(r',n')=(rr',rn'+r'n)$.
+\end{example}
+
+\begin{proof}
+Kleiman's construction on p.~204 takes the direct sum of residue
+fields along maximal ideals containing a nonmaximal prime. Over an
+algebraically closed field the choice $R=k[x,y]$, prime $(x)$,
+is exactly the example above. For an arbitrary infinite $k$ we use
+the rational maximal ideals $(x,y-a)$; the following verifies that
+this subfamily still gives the asserted obstruction.
+
+Every summand of $N$ is killed after localization at $\mathfrak p$
+by $y-a\notin(x)$. An element of the direct sum has finite support,
+so $N_{\mathfrak p}=0$ and $A_{\mathfrak p}=R_{(x)}$.
+A unit germ extends to a unit section on a neighborhood. Conversely,
+represent a germ on a principal neighborhood $D(s)$ by $b/s^n$.
+If its image in $R_{(x)}$ is a nonunit, the polynomial component
+$b_R$ lies in $(x)$, whereas $s_R(0,y)$ is nonzero. Choose
+$a\in k$ with $s_R(0,a)\ne0$, possible because $k$ is infinite.
+The $a$th summand survives after localization at $s$, but $b/s^n$
+kills it. Thus that representative is not locally regular. This
+argument applies to every smaller principal neighborhood as well.
+Only unit germs lie in the denominator stalk, proving all displayed
+equalities. The strict inclusion is witnessed by $1/x$.
+\end{proof}

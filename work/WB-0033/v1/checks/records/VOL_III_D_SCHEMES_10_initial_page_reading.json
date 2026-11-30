@@ -1,0 +1,24 @@
+{
+  "initial_tex_sha256": "a1b7a6615051d6937e80302f3488a26259542f576ed01c058ab8da2031951164",
+  "revised_tex_sha256": "8cbc69528c538b120b6df4e521d46f49a613c56c00413d4e495b0380cfaed823",
+  "initial_pages_actually_viewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "mathematical_statements_changed": false,
+  "corrections": [
+    "Keep each main statement on one page",
+    "Specify opened arXivv2 in exact grade citations",
+    "Remove bibliography verification prose from printed note",
+    "Space archival and section locators"
+  ],
+  "final_build_and_page_viewing_still_required": true
+}

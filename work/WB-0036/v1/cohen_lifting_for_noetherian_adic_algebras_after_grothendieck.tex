@@ -1,0 +1,982 @@
+% Original exposition and deductions, CC0-1.0.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=27mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,enumitem}
+\usepackage[authoryear,round]{natbib}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Cohomology and motives IV: schemes}
+\fancyhead[R]{\small VII. Adic Cohen lifting}
+\fancyfoot[C]{\thepage}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{0.25em}
+\setlist{nosep}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Ext}{\operatorname{Ext}}
+\newcommand{\Tor}{\operatorname{Tor}}
+\newcommand{\Der}{\operatorname{Der}}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\title{Cohen lifting for Noetherian adic algebras,\\
+after Grothendieck\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}\\[0.6em]
+\large Cohomology and motives IV: schemes, VII}
+\author{}
+\date{30 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Grothendieck's Montpellier draft asks whether a complete formally smooth
+Noetherian algebra can be lifted across a square-zero extension of its
+base. His published EGA theorem treats complete local rings. We prove
+the general Noetherian adic assertion, with no locality or finite-type
+assumption: a flat complete lift exists, its isomorphism class is unique,
+and its automorphisms are derivations into the infinitesimal kernel.
+Both topological formal projectivity and the stronger projective-quotient
+condition are preserved. The essential calculation places the cotangent
+complex in projective degree zero on every adic quotient; finite complete
+coefficient modules then have no positive obstruction groups.
+We also separate the two module conditions relevant to the draft, correct a source--target
+error in its comparison theorem, and identify its established local
+specializations.
+\end{abstract}
+
+\section{Grothendieck's Cohen-lifting question}
+
+This seventh paper develops the commutative-algebra part of the volume,
+passing from formal smoothness to infinitesimal lifting of complete
+adic algebras.
+In cote~22, scan~014, Grothendieck reduces the existence of a Cohen
+algebra with prescribed reduction to a square-zero extension of a
+Noetherian base, and says that he does not know whether a solution
+always exists \citep{Grothendieck22}. Definition~4.7 on scan~013
+uses complete Noetherian adic algebras, a topological module condition
+called $P$, and formal smoothness. It imposes neither locality nor
+finite type. The later EGA definition of a Cohen algebra is narrower:
+it concerns flat complete local algebras whose closed fibre is a
+separable field extension of the residue field of the base
+\citep[$0_{\mathrm{IV}}$, 19.8.1]{EGAIVone}.
+The present theorem answers the square-zero question in the draft's
+Noetherian complete adic setting, with both relevant module conditions
+stated explicitly.
+
+All rings are commutative and unital. A ring $B$ with the $J$-adic
+topology is \emph{complete and separated} when
+$B\to\varprojlim_n B/J^n$ is an isomorphism.
+For a discrete ring $R$, \emph{formal smoothness of $B/R$ for the
+$J$-adic topology} means the following: every continuous $R$-algebra
+map $B\to C/K$, where $C$ is discrete and $K^2=0$, has a continuous
+$R$-algebra lift $B\to C$. The test algebra and its kernel are
+arbitrary. An algebraic lift of a map killing $J^s$ automatically
+kills $J^{2s}$.
+
+A topological module over a discrete ring is \emph{formally
+projective} if continuous linear maps to discrete modules lift
+through every surjection of discrete modules. It is \emph{strictly
+formally projective} if it has a basis of open submodules whose
+quotients are projective. These are the exact discrete-base forms of
+EGA 19.2.1 and~19.2.3. The latter condition implies the former.
+The draft's surviving opening does not define its symbol $P$;
+we do not identify these two conditions without proof.
+
+\begin{maintheorem}[Noetherian adic Cohen lifting]
+\label{theorem-noetherian-adic-cohen-lifting}
+Let $A\twoheadrightarrow A_0=A/I$ be a surjection of Noetherian
+rings with $I^2=0$. Let $B_0$ be a Noetherian $A_0$-algebra,
+complete and separated for the $J$-adic topology and formally
+smooth over discrete $A_0$. Then there is a Noetherian flat
+$A$-algebra $B$ with a specified identification $B/IB\simeq B_0$.
+For the inverse image $Q$ of $J$, the algebra $B$ is complete,
+separated, and formally smooth over discrete $A$.
+
+Any two such lifts are $A$-isomorphic by an isomorphism inducing
+the identity on $B_0$. For a fixed lift, the group of its
+$A$-automorphisms inducing that identity is the additive group
+\[
+ \Der_{A_0}\bigl(B_0,I\otimes_{A_0}B_0\bigr).
+\]
+If $B_0$ is formally projective, respectively strictly formally
+projective, as a topological $A_0$-module, then $B$ has the
+corresponding property over $A$.
+\end{maintheorem}
+
+Uniqueness concerns the isomorphism class with specified reduction.
+The displayed derivations measure the possible nonuniqueness of
+an isomorphism. No separability condition on residue fields and no
+finite generation of the differential module are assumed.
+
+The module-preservation part has an independent form which does
+not assume formal smoothness.
+
+\begin{maintheorem}[Preservation of topological projectivity]
+\label{theorem-topological-projectivity-preservation}
+Let $A$ be Noetherian, let $I^2=0$, and put $A_0=A/I$.
+Let $B$ be a Noetherian flat $A$-algebra with the $Q$-adic
+topology, and give $B_0=B/IB$ its quotient topology.
+\begin{enumerate}[label=(\roman*)]
+\item If $B_0$ is formally projective as a topological
+$A_0$-module, then $B$ is formally projective as a topological
+$A$-module.
+\item If in addition $B$ is complete and separated, and $B_0$
+is strictly formally projective over $A_0$, then $B$ is strictly
+formally projective over $A$.
+\end{enumerate}
+\end{maintheorem}
+
+\subsection{Credit and known results}
+
+Grothendieck's complete-local lifting theorem is EGA
+$0_{\mathrm{IV}}$, 19.7.2, pp.~108--109. It allows an arbitrary
+ideal in the maximal ideal of the local base and has no extra
+residue-separability hypothesis. Thus it is stronger in the size
+of the base ideal and narrower in its locality and completeness
+conditions. Remark~19.7.3 distinguishes a noncomplete local lifting
+question; Theorem~A does not claim to settle it.
+
+\citet[\S1.3 and Corollary~4.3]{Perez2008} proves existence of
+smooth liftings of affine Noetherian formal schemes. Her definition
+of smoothness includes pseudo finite type. That result therefore
+covers the corresponding pseudo-finite-type portion of the
+present problem, but does not by itself give its arbitrary
+Noetherian coefficient-algebra form.
+
+The cotangent argument uses established theorems of Andr\'e and
+Neeman, together with the usual cotangent obstruction theorem.
+Andr\'e's criterion for regular maps is used in the exact formulation
+of \citet[Theorem~2.10]{BlickleFink2025}; despite that paper's title,
+this particular theorem applies to arbitrary Noetherian rings.
+Neeman's residue-field detection lemma applies to unbounded complexes,
+without a finite-generation hypothesis
+\citep[Lemma~2.12, p.~527]{Neeman1992}.
+These known results are cited, not re-proved.
+
+\begin{center}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.25\textwidth}>{\raggedright\arraybackslash}p{.31\textwidth}>{\raggedright\arraybackslash}p{.36\textwidth}@{}}
+\toprule
+Question or input & Established source & Contribution used here\\
+\midrule
+Cohen lifting & Grothendieck, cote~22/014; EGA 19.7.2 &
+The complete adic square-zero statement without locality\\[0.3em]
+Affine smooth formal lift & P\'erez Rodr\'iguez, Corollary~4.3 &
+Exact comparison with the pseudo-finite-type case\\[0.3em]
+Regular-map cotangent complex & Andr\'e; Blickle--Fink, Theorem~2.10 &
+Application after completing local rings\\[0.3em]
+Detection by residue fields & Neeman, Lemma~2.12 &
+Descent from the fibres of every adic quotient\\[0.3em]
+Square-zero deformations & Cotangent obstruction theorem, Tag~08SP &
+Vanishing for finite complete coefficients supplies the lift\\[0.3em]
+Topological module condition & EGA 19.2.1 and~19.2.3 &
+Separate preservation proofs for both conditions\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The scope is a ring-theoretic lifting theorem. It does not identify
+an undefined archival symbol, assert effectivity for arbitrary
+preadmissible non-Noetherian bases, or replace formal smoothness
+by flatness. The elementary example in \S\ref{section-archive-comparison}
+shows why the module hypothesis cannot be omitted from the
+module conclusion.
+
+\section{Proof overview}
+
+The existence problem has an obstruction in degree two of the
+cotangent complex. We first show that reduction of that complex
+modulo any power of the ideal of definition is a projective module
+in degree zero. The lifting property gives projectivity of ordinary
+differentials at that level. Completion of local rings, Andr\'e's
+criterion and Neeman's lemma remove all negative cotangent homology.
+
+For a finite module over the complete algebra, its adic quotients
+form a surjective tower. The Hom groups arising from the projective
+cotangent quotients also form a surjective tower. The derived inverse
+limit therefore has no positive cohomology. This kills both the
+existence obstruction and the ambiguity of the isomorphism class.
+The resulting extension is Noetherian, flat and complete; the same
+cotangent calculation proves its adic formal smoothness.
+
+The module assertion uses a different argument. Continuous Hom is
+a filtered colimit over the open quotients. Artin--Rees makes the
+change-of-rings Tor error vanish in this colimit, which proves
+formal projectivity. For the stronger condition, split the quotient
+tower into a product of projective modules, lift those modules,
+and prove that the resulting map onto $B$ has a continuous inverse.
+An algebraic isomorphism alone would not finish that step.
+
+\section{The cotangent complex on adic quotients}
+
+The purpose of this section is to remove higher cotangent homology
+after every adic reduction and identify the remaining module.
+Write $L_{B/R}$ for the ordinary cotangent complex in cohomological
+degrees at most zero, and
+$\Ext^i_B(L,N)=\Hom_{D(B)}(L,N[i])$.
+The module $\Omega_{B/R}=H^0(L_{B/R})$ is the ordinary module of
+K\"ahler differentials. Derived tensor products and inverse limits
+are denoted $\otimes^{\mathbf L}$ and $\mathbf R\varprojlim$.
+
+We use localization and transitivity of the cotangent complex,
+Tags~08SF and~08QX, and its Tor-independent base change,
+Tag~08QQ \citep{Stacks}. Completion of a Noetherian ring is flat
+and completion is exact on its finite modules, Tags~00MA--00MB.
+For complete Noetherian local rings, maximal-adic formal smoothness
+implies regularity, Tag~07PM; formal smoothness passes to
+completions by Tag~07ED.
+
+\begin{lemma}[Flatness of a complete adic algebra]
+\label{lemma-complete-adic-smooth-flat}
+Let $R\to B$ be a map of Noetherian rings. If $B$ is complete
+and separated for the $J$-adic topology and is formally smooth
+over discrete $R$, then $B$ is flat over $R$.
+\end{lemma}
+\begin{proof}
+Completeness gives $J\subset\operatorname{rad}(B)$, the Jacobson
+radical: for $j\in J$
+and $b\in B$, the series $\sum_{r\geq0}(jb)^r$ inverts $1-jb$.
+Let $\mathfrak q$ be a maximal ideal of $B$ and
+$\mathfrak p=\mathfrak q\cap R$. A maximal-adically continuous
+square-zero test on $B_{\mathfrak q}$ restricts to a $J$-adically
+continuous test on $B$, since $J\subset\mathfrak q$.
+Lift that test on $B$. Elements outside $\mathfrak q$ lift to
+units, so the lift extends to $B_{\mathfrak q}$. Its continuity
+follows by squaring a power of $\mathfrak q$ killed by the test
+map. Thus $R_{\mathfrak p}\to B_{\mathfrak q}$ is formally
+smooth for the maximal-adic topology and is flat by
+\citet[Tag~07NP]{Stacks}. Flatness is local on the two rings,
+so $B$ is $R$-flat.
+\end{proof}
+\begin{lemma}[The cotangent complex on each adic quotient]
+\label{lemma-adic-cotangent-quotient}
+Let $R\to B$ be a map of noetherian rings, give $R$ the discrete
+topology and $B$ the $J$-adic topology, and suppose it is formally
+smooth for these topologies. For every $n\geq1$, put $B_n=B/J^n$.
+Then
+\[
+ L_{B/R}\otimes_B^{\mathbf L}B_n
+ \simeq(\Omega_{B/R}\otimes_B B_n)[0],
+ \qquad \Omega_{B/R}\otimes_B B_n\text{ is projective over }B_n.
+\]
+No finite generation of this projective module is asserted.
+\end{lemma}
+\begin{proof}
+Set $P_n=\Omega_{B/R}\otimes_B B_n$. Given a surjection $M\to N$
+of $B_n$-modules, an $R$-derivation $d:B\to N$ kills $J^{n+1}$:
+Leibniz's formula expresses its value on a product of $n+1$ elements
+of $J$ as a sum in $J^nN=0$. The map
+\[
+ B\longrightarrow B_n\ltimes N,\qquad b\longmapsto(\bar b,d(b))
+\]
+is therefore continuous when the square-zero extension on the right
+is discrete. Lift it through $B_n\ltimes M\to B_n\ltimes N$ by formal
+smoothness. Its first coordinate is necessarily $b\mapsto\bar b$,
+so its second coordinate is a lifted $R$-derivation. The representing
+property of $P_n$ proves projectivity.
+
+We calculate the derived fibre at every prime $\mathfrak q\supset J$
+of $B$, with $\mathfrak p=\mathfrak q\cap R$ and
+$\ell=\kappa(\mathfrak q)$. The local map
+$R_{\mathfrak p}\to B_{\mathfrak q}$ is formally smooth for the
+maximal-ideal topology of the target. Indeed a continuous map from
+$B_{\mathfrak q}$ to a discrete square-zero quotient restricts to a
+$J$-adically continuous map from $B$. A lift on $B$ sends every
+element outside $\mathfrak q$ to a unit, because its reduction is a
+unit and the kernel is nilpotent. It extends to $B_{\mathfrak q}$.
+Continuity follows by squaring an ideal killed by the original map.
+
+Let $\widehat R_{\mathfrak p}$ and $\widehat B_{\mathfrak q}$ be the
+maximal-adic completions. Completion preserves this formal
+smoothness by \citep[Tag~07ED]{Stacks}, and
+the resulting map of complete local rings is regular by
+\citep[Tag~07PM]{Stacks}.
+For a noetherian local ring $(T,\mathfrak m)$, flat base change gives
+\[
+ L_{\widehat T/T}\otimes_{\widehat T}^{\mathbf L}T/\mathfrak m
+ \simeq L_{(T/\mathfrak m)/(T/\mathfrak m)}=0,
+\]
+because $\widehat T\otimes_T T/\mathfrak m=T/\mathfrak m$ and
+$T\to\widehat T$ is flat
+\citep[Tags~00MB, 08QQ]{Stacks}.
+Apply this to $R_{\mathfrak p}$ and
+$B_{\mathfrak q}$ and then use transitivity and localization:
+\[
+ L_{B/R}\otimes_B^{\mathbf L}\ell
+ \simeq
+ L_{\widehat B_{\mathfrak q}/\widehat R_{\mathfrak p}}
+       \otimes_{\widehat B_{\mathfrak q}}^{\mathbf L}\ell .
+\]
+The cotangent complex of a regular map of noetherian rings is a flat
+module in degree zero, by Andr\'e's theorem as stated in
+\citet[Theorem~2.10]{BlickleFink2025}. Hence this fibre is
+concentrated in degree zero.
+
+Put $E_n=L_{B/R}\otimes_B^{\mathbf L}B_n$. Its zeroth cohomology
+is $P_n$. Projectivity supplies a map $P_n[0]\to E_n$ inducing the
+identity on $H^0$: represent $E_n$ by a nonpositive complex and lift
+$P_n$ through its degree-zero cycles onto its zeroth cohomology.
+Let $C_n$ be its cone. At every prime of $B_n$ this map becomes an
+isomorphism by the preceding fibre calculation, so all derived
+residue-field fibres of $C_n$ vanish. Neeman's Lemma 2.12
+\citep[p.~527]{Neeman1992} implies $C_n=0$. Thus $E_n\simeq P_n[0]$. No finite-generation assumption on the
+projective module or boundedness assumption on its cone is needed.
+\end{proof}
+
+\section{Vanishing of the finite complete obstruction groups}
+
+We now pass from the individual adic quotients to a finite module
+over the complete algebra.
+\begin{lemma}[Vanishing with complete finite coefficients]
+\label{lemma-complete-coefficients-ext-vanishing}
+Under Lemma~\ref{lemma-adic-cotangent-quotient}, assume $B$ is separated and complete
+for its $J$-adic topology. For every finite $B$-module $N$,
+\[
+ \operatorname{Ext}^i_B(L_{B/R},N)=0\qquad(i>0).
+\]
+\end{lemma}
+\begin{proof}
+By \citet[Tag~00MA]{Stacks}, a finite module over a Noetherian
+complete adic ring is complete:
+$N=\varprojlim_nN/J^nN$. The transition maps are surjective, so this
+limit also computes the derived limit. Derived Hom in its second
+variable preserves derived limits because it is a right adjoint.
+Lemma~\ref{lemma-adic-cotangent-quotient} and
+derived restriction--extension adjunction give
+\[
+\begin{split}
+ \mathbf R\operatorname{Hom}_B(L_{B/R},N)
+ &\simeq \mathbf R\varprojlim_n
+       \mathbf R\operatorname{Hom}_B(L_{B/R},N/J^nN)\\
+ &\simeq \mathbf R\varprojlim_n
+       \operatorname{Hom}_{B_n}(P_n,N/J^nN)[0].
+\end{split}
+\]
+The Hom transition maps are surjective. An element at level $n$
+is a derivation $B\to N/J^nN$; view this target as a
+$B_{n+1}$-module and lift the corresponding map from the projective
+module $P_{n+1}$ through $N/J^{n+1}N\to N/J^nN$.
+This countable tower has surjective transition maps and hence is
+Mittag--Leffler. By \citet[Tag~091D]{Stacks}, its derived limit is
+concentrated in degree zero, proving the assertion.
+\end{proof}
+
+\section{Preserving the topological module conditions}
+
+We begin with the product statements used in Grothendieck's
+scan~011. They explain both the role of countability and the
+absence of a finite-rank hypothesis.
+
+\begin{proposition}[Known tensor and product criteria]
+\label{proposition-known-tensor-product-criteria}
+For any ring $R$ and finitely presented $R$-module $M$, the
+canonical map
+\[
+ M\otimes_R\prod_{\alpha}P_\alpha
+    \longrightarrow\prod_{\alpha}(M\otimes_RP_\alpha)
+\]
+is an isomorphism for every family of $R$-modules.
+If $R$ is coherent, every product of flat $R$-modules is flat;
+in particular this holds when $R$ is Noetherian.
+\end{proposition}
+
+The first assertion is \citet[Tag~059K]{Stacks}. The second is
+Chase's product criterion, in \citet[Tag~05CZ]{Stacks}.
+These established statements include the two assertions on
+Grothendieck's scan~011; they need no new proof.
+
+\begin{corollary}[Countable projective towers]
+\label{corollary-countable-projective-tower-flat}
+Let $R$ be coherent and let $(P_n)_{n\geq0}$ be an inverse system
+of projective $R$-modules with surjective transition maps. Then
+its inverse limit is flat. More precisely, choices of splittings
+give a topological isomorphism
+\[
+ \varprojlim_nP_n\simeq P_0\times
+       \prod_{n\geq0}\ker(P_{n+1}\to P_n),
+\]
+where the quotients $P_n$ and the product factors are discrete.
+The same conclusion holds for a directed inverse system with a
+countable cofinal subsystem and surjective transition maps.
+\end{corollary}
+\begin{proof}
+Each surjection splits because its target is projective. Its
+kernel is a projective direct summand of its source. Choose the
+splittings successively. They identify every finite initial tower
+with the corresponding finite product, compatibly with the
+transition maps. Passing to the inverse limit gives the displayed
+product and its product topology. Proposition~\ref{proposition-known-tensor-product-criteria}
+gives flatness. A countable cofinal directed subsystem can be
+replaced by an increasing cofinal sequence, which gives the last
+assertion. This is the countable splitting argument on scan~011.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~B(i)]
+For a linearly topologized $R$-module $V$ with a decreasing basis
+$(V_n)$ of open submodules, put
+\[
+ T^i_V(M)=\varinjlim_n\operatorname{Ext}^i_R(V/V_n,M).
+\]
+In particular $T^0_V(M)=\operatorname{Hom}_{R,\mathrm{cont}}(V,M)$
+for $M$ discrete. The module $V$ is formally projective if and
+only if $T^1_V(M)=0$ for every $M$. In one direction the long
+exact sequence of Ext, followed by the exact filtered colimit,
+gives the continuous lifting property. Conversely embed $M$ in
+an injective $R$-module $E$. Surjectivity of
+$T^0_V(E)\to T^0_V(E/M)$ and
+$\operatorname{Ext}^1_R(V/V_n,E)=0$ imply $T^1_V(M)=0$.
+
+For an $A_0$-module $M$, the low-degree change-of-rings exact
+sequence, natural in $B/Q^n$, contains
+\[
+\begin{split}
+0\longrightarrow
+ \operatorname{Ext}^1_{A_0}(B/(IB+Q^n),M)
+ &\longrightarrow\operatorname{Ext}^1_A(B/Q^n,M)\\
+ &\longrightarrow
+ \operatorname{Hom}_{A_0}
+ (\operatorname{Tor}_1^A(B/Q^n,A_0),M).
+\end{split}
+\]
+One obtains this sequence by applying derived Hom to the
+degree-zero truncation of
+$(B/Q^n)\otimes_A^{\mathbf L}A_0$; its degree-minus-one
+cohomology is the displayed Tor module. Flatness of $B$ gives
+\[
+ \operatorname{Tor}_1^A(B/Q^n,A_0)
+   =(IB\cap Q^n)/(IQ^n).
+\]
+Artin--Rees \citep[Tag~00IN]{Stacks} for the
+finite $B$-submodule $IB\subset B$ gives a
+constant $c$ such that $IB\cap Q^{n+c}\subset Q^nIB=IQ^n$.
+Consequently the transition from index $n+c$ to $n$ in this Tor
+system is zero. The filtered colimit of the Hom terms is therefore
+zero. The colimit of the left-hand Ext terms is zero by the
+formal projectivity of $B_0$. Exactness proves
+$T^1_B(M)=0$ whenever $IM=0$.
+
+For an arbitrary $A$-module $M$, both $IM$ and $M/IM$ are
+$A_0$-modules. The long exact sequences of Ext for
+$0\to IM\to M\to M/IM\to0$, followed by filtered colimit,
+give $T^1_B(M)=0$. The criterion just proved gives the desired
+formal projectivity. No finite generation over $A$ has been used.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~B(ii)]
+Write $J=QB_0$. The quotient $B_0$ is complete because $B$
+is complete and Noetherian, by \citet[Tag~00MA]{Stacks}.
+Put $V_0=B_0$ and choose successively open submodules
+$V_1\supset V_2\supset\cdots$ of $B_0$, with
+$V_n\subset J^nB_0$ and each $B_0/V_n$ projective over $A_0$.
+The surjections $B_0/V_{n+1}\to B_0/V_n$ split. Put
+$D_{0,n}=\ker(B_0/V_{n+1}\to B_0/V_n)$ for $n\geq0$.
+These modules are projective, so completeness identifies $B_0$, topologically
+and $A_0$-linearly, with a product
+$\prod_{n\geq0}D_{0,n}$ of projective discrete modules, whose
+tail starting at index $n$ maps exactly onto $V_n\subset J^nB_0$.
+This follows by
+choosing a splitting at each step and writing the inverse limit
+of the resulting finite products as the full product.
+
+Every projective $A_0$-module lifts to a projective $A$-module
+by \citet[Tag~07LV]{Stacks}, with no restriction on its rank.
+We use this known nilpotent-lifting theorem here.
+
+Lift each $D_{0,n}$ to $D_n$. Projectivity lifts its specified
+map into $J^nB_0$ through the surjection $Q^nB\to J^nB_0$,
+giving $f_n:D_n\to Q^nB$. Completeness permits the continuous
+$A$-linear sum
+\[
+ h:P=\prod_{n\geq0}D_n\longrightarrow B,
+ \qquad h((x_n))=\sum_{n\geq0}f_n(x_n).
+\]
+Because $I$ is finitely generated,
+$IP=\prod_n ID_n$; hence $P/IP=\prod_nD_{0,n}$ and the
+reduction of $h$ is the chosen isomorphism to $B_0$. The cokernel
+of $h$ equals its product with $I$, and therefore is zero since
+$I^2=0$. Let $T=\ker h$. Flatness of $B$ makes
+$T/IT\to P/IP$ injective. The reduction of $h$ is an
+isomorphism, so $T/IT=0$, and again nilpotence gives $T=0$.
+Thus $h$ is an algebraic isomorphism.
+
+We verify continuity of the inverse rather than assume an open
+mapping theorem. Let $P_{\geq n}$ be a tail of the product. Choose
+$u$ such that $J^uB_0$ lies in the reduction of
+$h(P_{\geq n})$. Artin--Rees gives $r$ such that
+$IB\cap Q^r\subset IQ^u$. Choose $m\geq\max(n,r)$, so that
+$h(P_{\geq m})\subset Q^r$, and then choose $s\geq r$ such
+that $J^sB_0$ lies in the reduction of $h(P_{\geq m})$.
+For $b\in Q^s$ choose $x\in P_{\geq m}$ with
+$b-h(x)\in IB$. This difference also lies in $Q^r$, and hence
+in $IQ^u$. Every $z\in Q^u$ has the same reduction as
+$h(y)$ for some $y\in P_{\geq n}$; since $I^2=0$, this implies
+$Iz\subset h(IP_{\geq n})$. Consequently
+$b\in h(P_{\geq n})$. We have proved
+$Q^s\subset h(P_{\geq n})$, which proves the inverse is
+continuous.
+
+There is also a verification of inverse continuity using part~(i).
+Each continuous coordinate map $B\to B_0\to D_{0,n}$ lifts
+through $D_n\twoheadrightarrow D_{0,n}$ to a continuous
+$A$-linear map $B\to D_n$. Their product is a continuous map
+$U:B\to P$ with $Uh=1+\Delta$, where $\Delta(P)\subset IP$.
+By $A$-linearity and $I^2=0$, one has $\Delta^2=0$.
+Consequently $h^{-1}=(1-\Delta)U$ is continuous.
+The images of the tails form the required open
+submodules, and their quotients are the finite products of the
+projective modules $D_n$.
+\end{proof}
+
+\section{Existence, uniqueness and automorphisms}
+
+The obstruction calculation constructs a square-zero lift; flatness
+and completeness then put that lift in the category of Theorem~A.
+\begin{proof}[Proof of Theorem~A]
+Lemma~\ref{lemma-complete-adic-smooth-flat} gives the $A_0$-flatness
+of $B_0$.
+
+Put $N=I\otimes_{A_0}B_0$, a finite $B_0$-module, and specify
+$c:I\to N$ by $i\mapsto i\otimes1$. The square-zero extension
+theorem for the cotangent complex
+\citep[Tag~08SP]{Stacks} places the obstruction
+to an $A$-algebra extension
+\[
+ 0\longrightarrow N\longrightarrow B\longrightarrow B_0
+       \longrightarrow0
+\]
+inducing $c$ in $\operatorname{Ext}^2_{B_0}(L_{B_0/A_0},N)$.
+This group vanishes by Lemma~\ref{lemma-complete-coefficients-ext-vanishing}, so an extension
+exists. Its image $IB$ is exactly $N$, since multiplication by
+elements of $B$ supplies all $B_0$-multiples of $i\otimes1$.
+The map
+\[
+ I\otimes_A B=I\otimes_{A_0}B_0=N\longrightarrow B
+\]
+is injective. Thus $\operatorname{Tor}_1^A(A_0,B)=0$.
+Together with flatness of $B_0$ over $A_0$, the known nilpotent
+flatness criterion, \citet[Tag~051C]{Stacks}, proves $A$-flatness
+of $B$.
+
+The ring $B$ is noetherian: the image of an ideal in $B_0$ is
+finitely generated, and its intersection with $N$ is a submodule
+of a finite module over the noetherian ring $B_0$. Lifts of
+generators of the image, together with generators of that
+intersection, generate the original ideal.
+
+On $N$, the $Q$-adic module topology is the $J$-adic
+one, since $N^2=0$, and is complete. Exactness of completion on
+finite modules over the noetherian ring $B$ (Artin--Rees)
+\citep[Tag~00MA]{Stacks}, applied
+to the extension sequence, gives
+$0\to N\to\widehat B\to B_0\to0$. The comparison from the
+original sequence has identity end maps, so
+$B\to\widehat B$ is an isomorphism. This proves separation
+and completeness.
+
+We verify formal smoothness. Let $M$ be any $B$-module killed by
+a power of $Q$. Both $IM$ and $M/IM$ are
+$B_0$-modules killed by a power of $J$. Flat base change, using
+$A$-flatness of $B$, identifies
+\[
+ L_{B/A}\otimes_B^{\mathbf L}B_0\simeq L_{B_0/A_0}.
+\]
+Lemma~\ref{lemma-adic-cotangent-quotient} and adjunction imply
+$\operatorname{Ext}^1_B(L_{B/A},IM)=0$ and
+$\operatorname{Ext}^1_B(L_{B/A},M/IM)=0$.
+The long exact sequence gives
+$\operatorname{Ext}^1_B(L_{B/A},M)=0$.
+
+This is the required lifting test. For a continuous $A$-map
+$u:B\to C/K$ with $C$ discrete and $K^2=0$, pull back
+$C\to C/K$ along $u$. The resulting square-zero $A$-algebra
+extension of $B$ has kernel $K$, killed as a $B$-module by a power
+of $Q$. Its class in
+$\operatorname{Ext}^1_B(L_{B/A},K)$ vanishes, so it splits as an
+$A$-algebra and yields a lift to $C$. If $u$ kills
+$Q^s$, the lift kills $Q^{2s}$ and is
+continuous. Hence $B$ is formally smooth for the required topology.
+
+The additional assertion about topological formal projectivity
+follows from Theorem~B(i). The stronger projective-quotient
+formulation follows from Theorem~B(ii).
+Finally the extension theorem classifies isomorphism classes by
+$\operatorname{Ext}^1_{B_0}(L_{B_0/A_0},N)$, which vanishes,
+and automorphisms by
+$\operatorname{Ext}^0_{B_0}(L_{B_0/A_0},N)
+=\operatorname{Der}_{A_0}(B_0,N)$.
+Any $A$-automorphism inducing the identity on $B_0$ fixes $N=IB$
+pointwise: on $i b$ it acts as $i(b+n)=ib$ because $I N=0$.
+Thus the cited extension automorphisms are exactly the automorphisms
+asserted in Theorem~A. The isomorphisms preserve inverse images of $J$, hence are
+continuous. These derivations are continuous for the $J$-adic
+topology on $N$ because $d(J^{r+1})\subset J^rN$.
+This also specifies the topological ambiguity.
+\end{proof}
+
+\section{The comparison statements in the archive}
+\label{section-archive-comparison}
+
+The preceding theorem addresses the infinitesimal existence problem.
+We now isolate the comparison assertions beside it in scans~010--016.
+This also makes the source--target correction mathematically explicit.
+
+\begin{lemma}[A nilpotent flat-target comparison]
+\label{lemma-nilpotent-flat-target-isomorphism}
+Let $R$ be a ring, let $I\subset R$ be nilpotent, and let
+$u:M\to N$ be a map of $R$-modules. If $N$ is flat over $R$
+and $u$ induces an isomorphism $M/IM\to N/IN$, then $u$ is
+an isomorphism. No finite-generation assumption is needed.
+\end{lemma}
+\begin{proof}
+The cokernel $C$ satisfies $C=IC$ and hence is zero by nilpotence.
+With $T=\ker u$, the exact sequence
+$0\to T\to M\to N\to0$ and flatness of $N$ give an injection
+$T/IT\to M/IM$. Its image is the kernel of the assumed isomorphism,
+so $T/IT=0$. Nilpotence again gives $T=0$.
+\end{proof}
+
+\begin{proposition}[Complete adic comparison]
+\label{proposition-complete-adic-flat-target-comparison}
+Let $R$ be a linearly topologized ring with a basis
+$(I_\lambda)$ of open ideals contained in an open topologically
+nilpotent ideal $I$, meaning that every open ideal contains a
+power of $I$. Let $B,C$ be complete separated adic
+$R$-algebras, with continuous structure maps, and suppose all
+$I_\lambda B$ and $I_\lambda C$ are closed. Let
+$u:B\to C$ be a continuous $R$-algebra map.
+Write $B_\lambda=B/I_\lambda B$, $C_\lambda=C/I_\lambda C$,
+and $u_0:B/IB\to C/IC$. Then $u$ is a topological isomorphism
+if and only if every $u_\lambda$ is bijective and $u_0$ is a
+homeomorphism for the quotient topologies. Equivalently, every
+associated-graded map
+$\operatorname{gr}_{I/I_\lambda}(u_\lambda)$ is bijective and
+$u_0$ is a homeomorphism. These conditions are also equivalent
+to bijectivity of $u$ together with $u_0$ being a homeomorphism.
+If each $C_\lambda$
+is flat over $R/I_\lambda$, then $u$ is a topological isomorphism
+if and only if $u_0$ is a homeomorphism.
+\end{proposition}
+\begin{proof}
+First, $B\to\varprojlim_\lambda B_\lambda$ is an algebraic
+isomorphism. Injectivity follows from continuity of $R\to B$:
+for every power $Q^n$ of an ideal of definition of $B$, some
+$I_\lambda B$ is contained in $Q^n$. For surjectivity, choose a
+decreasing sequence $I_{\lambda_n}$ with
+$I_{\lambda_n}B\subset Q^n$ and representatives $b_n$ of the
+corresponding components of a compatible family. They form a
+$Q$-adic Cauchy sequence, with a limit $b\in B$.
+For a fixed $\lambda$, compare $b_n$ with a representative at an
+index refining both $\lambda_n$ and $\lambda$. The comparison
+shows that $b$ is in the closure of the required coset modulo
+$I_\lambda B$; closedness gives that coset itself. Thus $b$
+represents the entire family. The same argument applies to $C$.
+Consequently bijectivity of all $u_\lambda$ implies algebraic
+bijectivity of $u$.
+
+It remains to check its inverse topology. Let $Q^m$ be an open
+ideal of $B$. Since $u_0$ is a homeomorphism, there is an open
+ideal $V$ of $C$ such that
+$u^{-1}(V)\subset Q^m+IB$. Topological nilpotence and continuity
+give $I^aB\subset Q^m$ for some $a$. Hence
+\[
+ u^{-1}(V^a)=\bigl(u^{-1}(V)\bigr)^a
+       \subset (Q^m+IB)^a\subset Q^m+I^aB=Q^m.
+\]
+The ideal $V^a$ is open because $C$ is adic. Thus $u^{-1}$ is
+continuous. The converse is immediate by passing to quotients.
+
+Since $I/I_\lambda$ is nilpotent, its filtrations on
+$B_\lambda$ and $C_\lambda$ are finite. An isomorphism of their
+associated graded modules gives an isomorphism at every filtration
+step, by induction on the short exact sequences of consecutive
+steps. This proves the additional equivalence.
+
+Finally $I/I_\lambda$ is nilpotent in $R/I_\lambda$.
+Apply Lemma~\ref{lemma-nilpotent-flat-target-isomorphism} to
+$u_\lambda$ over that ring: its reduction is $u_0$ and its
+target is flat. This proves the last assertion.
+\end{proof}
+
+This is a precise version of the assertion on scan~010. It keeps
+the closedness, completeness and quotient-topology hypotheses
+which that leaf invokes. Its source begins in the middle of a
+statement, so no missing preceding words are asserted to have
+been recovered.
+
+\begin{example}[The source--target error in Theorem~4.6]
+\label{example-archive-cohen-comparison-source-target}
+In the literal version of Theorem~4.6(ii) on scan~012, the
+conditions of formal smoothness, property $P$, and flatness of
+the reductions are imposed again on the source $B$, while they
+are claimed equivalent to a comparison $u:B\to C$ being an
+isomorphism. This implication is false even for Artinian rings.
+\end{example}
+\begin{proof}
+Take $R=B=\QQ[\epsilon]/(\epsilon^2)$, $I=(\epsilon)$,
+$C=\QQ$, and let $u$ be the quotient. Give all rings their
+discrete topology. The identity $R\to B$ is formally smooth;
+$B$ is a free $R$-module, satisfying both explicit projectivity
+conditions; and all its reductions over the corresponding base
+reductions are flat. The reduced comparison $u_0$ is the identity
+of $\QQ$, but $u$ has nonzero kernel $(\epsilon)$.
+The nilpotent topologies are complete, and all relevant ideals
+are closed, so no missing completeness condition repairs this
+literal implication.
+\end{proof}
+
+The precise flat-target repair is
+Proposition~\ref{proposition-complete-adic-flat-target-comparison}.
+It matches the occurrence of $C$ in the draft's proof and its
+added isomorphism condition. The historical symbol $P$ still
+needs its missing definition before a complete literal equivalence
+involving that symbol can be assigned a meaning.
+
+\begin{example}[Flatness is not topological projectivity]
+\label{example-flat-smooth-not-topologically-projective}
+With discrete topologies, $\QQ$ is a Noetherian flat formally
+smooth $\ZZ$-algebra, but is not formally projective as a
+$\ZZ$-module.
+\end{example}
+\begin{proof}
+Flatness is the usual flatness of localization, and formal
+smoothness follows from formal \`etaleness of localization
+\citep[Tag~04EG]{Stacks}. Every homomorphism $\QQ\to\ZZ$ is
+zero: the image of any rational is divisible by every positive
+integer. Therefore $\QQ$ cannot inject into a free $\ZZ$-module,
+since every coordinate homomorphism would vanish. A projective
+module is a direct summand of a free module, so $\QQ$ is not
+projective. For discrete modules the continuous lifting property
+is precisely ordinary projectivity.
+\end{proof}
+
+\subsection{Completed base change and the Noetherian hypothesis}
+
+Scan~014 says that Cohen algebras are stable under completed tensor
+base change. The Noetherian requirement in its definition needs
+an extra hypothesis in this assertion. Non-Noetherian tensor products
+of fields are classical: \citet[\S1, p.~235]{MagarianMott1972}
+give an explicit positive-characteristic example. The following
+characteristic-zero example puts the failure within the formally
+smooth class used here.
+
+\begin{example}[A non-Noetherian completed tensor product]
+\label{example-cohen-base-change-nonnoetherian}
+Let $k=\QQ$ and $K=k(t_1,t_2,\ldots)$, a rational function field
+in countably many algebraically independent variables. With discrete
+topologies, $B=K$ is a Noetherian complete formally smooth
+$k$-algebra satisfying both topological module conditions. The
+same holds for the base extension $A'=K$. Nevertheless,
+\[
+ B\widehat\otimes_k A'=K\otimes_k K
+\]
+is not Noetherian. Thus unrestricted completed base change need
+not stay within the draft's category of Cohen algebras.
+\end{example}
+\begin{proof}
+The field extension is formally smooth by
+\citet[Tag~0321]{Stacks}; the module conditions hold because a
+vector space is free. The tensor-product topology is discrete,
+so completion leaves the tensor product unchanged. Put
+$\delta_i=t_i\otimes1-1\otimes t_i$ and
+$H_n=(\delta_1,\ldots,\delta_n)$. For each $n$, the derivation
+$\partial_{t_{n+1}}:K\to K$ gives a ring map
+\[
+ \phi_n:K\otimes_kK\longrightarrow K[\epsilon]/(\epsilon^2),
+ \qquad
+ a\otimes b\longmapsto ab+\epsilon a\partial_{t_{n+1}}b.
+\]
+The quotient rule defines the derivation on every rational function,
+and Leibniz's rule proves multiplicativity. The map kills $H_n$
+but sends $\delta_{n+1}$ to $-\epsilon\ne0$.
+Hence $H_n\subsetneq H_{n+1}$ for every $n$, disproving
+Noetherianness.
+\end{proof}
+
+\begin{corollary}[The Noetherian condition for completed base change]
+\label{corollary-cohen-base-change-noetherian-fibre}
+Let $A\to A'$ be a map of Noetherian rings, given discrete
+topologies. Let $B$ be a Noetherian $A$-algebra, complete and
+separated for its $J$-adic topology and formally smooth over $A$.
+Assume that $(B/J)\otimes_A A'$ is Noetherian. Then
+\[
+ B'=\varprojlim_n \bigl((B/J^n)\otimes_A A'\bigr)
+\]
+is a Noetherian complete adic algebra, flat and formally smooth
+over $A'$. If $B$ is formally projective, respectively strictly
+formally projective, as a topological $A$-module, then $B'$ has
+the corresponding property over $A'$. The Noetherian tensor
+hypothesis holds, in particular, when $A'$ is of finite type over $A$.
+It is also necessary for the displayed completed tensor product
+to be Noetherian.
+\end{corollary}
+\begin{proof}
+Put $D=B\otimes_A A'$ and $H=JD$. The ideal $H$ is finitely
+generated because $J$ is, and $D/H=(B/J)\otimes_A A'$ is
+Noetherian by hypothesis. Thus its completion $B'$ is Noetherian
+and complete for $HB'$, by \citet[Tag~05GH]{Stacks}.
+Conversely, $B'/HB'=D/H$ by Tag~05GG, so Noetherianness of
+$B'$ implies that of the stipulated tensor product.
+Adic formal smoothness passes first to $D$ by Tag~07EG and then
+to its completion by Tag~07ED. Lemma~\ref{lemma-complete-adic-smooth-flat}
+gives flatness over $A'$. Both module properties pass to the
+tensor-product topology and to completion by EGA
+$0_{\mathrm{IV}}$, 19.2.5(ii) and~(i), respectively
+\citep{EGAIVone}. In the present discrete-base setting that
+tensor-product topology is exactly the $H$-adic topology.
+Finally, if $A'$ is of finite type over $A$, then
+$(B/J)\otimes_A A'$ is of finite type over the Noetherian ring
+$B/J$, hence is Noetherian.
+\end{proof}
+
+For Noetherian local algebras over a field, the analogous criterion
+in terms of the tensor product of their residue fields is
+\citet[Lemma~3.3]{Tabaa2020}. The corollary above combines the
+general completion criterion with the established formal-smoothness
+and topological-module base-change theorems.
+
+\subsection{Local specialization and exact limits}
+
+The regular-sequence argument on scan~015 has the following
+precise form, using the established flatness criteria cited below.
+
+\begin{corollary}[Projective quotients over an Artinian local base]
+\label{corollary-artinian-base-regular-sequence-projective-quotients}
+Let $(A,\mathfrak m)\to(B,\mathfrak n)$ be a flat local map
+of Noetherian local rings, with $A$ Artinian. Suppose that
+$x_1,\ldots,x_r\in B$ reduce to a regular sequence whose ideal
+in $B/\mathfrak mB$ is primary for its maximal ideal.
+Then, for every $s\geq1$,
+\[
+ B/(x_1^s,\ldots,x_r^s)
+\]
+is a free $A$-module, of possibly infinite rank. The ideals
+$(x_1^s,\ldots,x_r^s)$ form a basis of open submodules for
+the maximal-adic topology of $B$. In particular $B$ is strictly
+formally projective over discrete $A$. Completeness of $B$ is
+not needed for this assertion.
+\end{corollary}
+\begin{proof}
+Positive powers of a regular sequence are regular,
+\citet[Tag~07DV]{Stacks}. The fibre regular-sequence flatness
+criterion, Tag~00MG, therefore makes every displayed quotient
+$A$-flat. Flat modules over an Artinian local ring are free,
+without a rank restriction, by Tag~051G.
+Put $H=(x_1,\ldots,x_r)$. Since $\mathfrak mB$ is nilpotent,
+it is contained in $\sqrt H$. The parameter hypothesis therefore
+gives $\sqrt H=\mathfrak n$, so the $H$-adic and maximal-adic
+topologies coincide. Finally
+\[
+ H^{r(s-1)+1}\subset (x_1^s,\ldots,x_r^s)\subset H^s.
+\]
+The first inclusion follows because each monomial of total
+degree $r(s-1)+1$ has an exponent at least $s$.
+These inclusions prove cofinality and hence the assertion about
+the topology. This completes exactly the projective-quotient
+step in the draft's Artinian reduction.
+\end{proof}
+
+Theorem~A includes the square-zero complete-local case of EGA
+19.7.2. The local fibre criterion alongside it is also known:
+for a local map of Noetherian local rings $R\to S$, maximal-adic
+formal smoothness is equivalent to flatness together with
+maximal-adic formal smoothness of
+$S\otimes_R\kappa(\mathfrak m_R)$ over the residue field
+\citep[Tag~07NQ]{Stacks}. This identifies the local mathematical
+core of scans~015--016 without the temporary
+residue-separability restriction.
+
+Finite nilpotent extensions can be handled by applying Theorem~A
+successively to their square-zero layers: if $I^d=0$, the maps
+$A/I^{r+1}\to A/I^r$ have square-zero kernels for $r\geq1$.
+At every step the lifted algebra remains Noetherian, complete,
+flat and formally smooth, so the next application is justified.
+This observation makes
+no assertion about effectivity of an infinite tower over an
+arbitrary preadmissible base. The noncomplete local question in
+EGA 19.7.3 is likewise outside the complete adic hypothesis:
+without completeness, a finite coefficient module need not equal
+its inverse limit of adic quotients, and the obstruction-vanishing
+argument in \S4 no longer applies.
+The undefined module symbol in the draft is a documentary limit;
+it is not a missing step in either explicit module theorem above.
+
+\section*{Method and records}
+
+This paper is AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode,
+on 29 November 2026.
+A separate instance of the same model independently reconstructed
+both main theorems from their statements, using independently consulted
+published inputs and without access to the proofs in this paper.
+Another instance read the complete manuscript as an expert and as
+a newcomer, with targeted confirmation of the final corrections.
+These are same-model mathematical checks, not formal verification.
+Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page; the citations of EGA were checked against the French edition of the EGA, FGA and SGA site
+\url{https://kokunoyumeto.github.io/ega-fga-sga/}.
+No human has checked it. The supporting records are available
+through \url{\workbenchurl}; the permanent record address is
+\url{\recordurl}. Our text is dedicated to the public domain
+under CC0~1.0. The cited authors retain their own rights.
+
+\begin{thebibliography}{}
+
+\bibitem[Blickle and Fink, 2025]{BlickleFink2025}
+Blickle, M. and Fink, D. (2025).
+\newblock {$L$}-smooth factorization for {Noetherian} {$F$}-finite rings.
+\newblock arXiv:2501.09437v1.
+\newblock Theorem 2.10, attributed there to Andr{\'e}.
+
+\bibitem[Grothendieck, nd]{Grothendieck22}
+Grothendieck, A. (n.d.).
+\newblock Montpellier manuscripts, cote 22.
+\newblock Scans 010--016; printed pages 9--15.
+
+\bibitem[Grothendieck and Dieudonn{\'e}, 1964]{EGAIVone}
+Grothendieck, A. and Dieudonn{\'e}, J. (1964).
+\newblock {\'E}l{\'e}ments de g{\'e}om{\'e}trie alg{\'e}brique. {IV}: {\'E}tude
+  locale des sch{\'e}mas et des morphismes de sch{\'e}mas, premi{\`e}re partie.
+\newblock {\em Publications Math{\'e}matiques de l'IH{\'E}S}, 20:5--259.
+
+\bibitem[Magarian and Mott, 1972]{MagarianMott1972}
+Magarian, E.~A. and Mott, J.~L. (1972).
+\newblock Noetherian tensor products.
+\newblock {\em Canadian Mathematical Bulletin}, 15(2):235--238.
+
+\bibitem[Neeman, 1992]{Neeman1992}
+Neeman, A. (1992).
+\newblock The chromatic tower for {$D(R)$}.
+\newblock {\em Topology}, 31(3):519--532.
+
+\bibitem[P{\'e}rez~Rodr{\'i}guez, 2008]{Perez2008}
+P{\'e}rez~Rodr{\'i}guez, M. (2008).
+\newblock Basic deformation theory of smooth formal schemes.
+\newblock arXiv:0801.2846v1.
+\newblock Published in Journal of Pure and Applied Algebra, 212(11),
+  2381--2388.
+
+\bibitem[Taba{\^a}, 2020]{Tabaa2020}
+Taba{\^a}, M. (2020).
+\newblock On the completed tensor product of two algebras on a field.
+\newblock arXiv:2002.02727v1.
+
+\bibitem[{The Stacks Project Authors}, 2026]{Stacks}
+{The Stacks Project Authors} (2026).
+\newblock {The Stacks Project}.
+
+\end{thebibliography}
+\end{document}

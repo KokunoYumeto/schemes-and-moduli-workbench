@@ -1,0 +1,54 @@
+{
+  "events": [
+    {
+      "event_id": "CE-VOL-III-D-11-BLIND-RECONSTRUCTION",
+      "statement_id": "E:VOL_III_D_SCHEMES:theorem-graded-flatness-classification",
+      "date": "2026-11-29",
+      "who": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/flatness_blind",
+      "type": "independent-reproof",
+      "scope": "One preserved composite statement-only reconstruction of A/B/C and their five examples, with the independently obtained nilpotent-local arbitrary-rank R-linear cofinal-free-quotient Lemma5.5. Only the designated statement packet was opened before preservation; no source proof or literature was opened. This is one same-model reconstruction event shared by the applicable units, not nine independent workers or nine separate reconstructions.",
+      "outcome": "Pass in exactly the preserved assertion/example and Lemma5.5 scopes. No separate blind verification of the final polynomial/normalized-lift units or the final named strict-projectivity corollary is inferred. No human or formal verification.",
+      "record_at": "checks/records/flatness_blind/VOL_III_D_SCHEMES_11_reconstruction_original.md ; checks/records/flatness_blind/VOL_III_D_SCHEMES_11_check_event.json",
+      "applicable_units": [
+        "theorem-graded-flatness-classification",
+        "theorem-graded-section-hilbert",
+        "theorem-target-adic-formal-projectivity",
+        "example-graded-dual-number-nonflat",
+        "example-graded-kernel-missing-augmentation",
+        "example-graded-section-dependence",
+        "example-graded-splitting-no-hilbert-bound",
+        "example-graded-hilbert-equality-no-surjectivity",
+        "lemma-cofinal-free-artinian-base"
+      ],
+      "record_sha256": {
+        "checks/records/flatness_blind/VOL_III_D_SCHEMES_11_reconstruction_original.md": "e73d168c015ab3fa4cb0bbe50cccfb309b0703b38673b3224698acb93635e1c0"
+      }
+    },
+    {
+      "event_id": "CE-VOL-III-D-11-BLIND-INTERNAL-AUDIT",
+      "statement_id": "E:VOL_III_D_SCHEMES:theorem-graded-flatness-classification",
+      "date": "2026-11-29",
+      "who": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/flatness_blind",
+      "type": "targeted-proof-check",
+      "scope": "One separate internal audit of the preserved statement-only reconstruction, including all supplied assertions/examples and the exact cofinal-free-quotient Lemma5.5. It used the same worker's own proof and the parent's request to scrutinize that lemma, with no source-paper or literature exposure. It is a same-model self-audit, not a new independent reconstruction.",
+      "outcome": "Pass in exactly the preserved assertion/example and Lemma5.5 scopes. No separate blind verification of the final polynomial/normalized-lift units or the final named strict-projectivity corollary is inferred. No human or formal verification.",
+      "record_at": "checks/records/flatness_blind/VOL_III_D_SCHEMES_11_reconstruction_audit.md ; checks/records/flatness_blind/VOL_III_D_SCHEMES_11_check_event.json",
+      "applicable_units": [
+        "theorem-graded-flatness-classification",
+        "theorem-graded-section-hilbert",
+        "theorem-target-adic-formal-projectivity",
+        "example-graded-dual-number-nonflat",
+        "example-graded-kernel-missing-augmentation",
+        "example-graded-section-dependence",
+        "example-graded-splitting-no-hilbert-bound",
+        "example-graded-hilbert-equality-no-surjectivity",
+        "lemma-cofinal-free-artinian-base"
+      ],
+      "record_sha256": {
+        "checks/records/flatness_blind/VOL_III_D_SCHEMES_11_reconstruction_audit.md": "38eb982df0f396732eed82320b27411a0fc06902d9fee562e81e2c5934b06db8"
+      }
+    }
+  ],
+  "auxiliary_event": "Source auditor event26 already records the distinct statement-only auxiliary reconstruction. Do not duplicate that event. Its prior formal-projectivity/EGA exposure is retained.",
+  "integrator_exposure": "The preserved original Lemmas5.4\u20135.5 and full preserved internal-audit record were opened after the source-aware unit review. They are read only to verify the scope of this import; no new independent reconstruction is claimed."
+}

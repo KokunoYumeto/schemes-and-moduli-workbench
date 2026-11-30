@@ -1,0 +1,14 @@
+checks/stacks_units/algebra/theorem-graded-flatness-classification.tex
+checks/stacks_units/algebra/example-graded-dual-number-nonflat.tex
+checks/stacks_units/algebra/theorem-graded-section-hilbert.tex
+stacks_units/algebra/corollary-graded-degree-one-kernel.tex
+checks/stacks_units/algebra/example-graded-kernel-missing-augmentation.tex
+checks/stacks_units/algebra/example-graded-section-dependence.tex
+checks/stacks_units/algebra/example-graded-splitting-no-hilbert-bound.tex
+checks/stacks_units/algebra/example-graded-hilbert-equality-no-surjectivity.tex
+checks/stacks_units/algebra/proposition-graded-indecomposable-normalization.tex
+stacks_units/algebra/corollary-graded-polynomial-extension.tex
+checks/stacks_units/categories/lemma-prozero-vector-space-test.tex
+checks/stacks_units/more-algebra/lemma-cofinal-free-artinian-base.tex
+checks/stacks_units/more-algebra/theorem-target-adic-formal-projectivity.tex
+stacks_units/more-algebra/corollary-target-adic-strict-projectivity.tex

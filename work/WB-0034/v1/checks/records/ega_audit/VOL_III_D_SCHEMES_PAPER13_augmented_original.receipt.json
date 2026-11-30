@@ -1,0 +1,10 @@
+{
+  "started_utc": "2026-11-29T22:49:19.569250+00:00",
+  "finished_utc": "2026-11-29T22:49:19.585263+00:00",
+  "script": "source/returns/RESEARCH_SA23/RESEARCH_SA23/code/geometry_augmented_check.py",
+  "script_sha256": "968a34fb6dc8b357b52f1dff1067d749977dc50eafa03bc1d17ea97f50540004",
+  "returncode": 0,
+  "output": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER13_augmented_original.txt",
+  "output_sha256": "c83d3108c056441a45897fd18c2b3093ae6345443eba0538f79585bd2383df38",
+  "scope": "Fresh source-aware rerun; finite_original also covers unrelated examples, which are not claimed as new P13 mathematics"
+}

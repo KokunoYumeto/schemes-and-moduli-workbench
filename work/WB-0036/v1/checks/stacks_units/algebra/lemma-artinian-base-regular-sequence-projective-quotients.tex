@@ -1,0 +1,44 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{lemma}
+\label{lemma-artinian-base-regular-sequence-projective-quotients}
+A topological module over a discrete ring is formally
+projective if continuous linear maps to discrete modules lift
+through every surjection of discrete modules. It is strictly
+formally projective if it has a basis of open submodules with
+projective quotients. These are the discrete-base forms of
+\cite[$0_{\mathrm{IV}}$, 19.2.1 and 19.2.3]{EGAIVone}.
+
+Let $(A,\mathfrak m)\to(B,\mathfrak n)$ be a flat local map
+of Noetherian local rings, with $A$ Artinian. Suppose that
+$x_1,\ldots,x_r\in B$ reduce to a regular sequence whose ideal
+in $B/\mathfrak mB$ is primary for its maximal ideal.
+Then, for every $s\geq1$,
+\[
+ B/(x_1^s,\ldots,x_r^s)
+\]
+is a free $A$-module, of possibly infinite rank. The ideals
+$(x_1^s,\ldots,x_r^s)$ form a basis of open submodules for
+the maximal-adic topology of $B$. In particular $B$ is strictly
+formally projective over discrete $A$. Completeness of $B$ is
+not needed for this assertion.
+\end{lemma}
+
+\begin{proof}
+Positive powers of a regular sequence are regular,
+\cite[Tag~07DV]{Stacks}. The fibre regular-sequence flatness
+criterion, Tag~00MG, therefore makes every displayed quotient
+$A$-flat. Flat modules over an Artinian local ring are free,
+without a rank restriction, by Tag~051G.
+Put $H=(x_1,\ldots,x_r)$. Since $\mathfrak mB$ is nilpotent,
+it is contained in $\sqrt H$. The parameter hypothesis therefore
+gives $\sqrt H=\mathfrak n$, so the $H$-adic and maximal-adic
+topologies coincide. Finally
+\[
+ H^{r(s-1)+1}\subset (x_1^s,\ldots,x_r^s)\subset H^s.
+\]
+The first inclusion follows because each monomial of total
+degree $r(s-1)+1$ has an exponent at least $s$.
+These inclusions prove cofinality and hence the assertion about
+the topology. This completes exactly the projective-quotient
+step in the draft's Artinian reduction.
+\end{proof}

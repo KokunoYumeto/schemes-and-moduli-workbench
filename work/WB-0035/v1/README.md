@@ -1,0 +1,7 @@
+# Flatness of graded algebras and Deligne's formal-projectivity criterion
+
+WB-0035, version 1: [hexagon:2611.01484](https://hexagonmath.org/2611.01484), deposited 30 November 2026.
+
+Unsigned graded-algebra notes in the Grothendieck archive and Deligne's letter of 17 October 1966 ask how a module decomposition or a continuous lifting property can detect flatness. We answer the three graded flatness questions in the notes and identify the hypotheses needed for their section and Hilbert-series assertions. A split graded quotient in the proposed decomposition is flat over the middle algebra only in the degenerate case where the first algebra has no positive degrees. We also write out Deligne's equivalence between flatness and formal projectivity for a finite module over a Noetherian local target, with the target's maximal-ideal topology. A constructive refinement gives strict formal projectivity through cofinal free quotients over Artinian base quotients. The proofs use elementary graded decomposition, the local criterion for flatness and Artin-Rees.
+
+Files: the paper (`flatness_of_graded_algebras_and_delignes_formal_projectivity_criterion.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); the writing run's own records for the paper in `checks/` (its check, statement and source tables, its build and record programs, page review and reconstruction records, and the paper's Stacks-format units).

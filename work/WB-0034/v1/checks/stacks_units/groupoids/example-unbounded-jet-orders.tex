@@ -1,0 +1,95 @@
+% Original exposition CC0-1.0; known inputs remain cited.
+\begin{example}
+\label{example-unbounded-jet-orders}
+For this example let $S=\coprod_{m\geq1}\operatorname{Spec}\mathbf Q$ and fix
+$d=1$.
+For $n\geq0$ put
+\[
+R_{d,n}=\mathcal{O}_S[t_1,\ldots,t_d]/(t_1,\ldots,t_d)^{n+1},
+\qquad
+G_n=\underline{\operatorname{Aut}}_{\mathrm{aug},\mathcal{O}_S}
+(R_{d,n}).
+\]
+The augmentation sends the variables to zero, and multiplication
+in $G_n$ is composition of algebra automorphisms. In particular,
+$G_0$ is trivial, and every $G_n$ is trivial if $d=0$.
+
+For a smooth morphism $X\to T$ of pure relative dimension $d$,
+where $T$ is an $S$-scheme, let $P^n_{X/T}$ denote its augmented
+principal-parts algebra, with the first-projection structure over $X$.
+It is constructed by the diagonal ideal on affine charts and glued
+under open restriction; the construction applies to nonseparated
+morphisms. Set
+\[
+\mathcal{F}_n(X/T)=
+\underline{\operatorname{Isom}}_{\mathrm{aug},\mathcal{O}_X}
+(R_{d,n}\otimes_{\mathcal{O}_S}\mathcal{O}_X,P^n_{X/T}).
+\]
+Its right action is source composition, $p\cdot g=p\circ g$.
+For a left $G_n$-object $\xi$, the associated object uses the
+relation $(pg,v)\sim(p,gv)$.
+
+A natural bundle assigns an $X$-scheme $\mathcal{B}_{X/T}$
+to every smooth pure-relative-$d$ morphism $X\to T$ and has cartesian
+comparison isomorphisms for all etale $T$-maps in $X$ and all
+base changes $T'\to T$. The identity, composition and interchange
+laws are required. For an etale map $f:X\to Y$, the comparison
+direction is
+\[
+c_f:f^*\mathcal{B}_{Y/T}\longrightarrow\mathcal{B}_{X/T}.
+\]
+Morphisms of natural bundles are families of morphisms over $X$
+compatible with every comparison. The source is the full category
+of these smooth schemes, not an arbitrary chosen subcategory.
+
+A natural bundle is $n$-local at pointed germs if, over every
+$T/S$, for sections $x:T\to X$ and $y:T\to Y$ and two etale
+maps $f,g$ from a common open neighborhood of $x$ to $Y$ with
+$fx=gx=y$, equality on the $n$th infinitesimal neighborhoods of
+the sections implies
+\[
+x^*c_f=x^*c_g:y^*\mathcal{B}_{Y/T}\longrightarrow
+x^*\mathcal{B}_{X/T}.
+\]
+This means equality of morphisms over the entire parameter scheme,
+after every base change; restriction to a smaller common
+neighborhood is permitted.
+
+Write $G_\infty=\varprojlim_nG_n$ for the group of
+augmented formal coordinate changes.
+
+A formally local natural bundle has, in addition, a
+base-change compatible extension to the groupoids of pointed
+formal $d$-disks over every $T/S$, locally isomorphic in the
+Zariski topology to
+$\operatorname{Spf}\mathcal{O}_T[[t_1,\ldots,t_d]]$, with all
+continuous augmented isomorphisms. The completed diagonal disk
+of $X/T$ means the formal disk over $X$ defined locally by its
+compatible principal-parts algebras; it requires no globally
+closed diagonal. The extension's value on this disk is
+$\mathcal{B}_{X/T}$ with the specified comparisons. Formal
+locality is additional data, not an implication of etale
+functoriality alone.
+
+Fix relative dimension one and let
+$S=\coprod_{m\geq1}\operatorname{Spec}\mathbf Q$. On component $m$, assign
+the order-$m$ frame bundle. These assignments form a formally local
+natural bundle with affine finitely presented values, but no single
+order works on all of $S$.
+\end{example}
+
+\begin{proof}
+Every $T/S$ and every $X/T$ split into their open-and-closed component
+pieces. Assign $\mathcal{F}_m$ on the piece above component $m$ and take
+their disjoint union. This is an affine morphism locally of finite
+presentation, since both properties hold on the open cover by those
+pieces. An affine morphism is quasi-compact and quasi-separated,
+so it is finitely presented. Truncating the formal-coordinate
+torsor to order $m$ gives the compatible formal-disk extension.
+
+Given $n\geq1$, choose a component $m>n$. The same map
+$t\mapsto t+t^{n+1}$ has identity $n$-jet but acts nontrivially
+on its order-$m$ frames. For $n=0$, use $t\mapsto2t$ on any
+component. Thus no common bound exists, despite finite presentation
+of every assigned morphism.
+\end{proof}

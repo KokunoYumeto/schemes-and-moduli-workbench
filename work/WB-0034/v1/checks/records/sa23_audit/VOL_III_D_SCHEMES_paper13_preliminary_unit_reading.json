@@ -1,0 +1,33 @@
+{
+  "event": "Complete source-aware reading of all11 initially generated native units",
+  "read_completed_utc": "2026-11-29T23:26:08.739626+00:00",
+  "worker": "/root/sa23_audit",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime",
+  "source_sha256": "9d88b82d327fc7eafb2f23aa04ae2dbada76dcb7cdcca7f0910a58fb30564f00",
+  "unit_sha256": {
+    "theorem-fixed-order-natural-bundles": "59c4c6604465938200b4dfbf1e7447b65598637a6fec6d71a82ceac9b227ffd4",
+    "theorem-categorical-natural-bundles": "8175dfd18d58e48bcfc1d3690cfb59c747826f141846f683ffade135255d2484",
+    "theorem-formal-locality-finite-order": "4b5fb191f4456ec089e4d0eea24b5b911b0fb66ebe282eed54fd648013f9adb1",
+    "remark-smooth-natural-bundle-comparison": "2545b1534fcc9f94339b30eb09cbd42ad08236bd3e9f5b588c68f1d4fe47b41d",
+    "lemma-truncated-coordinate-frames": "0e71205a44defdca51e70d9f6b5c048efd82e1c8a63f740f13fefa06cfbf225b",
+    "lemma-normal-neighborhood-transition": "fb0ef9836e42eb48befee8574adacc98be8726f0441ac269a4f5ee0269392c81",
+    "lemma-finite-coordinate-action-stage": "be23f054523e6df49e1014188a7c49e07bb6dfafe5896e9fae51a8e4915b8d17",
+    "example-unaugmented-jet-actions": "8021f98d168283a6f0676fc92328d6cb8a251f3566cf7eedc27b13abadaa3ca0",
+    "example-ineffective-natural-bundle-descent": "f04040799921f5841d61b51c9e23036e747fa42e3bf267e174dee73c768b9439",
+    "example-infinite-formal-frame-bundle": "7b855a7a38000237cad1a68c7d87f5f2cea710050bb50dc06c33cbd6052350c5",
+    "example-unbounded-jet-orders": "e962b48eebf4f4aa522966cb66863307f002bd67002bcb7297852b0e3260ed34"
+  },
+  "native_build": {
+    "paper": "verify_paper13_units.tex",
+    "command": "latexmk -pdf -interaction=nonstopmode -halt-on-error -g verify_paper13_units.tex",
+    "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+    "task_local_cache_repair": true,
+    "exit_code": 0,
+    "pdf_exists": true,
+    "overfull_pt": [],
+    "overfull_above_2pt": 0,
+    "unresolved_references_or_citations": false
+  },
+  "result": "All statements/proofs preserved and valid in the read scope. Explicit local definitions, native chapter references and no self-dependencies checked. B construction wording, standalone C affine-descent citation and formal-disk local description were then sharpened in the generator and await final re-extraction/read.",
+  "scope_limits": "Not a fresh blind proof; no parent page-image inspection claimed; no final publication gate or central integration yet."
+}

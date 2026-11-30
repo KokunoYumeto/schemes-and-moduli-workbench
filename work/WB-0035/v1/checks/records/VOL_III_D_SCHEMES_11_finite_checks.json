@@ -1,0 +1,56 @@
+{
+  "recorded_at": "2026-11-29T21:14:42.394854+00:00",
+  "program_sha256": "beae4e81d6426c76d30029e2c97c5719b198b2ba313e27d5956d53a5a9a70799",
+  "independent_implementation": {
+    "ring": "F_2[e]/(e^2), elements represented by a0+2*a1",
+    "ring_axioms": {
+      "associativity_and_distributivity_triples": 64,
+      "commutativity_pairs": 16,
+      "units_checked": 4
+    },
+    "nonflat_quotient": {
+      "good_map_rank": 2,
+      "good_map_source_dimension": 2,
+      "balanced_source_dimension": 1,
+      "balanced_target_dimension": 1,
+      "tensor_inclusion_rank": 0
+    },
+    "missing_augmentation": {
+      "multiplication_rank": 2,
+      "target_dimension": 2,
+      "kernel_phi_dimension": 0,
+      "positive_ideal_dimension": 1
+    },
+    "split_only": {
+      "degree_one_target_dimension": 1,
+      "degree_one_tensor_dimension": 0,
+      "total_map_rank": 1
+    },
+    "hilbert_equality_without_surjectivity": {
+      "A_coefficients": [
+        1,
+        1
+      ],
+      "B_coefficients": [
+        1,
+        1
+      ],
+      "C_coefficients": [
+        1
+      ],
+      "total_map_rank": 1,
+      "target_dimension": 2
+    },
+    "scope": "These finite calculations check the four examples; the polynomial example and the general results have separate written proofs."
+  },
+  "attached_program_rerun": {
+    "source_sha256": "bfbe2ced0a21613bd1f4e64f2e0cb3d8d667314c47006cc04092cab339fb74c0",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "source/returns/RESEARCH_SA23/RESEARCH_SA23/code/algebra_finite_checks.py"
+    ],
+    "returncode": 0,
+    "stdout": "Ring axioms: 64 triples, 16 pairs, 4 elements; all passed.\nG-2 hypotheses: graded degrees (1,1); split augmentation; v rank 2/2.\nG-2 tensors: 16 source and 32 target balancing relations checked.\ndim(I tensor_B C)=1; dim(B tensor_B C)=1; induced map rank=0.\nConclusion: C is not B-flat, despite every good and very good hypothesis.\nG-4 missing augmentation: multiplication has rank 2/2, ker(phi)={0}, A_+B={0,e}; asserted equivalence is false.\nG-4 splitting alone: degree-one ranks B_1=1 and (A tensor C)_1=0; proposed Hilbert upper bound is false.\nG-4 Hilbert equality alone: all 16 pairs verify psi is an algebra map; P_A=P_B=1+t, P_C=1, augmentation compatible, but v has rank 1/2.\nElapsed seconds: 0.000198\n",
+    "stderr": ""
+  }
+}

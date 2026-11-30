@@ -1,0 +1,79 @@
+[
+  {
+    "filename": "BlickleFink2501.09437v1.tar",
+    "url": "https://arxiv.org/src/2501.09437v1",
+    "bytes": 20725,
+    "sha256": "3ce75354429ea4aa98626efcf444a2fbb74bd6997c75333e6e5fcbccf7f4ad67",
+    "opened_scope": "Original TeX: Theorem2.10 and context, pp3\u20134 in accompanying PDF; no F-finite restriction on this theorem.",
+    "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+    "effort": "not exposed by the runtime",
+    "date": "2026-11-29",
+    "source_copied_into_deliverables": false
+  },
+  {
+    "filename": "BlickleFink2501.09437v1.pdf",
+    "url": "https://arxiv.org/pdf/2501.09437v1",
+    "bytes": 232568,
+    "sha256": "9ce438316c49ab3e8d772ce98e6d3c86b6f4d112411641f92da6ffb776907427",
+    "opened_scope": "Numbering and complete general Noetherian statement2.10 confirmed.",
+    "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+    "effort": "not exposed by the runtime",
+    "date": "2026-11-29",
+    "source_copied_into_deliverables": false
+  },
+  {
+    "filename": "Perez0801.2846v1.tar",
+    "url": "https://arxiv.org/src/0801.2846v1",
+    "bytes": 14374,
+    "sha256": "d1d1c03898b73796bc1c03881eff91fc096845edf599d61ac584cdea4cdf932f",
+    "opened_scope": "Gzip single TeX, not tar; decompressed successfully. Sections1.2\u20131.3, Proposition4.1,Theorem4.2,Corollary4.3 and complete proofs.",
+    "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+    "effort": "not exposed by the runtime",
+    "date": "2026-11-29",
+    "source_copied_into_deliverables": false
+  },
+  {
+    "filename": "Perez0801.2846v1.pdf",
+    "url": "https://arxiv.org/pdf/0801.2846v1",
+    "bytes": 191251,
+    "sha256": "a8e75a5088b996a9eea67600188b288576d25239b9378cd0066ed880373d5892",
+    "opened_scope": "Exact numbering and pseudo-finite-type definition confirmed.",
+    "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+    "effort": "not exposed by the runtime",
+    "date": "2026-11-29",
+    "source_copied_into_deliverables": false
+  },
+  {
+    "filename": "Neeman1992.pdf",
+    "url": "https://www.sas.rochester.edu/mth/sites/doug-ravenel/otherpapers/neeman-chrom.pdf",
+    "bytes": 969820,
+    "sha256": "224e023e8af7fe4cc45f38fb2606a8c3329c27a3d2b0e1f8c0c066e99343793b",
+    "opened_scope": "Printed pp526\u2013528: full2.8\u20132.14 argument; Lemma2.12 p527 visually inspected.",
+    "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+    "effort": "not exposed by the runtime",
+    "date": "2026-11-29",
+    "source_copied_into_deliverables": false
+  },
+  {
+    "filename": "Tabaa2002.02727v1.tar",
+    "url": "https://arxiv.org/src/2002.02727v1",
+    "bytes": 6234,
+    "sha256": "a05293f9715a396743aedb517e558ae51d8452a6a0ae7626879c720aa73b483d",
+    "opened_scope": "Original single gzip TeX: Lemma3.3 and complete proof, local field-base comparison only.",
+    "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+    "effort": "not exposed by the runtime",
+    "date": "2026-11-29",
+    "source_copied_into_deliverables": false
+  },
+  {
+    "filename": "MagarianMott1972.pdf",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E99E2972B191895096CE2F427DEB35C0/S0008439500061191a.pdf/noetherian-tensor-products.pdf",
+    "bytes": 421551,
+    "sha256": "6d94873a6be01d5317ee76139473c9d2d1f54dc34241eacc1ff74c44bfd5ddf5",
+    "opened_scope": "Full original article opened through web; \u00a71 p235 classical field-tensor phenomenon used as context.",
+    "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+    "effort": "not exposed by the runtime",
+    "date": "2026-11-29",
+    "source_copied_into_deliverables": false
+  }
+]
