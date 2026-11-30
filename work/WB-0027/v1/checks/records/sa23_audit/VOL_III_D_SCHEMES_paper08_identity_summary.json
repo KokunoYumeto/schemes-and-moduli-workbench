@@ -1,0 +1,21 @@
+{
+  "identities": 17,
+  "core_research_identities": 4,
+  "dossier_mathematical_or_packet_identities": 11,
+  "bibliography_identities": 2,
+  "exclusions": 6,
+  "qualified_note_occurrences": 5,
+  "exact_question_identities": 2,
+  "whole_same_candidates": [
+    "SA23-A-13, known mathematical scope with equivalent formal-smoothness formulation"
+  ],
+  "no_whole_same": [
+    "SA23-A-10: adds cofinite-open conclusion",
+    "SA23-A-11: adds discrete and no-nonempty-open clauses",
+    "SA23-A-12: adds field-generic-fibre domain clause"
+  ],
+  "manuscript_sha256": "78a73b5f1be9b8b323f9974d18adcb6c37175247799b022bfc7d6121e941c854",
+  "current_status": "Coverage audit and gated seven-unit central integration complete; validation PASS; exact good-rings and proposed-reduction qualifications retained",
+  "date": "2026-11-29",
+  "initial_status": "Coverage audit only; no PaperVIII central integration before publication gate"
+}

@@ -1,0 +1,49 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{theorem}
+\label{theorem-nonopen-formally-smooth-fibre-locus}
+A local $k$-algebra $(T,\mathfrak n)$ is formally smooth for
+its maximal-ideal topology if every continuous $k$-algebra map
+$T\to C/K$, with $C$ discrete and $K^2=0$, has a continuous
+$k$-algebra lift to $C$. Discrete formal smoothness tests all
+algebra maps without a continuity restriction.
+
+All rings are commutative and unital. For any field $k$, let
+$z_1,z_2,\ldots$ be algebraically independent and put
+\[
+D_k=k[z_i^2,z_i^3\mid i\geq1],\qquad
+P_{i,k}=(z_i^2,z_i^3)D_k,\qquad
+S_k=D_k\setminus\bigcup_{i\geq1}P_{i,k},\qquad
+R_k=S_k^{-1}D_k.
+\]
+Each $P_{i,k}$ is prime, so $S_k$ is multiplicatively closed.
+
+Let $p$ be a prime, let $k=\mathbf F_p$, and let $R=R_k$ be
+the ring defined above. Then $R$ is a
+one-dimensional Noetherian domain and $k\to R$ is flat.
+The set of primes $\mathfrak q$ such that $R_{\mathfrak q}$
+is formally smooth over $k$ for its maximal-ideal topology is
+exactly $\{(0)\}$. The locus of discrete formal smoothness is
+the same set. This singleton is not open and contains no
+nonempty open subset of $\operatorname{Spec} R$.
+\end{theorem}
+
+\begin{proof}
+Proposition~\ref{proposition-hochster-cusp-construction}
+gives the ring-theoretic assertions. The map $k\to R$
+is flat because every vector space over a field is flat.
+At the generic point the local ring is
+\[
+ \operatorname{Frac}(R)=k(z_1,z_2,\ldots),
+\]
+since $z_i=z_i^3/z_i^2$ belongs to the fraction field.
+This is a separable field extension, and hence is formally
+smooth with its discrete topology by the field criterion
+\cite[Tag~0321]{Stacks}. The maximal ideal of this local
+ring is zero, so its maximal-adic topology is discrete too.
+Every other point is one of the maximal ideals in
+Proposition~\ref{proposition-hochster-cusp-construction}.
+Lemma~\ref{lemma-cusp-lifting-and-frobenius-obstructions}(i)
+excludes both kinds of formal smoothness there. Finally,
+every nonempty open meets the infinite family of maximal
+ideals, proving both nonopenness assertions.
+\end{proof}

@@ -1,0 +1,46 @@
+{
+  "source_table": "checks/records/openness_blind/VOL_III_D_SCHEMES_OPENNESS_CHECK_EVENTS.tsv",
+  "source_hashes": {
+    "checks/records/openness_blind/VOL_III_D_SCHEMES_OPENNESS_INDEPENDENT_REPROOF.md": "e86f92c26be6676be92cf563ac84a6bd1d0c63c399c30df1c59722be400733ad",
+    "checks/records/openness_blind/VOL_III_D_SCHEMES_OPENNESS_CHECK_EVENTS.tsv": "4d3c741bcb6901245aa16d07de623adff8b55c4d55841651ab51246314354f22",
+    "checks/records/openness_blind/VOL_III_D_SCHEMES_OPENNESS_POST_PRESERVATION_EXPOSURE.md": "143ac2de54a0dafaad07f904f772696226dbd44d8c3469f0e6c75dde9a7be73c"
+  },
+  "events": [
+    {
+      "event_id": "CE-VOL-III-D-08-INDEPENDENT-01",
+      "statement_id": "E:VOL_III_D_SCHEMES:theorem-nonopen-formally-smooth-fibre-locus",
+      "date": "2026-11-29",
+      "who": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by runtime; worker /root/power_series_blind",
+      "type": "independent-reproof",
+      "scope": "same-model statement-only independent reproof; no human review; not formal verification. Preserved at19:34:34UTC before any mathematical-source retrieval. Original statement identity: PROVISIONAL:VOL_III_D_SCHEMES:openness-formal-smoothness-cusp-example. Later general-source search exposure is recorded in the unchanged addendum and is not an additional check.",
+      "outcome": "reproved as stated, including p=2,3; no mathematical source opened before preservation. VOL_III_D_SCHEMES_OPENNESS_INDEPENDENT_REPROOF.md Sections 1-9 and 13.1; exact spectrum, finite-character Noetherian proof, arbitrary-target generic lift, continuous cusp obstruction, empty-interior argument. Imported once; parent read the complete628-line proof, whereas this integrator read the statement packet, event table and exposure note, not a second whole-proof reconstruction.",
+      "record_at": "checks/records/openness_blind/VOL_III_D_SCHEMES_OPENNESS_INDEPENDENT_REPROOF.md ; checks/records/openness_blind/VOL_III_D_SCHEMES_OPENNESS_CHECK_EVENTS.tsv ; checks/records/openness_blind/VOL_III_D_SCHEMES_OPENNESS_POST_PRESERVATION_EXPOSURE.md",
+      "record_sha256": {
+        "checks/records/openness_blind/VOL_III_D_SCHEMES_OPENNESS_INDEPENDENT_REPROOF.md": "e86f92c26be6676be92cf563ac84a6bd1d0c63c399c30df1c59722be400733ad",
+        "checks/records/openness_blind/VOL_III_D_SCHEMES_OPENNESS_CHECK_EVENTS.tsv": "4d3c741bcb6901245aa16d07de623adff8b55c4d55841651ab51246314354f22",
+        "checks/records/openness_blind/VOL_III_D_SCHEMES_OPENNESS_POST_PRESERVATION_EXPOSURE.md": "143ac2de54a0dafaad07f904f772696226dbd44d8c3469f0e6c75dde9a7be73c"
+      },
+      "applicable_units": [
+        "theorem-nonopen-formally-smooth-fibre-locus"
+      ]
+    },
+    {
+      "event_id": "CE-VOL-III-D-08-INDEPENDENT-02",
+      "statement_id": "E:VOL_III_D_SCHEMES:theorem-nonopen-frobenius-flat-locus",
+      "date": "2026-11-29",
+      "who": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by runtime; worker /root/power_series_blind",
+      "type": "independent-reproof",
+      "scope": "same-model statement-only independent reproof; no human review; not formal verification. Preserved at19:34:34UTC before any mathematical-source retrieval. Original statement identity: PROVISIONAL:VOL_III_D_SCHEMES:openness-frobenius-flatness-cusp-example. Later general-source search exposure is recorded in the unchanged addendum and is not an additional check.",
+      "outcome": "reproved as stated, including p=2,3; no mathematical source opened before preservation. VOL_III_D_SCHEMES_OPENNESS_INDEPENDENT_REPROOF.md Sections 10-13; ideal-intersection obstruction, target-local flatness calculation, R^p image Noetherianity, explicit field generic fibre. Imported once; parent read the complete628-line proof, whereas this integrator read the statement packet, event table and exposure note, not a second whole-proof reconstruction.",
+      "record_at": "checks/records/openness_blind/VOL_III_D_SCHEMES_OPENNESS_INDEPENDENT_REPROOF.md ; checks/records/openness_blind/VOL_III_D_SCHEMES_OPENNESS_CHECK_EVENTS.tsv ; checks/records/openness_blind/VOL_III_D_SCHEMES_OPENNESS_POST_PRESERVATION_EXPOSURE.md",
+      "record_sha256": {
+        "checks/records/openness_blind/VOL_III_D_SCHEMES_OPENNESS_INDEPENDENT_REPROOF.md": "e86f92c26be6676be92cf563ac84a6bd1d0c63c399c30df1c59722be400733ad",
+        "checks/records/openness_blind/VOL_III_D_SCHEMES_OPENNESS_CHECK_EVENTS.tsv": "4d3c741bcb6901245aa16d07de623adff8b55c4d55841651ab51246314354f22",
+        "checks/records/openness_blind/VOL_III_D_SCHEMES_OPENNESS_POST_PRESERVATION_EXPOSURE.md": "143ac2de54a0dafaad07f904f772696226dbd44d8c3469f0e6c75dde9a7be73c"
+      },
+      "applicable_units": [
+        "theorem-nonopen-frobenius-flat-locus"
+      ]
+    }
+  ]
+}

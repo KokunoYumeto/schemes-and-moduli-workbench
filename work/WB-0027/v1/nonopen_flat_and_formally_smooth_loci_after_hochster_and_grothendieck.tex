@@ -1,0 +1,550 @@
+% Original exposition and deductions, CC0-1.0.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=27mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,enumitem}
+\usepackage[authoryear,round]{natbib}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Cohomology and motives IV: schemes}
+\fancyhead[R]{\small VIII. Nonopen loci}
+\fancyfoot[C]{\thepage}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{0.25em}
+\setlist{nosep}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Ext}{\operatorname{Ext}}
+\newcommand{\Tor}{\operatorname{Tor}}
+\newcommand{\Der}{\operatorname{Der}}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\title{Nonopen flat and formally smooth loci,\\
+after Hochster and Grothendieck\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}\\[0.6em]
+\large Cohomology and motives IV: schemes, VIII}
+\author{}
+\date{30 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Grothendieck's Montpellier notes ask whether the flat locus of a
+homomorphism of Noetherian rings is open, and whether a flat
+homomorphism has an open locus of formally smooth local fibres.
+Hochster's one-dimensional domain with infinitely many cusps gives
+negative answers to both unrestricted questions. We identify both
+loci exactly: each consists only of the generic point, and neither
+contains a nonempty open subset. A square-zero lifting test and a
+Frobenius relation make the two local obstructions explicit, including
+characteristics two and three. Frobenius also gives an inclusion of
+Noetherian domains with field generic fibre and no nonempty flat open.
+The construction is known; we give the scalar-descent step from the
+algebraically closed formulation of Hochster's theorem and distinguish
+the established finite-presentation repairs from the notes' undefined
+qualification on good rings.
+\end{abstract}
+
+\section{Two openness questions}
+
+This eighth paper of \emph{Cohomology and motives IV: schemes}
+treats openness questions in Grothendieck's notes on local algebra.
+In cote~22, scan~020, question~3, Grothendieck considers a flat map
+$A\to B$ of Noetherian rings and asks whether the points whose
+local fibre rings are formally smooth over the corresponding residue
+fields form an open set. Scan~021 continues the discussion with a
+qualification about \emph{bons anneaux}, a localization question,
+and a suggested relation with resolution of singularities.
+Question~4 on scan~021 separately asks whether an arbitrary map of
+Noetherian rings has an open flat locus \citep{Grothendieck22}.
+The two questions concern different maps in the example below.
+
+We use \emph{formal smoothness} for the property called formally
+simple in these notes. A local $k$-algebra $(T,\mathfrak n)$ is
+formally smooth for its maximal-ideal topology if every continuous
+$k$-algebra map $T\to C/K$, for a discrete algebra $C$ and $K^2=0$,
+has a continuous lift to $C$. Discrete formal smoothness tests every
+algebra map, without a continuity restriction. No finite-presentation
+hypothesis is part of either definition.
+
+For a ring map $A\to B$, its \emph{flat locus} is the subset of
+$\Spec B$ consisting of the primes $\mathfrak q$ for which
+$B_{\mathfrak q}$ is flat over $A_{\mathfrak p}$, where
+$\mathfrak p$ is the inverse image of $\mathfrak q$. This is
+equivalent to flatness over $A$ \citep[Tag~00HT]{Stacks}.
+The generic point of the spectrum of a domain is the zero prime.
+
+For any field $k$, choose algebraically independent elements
+$z_1,z_2,\ldots$ and put
+\begin{equation}\label{eq-cusp-construction}
+ \begin{split}
+ D_k&=k[z_i^2,z_i^3\mid i\geq1]\subset k[z_i\mid i\geq1],\\
+ P_{i,k}&=(z_i^2,z_i^3)D_k,\qquad
+ S_k=D_k\setminus\bigcup_{i\geq1}P_{i,k},\qquad
+ R_k=S_k^{-1}D_k.
+ \end{split}
+\end{equation}
+Each $P_{i,k}$ is prime: its quotient is the same monomial algebra
+in the variables other than $z_i$. Thus $S_k$ is multiplicatively
+closed. The construction is Hochster's. Its Noetherianity, despite
+the infinitely many variables before localization, is the essential
+known input.
+
+\begin{maintheorem}[The formally smooth fibre locus]
+\label{theorem-nonopen-formally-smooth-fibre-locus}
+Let $p$ be a prime, let $k=\mathbf F_p$, and let $R=R_k$ be
+the ring in \eqref{eq-cusp-construction}. Then $R$ is a
+one-dimensional Noetherian domain and $k\to R$ is flat.
+The set of primes $\mathfrak q$ such that $R_{\mathfrak q}$
+is formally smooth over $k$ for its maximal-ideal topology is
+exactly $\{(0)\}$. The locus of discrete formal smoothness is
+the same set. This singleton is not open and contains no
+nonempty open subset of $\Spec R$.
+\end{maintheorem}
+
+\begin{maintheorem}[The flat locus and the generic fibre]
+\label{theorem-nonopen-frobenius-flat-locus}
+For the same $R$, the absolute Frobenius map
+\[
+ F_R:R\longrightarrow R,\qquad a\longmapsto a^p,
+\]
+has flat locus exactly $\{(0)\}$ in the target spectrum.
+In particular its flat locus contains no nonempty open subset.
+If $A=F_R(R)\subset B=R$, then $A$ and $B$ are Noetherian
+domains, $B\otimes_A\operatorname{Frac}(A)$ is a field,
+and no nonempty open subset of $\Spec B$ is flat over $A$.
+\end{maintheorem}
+
+The last assertion addresses the domain formulation written in
+brackets after question~4. It does not require a finite extension
+of fraction fields. Both the literal unrestricted openness statement
+and the proposed universal existence of a flat open in that domain
+situation fail.
+
+\subsection{Credit and the precise contribution}
+
+Hochster's construction is the established source of the ring.
+We use its algebraically closed form in
+\citet[Theorem~3 and Remark~4, p.~1]{DattaMurayama2020},
+which attributes the construction to Hochster's Propositions~1
+and~2. Lemma~\ref{lemma-cusp-algebraic-scalar-descent} supplies
+the short scalar-descent identification needed for the arbitrary
+field in \eqref{eq-cusp-construction}. We make no claim that this
+coefficient scope or the ring is new.
+
+Kunz's theorem identifies the flatness of Frobenius with regularity
+for Noetherian rings of positive characteristic
+\citep[Tag~0EC0]{Stacks}. Thus Theorem~B is also a consequence
+of the known regular locus of the Hochster ring. We give its
+specific relation obstruction, which identifies the failure
+without proving the general Kunz theorem. \citet{Murayama2025}
+has explicitly applied Kunz's theorem to the flat-locus question,
+using a two-dimensional local example credited to
+Brodmann--Rotthaus and Nishimura. That local construction and
+the present one-dimensional domain are different examples.
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.32\linewidth}>{\raggedright\arraybackslash}p{0.35\linewidth}@{}}
+\toprule
+Question or input & Established source & Form used here\\
+\midrule
+Nonopen regular locus & Hochster, through Datta--Murayama, Theorem~3 &
+The exact countable cusp ring and its coefficient descent\\
+Local formal smoothness over a field & Stacks, Tag~07EL &
+Comparison with geometric regularity; an explicit failed lifting test\\
+Flat Frobenius & Kunz, through Stacks, Tag~0EC0 &
+The relation $(z^p,-1)$ at every cusp\\
+Openness with finite presentation & Stacks, Tags~00RC, 00TF, 038X &
+The two separate positive repairs\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The paper's contribution is the precise application to the two
+archival questions, the complete explicit local tests, and the
+field-generic-fibre formulation. These are deductions and
+clarifications of known constructions and criteria, without a
+priority claim. The qualification about good rings is left at
+its stated documentary scope; it does not specify a mathematical
+class to which either counterexample could automatically be applied.
+
+\section{Proof overview}
+
+Each variable supplies a separate cusp factor before the
+localization, and every nonempty open in the final spectrum meets
+infinitely many singular points. Hochster's theorem supplies the global
+Noetherian ring over an algebraically closed field. A determinant
+norm shows that the displayed localization commutes with algebraic
+extension of the coefficient field; faithful-flat descent then gives
+the exact ring over any field.
+
+At a closed point the local ring is a cusp
+$L[z^2,z^3]_{(z^2,z^3)}$. The map $z^2\mapsto0$,
+$z^3\mapsto\epsilon$ into $L[\epsilon]/(\epsilon^2)$
+cannot lift to $L[\epsilon]/(\epsilon^3)$, since the cusp
+equation would identify the nonzero element $\epsilon^2$ with
+zero. Frobenius turns the generators $z^2,z^3$ into a pair
+with a relation having a unit coefficient; flatness would force
+every coefficient of such a relation into the maximal ideal.
+At the generic point, in contrast, the relevant local rings
+are fields. These local calculations determine both loci.
+
+\section{The known cusp construction over an arbitrary field}
+
+The algebraic extension in the following lemma need not be
+separable. In particular, it applies to an algebraic closure
+of an imperfect field.
+
+\begin{lemma}[Scalar extension and the localization]
+\label{lemma-cusp-algebraic-scalar-descent}
+For every algebraic field extension $k'/k$, the natural map gives
+\[
+ R_k\otimes_k k'\simeq R_{k'}.
+\]
+\end{lemma}
+\begin{proof}
+The monomials with every exponent in $\{0,2,3,4,\ldots\}$
+are a basis of $D_k$ over $k$. Thus $D_k\otimes_k k'=D_{k'}$,
+and the ideals $P_{i,k}$ extend to $P_{i,k'}$. An element of
+$S_k$ remains outside every one of these ideals, so there is
+a natural map from the left-hand side to the right-hand side.
+
+Take $f\in S_{k'}$. Its finitely many coefficients lie in
+a finite extension $l/k$ inside $k'$. Multiplication by $f$
+on the finite free $D_k$-module $D_l$ has a determinant
+$N(f)\in D_k$. For each $i$, reducing its matrix modulo
+$P_{i,k}$ gives multiplication by the nonzero element
+$\bar f$ on
+\[
+ (D_k/P_{i,k})\otimes_k l
+   =l[z_j^2,z_j^3\mid j\ne i].
+\]
+This ring is a domain. After inverting the nonzero elements
+of $D_k/P_{i,k}$ it is a finite-dimensional domain over
+$\operatorname{Frac}(D_k/P_{i,k})$, hence a field.
+Multiplication by $\bar f$ is therefore invertible there.
+Its determinant is the image of $N(f)$, so
+$N(f)\notin P_{i,k}$. This holds for every $i$, giving
+$N(f)\in S_k$.
+
+The adjugate identity now inverts the multiplication matrix
+after localizing at $S_k$. Applying the inverse to $1$ shows
+that $f$ is a unit in $R_k\otimes_k l$, hence in
+$R_k\otimes_k k'$. Every denominator of $R_{k'}$ is
+already inverted on the left, proving the isomorphism.
+\end{proof}
+
+\begin{proposition}[Hochster's countable cusp ring]
+\label{proposition-hochster-cusp-construction}
+For every field $k$, the ring $R_k$ in
+\eqref{eq-cusp-construction} is a one-dimensional Noetherian
+domain. Its maximal ideals are exactly
+$\mathfrak m_i=P_{i,k}R_k$, and
+\[
+ (R_k)_{\mathfrak m_i}
+   \simeq L_i[z_i^2,z_i^3]_{(z_i^2,z_i^3)},\qquad
+ L_i=\operatorname{Frac}\bigl(k[z_j^2,z_j^3\mid j\ne i]\bigr).
+\]
+Its regular locus is $\{(0)\}$. Every nonempty open subset
+contains all but finitely many of its maximal ideals.
+\end{proposition}
+\begin{proof}[Verification from the known construction]
+Let $K$ be an algebraic closure of $k$. Apply Hochster's theorem
+in the form of \citet[Theorem~3 and Remark~4]{DattaMurayama2020}
+to the local cusp $C=K[z^2,z^3]_{(z^2,z^3)}$ and the property
+of being regular. This is a geometrically integral local domain
+essentially of finite type, with residue field $K$. After any
+field extension, the localization at the cusp ideal has dimension
+one and two independent generators of its maximal ideal modulo
+its square. Thus the extended algebra is not regular.
+Every field is regular. These verify all the
+hypotheses of the cited theorem.
+
+The tensor product of its local factors is $U^{-1}D_K$,
+where $U$ is generated by elements of the one-variable cusp
+algebras $K[z_i^2,z_i^3]$ having nonzero constant term.
+Each such polynomial lies outside
+every $P_{i,K}$, so $U\subset S_K$. Further localization at
+the common complement of the designated prime ideals gives
+exactly $R_K$. The cited theorem therefore says that $R_K$
+is Noetherian and that its maximal ideals are precisely
+$P_{i,K}R_K$. This uses the known construction without
+reproving its infinite tensor-product theorem.
+
+By Lemma~\ref{lemma-cusp-algebraic-scalar-descent},
+$R_K=R_k\otimes_k K$. The extension is faithfully flat,
+so $R_k$ is Noetherian by \citet[Tag~033E]{Stacks}.
+It is also integral, since $K/k$ is algebraic. Every maximal
+ideal downstairs is the contraction of a maximal ideal
+upstairs, and these contractions are exactly
+$P_{i,k}R_k$, by faithful flatness. Thus the list of maximal
+ideals is complete. They are distinct: $z_i^2$ belongs to
+$P_{i,k}R_k$ and not to $P_{j,k}R_k$ when $j\ne i$.
+
+Localizing $D_k$ at $P_{i,k}$ inverts every nonzero element
+of the algebra in the other variables. It then inverts exactly
+the polynomials in $z_i^2,z_i^3$ with nonzero constant
+coefficient. This proves the displayed local identification.
+The local cusp is one-dimensional, being finite integral over
+$L_i[z_i^2]_{(z_i^2)}$. Its maximal ideal
+has basis $z_i^2,z_i^3$ modulo its square, so its embedding
+dimension is two. Hence every maximal localization is singular.
+The domain $R_k$ has no further nonzero primes: such a prime,
+inside a maximal ideal, would give a nonzero nonmaximal prime
+in a one-dimensional local domain. Its zero localization is
+a field. This proves the dimension and regular-locus assertions.
+
+A nonzero numerator in $D_k$ involves only finitely many
+variables and therefore belongs to only finitely many $P_{i,k}$.
+Consequently every principal open defined by a nonzero element
+of $R_k$ contains all but finitely many maximal ideals.
+Every nonempty open contains such a principal open, proving
+the final assertion.
+\end{proof}
+
+\section{The two explicit local obstructions}
+
+\begin{lemma}[A cusp lifting test and a Frobenius relation]
+\label{lemma-cusp-lifting-and-frobenius-obstructions}
+Let $L/k$ be a field extension and
+$T=L[z^2,z^3]_{(z^2,z^3)}$, with maximal ideal
+$\mathfrak n=(z^2,z^3)$.
+\begin{enumerate}[label=(\roman*)]
+\item The continuous $k$-algebra map
+\[
+ T\longrightarrow L[\epsilon]/(\epsilon^2),\qquad
+ z^2\longmapsto0,\quad z^3\longmapsto\epsilon,
+\]
+which is the identity on $L$, has no $k$-algebra lift to
+$L[\epsilon]/(\epsilon^3)$. Thus neither maximal-adic nor
+discrete formal smoothness holds.
+\item If $\operatorname{char}L=p>0$, Frobenius $T\to T$
+is not flat.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Put $x=z^2$ and $y=z^3$. Then
+$T=(L[x,y]/(y^2-x^3))_{(x,y)}$. The map in (i) respects
+the relation and sends every element outside $(x,y)$ to a
+unit, so it is defined on the localization. It kills
+$\mathfrak n^2$ and is continuous. The kernel of
+$L[\epsilon]/(\epsilon^3)\to L[\epsilon]/(\epsilon^2)$
+is square-zero. Any proposed lift has
+\[
+ x\longmapsto a\epsilon^2,\qquad
+ y\longmapsto\epsilon+b\epsilon^2
+\]
+for $a,b\in L$, even if its restriction to $L$ is allowed
+to vary. The square of the second image is $\epsilon^2$
+and the cube of the first is zero. This contradicts
+$y^2=x^3$, in every characteristic.
+
+For (ii), let $N$ be the kernel of
+$T^2\to T$, $(a,b)\mapsto ax+by$. Independence of $x,y$
+in $\mathfrak n/\mathfrak n^2$ implies
+$N\subset\mathfrak nT^2$. Flatness of Frobenius would
+make the kernel of $(a,b)\mapsto ax^p+by^p$ the image of
+$N\otimes_{T,F_T}T$. Every coordinate in that image belongs
+to $F_T(\mathfrak n)T\subset\mathfrak n$.
+But $z^p\in T$ for every prime $p$, because every integer
+at least two belongs to the semigroup generated by two and
+three. The relation
+\[
+ (z^p)x^p-y^p=0
+\]
+has coefficient vector $(z^p,-1)$, whose second coordinate
+is a unit. This contradiction proves nonflatness, including
+$p=2$ and $p=3$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem A]
+Proposition~\ref{proposition-hochster-cusp-construction}
+gives the ring-theoretic assertions. The map $k\to R$
+is flat because every vector space over a field is flat.
+At the generic point the local ring is
+\[
+ \operatorname{Frac}(R)=k(z_1,z_2,\ldots),
+\]
+since $z_i=z_i^3/z_i^2$ belongs to the fraction field.
+This is a separable field extension, and hence is formally
+smooth with its discrete topology by the field criterion
+\citep[Tag~0321]{Stacks}. The maximal ideal of this local
+ring is zero, so its maximal-adic topology is discrete too.
+Every other point is one of the maximal ideals in
+Proposition~\ref{proposition-hochster-cusp-construction}.
+Lemma~\ref{lemma-cusp-lifting-and-frobenius-obstructions}(i)
+excludes both kinds of formal smoothness there. Finally,
+every nonempty open meets the infinite family of maximal
+ideals, proving both nonopenness assertions.
+\end{proof}
+
+\begin{proof}[Proof of Theorem B]
+For every prime $\mathfrak q$ of $R$,
+$F_R^{-1}(\mathfrak q)=\mathfrak q$, since
+$a^p\in\mathfrak q$ if and only if $a\in\mathfrak q$.
+At the generic point the induced map is a map of fields,
+so it is flat. At a maximal point the induced local map
+is precisely Frobenius on its local cusp ring, which is
+not flat by Lemma~\ref{lemma-cusp-lifting-and-frobenius-obstructions}(ii).
+This determines the locus; its topological properties follow
+from Proposition~\ref{proposition-hochster-cusp-construction}.
+
+Since $R$ is a domain, Frobenius identifies $R$ with its
+image $A$, so $A$ is a Noetherian domain. In the generic
+fibre of $A\subset B=R$, every nonzero $r^p\in A$ is
+inverted. Every nonzero $r\in R$ is therefore inverted,
+because
+\[
+ r^{-1}=r^{p-1}/r^p.
+\]
+Thus $B\otimes_A\operatorname{Frac}(A)=\operatorname{Frac}(R)$.
+The inclusion $A\subset B$, after identifying its source
+with $R$, is the Frobenius map just considered. Its flat
+locus has no nonempty open subset, as asserted.
+\end{proof}
+
+\section{Localization and the finite-presentation boundary}
+
+The following separates generalization stability from openness
+in the manuscript's discussion. A generalization of a prime
+$\mathfrak q$ is a prime $\mathfrak q'\subset\mathfrak q$.
+
+\begin{proposition}[Generalization stability]
+\label{proposition-flat-and-field-smooth-generization}
+For any ring map $A\to B$, the flat locus in $\Spec B$
+is stable under generalization. For a Noetherian algebra
+$B$ over a field $k$, the locus where $B_{\mathfrak q}$
+is formally smooth over $k$ in its maximal-ideal topology
+is also stable under generalization.
+\end{proposition}
+
+The first statement is the localization property of flatness,
+Tag~00HT. For the second, Tag~07EL identifies the condition
+with geometric regularity over $k$ (with regularity alone
+in characteristic zero). Finite field extensions commute
+with localization, and a localization of a regular ring
+is regular, Tags~0382 and~0AFS \citep{Stacks}. These are
+the established localization criteria. In the example both
+loci are the singleton consisting of the generic point;
+it is stable under generalization without being open.
+This field-base assertion does not by itself settle every
+relative localization question suggested by the notes.
+
+\begin{proposition}[The known finite-presentation repairs]
+\label{proposition-finite-presentation-openness-repairs}
+Let $A\to B$ be a ring map of finite presentation.
+Its flat locus in $\Spec B$ is open. If in addition $B$
+is flat over $A$, then the locus of geometrically regular
+fibre points is the smooth locus and is open. Equivalently,
+the locus of maximal-adically formally smooth local fibre
+rings is open.
+\end{proposition}
+
+For $\mathfrak p=\mathfrak q\cap A$, the local fibre ring is
+$B_{\mathfrak q}/\mathfrak pB_{\mathfrak q}$. It is Noetherian
+because the fibre is of finite type over the residue field
+$\kappa(\mathfrak p)$, even if $A$ and $B$ are not Noetherian.
+The first assertion is Tag~00RC with the finitely presented
+$B$-module $B$. For the second, geometric regularity of a
+point on a finite-type scheme over a field is equivalent
+to smoothness there, Tag~038X; the local flatness and
+smooth-fibre criterion is Tag~00TF. The local-field
+formal-smoothness formulation is Tag~07EL
+\citep{Stacks}. These cited theorems give the assertions
+with their exact hypotheses. No new proof of these general
+openness theorems is needed here.
+
+\subsection{Scope of the negative answers}
+
+The field-base morphism in Theorem~A and the Frobenius
+morphism in Theorem~B satisfy the stated Noetherian
+hypotheses. Neither is asserted to be of finite presentation;
+indeed the respective openness theorem would contradict
+the locus computed above if that additional condition held.
+Their common ring has infinitely many closed singular points,
+although each nonzero element belongs to only finitely
+many of the corresponding maximal ideals. This is why
+checking each local ring separately does not supply an
+open neighbourhood of the generic point.
+
+The source's phrase about good rings is not a definition
+of a modern class such as excellent rings or finite-type
+algebras. The proved negative statements concern the
+unrestricted questions, and the positive statements concern
+the explicit finite-presentation hypotheses above.
+The ambiguous reference beside the localization question
+and the proposed resolution route are not assigned stronger
+mathematical content. The broader question comparing
+ordinary and maximal-adic formal smoothness in scan~020
+is distinct from the two loci considered here.
+
+\section*{Method and records}
+
+This paper is AI-produced by GPT-6 Astra (OpenAI), ChatGPT
+Pro mode, on 29 November 2026. Its sources are credited at the
+precise statements used, and its explicit deductions are
+proved in the text. The two main theorems were independently
+reconstructed from their statements by a separate instance of
+the same model, without consulting these proofs or mathematical
+sources before completing that reconstruction. The entire paper
+also received separate mathematical and explanatory readings,
+followed by checks of the resulting revisions. These are
+same-model checks, without formal verification.
+Supporting records are available through
+\url{\workbenchurl}; the permanent record address is
+\url{\recordurl}. Our text is dedicated to the public domain
+under CC0 1.0. The cited authors retain their own rights.
+Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page.
+No human has checked the paper.
+
+\begin{thebibliography}{4}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Datta and Murayama(2020)]{DattaMurayama2020}
+Rankeya Datta and Takumi Murayama.
+\newblock The property of being {Japanese} (aka {N-2}) is not local, February
+  2020.
+\newblock URL
+  \url{https://www.math.purdue.edu/~murayama/Japanese%20is%20not%20local.pdf}.
+\newblock Author note, February 22. Theorem 3 and Remark 4.
+
+\bibitem[Grothendieck(n.d.)]{Grothendieck22}
+Alexander Grothendieck.
+\newblock Montpellier manuscripts, cote 22, n.d.
+\newblock URL \url{https://grothendieck.umontpellier.fr/22.pdf}.
+\newblock Scans 020--021; printed pages 19--20.
+
+\bibitem[Murayama(2025)]{Murayama2025}
+Takumi Murayama.
+\newblock Answer to: Openness of flat locus in morphisms of local {Noetherian}
+  rings.
+\newblock MathOverflow, answer posted on the 13th, October 2025.
+\newblock URL \url{https://mathoverflow.net/a/501563}.
+
+\bibitem[{The Stacks Project Authors}(2026)]{Stacks}
+{The Stacks Project Authors}.
+\newblock The {Stacks} project, 2026.
+\newblock URL \url{https://stacks.math.columbia.edu}.
+
+\end{thebibliography}
+\end{document}

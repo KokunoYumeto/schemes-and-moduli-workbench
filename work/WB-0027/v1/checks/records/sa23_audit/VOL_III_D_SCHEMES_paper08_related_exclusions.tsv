@@ -1,0 +1,59 @@
+existing_id	reason	full_available_statement
+E:DOSSIER_EGA_SGA:SA23-18	Canonical dossier item SA23-18 concerns the elliptic 2-torsion/Chern-class example on cote2. It is not the locally numbered SA23-18(H0D6) open-questions note. The latter is preserved as a qualified occurrence, not used to identify this item.	"{""id"": ""SA23-18"", ""sources"": [""MPL_2#18""], ""kind"": ""idea of the earlier run"", ""cote"": ""2"", ""scans"": [12, 14], ""lines"": [""DOSSIER_EGA_SGA_texts/2/2_scan012.tex:1–44"", ""DOSSIER_EGA_SGA_texts/2/2_scan014.tex:1–33""], ""his_words"": ""r=3"", ""statement"": ""For the same elliptic 2-torsion class, the integral coefficient for E×P2 is 2αh²=0 and the section pushforward is still nonzero. Thus r=3 is sufficient for the page’s stronger (r−1)! condition, not minimal for the phenomenon."", ""reconstruction"": ""This improvement to r=2 belongs to the earlier run and is rechecked here. Current-run qualification: The improvement from the written r=3 to r=2 is the earlier run’s calculation. Its provenance and the nonzero K-class argument are retained."", ""check"": ""agrees"", ""check_reason"": ""The improvement from the written r=3 to r=2 is the earlier run’s calculation. Its provenance and the nonzero K-class argument are retained."", ""inherited_loci"": [""texts/pro/MPL_2_transcription.tex:419–421;491–499""], ""review_complete"": true, ""round2_review"": {""completed"": true, ""date"": ""2026-11-26"", ""evidence"": ""shards/root/cote2_review.md; current per-scan leaves; exact source register and computation outputs""}},"
+E:RESEARCH_SA15:auto:C:3a7ebde95252	The full statement concerns a countable nodal-factor localization and ineffectivity of infinitely many local BT/abelian-scheme twists. It differs from the exact cuspidal ring and from both nonopen-locus theorems. Shared use of a Hochster construction does not establish an identical statement.	"auto:C:3a7ebde95252,""[Scope of the example] The infinite tensor-product localization follows the construction attributed to \cite[Proposition~1 and Example~1]{Hochster1973Loci}, with a nodal factor in place of the cuspidal one. The original Hochster article has not yet been obtained: author bibliographical metadata and the Stacks reference were checked, and the proposition was located in a secondary quotation. The preceding proof independently checks noetherianity and every property used in the counterexample. It does not contradict Theorem~\ref{thm:C-RD8}: its conclusion in fact shows that $\operatorname{Spec}R$ has no open cover by schemes admitting finite surjective geometrically unibranch covers. The single-node $[-1]$ proposal in Lead C remains effective; the obstruction here is that infinitely many nontrivial local twists cannot be supported on the complement of any dense open."",Proved under stated hypotheses,sections/C.tex; Remark 5.20,Hochster1973Loci; thm:C-RD8,100:3--17,Exact hypotheses in statement; independent/targeted/computational audit distinctions are recorded in CHECK_EVENTS.tsv."
+E:POLISH_ALGEBRAIC_GEOMETRY:cor:normalized-mup-plurigenera	The complete result concerns normalized quotients, pluricanonical forms and Kodaira dimension. Search terminology does not give a matching flat-locus or cusp-ring theorem.	"\begin{corollary}\label{cor:normalized-mup-plurigenera}
+In Proposition~\ref{prop:normalized-mup-singularity-defect}, suppose
+$a=1$. Let $f:S\to N$ be a smooth projective resolution that is an
+isomorphism over the regular locus of $N$. For every integer $r>0$
+there is an injection
+\[
+ H^0(S,\omega_S^{\otimes r})\longrightarrow
+ H^0(N,\omega_N^{\otimes r}),
+ \qquad h^0(N,\omega_N^{\otimes r})\leq1.
+\]
+Every nonzero section of $\omega_N^{\otimes r}$ is nowhere
+vanishing. Thus $\kappa(S)\leq0$, and $K_N$ is torsion if some
+positive plurigenus of $S$ is nonzero.
+\end{corollary}"
+E:RESEARCH_SA20:D.009	The complete result concerns adjoint quotients and simultaneous resolution with its own group-theoretic hypotheses. Its smooth/regular-locus language does not identify either arbitrary-Noetherian counterexample.	"\begin{saresult}{D.009}{Proved under stated hypotheses}{Relative simultaneous resolution}
+Let $S$ be a scheme over $\mathbb Q$.  In the Lie-algebra version let
+$G/S$ be semisimple, with any isogeny type; in the group version let
+$G/S$ be reductive with simply connected derived subgroup.  Let $D/S$
+be its flag scheme and $T/S$ its torus determined by the based root
+datum, and let $W/S$ be the corresponding finite etale Weyl group.
+Put $(X,I')=(\mathfrak g,\mathfrak t)$ in the Lie-algebra version and
+$(X,I')=(G,T)$ in the group version, and set $I=I'/W$.
+There is a canonical adjoint quotient $f:X\to I$ and a diagram
+\[
+ \widetilde X\xrightarrow{p}X'=X\times_I I'
+   \xrightarrow{q}X,
+ \qquad \widetilde [external-host-path] X\to I',
+\]
+where $\widetilde X$ is the universal Borel Lie algebra or the universal
+Borel group over $D$, respectively.  The maps $p$ and $q$ here have
+the indicated scheme-theoretic targets; $q$ is finite and $p$ is
+projective.  The schemes $I$ and $I'$ are smooth over $S$, $f$ is flat
+with geometrically normal fibres, and $\widetilde f$ is smooth.
+The regular locus $X^{\rm reg}$ is the smooth locus of $f$.
+The map $p$ is an isomorphism over $X'^{\rm reg}$, and no larger
+open subset has this property.  Fibrewise over $S$, the complements
+of the regular loci in $\widetilde X$ and $X'$ have codimension at
+least two and pure codimension three, respectively.  If $S$ is normal
+and locally noetherian, then $X'$ is normal.
+\end{saresult}"
+E:RESEARCH_SA22:thm:B3-resolution	The complete known resolution/alteration statement does not define the archive’s good-rings phrase or imply the unrestricted openness assertion. Its characteristic-zero quasi-excellence scope is a separate result.	"\begin{theorem}[Known with checked deduction; resolution and its alteration replacement]\label{thm:B3-resolution}
+Every generically reduced noetherian quasi-excellent $\Q$-scheme
+admits a finite sequence of blowups with regular centres, disjoint
+from the inverse image of its regular locus, whose final scheme is
+regular. The construction is functorial for regular morphisms, up to
+omitting empty blowups.
+For a separated finite type scheme $X$ over any field $k$, a nowhere
+dense closed $Z\subset X$, and a prime $\ell\ne\operatorname{char}k$,
+there are a finite extension $k'/k$ of degree prime to $\ell$ and a
+proper surjective generically finite alteration $X'\to X$ of degree
+prime to $\ell$, with $X'$ smooth quasi-projective over $k'$ and
+inverse image of $Z$ the support of a strict normal-crossings divisor.
+The alteration assertion does not assert a birational resolution in
+arbitrary characteristic and dimension.
+\end{theorem}"
+E:DOSSIER_EGA_SGA:C-SA23-ega-008	Analytic integrality, separable generic formal fibre and finite integral closure are separate from the present domain inclusion with field generic fibre. The similar wording does not give the same statement.	"{""id"": ""C-SA23-ega-008"", ""title"": ""Finiteness of normalization from the generic formal fibre"", ""source"": ""sources/DOSSIER_EGA_SGA_texts/22"", ""cote"": ""22"", ""scans"": ""4"", ""lines"": [""sources/DOSSIER_EGA_SGA_texts/22/22_scan004.tex:17–24""], ""his_words"": ""fermeture intégrale ... module de type fini"", ""modern_statement"": ""An analytically integral noetherian local A whose completed fraction field is separable over Frac A has finite integral closure in every finite extension of Frac A. The applications to localities, analytic localities, and regular Hopf algebras have separate scope."", ""page_status"": ""stated without proof; marked known (Nagata), question by Hopf application"", ""present_check"": ""The proposition is not the claim that every analytically irreducible ring is universally Japanese; separability of the generic formal fibre is retained. The Hopf application is not licensed merely by the word regular."", ""literature_fate"": ""The source explicitly attributes prior knowledge to Nagata. Nagata Local Rings(1962) is a predecessor lead; the exact general Hopf application remains unverified."", ""classification"": ""E"", ""references"": [""Nagata1962"", ""Jouanolou1963Etude""], ""confidence"": ""medium"", ""author"": ""Jean-Pierre Jouanolou (printed offprint); handwritten annotations separately attributed to the archival working hand"", ""present_status_date"": ""2026-11-26"", ""items"": [""SA23-113""], ""his_statement"": ""fermeture intégrale ... module de type fini"", ""statement"": ""An analytically integral noetherian local A whose completed fraction field is separable over Frac A has finite integral closure in every finite extension of Frac A. The applications to localities, analytic localities, and regular Hopf algebras have separate scope."", ""status_on_pages"": ""stated without proof"", ""class"": ""E"", ""fate"": ""The source explicitly attributes prior knowledge to Nagata. Nagata Local Rings(1962) is a predecessor lead; the exact general Hopf application remains unverified."", ""refs"": [""Nagata1962"", ""Jouanolou1963Etude""], ""fate_date"": ""Nagata1962; offprint1963"", ""present_status"": ""As of26November2026: The proposition is not the claim that every analytically irreducible ring is universally Japanese; separability of the generic formal fibre is retained. The Hopf application is not licensed merely by the word regular."", ""computation"": {""kind"": ""no numerical computation required; source/proof comparison"", ""code"": null, ""output"": null, ""scope"": ""No old execution is represented as newly rerun.""}, ""status_category"": ""stated without proof"", ""record_origin"": ""source assertion"", ""verification_origin"": ""Present-run proof, calculation and literature comparison are separate from the source assertion. A corrected modern formulation does not emend the transcription."", ""status_detail"": ""stated without proof; marked known (Nagata), question by Hopf application"", ""round2_review"": {""date"": ""2026-11-26"", ""source"": ""DOSSIER_EGA_SGA_texts/22 individual current leaves"", ""current_run_check"": ""current text and new notes read; exact source/literature scope compared"", ""literature_search"": ""literature_search.jsonl; reviews/cote22.md"", ""ledger_search"": ""ledger_search.jsonl; reviews/cote22.md"", ""completed"": true, ""completion_scope"": ""Assigned source assertion reviewed; verification strength is exactly the individual check, not an inherited proof stamp.""}, ""our_results"": [], ""historical_loci"": [{""source"": ""sources/texts/codex/K22-01_transcription.tex"", ""scans"": ""4"", ""lines"": ""004:17–24"", ""locus_status"": ""Historical combined transcription or earlier shorthand; not a current per-scan physical-line range.""}], ""provenance_record"": ""provenance.json#C-SA23-ega-008"", ""source_author"": ""Jean-Pierre Jouanolou (printed offprint); handwritten annotations separately attributed to the archival working hand""},"

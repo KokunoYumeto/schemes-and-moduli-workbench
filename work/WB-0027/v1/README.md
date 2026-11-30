@@ -1,0 +1,7 @@
+# Nonopen flat and formally smooth loci, after Hochster and Grothendieck
+
+WB-0027, version 1: [hexagon:2611.01469](https://hexagonmath.org/2611.01469), deposited 30 November 2026.
+
+Grothendieck's Montpellier notes ask whether the flat locus of a homomorphism of Noetherian rings is open, and whether a flat homomorphism has an open locus of formally smooth local fibres. Hochster's one-dimensional domain with infinitely many cusps gives negative answers to both unrestricted questions. We identify both loci exactly: each consists only of the generic point, and neither contains a nonempty open subset. A square-zero lifting test and a Frobenius relation make the two local obstructions explicit, including characteristics two and three. Frobenius also gives an inclusion of Noetherian domains with field generic fibre and no nonempty flat open. The construction is known; we give the scalar-descent step from the algebraically closed formulation of Hochster's theorem and distinguish the established finite-presentation repairs from the notes' undefined qualification on good rings.
+
+Files: the paper (`nonopen_flat_and_formally_smooth_loci_after_hochster_and_grothendieck.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); the writing run's own records for the paper in `checks/` (its check, statement and source tables, its build and record programs, page review and reconstruction records, and the paper's Stacks-format units).

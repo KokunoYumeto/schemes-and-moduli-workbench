@@ -1,0 +1,50 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{lemma}
+\label{lemma-cusp-algebraic-scalar-descent}
+All rings are commutative and unital. For any field $k$, let
+$z_1,z_2,\ldots$ be algebraically independent and put
+\[
+D_k=k[z_i^2,z_i^3\mid i\geq1],\qquad
+P_{i,k}=(z_i^2,z_i^3)D_k,\qquad
+S_k=D_k\setminus\bigcup_{i\geq1}P_{i,k},\qquad
+R_k=S_k^{-1}D_k.
+\]
+Each $P_{i,k}$ is prime, so $S_k$ is multiplicatively closed.
+
+For every algebraic field extension $k'/k$, the natural map gives
+\[
+ R_k\otimes_k k'\simeq R_{k'}.
+\]
+\end{lemma}
+
+\begin{proof}
+The monomials with every exponent in $\{0,2,3,4,\ldots\}$
+are a basis of $D_k$ over $k$. Thus $D_k\otimes_k k'=D_{k'}$,
+and the ideals $P_{i,k}$ extend to $P_{i,k'}$. An element of
+$S_k$ remains outside every one of these ideals, so there is
+a natural map from the left-hand side to the right-hand side.
+
+Take $f\in S_{k'}$. Its finitely many coefficients lie in
+a finite extension $l/k$ inside $k'$. Multiplication by $f$
+on the finite free $D_k$-module $D_l$ has a determinant
+$N(f)\in D_k$. For each $i$, reducing its matrix modulo
+$P_{i,k}$ gives multiplication by the nonzero element
+$\bar f$ on
+\[
+ (D_k/P_{i,k})\otimes_k l
+   =l[z_j^2,z_j^3\mid j\ne i].
+\]
+This ring is a domain. After inverting the nonzero elements
+of $D_k/P_{i,k}$ it is a finite-dimensional domain over
+$\operatorname{Frac}(D_k/P_{i,k})$, hence a field.
+Multiplication by $\bar f$ is therefore invertible there.
+Its determinant is the image of $N(f)$, so
+$N(f)\notin P_{i,k}$. This holds for every $i$, giving
+$N(f)\in S_k$.
+
+The adjugate identity now inverts the multiplication matrix
+after localizing at $S_k$. Applying the inverse to $1$ shows
+that $f$ is a unit in $R_k\otimes_k l$, hence in
+$R_k\otimes_k k'$. Every denominator of $R_{k'}$ is
+already inverted on the left, proving the isomorphism.
+\end{proof}
