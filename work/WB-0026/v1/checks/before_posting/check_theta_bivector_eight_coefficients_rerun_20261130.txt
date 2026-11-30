@@ -1,0 +1,1 @@
+eight coefficients verified exactly over F_2

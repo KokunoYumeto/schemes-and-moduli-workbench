@@ -1,0 +1,10 @@
+{
+  "recorded_utc": "2026-11-27T13:23:06.189391+00:00",
+  "scope": "All current numbered theorem/lemma/proposition/corollary environments matched to exact current statement ranges or ordinary-specialization also_at ranges.",
+  "repairs": [
+    "Registered the already known natural-block extraction lemma under its existing ledger ID.",
+    "Added current ordinary-specialization location to the existing Paper19 theorem, retaining its broader source scope.",
+    "Replaced three obsolete draft crosswalk labels/ranges with current mathematical locations."
+  ],
+  "mathematical_change": false
+}

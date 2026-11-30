@@ -1,0 +1,15 @@
+Independent natural-block reconstruction frozen before author-proof access
+UTC: 2026-11-27 08:12:36 UTC
+Model: GPT-6 Astra Pro
+Reasoning effort: not exposed
+Human verification: none
+Statement SHA-256: e9dd450cbecb149be2e6256773b0292f63cdf8267eb029ff083d01b787a6108e
+No prohibited natural-block proof or associated author note accessed before this freeze.
+Prior related exposure is disclosed in exposure.md.
+
+SHA-256 manifest:
+07e9a06149ac3b93519177ae3474e8eb8e1b6d3b392e3a72c7c5bd7be35092a4  report.md
+bd7649c2e51ab383c3286d64f0a1a14ef9cd2092a35be3048d6f0378aa837f3a  exposure.md
+2d2a1600a4ed07b041534ec409e0370f615315c9900402489096adff0dd10749  check_events.tsv
+89ea650bfb6e2d77b28ad6adf76598dc4481af72c10d84591da924349ada2978  checks.py
+a8a32c65f24ab13833a35658ceeaba903be3956002636298ef4a4c933f67516d  checks.json

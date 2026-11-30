@@ -1,0 +1,8 @@
+(0, 3) x0*x3*x6**2 -> a**2*t_a + w_a    | paper: w_a+a^2 t_a
+(0, 3) x3**3*x6 -> a**2*w_a + a*t_a + eta_a    | paper: a^2 w_a + a t_a + eta_a
+(0, 3) x0*x3*x7*x8 -> c**2*u_da + d**2*u_ca + u_ab    | paper: u_ab + d^2 u_ca + c^2 u_da
+(0, 4) x1*x3*x8**2 -> a**2*w_b + b**2*w_a + c**2*u_cd    | paper: b^2 w_a + a^2 w_b + c^2 u_cd
+(0, 1) x2*x7**3 -> a*b*w_a + a*d*u_bc + b*d*w_d    | paper: ab w_a + ad u_bc + bd w_d
+(0, 3) x2*x4*x7*x8 -> b**2*u_cb + c**2*t_b + c**2*t_d + d**2*u_cd    | paper: c^2 (t_b + t_d) + b^2 u_cb + d^2 u_cd
+(0, 3) x3**2*x5*x7 -> b**3*d + c**3*d + d**4 + d    | paper: b^3 d + c^3 d + d^4 + d
+(0, 3) x2*x5*x7**2 -> a**2*b**2 + c*d    | paper: a^2 b^2 + c d

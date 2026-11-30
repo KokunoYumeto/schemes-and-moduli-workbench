@@ -1,0 +1,48 @@
+{
+  "both_orders_fit_inside_proper_subspace_U": true,
+  "both_orders_greater_than_half_dimension_W": true,
+  "dimensions": {
+    "Q": 3,
+    "T": 3,
+    "U": 29,
+    "V": 35,
+    "W": 32,
+    "fixed_covectors": 3
+  },
+  "order_certificates": [
+    {
+      "base": 2,
+      "order": 17,
+      "prime": 131071,
+      "residue_at_order": 1,
+      "residues_at_proper_divisors": {
+        "1": 2
+      }
+    },
+    {
+      "base": 2,
+      "order": 18,
+      "prime": 19,
+      "residue_at_order": 1,
+      "residues_at_proper_divisors": {
+        "1": 2,
+        "2": 4,
+        "3": 8,
+        "6": 7,
+        "9": 18
+      }
+    }
+  ],
+  "prime_certificates": [
+    {
+      "divisors_in_tested_range": [],
+      "prime": 131071,
+      "trial_division_through": 362
+    },
+    {
+      "divisors_in_tested_range": [],
+      "prime": 19,
+      "trial_division_through": 4
+    }
+  ]
+}

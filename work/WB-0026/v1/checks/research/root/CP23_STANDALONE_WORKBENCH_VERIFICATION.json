@@ -1,0 +1,122 @@
+{
+  "verified_utc": "2026-11-27T22:20:54.096107+00:00",
+  "standalone_directory": "/workspace/scratch/d3e99594e0f2/tmp/workbench-cp23-standalone-h03gx19g/workbench",
+  "parent_has_research_dependency": false,
+  "assembly_command": "python3 programs/assemble_records.py",
+  "assembly_result": {
+    "tables": {
+      "QUESTIONS": 19,
+      "OBJECTS": 4,
+      "ENTRIES": 345,
+      "LINKS": 977,
+      "CHECKS": 910,
+      "TODO": 13
+    },
+    "workbench_files": 1787
+  },
+  "nine_derived_tables_byte_identical": {
+    "INDEX_STAGING/TODO.tsv": "ea0ca0f6ff1c07a31aa891d5afe8165d44e94d27a755e6ee36fd91d6ae6a7854",
+    "INDEX_STAGING/LINKS.tsv": "7dd44931b9c6e88c75185bc0f44f181f400fd4be5f0895af5307634eb603fe0a",
+    "INDEX_STAGING/CHECKS.tsv": "6226ed3993ea7475fe3abd981dec688115e2f8bf720e1b82b750484b9c295627",
+    "INDEX_STAGING/ENTRIES.tsv": "f697cfa39c9a564524ba0b247096bde8b633529539e925a7cb730c19f5f6d561",
+    "INDEX_STAGING/OBJECTS.tsv": "23a87aed7d7275d0935582a26e095af7c3e2a00472dbe8a0fded785a90e7ceaf",
+    "INDEX_STAGING/QUESTIONS.tsv": "dbe612ab9b03cf5ca6b9f09428a9830c6e33c8a4a7ccdca81ea613c7cc4766e6",
+    "STATEMENTS.tsv": "0f4d450377471063ae737f651b3fad00a0ddf8b0f200f51447123156a8a8fc3d",
+    "CHECK_EVENTS.tsv": "85a4fa4ab86b3951286d43410e77cc06cd49cf73b7ffc629fb9334fa67d99ae4",
+    "CROSSWALK.tsv": "193fceecf5bbe09ff6cb1cfe3834b1c00fd07c9776ca9b38a3f8c5455bf742a5"
+  },
+  "manifest_entries_verified": 1787,
+  "program_replays": [
+    {
+      "command": "python3 programs/check_common_inputs.py",
+      "program_sha256": "084516889a2a9ae08ff04c69e5319cdb83bbe80b56f7c0622e6c38c9dc72c751",
+      "reference": "research/root/common_input_count.json",
+      "reference_sha256": "fde9a4682e40af97e93bf4cab278c7c98638d28f01f0c957172524199109154d",
+      "result_matches_exactly": true,
+      "result": {
+        "scope": "finite consistency of historical integer formulas only",
+        "primes": [
+          5,
+          7,
+          11,
+          13,
+          17
+        ],
+        "r": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "per_prime_common_inputs": {
+          "5": 55,
+          "7": 115,
+          "11": 295,
+          "13": 415,
+          "17": 715
+        },
+        "common_inputs": 1595,
+        "mismatches": [],
+        "upper_bound_violations": [],
+        "unit_band_only_inputs": 1100
+      }
+    },
+    {
+      "command": "python3 programs/parabolic_spectral_certificate.py",
+      "program_sha256": "1eda7f713ea48ce8de7373bca5ede0769af9a8077c266b23a544f5546436010e",
+      "reference": "workbench/certificates/parabolic_spectral_certificate.json",
+      "reference_sha256": "503aeb7157d08c0fe45bc63050c00597ee9098d54d150998ba5bd4e787613868",
+      "result_matches_exactly": true,
+      "result": {
+        "both_orders_fit_inside_proper_subspace_U": true,
+        "both_orders_greater_than_half_dimension_W": true,
+        "dimensions": {
+          "Q": 3,
+          "T": 3,
+          "U": 29,
+          "V": 35,
+          "W": 32,
+          "fixed_covectors": 3
+        },
+        "order_certificates": [
+          {
+            "base": 2,
+            "order": 17,
+            "prime": 131071,
+            "residue_at_order": 1,
+            "residues_at_proper_divisors": {
+              "1": 2
+            }
+          },
+          {
+            "base": 2,
+            "order": 18,
+            "prime": 19,
+            "residue_at_order": 1,
+            "residues_at_proper_divisors": {
+              "1": 2,
+              "2": 4,
+              "3": 8,
+              "6": 7,
+              "9": 18
+            }
+          }
+        ],
+        "prime_certificates": [
+          {
+            "divisors_in_tested_range": [],
+            "prime": 131071,
+            "trial_division_through": 362
+          },
+          {
+            "divisors_in_tested_range": [],
+            "prime": 19,
+            "trial_division_through": 4
+          }
+        ]
+      }
+    }
+  ],
+  "scope": "Portability check on a fresh isolated workbench snapshot. Two documented standard-library programs reproduce their stored JSON results exactly. This verifies the snapshot and program behavior, not every mathematical program or a formal theorem proof."
+}

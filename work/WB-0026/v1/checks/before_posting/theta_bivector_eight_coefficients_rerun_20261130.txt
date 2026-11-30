@@ -1,0 +1,2 @@
+Eight independently expanded coefficient identities verified.
+sha256: bca8866ce9214688645b6ae3f6915e632b86f4ef128c2b91691849421aa09dc8

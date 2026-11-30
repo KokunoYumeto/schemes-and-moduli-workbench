@@ -1,0 +1,50 @@
+{
+  "completed_at_utc": "2026-11-27T12:26:33.085268+00:00",
+  "reader": "GPT-6 Astra Pro, root of CRISTAUX_FINISH; configured effort not exposed",
+  "reading": "First complete expert reading of the assembled paper after all mathematical integrations",
+  "independence": "Collaborative targeted whole-paper reading; not a statement-only reconstruction",
+  "sources": {
+    "all_degree_hasse.tex": {
+      "sha256": "9351e906c2da590ded8a31d3cf4282cfa23cb8542c6d8b44d89209516872958a",
+      "lines": 372
+    },
+    "all_degree_image.tex": {
+      "sha256": "b0de55d8797dc6e8ecfc26fdf02fb9080bc734603940896d8c3aea44ef763d7b",
+      "lines": 222
+    },
+    "bivector_full.tex": {
+      "sha256": "af3b6e808bde18f2d7f3dc73665603d75d238f2577fcc646ad91cf303adb79c4",
+      "lines": 138
+    },
+    "cubic_monodromy.tex": {
+      "sha256": "2875605a8cdb11567510f321d5396e01c40c9fd4b81806821317ebbf565f1c3c",
+      "lines": 71
+    },
+    "hasse_irreducible.tex": {
+      "sha256": "e4571bddd1aca8b118aa5950ab58346efa944e8a8feae95698ef9effbd5b407f",
+      "lines": 93
+    },
+    "higher_degree.tex": {
+      "sha256": "3319d564ba7ae8d2fd52552cc7b02dc3b20e0be323a117d0bc2c69098754b863",
+      "lines": 213
+    },
+    "inertia_rank.tex": {
+      "sha256": "e7781e9ae2bd1dbf55d74035b01c475dc4162a7f180b94e65aa0a56d976874c5",
+      "lines": 126
+    },
+    "main.tex": {
+      "sha256": "779bb5b42336780797f22c85db6799f219c65b1f40c26c33ed166cf3177f7b18",
+      "lines": 260
+    },
+    "natural_block.tex": {
+      "sha256": "85b287c11687bbb3bb3938dc594cba4ccada9a48038f5e1fcb938f07775e9d79",
+      "lines": 196
+    },
+    "theta_orbits.tex": {
+      "sha256": "3dc7f71e74bd2281cee96ffe970fa93d583b86662010375b6d5825e1ded3ea8e",
+      "lines": 123
+    }
+  },
+  "total_lines": 1814,
+  "outcome": "No mathematical defect found. Complete arithmetic main theorem should also be stated in the opening, per the requested opening standard. Second whole-paper newcomer reading remains due."
+}

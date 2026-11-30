@@ -1,0 +1,71 @@
+{
+  "reading": "Second whole-paper reading, from the perspective of a new research reader",
+  "completed_utc": "2026-11-27T12:43:48.490892+00:00",
+  "files": {
+    "all_degree_hasse.tex": {
+      "lines": 372,
+      "sha256": "9351e906c2da590ded8a31d3cf4282cfa23cb8542c6d8b44d89209516872958a"
+    },
+    "all_degree_image.tex": {
+      "lines": 222,
+      "sha256": "b0de55d8797dc6e8ecfc26fdf02fb9080bc734603940896d8c3aea44ef763d7b"
+    },
+    "bivector_full.tex": {
+      "lines": 138,
+      "sha256": "af3b6e808bde18f2d7f3dc73665603d75d238f2577fcc646ad91cf303adb79c4"
+    },
+    "cubic_monodromy.tex": {
+      "lines": 71,
+      "sha256": "2875605a8cdb11567510f321d5396e01c40c9fd4b81806821317ebbf565f1c3c"
+    },
+    "hasse_irreducible.tex": {
+      "lines": 93,
+      "sha256": "e4571bddd1aca8b118aa5950ab58346efa944e8a8feae95698ef9effbd5b407f"
+    },
+    "higher_degree.tex": {
+      "lines": 213,
+      "sha256": "3319d564ba7ae8d2fd52552cc7b02dc3b20e0be323a117d0bc2c69098754b863"
+    },
+    "inertia_rank.tex": {
+      "lines": 126,
+      "sha256": "e7781e9ae2bd1dbf55d74035b01c475dc4162a7f180b94e65aa0a56d976874c5"
+    },
+    "main.tex": {
+      "lines": 260,
+      "sha256": "779bb5b42336780797f22c85db6799f219c65b1f40c26c33ed166cf3177f7b18"
+    },
+    "natural_block.tex": {
+      "lines": 196,
+      "sha256": "85b287c11687bbb3bb3938dc594cba4ccada9a48038f5e1fcb938f07775e9d79"
+    },
+    "theta_orbits.tex": {
+      "lines": 123,
+      "sha256": "3dc7f71e74bd2281cee96ffe970fa93d583b86662010375b6d5825e1ded3ea8e"
+    }
+  },
+  "total_lines": 1814,
+  "scope": "All ten TeX inputs, main abstract/opening/body/method/bibliography, and every complete local proof were read. This is a same-model full reading, not a new statement-first reconstruction.",
+  "findings": [
+    "No mathematical defect found in this reading.",
+    "Section1 must state the full arithmetic image with the actual Galois subgroup and the invariant quotient, not only point to the final theorem.",
+    "State the natural block and its normal generation explicitly in the opening main theorem.",
+    "Split the long opening theorem/source paragraph and define the coherent Hasse divisor at first use.",
+    "Replace the phrase larger original program by a direct program reference to avoid draft-history wording."
+  ],
+  "remaining": "None for the two whole-paper readings and exact-version page inspection of this monodromy version.",
+  "reconciled_utc": "2026-11-27T13:06:47.582415+00:00",
+  "reconciled_inputs": {
+    "all_degree_hasse.tex": "9351e906c2da590ded8a31d3cf4282cfa23cb8542c6d8b44d89209516872958a",
+    "all_degree_image.tex": "f02e7aa0c3ed84f4f2b8c6fda5173cb465d78e5bf0dc853cebfe4a3cfd4f650e",
+    "bivector_full.tex": "383f50bd8956ca2832a49ff7b0041e3b16bac5a2c72ad8ab1098c8467f2f07b6",
+    "cubic_monodromy.tex": "2875605a8cdb11567510f321d5396e01c40c9fd4b81806821317ebbf565f1c3c",
+    "hasse_irreducible.tex": "e4571bddd1aca8b118aa5950ab58346efa944e8a8feae95698ef9effbd5b407f",
+    "higher_degree.tex": "3319d564ba7ae8d2fd52552cc7b02dc3b20e0be323a117d0bc2c69098754b863",
+    "inertia_rank.tex": "e7781e9ae2bd1dbf55d74035b01c475dc4162a7f180b94e65aa0a56d976874c5",
+    "main.tex": "89ebc39b41cdc882566f15ad5b28ae31b01a48919d4ecaa47299bb0002e86c2b",
+    "natural_block.tex": "85b287c11687bbb3bb3938dc594cba4ccada9a48038f5e1fcb938f07775e9d79",
+    "theta_orbits.tex": "3dc7f71e74bd2281cee96ffe970fa93d583b86662010375b6d5825e1ded3ea8e"
+  },
+  "reconciliation": "Read the complete expanded opening and all changed closing passages; full geometric/arithmetic theorem, quotient and Galois action, natural block, normal generation, first-use Hasse definition, precise remaining rank-stratum question, method scope and alphabetized bibliography agree with the established proofs. No mathematical claim beyond the proved results was introduced.",
+  "pdf_sha256": "ed448de3453242e9f68fbb4e015561f776391fa2cc7dd1c1de760b3e660acf42"
+}

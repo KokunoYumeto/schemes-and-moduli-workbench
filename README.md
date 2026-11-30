@@ -12,6 +12,8 @@ Grothendieck and his school.
 |---|---|---|---|
 | [WB-0003](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0003.md) | [A very ample counterexample to Kodaira vanishing on a surface, answering a question of Raynaud](https://hexagonmath.org/2611.00936) | deposited, version 1 | [`work/WB-0003/v1`](work/WB-0003/v1/README.md) |
 | [WB-0005](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0005.md) | [Divisibility of invariant derivatives on formal groups of every height, on a question of Katz](https://hexagonmath.org/2611.00938) | deposited, version 1 | [`work/WB-0005/v1`](work/WB-0005/v1/README.md) |
+| [WB-0008](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0008.md) | [Spectrum, semimodules and projectives of the inverse semiring R_0 of Faul, Goswami, Joubert and Manuell](https://hexagonmath.org/2611.00993) | deposited, version 1 | [`work/WB-0008/v1`](work/WB-0008/v1/README.md) |
+| [WB-0026](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0026.md) | [Full Frobenius monodromy of theta curves, after Grothendieck and Mumford](https://hexagonmath.org/2611.01461) | deposited, version 1 | [`work/WB-0026/v1`](work/WB-0026/v1/README.md) |
 
 ## How this repository works
 

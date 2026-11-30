@@ -1,0 +1,27 @@
+{
+  "frozen_at_utc": "2026-11-27 09:34:32 UTC",
+  "reviewer": "/root/blind_block",
+  "model": "GPT-6 Astra Pro",
+  "effort": "not exposed",
+  "review_type": "Statement-first reconstruction by a same-model auxiliary agent; prior related exposure disclosed; no human, different-model, or formal validation claimed.",
+  "new_packet": "return/research/block/BLIND_ALL_DEGREE_HASSE_STATEMENT.md",
+  "expected_packet_sha256": "06025f40fef025b5418498cfd892ce1a05b3dfb4f46c2a42bcb046d40c3345a3",
+  "verdict": "Proved in full: for every d >= 1 and every ordinary principally polarized abelian surface in characteristic two, the full coherent Hasse divisor is nonempty, geometrically integral, reduced, and of degree 9 d^2.",
+  "permitted_project_input": "Only the cubic integrality and nonempty smooth ordinary locus stated in the packet; prior related exposure is explicitly recorded.",
+  "new_proof_components": [
+    "Cartier-based proof of unique simple tangency in the restricted cubic canonical series.",
+    "Irreducibility and reducedness of the finite-intersection Frobenius determinant.",
+    "Full Mayer\u2013Vietoris Hasse restriction including singular component members.",
+    "Degree-two exclusion using four Frobenius summands, their scaling torus, and transitive ordinary two-torsion translations.",
+    "Induction by unequal boundary bidegrees."
+  ],
+  "author_higher_degree_proof_read_before_freeze": false,
+  "root_candidate_notes_read_before_freeze": false,
+  "new_author_outline_received_before_freeze": false,
+  "comparison_status": "No author comparison performed before freeze.",
+  "files": {
+    "return/research/blind_all_degree/report.md": "0cc68b2011d714c1755d4730481606c7db340e59a2d83dbdc27d88ca4ec16398",
+    "return/research/blind_all_degree/exposure.md": "2711f9ef52887db5c4a59fbc63b5414ac228ffe84f667d730d0273b45d6d8e43",
+    "return/research/blind_all_degree/attempts.md": "2ba7c6ef52689fb8db7849a6247cb1df6dae33ef3b34021f39f934bdfb311a8e"
+  }
+}

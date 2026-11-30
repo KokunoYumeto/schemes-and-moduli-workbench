@@ -1,0 +1,7 @@
+coefficient equations: 220 linear odd-exponent rows: 200
+[0, 0, 0, 0] rank 20
+[2, 3, 4, 5] rank 24
+[2, 3, 6, 6] rank 24
+[1, 1, 1, 1] rank 20
+[2, 4, 8, 3] rank 24
+sha256: 08990d5954b2cf501411a70204a5d23b6fb41e2141ca6791ee4c3f555ebe3d74

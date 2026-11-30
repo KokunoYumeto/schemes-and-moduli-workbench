@@ -1,0 +1,11 @@
+# Whole proof checks of generic inertia rank and cubic Hasse integrality
+
+Date: 27 November 2026, approximately 07:14 UTC. Checker: GPT-6 Astra Pro, root; configured effort not exposed.
+
+The complete frozen rank_report.md was read, including its local Frobenius frame, strict-henselian generic trait with possibly imperfect residue field, Artin–Schreier relation, injection of differentials under a separable extension, and the closed-point tangent-rank calculation. The derivative restriction loses exactly the nonzero normal direction. Only the necessary implication from an inertia relation to a vanishing residue differential is used. The product block-rank proof and its rank-four equality example were checked. No defect was found.
+
+The entire new hasse_irreducible.tex was also read: the genus-two/product classification of a principal theta surface, the Hodge-index identification with its Jacobian, first jets, dense pairs of Gauss directions and quadratic spanning, Frobenius-fibre generation, trace-perfectness, descent of self-adjoint operators, and the logarithmic-gradient factor criterion. No defect was found on this reading. Simplicity of F_*L uses the opened external Oda theorem at its stated inseparable-isogeny scope; it is not presented as a new theorem. A separate statement-only reconstruction of the new irreducibility theorem is in progress and is not claimed by this check.
+
+The stable-corank derivation argument in the original Paper21, lines697–779, was read completely: powers δ^(2^i) remain derivations, the resulting Frobenius chain is independent over an arbitrary extension field, and generic tangent injectivity excludes the kernel direction from the Hasse tangent hyperplane. The full-image conclusions for every surface and every degree remain separate gates.
+
+Root read the complete frozen Hasse-integrality report (irreducible_report.md, sections1–9 and references) at07:28UTC. The factor/logarithmic-differential argument, coefficientwise square-root step, ordinary Frobenius splitting, five-closed-subset generation proof, scheme-theoretic Oda hypothesis, descent of C_beta operators, theta tensor symmetry, and full universal-divisor/Euler identification were checked. No defect was found. This is a targeted whole-proof comparison after the separate report was frozen, not another independent reconstruction.

@@ -1,0 +1,7 @@
+{
+  "checked_utc": "2026-11-27 10:02:35 UTC",
+  "comparison_path": "return/research/blind_image/comparison.md",
+  "comparison_sha256": "a45b50b2e975940bd3bfc795031cca59be7348a34e70dcf6784a6a6531f8524e",
+  "all_preexisting_frozen_files_unchanged": true,
+  "verdict": "No mathematical defect found in either synthesis; accepted-input scope preserved."
+}
