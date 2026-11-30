@@ -1,0 +1,558 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,array}
+\usepackage[margin=27mm]{geometry}
+\usepackage{microtype}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{bookmark}
+\setlength{\emergencystretch}{2em}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\F}{\mathbb F}
+\newcommand{\D}{\mathbb D}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\cris}{\mathrm{cris}}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\title{A reduced counterexample to Grothendieck's full-faithfulness\
+question for Dieudonn\'e crystals\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}}
+\author{}
+\date{30 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Grothendieck asked whether the ordinary crystalline Dieudonn\'e functor
+might be fully faithful over arbitrary schemes of characteristic $p$.
+The classical counterexample of Berthelot and Ogus has a nonreduced
+base. We give a reduced base of finite type: two affine planes meeting
+at a point. Over it the two constant height-one $p$-divisible groups
+have a nonzero morphism between their Dieudonn\'e crystals in a direction
+where no group morphism exists. The construction works at every prime,
+including two, and persists after adjoining countably many variables.
+Its obstruction is an explicit horizontal crystalline scalar killed
+by both $p$ and Frobenius. A finite divided-power algebra detects this
+scalar and settles its survival under completion. Thus reducedness
+alone does not remove the integral obstruction; the morphism vanishes
+after inverting $p$.
+\end{abstract}
+\tableofcontents
+
+\section{The question, the result and its scope}
+This paper belongs to the series \emph{Cohomology and motives, II:
+crystals, the de Rham complex and descent}. Its subject is an integral
+failure of fullness in ordinary crystalline Dieudonn\'e theory.
+
+In cote 129, scan 114, item II of his manuscript, Grothendieck considers
+whether the contravariant functor from Barsotti--Tate groups to
+Dieudonn\'e crystals could be fully faithful \cite{Grothendieck}.
+This is a tentative question, not an assertion of a proved theorem. The
+notes are headed ``Conf\'erence \`a Nice''; the printed lecture of the 1970
+congress says, for an arbitrary base of characteristic $p$, that one may
+hope that the functor is fully faithful \cite[\S3, p.~433]{Nice}.
+The target there has a finite locally free crystal together with
+Frobenius and Verschiebung whose two composites are multiplication
+by $p$.
+
+Let $p$ be a prime and let $X$ be an $\F_p$-scheme. We use this ordinary
+contravariant functor $\D_X$. A Dieudonn\'e crystal is a triple
+$(\mathcal M,F,V)$ with
+\[
+ F:F_X^*\mathcal M\longrightarrow\mathcal M,\qquad
+ V:\mathcal M\longrightarrow F_X^*\mathcal M,\qquad FV=VF=p.
+\]
+Here $F_X$ is absolute Frobenius, and crystals are taken relative to
+$\Z_p$ with its canonical divided powers on $(p)$.
+These are the conventions of Lau \cite[\S3]{Lau}. In particular we do
+not include a chosen division of Frobenius on a filtration in the
+ordinary target. A functor is \emph{full} if every morphism between its
+images is induced by a morphism between the original objects.
+
+\begin{mainthm}[A reduced base with extra crystalline morphisms]
+\label{thm-dieu-reduced}
+For every prime $p$, put
+\[
+ R=\F_p[a,b,c,d]/(ac,ad,bc,bd),\qquad X=\Spec R.
+\]
+The ring $R$ is reduced and of finite type over $\F_p$. There is a
+nonzero morphism of ordinary Dieudonn\'e crystals
+\[
+ \eta:\D_X(\mu_{p^\infty})\longrightarrow
+                  \D_X(\Q_p/\Z_p),\qquad p\eta=0,
+\]
+whereas
+\[
+ \Hom_X(\Q_p/\Z_p,\mu_{p^\infty})=0.
+\]
+Thus $\D_X$ is not full. The same assertions hold over
+$R_\infty=R[t_1,t_2,\ldots]$, which is reduced and nonnoetherian.
+\end{mainthm}
+
+The scheme $X$ is the union of two affine planes meeting at their
+origins. The theorem supplies an integral counterexample on a reduced
+scheme; nilpotents in its coordinate ring are not needed. Its
+crystalline structure sheaf nevertheless has torsion. This distinction
+is the source of the extra morphism.
+
+The nonreduced example over
+$\F_p[x,y]/(x,y)^2$ is classical. Lau \cite[Remark 3.4]{Lau} credits it
+to Berthelot--Ogus, and Stacks \cite[Tag 07LJ]{Stacks} gives its
+horizontal torsion scalar. Our reduced construction has four variables
+and four cross relations. Substitution of two pairs of variables
+recovers the classical scalar and makes the relation to that example
+explicit. We claim no priority for the classical example or its finite
+detector.
+
+There is no conflict with the theorem of de Jong and Messing that the
+crystalline Dieudonn\'e functor is fully faithful up to isogeny over
+schemes of finite type over a field \cite[Theorem 2.1, p.~337]{deJongMessing}:
+the particular morphism in Theorem~\ref{thm-dieu-reduced} is killed by $p$.
+Nor does the theorem give a failure of Lau's divided Dieudonn\'e theory.
+That theory adds information precisely when division by $p$ in a PD
+envelope is not unique \cite[Introduction and \S3]{Lau}.
+
+\subsection{Proof overview}
+Write the reduced scheme as a closed subscheme of affine four-space
+over $\Z_p$, and take its completed divided-power envelope. The two
+factorizations $(ac)(bd)=(ad)(bc)$ produce a difference of products of
+$p$-th divided powers. Divided-power identities show that the difference
+is killed by $p$, has zero differential, and is killed by Frobenius.
+These are exactly the identities needed for multiplication by it to
+commute with the two operators of the constant height-one crystals.
+
+The delicate step is nonvanishing: torsion could disappear in a
+presentation or under completion. Section~\ref{sec-dieu-detector}
+constructs a nine-dimensional algebra in characteristic $p$ with
+explicit divided powers in every degree. Our scalar maps to a surviving
+basis monomial. Because this algebra is killed by $p$, the test also
+proves survival after $p$-adic completion. Its divided square at $p=2$
+includes a mixed term essential to the sum identity.
+
+Finally, a reduced characteristic-$p$ ring has no nontrivial $p$-power
+roots of unity. This kills the group Hom while leaving the crystalline
+morphism. The polynomial extension uses a section, so no assertion
+about commuting crystals with infinite limits is required.
+
+\subsection{Known results and the additional construction}
+\begin{center}
+\small
+\begin{tabular}{@{}p{.38\linewidth}p{.55\linewidth}@{}}
+\toprule
+Source & Role\\
+\midrule
+Grothendieck, cote 129, scan 114, II
+& Tentative full-faithfulness question, in the ordinary target.\\[4pt]
+Berthelot--Ogus, as recorded in Lau, Remark 3.4;
+Stacks 07LJ
+& Classical nonreduced counterexample and its torsion scalar.\\[4pt]
+Stacks 07LG and 07JH
+& Affine crystalline cohomology and the connection description;
+these allow torsion in the envelope.\\[4pt]
+de Jong--Messing, Theorem 2.1
+& Full faithfulness after isogeny; the present obstruction is integral.\\[4pt]
+Theorem~\ref{thm-dieu-reduced}
+& A reduced finite-type base, an explicit extra morphism, and a
+reduced nonnoetherian extension.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{A finite divided-power detector}\label{sec-dieu-detector}
+This section proves nonvanishing by an explicit algebra, with one
+formula valid at all primes. A divided-power ideal $K$ has operations
+$\gamma_n$ satisfying the usual sum, scalar, product and composition
+identities; $\gamma_0(z)=1$ and $\gamma_1(z)=z$.
+
+\begin{lemma}[The finite detector]\label{lem-dieu-finite-detector}
+Let
+\[
+ B_p=\F_p[x,y,u,v]/
+ (x^3,x^2y,xy^2,y^3,xu,yu,xv,yv,u^2,v^2)
+\]
+and $K=(x^2,xy,y^2,u,v)$. There are nilpotent divided powers on $K$
+for which
+\[
+ \gamma_p(x^2)=u,\qquad \gamma_p(y^2)=v,\qquad
+ \gamma_p(xy)=0,\qquad uv\ne0.
+\]
+More precisely, for
+$z=\alpha x^2+\beta xy+\chi y^2+\delta u+\epsilon v+\zeta uv$
+the generating polynomial is
+\begin{align}
+ \sum_{n\ge0}\gamma_n(z)T^n={}&1+zT+\delta\epsilon uvT^2
+       +(\alpha^pu+\chi^pv)T^p\notag\\
+ &+(\alpha^p\epsilon+\chi^p\delta)uvT^{p+1}
+       +\alpha^p\chi^puvT^{2p}.\label{eq-dieu-detector}
+\end{align}
+Terms at coinciding degrees are added.
+\end{lemma}
+
+\begin{proof}
+The surviving monomials are exactly
+\[
+ 1,x,y,x^2,xy,y^2,u,v,uv.
+\]
+They form an $\F_p$-basis, because the defining ideal is monomial.
+In particular $uv\ne0$, $xK=yK=0$, $K^2=\F_puv$, and $K^3=0$.
+Define the operations by \eqref{eq-dieu-detector}. We check all indices,
+including those where the formula is zero.
+
+For the sum identity, factor its right-hand side as
+\begin{align*}
+ &(1+\alpha x^2T+\alpha^puT^p)(1+\beta xyT)
+ (1+\chi y^2T+\chi^pvT^p)\\
+ &\hspace{25mm}\cdot(1+\delta uT)(1+\epsilon vT)(1+\zeta uvT).
+\end{align*}
+Each factor is multiplicative under addition of its coefficient.
+Indeed its positive coefficients multiply to zero within that factor,
+and the $p$-th power of a sum is the sum of $p$-th powers in $\F_p$.
+Multiplying these six identities proves
+$\gamma_n(z+w)=\sum_{i+j=n}\gamma_i(z)\gamma_j(w)$ for every $n$.
+Normalization is immediate.
+
+For scalar compatibility write
+$r=r_0+r_1x+r_2y+k$, with $k\in K$. Multiplication by $r$ scales
+the first five coordinates of $z$ by $r_0$; only its $uv$ coordinate
+has another contribution. Every operation with index at least two
+is independent of that last coordinate. If $p>2$ then $r^p=r_0^p$.
+If $p=2$, the difference $r^2-r_0^2$ belongs to the span of $x^2,y^2$
+and annihilates $u,v,uv$. Every remaining higher coefficient lies
+in $\F_puv$, on which $r^n$ acts by $r_0^n$. These statements prove
+$\gamma_n(rz)=r^n\gamma_n(z)$, also at the coincident index $n=p=2$.
+
+The only possibly nonzero products of positive divided powers, up to
+interchanging their indices, are
+\[
+\begin{array}{c|c}
+(i,j)&\gamma_i(z)\gamma_j(z)\\\hline
+(1,1)&2\delta\epsilon uv\\
+(1,p)&(\delta\chi^p+\epsilon\alpha^p)uv\\
+(p,p)&2\alpha^p\chi^puv.
+\end{array}
+\]
+Their required binomial coefficients reduce modulo $p$ to $2,1,2$.
+For the other splits of a supported index, the binomial coefficient
+is zero modulo $p$. To check this directly, take coefficients in
+$(1+T)^p=1+T^p$, $(1+T)^{p+1}=(1+T^p)(1+T)$ and
+$(1+T)^{2p}=(1+T^p)^2$. Splits of indices outside the support have
+zero on both sides. This proves the product identity.
+
+For composition, indices one are automatic. For $m,n\ge2$, the only
+possibly nonzero iterate is
+\[
+ \gamma_2(\gamma_p(z))=\alpha^p\chi^puv=\gamma_{2p}(z).
+\]
+The required coefficient $(2p)!/(2!(p!)^2)$ is $1$ modulo $p$.
+For odd $p$ this follows from $\binom{2p}{p}\equiv2\pmod p$;
+for $p=2$ the integer coefficient is $3$. The reversed pair
+$(m,n)=(p,2)$, when $p$ is odd, has coefficient
+$(2p)!/(p!(2!)^p)$ divisible by $p$, and both sides vanish.
+If $mn=p+1$, then $m,n<p$ and the numerator of
+$(mn)!/(m!(n!)^m)$ contains a factor $p$ while its denominator does not.
+There are no other supported products $mn$ with $m,n\ge2$.
+Thus
+\[
+ \gamma_m(\gamma_n(z))=
+ \frac{(mn)!}{m!(n!)^m}\gamma_{mn}(z)
+\]
+holds for every pair. All divided-power axioms have been checked.
+
+A product of three positive divided powers is zero because $K^3=0$;
+the product list shows that every nonzero product has total weight
+at most $2p$. The divided powers are therefore nilpotent. Substituting
+$x^2,y^2,xy$ in \eqref{eq-dieu-detector} proves the last assertions.
+\end{proof}
+
+\begin{remark}[The divided square]\label{rem-dieu-square}
+At $p=2$, \eqref{eq-dieu-detector} reads in degree two
+\[
+ \gamma_2(z)=\alpha^2u+\chi^2v+\delta\epsilon uv.
+\]
+The mixed term is necessary: $\gamma_2(u+v)=uv$ while
+$\gamma_2(u)=\gamma_2(v)=0$. The formula for the $p$-th operation in
+Stacks \cite[Tag 07LJ]{Stacks}, as consulted, omits this term at $p=2$.
+Lemma~\ref{lem-dieu-finite-detector} gives the corrected all-index
+formula. The classical example's nonvanishing conclusion is unchanged.
+\end{remark}
+
+\section{A horizontal scalar on the reduced base}\label{sec-dieu-scalar}
+This section constructs the morphism's coefficient and checks its three
+required identities before interpreting it as a crystal morphism.
+
+Set $P=\Z_p[a,b,c,d]$, $J=(p,ac,ad,bc,bd)$, and let
+\[
+ D=\widehat{D_P(J)}
+\]
+be the $p$-adic completion of the PD envelope relative to the canonical
+PD structure on $(p)\subset\Z_p$. The hat denotes this completion.
+Write $d:D\to\widehat\Omega^1_D$ for the PD derivation relative to
+$\Z_p$. Its rule is $d\gamma_n(z)=\gamma_{n-1}(z)\,dz$.
+The Frobenius lift of $P$ fixes $\Z_p$ and takes each polynomial
+variable to its $p$-th power; let $\varphi$ be its extension to $D$.
+
+\begin{proposition}[The scalar and its identities]\label{prop-dieu-scalar}
+The element
+\[
+ \tau=\gamma_p(ac)\gamma_p(bd)-\gamma_p(ad)\gamma_p(bc)\in D
+\]
+is nonzero and satisfies
+\[
+ p\tau=0,\qquad d\tau=0,\qquad \varphi(\tau)=0.
+\]
+It consequently defines a nonzero element of
+$H^0(\operatorname{Cris}(X/\Z_p),\OO_{\cris})$.
+\end{proposition}
+
+\begin{proof}
+Put $A_1=\gamma_p(ac)\gamma_p(bd)$ and
+$A_2=\gamma_p(ad)\gamma_p(bc)$. Applying PD homogeneity to the two
+factorizations of $abcd$ gives
+\[
+ p! A_1=\gamma_p(abcd)=p! A_2.
+\]
+Since $(p-1)!$ is invertible in $\Z_p$, this gives $p\tau=0$.
+
+For horizontality, the coefficient of $da$ in $d\tau$ is
+\[
+ \frac{a^{p-1}}{(p-1)!}
+ \left(c^p\gamma_p(bd)-d^p\gamma_p(bc)\right)=0,
+\]
+since both terms in parentheses are $\gamma_p(bcd)$. The corresponding
+identities with the variables permuted give zero for the other three
+coefficients. These computations take place in the PD differential
+module, so they prove $d\tau=0$ before and after completion.
+
+For a PD element $z$, homogeneity gives
+\[
+ \gamma_p(z^p)=z^{p(p-1)}\gamma_p(z)
+              =(p!)^{p-1}\gamma_p(z)^p.
+\]
+It follows that
+\[
+ \varphi(\tau)=(p!)^{2p-2}(A_1^p-A_2^p).
+\]
+The last difference is divisible by $A_1-A_2=\tau$, while its scalar
+coefficient is divisible by $p$, including when $p=2$. Thus
+$\varphi(\tau)=0$.
+
+For nonvanishing, map $P$ to $B_p$ of
+Lemma~\ref{lem-dieu-finite-detector} by
+\[
+ a\longmapsto x,\quad b\longmapsto y,\quad
+ c\longmapsto x,\quad d\longmapsto y.
+\]
+Its image of $J$ lies in $K$ and its base map respects the divided
+powers of $p$. The PD universal property gives a map from the
+uncompleted envelope to $B_p$. Since $pB_p=0$, this map factors
+through the reduction modulo $p$ and extends to its $p$-adic
+completion. It takes $\tau$ to $uv\ne0$. Hence $\tau\ne0$ in $D$.
+
+Finally the affine crystalline de Rham comparison
+\cite[Proposition 60.21.3, Tag 07LG]{Stacks} identifies the kernel of
+$d:D\to\widehat\Omega^1_D$ with the global crystalline scalars for
+this polynomial presentation. This comparison does not require $D$
+to be $p$-torsion free. Thus our horizontal nonzero element gives the
+stated global section.
+\end{proof}
+
+\section{The two height-one groups}\label{sec-dieu-groups}
+This section converts the scalar into a morphism and proves that it
+cannot come from a group homomorphism.
+
+\begin{lemma}[The constant crystals]\label{lem-dieu-constants}
+In the ordinary contravariant convention, the two constant height-one
+crystals on any $\F_p$-scheme are
+\[
+ \D(\mu_{p^\infty})=(\OO_{\cris},F=p,V=1),\qquad
+ \D(\Q_p/\Z_p)=(\OO_{\cris},F=1,V=p).
+\]
+Multiplication by a global crystalline scalar $t$ is a morphism from
+the first crystal to the second precisely when
+$F_X^*(t)=pt$.
+\end{lemma}
+\begin{proof}
+The functor is additive and compatible with base change; its
+underlying crystal has rank equal to the height, in the standard
+construction recalled in \cite[\S3]{Lau}. Over $\F_p$ a rank-one
+crystal is a free rank-one $\Z_p$-module, by the affine connection
+description \cite[Tag 07JH]{Stacks} applied to $\Z_p$.
+On $\mu_{p^\infty}$ relative Frobenius is multiplication by $p$ and
+Verschiebung is the identity. On the constant \'etale group these two
+roles are reversed. Applying the contravariant functor and then base
+change gives the displayed operators. The two morphism equations are
+\[
+ tF_{\mu}=F_{\rm et}F_X^*(t),\qquad
+ F_X^*(t)V_{\mu}=V_{\rm et}t;
+\]
+both reduce to $pt=F_X^*(t)$.
+\end{proof}
+
+\begin{lemma}[The group Hom vanishes]\label{lem-dieu-no-group-map}
+If $A$ is a reduced $\F_p$-algebra, then
+\[\Hom_A(\Q_p/\Z_p,\mu_{p^\infty})=0.\]
+\end{lemma}
+\begin{proof}
+A section $z$ of $\mu_{p^n}$ satisfies
+$(z-1)^{p^n}=z^{p^n}-1=0$, hence $z=1$ by reducedness.
+A morphism from the constant group scheme $\Z/p^n$ to $\mu_{p^n}$
+is determined by the image of its standard generator, so it is zero.
+The restrictions of a homomorphism of $p$-divisible groups to every
+finite level are therefore zero, proving the assertion.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-dieu-reduced}]
+In the polynomial ring over $\F_p$ one has
+\[
+ (ac,ad,bc,bd)=(a,b)\cap(c,d).
+\]
+For example, a monomial in the intersection contains a variable from
+each of the two pairs and is divisible by one of the four cross
+products; membership follows monomial by monomial. The two ideals
+on the right are prime. Their intersection is radical, so $R$ is
+reduced. The finite presentation gives finite type.
+
+By Proposition~\ref{prop-dieu-scalar} and
+Lemma~\ref{lem-dieu-constants}, multiplication by $\tau$ is a nonzero
+morphism $\eta$ in the indicated crystalline direction, with
+$p\eta=0$. Lemma~\ref{lem-dieu-no-group-map} shows that no nonzero
+group homomorphism can induce it. Thus the functor is not full.
+
+Every polynomial in $R_\infty$ belongs to a finite-variable polynomial
+ring over $R$, which is reduced; hence $R_\infty$ is reduced. The
+strict ascending chain $(t_1)\subset(t_1,t_2)\subset\cdots$ shows
+that it is not noetherian. Pull back $\eta$ along
+$\Spec R_\infty\to\Spec R$. Evaluation at every $t_i=0$ provides a
+section of this map. If the pulled-back morphism were zero, pulling
+it back along that section would make $\eta$ zero, a contradiction.
+The operator identities persist under base change, and
+Lemma~\ref{lem-dieu-no-group-map} again kills the group Hom.
+\end{proof}
+
+\begin{example}[The classical nonreduced base]\label{ex-dieu-classical}
+For $R_0=\F_p[x,y]/(x,y)^2$, the classical scalar is
+\[
+ \tau_0=\gamma_p(x^2)\gamma_p(y^2)-\gamma_p(xy)^2.
+\]
+It gives the same nonfullness conclusion; see
+\cite[Remark 3.4]{Lau} and \cite[Tag 07LJ]{Stacks}.
+To compare the formulas exactly, the substitution
+$(a,b,c,d)=(x,y,x,y)$ induces a PD map of the corresponding completed
+envelopes and sends $\tau$ to $\tau_0$. The identities in
+Proposition~\ref{prop-dieu-scalar} descend along that map, and
+Lemma~\ref{lem-dieu-finite-detector} detects $\tau_0$ as $uv$.
+Here the group Hom vanishes for a different elementary reason:
+every $p$-power root of unity belongs to $1+(x,y)$, a group killed by
+$p$. A compatible system of roots $\zeta_n=\zeta_{n+1}^p$ is therefore
+identically one. This recovers the constant-group form of the known
+example with the correction at $p=2$ made explicit.
+\end{example}
+
+\section{Consequences and scope}
+This section records the exact boundary of the counterexample.
+
+\begin{corollary}[Adding the admissible Hodge filtration]
+\label{cor-dieu-filtered}
+The filtered crystalline Dieudonn\'e functor is not full over $X$ or
+$\Spec R_\infty$ either.
+\end{corollary}
+\begin{proof}
+Both bases are reduced by Theorem~\ref{thm-dieu-reduced}. On a reduced
+$\F_p$-scheme, forgetting the admissible filtration on a Dieudonn\'e
+crystal is fully faithful \cite[Lemma 3.2]{Lau}. Consequently the
+extra morphism $\eta$ preserves that filtration. It still cannot come
+from a group morphism, by Lemma~\ref{lem-dieu-no-group-map}.
+\end{proof}
+
+This corollary concerns the admissible Hodge filtration of ordinary
+crystals, not the divided Frobenius operator of a divided Dieudonn\'e
+crystal. The distinction matters: $p$-torsion makes division by $p$
+nonunique. The present construction neither refutes a classification
+using that extra operator nor supplies a criterion for fullness on
+all reduced singular schemes. It answers the unrestricted ordinary
+question negatively on an explicit reduced base, and identifies the
+extra morphism completely.
+
+\begin{remark}[Witt vectors do not see the scalar]\label{rem-dieu-witt}
+Zink \cite[Introduction]{Zink} notes that the crystalline functor is not fully
+faithful over rings with nilpotent elements, because the crystal of a display
+gives $P$, $Q$ and $F$ but not $V^{-1}$, and that over a reduced ring $p$ is a
+nonzerodivisor in the Witt vectors, so that $V^{-1}$ is recovered from
+$pV^{-1}=F$. Theorem~\ref{thm-dieu-reduced} does not conflict with this.
+The ring $W(R)$ has no $p$-torsion, so the map from $D$ to the PD thickening
+$W(R)\to R$ given by the Teichm\"uller lifts takes $\tau$ to $0$: after evaluation on $W(R)$ the
+morphism $\eta$ is zero, and agrees there with the zero homomorphism of groups. It is
+nonzero as a morphism of crystals because other PD thickenings do see $\tau$.
+\end{remark}
+
+\section{Method and records}
+The mathematics and text are AI-produced. GPT-6 Astra (OpenAI),
+ChatGPT Pro mode, checked all arguments and sources on 30 November
+2026. A separate instance of the same model in the same mode
+reconstructed Theorem~\ref{thm-dieu-reduced} from its statement,
+including an alternative finite PD detector. This is a same-model
+re-proof. Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort
+max read every proof and every page, rechecked all divided-power axioms of
+Lemma~\ref{lem-dieu-finite-detector} with a program of its own at
+$p=2,3,5,7,11$, opened the cited places, and added
+Remark~\ref{rem-dieu-witt} and the printed form of the question.
+No human has checked the paper. The finite-check program
+\emph{Finite PD detector} also rechecks all elements at $p=2,3$;
+its finite tests supplement the all-prime proof in
+Lemma~\ref{lem-dieu-finite-detector}. Programs and check records are in
+the \href{\workbenchurl}{workbench}; the index of the records is at
+\url{\recordurl}. All proofs of the additional claims are
+in this paper. Our text is dedicated to the public domain under
+CC0 1.0.
+
+\begin{thebibliography}{9}
+\bibitem{Grothendieck}
+A. Grothendieck, manuscript on crystals and descent, cote 129,
+scan 114 (archive foliation 115), item II; the heading is on scan 113.
+Fonds Grothendieck, Universit\'e de Montpellier.
+
+\bibitem{Nice}
+A. Grothendieck, \emph{Groupes de Barsotti--Tate et cristaux},
+Actes du Congr\`es international des math\'ematiciens (Nice, 1970),
+tome 1, Gauthier-Villars, Paris, 1971, 431--436.
+
+\bibitem{Lau}
+E. Lau, \emph{Divided Dieudonn\'e crystals},
+arXiv:1811.09439v2, \url{https://arxiv.org/abs/1811.09439v2};
+J. reine angew. Math., published online 22 September 2026,
+\url{https://doi.org/10.1515/crelle-2026-0072}.
+The attribution to Berthelot and Ogus is taken from Remark 3.4.
+
+\bibitem{deJongMessing}
+A. J. de Jong and W. Messing,
+\emph{Crystalline Dieudonn\'e theory over excellent schemes},
+Bull. Soc. Math. France \textbf{127} (1999), 333--348.
+\url{https://www.numdam.org/item/BSMF_1999__127_2_333_0/}.
+
+\bibitem{Stacks}
+The Stacks Project Authors, \emph{The Stacks Project},
+source revision a04446e, consulted 30 November 2026.
+\url{https://stacks.math.columbia.edu}.
+Tags 07JH (affine crystals and connections),
+07LG (affine crystalline cohomology), and 07LJ (the classical
+nonreduced scalar and detector).
+
+\bibitem{Zink}
+T. Zink, \emph{A Dieudonn\'e theory for $p$-divisible groups}, in: Class
+Field Theory -- Its Centenary and Prospect, Adv. Stud. Pure Math. \textbf{30},
+Math. Soc. Japan, Tokyo, 2001, 139--160.
+\url{https://doi.org/10.2969/aspm/03010139}.
+\end{thebibliography}
+\end{document}
