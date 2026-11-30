@@ -1,0 +1,666 @@
+% Original exposition and deductions, CC0-1.0.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=27mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,enumitem}
+\usepackage[authoryear,round]{natbib}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Cohomology and motives IV: schemes}
+\fancyhead[R]{\small V. Local cohomology and depth}
+\fancyfoot[C]{\thepage}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{0.25em}
+\setlist{nosep}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Frac}{\operatorname{Frac}}
+\newcommand{\Clop}{\operatorname{Clop}}
+\newcommand{\et}{\mathrm{\acute et}}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\newcommand{\hd}{\operatorname{hd}}
+\newcommand{\Ext}{\operatorname{Ext}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\title{Grothendieck's SGA 2 questions\\
+on local cohomology and homotopical depth\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}\\[0.6em]
+\large Cohomology and motives IV: schemes, V}
+\author{}
+\date{30 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Grothendieck's SGA~2 proposed that integral local cohomology and local
+simple connectivity determine homotopical depth. The original conjecture
+is false, as Hamm and L\^e later observed. We give a completely specified
+finite polyhedral counterexample and prove the exact repair for finite
+conical links: the next integral cohomology group must also be
+torsion-free. A suspension turns a two-torsion homology class into the
+first nonzero homotopy group, while integral cohomology detects it one
+degree later. We place this calculation beside Eyral's established
+local-to-global depth theorem, a polynomial form of Hartshorne's
+counterexample to the local-cohomology finiteness conjecture, and
+Grothendieck's parafactoriality theorem. These statements concern
+distinct questions in the seminar.
+\end{abstract}
+
+\section{The local Hurewicz question}
+
+This fifth paper treats two SGA~2 questions adjacent to the comparison
+theorems of the preceding paper: whether cohomology detects local
+homotopical depth, and whether the $I$-annihilator of a local
+cohomology module is finitely generated. The first is topological even though its
+motivation is the Lefschetz theory of singular algebraic and analytic
+spaces. The second is a commutative-algebra finiteness assertion.
+
+Grothendieck's reminder ``Questions dans SGA 1962'' appears in
+his Montpellier notes, cote~66, scan~004, printed page~3
+\citep{Grothendieck66}. It names no individual conjecture.
+The two questions treated here are the explicit statements in
+Expos\'e~XIII identified below.
+
+Grothendieck's original local Hurewicz conjecture is SGA~2,
+Expos\'e~XIII, \S6, Conjecture~A \citep{SGA2}.
+For a topological space $X$, a locally closed subset $Y$ and $n\geq3$,
+subject where needed to smoothness conditions such as local triangulability
+of the pair $(X,Y)$, it asserts that homotopical depth at least $n$ is equivalent to vanishing
+of the integral local cohomology sheaves in degrees below $n$, together
+with vanishing of the local fundamental groups of the complement.
+The latter hypothesis is essential to the question: a
+nonsimply-connected homology sphere alone would not refute it.
+
+Write $\mathcal H^i_Y(\ZZ_X)$ for the local cohomology sheaf with
+support in $Y$ and constant integral coefficients. For $x\in Y$,
+the local homotopy group in the convention of SGA~2 is
+\[
+ \pi_i^Y(X,x)=\varprojlim_{U\ni x}\pi_{i-1}(U\setminus Y)
+ \qquad(i\geq2),
+\]
+with compatible basepoints along a germ of path in the complement.
+Our pairs have a conical neighbourhood basis whose transition maps
+are homotopy equivalences; the vanishing assertions are independent
+of these choices. We write $\hd_Y(X)\geq n$ when each
+point of $Y$ has arbitrarily small neighbourhoods $U$ for which
+$(U,U\setminus Y)$ is $(n-1)$-connected. In the polyhedral setting
+this is the homotopical depth of SGA~2; see
+\citet[Definition~2.1 and Proposition~2.2, p.~828]{Eyral2000}.
+For a connected link, the additional degree-zero and degree-one
+conditions in the original convention vanish automatically.
+For $q\geq1$, a pair $(T,S)$ is $q$-connected when every path component
+of $T$ meets $S$ and its relative homotopy vanishes in degrees one through
+degree $q$, for every basepoint in $S$; zero-connectivity means
+that every path component of $T$ meets $S$.
+
+\begin{maintheorem}[A finite counterexample]
+\label{theorem-finite-local-hurewicz-counterexample}
+There is a finite four-dimensional polyhedron $X$ with a vertex $v$
+such that, for $Y=\{v\}$,
+\[
+ \mathcal H^i_Y(\ZZ_X)=0\quad(i<4),\qquad
+ \pi_2^Y(X,v)=0,\qquad
+ \pi_3^Y(X,v)\cong\ZZ/2.
+\]
+Moreover $\mathcal H^4_Y(\ZZ_X)_v\cong\ZZ/2$.
+Thus the integral local-cohomology and local-fundamental-group
+conditions of SGA~2's Conjecture~A do not imply $\hd_Y(X)\geq4$,
+even for a finite polyhedral pair and a one-point closed subset.
+\end{maintheorem}
+
+The point is a degree shift. A first nonzero finite torsion homology
+group has zero integral dual. Its contribution to integral cohomology
+appears through $\Ext^1$ one degree later. This discrepancy is exactly
+what the next theorem measures.
+
+For a nonempty finite polyhedron $L$, let
+$cL=(L\times[0,1])/(L\times\{0\})$ be its cone and let $v$ be its
+vertex. Reduced cohomology is written $\widetilde H^j$.
+
+\begin{maintheorem}[The exact finite-cone criterion]
+\label{theorem-finite-conical-depth-criterion}
+Let $L$ be a nonempty connected finite polyhedron, let $X=cL$,
+let $Y=\{v\}$, and let $n\geq3$. Then
+\[
+ \hd_Y(X)\geq n
+ \quad\Longleftrightarrow\quad
+ \begin{cases}
+  \pi_1(L)=0,\\
+  \widetilde H^j(L;\ZZ)=0&\text{for }j<n-1,\\
+  H^{n-1}(L;\ZZ)\text{ is torsion-free}.
+ \end{cases}
+\]
+Equivalently, the conditions on the right are local simple
+connectivity, $\mathcal H^i_Y(\ZZ_X)=0$ for $i<n$, and
+ torsion-freeness of $\mathcal H^n_Y(\ZZ_X)_v$.
+\end{maintheorem}
+
+For $n=3$, simple connectivity already gives the conclusion and the
+two cohomological conditions follow automatically. Finiteness of $L$
+in higher degrees ensures that vanishing of $\Hom(-,\ZZ)$ leaves
+only finite torsion, which the next $\Ext^1$ term detects.
+No criterion for arbitrary nonconical pairs is asserted here.
+
+\subsection{Credit and scope}
+
+Hamm and L\^e previously refuted the original conjecture.
+The editorial note attached to Conjecture~A in \citet{SGA2}
+credits their Example~3.1.3 and identifies their corrected
+Theorem~3.1.4. The finite construction and the criterion
+below are proved directly from classical integral topology. They
+make the torsion obstruction explicit in the finite-cone category;
+they do not replace the analytic Lefschetz theorems of Hamm and L\^e.
+
+\begin{center}
+\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.27\textwidth}>{\raggedright\arraybackslash}p{0.34\textwidth}>{\raggedright\arraybackslash}p{0.30\textwidth}}
+\toprule
+Statement & Established source & Form developed here\\
+\midrule
+Local Hurewicz conjecture & Grothendieck, SGA~2 XIII\S6; its editorial
+note credits Hamm--L\^e's refutation and correction & An explicit
+finite complex and the exact finite-cone torsion test\\[0.4em]
+Local-to-global homotopical depth & Eyral, Theorem~2.4, p.~828 & The
+same theorem, with all topological hypotheses stated\\[0.4em]
+Integral homology and cohomology comparison & Universal coefficients
+and Hurewicz; Hatcher, Theorems~3.2 and~4.32 & Their short combined
+consequence in Theorem~B\\[0.4em]
+Failure of local-cohomology finiteness & Hartshorne, \S3,
+pp.~149--151 & A polynomial-ring version with an explicit infinite
+socle calculation\\[0.4em]
+Complete-intersection parafactoriality & Grothendieck, SGA~2
+XI3.13(ii), XI3.14 & The existing positive theorem and its factoriality
+consequence, cited in their exact scope\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The cone in Theorem~A is a topological example. No complex analytic
+realization is required by the original conjecture, and none is
+claimed. Eyral's local-to-global theorem remains valid: it begins with
+local homotopy connectivity, not the insufficient integral-cohomology
+criterion. Likewise, the failure of the finiteness conjecture below
+does not affect the parafactoriality theorem already proved in SGA~2.
+
+\section{Proof overview}
+
+The proof of Theorem~A begins with a six-vertex simplicial complex.
+A spanning tree reduces its integral one-cycle lattice to ten chord
+coordinates. The ten triangle boundaries leave exactly one generator
+of order two and no two-cycle. Suspending this connected complex kills
+its fundamental group and shifts the torsion class into degree two.
+Hurewicz identifies that class with the first nonzero homotopy group.
+Universal coefficients place the corresponding integral cohomology
+class in degree three. Passing to the cone shifts local cohomology
+once more and gives the stated failure in local homotopy degree three.
+
+The same calculation explains the repair. Vanishing integral
+cohomology below degree $n-1$ eliminates the free parts of the relevant
+homology groups, but can leave a finite torsion group in degree $n-2$.
+The torsion in the next cohomology group is exactly its $\Ext^1$ dual.
+Once it vanishes, successive applications of Hurewicz yield the required
+connectivity. Finite generation is used precisely in this conversion
+from dual vanishing to finite torsion.
+
+The local-cohomology example has a different mechanism. In a
+hypersurface quotient of a polynomial ring, a two-element \v{C}ech
+complex contains infinitely many independent classes killed by the
+maximal ideal. A monomial embedding makes their independence visible.
+This is the polynomial version of Hartshorne's obstruction, so its
+short calculation is separated from the existing parafactoriality
+and local-to-global theorems.
+
+\section{Conical local invariants}
+
+This section fixes the degree shifts relating a link to its cone.
+Ordinary homology and cohomology below are singular theories with
+integral coefficients. Simplicial and singular homology agree by
+\citet[Theorem~2.27, pp.~128--130]{Hatcher2002}; constant-sheaf and
+singular cohomology agree on locally contractible spaces by
+\citet[Theorem~1.2]{Petersen2022}.
+
+\begin{lemma}[The cone and its link]
+\label{lemma-cone-local-invariants}
+Let $L$ be a nonempty connected finite polyhedron, $X=cL$, and
+$Y=\{v\}$. Then
+\[
+ \mathcal H^0_Y(\ZZ_X)=0,\qquad
+ \mathcal H^i_Y(\ZZ_X)_v\cong\widetilde H^{i-1}(L;\ZZ)
+ \quad(i\geq1),
+\]
+and these sheaves vanish away from $v$. For $i\geq2$,
+\[
+ \pi_i^Y(X,v)\cong\pi_{i-1}(L).
+\]
+Consequently $\hd_Y(X)\geq n$, for $n\geq3$, if and only if
+$L$ is $(n-2)$-connected.
+\end{lemma}
+\begin{proof}
+For $0<\epsilon<1$, let $U_\epsilon$ be the image of
+$L\times[0,\epsilon)$ in $cL$. Compactness of $L$ shows that these
+open cones form a neighbourhood basis at $v$: the preimage of an
+open neighbourhood of $v$ contains a product neighbourhood of each
+point of $L\times\{0\}$, and a finite subcover gives a uniform
+positive $\epsilon$.
+
+Each $U_\epsilon$ is contractible, and
+$U_\epsilon\setminus\{v\}=L\times(0,\epsilon)$ retracts onto $L$.
+Restriction between two such punctured cones is a homotopy
+equivalence. Their constant-sheaf cohomology is singular cohomology
+by the cited comparison theorem. The long exact cohomology sequence
+with support in $\{v\}$ therefore gives
+\[
+ H^i_{\{v\}}(U_\epsilon,\ZZ)
+       \cong \widetilde H^{i-1}(L;\ZZ)\quad(i\geq1).
+\]
+The degree-zero support group is zero: a locally constant function on
+the connected cone which vanishes off the vertex is zero. Taking
+the direct limit over $\epsilon$ gives the claimed stalks, and an
+open set disjoint from $Y$ has no supported cohomology.
+
+Fix a point of $L$ and use its radial segment to make compatible
+basepoint choices. All punctured-neighbourhood transition maps
+induce isomorphisms on homotopy groups, giving the displayed inverse
+limit. Equivalently, the homotopy sequence of
+$(U_\epsilon,U_\epsilon\setminus\{v\})$ identifies its relative
+homotopy in degree $i\geq2$ with $\pi_{i-1}(L)$.
+The pair is one-connected because both spaces are path connected
+and the cone is simply connected. Its relative groups below degree
+$n$ vanish exactly when $\pi_j(L)=0$ for $1\leq j\leq n-2$.
+\end{proof}
+
+\section{The finite torsion example}
+
+Here the obstruction is calculated from a list of triangles, without
+using a classification of compact surfaces.
+
+\begin{lemma}[The six-vertex complex]
+\label{lemma-six-vertex-torsion-complex}
+Let $P$ be the simplicial complex on vertices $1,\ldots,6$ with
+maximal faces
+\[
+ 123,\ 124,\ 135,\ 146,\ 156,\
+ 236,\ 245,\ 256,\ 345,\ 346.
+\]
+Then $P$ is connected, $H_1(P;\ZZ)\cong\ZZ/2$, and
+$\widetilde H_q(P;\ZZ)=0$ for $q\ne1$.
+\end{lemma}
+\begin{proof}
+Every pair of vertices is an edge, so the one-skeleton is connected.
+Orient each simplex by increasing vertex order. The five edges
+$12,13,14,15,16$ form a spanning tree. Projection of a one-cycle onto
+the ten remaining edge coordinates is an isomorphism of its integral
+cycle lattice with $\ZZ^{10}$. Indeed, each chord can be completed
+uniquely by a chain in the tree to a cycle: existence follows from
+the unique tree path between its endpoints, and a tree has no
+nonzero one-cycle.
+
+Write the chord coordinates as
+\[
+ (a,b,c,d,e,f,g,h,i,j)=(23,24,25,26,34,35,36,45,46,56).
+\]
+The oriented boundaries of the ten faces, in the order displayed,
+are
+\[
+ a,\ b,\ f,\ i,\ j,\ a-d+g,\ b-c+h,\ c-d+j,\ e-f+h,\ e-g+i.
+\]
+The first five relations set $a,b,f,i,j$ equal to zero. The remaining
+ones give
+\[
+ g=d,\qquad h=c,\qquad c=d,\qquad e=-h=-d,
+ \qquad e=g=d.
+\]
+Thus the quotient is generated by $d$ with the single relation
+$2d=0$. It is exactly $\ZZ/2$, since assigning $d,c,g,h,e$ the value
+$1$ modulo two and the other coordinates zero respects every
+relation.
+
+The map from the free group on the ten oriented faces to the
+rank-ten cycle lattice has finite cokernel. Tensoring with $\QQ$
+makes it surjective between vector spaces of equal dimension, hence
+injective. Its integral kernel is zero, since a subgroup of a free
+abelian group injects into its rationalization. Therefore $H_2(P;\ZZ)=0$.
+There are no simplices in higher dimensions. Connectivity handles
+reduced degree zero and proves the lemma.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~A]
+Take $L=\Sigma P$, the simplicial suspension of $P$, and $X=cL$.
+The suspension has the twenty tetrahedra obtained by adjoining to
+each displayed triangle one of two new vertices. The cone adjoins
+a further vertex, so $X$ is a finite four-dimensional polyhedron.
+
+Two open thickened cones cover $L$. They are contractible and their
+intersection retracts onto the connected complex $P$. Van Kampen's
+theorem \citep[Theorem~1.20, p.~43]{Hatcher2002} gives $\pi_1(L)=0$.
+The reduced Mayer--Vietoris sequence
+\citep[\S2.2, pp.~149--150]{Hatcher2002} gives
+\[
+ \widetilde H_q(L;\ZZ)\cong\widetilde H_{q-1}(P;\ZZ)
+ =\begin{cases}\ZZ/2&q=2,\\0&q\ne2.\end{cases}
+\]
+Hurewicz \citep[Theorem~4.32, pp.~366--367]{Hatcher2002} now gives
+$\pi_2(L)\cong H_2(L;\ZZ)\cong\ZZ/2$.
+Integral universal coefficients
+\citep[Theorem~3.2 and Corollary~3.3, pp.~195--196]{Hatcher2002}
+give
+\[
+ \widetilde H^j(L;\ZZ)=0\quad(j\leq2),\qquad
+ H^3(L;\ZZ)\cong\Ext^1_{\ZZ}(\ZZ/2,\ZZ)\cong\ZZ/2.
+\]
+Lemma~\ref{lemma-cone-local-invariants} translates these calculations
+into all the asserted local groups. In particular, the local
+fundamental group is zero, so the example meets that hypothesis of
+Conjecture~A as well as its integral-cohomology vanishing hypothesis.
+\end{proof}
+
+The program \emph{Finite local Hurewicz calculation}, available
+through the workbench, reconstructs the integral boundary matrices
+from these facets. It finds determinant $-2$ and Smith invariant
+factors $1,\ldots,1,2$ for the ten-by-ten cycle-coordinate boundary
+matrix, and verifies the suspension and cone chain calculations.
+The integral elimination above is the proof of the homology claim.
+
+\section{The missing torsion condition}
+
+This section proves that the obstruction in the example is the only
+one for finite conical links with the stated low-degree vanishings.
+
+\begin{proof}[Proof of Theorem~B]
+By Lemma~\ref{lemma-cone-local-invariants}, the left side is equivalent
+to $(n-2)$-connectivity of $L$. Put $H_q=H_q(L;\ZZ)$.
+For every positive degree $j$, integral universal coefficients give
+\begin{equation}
+\label{equation-uct-finite-link}
+ 0\longrightarrow\Ext^1_{\ZZ}(H_{j-1},\ZZ)
+ \longrightarrow H^j(L;\ZZ)
+ \longrightarrow\Hom_{\ZZ}(H_j,\ZZ)\longrightarrow0.
+\end{equation}
+Each $H_q$ is finitely generated. Thus $\Hom(H_q,\ZZ)$ is its free
+dual and $\Ext^1(H_q,\ZZ)$ is a finite group isomorphic to its
+torsion subgroup. These are the precise algebraic consequences of
+universal coefficients used below.
+
+Suppose first that $L$ is $(n-2)$-connected. Hurewicz gives
+$\widetilde H_q(L;\ZZ)=0$ for $q\leq n-2$.
+Equation~\eqref{equation-uct-finite-link} gives the required
+vanishings for $j<n-1$ and identifies
+\[
+ H^{n-1}(L;\ZZ)\cong\Hom(H_{n-1},\ZZ),
+\]
+which is torsion-free. Simple connectivity is part of the assumed
+connectivity.
+
+Conversely, assume the three conditions on the right. If $n=3$,
+$L$ is already $(n-2)$-connected, and there is nothing further to
+prove. This also explains the automatic nature of the additional
+conditions in that case: $H_1=0$, $\widetilde H^0=H^1=0$, and
+$H^2\cong\Hom(H_2,\ZZ)$.
+
+Let $n\geq4$. For $1\leq q\leq n-3$, vanishing of $H^q(L;\ZZ)$
+forces $\Hom(H_q,\ZZ)=0$, while vanishing of $H^{q+1}(L;\ZZ)$
+forces $\Ext^1(H_q,\ZZ)=0$. Finite generation then gives $H_q=0$.
+The vanishing in degree $n-2$ shows that $H_{n-2}$ is finite torsion.
+In degree $n-1$, the exact sequence identifies
+$\Ext^1(H_{n-2},\ZZ)$ with the torsion subgroup of
+$H^{n-1}(L;\ZZ)$: its quotient is the free abelian group
+$\Hom(H_{n-1},\ZZ)$, and the kernel is finite.
+Torsion-freeness of $H^{n-1}$ therefore gives $H_{n-2}=0$.
+
+Starting from $\pi_1(L)=0$, apply Hurewicz successively in degrees
+$2,3,\ldots,n-2$. At each step the lower homotopy groups are zero
+and the corresponding homology group is zero, so the next homotopy
+group is zero. Hence $L$ is $(n-2)$-connected, as required. The final
+local-cohomology reformulation follows from the cone lemma.
+\end{proof}
+
+\section{Eyral's local-to-global theorem}
+
+This section separates the valid passage from local homotopy to global
+homotopy from the invalid replacement of the local hypothesis by
+integral cohomology alone. A \emph{polyhedral pair} here means a pair
+homeomorphic to a combinatorially locally finite simplicial complex
+and one of its subcomplexes. In particular the subspace is closed.
+
+\begin{theorem}[Eyral]
+\label{theorem-known-eyral-local-global}
+Let $(X,Y)$ be a Hausdorff polyhedral pair and suppose that $X$ has a
+countable base of open sets. Let $n\geq1$. If every $y\in Y$ has a
+fundamental system of neighbourhoods $U$ such that
+$(U,U\setminus Y)$ is $(n-1)$-connected, then
+$(X,X\setminus Y)$ is $(n-1)$-connected.
+The assertion applies in particular to a second-countable Hausdorff
+finite-dimensional complex analytic space and a closed analytic
+subspace whenever that local connectivity bound holds.
+\end{theorem}
+
+This is \citet[Theorem~2.4, p.~828]{Eyral2000}, with the conventions
+on pp.~824--825 and the depth identification in Proposition~2.2.
+The analytic application uses the compatible triangulation in
+Proposition~1.9 and the application in Theorem~3.11.
+Eyral's proof constructs a countable union of open stars and applies
+homotopical excision to its finite subunions. Compactness of a
+relative sphere or disk then passes the connectivity conclusion to
+the union. The theorem is used in its published form.
+
+The distinction from Theorem~A is exact: in that example the local
+pair fails to be three-connected. There is therefore no missing
+gluing step in Eyral's theorem. The failure occurs earlier, when
+integral local cohomology is proposed as a complete test for local
+homotopy connectivity.
+
+\section{Hartshorne's local-cohomology obstruction}
+
+This section gives a polynomial form of the failure of the finiteness
+conjecture in SGA~2, Expos\'e~XIII, Conjecture~1.1.
+That conjecture asks, for a finite module $M$ over a Noetherian
+ring $A$ and an ideal $I$, whether one always has finite generation of
+$\Hom_A(A/I,H^q_I(M))$. Grothendieck also allows the proposed restriction that $A$ be a
+quotient of a regular ring. The example below already has a regular
+base ring. Hartshorne's original counterexample uses
+a power-series coefficient ring \citep[\S3, pp.~149--151]{Hartshorne1970}.
+The following variant has polynomial coefficients, and its monomial
+calculation proves the required form directly.
+
+\begin{proposition}[A polynomial form of Hartshorne's example]
+\label{proposition-polynomial-hartshorne-obstruction}
+Let $k$ be any field,
+\[
+ A=k[u,v,x,y],\qquad R=A/(ux-vy),\qquad I=(u,v)\subset A.
+\]
+Then $\Hom_A(A/I,H^2_I(R))$ is not finitely generated.
+More precisely, in
+\[
+ H^2_I(R)=R_{uv}/(R_u+R_v),
+\]
+the classes
+\[
+ e_n=\left[\frac{x^n}{uv^{n+1}}\right]\qquad(n\geq0)
+\]
+are linearly independent over $k$ and are annihilated by
+$\mathfrak m=(u,v,x,y)$.
+\end{proposition}
+\begin{proof}
+The two-element \v{C}ech complex computes the displayed local
+cohomology group. Multiplication by $u$ sends $e_n$ into $R_v$.
+Multiplication by $v$ sends it into $R_u$, because the relation
+$ux=vy$ gives
+\[
+ \frac{x^n}{uv^n}=\frac{y^n}{u^{n+1}}
+ \quad\text{in }R_{uv}.
+\]
+The same relation gives
+\[
+ \frac{x^{n+1}}{uv^{n+1}}=\frac{y^{n+1}}{u^{n+2}},\qquad
+ \frac{yx^n}{uv^{n+1}}=\frac{x^{n+1}}{v^{n+2}}.
+\]
+Thus $x$ and $y$ also annihilate $e_n$ in the quotient.
+
+Map $R$ into $k[a,b,c,d]$ by
+\[
+ u\longmapsto ac,\qquad v\longmapsto ad,\qquad
+ x\longmapsto bd,\qquad y\longmapsto bc.
+\]
+This is injective. To check it, the kernel of the map from $A$ is
+prime and contains $ux-vy$. The three exponent vectors of $ac,ad,bd$
+are linearly independent, so these three monomials are algebraically
+independent. The image has transcendence degree at least three and,
+by the displayed relation, at most three. The kernel therefore has
+height one. The polynomial $ux-vy$ is irreducible (it is primitive
+and linear in $x$ over $k[u,v,y]$), so its prime ideal is precisely
+that height-one kernel.
+
+After inverting $u$ and $v$, regard the image in a Laurent polynomial
+ring. The class $e_n$ is represented by the monomial
+\[
+ a^{-n-2}b^n c^{-1}d^{-1}.
+\]
+Every monomial in $R_u$ has nonnegative $d$ exponent: the inverse of
+$u=ac$ changes only the $a,c$ exponents. Every monomial in $R_v$
+has nonnegative $c$ exponent. The displayed monomials have both
+exponents negative, so none occurs in either subspace. Distinct
+values of $n$ give distinct Laurent monomials, proving their linear
+independence in $R_{uv}/(R_u+R_v)$.
+
+Let $N=\Hom_A(A/I,H^2_I(R))$. All $e_n$ lie in $N$, and their
+span lies in the submodule annihilated by $\mathfrak m$, its socle
+at $\mathfrak m$. If $N$ were
+finite over the Noetherian ring $A$, this annihilator submodule would
+also be finite. Since it is killed by $\mathfrak m$, it would be
+finite-dimensional over $A/\mathfrak m=k$, contradicting the
+independence just proved.
+\end{proof}
+
+This disproves the original finiteness assertion in exactly the
+regular-base, finite-module setting in which it was asked. It does
+not dispute the usual vanishing theorems for local cohomology or
+claim that every local-cohomology module has an infinite socle.
+
+\section{The positive parafactoriality theorem and scope}
+
+This section records the precise existing positive conclusion in the
+local Lefschetz programme, independently of the two false
+conjectures above. For a Noetherian local ring $(B,\mathfrak m)$,
+parafactoriality means that restriction from $\Spec B$ to its
+punctured spectrum induces an equivalence on the categories of invertible modules,
+with all module homomorphisms;
+in this setting it is equivalent to depth at least two together
+with trivial Picard group of the punctured spectrum
+\citep[Expos\'e~XI, 3.1--3.5]{SGA2}.
+
+\begin{proposition}[Factorial local rings and the dimension bound]
+\label{proposition-known-factorial-parafactorial-boundary}
+A Noetherian factorial local domain of dimension at least two is
+parafactorial. In particular a regular Noetherian local ring of
+dimension at least two is parafactorial. The dimension-free
+factoriality implication is false.
+\end{proposition}
+
+The positive assertions are SGA~2, Expos\'e~XI,
+Corollary~3.10 and Theorem~3.13(i); the latter credits
+Auslander--Buchsbaum's factoriality theorem.
+For the boundary case take the discrete valuation ring $B=k[[t]]$.
+Its punctured spectrum is $\Spec k((t))$. Multiplication by $t$
+is an automorphism of the trivial invertible module on the
+puncture but does not extend to an automorphism over $B$.
+Moreover multiplication by $t^{-1}$ is a homomorphism on the
+puncture which does not extend to a module homomorphism over $B$.
+Thus the restriction functor is not full, despite factoriality.
+
+\begin{theorem}[Grothendieck; Samuel's conjecture]
+\label{theorem-known-complete-intersection-parafactoriality}
+A Noetherian local complete-intersection ring of dimension at least
+four is parafactorial. If a Noetherian local complete-intersection
+ring $B$ has $B_{\mathfrak p}$ factorial for every prime
+$\mathfrak p$ with $\dim B_{\mathfrak p}\leq3$, then $B$ is factorial.
+\end{theorem}
+
+These are SGA~2, Expos\'e~XI, Theorem~3.13(ii) and Corollary~3.14,
+respectively \citep{SGA2}. The localization criterion is stated
+explicitly to avoid any ambiguity in the phrase ``factorial in
+codimension three.'' Both assertions are known theorems, not
+consequences of a general affirmative answer to the finiteness
+conjecture in Expos\'e~XIII.
+
+For finite conical links, Theorem~B leaves no additional obstruction:
+it is an equivalence. The broader analytic rectified-depth and
+Lefschetz programme has its own established theorems, and the
+local-to-global implication used here is Eyral's. No assertion about
+all problems in SGA~2 follows from resolving these particular
+questions. The scope of the paper is the explicit finite-cone
+criterion, the polynomial cofiniteness obstruction, and the known
+positive theorems stated above.
+
+\section*{Method and records}
+
+This paper is AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode,
+on 29 November 2026.
+Each main theorem was re-proved from its statement alone by a
+separate instance of the same model before its earlier argument
+was consulted. These are
+same-model checks, not formal verification. Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page and checked the statement of Eyral's theorem against its printed text; the citations of SGA~2 were checked against the annotated French edition
+(arXiv:math/0511279), and the account of the hypotheses of Conjecture~A was made exact.
+No human has checked
+the paper. The supporting programs and check records are available
+through \url{\workbenchurl}; the permanent records are at
+\url{\recordurl}. Our text is dedicated to the public domain under
+CC0~1.0. The cited authors retain their own rights.
+
+\begin{thebibliography}{}
+
+\bibitem[Eyral, 2000]{Eyral2000}
+Eyral, C. (2000).
+\newblock Profondeur homotopique et conjecture de {Grothendieck}.
+\newblock {\em Annales scientifiques de l'{\'E}cole Normale Sup{\'e}rieure},
+  33(6):823--836.
+
+\bibitem[Grothendieck, 2005]{SGA2}
+Grothendieck, A. (2005).
+\newblock {\em Cohomologie locale des faisceaux coh{\'e}rents et
+  th{\'e}or{\`e}mes de {Lefschetz} locaux et globaux ({SGA} 2)}, volume~4 of
+  {\em Documents Math{\'e}matiques}.
+\newblock Soci{\'e}t{\'e} Math{\'e}matique de France.
+\newblock 1962 seminar; original book edition 1968. Revised and annotated
+  edition by Yves Laszlo, with an expos{\'e} by Mich{\`e}le Raynaud.
+
+\bibitem[Grothendieck, nd]{Grothendieck66}
+Grothendieck, A. (n.d.).
+\newblock Montpellier manuscripts, cote 66.
+\newblock Scan 004, printed page 3: reminder concerning the questions in SGA
+  1962.
+
+\bibitem[Hartshorne, 1970]{Hartshorne1970}
+Hartshorne, R. (1970).
+\newblock Affine duality and cofiniteness.
+\newblock {\em Inventiones Mathematicae}, 9:145--164.
+
+\bibitem[Hatcher, 2002]{Hatcher2002}
+Hatcher, A. (2002).
+\newblock {\em Algebraic Topology}.
+\newblock Cambridge University Press.
+
+\bibitem[Petersen, 2022]{Petersen2022}
+Petersen, D. (2022).
+\newblock A remark on singular cohomology and sheaf cohomology.
+\newblock {\em Mathematica Scandinavica}, 128(2):229--238.
+
+\end{thebibliography}
+\end{document}

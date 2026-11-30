@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-29",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed by runtime",
+  "sources": [
+    {
+      "source_file_cached_only": "SGA2_source.tar",
+      "url": "https://arxiv.org/src/math/0511279v1",
+      "bytes": 222911,
+      "sha256": "26c1c38f668a414a9a1535fc4a2ead7c5e2cba4bf8938dac5ce3651dde2a0476",
+      "opened_scope": "Original author TeX: XIII1.1 and XIII§6 complete statements; XI3.1–3.14 and relevant complete proofs. Root and source reviewer.",
+      "verification": "verified for listed scope; no external bytes included in deliverables"
+    },
+    {
+      "source_file_cached_only": "Eyral2000.pdf",
+      "url": "https://www.numdam.org/article/ASENS_2000_4_33_6_823_0.pdf",
+      "bytes": 1956766,
+      "sha256": "c562ea5a5ca43f1075f91d98f50ff3c35f0fdecb7adee12a4e7026a8f61b6af2",
+      "opened_scope": "Conventions824–825; Prop1.9p827; Def2.1/Prop2.2/Thm2.4p828; Thm3.11p831; full first proof833–834. Root; p828 also visually inspected.",
+      "verification": "verified for listed scope; no external bytes included in deliverables"
+    },
+    {
+      "source_file_cached_only": "Hatcher_ch1.pdf",
+      "url": "https://pi.math.cornell.edu/~hatcher/AT/ATch1.pdf",
+      "bytes": 1087780,
+      "sha256": "50b1632a200c66eeef2efba61fec49bb6d80442269f766df38817f23a01bde7c",
+      "opened_scope": "Theorem1.20p43, complete cited statement, root; no additional complete proof reading asserted here.",
+      "verification": "verified for listed scope; no external bytes included in deliverables"
+    },
+    {
+      "source_file_cached_only": "Hatcher_ch2.pdf",
+      "url": "https://pi.math.cornell.edu/~hatcher/AT/ATch2.pdf",
+      "bytes": 1446322,
+      "sha256": "7d18d52c9ae10ec5275f967451f98352b3098a04f251423a67a11b88724f464c",
+      "opened_scope": "Theorem2.27pp128–130 and Mayer–Vietorispp149–150, full cited units, root.",
+      "verification": "verified for listed scope; no external bytes included in deliverables"
+    },
+    {
+      "source_file_cached_only": "Hatcher_ch3.pdf",
+      "url": "https://pi.math.cornell.edu/~hatcher/AT/ATch3.pdf",
+      "bytes": 1292366,
+      "sha256": "3fe35aae9c2bddc3720a86460e0d6bb6fd7dae3489f145f5475c3b4e71f6b793",
+      "opened_scope": "Theorem3.2 and Cor3.3pp195–196 with Ext computation, root.",
+      "verification": "verified for listed scope; no external bytes included in deliverables"
+    },
+    {
+      "source_file_cached_only": "Hatcher_ch4.pdf",
+      "url": "https://pi.math.cornell.edu/~hatcher/AT/ATch4.pdf",
+      "bytes": 1337444,
+      "sha256": "2406a6d735efabec618e336e351066237f903b8c917a7ddc73034e80ba83b737",
+      "opened_scope": "Theorem4.32pp366–367 with proof, root.",
+      "verification": "verified for listed scope; no external bytes included in deliverables"
+    },
+    {
+      "source_file_cached_only": "Petersen2023.tar",
+      "url": "https://arxiv.org/src/2102.06927v3",
+      "bytes": 12654,
+      "sha256": "e5ab957b64ded5eae0a8fa759b85bb69d59207e5ba3d5574bdc9612d62a88906",
+      "opened_scope": "Final author TeX: Definition1.1, Theorem1.2, complete Section3 proof. Published2022; cache filename is provisional and not publication metadata.",
+      "verification": "verified for listed scope; no external bytes included in deliverables"
+    },
+    {
+      "source_file_cached_only": "Hartshorne1970_volume9.pdf",
+      "url": "https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0009/PPN356556735_0009.pdf",
+      "bytes": 30374067,
+      "sha256": "9dad9b323915613cfb824f339a4386361152404cfc0af49774a926f167e43479",
+      "opened_scope": "Original article pp145–164 in volume scan. Source reviewer visually read145,147–151; root visually read entire§3pp149–151. DOI publisher verified separately.",
+      "verification": "verified for listed scope; no external bytes included in deliverables"
+    },
+    {
+      "source_file_cached_only": "Grothendieck_cote66.pdf",
+      "url": "https://grothendieck.umontpellier.fr/66.pdf",
+      "bytes": 1759755,
+      "sha256": "cec1c3edb5b3a6edebb82c70857ca0745a4728fce46b0ab969066d6849c1f8fb",
+      "opened_scope": "Scan004, printed3, original image visually read. Reminder only; no specific conjecture identified.",
+      "verification": "verified; recovery under D008"
+    }
+  ]
+}

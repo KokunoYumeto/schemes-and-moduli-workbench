@@ -1,0 +1,75 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{proposition}
+\label{proposition-polynomial-hartshorne-obstruction}
+Let $k$ be any field,
+\[
+ A=k[u,v,x,y],\qquad R=A/(ux-vy),\qquad I=(u,v)\subset A.
+\]
+Then $\operatorname{Hom}_A(A/I,H^2_I(R))$ is not finitely generated.
+More precisely, in
+\[
+ H^2_I(R)=R_{uv}/(R_u+R_v),
+\]
+the classes
+\[
+ e_n=\left[\frac{x^n}{uv^{n+1}}\right]\qquad(n\geq0)
+\]
+are linearly independent over $k$ and are annihilated by
+$\mathfrak m=(u,v,x,y)$.
+\end{proposition}
+
+\begin{proof}
+This is a polynomial form of the obstruction in
+\cite[Section~3, pp.~149--151]{Hartshorne1970}. The original
+example uses a power-series ring; the following direct proof
+retains the polynomial ambient ring stated here.
+
+The two-element \v{C}ech complex computes the displayed local
+cohomology group. Multiplication by $u$ sends $e_n$ into $R_v$.
+Multiplication by $v$ sends it into $R_u$, because the relation
+$ux=vy$ gives
+\[
+ \frac{x^n}{uv^n}=\frac{y^n}{u^{n+1}}
+ \quad\text{in }R_{uv}.
+\]
+The same relation gives
+\[
+ \frac{x^{n+1}}{uv^{n+1}}=\frac{y^{n+1}}{u^{n+2}},\qquad
+ \frac{yx^n}{uv^{n+1}}=\frac{x^{n+1}}{v^{n+2}}.
+\]
+Thus $x$ and $y$ also annihilate $e_n$ in the quotient.
+
+Map $R$ into $k[a,b,c,d]$ by
+\[
+ u\longmapsto ac,\qquad v\longmapsto ad,\qquad
+ x\longmapsto bd,\qquad y\longmapsto bc.
+\]
+This is injective. To check it, the kernel of the map from $A$ is
+prime and contains $ux-vy$. The three exponent vectors of $ac,ad,bd$
+are linearly independent, so these three monomials are algebraically
+independent. The image has transcendence degree at least three and,
+by the displayed relation, at most three. The kernel therefore has
+height one. The polynomial $ux-vy$ is irreducible (it is primitive
+and linear in $x$ over $k[u,v,y]$), so its prime ideal is precisely
+that height-one kernel.
+
+After inverting $u$ and $v$, regard the image in a Laurent polynomial
+ring. The class $e_n$ is represented by the monomial
+\[
+ a^{-n-2}b^n c^{-1}d^{-1}.
+\]
+Every monomial in $R_u$ has nonnegative $d$ exponent: the inverse of
+$u=ac$ changes only the $a,c$ exponents. Every monomial in $R_v$
+has nonnegative $c$ exponent. The displayed monomials have both
+exponents negative, so none occurs in either subspace. Distinct
+values of $n$ give distinct Laurent monomials, proving their linear
+independence in $R_{uv}/(R_u+R_v)$.
+
+Let $N=\operatorname{Hom}_A(A/I,H^2_I(R))$. All $e_n$ lie in $N$, and their
+span lies in the submodule annihilated by $\mathfrak m$, its socle
+at $\mathfrak m$. If $N$ were
+finite over the Noetherian ring $A$, this annihilator submodule would
+also be finite. Since it is killed by $\mathfrak m$, it would be
+finite-dimensional over $A/\mathfrak m=k$, contradicting the
+independence just proved.
+\end{proof}

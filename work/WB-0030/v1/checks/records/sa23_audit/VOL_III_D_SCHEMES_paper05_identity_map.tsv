@@ -1,0 +1,304 @@
+existing_id	source_kind	source_statement	statement_at	proof_at	ledger_at	aliases	target_coverage	relation	comparison	paper_sha256	reviewer	date
+E:RESEARCH_SA22:thm:B3-sga2	theorem	"\begin{theorem}[Proved counterexample and known replacement; questions in SGA 1962]\label{thm:B3-sga2}
+The reference is to SGA~2, and its proposed finiteness statements
+cannot all be recorded as affirmative theorems. In particular
+SGA~2, Expos\'e XIII, Conjecture 1.1 is false: a local cohomology
+module of a finite module over a regular noetherian ring need not
+have finitely generated $I$-annihilator.
+A precise positive local Lefschetz conclusion is that every
+noetherian local complete-intersection ring of dimension at least
+four is parafactorial. Consequently a noetherian local
+complete-intersection ring that is factorial at every prime of
+height at most three is factorial.
+\end{theorem}"	source/returns/RESEARCH_SA22/RESEARCH_SA22/sections/part_b.tex:2331-2342	source/returns/RESEARCH_SA22/RESEARCH_SA22/sections/part_b.tex:2343-2392	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:62446-62470	RESEARCH_SA22:thm:B3-sga2 ; RESEARCH_SA22:B.PM.sga2 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22::thm:B3-sga2	proposition-polynomial-hartshorne-obstruction;theorem-known-complete-intersection-parafactoriality	all three clauses covered across two units; no whole same	The original labeled theorem combines refutation of XIII1.1 and two known positive assertions. Its polynomial R/e_n calculation is in its proof, not its formal theorem statement. The new Hartshorne unit makes the full explicit construction a proposition; the lci unit gives exactly the two positive clauses. Neither alone equals the omnibus.	0426599b221e06b4ae87d6efb0355f4f9b321bdabcd353a3141bcde8ad00ade0	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit	2026-11-29
+E:RESEARCH_SA22_run2:B:PM9	theorem	"\begin{theorem}[Known: the local-to-global homotopical-depth conjecture]\label{B:PM9}
+Let $(X,Y)$ be a Hausdorff polyhedral pair, meaning a pair homeomorphic to a locally finite simplicial complex and a subcomplex, with $X$ second countable. Let $n\geq1$. Suppose every $y\in Y$ has a fundamental system of neighbourhoods $U$ for which $(U,U\setminus Y)$ is $(n-1)$-connected. Then $(X,X\setminus Y)$ is $(n-1)$-connected. The implication therefore applies to second-countable finite-dimensional complex analytic spaces and closed analytic subspaces whenever the stated local depth bound holds.
+\end{theorem}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:3311-3313	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:3314-3320	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:68001-68016	RESEARCH_SA22_run2:B:PM9 ; RESEARCH_SA22_run2:B.89 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::B:PM9	theorem-known-eyral-local-global	same full statement	All hypotheses agree: Hausdorff pair homeomorphic to a combinatorially locally finite complex and a subcomplex, hence Y closed; X second countable; n>=1; a cofinal neighborhood system of (n-1)-connected relative pairs at every point of Y; global (n-1)-connectivity and the stated analytic application. Its historical reference to the Hurewicz counterexample is contextual, not a mathematical dependency.	0426599b221e06b4ae87d6efb0355f4f9b321bdabcd353a3141bcde8ad00ade0	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit	2026-11-29
+E:RESEARCH_SA22_run2:B:local-Hurewicz	proposition	"\begin{proposition}[Refuted: the original local Hurewicz conjecture; exact conical repair]\label{B:local-Hurewicz}
+There is a finite polyhedral pair $(X,Y)$, with $Y$ a single point $v$, such that
+\[
+ \mathcal H^i_Y(\mathbb Z_X)=0\quad(i<4),\qquad
+ \pi_2^Y(X,v)=0,\qquad
+ \pi_3^Y(X,v)=\mathbb Z/2.
+\]
+It refutes SGA~2, Expos\'e XIII, \S6, Conjecture A, which is stated for topological locally triangulable pairs and includes the local fundamental-group condition.
+
+For an arbitrary nonempty connected finite polyhedron $L$, let $X=cL$ be its cone and $Y=\{v\}$ its vertex. For every $n\geq3$, the exact replacement is
+\[
+ \operatorname{prof\,hpt}_{Y}(X)\geq n
+ \quad\Longleftrightarrow\quad
+ \begin{cases}
+  \pi_1(L)=0,\\
+  \widetilde H^j(L,\mathbb Z)=0& (j<n-1),\\
+  H^{n-1}(L,\mathbb Z)\text{ is torsion-free}.
+ \end{cases}
+\]
+The last condition is equivalently torsion-freeness of
+$\mathcal H^n_Y(\mathbb Z_X)_v$.
+\end{proposition}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:3322-3343	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:3344-3391	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:68018-68055	RESEARCH_SA22_run2:B:local-Hurewicz ; RESEARCH_SA22_run2:B.90 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::B:local-Hurewicz	theorem-finite-local-hurewicz-counterexample;theorem-finite-conical-depth-criterion	both clauses retained; first strengthened; no whole same	The source combines the finite counterexample and the exact finite connected-link criterion for all n>=3. Current A adds dimension exactly four and the next local-cohomology group Z/2. Current B is the exact second clause. Never equate either standalone result to the whole compound proposition.	0426599b221e06b4ae87d6efb0355f4f9b321bdabcd353a3141bcde8ad00ade0	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit	2026-11-29
+E:POLISH_TOPOLOGY_PERIODS:thm:local-hurewicz	theorem	"\begin{theorem}\label{thm:local-hurewicz}
+There is a finite polyhedral pair $(X,\{v\})$ with
+\[
+ \mathcal H^i_{\{v\}}(\Z_X)=0\quad(i<4),\qquad
+ \pi_2^{\{v\}}(X,v)=0,\qquad
+ \pi_3^{\{v\}}(X,v)=\Z/2.
+\]
+In particular, the indicated cohomological vanishing and local fundamental-group condition do not imply the corresponding local homotopical vanishing. This is the topological setting of SGA~2, Expos\'e XIII, \S6, Conjecture A \cite{SGA2}.
+\end{theorem}"	grothendieck_archive_transcription_20261110/research_returns/POLISH_TOPOLOGY_PERIODS_checkpoint_26_20261124T0034Z_unzipped/papers/04_surgery/main.tex:1079-1087	grothendieck_archive_transcription_20261110/research_returns/POLISH_TOPOLOGY_PERIODS_checkpoint_26_20261124T0034Z_unzipped/papers/04_surgery/main.tex:1088-1104	source/RESULTS_LEDGER_20261128/results/S08_sweep_3_Grothendieck_s_questions_Polish_runs.tex:41828-41846	POLISH_TOPOLOGY_PERIODS:thm:local-hurewicz ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::B:local-Hurewicz	theorem-finite-local-hurewicz-counterexample	sharpens	The entire Polish theorem states the finite polyhedral counterexample with H^i=0 for i<4, local pi2=0 and pi3=Z/2. Current A additionally specifies dimension four and local H4=Z/2. The original Polish proof file is not physically attached and was not newly read; the full indexed statement and current explicit proof were read.	0426599b221e06b4ae87d6efb0355f4f9b321bdabcd353a3141bcde8ad00ade0	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit	2026-11-29
+E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-3047	claim	"{
+    ""id"": ""D14-3047"",
+    ""sources"": [
+      ""SR15_26-156-3#3""
+    ],
+    ""kind"": ""other"",
+    ""cote"": [
+      66
+    ],
+    ""scans"": [
+      4
+    ],
+    ""lines"": [
+      {
+        ""file"": ""DOSSIER_STRATIFIED_FORMS_TEACHING_texts/66/66_scan004.tex"",
+        ""lines"": ""37""
+      }
+    ],
+    ""his_words"": ""Questions dans SGA1962"",
+    ""statement"": ""A cross-reference whose year is uncertain and which specifies no exposé or question. Modern precise comparison (our reconstruction): The SGA archive and chronology identify the seminars and their publication histories, but do not select a unique problem from this line."",
+    ""reconstruction"": ""Retains inherited claim CL-SA22-074. current year1962 definite, no exposé selected. Modern exact hypotheses in the claim are editorial reconstruction, not missing manuscript words."",
+    ""check"": ""agrees"",
+    ""check_reason"": ""Read actual current page together with SR15 second-pass scope/cancellation notes; current year1962 definite, no exposé selected.""
+  },"	grothendieck_archive_transcription_20261110/research_returns/DOSSIER_STRATIFIED_FORMS_TEACHING_final_20261127T0513Z_unzipped/parts/teaching/items.json:10123-10146		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:800602-800632	DOSSIER_STRATIFIED_FORMS_TEACHING:D14-3047	archive reminder; all exact published question branches	question/programme; no same	The actual scan004 image reads Questions dans SGA1962. It gives no expose or particular conjecture. The stale year-uncertain shorthand is retained as historical metadata; this paper gives selected exact outcomes, not an archival claim that these were uniquely intended.	0426599b221e06b4ae87d6efb0355f4f9b321bdabcd353a3141bcde8ad00ade0	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit	2026-11-29
+E:DOSSIER_STRATIFIED_FORMS_TEACHING:CL-SA22-074	claim	"{
+    ""id"": ""CL-SA22-074"",
+    ""items"": [
+      ""D14-3047""
+    ],
+    ""cote"": [
+      66
+    ],
+    ""scans"": [
+      4
+    ],
+    ""lines"": [
+      {
+        ""file"": ""DOSSIER_STRATIFIED_FORMS_TEACHING_texts/66/66_scan004.tex"",
+        ""lines"": ""1-48""
+      }
+    ],
+    ""his_statement"": ""Questions dans SGA1961|1962"",
+    ""statement"": ""The current transcription literally reads Questions dans SGA1962, without an exposé number or a specific conjecture. Identifying the1962 seminar as SGA2 is a bibliographic normalization, not an inserted manuscript numeral. The historical year-uncertain locator is retained separately. Its strongest exact mathematical content is a request to pursue the cited seminar problems, not a universal asserted theorem."",
+    ""status_on_pages"": ""open on the pages"",
+    ""computation"": {
+      ""needed"": false,
+      ""reason"": ""No numerical computation of the manuscript is needed for this logical, geometric or programme statement. Historical proof/source references are treated in fate and our_results, not as executed code.""
+    },
+    ""class"": ""C"",
+    ""fate"": ""Reconciliation starts from the inherited C66 and C66-extra search records, read in full. Current source locators and the scope of each reading are in source_readings.json. SGA2 XIII§6 contains the local Hurewicz and Lefschetz conjectures; the1962 seminar is distinguished from1968 publication and the later re-edition. Eyral (2000), Theorem2.4, proves the local-to-global implication for Hausdorff locally finite polyhedral pairs with X second countable. The ledger refutes the original purely topological local Hurewicz ConjectureA by a finite polyhedral example and gives the exact conical repair. The one-line cross-reference still does not name which SGA2 question was intended."",
+    ""fate_date"": {
+      ""first_circulation"": ""Not independently established for the exact formulation; dates of matched works are distinguished in refs and source_readings."",
+      ""publication"": ""See exact work/theorem dates in fate; no date inferred from manuscript ink."",
+      ""present_status_as_of"": ""2026-11-27""
+    },
+    ""present_status"": ""The current transcription says SGA1962, bibliographically identified with the SGA2 seminar; specific homotopical-depth conjectures have differing outcomes and should not be called wholly unidentified."",
+    ""refs"": [
+      ""SGA2"",
+      ""Eyral2000"",
+      ""R-CSGPublished""
+    ],
+    ""confidence"": ""medium"",
+    ""search_ids"": [
+      ""root-Q007"",
+      ""root-Q023"",
+      ""root-Q033"",
+      ""TEACH-W005"",
+      ""TEACH-W006"",
+      ""TEACH-W007"",
+      ""TEACH-W008"",
+      ""TEACH-W009"",
+      ""TEACH-W013"",
+      ""TEACH-W014"",
+      ""TEACH-W015""
+    ],
+    ""as_of"": ""2026-11-27"",
+    ""record_role"": ""manuscript claim, computation, construction or programme"",
+    ""page_status_category"": ""open on the pages"",
+    ""historical_lines"": [
+      {
+        ""file"": ""H66-01_transcription.tex"",
+        ""lines"": ""116""
+      }
+    ],
+    ""our_results"": [
+      {
+        ""id"": ""E:RESEARCH_SA22_run2:B:PM9"",
+        ""relation"": ""sharpens"",
+        ""exact_match"": ""Exact second-countable Hausdorff polyhedral local-to-global depth theorem, with analytic applications in the stated triangulable setting."",
+        ""statement_at"": ""RESULTS_LEDGER_20261126T1811Z/results/S11_sweep_3_RESEARCH_SA_2.tex:64916"",
+        ""check_state"": ""Attached ledger statement and recorded check history read; historical proof/certificate checks remain attributed to their original run. This run checks the hypotheses and conclusion for this use, not the entire ledger proof."",
+        ""used_as_of"": ""2026-11-27""
+      },
+      {
+        ""id"": ""E:RESEARCH_SA22_run2:B:local-Hurewicz"",
+        ""relation"": ""refutes"",
+        ""exact_match"": ""Finite polyhedral ConjectureA counterexample and conical repair require a torsion-freeness condition in the critical cohomology degree; the original local fundamental-group assumption is included, not silently removed."",
+        ""statement_at"": ""RESULTS_LEDGER_20261126T1811Z/results/S11_sweep_3_RESEARCH_SA_2.tex:64930"",
+        ""check_state"": ""Attached ledger statement and recorded check history read; historical proof/certificate checks remain attributed to their original run. This run checks the hypotheses and conclusion for this use, not the entire ledger proof."",
+        ""used_as_of"": ""2026-11-27""
+      }
+    ],
+    ""historical_fate"": ""CSG bibliography, SGA archive and Illusie’s chronology were opened. They confirm that seminar dates and final SGA numbers/publications differ. No exact target question is recoverable from the supplied line; F is the appropriate present classification. Search C66: title/topic queries and backward references in the opened primary works; exact query log in research/root_queries.json and per-claim search map. No full solution is inferred from a shared subject name."",
+    ""historical_fate_date"": {
+      ""first_circulation"": ""See individual reference ledger; not every initial circulation date is known"",
+      ""publication"": ""See cited works"",
+      ""present_status_as_of"": ""2026-11-19""
+    },
+    ""historical_present_status"": ""As of2026-11-19: The SGA archive and chronology identify the seminars and their publication histories, but do not select a unique problem from this line. This record tracks the stated programme or question, not a theorem asserted on the sheet."",
+    ""research_audit"": {
+      ""prior_search_record"": ""SA22_literature_searches.tsv: retained search_ids denote inherited operations, not repeated queries. Their relevant records were read before the new source checks."",
+      ""current_source_reads"": ""parts/teaching/source_readings.json and SOURCE_MANIFEST.tsv"",
+      ""current_searches"": [
+        ""TEACH-W005"",
+        ""TEACH-W006"",
+        ""TEACH-W007"",
+        ""TEACH-W008"",
+        ""TEACH-W009"",
+        ""TEACH-W013"",
+        ""TEACH-W014"",
+        ""TEACH-W015""
+      ],
+      ""scope"": ""Author manuscript statement preserved separately; literature and attached research-run conclusions are not conflated.""
+    },
+    ""historical_computation"": {
+      ""needed"": false,
+      ""reason"": ""The manuscript contains a research heading/question and no numerical computation. Counterexamples or implications are checked in the stated sources or root_cote66_checks.md.""
+    }
+  },"	grothendieck_archive_transcription_20261110/research_returns/DOSSIER_STRATIFIED_FORMS_TEACHING_final_20261127T0513Z_unzipped/parts/teaching/claims.json:7315-7419		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:808925-809040	DOSSIER_STRATIFIED_FORMS_TEACHING:CL-SA22-074	theorem-finite-local-hurewicz-counterexample;theorem-finite-conical-depth-criterion;theorem-known-eyral-local-global	programme and later scoped outcomes; no whole theorem merge	Full claim, present fate, historical fate and our_results were read separately. The inherited refutes relation to the whole programme is too broad: A refutes the precise ConjectureA formulation, not a question asking to pursue the seminar.	0426599b221e06b4ae87d6efb0355f4f9b321bdabcd353a3141bcde8ad00ade0	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit	2026-11-29
+E:DOSSIER_STRATIFIED_FORMS_TEACHING:MP-SA22-058	claim	"{
+    ""id"": ""MP-SA22-058"",
+    ""title"": ""Unspecified questions from SGA1961 or1962"",
+    ""occurrences"": [
+      {
+        ""cote"": 66,
+        ""scan"": 4,
+        ""file"": ""DOSSIER_STRATIFIED_FORMS_TEACHING_texts/66/66_scan004.tex"",
+        ""lines"": ""1-48"",
+        ""locator_scope"": ""Current supplied scan, read in full; historical pinpoint retained separately.""
+      }
+    ],
+    ""as_he_states"": ""Questions dans SGA1961|1962 A cross-reference whose year is uncertain and which specifies no exposé or question."",
+    ""plausible_today"": ""The current text literally says SGA1962, identified bibliographically with the1962 SGA2 seminar. Eyral proves local-to-global homotopical depth for the stated Hausdorff locally finite polyhedral pairs; the ledger refutes the unrestricted local Hurewicz Conjecture A and supplies the torsion-sensitive conical repair."",
+    ""state_of_art"": ""CL-SA22-074: Reconciliation starts from the inherited C66 and C66-extra search records, read in full. Current source locators and the scope of each reading are in source_readings.json. SGA2 XIII§6 contains the local Hurewicz and Lefschetz conjectures; the1962 seminar is distinguished from1968 publication and the later re-edition. Eyral (2000), Theorem2.4, proves the local-to-global implication for Hausdorff locally finite polyhedral pairs with X second countable. The ledger refutes the original purely topological local Hurewicz ConjectureA by a finite polyhedral example and gives the exact conical repair. The one-line cross-reference still does not name which SGA2 question was intended."",
+    ""why_open"": ""The supplied sheet gives no reason for delay or abandonment. A modern limitation stated here is an analytical distinction, not a documented historical motive. Current audit: Different SGA2 questions have different fates. The cross-reference does not identify which exact question the author intended."",
+    ""worth"": ""Moderate source-critical task: align the seminar cross-reference with exact conjectures and preserve the negative Conjecture A example."",
+    ""refs"": [
+      ""SGA2"",
+      ""Eyral2000"",
+      ""R-CSGPublished""
+    ],
+    ""as_of"": ""2026-11-27"",
+    ""historical_occurrences"": [
+      {
+        ""cote"": ""66"",
+        ""scan"": 4,
+        ""file"": ""H66-01_transcription.tex"",
+        ""physical_lines"": ""116"",
+        ""subject"": ""memo8""
+      }
+    ],
+    ""present_status"": ""Different SGA2 questions have different fates. The cross-reference does not identify which exact question the author intended."",
+    ""current_remaining_question"": ""Different SGA2 questions have different fates. The cross-reference does not identify which exact question the author intended."",
+    ""claims"": [
+      ""CL-SA22-074""
+    ],
+    ""our_results"": [
+      {
+        ""id"": ""E:RESEARCH_SA22_run2:B:PM9"",
+        ""relation"": ""sharpens"",
+        ""exact_match"": ""Exact second-countable Hausdorff polyhedral local-to-global depth theorem, with analytic applications in the stated triangulable setting."",
+        ""statement_at"": ""RESULTS_LEDGER_20261126T1811Z/results/S11_sweep_3_RESEARCH_SA_2.tex:64916"",
+        ""check_state"": ""Attached ledger statement and recorded check history read; historical proof/certificate checks remain attributed to their original run. This run checks the hypotheses and conclusion for this use, not the entire ledger proof."",
+        ""used_as_of"": ""2026-11-27""
+      },
+      {
+        ""id"": ""E:RESEARCH_SA22_run2:B:local-Hurewicz"",
+        ""relation"": ""refutes"",
+        ""exact_match"": ""Finite polyhedral ConjectureA counterexample and conical repair require a torsion-freeness condition in the critical cohomology degree; the original local fundamental-group assumption is included, not silently removed."",
+        ""statement_at"": ""RESULTS_LEDGER_20261126T1811Z/results/S11_sweep_3_RESEARCH_SA_2.tex:64930"",
+        ""check_state"": ""Attached ledger statement and recorded check history read; historical proof/certificate checks remain attributed to their original run. This run checks the hypotheses and conclusion for this use, not the entire ledger proof."",
+        ""used_as_of"": ""2026-11-27""
+      }
+    ],
+    ""historical_plausible_today"": ""The SGA archive and chronology identify the seminars and their publication histories, but do not select a unique problem from this line."",
+    ""historical_state_of_art"": ""CSG bibliography, SGA archive and Illusie’s chronology were opened. They confirm that seminar dates and final SGA numbers/publications differ. No exact target question is recoverable from the supplied line; F is the appropriate present classification."",
+    ""historical_worth"": ""Check the year and search the intended seminar’s question lists; no mathematical development should precede endpoint identification."",
+    ""historical_as_of"": ""2026-11-19"",
+    ""audit_scope"": ""Current strongest formulation manually selected after reading this problem, corresponding manuscript, primary references and exact attached results. Prior proof checks are attributed; no new proof certification is implied.""
+  },"	grothendieck_archive_transcription_20261110/research_returns/DOSSIER_STRATIFIED_FORMS_TEACHING_final_20261127T0513Z_unzipped/parts/teaching/problems.json:3009-3069		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:831252-831319	DOSSIER_STRATIFIED_FORMS_TEACHING:MP-SA22-058	archive question; theorem-finite-local-hurewicz-counterexample;theorem-finite-conical-depth-criterion;theorem-known-eyral-local-global	problem identity retained; only specified branches answered	The question itself does not select a unique SGA2 problem. Its current reconstruction gives Eyral and the Hurewicz counterexample/repair, but the residual source-critical issue remains. It is not wholly settled by one theorem.	0426599b221e06b4ae87d6efb0355f4f9b321bdabcd353a3141bcde8ad00ade0	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit	2026-11-29
+E:TEACHING_PRIMARY:Eyral2000:CL-SA22-074	claim	%% (statement text not in the index's TEXT.jsonl: open the place)	cite: Christophe Eyral, Profondeur homotopique et conjecture de Grothendieck (2000), PDF2–4,printed823–825;physical293–329,Definition2.1,Theorem2.4		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:1179765-1179776	TEACHING_PRIMARY:Eyral2000:CL-SA22-074	theorem-known-eyral-local-global	known background; exact locator corrected	The index has a citation placeholder, not a theorem body. The opened primary Theorem2.4 and Definition2.1/Proposition2.2 are on printed p828, not pp823–825 as the old shorthand suggests. Conventions pp824–825 and analytic Proposition1.9 are also read. Preserve this existing source ID without asserting placeholder-text identity.	0426599b221e06b4ae87d6efb0355f4f9b321bdabcd353a3141bcde8ad00ade0	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit	2026-11-29
+E:TEACHING_PRIMARY:SGA2XIII6:CL-SA22-074	claim	%% (statement text not in the index's TEXT.jsonl: open the place)	cite: Alexander Grothendieck, Cohomologie locale des faisceaux cohérents et théorèmes de Lefschetz locaux et globaux (SGA2) (1968), HTMLphysical30–185,Definitions1/2,ConjecturesA–D		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:1179778-1179789	TEACHING_PRIMARY:SGA2XIII6:CL-SA22-074	theorem-finite-local-hurewicz-counterexample;theorem-finite-conical-depth-criterion;theorem-known-eyral-local-global	known background with ConjectureA clause only refuted	The source identity covers Definitions1/2 and ConjecturesA–D. The current counterexample refutes A only. Original A includes vanishing of the local fundamental groups, locally triangulable topological pairs, and n>=3; these are retained. Broader analytic theorems are not reproduced or claimed newly checked.	0426599b221e06b4ae87d6efb0355f4f9b321bdabcd353a3141bcde8ad00ade0	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit	2026-11-29
+E:OBJ_H0A2-1:statement-64	proposition	"\section{H0A2.1.64}
+\label{H0A2.1.64}
+\paragraph{Historical anchor.} 58/\allowbreak{}032.last item;58/\allowbreak{}039.last line;58/\allowbreak{}066.t20–34.
+\paragraph{His words / separate version.} Anneaux « quasi-factoriels », puis « parafactoriel »; prolongement des faisceaux inversibles.
+\paragraph{Authorial state and date.} programme; Undated; cote 58 catalogue:\allowbreak{} from 1964.
+\paragraph{Precise statement.} A noetherian local ring A is parafactorial when depth A≥2 and Pic(Spec A−\{m\})=0. The rank-one extension functor is then an equivalence; regular rings of dimension≥2 and complete intersections of dimension≥4 satisfy it.
+\paragraph{Reconstruction by this run.} The fully defined parafactorial version is settled; the scratch terminology is preserved in READINGS.
+\paragraph{Status.} Known.
+\paragraph{Proof, counterexample, or exact remaining gate.}
+SGA~2 XI.3.1 defines a parafactorial pair through equivalence on invertible sheaves on all opens. XI.3.5 identifies the local criterion with depth at least two and vanishing of the punctured Picard group. XI.3.13 and the complete-intersection parafactorial theorem XI.3.13(ii) give the stated classes; the exact numbering is checked in the source register. The dimension qualification is indispensable:\allowbreak{} a DVR is factorial but has depth one, and $A^*\to\operatorname{Frac}(A)^*$ is not onto (a uniformizer gives a witness). Thus no dimension-free implication ``factorial implies parafactorial'' is silently supplied to the scratch arrow on 58:\allowbreak{}66. The numerical $\mathbb Q$-Cartier meaning of modern ``Q-factorial'' is not substituted for the undeclared historical term.
+\paragraph{Later source and scope.} SGA 2 XI.3, including the definitions and local complete-intersection theorem.
+\paragraph{Check confidence.} High:\allowbreak{} hypotheses and indicated proof or counterexample checked."	grothendieck_archive_transcription_20261110/research_returns/OBJ_H0A2-1_final_20261126T2137Z_unzipped/OBJ_H0A2-1/PROOFS.tex:898-909	grothendieck_archive_transcription_20261110/research_returns/OBJ_H0A2-1_final_20261126T2137Z_unzipped/OBJ_H0A2-1/PROOFS.tex:898-909	source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:878475-878498	OBJ_H0A2-1:H0A2.1.64	proposition-known-factorial-parafactorial-boundary;theorem-known-complete-intersection-parafactoriality	full positive clauses and definition covered across units	Noetherian local parafactorial criterion depth>=2 plus Pic puncture=0 and categorical equivalence; regular local dimension>=2 and local complete intersections dimension>=4. Current section8 definition plus the two known units retain every clause. No whole equality to either unit separately.	0426599b221e06b4ae87d6efb0355f4f9b321bdabcd353a3141bcde8ad00ade0	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit	2026-11-29
+E:OBJ_H0A2-1:statement-125	proposition	"\section{H0A2.1.125}
+\label{H0A2.1.125}
+\paragraph{Historical anchor.} 58/\allowbreak{}066.t21–34; precise factorial version.
+\paragraph{His words / separate version.} [Precise version of the first implication.] A factorial local ring of dimension at least two is parafactorial.
+\paragraph{Authorial state and date.} stated; 2026-11-26; explicit version, consequence, or audit in this run.
+\paragraph{Precise statement.} For a noetherian factorial local domain A of dimension >=2, restriction of invertible modules to its punctured spectrum is an equivalence. The dimension-free assertion fails for a DVR.
+\paragraph{Reconstruction by this run.} The dimension bound is part of this explicitly separate version, not an asserted deciphering of the diagram.
+\paragraph{Status.} True as written.
+\paragraph{Proof, counterexample, or exact remaining gate.}
+A factorial noetherian domain is normal. In dimension at least two, normality gives depth at least two at the closed point and the Hartogs identity $A=\Gamma(U,\mathcal O_U)$, where $U$ is the punctured spectrum. Units consequently agree. Any invertible sheaf on $U$ has a rational section; its Cartier divisor has a closure as a Weil divisor on $\operatorname{Spec}A$. Factoriality makes that divisor principal, so its restriction trivializes the line bundle. Thus $\operatorname{Pic}(U)=0=\operatorname{Pic}(A)$, and the agreement of units proves equivalence on all isomorphisms. More generally all module homomorphisms between the trivial line bundles agree because the functions agree. This is SGA~2 XI.3.5's criterion. In dimension one take $A=k[[t]]$, a DVR. Its punctured spectrum is $\operatorname{Spec}k((t))$, and $t\in k((t))^\times$ does not come from $A^\times$. The restriction functor is not full. Both the corrected theorem and the dimension-free failure are thus checked.
+\paragraph{Later source and scope.} SGA 2 XI.3.1–3.2.
+\paragraph{Check confidence.} High:\allowbreak{} hypotheses and indicated proof or counterexample checked."	grothendieck_archive_transcription_20261110/research_returns/OBJ_H0A2-1_final_20261126T2137Z_unzipped/OBJ_H0A2-1/PROOFS.tex:1747-1758	grothendieck_archive_transcription_20261110/research_returns/OBJ_H0A2-1_final_20261126T2137Z_unzipped/OBJ_H0A2-1/PROOFS.tex:1747-1758	source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:879856-879878	OBJ_H0A2-1:H0A2.1.125	proposition-known-factorial-parafactorial-boundary	full stated content covered with explicit known regular corollary	Noetherian factorial local domain dimension>=2 gives categorical equivalence on invertible modules; a DVR refutes the dimension-free implication. The current proposition adds the explicit regular-local corollary using Auslander-Buchsbaum. All module homomorphisms are included; t^-1 supplies a failure of fullness in that category.	0426599b221e06b4ae87d6efb0355f4f9b321bdabcd353a3141bcde8ad00ade0	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit	2026-11-29
+E:OBJ_H0A2-1:statement-124	claim	"\section{H0A2.1.124}
+\label{H0A2.1.124}
+\paragraph{Historical anchor.} 58/\allowbreak{}066.t21–34; transcription only.
+\paragraph{His words / separate version.} Diagramme:\allowbreak{} localement factoriel ⇒ localement quasi-factoriel ⇒ parafactoriel; autres flèches vers 1-factoriel et 0-factoriel.
+\paragraph{Authorial state and date.} programme; Undated; cote 58 catalogue:\allowbreak{} from 1964.
+\paragraph{Precise statement.} The historical meanings of quasi-factoriel, 1-factoriel and 0-factoriel are not fixed by this leaf. The dimension-qualified factorial-to-parafactorial statement is settled in H0A2.1.125; the full diagram remains an undefined programme.
+\paragraph{Reconstruction by this run.} This is a terminology programme with explicit settled versions, not a refutation based on a changed meaning.
+\paragraph{Status.} Open.
+\paragraph{Proof, counterexample, or exact remaining gate.}
+SGA~2 XI.3.1 defines parafactoriality by equivalence of the categories of invertible modules on a local scheme and its punctured spectrum; XI.3.2 translates it into the unit comparison and the punctured Picard group. H0A2.1.125 proves the factorial local assertion in dimension at least two and gives a DVR counterexample without that dimension condition. Nothing on 58:\allowbreak{}66 defines the other numbered factorialities. They are therefore not replaced by modern $\mathbb Q$-factoriality. The exact remaining work is to recover those definitions and the dimension convention, then evaluate each displayed implication. The adjoining conductor/\allowbreak{}genus computations belong to H0A7/\allowbreak{}H0A3 and are linked as a boundary, not used to define the missing terms.
+\paragraph{Later source and scope.} SGA 2 XI.3.1–3.2; the manuscript’s other terms need an archival definition.
+\paragraph{Check confidence.} High for the supplied transcription and standard parafactorial definition; low for the undefined numbered terms."	grothendieck_archive_transcription_20261110/research_returns/OBJ_H0A2-1_final_20261126T2137Z_unzipped/OBJ_H0A2-1/PROOFS.tex:1734-1745	grothendieck_archive_transcription_20261110/research_returns/OBJ_H0A2-1_final_20261126T2137Z_unzipped/OBJ_H0A2-1/PROOFS.tex:1734-1745	source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:879832-879854	OBJ_H0A2-1:H0A2.1.124	proposition-known-factorial-parafactorial-boundary	one precise branch covered; terminology programme retained	The meanings of quasi-factoriel, 1-factoriel and 0-factoriel on the historical leaf are undefined. Only the corrected factorial-to-parafactorial implication and its dimension boundary are addressed. Do not replace the other terms with modern Q-factoriality or mark the whole diagram settled.	0426599b221e06b4ae87d6efb0355f4f9b321bdabcd353a3141bcde8ad00ade0	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit	2026-11-29
+E:OBJ_H0A2-1:statement-59	claim	"\section{H0A2.1.59}
+\label{H0A2.1.59}
+\paragraph{Historical anchor.} 58/\allowbreak{}032.1–end (outline).
+\paragraph{His words / separate version.} Finitude, comparaison, existence; cas locaux et projectifs; π₀, π₁, Pic; « pureté » et anneaux « quasi-factoriels ».
+\paragraph{Authorial state and date.} programme; Undated; cote 58 catalogue:\allowbreak{} from 1964.
+\paragraph{Precise statement.} The outline is a research programme. Its stated applications have the precise finite-etale, formal-Picard and parafactorial versions recorded separately below.
+\paragraph{Reconstruction by this run.} Programme is the as-he-left-it state; the status concerns the exact published versions named in this row, not every unnamed possible generalization.
+\paragraph{Status.} Open.
+\paragraph{Proof, counterexample, or exact remaining gate.}
+This row records the organization, not an extra theorem with invented hypotheses. SGA~2 IX proves formal comparison and existence under finiteness conditions; X.1.1 and X.2.4 compare finite etale covers; X.3.4 gives purity; XI.3.1 defines parafactoriality and XI.3.13 gives the Picard application; XII.3.4--3.6 applies them to ample divisors. The concrete versions H0A2.1.55--58 and 60--64 carry their own hypotheses and checks. Historical ``quasi-factoriel'' in this outline is not silently interpreted as the modern rational-Cartier condition. As an outline it specifies no additional universal hypotheses. Its named precise versions have the separate rows cited above; a general completion of every promised chapter is not an assertion certified by this table. The remaining programme consists of the unresolved versions in those rows, and has their exact gates rather than a substituted theorem.
+\paragraph{Later source and scope.} Published organization:\allowbreak{} SGA 2 IX–XII.
+\paragraph{Check confidence.} High:\allowbreak{} hypotheses and indicated proof or counterexample checked."	grothendieck_archive_transcription_20261110/research_returns/OBJ_H0A2-1_final_20261126T2137Z_unzipped/OBJ_H0A2-1/PROOFS.tex:833-844	grothendieck_archive_transcription_20261110/research_returns/OBJ_H0A2-1_final_20261126T2137Z_unzipped/OBJ_H0A2-1/PROOFS.tex:833-844	source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:878354-878376	OBJ_H0A2-1:H0A2.1.59	proposition-known-factorial-parafactorial-boundary;theorem-known-complete-intersection-parafactoriality	parafactorial branch only of larger programme	The source outlines finiteness, comparison, existence, finite-etale and Picard applications. P5 covers the identified parafactorial branch only; no global resolution of that programme is asserted.	0426599b221e06b4ae87d6efb0355f4f9b321bdabcd353a3141bcde8ad00ade0	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit	2026-11-29
+E:OBJ_H0A2-1:statement-63	proposition	"\section{H0A2.1.63}
+\label{H0A2.1.63}
+\paragraph{Historical anchor.} 58/\allowbreak{}039.13–16 (purity remark).
+\paragraph{His words / separate version.} Des conditions de pureté rendent π₁(U)→π₁(X) « bijectif »; « Kif-Kif pour Picard ».
+\paragraph{Authorial state and date.} programme; Undated; cote 58 catalogue:\allowbreak{} from 1964.
+\paragraph{Precise statement.} Purity across a closed subset identifies finite-etale covers. Regular local rings of dimension at least two and complete-intersection local rings of dimension at least three are pure; the Picard analogue uses parafactoriality.
+\paragraph{Reconstruction by this run.} No additional reconstruction beyond the explicit standing conventions.
+\paragraph{Status.} Known.
+\paragraph{Proof, counterexample, or exact remaining gate.}
+SGA~2 X.3.3 reduces purity of a pair to its local rings along the omitted set. Theorem~X.3.4 states:\allowbreak{} a regular noetherian local ring of dimension at least two is pure; a noetherian complete-intersection local ring of dimension at least three is pure. Hence finite-etale covers extend uniquely and the indicated $\pi_1$ map is an isomorphism. For the Picard application the exact map is restriction on invertible modules; XI.3.1 and XI.3.5 give its parafactorial criterion, addressed in the next row. This gives the two precise morphisms requested by the programme without replacing one with the other.
+\paragraph{Later source and scope.} SGA 2 X.3.3–3.4; XI.3.1–3.3.
+\paragraph{Check confidence.} High:\allowbreak{} hypotheses and indicated proof or counterexample checked."	grothendieck_archive_transcription_20261110/research_returns/OBJ_H0A2-1_final_20261126T2137Z_unzipped/OBJ_H0A2-1/PROOFS.tex:885-896	grothendieck_archive_transcription_20261110/research_returns/OBJ_H0A2-1_final_20261126T2137Z_unzipped/OBJ_H0A2-1/PROOFS.tex:885-896	source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:878450-878473	OBJ_H0A2-1:H0A2.1.63	proposition-known-factorial-parafactorial-boundary;theorem-known-complete-intersection-parafactoriality	Picard analogue only; finite-etale purity distinct	The full source also asserts regular-local purity in dimension>=2 and lci purity in dimension>=3 for finite-etale covers. Those separate statements are not a consequence of the parafactorial units and remain outside P5 scope.	0426599b221e06b4ae87d6efb0355f4f9b321bdabcd353a3141bcde8ad00ade0	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit	2026-11-29
+E:DOSSIER_EGA_SGA:C-SA23-ega-076	claim	"{""id"": ""C-SA23-ega-076"", ""title"": ""Lefschetz and parafactorial marginal leads"", ""source"": ""sources/DOSSIER_EGA_SGA_texts/23"", ""cote"": ""23"", ""scans"": ""087, 090"", ""lines"": [""sources/DOSSIER_EGA_SGA_texts/23/23_scan087.tex:56"", ""sources/DOSSIER_EGA_SGA_texts/23/23_scan090.tex:88–106""], ""his_words"": ""Pic(X−a)=0; pi1(Y′)→pi1(X′)"", ""modern_statement"": ""Margins connect depth≥2/3 with fundamental-group surjectivity/isomorphism and depth≥3/4 plus local punctured Picard vanishing with Picard restriction. A complete-intersection dimension≥4 parafactorial statement and a factoriality criterion are suggested."", ""page_status"": ""fragmentary unproved claims and question-mark arrows"", ""present_check"": ""The dimensions, exceptional set a, meaning of closure-dimension1 and local hypotheses are partly illegible. The classical local complete-intersection parafactorial theorem applies to punctured spectra in dimension≥4, but it is not an exact match for every marginal arrow."", ""literature_fate"": ""SGA2 local Lefschetz/parafactoriality is the relevant published development. Modern local Picard work refines the singular setting. Only the identifiable dimension≥4 core is classA; remaining fragments are F within this composite record. Exact local parafactorial reference: SGA2 XI3.13, original printed p.132 (2005 reprint p.105), and XI3.16–17, reprint pp.106–107. The proposed broader Lefschetz thresholds retain the additional hypotheses described in the claim."", ""classification"": ""C"", ""references"": [""SGA2""], ""confidence"": ""medium"", ""author"": ""Grothendieck or unattributed working hand"", ""present_status_date"": ""2026-11-26"", ""items"": [], ""his_statement"": ""Pic(X−a)=0; pi1(Y′)→pi1(X′)"", ""statement"": ""Margins connect depth≥2/3 with fundamental-group surjectivity/isomorphism and depth≥3/4 plus local punctured Picard vanishing with Picard restriction. A complete-intersection dimension≥4 parafactorial statement and a factoriality criterion are suggested."", ""status_on_pages"": ""open on the pages"", ""class"": ""C"", ""fate"": ""Current consolidation: Dimension≥4 local complete-intersection parafactoriality is the identifiable SGA2 core; broader marginal pi1/Pic arrows have unreadable locus/depth qualifications and opposite displayed directions. Do not promote all margins to a single theorem."", ""refs"": [""SGA2""], ""fate_date"": ""2026-11-26"", ""present_status"": ""As of2026-11-26: Dimension≥4 local complete-intersection parafactoriality is the identifiable SGA2 core; broader marginal pi1/Pic arrows have unreadable locus/depth qualifications and opposite displayed directions. Do not promote all margins to a single theorem."", ""computation"": {""kind"": ""proof/statement comparison; no numerical computation used"", ""code"": null, ""output"": null, ""certificate_search_labels"": [], ""proof"": ""parts/ega/proof_notes.md""}, ""status_category"": ""open on the pages"", ""record_origin"": ""source question or qualified assertion"", ""verification_origin"": ""Present-run proof, calculation and literature comparison are separate from the source assertion. A corrected modern formulation does not emend the transcription."", ""status_detail"": ""fragmentary unproved claims and question-mark arrows"", ""round2_review"": {""date"": ""2026-11-26"", ""manuscript_read"": ""all current cote23 leaves002–099; exact claim loci above; all186 indexed notes independently paired to source"", ""current_run_check"": ""Dimension≥4 local complete-intersection parafactoriality is the identifiable SGA2 core; broader marginal pi1/Pic arrows have unreadable locus/depth qualifications and opposite displayed directions. Do not promote all margins to a single theorem."", ""ledger_scope"": ""Exact statements and recorded check histories, not external full proof files, read for listed E IDs; inherited proof stamps remain historical."", ""literature_search"": ""literature_search.jsonl:cote23; exact reopened evidence in reference_openings.jsonl"", ""computation_scope"": ""programs/cote23_certificates.py and outputs/cote23_certificates.json only certify the named finite/symbolic examples; other general statements rely on the written argument or scoped literature/ledger comparison."", ""completed"": true, ""completion_scope"": ""Assigned source assertion reviewed; verification strength is exactly the individual check, not an inherited proof stamp.""}, ""historical_loci"": [{""source"": ""sources/texts/codex/K23-05_transcription.tex"", ""scans"": ""87,90"", ""lines"": ""220;375–393""}], ""historical_review"": [{""present_status"": ""As of19November2026: The dimensions, exceptional set a, meaning of closure-dimension1 and local hypotheses are partly illegible. The classical local complete-intersection parafactorial theorem applies to punctured spectra in dimension≥4, but it is not an exact match for every marginal arrow."", ""fate"": ""SGA2 local Lefschetz/parafactoriality is the relevant published development. Modern local Picard work refines the singular setting. Only the identifiable dimension≥4 core is classA; remaining fragments are F within this composite record. Exact local parafactorial reference: SGA2 XI3.13, original printed p.132 (2005 reprint p.105), and XI3.16–17, reprint pp.106–107. The proposed broader Lefschetz thresholds retain the additional hypotheses described in the claim."", ""present_status_date"": ""2026-11-19"", ""literature_locator"": null}], ""our_results"": [], ""provenance_record"": ""provenance.json#C-SA23-ega-076"", ""source_author"": ""Grothendieck or unattributed working hand""},"	grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/DOSSIER_EGA_SGA_claims.json:1262-1262		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:417035-417043	DOSSIER_EGA_SGA:C-SA23-ega-076	theorem-known-complete-intersection-parafactoriality	identifiable dimension-four core only	Full marginal dossier read. Only the local complete-intersection dimension>=4 parafactorial core and matching factoriality criterion are identified; broader pi1/Pic arrows contain unresolved loci, directions and depth qualifications. No whole result is consolidated.	0426599b221e06b4ae87d6efb0355f4f9b321bdabcd353a3141bcde8ad00ade0	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit	2026-11-29
+E:DOSSIER_PICARD_ABELIAN:SA14-329	claim	"""statement"": ""Categorical parafactoriality requires both depth≥2 and Pic of the punctured spectrum equal to0. A DVR is factorial but fails this categorical condition because A^*→Frac(A)^* is not surjective."","	grothendieck_archive_transcription_20261110/research_returns/DOSSIER_PICARD_ABELIAN_final_20261127T0152Z_unzipped/DOSSIER_PICARD_ABELIAN_items.json:12337-12337		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:471913-471921	DOSSIER_PICARD_ABELIAN:SA14-329	proposition-known-factorial-parafactorial-boundary	indexed clause covered; original full dossier absent	The ledger preserves only the statement fragment: categorical parafactoriality needs depth>=2 and Pic puncture=0, and a DVR disproves the unrestricted factorial implication. Current definitions and explicit DVR example cover this fragment; do not claim an absent full record/proof was read.	0426599b221e06b4ae87d6efb0355f4f9b321bdabcd353a3141bcde8ad00ade0	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit	2026-11-29
+E:DOSSIER_PICARD_ABELIAN:C-SA14-326	claim	"""statement"": ""Categorical parafactoriality of a noetherian local ring requires depth≥2 and Pic of the punctured spectrum0. The unrestricted factorial⇒parafactorial claim fails in dimension1."","	grothendieck_archive_transcription_20261110/research_returns/DOSSIER_PICARD_ABELIAN_final_20261127T0152Z_unzipped/DOSSIER_PICARD_ABELIAN_claims.json:12402-12402		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:485754-485762	DOSSIER_PICARD_ABELIAN:C-SA14-326	proposition-known-factorial-parafactorial-boundary	indexed clause covered; original full dossier absent	The complete available ledger fragment distinguishes categorical parafactoriality from Picard-group vanishing and refutes the dimension-free implication. The current unit covers that exact mathematical content, not unspecified missing record clauses.	0426599b221e06b4ae87d6efb0355f4f9b321bdabcd353a3141bcde8ad00ade0	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit	2026-11-29
+E:DOSSIER_PICARD_ABELIAN:MP-SA14-260	claim	"""state_of_art"": ""As of 26November2026: A DVR is factorial but its units do not surject onto those of its puncture, even though bothPicgroups vanish. The categorical parafactorial criterion requires depth≥2 as inSGA2XI3.4–3.5. The unqualified implication is false."","	grothendieck_archive_transcription_20261110/research_returns/DOSSIER_PICARD_ABELIAN_final_20261127T0152Z_unzipped/DOSSIER_PICARD_ABELIAN_problems.json:8381-8381		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:502371-502378	DOSSIER_PICARD_ABELIAN:MP-SA14-260	proposition-known-factorial-parafactorial-boundary	precise boundary question answered; no theorem merge	The available state-of-art fragment concerns the DVR unit-map obstruction and categorical criterion. It remains a problem/reconstruction identity. The new current source supplies the positive dimension-qualified result and counterexample with all module homomorphisms distinguished.	0426599b221e06b4ae87d6efb0355f4f9b321bdabcd353a3141bcde8ad00ade0	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit	2026-11-29
+E:DOSSIER_EGA_SGA:ref-D11_HartshorneCofiniteness	claim	"{""id"": ""D11_HartshorneCofiniteness"", ""title"": ""Affine duality and cofiniteness"", ""author"": ""Robin Hartshorne"", ""year"": ""1970"", ""url"": ""https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0009/PPN356556735_0009.pdf"", ""doi"": """", ""verification"": ""unverified"", ""scope"": """", ""records"": [""shards/sga_duality/references.bib""]},"	grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/audit/bibliographic_results.json:159-159		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:433861-433870	DOSSIER_EGA_SGA:reference:D11_HartshorneCofiniteness	proposition-polynomial-hartshorne-obstruction	known source identity; current opening recorded	Existing reference placeholder concerns Affine duality and cofiniteness, historically with unverified status. Root/ega own the current publisher/source opening of Section3, pp149–151, DOI10.1007/BF01404554. The provisional audit wording cofinite modules was a title transcription error, corrected against their original-page record. Do not overwrite historical audit as a fresh reading by this worker.	0426599b221e06b4ae87d6efb0355f4f9b321bdabcd353a3141bcde8ad00ade0	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit	2026-11-29

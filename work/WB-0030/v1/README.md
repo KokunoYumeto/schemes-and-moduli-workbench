@@ -1,0 +1,7 @@
+# Grothendieck's SGA 2 questions on local cohomology and homotopical depth
+
+WB-0030, version 1: [hexagon:2611.01476](https://hexagonmath.org/2611.01476), deposited 30 November 2026.
+
+Grothendieck's SGA 2 proposed that integral local cohomology and local simple connectivity determine homotopical depth. The original conjecture is false, as Hamm and Lê later observed. We give a completely specified finite polyhedral counterexample and prove the exact repair for finite conical links: the next integral cohomology group must also be torsion-free. A suspension turns a two-torsion homology class into the first nonzero homotopy group, while integral cohomology detects it one degree later. We place this calculation beside Eyral's established local-to-global depth theorem, a polynomial form of Hartshorne's counterexample to the local-cohomology finiteness conjecture, and Grothendieck's parafactoriality theorem. These statements concern distinct questions in the seminar.
+
+Files: the paper (`grothendieck_sga2_questions_local_cohomology_homotopical_depth.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); the writing run's own records for the paper in `checks/` (its check, statement and source tables, its build and record programs, page review and reconstruction records, and the paper's Stacks-format units).

@@ -1,0 +1,61 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{theorem}
+\label{theorem-finite-local-hurewicz-counterexample}
+All homology and ordinary cohomology are singular theories with
+integral coefficients. For a closed subset $Y\subseteq X$, write
+$\mathcal H^i_Y(\mathbf Z_X)$ for the sheaf of local cohomology with
+support in $Y$. For the conical pairs below, use
+$\pi_i^Y(X,y)=\varprojlim_{U\ni y}\pi_{i-1}(U\setminus Y)$
+for $i\geq2$, with compatible radial basepoints. Write
+$\operatorname{hd}_Y(X)\geq n$ if each $y\in Y$ has a fundamental
+system of neighbourhoods $U$ for which $(U,U\setminus Y)$ is
+$(n-1)$-connected. A pair is $k$-connected when every path component
+of the first space meets the second and its relative homotopy
+sets or groups vanish in degrees $1,\ldots,k$. For a nonempty
+polyhedron $L$, put $cL=(L\times[0,1])/(L\times\{0\})$ and
+call the collapsed point its vertex.
+
+There is a finite four-dimensional polyhedron $X$ with a vertex $v$
+such that, for $Y=\{v\}$,
+\[
+ \mathcal H^i_Y(\mathbf Z_X)=0\quad(i<4),\qquad
+ \pi_2^Y(X,v)=0,\qquad
+ \pi_3^Y(X,v)\cong\mathbf Z/2.
+\]
+Moreover $\mathcal H^4_Y(\mathbf Z_X)_v\cong\mathbf Z/2$.
+Thus the integral local-cohomology and local-fundamental-group
+conditions of SGA~2's Conjecture~A do not imply $\operatorname{hd}_Y(X)\geq4$,
+even for a finite polyhedral pair and a one-point closed subset.
+\end{theorem}
+
+\begin{proof}
+Let $P$ be the complex of Lemma~\ref{lemma-six-vertex-torsion-complex}.
+Take $L=\Sigma P$, its simplicial suspension, and $X=cL$.
+The suspension has the twenty tetrahedra obtained by adjoining to
+each displayed triangle one of two new vertices. The cone adjoins
+a further vertex, so $X$ is a finite four-dimensional polyhedron.
+
+Two open thickened cones cover $L$. They are contractible and their
+intersection retracts onto the connected complex $P$. Van Kampen's
+theorem \cite[Theorem~1.20, p.~43]{Hatcher2002} gives $\pi_1(L)=0$.
+The reduced Mayer--Vietoris sequence
+\cite[\S2.2, pp.~149--150]{Hatcher2002} gives
+\[
+ \widetilde H_q(L;\mathbf Z)\cong\widetilde H_{q-1}(P;\mathbf Z)
+ =\begin{cases}\mathbf Z/2&q=2,\\0&q\ne2.\end{cases}
+\]
+Hurewicz \cite[Theorem~4.32, pp.~366--367]{Hatcher2002} now gives
+$\pi_2(L)\cong H_2(L;\mathbf Z)\cong\mathbf Z/2$.
+Integral universal coefficients
+\cite[Theorem~3.2 and Corollary~3.3, pp.~195--196]{Hatcher2002}
+give
+\[
+ \widetilde H^j(L;\mathbf Z)=0\quad(j\leq2),\qquad
+ H^3(L;\mathbf Z)\cong\operatorname{Ext}^1_{\mathbf Z}(\mathbf Z/2,\mathbf
+Z)\cong\mathbf Z/2.
+\]
+Lemma~\ref{lemma-cone-local-invariants} translates these calculations
+into all the asserted local groups. In particular, the local
+fundamental group is zero, so the example meets that hypothesis of
+Conjecture~A as well as its integral-cohomology vanishing hypothesis.
+\end{proof}

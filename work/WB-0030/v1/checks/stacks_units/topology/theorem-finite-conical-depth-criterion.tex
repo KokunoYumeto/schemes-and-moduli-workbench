@@ -1,0 +1,86 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{theorem}
+\label{theorem-finite-conical-depth-criterion}
+All homology and ordinary cohomology are singular theories with
+integral coefficients. For a closed subset $Y\subseteq X$, write
+$\mathcal H^i_Y(\mathbf Z_X)$ for the sheaf of local cohomology with
+support in $Y$. For the conical pairs below, use
+$\pi_i^Y(X,y)=\varprojlim_{U\ni y}\pi_{i-1}(U\setminus Y)$
+for $i\geq2$, with compatible radial basepoints. Write
+$\operatorname{hd}_Y(X)\geq n$ if each $y\in Y$ has a fundamental
+system of neighbourhoods $U$ for which $(U,U\setminus Y)$ is
+$(n-1)$-connected. A pair is $k$-connected when every path component
+of the first space meets the second and its relative homotopy
+sets or groups vanish in degrees $1,\ldots,k$. For a nonempty
+polyhedron $L$, put $cL=(L\times[0,1])/(L\times\{0\})$ and
+call the collapsed point its vertex.
+
+Let $L$ be a nonempty connected finite polyhedron, let $X=cL$,
+let $Y=\{v\}$, and let $n\geq3$. Then
+\[
+ \operatorname{hd}_Y(X)\geq n
+ \quad\Longleftrightarrow\quad
+ \begin{cases}
+  \pi_1(L)=0,\\
+  \widetilde H^j(L;\mathbf Z)=0&\text{for }j<n-1,\\
+  H^{n-1}(L;\mathbf Z)\text{ is torsion-free}.
+ \end{cases}
+\]
+Equivalently, the conditions on the right are local simple
+connectivity, $\mathcal H^i_Y(\mathbf Z_X)=0$ for $i<n$, and
+ torsion-freeness of $\mathcal H^n_Y(\mathbf Z_X)_v$.
+\end{theorem}
+
+\begin{proof}
+Use integral universal coefficients and the Hurewicz theorem
+in \cite[Theorems~3.2 and~4.32]{Hatcher2002}.
+
+By Lemma~\ref{lemma-cone-local-invariants}, the left side is equivalent
+to $(n-2)$-connectivity of $L$. Put $H_q=H_q(L;\mathbf Z)$.
+For every positive degree $j$, integral universal coefficients give
+\[
+ 0\longrightarrow\operatorname{Ext}^1_{\mathbf Z}(H_{j-1},\mathbf Z)
+ \longrightarrow H^j(L;\mathbf Z)
+ \longrightarrow\operatorname{Hom}_{\mathbf Z}(H_j,\mathbf Z)\longrightarrow0.
+\]
+Each $H_q$ is finitely generated. Thus $\operatorname{Hom}(H_q,\mathbf Z)$ is
+its free
+dual and $\operatorname{Ext}^1(H_q,\mathbf Z)$ is a finite group isomorphic to
+its
+torsion subgroup. These are the precise algebraic consequences of
+universal coefficients used below.
+
+Suppose first that $L$ is $(n-2)$-connected. Hurewicz gives
+$\widetilde H_q(L;\mathbf Z)=0$ for $q\leq n-2$.
+The displayed exact sequence gives the required
+vanishings for $j<n-1$ and identifies
+\[
+ H^{n-1}(L;\mathbf Z)\cong\operatorname{Hom}(H_{n-1},\mathbf Z),
+\]
+which is torsion-free. Simple connectivity is part of the assumed
+connectivity.
+
+Conversely, assume the three conditions on the right. If $n=3$,
+$L$ is already $(n-2)$-connected, and there is nothing further to
+prove. This also explains the automatic nature of the additional
+conditions in that case: $H_1=0$, $\widetilde H^0=H^1=0$, and
+$H^2\cong\operatorname{Hom}(H_2,\mathbf Z)$.
+
+Let $n\geq4$. For $1\leq q\leq n-3$, vanishing of $H^q(L;\mathbf Z)$
+forces $\operatorname{Hom}(H_q,\mathbf Z)=0$, while vanishing of
+$H^{q+1}(L;\mathbf Z)$
+forces $\operatorname{Ext}^1(H_q,\mathbf Z)=0$. Finite generation then gives
+$H_q=0$.
+The vanishing in degree $n-2$ shows that $H_{n-2}$ is finite torsion.
+In degree $n-1$, the exact sequence identifies
+$\operatorname{Ext}^1(H_{n-2},\mathbf Z)$ with the torsion subgroup of
+$H^{n-1}(L;\mathbf Z)$: its quotient is the free abelian group
+$\operatorname{Hom}(H_{n-1},\mathbf Z)$, and the kernel is finite.
+Torsion-freeness of $H^{n-1}$ therefore gives $H_{n-2}=0$.
+
+Starting from $\pi_1(L)=0$, apply Hurewicz successively in degrees
+$2,3,\ldots,n-2$. At each step the lower homotopy groups are zero
+and the corresponding homology group is zero, so the next homotopy
+group is zero. Hence $L$ is $(n-2)$-connected, as required. The final
+local-cohomology reformulation follows from the cone lemma.
+\end{proof}

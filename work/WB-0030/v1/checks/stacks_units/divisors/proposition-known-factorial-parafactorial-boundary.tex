@@ -1,0 +1,28 @@
+% Original exposition by this volume; CC0-1.0. Known results remain cited.
+\begin{proposition}
+\label{proposition-known-factorial-parafactorial-boundary}
+For a Noetherian local ring $(B,\mathfrak m)$, parafactoriality
+means that restriction to $\operatorname{Spec}B\setminus\{\mathfrak m\}$
+is an equivalence on the categories of invertible modules with all
+module homomorphisms. Equivalently, $\operatorname{depth}B\geq2$
+and the Picard group of that punctured spectrum is zero
+\cite[Expos\'e~XI, 3.1--3.5]{SGA2}.
+
+A Noetherian factorial local domain of dimension at least two is
+parafactorial. In particular a regular Noetherian local ring of
+dimension at least two is parafactorial. The dimension-free
+factoriality implication is false.
+\end{proposition}
+
+\begin{proof}
+The positive assertions are SGA~2, Expos\'e~XI,
+Corollary~3.10 and Theorem~3.13(i); the latter credits
+Auslander--Buchsbaum's factoriality theorem.
+For the boundary case take the discrete valuation ring $B=k[[t]]$.
+Its punctured spectrum is $\operatorname{Spec} k((t))$. Multiplication by $t$
+is an automorphism of the trivial invertible module on the
+puncture but does not extend to an automorphism over $B$.
+Moreover multiplication by $t^{-1}$ is a homomorphism on the
+puncture which does not extend to a module homomorphism over $B$.
+Thus the restriction functor is not full, despite factoriality.
+\end{proof}

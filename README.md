@@ -17,6 +17,7 @@ Grothendieck and his school.
 | [WB-0027](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0027.md) | [Nonopen flat and formally smooth loci, after Hochster and Grothendieck](https://hexagonmath.org/2611.01469) | deposited, version 1 | [`work/WB-0027/v1`](work/WB-0027/v1/README.md) |
 | [WB-0028](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0028.md) | [Restoring Grothendieck's lifting theorem for formally smooth topological algebras, after Deligne](https://hexagonmath.org/2611.01471) | deposited, version 1 | [`work/WB-0028/v1`](work/WB-0028/v1/README.md) |
 | [WB-0029](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0029.md) | [Pro-Tor comparison and algebraic residue-field lifting, after Deligne](https://hexagonmath.org/2611.01474) | deposited, version 1 | [`work/WB-0029/v1`](work/WB-0029/v1/README.md) |
+| [WB-0030](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0030.md) | [Grothendieck's SGA 2 questions on local cohomology and homotopical depth](https://hexagonmath.org/2611.01476) | deposited, version 1 | [`work/WB-0030/v1`](work/WB-0030/v1/README.md) |
 
 ## How this repository works
 

@@ -1,0 +1,149 @@
+existing_id	reason	full_available_statement
+E:SA20:reference-hartshorne1970	This is the book Ample subvarieties of algebraic varieties, not Affine duality and cofiniteness. All its cited SA20 local-Picard comparisons stay separate.	"{
+    ""id"": ""E:SA20:reference-hartshorne1970"",
+    ""reference_key"": ""Hartshorne1970"",
+    ""exact_citation"": ""Hartshorne, Robin. (1970). Ample subvarieties of algebraic varieties. Springer, 156. https://doi.org/10.1007/BFb0067839"",
+    ""bibliography_locator"": ""SA20_references.bib:2505-2517"",
+    ""bibliographic_fields"": {
+      ""author"": ""Hartshorne, Robin"",
+      ""title"": ""Ample subvarieties of algebraic varieties"",
+      ""year"": ""1970"",
+      ""url"": ""https://gdz.sub.uni-goettingen.de/id/PPN496067087"",
+      ""urldate"": ""2026-11-26"",
+      ""publisher"": ""Springer"",
+      ""series"": ""Lecture Notes in Mathematics"",
+      ""volume"": ""156"",
+      ""doi"": ""10.1007/BFb0067839"",
+      ""note"": ""verified"",
+      ""annote"": ""Chapter III, section 3, pp. 91--98; Theorem 3.4(b), p. 96 visually inspected. Winter 1969--1970 lectures; preface April 1970.; downloaded SHA256 b0ba5f92c4be3725d4770787a2f79cda2c64aa742862e7a163d6e13306e3754e""
+    },
+    ""documented_checks"": [
+      {
+        ""original_id"": ""Hartshorne1970"",
+        ""type"": ""used and rechecked in this run"",
+        ""scope_and_limit"": ""Read III3.1–3.4 and surrounding proof, pp.91–98, with p.96 visually inspected. Smooth complete ambient variety and vector-bundle comparison range retained. The first downloaded file was only an index and is explicitly not counted as the theorem source."",
+        ""record_at"": ""CHECK_EVENTS.tsv:1416""
+      }
+    ],
+    ""citing_claims"": [
+      {
+        ""claim_id"": ""C-SA20-3053"",
+        ""as_cited"": ""Hartshorne1970"",
+        ""record_at"": ""SA20_claims.json:11401-11447""
+      },
+      {
+        ""claim_id"": ""C-SA20-3054"",
+        ""as_cited"": ""Hartshorne1970"",
+        ""record_at"": ""SA20_claims.json:11448-11493""
+      },
+      {
+        ""claim_id"": ""C-SA20-3055"",
+        ""as_cited"": ""Hartshorne1970"",
+        ""record_at"": ""SA20_claims.json:11494-11539""
+      },
+      {
+        ""claim_id"": ""C-SA20-3056"",
+        ""as_cited"": ""Hartshorne1970"",
+        ""record_at"": ""SA20_claims.json:11540-11585""
+      },
+      {
+        ""claim_id"": ""C-SA20-3057"",
+        ""as_cited"": ""Hartshorne1970"",
+        ""record_at"": ""SA20_claims.json:11586-11631""
+      },
+      {
+        ""claim_id"": ""C-SA20-3058"",
+        ""as_cited"": ""Hartshorne1970"",
+        ""record_at"": ""SA20_claims.json:11632-11677""
+      },
+      {
+        ""claim_id"": ""C-SA20-3059"",
+        ""as_cited"": ""Hartshorne1970"",
+        ""record_at"": ""SA20_claims.json:11678-11723""
+      },
+      {
+        ""claim_id"": ""C-SA20-3060"",
+        ""as_cited"": ""Hartshorne1970"",
+        ""record_at"": ""SA20_claims.json:11724-11767""
+      },
+      {
+        ""claim_id"": ""C-SA20-3061"",
+        ""as_cited"": ""Hartshorne1970"",
+        ""record_at"": ""SA20_claims.json:11768-11811""
+      },
+      {
+        ""claim_id"": ""C-SA20-3063"",
+        ""as_cited"": ""Hartshorne1970"",
+        ""record_at"": ""SA20_claims.json:11845-11888""
+      },
+      {
+        ""claim_id"": ""C-SA20-3064"",
+        ""as_cited"": ""Hartshorne1970"",
+        ""record_at"": ""SA20_claims.json:11889-11934""
+      }
+    ],
+    ""citing_problems"": [
+      {
+        ""problem_id"": ""MP-SA20-320"",
+        ""as_cited"": ""Hartshorne1970"",
+        ""record_at"": ""SA20_problems.json:4517-4533""
+      },
+      {
+        ""problem_id"": ""MP-SA20-321"",
+        ""as_cited"": ""Hartshorne1970"",
+        ""record_at"": ""SA20_problems.json:4534-4550""
+      },
+      {
+        ""problem_id"": ""MP-SA20-322"",
+        ""as_cited"": ""Hartshorne1970"",
+        ""record_at"": ""SA20_problems.json:4551-4567""
+      }
+    ],
+    ""source_metadata"": [],
+    ""statement"": ""This record identifies the exact cited source and the limits of its documented reading. Only the checks, cited locators and metadata recorded here are asserted; it is not a full-paper proof certificate."",
+    ""areas"": [
+      ""Q:area-picard-fundamental-groups"",
+      ""Q:area-algebraic-geometry"",
+      ""Q:area-algebra""
+    ],
+    ""objects"": [
+      ""O:presheaves"",
+      ""O:sa20-coherent-sheaves"",
+      ""O:colimits"",
+      ""O:sa20-local-cohomology"",
+      ""O:sa20-formal-schemes"",
+      ""O:cohen-rings""
+    ],
+    ""questions"": [
+      ""Q:sa20-mp-sa20-320"",
+      ""Q:sa20-mp-sa20-321"",
+      ""Q:sa20-mp-sa20-322""
+    ]
+  },"
+E:OBJ_H0A2-1:statement-19	Global characteristic-zero ample-divisor Picard restriction with Kodaira vanishing, not the local factorial/parafactorial criterion.	"\section{H0A2.1.19}
+\label{H0A2.1.19}
+\paragraph{Historical anchor.} 57/\allowbreak{}097.29–31.
+\paragraph{His words / separate version.} « En car. 0 », la théorie kählérienne donne N(X) ≃ N(Y), d’où Pic(X) → Pic(Y); « Démonstration algébrique ??? ».
+\paragraph{Authorial state and date.} asked; Undated; cote 57 catalogue:\allowbreak{} 1962–c.1968.
+\paragraph{Precise statement.} In characteristic zero, smooth ample restriction is injective for n>=3 and bijective for n>=4.
+\paragraph{Reconstruction by this run.} His request for an algebraic proof is retained as authorial status; the proved comparison is stated with its method.
+\paragraph{Status.} Known.
+\paragraph{Proof, counterexample, or exact remaining gate.}
+Kodaira vanishing and Serre duality on the smooth projective Y of dimension n-1 give H\textasciicircum{}i(Y,L\textasciicircum{}\{-m\})=0 for every m>0 and i<n-1. For n>=3 this includes i=1, and for n>=4 it includes i=1,2. Apply SGA~2 XII.3.6(i),(ii); regularity of X gives the parafactoriality away from Y needed for global extension. The same argument applies to a smooth ample divisor. Over an arbitrary algebraically closed characteristic-zero field the data descend to a finitely generated field and embed in C; coherent vanishing and the Picard comparison descend by faithful flatness. This supplies the requested mathematical comparison. It is not a claim that the page contains this proof.
+\paragraph{Later source and scope.} SGA 2 XII.3.6; Kodaira vanishing supplies the characteristic-zero hypotheses.
+\paragraph{Check confidence.} High:\allowbreak{} hypotheses and indicated proof or counterexample checked."
+E:OBJ_H0A2-1:statement-123	Specific missing-star correction in the unit-sheaf localization sequence; not asserted or repaired by merely quoting the parafactorial criterion.	"\section{H0A2.1.123}
+\label{H0A2.1.123}
+\paragraph{Historical anchor.} 58/\allowbreak{}066.t1–20; transcription only.
+\paragraph{His words / separate version.} Suite de cohomologie à support pour O\_\allowbreak{}X*, avec H¹(X,O\_\allowbreak{}X)=0 écrit au milieu; X local, U=X−\{a\}.
+\paragraph{Authorial state and date.} stated; Undated; cote 58 catalogue:\allowbreak{} from 1964.
+\paragraph{Precise statement.} For a noetherian local scheme the unit-sheaf localization sequence has Pic(X)=0 in the indicated middle term. The unstarred O\_\allowbreak{}X in that place is a formula slip.
+\paragraph{Reconstruction by this run.} No scan of 58:\allowbreak{}66 is supplied; the formula is assessed as transcribed, not palaeographically emended.
+\paragraph{Status.} Slip.
+\paragraph{Proof, counterexample, or exact remaining gate.}
+Apply the derived section-with-support sequence to the abelian Zariski sheaf $\mathcal O_X^\times$ and the open immersion $U=X-\{a\}\hookrightarrow X$. It gives
+$H^0_a(\mathcal O^\times)\to\Gamma(X,\mathcal O^\times)\to\Gamma(U,\mathcal O^\times)\to H^1_a(\mathcal O^\times)\to\operatorname{Pic}(X)\to\operatorname{Pic}(U)\to H^2_a(\mathcal O^\times)\to H^2(X,\mathcal O^\times)$.
+An invertible module over a local ring is free, so $\operatorname{Pic}(X)=0$. Affineness also gives $H^1(X,\mathcal O_X)=0$, but that additive group is not the term produced by this localization sequence:\allowbreak{} every coefficient sheaf in that sequence is $\mathcal O^	imes$. The surrounding starred terms and the intended Picard term supply the evidence for the missing star. The literal mixed-sheaf sequence has no specified connecting map from the multiplicative local cohomology to the additive cohomology; it is not a defined derived-functor sequence. This is a typing slip, for which the full corrected sequence is displayed, rather than a claimed counterexample obtained by substituting a modern meaning.
+\paragraph{Later source and scope.} SGA 2 I.2 gives the localization construction; XI.3.1–3.2 applies the same unit and Picard conditions to parafactoriality.
+\paragraph{Check confidence.} High:\allowbreak{} hypotheses and indicated proof or counterexample checked."
+E:DOSSIER_PICARD_ABELIAN:MP-SA14-017	Regular-base lci/R2-fibre extension and broader normal-base programme; not the local lci parafactoriality theorem.	"""state_of_art"": ""As of 26November2026: LedgerB2 gives a regular-base, lci, R2-fibre sufficient case and a counterexample withoutlci, showing fibre singularity labels alone do not characterize Cartier extension. This does not settle the manuscript’s whole normal-base version. The openedSGA2 source supplies the depth/parafactorial framework."","

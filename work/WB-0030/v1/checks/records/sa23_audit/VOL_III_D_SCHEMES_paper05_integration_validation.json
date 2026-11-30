@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "paper05_units": 8,
+  "paper05_related_links_checked": 22,
+  "central_unit_records": 67,
+  "central_check_events": 422,
+  "inventory_rows": 7505,
+  "checks": "All eight unit hashes, entry/inventory identities, check references, new link endpoints, unique unit identities and empty none-target columns validated."
+}

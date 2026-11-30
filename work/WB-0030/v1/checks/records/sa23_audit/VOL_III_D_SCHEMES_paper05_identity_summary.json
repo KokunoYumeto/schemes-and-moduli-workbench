@@ -1,0 +1,9 @@
+{
+  "identities": 19,
+  "core_research_identities": 4,
+  "dossier_lesson_background_identities": 15,
+  "exclusions": 4,
+  "manuscript_sha256": "0426599b221e06b4ae87d6efb0355f4f9b321bdabcd353a3141bcde8ad00ade0",
+  "current_status": "coverage audit; no unit or central integration",
+  "date": "2026-11-29"
+}
