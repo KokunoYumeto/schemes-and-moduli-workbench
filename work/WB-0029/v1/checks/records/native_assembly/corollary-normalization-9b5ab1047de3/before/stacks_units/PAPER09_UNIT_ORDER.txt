@@ -1,0 +1,10 @@
+checks/stacks_units/more-algebra/proposition-minimal-cohen-graded-fibres.tex
+checks/stacks_units/more-algebra/lemma-known-finite-complex-pro-homology.tex
+checks/stacks_units/more-algebra/lemma-faithfully-flat-descent-pro-comparison.tex
+checks/stacks_units/more-algebra/theorem-deligne-pro-tor-comparison.tex
+stacks_units/more-algebra/corollary-direct-positive-pro-tor.tex
+checks/stacks_units/more-algebra/example-pro-tor-not-level-isomorphism.tex
+checks/stacks_units/more-algebra/lemma-artinian-lifting-finite-polynomial-sequence.tex
+checks/stacks_units/algebra/lemma-transfinite-triangular-field-presentation.tex
+checks/stacks_units/more-algebra/theorem-algebraic-field-universal-artinian-lifting.tex
+checks/stacks_units/algebra/example-nontriangular-artinian-field-lift.tex

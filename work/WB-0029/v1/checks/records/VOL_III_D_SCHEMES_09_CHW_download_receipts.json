@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://arxiv.org/src/math/0703133v2",
+    "retrieved_utc": "2026-11-29T20:01:03.462689+00:00",
+    "resolved_url": "https://arxiv.org/src/math/0703133v2",
+    "bytes": 33518,
+    "content_type": "application/gzip",
+    "sha256": "eea4fa6620cc8b9c79c58eaa92b4379c61bf11b72390399832404887cc4deaa4",
+    "path": "research_cache/paper09/CortinasHaesemeyerWeibel_math0703133v2.source"
+  },
+  {
+    "url": "https://bibliotecadigital.exactas.uba.ar/download/paper/paper_00255831_v344_n4_p891_Cortinas.pdf",
+    "retrieved_utc": "2026-11-29T20:01:03.463327+00:00",
+    "resolved_url": "https://bibliotecadigital.exactas.uba.ar/download/paper/paper_00255831_v344_n4_p891_Cortinas.pdf",
+    "bytes": 469738,
+    "content_type": "application/pdf",
+    "sha256": "346fda3d4f3602fc6a0c5d3ce297bde7984ee64b833729d3a4ce7ed0009dbc23",
+    "path": "research_cache/paper09/CortinasHaesemeyerWeibel2009_published.pdf"
+  }
+]

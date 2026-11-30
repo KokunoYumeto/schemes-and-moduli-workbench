@@ -1,0 +1,36 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{example}
+\label{example-pro-tor-not-level-isomorphism}
+All rings are commutative and unital. Inverse systems are indexed by
+positive integers. A system $\{Z_r\}_r$ is pro-zero if for every
+$r$ there is $s\geq r$ for which the transition $Z_s\to Z_r$
+is zero. A pro-isomorphism means an isomorphism in the pro-category
+of modules, with the usual allowed changes of index
+\cite[Tag~05PX]{Stacks}; it need not be an isomorphism at each level.
+
+Let $k$ be a field, $A=B=k[[t]]$, $N=A$, $M=k$, and
+$\mathfrak a=(t)$. Then
+\[
+ \{\operatorname{Tor}^A_1(N,M)/\mathfrak a^r
+                 \operatorname{Tor}^A_1(N,M)\}_r=0,
+ \qquad \operatorname{Tor}^A_1(A/(t^r),k)=k
+ \quad(r\geq1).
+\]
+Every transition in the second system between distinct levels is
+zero. Thus the canonical comparison of these two systems is a
+pro-isomorphism although none of its level maps is an isomorphism.
+\end{example}
+
+\begin{proof}
+The equality $N=A$ gives $\operatorname{Tor}^A_1(N,M)=0$.
+The resolution
+\[
+0\longrightarrow A\xrightarrow{t^r}A
+  \longrightarrow A/(t^r)\longrightarrow0
+\]
+gives $\operatorname{Tor}^A_1(A/(t^r),k)=k$ for every $r\geq1$.
+For $s>r$ the quotient map is lifted by the identity in degree
+zero and multiplication by $t^{s-r}$ in degree one. Tensoring
+with $k$ makes the latter map zero. Hence the system is pro-zero,
+and the map from the zero system is a pro-isomorphism.
+\end{proof}

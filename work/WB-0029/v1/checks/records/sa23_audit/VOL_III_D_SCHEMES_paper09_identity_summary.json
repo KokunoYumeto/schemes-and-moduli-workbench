@@ -1,0 +1,24 @@
+{
+  "identities": 17,
+  "core_research_identities": 6,
+  "exclusions": 11,
+  "qualified_note_occurrences": 6,
+  "exact_question_identities": 1,
+  "whole_same_candidates": [
+    "SA23-B1-1",
+    "SA23-B1-2",
+    "SA23-B1-3",
+    "SA23-B2-1",
+    "SA23-B2-2",
+    "C-SA23-ega-056",
+    "POLISH_ALGEBRAIC_GEOMETRY:lem:koszul"
+  ],
+  "full_unchanged_gates": [
+    "C-SA23-ega-060 target-adic formal projectivity",
+    "relative-depth application in C-SA23-ega-055"
+  ],
+  "manuscript_sha256": "efc611c0493b393a72d55a04211ced9497fce27933b36d7aa9938fc2228cbb24",
+  "current_status": "Source identity preparation; central integration separately gated and recorded",
+  "direct_proof_target": "corollary-direct-positive-pro-tor",
+  "date": "2026-11-29"
+}

@@ -1,0 +1,667 @@
+% Original exposition and deductions, CC0-1.0.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=27mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,enumitem}
+\usepackage[authoryear,round]{natbib}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Cohomology and motives IV: schemes}
+\fancyhead[R]{\small IX. Deligne's local algebra}
+\fancyfoot[C]{\thepage}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{0.25em}
+\setlist{nosep}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Ext}{\operatorname{Ext}}
+\newcommand{\Tor}{\operatorname{Tor}}
+\newcommand{\Der}{\operatorname{Der}}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\title{Pro-Tor comparison and algebraic residue-field lifting,\\
+after Deligne\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}\\[0.6em]
+\large Cohomology and motives IV: schemes, IX}
+\author{}
+\date{30 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Deligne's letter to Grothendieck of 17 October 1966 proposes a
+pro-Tor comparison for local Noetherian homomorphisms and asks
+for presentations of algebraic field extensions whose equations
+can be lifted flatly to every Artinian local base. We prove the
+comparison for every ideal of the source, including its asserted
+identity of inverse limits. The proof follows Deligne's reduction
+to a flat intermediate ring, using the established minimal Cohen
+factorization theorem and the Artin--Rees comparison for finite
+complexes. For every algebraic field extension, with arbitrary
+cardinality and inseparability, we construct a presentation for
+which every lift of the equations gives a free module over the
+Artinian base. The lifted equations may involve later variables
+and need not remain triangular. We distinguish the known inputs
+from the precise deductions and supply explicit examples of the
+pro-system and lifting assertions.
+\end{abstract}
+
+\section{Two local-algebra passages in Deligne's letter}
+
+This ninth paper of \emph{Cohomology and motives IV: schemes}
+treats the completion and residue-field questions in Deligne's
+letter of 17 October 1966. On cote~23, scan~061, he states an
+identity of pro-Tor objects and proposes to prove it by completing
+the target and factoring through a flat Noetherian algebra.
+Scans~062--063 discuss the residue-field extension in that
+factorization. The opening paragraph of scan~063 then asks for
+a presentation of an arbitrary algebraic field extension whose
+equations lift flatly over an Artinian local ring
+\citep{Deligne1966}.
+
+All rings are commutative with identity, and \emph{finite module}
+means finitely generated module. We index Tor homologically.
+For an ideal $I$ of a ring and a module $T$, its $I$-adic
+completion means $\varprojlim_{r\geq1}T/I^rT$, without any
+prior separatedness assumption. An inverse system is
+\emph{pro-zero} if for every index $r$ some transition from
+an index $s\geq r$ to $r$ is zero. An isomorphism of pro-objects
+allows such changes of index; it does not assert an isomorphism
+at each level. We use the usual pro-category convention
+\citep[Tag~05PX]{Stacks}.
+
+\begin{samepage}
+\begin{maintheorem}[Deligne's pro-Tor comparison]
+\label{theorem-deligne-pro-tor-comparison}
+Let $A\to B$ be a local homomorphism of Noetherian local rings,
+let $\mathfrak a\subset A$ be any ideal, let $N$ be a finite
+$A$-module, and let $M$ be a finite $B$-module. For every $p\geq0$
+the canonical map
+\[
+ \left\{\Tor^A_p(N,M)/\mathfrak a^r\Tor^A_p(N,M)\right\}_{r\geq1}
+ \longrightarrow
+ \left\{\Tor^A_p(N/\mathfrak a^rN,M)\right\}_{r\geq1}
+\]
+is an isomorphism of pro-$B$-modules. Consequently,
+\[
+ \varprojlim_r\Tor^A_p(N/\mathfrak a^rN,M)
+ \simeq \Tor^A_p(N,M)^{\wedge}_{\mathfrak a}.
+\]
+\end{maintheorem}
+\end{samepage}
+
+The map is induced by $N\to N/\mathfrak a^rN$; it factors
+through the displayed quotient because $\mathfrak a^r$ annihilates
+the target Tor group. The ideal need not be maximal, as Deligne
+explicitly states. The result controls the whole inverse system,
+which carries more information than its inverse limit alone.
+The target module need only be finite over $B$, so it need not
+be finite over the source $A$.
+
+Taking $N=A$ gives vanishing of
+$\{\Tor^A_p(A/\mathfrak a^r,M)\}_r$ for $p>0$.
+At the end of scan~065 Deligne asks for a direct proof of
+this special case, with $M=B$. Corollary~\ref{corollary-direct-positive-pro-tor}
+gives such a proof from the known Noetherian Koszul comparison
+and Artin--Rees vanishing, without a factorization
+\citep[Tags~0921 and~0911]{Stacks}.
+
+For a set of variables, a polynomial always has finite support.
+An algebraic field extension below has no cardinality bound.
+
+\begin{samepage}
+\begin{maintheorem}[Lifting every equation over an Artinian base]
+\label{theorem-algebraic-field-universal-artinian-lifting}
+For every algebraic field extension $K/k$ there is an ordinal
+$\lambda$ and a presentation
+\[
+ K\simeq k[T_\alpha\mid\alpha<\lambda]/
+                  (P_\alpha\mid\alpha<\lambda)
+\]
+with the following property. For every Artinian local ring
+$(A,\mathfrak m)$ with a specified identification $A/\mathfrak m=k$,
+and every family
+\[
+ \widetilde P_\alpha\in A[T_\beta\mid\beta<\lambda]
+ \quad\text{with}\quad
+ \widetilde P_\alpha\bmod\mathfrak m=P_\alpha,
+\]
+the algebra
+\[
+ A[T_\beta\mid\beta<\lambda]/
+                  (\widetilde P_\alpha\mid\alpha<\lambda)
+\]
+is flat, and in fact free, as an $A$-module.
+\end{maintheorem}
+\end{samepage}
+
+The ring $A$ is not required to contain a copy of $k$.
+The quantifier on the lifted polynomials is unrestricted: terms
+with coefficients in $\mathfrak m$ may introduce any variables.
+This gives the presentation requested on scan~063, including
+infinite and inseparable algebraic extensions.
+
+\subsection{Credit and relation to the known theorems}
+
+The pro-Tor assertion and the strategy through a flat intermediate
+ring are Deligne's. The intermediate factorization is the known
+theorem of Avramov, Foxby and Herzog, in the precise formulation
+of \citet[Definitions~2.3 and~2.5, Fact~2.6(a)]{NassehSatherWagstaff2015}.
+The degree-zero and degree-one condition in Deligne's letter is
+exactly minimality of that factorization; we spell out this
+identification. This theorem imposes no separability condition
+on the residue-field extension. Its terminology of \emph{Cohen
+factorization} uses a flat map with regular closed fibre.
+
+The finite-complex Artin--Rees comparison is exactly
+\citet[Tag~0EGU]{Stacks}. It is stated below as a known input,
+with no new proof. The relative regular-sequence criterion used
+for the second question is already
+\citet[$0_{\mathrm{IV}}$, Proposition~15.1.16]{EGAIVone};
+its local form is also Stacks, Tag~00MG. The short finite-support
+argument below explains its application to infinitely many
+polynomial variables. Freeness of arbitrary flat modules over
+an Artinian local ring is the known theorem in Tag~051G.
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.26\linewidth}>{\raggedright\arraybackslash}p{0.33\linewidth}>{\raggedright\arraybackslash}p{0.31\linewidth}@{}}
+\toprule
+Passage & Established input & Deduction here\\
+\midrule
+Pro-Tor comparison & Minimal Cohen factorization;
+\mbox{Stacks~0EGU} & The exact canonical pro-isomorphism and its descent\\
+Degree-zero and degree-one fibre condition &
+Nasseh--Sather-Wagstaff, \mbox{Fact~2.6(a)} & Identification with minimality\\
+Algebraic residue extension & EGA~15.1.16;
+\mbox{Stacks~00MG} and~051G & A presentation admitting every arbitrary Artinian lift\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+These results make the two passages usable with their full
+hypotheses and quantifiers. The ideas in the letter and the
+general published inputs retain their authors' credit. The
+construction and deductions are given without a priority claim.
+The later regular-sequence and depth assertions on scan~063
+are separate questions, beyond the two statements considered here.
+
+\section{Proof overview}
+
+The first difficulty is that $M$ need not be finitely
+generated over $A$, preventing a direct application of Artin--Rees
+over $A$ to a resolution involving $M$. After completing $B$,
+a Cohen factorization $A\to C\twoheadrightarrow B$ makes $M$
+finite over a Noetherian ring $C$ that is flat over $A$.
+A free resolution over $C$ with finite free terms then computes the
+required Tor groups over $A$. Artin--Rees applies over $C$.
+Faithful flatness of completion descends the resulting
+pro-isomorphism, one transition map at a time.
+For the direct vanishing assertion, Koszul complexes on
+powers of generators compare the derived quotients over
+$A$ and $B$. Artin--Rees over $B$ then applies to the
+finite $B$-module $M$.
+
+For the second question, well-ordering algebraic generators
+gives monic equations in successive new variables. Every
+finite subfamily of those equations is a regular sequence.
+An arbitrary finite family of lifted equations uses only
+finitely many variables, even when its nilpotent coefficients
+introduce later variables. The relative regular-sequence
+criterion therefore gives a flat quotient at each finite
+stage. The full quotient is a filtered colimit of these
+flat modules. The Artinian hypothesis makes every resulting
+flat module free.
+
+\section{Cohen factorization and the pro-Tor comparison}
+
+We first identify the known factorization in the exact
+associated-graded form of Deligne's letter. For a local ring
+$(S,\mathfrak n)$, write
+$\operatorname{gr}S=\bigoplus_{j\geq0}\mathfrak n^j/\mathfrak n^{j+1}$
+and $\operatorname{edim}S=\dim_{S/\mathfrak n}\mathfrak n/\mathfrak n^2$.
+
+\begin{proposition}[The known minimal Cohen factorization]
+\label{proposition-minimal-cohen-graded-fibres}
+Let $(A,\mathfrak m,k)\to(B,\mathfrak n,K)$ be a local map
+of Noetherian local rings, with $B$ complete. There is a
+factorization by local maps
+\[
+ A\longrightarrow C\twoheadrightarrow B
+\]
+such that $C$ is complete Noetherian local, $A\to C$ is flat,
+$C_0=C/\mathfrak mC$ is regular, and
+\[
+ \operatorname{gr}C_0\longrightarrow
+ \operatorname{gr}(B/\mathfrak mB)
+\]
+is an isomorphism in degrees zero and one.
+\end{proposition}
+
+Existence of a minimal Cohen factorization is
+\citet[Fact~2.6(a)]{NassehSatherWagstaff2015}, crediting
+Avramov--Foxby--Herzog, Theorem~1.1 and Proposition~1.5.
+Here is the short translation of its minimality condition.
+By definition,
+\[
+ \dim C-\dim A=\operatorname{edim}(B/\mathfrak mB).
+\]
+The flat local dimension formula
+\citep[Tag~00ON]{Stacks} identifies the left side with
+$\dim C_0=\operatorname{edim}C_0$. The surjection of closed
+fibres identifies their residue fields and surjects on their
+cotangent spaces. Equality of those finite dimensions makes
+the cotangent map bijective. These are exactly the two
+graded assertions. Conversely, those assertions give the
+same embedding-dimension equality and hence minimality.
+
+\begin{lemma}[The known finite-complex comparison]
+\label{lemma-known-finite-complex-pro-homology}
+Let $R$ be Noetherian, let $I\subset R$ be an ideal, and let
+$L_\bullet$ be a complex of finite $R$-modules. For every
+fixed $p$, the canonical map
+\[
+ \{H_p(L)/I^rH_p(L)\}_r
+ \longrightarrow\{H_p(L/I^rL)\}_r
+\]
+is an isomorphism of pro-$R$-modules. No boundedness of
+the whole complex is required.
+\end{lemma}
+
+This is Stacks, Tag~0EGU, applied to the three terms
+$L_{p+1}\to L_p\to L_{p-1}$. Its statement supplies
+canonical inverse maps after a fixed shift of the index,
+so it gives the pro-isomorphism itself, as well as the
+identity of inverse limits \citep{Stacks}.
+
+\begin{lemma}[Faithfully flat descent for a level comparison]
+\label{lemma-faithfully-flat-descent-pro-comparison}
+Let $R\to R'$ be faithfully flat, and let
+$u_r:X_r\to Y_r$ be a compatible family of maps between
+inverse systems of $R$-modules. If the maps
+$u_r\otimes_RR'$ induce an isomorphism of pro-$R'$-modules,
+then the $u_r$ induce an isomorphism of pro-$R$-modules.
+\end{lemma}
+\begin{proof}
+For towers of modules, a level map is an isomorphism in
+the pro-category precisely when its kernel and cokernel
+systems are pro-zero; this is the criterion recalled by
+\citet[\S2, p.~897, before Lemma~2.1]{CortinasHaesemeyerWeibel2009}.
+
+Flat base change identifies the kernels and cokernels of
+$u_r\otimes_RR'$ with the base changes of those of $u_r$.
+For each index the assumed pro-isomorphism gives a later
+index at which each of these transition maps becomes zero.
+Faithful flatness reflects a zero module map, so the same
+transition was already zero over $R$. Both original systems
+are pro-zero, and the cited criterion applies.
+\end{proof}
+
+\begin{proof}[Proof of Theorem A]
+First suppose $B$ complete, and choose the factorization
+in Proposition~\ref{proposition-minimal-cohen-graded-fibres}.
+Since $C\twoheadrightarrow B$ is surjective, $M$ is finite
+over $C$. Take a free $C$-resolution $F_\bullet\to M$
+whose terms are finite free; Noetherianity permits this
+construction in every degree. The resolution may be unbounded.
+Since $C$ is flat over $A$, it is also an $A$-flat resolution.
+Put $L_\bullet=F_\bullet\otimes_A N$. Its terms are finite
+$C$-modules and
+\[
+ H_p(L)=\Tor^A_p(N,M),\qquad
+ H_p(L/\mathfrak a^rL)=\Tor^A_p(N/\mathfrak a^rN,M).
+\]
+The second identity follows from
+$L/\mathfrak a^rL=F_\bullet\otimes_A(N/\mathfrak a^rN)$.
+Apply Lemma~\ref{lemma-known-finite-complex-pro-homology}
+over $C$ with $I=\mathfrak aC$. The resulting comparison
+is the canonical one induced by $N\to N/\mathfrak a^rN$.
+Its homology modules carry the natural $B$-action, so the
+pro-isomorphism is one of $B$-modules.
+
+For general $B$, let $\widehat B$ be its maximal-ideal
+completion and $\widehat M=M\otimes_B\widehat B$.
+The ring $\widehat B$ is complete Noetherian local, and
+$B\to\widehat B$ is faithfully flat
+\citep[Tags~00MC and~05GH]{Stacks}. The module $\widehat M$
+is finite over $\widehat B$ and $A\to\widehat B$ is local.
+Using a free $A$-resolution of $N$ with finite free terms shows that
+\[
+ \Tor^A_p(N,M)\otimes_B\widehat B
+ \simeq\Tor^A_p(N,\widehat M).
+\]
+The same argument applies to $N/\mathfrak a^rN$, and
+flat tensor product also commutes with the quotients by
+$\mathfrak a^r$. Thus the completed comparison is exactly
+the base change of the desired comparison. The complete
+case and Lemma~\ref{lemma-faithfully-flat-descent-pro-comparison}
+give the result over $B$. Isomorphic pro-objects have
+isomorphic inverse limits, giving the displayed completion
+identity.
+\end{proof}
+
+\begin{corollary}[Direct positive pro-Tor vanishing]
+\label{corollary-direct-positive-pro-tor}
+Under the hypotheses of Theorem~A, for every $p>0$ one has
+\[
+ \{\Tor^A_p(A/\mathfrak a^r,M)\}_{r\geq1}=0
+ \quad\text{as a pro-}B\text{-module}.
+\]
+\end{corollary}
+\begin{proof}
+Here is a direct argument using only the known Noetherian
+Koszul and Artin--Rees comparisons. The cases
+$\mathfrak a=0,A$ are immediate. Choose generators
+$x_1,\ldots,x_d$ of $\mathfrak a$, with $d\geq1$, and put
+$J_r=(x_1^r,\ldots,x_d^r)\subset A$. Write $K_r(A)$ and
+$K_r(B)$ for the corresponding bounded free Koszul complexes,
+in nonnegative homological degrees. Their transition maps
+from level $s$ to $r$ send the degree-one generator $e_i$
+to $x_i^{s-r}e_i$.
+
+Stacks, Tag~0921, says that
+$\{K_r(A)\}_r\to\{A/J_r\}_r$ is an isomorphism of
+pro-objects in the derived category $D(A)$. The same
+statement holds over $B$ for $J_rB$. Apply derived tensor
+product with $M$ to both isomorphisms. Because the Koszul
+complexes are bounded and free, their derived tensor
+products are the ordinary complexes, with the natural
+identification
+\[
+ K_r(A)\otimes_A M=K_r(B)\otimes_B M.
+\]
+Consequently, after taking homology, there are isomorphisms
+\[
+ \{\Tor^A_p(A/J_r,M)\}_r
+ \simeq\{H_p(K_r(B)\otimes_B M)\}_r
+ \simeq\{\Tor^B_p(B/J_rB,M)\}_r.
+\]
+All transitions and comparisons are compatible with the
+$B$-action. Applying a functor to an inverse and its two
+identities preserves a pro-isomorphism; no exchange of
+derived tensor product with an inverse limit is used.
+
+Put $I=\mathfrak aB$. The inclusions
+\[
+ \mathfrak a^{d(r-1)+1}\subset J_r\subset\mathfrak a^r,
+ \qquad I^{d(r-1)+1}\subset J_rB\subset I^r
+\]
+follow by counting exponents in monomials. They show
+cofinality with the ordinary ideal powers, compatibly
+with the quotient maps. Since $M$ is finite over the
+Noetherian ring $B$, Stacks, Tag~0911, makes
+$\{\Tor^B_p(B/I^r,M)\}_r$ pro-zero for $p>0$.
+The two comparisons and cofinality give the assertion
+\citep{Stacks}.
+\end{proof}
+
+\begin{example}[The comparison need not be a level isomorphism]
+\label{example-pro-tor-not-level-isomorphism}
+Let $A=B=k[[t]]$, let $N=A$, let $M=k$, and take
+$\mathfrak a=(t)$ and $p=1$. The left system in Theorem~A
+is zero. The resolution
+\[
+ 0\longrightarrow A\xrightarrow{t^r}A
+ \longrightarrow A/(t^r)\longrightarrow0
+\]
+gives $\Tor^A_1(A/(t^r),k)=k$ for every $r\geq1$.
+For $s>r$ the quotient map is lifted by the identity in
+degree zero and multiplication by $t^{s-r}$ in degree
+one. Tensoring with $k$ makes the latter map zero.
+Thus the right system has nonzero terms, but all transition
+maps between distinct levels are zero. It is pro-zero, exactly as the theorem
+requires.
+\end{example}
+
+\section{Presentations whose arbitrary Artinian lifts are flat}
+
+The finite-support step makes the published local criterion
+applicable without assuming that an infinite polynomial ring
+is Noetherian. A \emph{regular sequence} consists of successive
+nonzerodivisors and has a nonzero final quotient.
+A finite sequence is called \emph{Koszul-regular}
+when its Koszul complex has zero homology in every positive
+degree; its degree-zero homology is the quotient by the sequence.
+
+\begin{lemma}[Finite regular sequences in any set of variables]
+\label{lemma-artinian-lifting-finite-polynomial-sequence}
+Let $(A,\mathfrak m,k)$ be Artinian local, let
+$P=A[T_\alpha\mid\alpha\in\Lambda]$, and let
+$f_1,\ldots,f_s\in P$. If their reductions form a regular
+sequence in $k[T_\alpha\mid\alpha\in\Lambda]$, then
+$P/(f_1,\ldots,f_s)$ is free over $A$, and
+$f_1,\ldots,f_s$ is Koszul-regular in $P$.
+\end{lemma}
+\begin{proof}
+Choose a finite subset $E\subset\Lambda$ containing every
+variable occurring in the $f_i$, and put $P_0=A[T_\alpha\mid\alpha\in E]$.
+The extension $k[T_\alpha\mid\alpha\in E]\to k[T_\alpha\mid\alpha\in\Lambda]$
+is faithfully flat: the larger polynomial algebra is free
+with its monomial basis including $1$. Consequently the
+successive injectivity maps defining regularity of the
+residual sequence descend to the smaller polynomial ring.
+Its final quotient is nonzero as well.
+
+The ring $P_0$ is Noetherian. At a prime $\mathfrak q$
+containing all the $f_i$, the local map $A\to(P_0)_{\mathfrak q}$
+is flat and local; every prime of $P_0$ contains
+$\mathfrak mP_0$ because $\mathfrak m$ is nilpotent.
+The residual sequence remains regular at $\mathfrak q$.
+The fibrewise criterion, EGA~$0_{\mathrm{IV}}$,15.1.16,
+or Stacks, Tag~00MG, makes the lifted local sequence
+regular and its quotient flat over $A$. At a prime not
+containing the ideal $(f_1,\ldots,f_s)$, that quotient
+is zero. Local testing of flatness, Tag~00HT, therefore
+shows that $P_0/(f_1,\ldots,f_s)$ is $A$-flat.
+
+At primes containing the ideal, the positive Koszul
+homology vanishes because a regular sequence is
+Koszul-regular, Tag~062F. At every other prime the
+sequence generates the unit ideal, so its Koszul homology
+vanishes by the Koszul homotopy, Tag~0663. Thus its
+positive homology vanishes globally. Adjoining the
+remaining variables is a free extension, preserving
+flatness and this Koszul vanishing, Tag~062H. Finally,
+Tag~051G makes the resulting flat $A$-module free
+\citep{EGAIVone,Stacks}.
+\end{proof}
+
+\begin{lemma}[A triangular algebraic presentation]
+\label{lemma-transfinite-triangular-field-presentation}
+Every algebraic extension $K/k$ has a presentation
+\[
+ K=k[T_\alpha\mid\alpha<\lambda]/(P_\alpha\mid\alpha<\lambda)
+\]
+in which $P_\alpha$ is monic of positive degree in
+$T_\alpha$ and has coefficients in $k[T_\beta\mid\beta<\alpha]$.
+Every finite subfamily, in increasing order of its indices,
+is a regular sequence in the full polynomial ring.
+\end{lemma}
+\begin{proof}
+Well-order a family $(x_\alpha)_{\alpha<\lambda}$ generating
+$K$ over $k$. Set $K_{<\alpha}=k[x_\beta\mid\beta<\alpha]$.
+This is a field: each element and its inverse belong to
+the field generated by finitely many of these algebraic
+elements. The element $x_\alpha$ has a monic minimal
+polynomial over $K_{<\alpha}$. Represent each of its finitely
+many coefficients by a polynomial in finitely many preceding
+generators, and call the resulting polynomial $P_\alpha$.
+It is monic in $T_\alpha$ and uses no later variable.
+
+Transfinite induction identifies
+\[
+ k[T_\beta\mid\beta<\alpha]/(P_\beta\mid\beta<\alpha)
+ \simeq K_{<\alpha}.
+\]
+At a successor ordinal this is the minimal-polynomial
+presentation. At a limit ordinal it follows by taking the
+union; each polynomial and relation expression has finite
+support. At $\alpha=\lambda$ it gives the asserted
+presentation of $K$.
+
+Let $\alpha_1<\cdots<\alpha_s$ be any finite set of
+indices. Before imposing $P_{\alpha_i}$, none of the
+previously imposed polynomials contains $T_{\alpha_i}$.
+The quotient is still a polynomial ring in that variable
+over a coefficient ring. Multiplication by a monic
+polynomial in one variable is injective over every
+coefficient ring, by comparison of leading coefficients.
+Each intermediate quotient maps to $K$ and is nonzero.
+Thus the displayed finite subfamily is a regular sequence.
+\end{proof}
+
+\begin{proof}[Proof of Theorem B]
+Use the presentation in
+Lemma~\ref{lemma-transfinite-triangular-field-presentation}.
+Fix an Artinian base and any family of lifted polynomials
+as in the theorem. For each finite set of indices $E$,
+the quotient
+\[
+ Q_E=A[T_\beta\mid\beta<\lambda]/
+                         (\widetilde P_\alpha\mid\alpha\in E)
+\]
+is free over $A$ by
+Lemma~\ref{lemma-artinian-lifting-finite-polynomial-sequence}.
+The finite sets are directed by inclusion, and
+\[
+ \varinjlim_E Q_E
+ =A[T_\beta\mid\beta<\lambda]/
+                         (\widetilde P_\alpha\mid\alpha<\lambda).
+\]
+The equality holds because every element of the generated
+ideal is a finite sum of multiples of relations. A filtered
+colimit of flat modules is flat, Tag~05UT, and a flat
+module over an Artinian local ring is free, Tag~051G
+\citep{Stacks}. Neither statement requires finite generation
+of the modules or injectivity of the transition maps.
+This proves both assertions for every chosen family of lifts.
+\end{proof}
+
+\begin{example}[A lift involving a later variable]
+\label{example-nontriangular-artinian-field-lift}
+Let $k=\mathbf F_p(s)$ and $K=k(\theta)$ with $\theta^p=s$.
+Use the presentation $K=k[X,Y]/(X^p-s,Y)$ and the base
+$A=k[\epsilon]/(\epsilon^2)$. Lift its equations to
+\[
+ X^p-s+\epsilon Y,\qquad Y+\epsilon X^p.
+\]
+The first lift involves the later variable $Y$. The second
+equation gives $Y=-\epsilon X^p$, so substitution in the
+first gives $X^p-s$, since $\epsilon^2=0$. The quotient
+is therefore $A[X]/(X^p-s)$, free on
+$1,X,\ldots,X^{p-1}$. This is an explicit instance of the
+unrestricted lifting quantifier.
+\end{example}
+
+\section{Exact scope of the two conclusions}
+
+Theorem~A proves the pro-object assertion written on
+scan~061 for every ideal of the Noetherian local source.
+Its proof needs no finite flat dimension, no finite
+residue-field extension, and no finite generation of $M$
+over $A$. It does use finiteness over the Noetherian target.
+The example in \S3 shows why its conclusion is formulated
+in the pro-category.
+The direct vanishing proof answers the request at the end
+of scan~065. The target-adic Tor and Ext comparison earlier
+on that page, used there to discuss formal projectivity,
+is a different assertion and is not deduced here merely
+by changing the ideal in Theorem~A.
+
+Theorem~B proves existence of a suitable presentation.
+Its regularity property is a property of that chosen
+presentation, and no triangularity condition is imposed
+after lifting. The Artinian hypothesis is used through
+nilpotence of the maximal ideal in the finite lifting
+criterion and through the known flat-to-free theorem.
+The argument addresses the algebraic-extension question
+itself; it does not assert a classification or uniqueness
+of the lifted algebras. The separate depth and
+regular-sequence equivalences discussed later in the
+letter require their own hypotheses and proofs.
+
+\section*{Method and records}
+
+This paper is AI-produced by GPT-6 Astra (OpenAI), ChatGPT
+Pro mode, on 29 November 2026. The known sources are cited at
+the exact statements used, and the deductions above are
+proved in the text. Both main theorems were independently
+reconstructed from their statements by the same model:
+the first by Koszul complexes and Artin--Rees, the second
+by a finite nilpotent filtration of the lifted Koszul complex.
+These are mathematical checks, not formal verification.
+Supporting records are available through
+\url{\workbenchurl}; the permanent record address is
+\url{\recordurl}. Our text is dedicated to the public
+domain under CC0 1.0. The cited authors retain their
+own rights. Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page; the citation of EGA was checked against the French edition of the EGA, FGA and SGA site
+\url{https://kokunoyumeto.github.io/ega-fga-sga/}.
+No human has checked the paper.
+
+\clearpage
+\begin{thebibliography}{5}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Corti{\~n}as et~al.(2009)Corti{\~n}as, Haesemeyer, and
+  Weibel]{CortinasHaesemeyerWeibel2009}
+Guillermo Corti{\~n}as, Christian Haesemeyer, and Charles~A. Weibel.
+\newblock Infinitesimal cohomology and the {Chern} character to negative cyclic
+  homology.
+\newblock \emph{Mathematische Annalen}, 344\penalty0 (4):\penalty0 891--922,
+  2009.
+\newblock \doi{10.1007/s00208-009-0333-9}.
+\newblock URL \url{https://arxiv.org/abs/math/0703133}.
+\newblock Section 2, p. 897, opening paragraph before Lemma 2.1.
+
+\bibitem[Deligne(1966)]{Deligne1966}
+Pierre Deligne.
+\newblock Letter to {Alexander Grothendieck}, 17 {October} 1966, 1966.
+\newblock URL \url{https://grothendieck.umontpellier.fr/23.pdf}.
+\newblock Montpellier archive, cote 23, scans 060--063 and 065; archive footer
+  pages 59--62 and 64.
+
+\bibitem[Grothendieck and Dieudonn{\'e}(1964)]{EGAIVone}
+Alexander Grothendieck and Jean Dieudonn{\'e}.
+\newblock {\'E}l{\'e}ments de g{\'e}om{\'e}trie alg{\'e}brique, {IV}: {\'E}tude
+  locale des sch{\'e}mas et des morphismes de sch{\'e}mas, premi{\`e}re partie.
+\newblock \emph{Publications Math{\'e}matiques de l'IH{\'E}S}, 20:\penalty0
+  5--259, 1964.
+\newblock URL \url{https://www.numdam.org/item/PMIHES_1964__20__5_0/}.
+\newblock Chapter 0, Proposition 15.1.16.
+
+\bibitem[Nasseh and Sather-Wagstaff(2015)]{NassehSatherWagstaff2015}
+Saeed Nasseh and Sean Sather-Wagstaff.
+\newblock Cohen factorizations: Weak functoriality and applications.
+\newblock \emph{Journal of Pure and Applied Algebra}, 219\penalty0
+  (3):\penalty0 622--645, 2015.
+\newblock \doi{10.1016/j.jpaa.2014.05.017}.
+\newblock URL \url{https://arxiv.org/abs/1205.2119}.
+\newblock Definitions 2.1, 2.3, 2.5 and Fact 2.6(a), p. 625; original arXiv v3
+  TeX also consulted.
+
+\bibitem[{The Stacks Project Authors}(2026)]{Stacks}
+{The Stacks Project Authors}.
+\newblock The {Stacks} project, 2026.
+\newblock URL \url{https://stacks.math.columbia.edu}.
+
+\end{thebibliography}
+\end{document}

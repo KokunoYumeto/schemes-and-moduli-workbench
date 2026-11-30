@@ -1,0 +1,46 @@
+{
+  "source_table": "checks/records/deligne_local_blind/VOL_III_D_SCHEMES_DELIGNE_LOCAL_CHECK_EVENTS.tsv",
+  "source_hashes": {
+    "checks/records/deligne_local_blind/VOL_III_D_SCHEMES_DELIGNE_LOCAL_INDEPENDENT_REPROOF.md": "09007aba23e416e2b8a912ffe97f0726ef17786940e9aa2dc688ac851f5df516",
+    "checks/records/deligne_local_blind/VOL_III_D_SCHEMES_DELIGNE_LOCAL_CHECK_EVENTS.tsv": "efa6a6d599fd4ed82518862223562a3a28b28b7e7bdb65563c412fc4e6385afc",
+    "checks/records/deligne_local_blind/VOL_III_D_SCHEMES_DELIGNE_LOCAL_EXPOSURE.md": "2bfcdc6a2ecff59e4ad21cc66f830a68ebb1437c5c4ddbfb83ce6552d813ebe1"
+  },
+  "events": [
+    {
+      "event_id": "CE-VOL-III-D-09-INDEPENDENT-01",
+      "statement_id": "E:VOL_III_D_SCHEMES:theorem-deligne-pro-tor-comparison",
+      "date": "2026-11-29",
+      "who": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by runtime; worker /root/power_series_blind",
+      "type": "independent-reproof",
+      "scope": "same-model statement-only independent reproof; no human review; not formal verification. Main A saved19:56:55UTC; complete A/B proof preserved19:59:12UTC, without mathematical-source retrieval or target-proof exposure. Original statement identity: PROVISIONAL:VOL_III_D_SCHEMES:deligne-local-pro-tor-comparison. Prior general background exposure is disclosed in the preserved note.",
+      "outcome": "reproved as stated; canonical pro-isomorphism and completion consequence established. VOL_III_D_SCHEMES_DELIGNE_LOCAL_INDEPENDENT_REPROOF.md Sections 1-5,10.1,11.1; explicit pro-inverse criterion; Artin-Rees Koszul pro-acyclicity; natural edge maps and cofinality; SHA-256 09007aba23e416e2b8a912ffe97f0726ef17786940e9aa2dc688ac851f5df516. Imported once. Root read the complete preserved proof; this integrator read its event table and exposure note and verified its bytes, without claiming another reconstruction or a complete proof reading.",
+      "record_at": "checks/records/deligne_local_blind/VOL_III_D_SCHEMES_DELIGNE_LOCAL_INDEPENDENT_REPROOF.md ; checks/records/deligne_local_blind/VOL_III_D_SCHEMES_DELIGNE_LOCAL_CHECK_EVENTS.tsv ; checks/records/deligne_local_blind/VOL_III_D_SCHEMES_DELIGNE_LOCAL_EXPOSURE.md",
+      "record_sha256": {
+        "checks/records/deligne_local_blind/VOL_III_D_SCHEMES_DELIGNE_LOCAL_INDEPENDENT_REPROOF.md": "09007aba23e416e2b8a912ffe97f0726ef17786940e9aa2dc688ac851f5df516",
+        "checks/records/deligne_local_blind/VOL_III_D_SCHEMES_DELIGNE_LOCAL_CHECK_EVENTS.tsv": "efa6a6d599fd4ed82518862223562a3a28b28b7e7bdb65563c412fc4e6385afc",
+        "checks/records/deligne_local_blind/VOL_III_D_SCHEMES_DELIGNE_LOCAL_EXPOSURE.md": "2bfcdc6a2ecff59e4ad21cc66f830a68ebb1437c5c4ddbfb83ce6552d813ebe1"
+      },
+      "applicable_units": [
+        "theorem-deligne-pro-tor-comparison"
+      ]
+    },
+    {
+      "event_id": "CE-VOL-III-D-09-INDEPENDENT-02",
+      "statement_id": "E:VOL_III_D_SCHEMES:theorem-algebraic-field-universal-artinian-lifting",
+      "date": "2026-11-29",
+      "who": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by runtime; worker /root/power_series_blind",
+      "type": "independent-reproof",
+      "scope": "same-model statement-only independent reproof; no human review; not formal verification. Main A saved19:56:55UTC; complete A/B proof preserved19:59:12UTC, without mathematical-source retrieval or target-proof exposure. Original statement identity: PROVISIONAL:VOL_III_D_SCHEMES:deligne-local-universal-algebraic-field-lifts. Prior general background exposure is disclosed in the preserved note.",
+      "outcome": "reproved as stated for every cardinality and inseparability, with arbitrary nontriangular lifts; explicit free monomial basis. VOL_III_D_SCHEMES_DELIGNE_LOCAL_INDEPENDENT_REPROOF.md Sections 6-11; transfinite monic presentation; finite-subfamily regularity; infinite Koszul complex; nilpotent-filtration strictness; SHA-256 09007aba23e416e2b8a912ffe97f0726ef17786940e9aa2dc688ac851f5df516. Imported once. Root read the complete preserved proof; this integrator read its event table and exposure note and verified its bytes, without claiming another reconstruction or a complete proof reading.",
+      "record_at": "checks/records/deligne_local_blind/VOL_III_D_SCHEMES_DELIGNE_LOCAL_INDEPENDENT_REPROOF.md ; checks/records/deligne_local_blind/VOL_III_D_SCHEMES_DELIGNE_LOCAL_CHECK_EVENTS.tsv ; checks/records/deligne_local_blind/VOL_III_D_SCHEMES_DELIGNE_LOCAL_EXPOSURE.md",
+      "record_sha256": {
+        "checks/records/deligne_local_blind/VOL_III_D_SCHEMES_DELIGNE_LOCAL_INDEPENDENT_REPROOF.md": "09007aba23e416e2b8a912ffe97f0726ef17786940e9aa2dc688ac851f5df516",
+        "checks/records/deligne_local_blind/VOL_III_D_SCHEMES_DELIGNE_LOCAL_CHECK_EVENTS.tsv": "efa6a6d599fd4ed82518862223562a3a28b28b7e7bdb65563c412fc4e6385afc",
+        "checks/records/deligne_local_blind/VOL_III_D_SCHEMES_DELIGNE_LOCAL_EXPOSURE.md": "2bfcdc6a2ecff59e4ad21cc66f830a68ebb1437c5c4ddbfb83ce6552d813ebe1"
+      },
+      "applicable_units": [
+        "theorem-algebraic-field-universal-artinian-lifting"
+      ]
+    }
+  ]
+}

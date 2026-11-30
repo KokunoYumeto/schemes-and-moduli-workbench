@@ -1,0 +1,65 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{lemma}
+\label{lemma-direct-positive-pro-tor}
+All rings are commutative and unital. Inverse systems are indexed by
+positive integers. A system $\{Z_r\}_r$ is pro-zero if for every
+$r$ there is $s\geq r$ for which the transition $Z_s\to Z_r$
+is zero. A pro-isomorphism means an isomorphism in the pro-category
+of modules, with the usual allowed changes of index
+\cite[Tag~05PX]{Stacks}; it need not be an isomorphism at each level.
+
+Let $A\to B$ be a local homomorphism of Noetherian local rings,
+let $\mathfrak a\subset A$ be any ideal, and let $M$ be a
+finitely generated $B$-module. For every $p>0$ one has
+\[
+ \{\operatorname{Tor}^A_p(A/\mathfrak a^r,M)\}_{r\geq1}=0
+ \quad\text{as a pro-}B\text{-module}.
+\]
+\end{lemma}
+
+\begin{proof}
+Here is a direct argument using only the known Noetherian
+Koszul and Artin--Rees comparisons. The cases
+$\mathfrak a=0,A$ are immediate. Choose generators
+$x_1,\ldots,x_d$ of $\mathfrak a$, with $d\geq1$, and put
+$J_r=(x_1^r,\ldots,x_d^r)\subset A$. Write $K_r(A)$ and
+$K_r(B)$ for the corresponding bounded free Koszul complexes,
+in nonnegative homological degrees. Their transition maps
+from level $s$ to $r$ send the degree-one generator $e_i$
+to $x_i^{s-r}e_i$.
+
+Stacks, Tag~0921, says that
+$\{K_r(A)\}_r\to\{A/J_r\}_r$ is an isomorphism of
+pro-objects in the derived category $D(A)$. The same
+statement holds over $B$ for $J_rB$. Apply derived tensor
+product with $M$ to both isomorphisms. Because the Koszul
+complexes are bounded and free, their derived tensor
+products are the ordinary complexes, with the natural
+identification
+\[
+ K_r(A)\otimes_A M=K_r(B)\otimes_B M.
+\]
+Consequently, after taking homology, there are isomorphisms
+\[
+ \{\operatorname{Tor}^A_p(A/J_r,M)\}_r
+ \simeq\{H_p(K_r(B)\otimes_B M)\}_r
+ \simeq\{\operatorname{Tor}^B_p(B/J_rB,M)\}_r.
+\]
+All transitions and comparisons are compatible with the
+$B$-action. Applying a functor to an inverse and its two
+identities preserves a pro-isomorphism; no exchange of
+derived tensor product with an inverse limit is used.
+
+Put $I=\mathfrak aB$. The inclusions
+\[
+ \mathfrak a^{d(r-1)+1}\subset J_r\subset\mathfrak a^r,
+ \qquad I^{d(r-1)+1}\subset J_rB\subset I^r
+\]
+follow by counting exponents in monomials. They show
+cofinality with the ordinary ideal powers, compatibly
+with the quotient maps. Since $M$ is finite over the
+Noetherian ring $B$, Stacks, Tag~0911, makes
+$\{\operatorname{Tor}^B_p(B/I^r,M)\}_r$ pro-zero for $p>0$.
+The two comparisons and cofinality give the assertion
+\cite{Stacks}.
+\end{proof}

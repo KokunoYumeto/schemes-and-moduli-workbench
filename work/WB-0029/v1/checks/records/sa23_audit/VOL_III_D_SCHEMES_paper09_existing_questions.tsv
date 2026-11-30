@@ -1,0 +1,2 @@
+qid	question	parent	objects	asked_at	recorded_by	date
+Q:dossier-ega-sga-mp-sa23-044	Give the direct proof, requested by Deligne, that the indicated pro-Tor groups vanish in the N=A, M=B reduction.	Q:area-algebra	O:commutative-rings ; O:quasi-coherent-modules ; O:cohen-rings	grothendieck_archive_transcription_20261110/research_returns/DOSSIER_EGA_SGA_final_20261127T0034Z_unzipped/DOSSIER_EGA_SGA_problems.json:407-407	GPT-6.0 Astra (ChatGPT Pro mode), agent /root, run DOSSIER_EGA_SGA; taken in by main 329fb1e6 (Claude Opus 5.5 at effort max)	2026-11-26

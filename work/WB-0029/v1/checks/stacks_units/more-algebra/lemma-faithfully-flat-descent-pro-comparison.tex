@@ -1,0 +1,31 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{lemma}
+\label{lemma-faithfully-flat-descent-pro-comparison}
+All rings are commutative and unital. Inverse systems are indexed by
+positive integers. A system $\{Z_r\}_r$ is pro-zero if for every
+$r$ there is $s\geq r$ for which the transition $Z_s\to Z_r$
+is zero. A pro-isomorphism means an isomorphism in the pro-category
+of modules, with the usual allowed changes of index
+\cite[Tag~05PX]{Stacks}; it need not be an isomorphism at each level.
+
+Let $R\to R'$ be faithfully flat, and let
+$u_r:X_r\to Y_r$ be a compatible family of maps between
+inverse systems of $R$-modules. If the maps
+$u_r\otimes_RR'$ induce an isomorphism of pro-$R'$-modules,
+then the $u_r$ induce an isomorphism of pro-$R$-modules.
+\end{lemma}
+
+\begin{proof}
+For towers of modules, a level map is an isomorphism in
+the pro-category precisely when its kernel and cokernel
+systems are pro-zero; this is the criterion recalled by
+\cite[\S2, p.~897, before Lemma~2.1]{CortinasHaesemeyerWeibel2009}.
+
+Flat base change identifies the kernels and cokernels of
+$u_r\otimes_RR'$ with the base changes of those of $u_r$.
+For each index the assumed pro-isomorphism gives a later
+index at which each of these transition maps becomes zero.
+Faithful flatness reflects a zero module map, so the same
+transition was already zero over $R$. Both original systems
+are pro-zero, and the cited criterion applies.
+\end{proof}

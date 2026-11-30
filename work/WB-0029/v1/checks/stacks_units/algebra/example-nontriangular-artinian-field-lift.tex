@@ -1,0 +1,21 @@
+% Original exposition CC0-1.0; known results remain cited.
+\begin{example}
+\label{example-nontriangular-artinian-field-lift}
+Let $p$ be a prime, let $s$ be transcendental over
+$\mathbf F_p$, put $k=\mathbf F_p(s)$, and let $K=k(\theta)$
+with $\theta^p=s$. The presentation $K=k[X,Y]/(X^p-s,Y)$
+admits the following lifts over $A=k[\epsilon]/(\epsilon^2)$:
+\[
+X^p-s+\epsilon Y,\qquad Y+\epsilon X^p.
+\]
+The first lift involves the later variable $Y$, and the quotient
+by the two lifted equations is $A[X]/(X^p-s)$, a free $A$-module
+with basis $1,X,\ldots,X^{p-1}$.
+\end{example}
+
+\begin{proof}
+The second equation gives $Y=-\epsilon X^p$.
+Substituting into the first leaves $X^p-s$, since $\epsilon^2=0$.
+This elimination gives the asserted isomorphism. Division by the
+monic polynomial $X^p-s$ gives the stated free basis.
+\end{proof}

@@ -1,0 +1,2 @@
+tag	official_url	official_ref	scope	disposition	checker	date
+09Q9	https://stacks.math.columbia.edu/tag/09Q9	turn552000357view0	Valid section23.9, Local complete intersection maps; opening complete-Noetherian factorization paragraph uses07NN but does not assert minimality or the only-target-complete scope.	Historical section locator retained as background; exact minimal factorization is credited through NSW2.6(a), not identified with this section.	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit	2026-11-29
