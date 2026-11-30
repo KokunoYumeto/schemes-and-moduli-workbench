@@ -1,0 +1,15 @@
+{
+  "record_type": "original_reconstruction_preservation",
+  "volume": "VOL_III_D_SCHEMES",
+  "paper": "XII",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed by the runtime",
+  "sealed_at_utc": "2026-11-29T22:29:44.276734+00:00",
+  "original_path": "checks/records/discriminant_blind/VOL_III_D_SCHEMES_12_original_reconstruction.md",
+  "original_sha256": "0b12b5c88d7159b6506ee54e92051b172833220e78c7912b176e381cad04aed5",
+  "original_bytes": 28689,
+  "packet_path": "checks/records/VOL_III_D_SCHEMES_12_statement_only_packet.md",
+  "packet_sha256": "eb1d466a0298e234d545fd8ff146394211128b0b1a775a834d54f9f5cf322a1b",
+  "target_proof_exposure_before_preservation": false,
+  "external_proof_exposure_before_preservation": false,
+  "read_scope": "Only the statement-only packet and this worker's newly written original reconstruction."
+}

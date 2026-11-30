@@ -1,0 +1,185 @@
+existing_id	source_kind	source_statement	full_available_mathematical_text	statement_at	proof_at	ledger_at	aliases	question_ids	target_coverage	relation	comparison	paper_sha256	reviewer	date
+E:RESEARCH_SA23:geo-E-normalization	theorem	"\begin{theorem}[Known: integral normalization]\label{geo-E-normalization}
+Let $F=\sum_{|\alpha|=d}c_\alpha X^\alpha$ over
+$U=\mathbf Z[c_\alpha]$, in $N\geq1$ variables. With the resultant normalized by
+$\operatorname{Res}(X_1^{e_1},\ldots,X_N^{e_N})=1$, put
+\[
+ a(N,d)=\frac{(d-1)^N-(-1)^N}{d},\qquad
+ D=N(d-1)^{N-1},\qquad w=d(d-1)^{N-1}.
+\]
+There is a primitive integral polynomial $\operatorname{Disc}_{N,d}\in U$ such that
+\[
+ \operatorname{Res}(\partial_1F,\ldots,\partial_NF)
+       =d^{a(N,d)}\operatorname{Disc}_{N,d}(F).
+\]
+It has degree $D$ in the coefficients, and
+$\operatorname{Disc}_{N,d}(F\circ g)=\det(g)^w\operatorname{Disc}_{N,d}(F)$.
+Over any field, its vanishing is equivalent to the existence, after a finite field
+extension, of a nonzero common zero of $F,\partial_1F,\ldots,\partial_NF$.
+\end{theorem}"	"\begin{theorem}[Known: integral normalization]\label{geo-E-normalization}
+Let $F=\sum_{|\alpha|=d}c_\alpha X^\alpha$ over
+$U=\mathbf Z[c_\alpha]$, in $N\geq1$ variables. With the resultant normalized by
+$\operatorname{Res}(X_1^{e_1},\ldots,X_N^{e_N})=1$, put
+\[
+ a(N,d)=\frac{(d-1)^N-(-1)^N}{d},\qquad
+ D=N(d-1)^{N-1},\qquad w=d(d-1)^{N-1}.
+\]
+There is a primitive integral polynomial $\operatorname{Disc}_{N,d}\in U$ such that
+\[
+ \operatorname{Res}(\partial_1F,\ldots,\partial_NF)
+       =d^{a(N,d)}\operatorname{Disc}_{N,d}(F).
+\]
+It has degree $D$ in the coefficients, and
+$\operatorname{Disc}_{N,d}(F\circ g)=\det(g)^w\operatorname{Disc}_{N,d}(F)$.
+Over any field, its vanishing is equivalent to the existence, after a finite field
+extension, of a nonzero common zero of $F,\partial_1F,\ldots,\partial_NF$.
+\end{theorem}"	source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_E.tex:9-26		source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:70186-70217	RESEARCH_SA23:geo-E-normalization ; POLISH_ALGEBRAIC_GEOMETRY:geo-E-normalization	Q:area-algebraic-geometry	theorem-integral-discriminant	same known core; explicit universal specializations retained; no forced whole-ID equality	The positive-content normalization, primitive integral polynomial, coefficient degree, determinant character and finite-extension critical-zero criterion agree. The present statement explicitly quantifies all coefficient rings and all matrices and states scalar and arbitrary ring-map specialization. These are known parts of Demazure Proposition11, not new priority claims. The prior universal theorem and its accompanying specialization convention are retained; a conservative clause comparison avoids assigning an equality from an implicit matrix scope.	8234a0ca80deb37e666e05a8aa45ca5a317b80c72730fd53ba8714c44836fe09	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+E:RESEARCH_SA23:geo-E-relative	theorem	"\begin{theorem}[Proved from the integral theorem: the relative statement]
+\label{geo-E-relative}
+Let $S$ be any scheme, $E$ locally free of rank $N$, and
+$M\hookrightarrow\operatorname{Sym}^d E$ an invertible subbundle. Let
+$X\subset\mathbf P(E)$ be the corresponding relative degree-$d$ hypersurface.
+There is a canonical section
+\[
+ \delta_X\in
+ \Gamma\bigl(S,M^{-D}\otimes(\det E)^{\otimes w}\bigr).
+\]
+Its formation commutes with arbitrary base change, and $X\to S$ is smooth
+if and only if $\delta_X$ generates this line bundle at every point of $S$.
+In particular the exponent $(d-1)(r+1)$ in cote 23/006 is false in general;
+the corrected exponent is $(r+1)(d-1)^r$.
+\end{theorem}"	"\begin{theorem}[Proved from the integral theorem: the relative statement]
+\label{geo-E-relative}
+Let $S$ be any scheme, $E$ locally free of rank $N$, and
+$M\hookrightarrow\operatorname{Sym}^d E$ an invertible subbundle. Let
+$X\subset\mathbf P(E)$ be the corresponding relative degree-$d$ hypersurface.
+There is a canonical section
+\[
+ \delta_X\in
+ \Gamma\bigl(S,M^{-D}\otimes(\det E)^{\otimes w}\bigr).
+\]
+Its formation commutes with arbitrary base change, and $X\to S$ is smooth
+if and only if $\delta_X$ generates this line bundle at every point of $S$.
+In particular the exponent $(d-1)(r+1)$ in cote 23/006 is false in general;
+the corrected exponent is $(r+1)(d-1)^r$.
+\end{theorem}
+\begin{proof}
+On an open set trivializing $E$ and $M$, write the image of the chosen generator
+of $M$ as a homogeneous polynomial $f$. Evaluate the integral polynomial of
+Theorem~\ref{geo-E-normalization} on its coefficients. Multiplying the generator
+of $M$ by $u$ multiplies this value by $u^D$. Changing the frame of $E$ by $g$
+multiplies the value by $\det(g)^{-w}$, because coordinates in the new frame
+are obtained by the inverse change of variables. These are exactly the
+coefficient changes for a section of $M^{-D}\otimes(\det E)^w$. They give
+compatible sections on overlaps; polynomial evaluation also proves arbitrary
+base-change compatibility.
+
+For a point $s\in S$, the subbundle hypothesis makes $f_s$ nonzero. Over an
+algebraic closure of $\kappa(s)$, a projective hypersurface defined by this
+nonzero form is singular precisely when $f_s$ and all its homogeneous partial
+derivatives vanish at a projective point. This follows on each affine chart
+from the hypersurface Jacobian criterion; Euler's identity ensures the
+equivalence of the homogeneous and chart versions, without dividing by $d$
+(on $X_i=1$, the missing homogeneous derivative is a linear combination of
+the others and $df$). The integral theorem therefore says that $\delta_X(s)$
+is nonzero precisely when this geometric fibre is smooth.
+
+No separate fibrewise flatness criterion is needed: at a point with one
+invertible chart derivative the standard Jacobian presentation makes $X/S$
+smooth directly. Conversely a smooth
+morphism has smooth geometric fibres. Thus the desired equivalence follows
+point by point. Finally, a section of a line bundle generates it exactly when
+it is nonzero in every residue field.
+\end{proof}"	source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_E.tex:35-49	source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_E.tex:50-77	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:70219-70246	RESEARCH_SA23:geo-E-relative ; POLISH_ALGEBRAIC_GEOMETRY:geo-E-relative	Q:area-algebraic-geometry	theorem-relative-discriminant ; example-cubic-degree	proper clauses of the broader formation theorem, with degree correction separately printed	The prior theorem assumes an invertible subbundle throughout. The current theorem constructs the same line section for every map M to Sym^d E and imposes the subbundle hypothesis only for the smoothness equivalence. Arbitrary schemes, arbitrary base change, the quotient convention and both exponents agree. The archival false degree is refuted separately in the cubic example. No whole same link to the broader theorem is justified.	8234a0ca80deb37e666e05a8aa45ca5a317b80c72730fd53ba8714c44836fe09	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+E:RESEARCH_SA23:geo-E-conic	claim	"\begin{example}[Proved and computed: normalization at the prime $2$]
+\label{geo-E-conic}
+For $f=ax^2+by^2+cz^2+dxy+exz+f_0yz$ the divided discriminant is
+\[
+ 4abc-af_0^2-be^2-cd^2+def_0.
+\]
+It is one half of the integral Hessian determinant, not the Hessian
+determinant itself. Over $\mathbf F_2$, $x^2+yz$ defines a smooth conic:
+its derivatives are $0,z,y$, and a critical projective point would have
+$y=z=0$, where the equation forces $x=0$. Its divided discriminant is $1$,
+while the naive resultant of derivatives is $0$. The program
+\texttt{code/geometry\_discriminant.py} computes the integral formula and
+checks that the singular-locus ideal on each of the three standard affine
+charts has Gr\""obner basis $\{1\}$ over $\mathbf F_2$. Thus it checks emptiness
+over every field extension, not merely absence of $\mathbf F_2$-points.
+\end{example}"	"\begin{example}[Proved and computed: normalization at the prime $2$]
+\label{geo-E-conic}
+For $f=ax^2+by^2+cz^2+dxy+exz+f_0yz$ the divided discriminant is
+\[
+ 4abc-af_0^2-be^2-cd^2+def_0.
+\]
+It is one half of the integral Hessian determinant, not the Hessian
+determinant itself. Over $\mathbf F_2$, $x^2+yz$ defines a smooth conic:
+its derivatives are $0,z,y$, and a critical projective point would have
+$y=z=0$, where the equation forces $x=0$. Its divided discriminant is $1$,
+while the naive resultant of derivatives is $0$. The program
+\texttt{code/geometry\_discriminant.py} computes the integral formula and
+checks that the singular-locus ideal on each of the three standard affine
+charts has Gr\""obner basis $\{1\}$ over $\mathbf F_2$. Thus it checks emptiness
+over every field extension, not merely absence of $\mathbf F_2$-points.
+\end{example}"	source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_E.tex:79-94		source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:72302-72314	RESEARCH_SA23:geo-E-conic	Q:area-algebra	example-characteristic-two-conic	same complete mathematical counterexample	After renaming the three mixed coefficients, the full integral half-Hessian formula, the characteristic-two form x^2+yz, its geometric smoothness, divided value1 and zero unnormalized resultant agree. The old program execution is historical provenance, not a new computation event. The current full TeX occurrence repairs the old CSV-only extractor locator without discarding that history.	8234a0ca80deb37e666e05a8aa45ca5a317b80c72730fd53ba8714c44836fe09	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+E:RESEARCH_SA23:geo-E-cubic	counterexample	"\begin{example}[Refuted degree and proved elliptic consistency]
+\label{geo-E-cubic}
+For $\lambda(x^3+y^3+z^3)$ over $\mathbf Q[\lambda]$, the resultant of the
+three partial derivatives is $3^{12}\lambda^{12}$, and the content divisor
+is $3^3$. The divided discriminant is $3^9\lambda^{12}$, contradicting
+the proposed coefficient degree $6$ already on this one-parameter family.
+In cote 23/005, $\det E\simeq L^5$ and $M\simeq L^6$, so the corrected
+discriminant line is
+\[
+ M^{-12}\otimes(\det E)^{12}\simeq L^{-12}.
+\]
+This Hodge-line identification can be checked independently. The relative
+Euler sequence on the quotient projective bundle gives
+$\omega_{\mathbf P(E)/S}=\mathcal O(-3)\otimes\pi^*\det E$.
+The cubic conormal is $\mathcal O_X(-3)\otimes p^*M$, so taking
+determinants of its conormal sequence gives
+$\omega_{X/S}=p^*(\det E\otimes M^{-1})=p^*L^{-1}$ on the smooth
+locus in the base. Pushing forward
+$0\to\pi^*M\otimes\mathcal O(-3)\to\mathcal O\to\mathcal O_X\to0$
+gives $p_*\mathcal O_X=\mathcal O_S$: the zeroth and first direct images
+of $\mathcal O(-3)$ on $\mathbf P^2_S$ vanish, as the standard three-chart
+\v Cech calculation shows over any base ring. Hence the Hodge line
+$p_*\omega_{X/S}$ is $L^{-1}$ by the projection formula, and the
+discriminant line above is its twelfth tensor power. Both the coefficient
+degree and the determinant weight are needed for this check.
+\end{example}"	"\begin{example}[Refuted degree and proved elliptic consistency]
+\label{geo-E-cubic}
+For $\lambda(x^3+y^3+z^3)$ over $\mathbf Q[\lambda]$, the resultant of the
+three partial derivatives is $3^{12}\lambda^{12}$, and the content divisor
+is $3^3$. The divided discriminant is $3^9\lambda^{12}$, contradicting
+the proposed coefficient degree $6$ already on this one-parameter family.
+In cote 23/005, $\det E\simeq L^5$ and $M\simeq L^6$, so the corrected
+discriminant line is
+\[
+ M^{-12}\otimes(\det E)^{12}\simeq L^{-12}.
+\]
+This Hodge-line identification can be checked independently. The relative
+Euler sequence on the quotient projective bundle gives
+$\omega_{\mathbf P(E)/S}=\mathcal O(-3)\otimes\pi^*\det E$.
+The cubic conormal is $\mathcal O_X(-3)\otimes p^*M$, so taking
+determinants of its conormal sequence gives
+$\omega_{X/S}=p^*(\det E\otimes M^{-1})=p^*L^{-1}$ on the smooth
+locus in the base. Pushing forward
+$0\to\pi^*M\otimes\mathcal O(-3)\to\mathcal O\to\mathcal O_X\to0$
+gives $p_*\mathcal O_X=\mathcal O_S$: the zeroth and first direct images
+of $\mathcal O(-3)$ on $\mathbf P^2_S$ vanish, as the standard three-chart
+\v Cech calculation shows over any base ring. Hence the Hodge line
+$p_*\omega_{X/S}$ is $L^{-1}$ by the projection formula, and the
+discriminant line above is its twelfth tensor power. Both the coefficient
+degree and the determinant weight are needed for this check.
+\end{example}"	source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_E.tex:96-121		source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:70248-70284	RESEARCH_SA23:geo-E-cubic ; POLISH_ALGEBRAIC_GEOMETRY:geo-E-cubic	Q:area-algebraic-geometry	example-cubic-degree ; theorem-cubic-hodge-line	joint clause coverage by two units; no whole same	The exact Fermat one-parameter resultant/content/divided-discriminant calculation is retained in D. The equation/Hodge-line computation is retained and strengthened in B, which proves p_*O_X=O_S without smoothness and derives M=L^6 from the given differential-line identity without a section. The old compound example assumed M=L^6 in its opening comparison and contains both topics. It is not equal to either current unit separately.	8234a0ca80deb37e666e05a8aa45ca5a317b80c72730fd53ba8714c44836fe09	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+E:DOSSIER_EGA_SGA:C-SA23-ega-029	claim	For the elliptic cubic bundle with E filtered by O,L²,L³ and omega_X/S=f*(L^{-1}), its rank-one cubic equation module M is L^6.	"{""id"": ""C-SA23-ega-029"", ""title"": ""Elliptic cubic equation has weight6"", ""source"": ""sources/DOSSIER_EGA_SGA_texts/23"", ""cote"": ""23"", ""scans"": ""005"", ""lines"": [""sources/DOSSIER_EGA_SGA_texts/23/23_scan005.tex:42–49""], ""his_words"": ""M ... L^{⊗6}"", ""his_statement"": ""M ... L^{⊗6}"", ""modern_statement"": ""For the elliptic cubic bundle with E filtered by O,L²,L³ and omega_X/S=f*(L^{-1}), its rank-one cubic equation module M is L^6."", ""statement"": ""For the elliptic cubic bundle with E filtered by O,L²,L³ and omega_X/S=f*(L^{-1}), its rank-one cubic equation module M is L^6."", ""present_check"": ""det E=L^5; adjunction gives L^{-1}=L^5⊗M^{-1}, hence M=L^6. Descent of equality from X to S uses the section (or f* faithful on line bundles), supplied by elliptic-curve context. Exact exponent certificate saved."", ""source_author"": ""Grothendieck or unattributed working hand"", ""items"": [""SA23-148""], ""refs"": [""Stacks072T"", ""Stacks06BB""]}"	source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:416516-416525		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:416516-416525	DOSSIER_EGA_SGA:C-SA23-ega-029	Q:area-algebraic-geometry	theorem-cubic-hodge-line	proper clause of the stronger cubic theorem	The exact conclusion M=L^6 from the filtration O,L^2,L^3 and omega=p^*L^-1 is proved. The present proof establishes p_*O_X=O_S and then descends by the projection formula, requiring no section. The source record uses the elliptic-section context. No construction of the filtration or Weierstrass presentation is claimed.	8234a0ca80deb37e666e05a8aa45ca5a317b80c72730fd53ba8714c44836fe09	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+E:DOSSIER_EGA_SGA:C-SA23-ega-030	claim	The literal text assigns degree(d−1)(r+1) to the universal discriminant of a degree-d hypersurface in P^r. Correct coefficient degree is (r+1)(d−1)^r. Its nonvanishing detects smoothness of the hypersurface in the universal discriminant setting.	"{""id"": ""C-SA23-ega-030"", ""title"": ""Discriminant degree and smoothness criterion"", ""source"": ""sources/DOSSIER_EGA_SGA_texts/23"", ""cote"": ""23"", ""scans"": ""006"", ""lines"": [""sources/DOSSIER_EGA_SGA_texts/23/23_scan006.tex:8–54""], ""his_words"": ""(k−1)(r+1)"", ""his_statement"": ""(k−1)(r+1)"", ""modern_statement"": ""The literal text assigns degree(d−1)(r+1) to the universal discriminant of a degree-d hypersurface in P^r. Correct coefficient degree is (r+1)(d−1)^r. Its nonvanishing detects smoothness of the hypersurface in the universal discriminant setting."", ""statement"": ""The literal text assigns degree(d−1)(r+1) to the universal discriminant of a degree-d hypersurface in P^r. Correct coefficient degree is (r+1)(d−1)^r. Its nonvanishing detects smoothness of the hypersurface in the universal discriminant setting."", ""present_check"": ""Plane cubics give6 in the source and12 correctly. Binary forms and quadrics cannot distinguish the two formulas. The line-bundle character also includes det E: locally Disc transforms by det(change coordinates)^{d(d−1)^r}, not just by the equation-line scaling."", ""source_author"": ""Grothendieck or unattributed working hand"", ""items"": [""SA23-149"", ""SA23-150"", ""SA23-151""], ""refs"": [""BuseJouanolou2012"", ""D11_Demazure2012""], ""refined_statement"": {""id"": ""C-SA23-ega-030-R"", ""statement"": ""For degree d forms in r+1 variables, coefficient degree is (r+1)(d−1)^r."", ""attribution"": ""present-run reconstruction, not manuscript emendation"", ""record_origin"": ""present-run reconstruction""}}"	source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:416527-416540		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:416527-416540	DOSSIER_EGA_SGA:C-SA23-ega-030	Q:area-algebraic-geometry	theorem-integral-discriminant ; theorem-relative-discriminant ; proposition-equation-twist ; example-characteristic-two-conic ; example-cubic-degree	compound source claim jointly corrected and retained; no whole same	The literal degree(d-1)(r+1) is false in general; the known D=(r+1)(d-1)^r and w=d(d-1)^r give the corrected line. Smoothness is retained for the projectively parametrized nonzero-fibre family. The equation-map twist and bad-characteristic normalization are separately checked. The nested reconstruction C-SA23-ega-030-R is only the corrected degree clause, not a standalone ENTRIES identity. No manuscript glyph or working hand is decided by this mathematical comparison.	8234a0ca80deb37e666e05a8aa45ca5a317b80c72730fd53ba8714c44836fe09	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+E:DOSSIER_EGA_SGA:SA23-148	claim	For the elliptic cubic presentation with E filtered by O,L²,L³ and f*L=T_{X/S}, detE=L⁵ and adjunction yields M=L⁶.	"{""id"": ""SA23-148"", ""cote"": [""23""], ""scans"": [""23/005""], ""lines"": [""sources/DOSSIER_EGA_SGA_texts/23/23_scan005.tex:42–49""], ""his_words"": ""M ≃ L^{⊗6}"", ""statement"": ""For the elliptic cubic presentation with E filtered by O,L²,L³ and f*L=T_{X/S}, detE=L⁵ and adjunction yields M=L⁶."", ""source_author"": ""Grothendieck or unattributed working hand"", ""reconstruction"": ""The exponent calculation is explicit; descent from X to S uses the elliptic scheme’s section/connected proper fibre context, which the short passage assumes rather than re-proves."", ""check_reason"": ""The note correctly computes2+3+1=6 without switching tangent and cotangent line conventions.""}"	source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:394120-394129		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:394120-394129	DOSSIER_EGA_SGA:SA23-148	Q:area-algebraic-geometry	theorem-cubic-hodge-line	proper equation-weight clause, with no-section strengthening	The given tangent-line convention f^*L=T_{X/S} becomes Omega^1=p^*L^-1 in the smooth relative-curve case. The determinant of the stated filtration is L^5, and the theorem derives M=L^6. The Hodge-line and p_*O conclusions are additional clauses of the current theorem.	8234a0ca80deb37e666e05a8aa45ca5a317b80c72730fd53ba8714c44836fe09	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+E:DOSSIER_EGA_SGA:SA23-149	claim	The repeated coefficient-degree reading differs from the standard discriminant degree (r+1)(k−1)^r in r+1 variables. For plane cubics the two values are6 and12.	"{""id"": ""SA23-149"", ""cote"": [""23""], ""scans"": [""23/006""], ""lines"": [""sources/DOSSIER_EGA_SGA_texts/23/23_scan006.tex:8–54""], ""his_words"": ""(k−1)(r+1)"", ""statement"": ""The repeated coefficient-degree reading differs from the standard discriminant degree (r+1)(k−1)^r in r+1 variables. For plane cubics the two values are6 and12."", ""source_author"": ""Grothendieck or unattributed working hand"", ""reconstruction"": ""The standard polynomial discriminant is a comparison object; the meaning of Φ and the ink’s exponent remain to be checked before changing the source."", ""check_reason"": ""All three occurrences in the supplied transcription use the shorter product; the discrepancy is real relative to the standard normalization.""}"	source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:394131-394140		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:394131-394140	DOSSIER_EGA_SGA:SA23-149	Q:area-algebraic-geometry	theorem-integral-discriminant ; example-cubic-degree	literal degree reading refuted; corrected general degree known	Ternary cubics give coefficient degree12 rather than6, with the exact normalized monomial3^9 lambda^12. Binary forms and quadrics do not distinguish the two expressions. The family over Q[lambda] is used as a polynomial-degree diagnostic; its zero form is not treated as a subbundle fibre.	8234a0ca80deb37e666e05a8aa45ca5a317b80c72730fd53ba8714c44836fe09	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+E:DOSSIER_EGA_SGA:SA23-150	claim	The universal discriminant cuts out the nonsmooth hypersurface locus; its pullback is invertible exactly when the family is smooth, with a correctly normalized integral discriminant and appropriate hypersurface family.	"{""id"": ""SA23-150"", ""cote"": [""23""], ""scans"": [""23/006""], ""lines"": [""sources/DOSSIER_EGA_SGA_texts/23/23_scan006.tex:8–54""], ""his_words"": ""lisse sur S, sss δ est partout non nulle"", ""statement"": ""The universal discriminant cuts out the nonsmooth hypersurface locus; its pullback is invertible exactly when the family is smooth, with a correctly normalized integral discriminant and appropriate hypersurface family."", ""source_author"": ""Grothendieck or unattributed working hand"", ""reconstruction"": ""“Nonzero everywhere” means invertible on every residue fibre, not merely a nonzero global section. The normalization over arbitrary residue characteristics must be specified externally."", ""check_reason"": ""The note correctly translates the open-subscheme lift and does not substitute a pointwise nonzero polynomial over the base ring.""}"	source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:394142-394150		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:394142-394150	DOSSIER_EGA_SGA:SA23-150	Q:area-algebraic-geometry	theorem-relative-discriminant	proper smoothness clause with precise family scope	The pullback of the correctly divided universal discriminant generates its line exactly when the subbundle hypersurface family is smooth. Everywhere nonzero means nonzero in every residue field, equivalently a local unit, not merely a nonzero element of a ring. The archival projective parameter space already excludes the zero equation.	8234a0ca80deb37e666e05a8aa45ca5a317b80c72730fd53ba8714c44836fe09	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+E:DOSSIER_EGA_SGA:SA23-151	claim	A degree-k equation gives O(−k)⊗g*M→O, not a positive twist. On P¹ a nonzero linear equation gives O(−1)→O while Hom(O(1),O)=0.	"{""id"": ""SA23-151"", ""cote"": [""23""], ""scans"": [""23/006""], ""lines"": [""sources/DOSSIER_EGA_SGA_texts/23/23_scan006.tex:8–54""], ""his_words"": ""O(k|−k)⊗g*(M)→O"", ""statement"": ""A degree-k equation gives O(−k)⊗g*M→O, not a positive twist. On P¹ a nonzero linear equation gives O(−1)→O while Hom(O(1),O)=0."", ""source_author"": ""Grothendieck or unattributed working hand"", ""reconstruction"": ""The negative sign is a mathematical candidate only; the cancelled dual marks also remain undecided."", ""check_reason"": ""The earlier ideal formula has −k and the final sign is explicitly doubtful; the comparison detects its mathematical effect.""}"	source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:394152-394160		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:394152-394160	DOSSIER_EGA_SGA:SA23-151	Q:area-algebraic-geometry	proposition-equation-twist	proper negative-twist and projective-line clauses	The actual equation map is O(-d) tensor pi^*M to O; for a subbundle its source is the ideal. Hom(O(1),O)=0 on P^1 over a field refutes a nonzero positive-twist equation map. The cancelled dual mark and doubtful final plus/minus glyph are documentary questions, not silently emended.	8234a0ca80deb37e666e05a8aa45ca5a317b80c72730fd53ba8714c44836fe09	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+E:DOSSIER_EGA_SGA:ref-D11_Demazure2012	bibliographic source record	"{""id"": ""D11_Demazure2012"", ""title"": ""Discriminant, résultant et multiplicité"", ""author"": ""Michel Demazure"", ""year"": ""2012"", ""url"": ""https://ems.press/content/serial-article-files/44241?nt=1"", ""doi"": """", ""verification"": ""verified"", ""scope"": ""§5:Lemma11 p361,Definition4 p362,Propositions11–12 pp363–365. Integral divided discriminant; coefficient and determinant degrees; arbitrary characteristic. Enseign.Math.58,333–373,DOI10.4171/LEM/58-3-5. Submitted24Oct2012,published31Dec2012. Introduction identifies a July1969 Bourbaki draft; not a1969 publication."", ""records"": [""shards/ega_research/references.bib""]},"	"{""id"": ""D11_Demazure2012"", ""title"": ""Discriminant, résultant et multiplicité"", ""author"": ""Michel Demazure"", ""year"": ""2012"", ""url"": ""https://ems.press/content/serial-article-files/44241?nt=1"", ""doi"": """", ""verification"": ""verified"", ""scope"": ""§5:Lemma11 p361,Definition4 p362,Propositions11–12 pp363–365. Integral divided discriminant; coefficient and determinant degrees; arbitrary characteristic. Enseign.Math.58,333–373,DOI10.4171/LEM/58-3-5. Submitted24Oct2012,published31Dec2012. Introduction identifies a July1969 Bourbaki draft; not a1969 publication."", ""records"": [""shards/ega_research/references.bib""]},"	source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:433562-433572		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:433562-433572	DOSSIER_EGA_SGA:reference:D11_Demazure2012	Q:area-algebraic-geometry	theorem-integral-discriminant ; example-characteristic-two-conic ; example-cubic-degree ; proposition-boundary-ranks	known source or related input; exact opening scope refined	The original publisher PDF text was opened for the complete relevant units: Lemma11, Definition4, Examples3-6, Proposition11 and Proposition12 including its Lemma12 proof. The published title is Resultant, discriminant; the historical bibliography title is not adopted. Current openings are bounded and do not convert historical checks into current events.	8234a0ca80deb37e666e05a8aa45ca5a317b80c72730fd53ba8714c44836fe09	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+E:DOSSIER_EGA_SGA:ref-BuseJouanolou2012	bibliographic source record	"{""id"": ""BuseJouanolou2012"", ""title"": ""A computational approach to the discriminant of homogeneous polynomials"", ""author"": ""Laurent Busé and Jean-Pierre Jouanolou"", ""year"": ""2012"", ""url"": ""https://arxiv.org/pdf/1210.4697"", ""doi"": """", ""verification"": ""unverified"", ""scope"": ""Historical citation from the attached first round. No fresh opening or proof check implied; current exact-scope sources are identified in the claim/source-check records. First arXiv17 October2012. Proposition4.7 coefficient degree and Proposition4.13 coordinate character read; final journal metadata not established here."", ""records"": [""attached DOSSIER_EGA_SGA_previous/SA23/SA23_work/SA23_references.bib""]},"	"{""id"": ""BuseJouanolou2012"", ""title"": ""A computational approach to the discriminant of homogeneous polynomials"", ""author"": ""Laurent Busé and Jean-Pierre Jouanolou"", ""year"": ""2012"", ""url"": ""https://arxiv.org/pdf/1210.4697"", ""doi"": """", ""verification"": ""unverified"", ""scope"": ""Historical citation from the attached first round. No fresh opening or proof check implied; current exact-scope sources are identified in the claim/source-check records. First arXiv17 October2012. Proposition4.7 coefficient degree and Proposition4.13 coordinate character read; final journal metadata not established here."", ""records"": [""attached DOSSIER_EGA_SGA_previous/SA23/SA23_work/SA23_references.bib""]},"	source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:432801-432811		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:432801-432811	DOSSIER_EGA_SGA:reference:BuseJouanolou2012	Q:area-algebraic-geometry	historical alternative coefficient-degree and covariance source	known source or related input; exact opening scope refined	The arXiv1210.4697v1 TeX definition defdiscr, firstfp and prop:discinv with their complete printed proofs were opened. Their integral normalization, scalar degree and all-matrix character agree. The final paper uses Demazure and Mordant directly. Printed proposition numbers from the old reference are not reassigned to a version without checking its numbering.	8234a0ca80deb37e666e05a8aa45ca5a317b80c72730fd53ba8714c44836fe09	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+E:DOSSIER_EGA_SGA:ref-Stacks06BB	bibliographic source record	"{""id"": ""Stacks06BB"", ""title"": ""The Stacks Project, tag 06BB"", ""author"": ""The Stacks Project Authors"", ""year"": ""2026"", ""url"": ""https://stacks.math.columbia.edu/tag/06BB"", ""doi"": """", ""verification"": ""unverified"", ""scope"": ""Historical citation from the attached first round. No fresh opening or proof check implied; current exact-scope sources are identified in the claim/source-check records. Opened 19 November2026. This descriptive title identifies the topic; exact hypotheses, theorem locator, and degree of proof rechecking are recorded in the claims and check-events registers. A verified link does not certify all assertions in the chapter."", ""records"": [""attached DOSSIER_EGA_SGA_previous/SA23/SA23_work/SA23_references.bib""]},"	"{""id"": ""Stacks06BB"", ""title"": ""The Stacks Project, tag 06BB"", ""author"": ""The Stacks Project Authors"", ""year"": ""2026"", ""url"": ""https://stacks.math.columbia.edu/tag/06BB"", ""doi"": """", ""verification"": ""unverified"", ""scope"": ""Historical citation from the attached first round. No fresh opening or proof check implied; current exact-scope sources are identified in the claim/source-check records. Opened 19 November2026. This descriptive title identifies the topic; exact hypotheses, theorem locator, and degree of proof rechecking are recorded in the claims and check-events registers. A verified link does not certify all assertions in the chapter."", ""records"": [""attached DOSSIER_EGA_SGA_previous/SA23/SA23_work/SA23_references.bib""]},"	source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:440179-440187		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:440179-440187	DOSSIER_EGA_SGA:reference:Stacks06BB	Q:area-algebraic-geometry	theorem-cubic-hodge-line	known source or related input; exact opening scope refined	06BB is a valid section tag for exact differentials/conormal sequences. The precise used unit is06AA, whose complete pinned statement and proof were read. It is an input, not the entire cubic adjunction and no-section descent theorem.	8234a0ca80deb37e666e05a8aa45ca5a317b80c72730fd53ba8714c44836fe09	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+E:DOSSIER_EGA_SGA:ref-Stacks072T	bibliographic source record	"{""id"": ""Stacks072T"", ""title"": ""The Stacks Project, tag 072T"", ""author"": ""The Stacks Project Authors"", ""year"": ""2026"", ""url"": ""https://stacks.math.columbia.edu/tag/072T"", ""doi"": """", ""verification"": ""unverified"", ""scope"": ""Historical citation from the attached first round. No fresh opening or proof check implied; current exact-scope sources are identified in the claim/source-check records. Opened 19 November2026. This descriptive title identifies the topic; exact hypotheses, theorem locator, and degree of proof rechecking are recorded in the claims and check-events registers. A verified link does not certify all assertions in the chapter."", ""records"": [""attached DOSSIER_EGA_SGA_previous/SA23/SA23_work/SA23_references.bib""]},"	"{""id"": ""Stacks072T"", ""title"": ""The Stacks Project, tag 072T"", ""author"": ""The Stacks Project Authors"", ""year"": ""2026"", ""url"": ""https://stacks.math.columbia.edu/tag/072T"", ""doi"": """", ""verification"": ""unverified"", ""scope"": ""Historical citation from the attached first round. No fresh opening or proof check implied; current exact-scope sources are identified in the claim/source-check records. Opened 19 November2026. This descriptive title identifies the topic; exact hypotheses, theorem locator, and degree of proof rechecking are recorded in the claims and check-events registers. A verified link does not certify all assertions in the chapter."", ""records"": [""attached DOSSIER_EGA_SGA_previous/SA23/SA23_work/SA23_references.bib""]},"	source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:440209-440217		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:440209-440217	DOSSIER_EGA_SGA:reference:Stacks072T	Q:area-algebraic-geometry	related pointed Weierstrass background	known source or related input; exact opening scope refined	The whole supplied W to M_1,1 smooth-surjective presentation and proof were read with their coefficient setup. It includes the classical weighted discriminant12 and a section, and does not equal the present no-section plane-cubic theorem. No whole equality is inferred from the shared weight12.	8234a0ca80deb37e666e05a8aa45ca5a317b80c72730fd53ba8714c44836fe09	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29

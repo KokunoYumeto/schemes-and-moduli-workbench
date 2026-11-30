@@ -1,0 +1,26 @@
+{
+  "scope": "displayed finite and symbolic examples only; not a general theorem proof",
+  "implementation": "source-aware, separately implemented; no blind claim",
+  "ternary_quadratic": {
+    "hessian_content": 2,
+    "divided_discriminant": "4*a*b*c - a*f**2 - b*e**2 - c*d**2 + d*e*f",
+    "example_integral_value": -1,
+    "example_F2_value": 1
+  },
+  "affine_chart_ideal_certificates": {
+    "x=1": "1=q-y*(partial_y q)-(x+1)*(x-1)",
+    "y=1": "1=(partial_z q)-(y-1)",
+    "z=1": "1=(partial_y q)-(z-1)"
+  },
+  "F2_covariance_checks": 32768,
+  "fermat_cubic": {
+    "partial_resultant": "3^12 lambda^12",
+    "content_divisor": 27,
+    "divided_discriminant": "3^9 lambda^12",
+    "coefficient_degree": 12,
+    "refuted_archival_degree": 6
+  },
+  "cubic_archival_L_power": -12,
+  "elapsed_seconds": 0.22031301699826145,
+  "result": "PASS"
+}

@@ -1,0 +1,39 @@
+{
+  "status": "STAGED ONLY; no central mutations",
+  "written_utc": "2026-11-29T22:36:31.827590+00:00",
+  "paper_source": "paper/VOL_III_D_SCHEMES_12_discriminants.tex",
+  "paper_sha256": "8234a0ca80deb37e666e05a8aa45ca5a317b80c72730fd53ba8714c44836fe09",
+  "bibliography_sha256": "5e5ec860cd2ab4f7ea7daaf80a05b007a423cc120d972a44e29769c5870b335c",
+  "source_sha256": "3a7130f3827d15225464e54631246c7cc42af95e99fb0ed336b4800d7fc930fa",
+  "statement_packet_sha256": "eb1d466a0298e234d545fd8ff146394211128b0b1a775a834d54f9f5cf322a1b",
+  "identity_rows": 14,
+  "proposed_whole_mathematical_same_ids": [
+    "E:RESEARCH_SA23:geo-E-conic"
+  ],
+  "stacks_unit_comparisons": 13,
+  "indexed_bucket_declarations_read": 74,
+  "valid_section_locators": 3,
+  "related_exclusions": 21,
+  "existing_related_questions": 1,
+  "note_occurrences": 10,
+  "source_variant_comparisons": 4,
+  "inherited_placement_rows": 1,
+  "current_numbered_unit_labels": [
+    "theorem-relative-discriminant",
+    "theorem-cubic-hodge-line",
+    "theorem-integral-discriminant",
+    "proposition-equation-twist",
+    "example-characteristic-two-conic",
+    "example-cubic-degree",
+    "remark-weierstrass-sign",
+    "example-zero-equation",
+    "proposition-boundary-ranks"
+  ],
+  "unit_count": 9,
+  "exact_archive_identity_policy": "No new archive-scan or nested C-ega030-R identity minted. Bare local sweepSA23-21 is always file-qualified and distinct from the canonical cote2 identity.",
+  "archival_authorship": "Unsigned cote23scans005-006; working hand unconfirmed. Historical canonical attribution is retained as provenance, not newly certified.",
+  "source_exposure": "Statement packet, source geometry_E, current target manuscript and opened primary background read. No discriminant_blind proof file opened.",
+  "check_policy": "Actual bounded current comparisons only; no historical computation or proof event promoted; final hashes must be synchronized after the publication gate.",
+  "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit",
+  "date": "2026-11-29"
+}

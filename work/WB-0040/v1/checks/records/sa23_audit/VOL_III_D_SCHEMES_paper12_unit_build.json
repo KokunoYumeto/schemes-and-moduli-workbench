@@ -1,0 +1,30 @@
+{
+  "paper": "verify_paper12_units.tex",
+  "command": "latexmk -pdf -interaction=nonstopmode -halt-on-error -g verify_paper12_units.tex",
+  "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+  "task_local_cache_repair": true,
+  "exit_code": 0,
+  "pdf_exists": true,
+  "overfull_pt": [],
+  "overfull_above_2pt": 0,
+  "unresolved_references_or_citations": false,
+  "source_sha256": "8234a0ca80deb37e666e05a8aa45ca5a317b80c72730fd53ba8714c44836fe09",
+  "bibliography_sha256": "5e5ec860cd2ab4f7ea7daaf80a05b007a423cc120d972a44e29769c5870b335c",
+  "unit_sha256": {
+    "theorem-relative-discriminant": "bc8b7780a4c0be38c61746633f88dca5dfab35e78adea1893f7ff48f5b47b978",
+    "theorem-cubic-hodge-line": "4c88c612a1901b6da93a7fb9909e95351aaacd668d6cd491dec4ee9dd87d214a",
+    "theorem-integral-discriminant": "f3a5a77ead8da0259fb97c78d4da479f1a8091aeccbf5525fd782d6713c566d1",
+    "proposition-equation-twist": "22199cf45994b173fa47c016e0f0cc8bfcef68ae1fac310b18ee057868f7f881",
+    "example-characteristic-two-conic": "0a583ae39d33ff7c3dadc0a9be8fb2b36eb7e089055e5210053190e12a886a37",
+    "example-cubic-degree": "327b669b4d2fe5d8c05a313828fed62e1f7fecf928a336965cf8571983a7f6ab",
+    "remark-weierstrass-sign": "8eaece4628d8e02a9554b1227dfc4e01a2b75a490a6e3069a2b6ab4d1b830535",
+    "example-zero-equation": "51b43c5f1580f93e1106f3a25df6cb170e88d5d1876576703b1894044bc75416",
+    "proposition-boundary-ranks": "7c8bf0f7c0f577205f1272c0dd97f0c86ba89b675982431c2a02bd73fcf86238"
+  },
+  "harness": "work/unit_checks/paper12/verify_paper12_units.tex",
+  "harness_sha256": "2d75a54896b1a4459ac0ff4e6e8d26c3f72f38d2a39bbf6f6ada9258ba34b72f",
+  "pdf_sha256": "61be0cb314e3e8e4c0b5acc8cedeef675800cbef38bdec54a630c37f07e0aea0",
+  "native_format": "Standard theorem/remark/proof environments; one label per unit, at most80 columns, no paper macros, closed chapter labels, dependency-safe order.",
+  "initial_environment_failure": "A direct latexmk invocation could not find the distribution pdflatex format. The successful build reused the already prepared task-local TeX cache via VOL_III_D_SCHEMES_build.py; no manuscript or mathematical repair was needed.",
+  "review_scope": "All nine complete generated texts and targeted final changes read; native compilation checked. No page-image inspection of this verification harness is claimed by the integrator."
+}

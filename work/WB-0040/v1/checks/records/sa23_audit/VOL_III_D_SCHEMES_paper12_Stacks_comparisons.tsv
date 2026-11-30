@@ -1,0 +1,193 @@
+tag	origin	label	source_file	statement_at	proof_at	complete_statement	full_scope_comparison	read_scope	source_sha256	exact_source_url	checker	date
+01OB	stacks@a04446e	constructions-definition-projective-bundle	source/stacks/source/constructions.tex	source/stacks/source/constructions.tex:4671-4690		"\begin{definition}
+\label{definition-projective-bundle}
+Let $S$ be a scheme. Let $\mathcal{E}$ be a quasi-coherent
+$\mathcal{O}_S$-module\footnote{The reader may expect here
+the condition that $\mathcal{E}$ is finite locally free. We do not
+do so in order to be consistent with
+\cite[II, Definition 4.1.1]{EGA}.}.
+We denote
+$$
+\pi :
+\mathbf{P}(\mathcal{E}) = \underline{\text{Proj}}_S(\text{Sym}(\mathcal{E}))
+\longrightarrow
+S
+$$
+and we call it the {\it projective bundle associated to $\mathcal{E}$}.
+The symbol $\mathcal{O}_{\mathbf{P}(\mathcal{E})}(n)$
+indicates the invertible $\mathcal{O}_{\mathbf{P}(\mathcal{E})}$-module
+of Lemma \ref{lemma-apply-relative} and is called the $n$th
+{\it twist of the structure sheaf}.
+\end{definition}"	The definition and quotient-convention discussion construct P(E)=Proj Sym(E) and its tautological quotient. They support the equation-map construction. They do not state the discriminant polynomial, its degree, its line or the cubic Hodge identity.	Complete pinned definition/statement and the indicated surrounding setup read; no separate proof environment.	be66d4029f85ee1e03a66404988ae6baab72a13ec3a47712ecc49592f8c1a480	https://stacks.math.columbia.edu/tag/01OB	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+01XT	stacks@a04446e	coherent-lemma-cohomology-projective-space-over-ring	source/stacks/source/coherent.tex	source/stacks/source/coherent.tex:1602-1622	source/stacks/source/coherent.tex:1624-1840	"\begin{lemma}
+\label{lemma-cohomology-projective-space-over-ring}
+\begin{reference}
+\cite[III Proposition 2.1.12]{EGA}
+\end{reference}
+Let $R$ be a ring.
+Let $n \geq 0$ be an integer.
+We have
+$$
+H^q(\mathbf{P}^n, \mathcal{O}_{\mathbf{P}^n_R}(d)) =
+\left\{
+\begin{matrix}
+(R[T_0, \ldots, T_n])_d & \text{if} & q = 0,\ d \geq 0 \\
+\left(\frac{1}{T_0 \ldots T_n} R[\frac{1}{T_0}, \ldots, \frac{1}{T_n}]\right)_d
+& \text{if} & q = n,\ d < 0 \\
+0 & \text{if} & q, n, d\text{ not as above}
+\end{matrix}
+\right.
+$$
+as $R$-modules.
+\end{lemma}"	For every ring R and n>=0, the full cohomology formula for O(d) on P^n_R gives H^0(P^1,O(-1))=0 and the n=2,d=-3 zeroth/first vanishing. The n=0 case has a separate top-degree branch and is not incorrectly assigned negative-degree H^0 vanishing.	Complete pinned statement and complete supplied proof read.	d18d3d9a08988d3094be0b36bf7e4db743f86f9b808d08cf500d0e74c13fb407	https://stacks.math.columbia.edu/tag/01XT	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+01XW	stacks@a04446e	coherent-lemma-cohomology-projective-space-over-base	source/stacks/source/coherent.tex	source/stacks/source/coherent.tex:2004-2025	source/stacks/source/coherent.tex:2027-2031	"\begin{lemma}
+\label{lemma-cohomology-projective-space-over-base}
+Let $S$ be a scheme.
+Let $n \geq 0$ be an integer.
+Consider the structure morphism
+$$
+f : \mathbf{P}^n_S \longrightarrow S.
+$$
+We have
+$$
+R^qf_*(\mathcal{O}_{\mathbf{P}^n_S}(d)) =
+\left\{
+\begin{matrix}
+(\mathcal{O}_S[T_0, \ldots, T_n])_d & \text{if} & q = 0 \\
+0 & \text{if} & q \not = 0, n \\
+\SheafHom_{\mathcal{O}_S}(
+(\mathcal{O}_S[T_0, \ldots, T_n])_{- n - 1 - d}, \mathcal{O}_S)
+& \text{if} & q = n
+\end{matrix}
+\right.
+$$
+\end{lemma}"	The projective-space-over-any-base formula gives the direct-image version. The plane-cubic proof uses relative dimension2 only. This statement alone neither identifies the equation ideal nor gives p_*O_X or the Hodge line.	Complete pinned statement and complete supplied proof read. The supplied proof is explicitly omitted with a hint; no absent details are represented as printed.	d18d3d9a08988d3094be0b36bf7e4db743f86f9b808d08cf500d0e74c13fb407	https://stacks.math.columbia.edu/tag/01XW	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+01XX	stacks@a04446e	coherent-lemma-cohomology-projective-bundle	source/stacks/source/coherent.tex	source/stacks/source/coherent.tex:2054-2081	source/stacks/source/coherent.tex:2083-2195	"\begin{lemma}
+\label{lemma-cohomology-projective-bundle}
+Let $S$ be a scheme. Let $n \geq 1$.
+Let $\mathcal{E}$ be a finite locally
+free $\mathcal{O}_S$-module of constant rank $n + 1$.
+Consider the structure morphism
+$$
+\pi : \mathbf{P}(\mathcal{E}) \longrightarrow S.
+$$
+We have
+$$
+R^q\pi_*(\mathcal{O}_{\mathbf{P}(\mathcal{E})}(d)) =
+\left\{
+\begin{matrix}
+\text{Sym}^d(\mathcal{E}) & \text{if} & q = 0 \\
+0 & \text{if} & q \not = 0, n \\
+\SheafHom_{\mathcal{O}_S}(
+\text{Sym}^{- n - 1 - d}(\mathcal{E})
+\otimes_{\mathcal{O}_S}
+\wedge^{n + 1}\mathcal{E},
+\mathcal{O}_S)
+& \text{if} & q = n
+\end{matrix}
+\right.
+$$
+These identifications are compatible with base change and
+isomorphism between locally free sheaves.
+\end{lemma}"	For arbitrary S and E of rank n+1 with n>=1, the full bundle-cohomology formula includes the determinant in top cohomology and compatibility with base change and bundle isomorphisms. The n=2,d=-3 zeroth/first vanishings are the precise input for B; the whole cubic theorem adds the equation sequence, adjunction and descent.	Complete pinned statement and complete supplied proof read.	d18d3d9a08988d3094be0b36bf7e4db743f86f9b808d08cf500d0e74c13fb407	https://stacks.math.columbia.edu/tag/01XX	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+01E8	stacks@a04446e	cohomology-lemma-projection-formula	source/stacks/source/cohomology.tex	source/stacks/source/cohomology.tex:13842-13862	source/stacks/source/cohomology.tex:13864-13887	"\begin{lemma}
+\label{lemma-projection-formula}
+Let $f : X \to Y$ be a morphism of ringed spaces.
+Let $\mathcal{F}$ be an $\mathcal{O}_X$-module.
+Let $\mathcal{E}$ be an $\mathcal{O}_Y$-module.
+Assume $\mathcal{E}$ is finite locally free on $Y$, see
+Modules, Definition \ref{modules-definition-locally-free}.
+Then there exist isomorphisms
+$$
+\mathcal{E} \otimes_{\mathcal{O}_Y} R^qf_*\mathcal{F}
+\longrightarrow
+R^qf_*(f^*\mathcal{E} \otimes_{\mathcal{O}_X} \mathcal{F})
+$$
+for all $q \geq 0$. In fact there exists an isomorphism
+$$
+\mathcal{E} \otimes_{\mathcal{O}_Y} Rf_*\mathcal{F}
+\longrightarrow
+Rf_*(f^*\mathcal{E} \otimes_{\mathcal{O}_X} \mathcal{F})
+$$
+in $D^{+}(Y)$ functorial in $\mathcal{F}$.
+\end{lemma}"	For a morphism of ringed spaces, any module F and finite locally free E on the target, the full derived projection formula gives all R^q identities. B uses invertible lines and q=0, and the equation sequence uses the twisted negative-degree vanishings. No section of p is needed once p_*O_X=O_S.	Complete pinned statement and complete supplied proof read.	c7f3fc4d0f8b1ec61d85a2a61b6d5bf685e206e0c5afb40e3b04c4d2710b89d2	https://stacks.math.columbia.edu/tag/01E8	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+0FMH	stacks@a04446e	derham-lemma-euler-sequence	source/stacks/source/derham.tex	source/stacks/source/derham.tex:1376-1382	source/stacks/source/derham.tex:1384-1418	"\begin{lemma}
+\label{lemma-euler-sequence}
+There exists a short exact sequence
+$$
+0 \to \Omega \to \mathcal{O}(-1)^{\oplus n + 1} \to \mathcal{O} \to 0
+$$
+\end{lemma}"	The complete ambient setup is projective n-space over an arbitrary ring with n>=1. The supplied proof writes the maps and explicitly omits verification of exactness. B uses its functorial vector-bundle form after local trivialization; GL-equivariance of the tautological construction supplies gluing. This known Euler input is not the full adjunction/Hodge theorem.	Complete pinned statement and complete supplied proof read. The source itself omits the final exactness verification; that omission is not represented as a printed proof.	324f0d4eccc882a66628c24a329bc3689bfadece749400b868ce4d752e692f00	https://stacks.math.columbia.edu/tag/0FMH	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+0B3P	stacks@a04446e	divisors-lemma-conormal-effective-Cartier-divisor	source/stacks/source/divisors.tex	source/stacks/source/divisors.tex:2701-2707	source/stacks/source/divisors.tex:2709-2711	"\begin{lemma}
+\label{lemma-conormal-effective-Cartier-divisor}
+Let $S$ be a scheme and let $D \subset S$ be an effective Cartier divisor.
+Then the conormal sheaf is $\mathcal{C}_{D/S} = \mathcal{I}_D|_D =
+\mathcal{O}_S(-D)|_D$ and the normal sheaf is
+$\mathcal{N}_{D/S} = \mathcal{O}_S(D)|_D$.
+\end{lemma}"	For any effective Cartier divisor, its conormal is the restriction of the ideal line and its normal is the dual line. The equation-twist proposition identifies that ideal as pi^*M tensor O(-d). This lemma alone does not produce the relative equation or the cubic determinant formula.	Complete pinned statement and complete supplied proof read.	36651a1d1c977b51afa4fc44e09711e97801372301a2a763090d1f5d17cb5f81	https://stacks.math.columbia.edu/tag/0B3P	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+06AA	stacks@a04446e	morphisms-lemma-differentials-relative-immersion-smooth	source/stacks/source/morphisms.tex	source/stacks/source/morphisms.tex:7428-7439	source/stacks/source/morphisms.tex:7441-7452	"\begin{lemma}
+\label{lemma-differentials-relative-immersion-smooth}
+Let $i : Z \to X$ be an immersion of schemes over $S$.
+Assume that $Z$ is smooth over $S$. Then the
+canonical exact sequence
+$$
+0 \to \mathcal{C}_{Z/X} \to i^*\Omega_{X/S} \to \Omega_{Z/S} \to 0
+$$
+of
+Lemma \ref{lemma-differentials-relative-immersion}
+is short exact.
+\end{lemma}"	For an immersion Z into X over S with Z smooth over S, the conormal sequence is short exact. In B, X in the notation of this tag is P(E) and Z is the smooth cubic. The effective Cartier conormal and Euler determinant give the stated known specialization. Arbitrary equation-generator and nonsmooth top-differential maps are not asserted.	Complete pinned statement and complete supplied proof read.	2609ef10df87edc05541e672b57fbffe67367f413e3f776c4e7fba149f72ac68	https://stacks.math.columbia.edu/tag/06AA	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+062Y	stacks@a04446e	divisors-lemma-fibre-Cartier	source/stacks/source/divisors.tex	source/stacks/source/divisors.tex:4190-4213	source/stacks/source/divisors.tex:4215-4291	"\begin{lemma}
+\label{lemma-fibre-Cartier}
+Let $\varphi : X \to S$ be a flat morphism which is locally of finite
+presentation. Let $Z \subset X$ be a closed subscheme.
+Let $x \in Z$ with image $s \in S$.
+\begin{enumerate}
+\item If $Z_s \subset X_s$ is a Cartier divisor in a neighbourhood of $x$,
+then there exists an open $U \subset X$ and a
+relative effective Cartier divisor $D \subset U$ such that
+$Z \cap U \subset D$ and $Z_s \cap U = D_s$.
+\item If $Z_s \subset X_s$ is a Cartier divisor in a neighbourhood of $x$,
+the morphism $Z \to X$ is of finite presentation, and $Z \to S$ is flat at
+$x$, then we can choose $U$ and $D$ such that $Z \cap U = D$.
+\item If $Z_s \subset X_s$ is a Cartier divisor in a neighbourhood of $x$
+and $Z$ is a locally principal closed subscheme of $X$ in a neighbourhood
+of $x$, then we can choose $U$ and $D$ such that $Z \cap U = D$.
+\end{enumerate}
+In particular, if $Z \to S$ is locally of finite presentation and flat and
+all fibres $Z_s \subset X_s$ are effective Cartier divisors, then
+$Z$ is a relative effective Cartier divisor. Similarly, if $Z$
+is a locally principal closed subscheme of $X$ such that all fibres
+$Z_s \subset X_s$ are effective Cartier divisors, then
+$Z$ is a relative effective Cartier divisor.
+\end{lemma}"	The full three-part fibre-Cartier criterion assumes the ambient morphism flat and locally of finite presentation. Part(3) applies because P(E) is smooth over S, the equation is locally principal and every nonzero projective-space fibre equation is Cartier. It supplies flatness and an effective Cartier equation over an arbitrary base; no Noetherian assumption is inserted.	Complete pinned statement and complete supplied proof read.	36651a1d1c977b51afa4fc44e09711e97801372301a2a763090d1f5d17cb5f81	https://stacks.math.columbia.edu/tag/062Y	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+056Q	stacks@a04446e	divisors-lemma-relative-Cartier	source/stacks/source/divisors.tex	source/stacks/source/divisors.tex:3947-3959	source/stacks/source/divisors.tex:3961-3974	"\begin{lemma}
+\label{lemma-relative-Cartier}
+Let $f : X \to S$ be a morphism of schemes.
+Let $D \subset X$ be a closed subscheme.
+Assume
+\begin{enumerate}
+\item $D$ is an effective Cartier divisor, and
+\item $D \to S$ is a flat morphism.
+\end{enumerate}
+Then for every morphism of schemes $g : S' \to S$ the pullback
+$(g')^{-1}D$ is an effective Cartier divisor on $X' = S' \times_S X$
+where $g' : X' \to X$ is the projection.
+\end{lemma}"	An already effective Cartier divisor flat over the base remains an effective Cartier divisor after any base change. This is stability, not by itself the fibrewise existence criterion used in A; that criterion is062Y(3).	Complete pinned statement and complete supplied proof read.	36651a1d1c977b51afa4fc44e09711e97801372301a2a763090d1f5d17cb5f81	https://stacks.math.columbia.edu/tag/056Q	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+062T	stacks@a04446e	divisors-definition-relative-effective-Cartier-divisor	source/stacks/source/divisors.tex	source/stacks/source/divisors.tex:3979-3985		"\begin{definition}
+\label{definition-relative-effective-Cartier-divisor}
+Let $f : X \to S$ be a morphism of schemes.
+A {\it relative effective Cartier divisor} on $X/S$ is an
+effective Cartier divisor $D \subset X$ such that $D \to S$
+is a flat morphism of schemes.
+\end{definition}"	A relative effective Cartier divisor means an effective Cartier divisor that is flat over the base. The full surrounding warning was read. This definition prevents conflating a locally principal equation with a relative flat Cartier equation without the fibre condition.	Complete pinned definition/statement and the indicated surrounding setup read; no separate proof environment.	36651a1d1c977b51afa4fc44e09711e97801372301a2a763090d1f5d17cb5f81	https://stacks.math.columbia.edu/tag/062T	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+072T	stacks@a04446e	stacks-introduction-lemma-Weierstrass-smooth-cover	source/stacks/source/stacks-introduction.tex	source/stacks/source/stacks-introduction.tex:385-389	source/stacks/source/stacks-introduction.tex:391-431	"\begin{lemma}
+\label{lemma-Weierstrass-smooth-cover}
+The morphism $W \xrightarrow{(E_W, f_W, 0_W)} \mathcal{M}_{1, 1}$ is smooth
+and surjective.
+\end{lemma}"	The complete W=Spec Z[a1,a2,a3,a4,a6,1/Delta] to M_1,1 statement is a smooth-surjective Weierstrass presentation. It includes a marked section and weighted degree12. It is related classical context, not a full statement match for B or its no-section equation-weight deduction.	Complete pinned statement and complete supplied proof read.	f415523a007f2add0cac67301fce2110a8c75d7c918cfbc738be7457e41d8e55	https://stacks.math.columbia.edu/tag/072T	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29
+0BJF	stacks@a04446e	discriminant-lemma-discriminant	source/stacks/source/discriminant.tex	source/stacks/source/discriminant.tex:538-542	source/stacks/source/discriminant.tex:544-570	"\begin{lemma}
+\label{lemma-discriminant}
+Let $\pi : X \to Y$ be a morphism of schemes which is finite locally
+free. Then $\pi$ is \'etale if and only if its discriminant is empty.
+\end{lemma}"	For a finite locally free morphism, the determinant of the algebra trace pairing cuts out the nonetale discriminant. The full section setup and proof were read. A general projective hypersurface has positive relative dimension and is not finite; its integral homogeneous-form discriminant and equation/determinant twists are not this whole theorem.	Complete pinned statement and complete supplied proof read.	e9e8fe39b5cb42657a6b851634d370a169c8409166d1ea64174983e8d8cd007d	https://stacks.math.columbia.edu/tag/0BJF	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; /root/sa23_audit	2026-11-29

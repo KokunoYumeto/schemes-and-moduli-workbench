@@ -1,0 +1,11 @@
+{
+  "scope": "universal Weierstrass normalization; source-aware algebraic check",
+  "binary_resultant": "3*b2**3*b6 - 3*b2**2*b4**2 - 108*b2*b4*b6 + 96*b4**3 + 324*b6**2",
+  "normalized_disc_plus_classical_delta": 0,
+  "additional_factor": -1,
+  "integral_Weierstrass_discriminant": true,
+  "Fermat_Jacobian_equation": "Y^2 Z + Y Z^2 = X^3 - 7 Z^3",
+  "Fermat_Jacobian_delta": -19683,
+  "Fermat_divided_disc": 19683,
+  "result": "PASS"
+}

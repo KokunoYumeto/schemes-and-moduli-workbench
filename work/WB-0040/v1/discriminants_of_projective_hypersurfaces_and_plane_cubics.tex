@@ -1,0 +1,634 @@
+% Original exposition and specialized deductions, CC0-1.0.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=27mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array}
+\usepackage[authoryear,round]{natbib}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Cohomology and motives IV: schemes}
+\fancyhead[R]{\small XII. Hypersurface discriminants}
+\fancyfoot[C]{\thepage}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{0.25em}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Disc}{\operatorname{Disc}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Proj}{\operatorname{Proj}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\title{Discriminants of projective hypersurfaces\\
+and plane cubics, after Demazure and Mordant\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}\\[0.6em]
+\large Cohomology and motives IV: schemes, XII}
+\author{}
+\date{30 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Demazure's integral discriminant and Mordant's relative construction
+give the precise setting for two unsigned leaves in the Grothendieck
+archive on equations of hypersurfaces. We apply these known theorems
+to correct the proposed coefficient degree and record both the
+equation-line and determinant twists over an arbitrary base.
+A smooth conic in characteristic two shows why the universal
+normalization must precede specialization. For a smooth plane
+cubic, adjunction identifies the discriminant line with the twelfth
+power of the Hodge line and recovers the equation weight six in the
+archive's tangent-line convention. The statements retain the
+nonzero-fibre condition required by the smoothness interpretation.
+\end{abstract}
+
+\section{The discriminant line and the cubic equation}
+
+This twelfth paper of \emph{Cohomology and motives IV: schemes}
+returns from the local algebra of Papers IX--XI to equations in
+projective bundles. Unsigned notes in the Grothendieck archive,
+cote 23, scans 005--006, compute the equation weight of an elliptic
+cubic and propose a discriminant for a relative hypersurface
+\citep{ArchiveDiscriminants}. The cubic calculation is correct.
+The following leaf assigns the discriminant the coefficient degree
+$(r+1)(d-1)$ for degree-$d$ forms on projective $r$-space; the
+correct degree is $(r+1)(d-1)^r$. Ternary cubics distinguish the
+two expressions, whereas binary forms and quadrics do not.
+
+Throughout, rings are commutative with identity. We use the
+quotient convention
+\[
+ \mathbf P(E)=\Proj(\Sym E),\qquad
+ \pi^*E\longrightarrow\OO_{\mathbf P(E)}(1).
+\]
+For an invertible sheaf $L$, write $L^m=L^{\otimes m}$, with
+negative powers formed from the dual. Write $N=r+1$ for the
+number of homogeneous coordinates. For $N\geq1$ and $d\geq2$,
+put
+\begin{equation}\label{eq-exponents}
+ a_{N,d}=\frac{(d-1)^N-(-1)^N}{d},\qquad
+ D=N(d-1)^{N-1},\qquad w=d(d-1)^{N-1}.
+\end{equation}
+The symbol $\Disc$ always denotes Demazure's \emph{divided}
+discriminant, defined integrally in Section~\ref{sec-integral}.
+It is not the unnormalized resultant of the partial derivatives.
+
+\begin{samepage}
+\begin{maintheorem}[The known relative discriminant in quotient convention]
+\label{theorem-relative-discriminant}
+Let $S$ be a scheme, $E$ a locally free sheaf of constant rank
+$N\geq1$, $M$ an invertible sheaf, and
+$\varphi:M\to\Sym^dE$ a morphism, with $d\geq2$.
+Let $X\subset\mathbf P(E)$ be its equation locus. There is a
+canonical section
+\begin{equation}\label{eq-disc-line}
+ \delta_\varphi\in
+ \Gamma\bigl(S,M^{-D}\otimes(\det E)^w\bigr),
+\end{equation}
+whose scalar in local frames of $M$ and $E$ is the divided
+discriminant of the representing form. Its formation commutes
+with arbitrary base change.
+
+If $\varphi$ is an invertible subbundle inclusion, then $X\to S$
+is smooth if and only if $\delta_\varphi$ generates its line
+bundle at every point. Here subbundle means a locally split
+inclusion, equivalently that the form in every residue fibre
+is nonzero. No Noetherian hypothesis or inversion of $d$ is
+required.
+\end{maintheorem}
+\end{samepage}
+
+The formation assertion is Mordant's Definition and
+Proposition 6.2.7(1), expressed in the stated projective-bundle
+convention \citep[p.~89]{Mordant2024}. The smoothness assertion is
+the relative hypersurface specialization of Demazure's criterion,
+in the all-ring formulation of \citet[Proposition 2.3]{Saito2011}.
+Theorem~A specifies the line on which the corrected discriminant
+lives. A nonzero element of the base ring is not enough: it must
+be a unit locally, or equivalently nonzero in every residue field.
+This distinction is necessary when the base has several fibres
+or nilpotents.
+
+For plane cubics both exponents in \eqref{eq-disc-line} equal
+twelve. Their equality has a geometric interpretation.
+
+\begin{maintheorem}[Adjunction and the cubic Hodge line]
+\label{theorem-cubic-hodge-line}
+In Theorem~A, suppose $N=d=3$ and $\varphi$ is a subbundle
+inclusion. Write $p:X\to S$. Then the natural map
+$\OO_S\to p_*\OO_X$ is an isomorphism.
+If $p$ is smooth, the Hodge sheaf
+$\Lambda=p_*\Omega^1_{X/S}$ is invertible, and there is a
+canonical isomorphism
+\begin{equation}\label{eq-hodge-line}
+ \Lambda\simeq\det E\otimes M^{-1}.
+\end{equation}
+Thus the line in \eqref{eq-disc-line} is $\Lambda^{12}$.
+
+In the smooth case, suppose $E$ has a filtration with successive
+quotients $\OO_S,L^2,L^3$, where $L$ is invertible, and suppose
+an isomorphism $\Omega^1_{X/S}\simeq p^*L^{-1}$ is given.
+Then $M\simeq L^6$, $\Lambda\simeq L^{-1}$, and the
+discriminant line is $L^{-12}$. A section of $p$ is not required.
+\end{maintheorem}
+
+The last assertion verifies the calculation on scan 005 without
+assuming that pullback of line bundles is automatically injective:
+the equality $p_*\OO_X=\OO_S$ supplies the descent. The symbol
+$L$ there follows the tangent-line convention, so the Hodge line
+is its dual. The filtration itself is a hypothesis of this
+calculation; no construction of a Weierstrass presentation is
+being asserted.
+
+\subsection*{Credit and context}
+
+The integral normalization, its coefficient degree and its
+change-of-variables character are due to
+\citet[\S5, Lemma 11, Definition 4 and Propositions 11--12]{Demazure2012}.
+Mordant states the entire discriminant-line construction over an
+arbitrary scheme. These are known theorems, used here with their
+exact normalizations rather than reproved. The cubic Hodge
+calculation is a specialization of the Euler and conormal
+sequences, projective-space cohomology and the projection formula.
+The contribution of this paper is the explicit comparison of
+those results with the two archive leaves, including the
+counterexamples to the incorrect degree and to an unrestricted
+smoothness interpretation.
+
+The following table separates the assertions in the leaves
+from their mathematical resolution.
+\begin{center}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.27\textwidth}>{\raggedright\arraybackslash}p{0.65\textwidth}@{}}
+\toprule
+Archive assertion & Resolution and credit\\
+\midrule
+Cubic equation, scan~005 & Correct weight six; Theorem~B gives
+the full adjunction and descent calculation.\\[0.4em]
+Discriminant degree, scan~006 & The proposed degree is false in general;
+Demazure's degree is $(r+1)(d-1)^r$. Example~\ref{example-cubic-degree}
+gives twelve in place of six.\\[0.4em]
+Smoothness criterion, scan~006 & Correct for
+nonzero-fibre hypersurfaces with the divided integral
+discriminant; Theorem~A gives the full line and base scope.\\[0.4em]
+Equation ideal, scan~006 &
+The map is $\pi^*M\otimes\OO(-d)\to\OO$ in our convention.
+Proposition~\ref{proposition-equation-twist} verifies the sign;
+it does not decide the doubtful final glyph.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Saito's comparison with a Weierstrass equation also fixes a sign:
+in his compatible Jacobian normalization the divided cubic
+discriminant is the negative of the classical Weierstrass
+discriminant \citep[\S5.3]{Saito2011}. The line
+$\Lambda^{12}$ does not determine that sign.
+Among recent AI-produced treatments, Hua's edition of the archive
+gives the odd-rank quadratic half-discriminant and a ternary
+quadratic example \citep[cotes 77 and 70]{Hua2026}.
+Those are the quadratic specialization of the integral
+normalization used here. The present argument uses the published
+discriminant theorems and the explicit calculations below.
+
+\subsection*{Proof overview}
+
+The first issue is integral normalization: the partial-derivative
+resultant has a predictable integer content, which must be
+removed in the universal coefficient ring before any reduction
+of characteristic. The second is the distinction between
+rescaling an equation and changing projective coordinates.
+Their characters give two different tensor factors in the
+discriminant line. Mordant's theorem already carries out this
+global construction. The nonzero-fibre hypothesis makes the
+equation a relative effective Cartier divisor, where Saito's
+smooth-divisor criterion applies.
+
+For a cubic, the Euler sequence gives the determinant of the
+ambient cotangent bundle, and the conormal line removes the
+equation. The two degree-three twists cancel. Projective-space
+cohomology then identifies $p_*\OO_X$ with $\OO_S$, allowing
+the resulting line-bundle identity to descend to the base.
+The conic and cubic examples isolate the two mistakes that an
+uncorrected determinant or exponent would introduce.
+
+\section{The integral invariant and the relative criterion}
+\label{sec-integral}
+
+This section fixes the known invariant and translates its
+relative formulation into our convention. Let
+$U=\mathbf Z[c_\alpha:|\alpha|=d]$ and
+$F=\sum_{|\alpha|=d}c_\alpha X^\alpha$ in $N$ variables.
+Normalize the multivariate resultant by
+$\Res(X_1^{e_1},\ldots,X_N^{e_N})=1$.
+
+\begin{theorem}[Demazure's integral discriminant]
+\label{theorem-integral-discriminant}
+With \eqref{eq-exponents}, there is a primitive polynomial
+$\Disc_{N,d}\in U$ characterized by
+\begin{equation}\label{eq-divided-discriminant}
+ \Res(\partial_1F,\ldots,\partial_NF)
+   =d^{a_{N,d}}\Disc_{N,d}(F).
+\end{equation}
+The positive content of the left side is exactly $d^{a_{N,d}}$.
+For a degree-$d$ form $f$ over any ring $R$, evaluate this
+integral polynomial on its coefficients to define $\Disc(f)$.
+For $\lambda\in R$ and every $N\times N$ matrix $g$ over $R$,
+\[
+ \Disc(\lambda f)=\lambda^D\Disc(f),\qquad
+ \Disc(f\circ g)=\det(g)^w\Disc(f).
+\]
+Evaluation commutes with every ring homomorphism. Over a field,
+$\Disc(f)=0$ if and only if $f$ and all its partial derivatives
+have a common nonzero zero after a finite field extension.
+\end{theorem}
+
+These are precisely \citet[\S5, Lemma 11, Definition 4,
+Proposition 11(a)--(c),(e) and Proposition 12]{Demazure2012}.
+Equation~\eqref{eq-divided-discriminant} is imposed over $U$,
+where division by the positive content is unambiguous. Over a
+ring where $d$ is a zerodivisor, it is the resulting integral
+polynomial, not division in $R$, that defines $\Disc(f)$.
+The fixed resultant convention also fixes the sign.
+
+\begin{proof}[Convention specialization for Theorem~A]
+Mordant's Definition and Proposition 6.2.7(1) applies to a
+section of $\Sym^d(E_0^\vee)\otimes M_0$ and gives a section
+of $M_0^D\otimes(\det E_0)^{-w}$. Set
+$E_0=E^\vee$ and $M_0=M^{-1}$. The section is exactly
+$\varphi$, and the resulting line is
+$M^{-D}\otimes(\det E)^w$ as claimed. Its prescribed local
+coefficient polynomial is the integral polynomial in
+\eqref{eq-divided-discriminant}; polynomial evaluation gives
+arbitrary base-change compatibility.
+
+Suppose now that $\varphi$ is a subbundle. Its nonzero equation
+on each projective-space fibre is a nonzerodivisor wherever
+it vanishes. The fibrewise Cartier criterion therefore makes
+$X$ a relative effective Cartier divisor
+\citep[Tag 062Y, part (3)]{Stacks}. For $N\geq2$, trivialize
+$E$ and $M$ over an affine open of $S$ and apply
+\citet[Proposition 2.3]{Saito2011}: the local divided
+discriminant is a unit exactly when the equation defines a
+smooth divisor. This proves the asserted equivalence locally
+on $S$. When $N=1$, the subbundle map
+$M\to E^d$ is an isomorphism, so its equation locus in
+$\mathbf P(E)=S$ is empty. Demazure's Example 3 gives
+$\Disc(cX^d)=c$, a unit in each such frame, proving this
+remaining case.
+\end{proof}
+
+No assertion that the zero scheme of $\delta_\varphi$ is
+itself an effective Cartier divisor on an arbitrary base is
+implicit here. Its local coefficient may be a zerodivisor,
+or may vanish identically.
+
+\section{The equation twist and two diagnostic forms}
+
+This section records the elementary calculations that determine
+the signs, coefficient degree and characteristic-two behavior
+needed for the archive comparison.
+
+\begin{proposition}[The equation map has negative twist]
+\label{proposition-equation-twist}
+A map $\varphi:M\to\Sym^dE$ defines its equation through
+\[
+ \pi^*M\otimes\OO_{\mathbf P(E)}(-d)
+       \longrightarrow\OO_{\mathbf P(E)}.
+\]
+If $\varphi$ is a subbundle, this identifies its source with
+the ideal sheaf of $X$. On $\mathbf P^1_k$ over a field,
+$\Hom(\OO(1),\OO)=0$, whereas every nonzero linear form
+defines a nonzero map $\OO(-1)\to\OO$.
+\end{proposition}
+\begin{proof}
+Compose $\pi^*\varphi$ with the symmetric power of the
+tautological quotient $\pi^*E\to\OO(1)$. This gives
+$\pi^*M\to\OO(d)$; tensoring by $\OO(-d)$ gives the
+displayed map. Its image is the equation ideal by definition.
+In the subbundle case the relative Cartier assertion used in
+Theorem~A shows that the local equation is a nonzerodivisor,
+so the map is injective and identifies the ideal with its source.
+Finally,
+$\Hom(\OO(1),\OO)=H^0(\mathbf P^1_k,\OO(-1))=0$ by
+EGA~III, Proposition 2.1.12 \citep{EGAIIIone}, while a
+nonzero degree-one polynomial yields the stated negative-twist
+map by the same construction.
+\end{proof}
+
+\begin{example}[A smooth conic in characteristic two]
+\label{example-characteristic-two-conic}
+For $q=ax^2+by^2+cz^2+u xy+v xz+t yz$, one has
+\begin{equation}\label{eq-conic-discriminant}
+ \Disc(q)=4abc-at^2-bv^2-cu^2+uvt.
+\end{equation}
+In particular $x^2+yz$ over $\mathbf F_2$ is smooth and
+has divided discriminant $1$, although the resultant of
+its three partial derivatives is zero.
+\end{example}
+\begin{proof}
+The partial derivatives are linear forms with matrix
+\[
+ H=\begin{pmatrix}2a&u&v\\u&2b&t\\v&t&2c\end{pmatrix}.
+\]
+Their resultant is its determinant. Direct expansion gives
+\[
+ \det H=8abc-2at^2-2bv^2-2cu^2+2uvt.
+\]
+For $N=3,d=2$, the exponent $a_{N,d}$ in
+\eqref{eq-divided-discriminant} is one. Dividing this
+integer polynomial by two proves \eqref{eq-conic-discriminant};
+this is also Demazure's Example 6. On specializing to
+$x^2+yz$, the integral divided value is $-1$, which becomes
+$1$ over $\mathbf F_2$. The partial derivatives in
+characteristic two are $0,z,y$. A common zero of the equation
+and these derivatives over any field extension has
+$y=z=0$ and then $x^2=0$, hence $x=0$. There is no critical
+projective point, so the conic is smooth by Theorem~A.
+Its partial-derivative resultant is zero because its first
+partial derivative is zero.
+\end{proof}
+
+\begin{example}[The coefficient degree of a plane cubic]
+\label{example-cubic-degree}
+For $f_\lambda=\lambda(x^3+y^3+z^3)$ over
+$\mathbf Q[\lambda]$,
+\[
+ \Res(\partial_x f_\lambda,\partial_y f_\lambda,
+                 \partial_z f_\lambda)=3^{12}\lambda^{12},
+ \qquad
+ \Disc(f_\lambda)=3^9\lambda^{12}.
+\]
+Consequently the proposed coefficient degree six on scan 006
+is false; the degree is twelve.
+\end{example}
+\begin{proof}
+The three partial derivatives are $3\lambda x^2$,
+$3\lambda y^2$ and $3\lambda z^2$. The resultant has degree
+four in each of these three scalar coefficients, so its
+normalized monomial value is $(3\lambda)^{12}$; equivalently
+this is Demazure's \S5, Example 1. Formula
+\eqref{eq-exponents} gives $a_{3,3}=(2^3+1)/3=3$, and division
+by $3^3$ gives the displayed divided discriminant. A
+homogeneous coefficient polynomial of degree six with
+nonzero value at $f_1$ would instead scale as $\lambda^6$,
+which is incompatible with this identity.
+\end{proof}
+
+The parameter value $\lambda=0$ is used only for the
+polynomial-degree comparison. The equation is not a
+subbundle family over the whole affine parameter line.
+On its open set $\lambda\ne0$ it is a smooth cubic family.
+
+\section{Adjunction and the Hodge line}
+
+This section proves Theorem~B by specializing the standard
+exact sequences, with the base descent included.
+Since the cubic equation is a relative effective Cartier
+divisor, Proposition~\ref{proposition-equation-twist} gives
+\begin{equation}\label{eq-cubic-ideal}
+ 0\longrightarrow\pi^*M\otimes\OO(-3)
+  \longrightarrow\OO_{\mathbf P(E)}
+  \longrightarrow i_*\OO_X\longrightarrow0,
+\end{equation}
+where $i:X\hookrightarrow\mathbf P(E)$.
+EGA~III, Proposition 2.1.15, applied with projective
+relative dimension two, gives
+\[
+ \pi_*\OO=\OO_S,\qquad
+ \pi_*\OO(-3)=0,\qquad R^1\pi_*\OO(-3)=0.
+\]
+These formulas hold over an arbitrary ring, as in
+Proposition 2.1.12 of the same source; see also
+\citet[Tag 01XT]{Stacks}. The projection formula with the
+invertible sheaf $M$ \citep[Tag 01E8]{Stacks} therefore
+shows, by applying $\pi_*$ to \eqref{eq-cubic-ideal}, that
+the natural map $\OO_S\to p_*\OO_X$ is an isomorphism.
+Smoothness of $p$ has not been used in this step.
+
+Assume now that $p$ is smooth. The relative Euler sequence
+in quotient convention is
+\[
+ 0\longrightarrow\Omega^1_{\mathbf P(E)/S}
+ \longrightarrow\pi^*E\otimes\OO(-1)
+ \longrightarrow\OO\longrightarrow0.
+\]
+It is the functorial projective-bundle form of
+\citet[Tag 0FMH]{Stacks}. On the graded algebra $\Sym E$,
+relative differentials of degree-one generators transform
+by the frame matrix. Hence the Euler maps and their
+sheafified kernels glue. Taking the determinant gives
+\begin{equation}\label{eq-ambient-canonical}
+ \det\Omega^1_{\mathbf P(E)/S}
+       \simeq\pi^*\det E\otimes\OO(-3).
+\end{equation}
+The conormal line of the cubic is
+$p^*M\otimes\OO_X(-3)$
+\citep[Tag 0B3P]{Stacks}. Smoothness of $X/S$ makes
+the conormal sequence short exact
+\citep[Tag 06AA]{Stacks}:
+\[
+ 0\longrightarrow p^*M\otimes\OO_X(-3)
+ \longrightarrow i^*\Omega^1_{\mathbf P(E)/S}
+ \longrightarrow\Omega^1_{X/S}\longrightarrow0.
+\]
+Here the last term has rank one, since a nonzero smooth
+cubic in a projective plane has relative dimension one.
+Taking determinants and using \eqref{eq-ambient-canonical}
+therefore yields
+\begin{equation}\label{eq-cubic-adjunction}
+ \Omega^1_{X/S}\simeq p^*(\det E\otimes M^{-1}).
+\end{equation}
+The projection formula and $p_*\OO_X=\OO_S$ give
+\eqref{eq-hodge-line}. Since $D=w=12$, this also identifies
+the discriminant line with $\Lambda^{12}$.
+
+Finally, the indicated filtration gives
+$\det E\simeq L^{2+3}=L^5$. Push the specified
+isomorphism $\Omega^1_{X/S}\simeq p^*L^{-1}$ forward
+and apply the projection formula once more. It follows that
+\[
+ \det E\otimes M^{-1}\simeq L^{-1},
+ \qquad M\simeq L\otimes\det E\simeq L^6.
+\]
+Consequently $\Lambda\simeq L^{-1}$ and the
+discriminant line is $L^{-12}$. This proves all of
+Theorem~B.
+
+\begin{remark}[Comparison with the classical Weierstrass sign]
+\label{remark-weierstrass-sign}
+For the Jacobian Weierstrass equation associated with a
+ternary cubic in Saito's conventions, his \S5.3 gives
+$\Disc(F)=-\Delta$, where $\Delta$ is the classical
+Weierstrass discriminant. In particular the Fermat cubic
+has $\Disc(F)=3^9$ and the associated $\Delta=-3^9$.
+There is no further numerical factor in that comparison.
+We keep the divided-discriminant sign throughout; the
+identification with $\Lambda^{12}$ alone does not choose it.
+This is a known comparison, not an additional theorem here.
+\end{remark}
+
+\section{Boundary cases and remaining questions}
+
+This section specifies the exact boundary of the smoothness
+claim and the documentary questions left by the leaves.
+
+\begin{example}[The zero equation]
+\label{example-zero-equation}
+Let $S$ be nonempty and let $\varphi=0$ in Theorem~A.
+Then $X=\mathbf P(E)$ is smooth over $S$, but
+$\delta_\varphi=0$ and does not generate its line.
+\end{example}
+\begin{proof}
+The ideal of the zero equation is zero, so its equation
+locus is the ambient projective bundle, which is smooth.
+The polynomial $\Disc$ is homogeneous of positive
+coefficient degree $D$, and hence evaluates to zero at
+the zero form. On a nonempty base the zero section does
+not generate an invertible sheaf.
+\end{proof}
+
+This also explains the qualification needed in the
+smoothness sentence following Mordant's formation
+theorem \citep[Definition and Proposition 6.2.7(2)]{Mordant2024}:
+if it is read for arbitrary sections, it requires the
+nonzero-fibre hypothesis or the smooth-divisor formulation.
+The formation assertion in part (1) remains valid for
+every section. In the archive, forms are parametrized
+projectively, which already supplies their nonzero-fibre
+condition.
+
+\begin{samepage}
+\begin{proposition}[Linear forms and one-variable forms]
+\label{proposition-boundary-ranks}
+A subbundle inclusion $M\hookrightarrow E$ defining a
+degree-one equation cuts out a smooth relative hyperplane;
+the corresponding discriminant invariant may be taken to
+be $1$. For rank $N=1$ and degree $d\geq2$, a subbundle
+inclusion $M\hookrightarrow E^d$ has empty equation locus
+and generating divided discriminant.
+\end{proposition}
+\begin{proof}
+A degree-one subbundle can locally be made the first
+coordinate line of $E$. Its equation is then $X_1=0$,
+which defines $\mathbf P^{N-2}_S$ when $N\geq2$ and
+the empty scheme when $N=1$. Thus every such equation
+is smooth and the singular parameter locus is empty;
+the constant $1$ is the invariant for this case.
+For $N=1,d\geq2$, the map between invertible sheaves
+is an isomorphism. In local frames its form is $cX^d$
+with $c$ a unit; Demazure's Example 3 gives
+$\Disc(cX^d)=c$. This proves the second assertion.
+\end{proof}
+\end{samepage}
+
+No unresolved mathematical step remains in the two
+archive claims as formulated here. The working hand of
+the unsigned leaves and the doubtful final twist glyph
+are documentary questions. The negative twist proved
+above is not an emendation of that glyph. The statements
+also make no assertion about multiplicities of the
+discriminant on a singular base or about constructing
+the assumed cubic filtration.
+
+\subsection*{Method and records}
+
+The mathematics and text are AI-produced by GPT-6 Astra
+(OpenAI), ChatGPT Pro mode, on 29 November 2026. Checks
+by the same model included a separate reconstruction
+of the main statements before exposure to their proofs,
+source comparison, and symbolic calculations. Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic)
+at effort max read every proof and every page and recomputed the
+examples; the citations of EGA~III were checked against the French
+edition of the EGA, FGA and SGA site
+\url{https://kokunoyumeto.github.io/ega-fga-sga/}. No human
+or formal verification of this paper is claimed.
+The \emph{Discriminant normalization checks} program
+and its computation records are available through the
+\href{\workbenchurl}{Schemes and Moduli Workbench}.
+The \href{\recordurl}{Mathematics Workbenches} provide
+the permanent record address for this series.
+The exposition and deductions in this paper are
+dedicated to the public domain under CC0 1.0.
+
+\begingroup
+\small
+\setlength{\bibsep}{2pt}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\begin{thebibliography}{7}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Demazure(2012)]{Demazure2012}
+Michel Demazure.
+\newblock R\'{e}sultant, discriminant.
+\newblock \emph{L'Enseignement Math\'{e}matique}, 58\penalty0 (3--4):\penalty0
+  333--373, 2012.
+\newblock \doi{10.4171/LEM/58-3-5}.
+\newblock URL \url{https://ems.press/content/serial-article-files/44241}.
+
+\bibitem[Grothendieck and Dieudonn{\'e}(1961)]{EGAIIIone}
+Alexander Grothendieck and Jean Dieudonn{\'e}.
+\newblock {\'E}l{\'e}ments de g{\'e}om{\'e}trie alg{\'e}brique. {III}:
+  {\'E}tude cohomologique des faisceaux coh{\'e}rents, premi{\`e}re partie.
+\newblock \emph{Publications Math{\'e}matiques de l'IH{\'E}S}, 11:\penalty0
+  5--167, 1961.
+\newblock URL \url{https://www.numdam.org/item/PMIHES_1961__11__5_0/}.
+
+\bibitem[Hua(2026)]{Hua2026}
+Michel Hua.
+\newblock {\'E}nonc{\'e}s des notes de travail de {Grothendieck}
+  d{\'e}montr{\'e}s en {Lean} 4, et questions ouvertes.
+\newblock Hexagon:2611.00125v3, 2026.
+\newblock URL \url{https://hexagonmath.org/2611.00125v3}.
+\newblock November; cote 77, odd-rank half-discriminant, and cote 70,
+  icosahedral quadric.
+
+\bibitem[{Montpellier Grothendieck Archive}(n.d.)]{ArchiveDiscriminants}
+{Montpellier Grothendieck Archive}.
+\newblock Notes on equations of hypersurfaces and their discriminants.
+\newblock Montpellier mathematical archive, cote 23, n.d.
+\newblock URL \url{https://grothendieck.umontpellier.fr/23.pdf}.
+\newblock Unsigned leaves, working hand unconfirmed; scans 005--006; manuscript
+  footer pages 4--5.
+
+\bibitem[Mordant(2024)]{Mordant2024}
+Thomas Mordant.
+\newblock Griffiths heights and pencils of hypersurfaces.
+\newblock arXiv:2212.11019v3, 2024.
+\newblock URL \url{https://arxiv.org/abs/2212.11019v3}.
+\newblock 20 December.
+
+\bibitem[Saito(2011)]{Saito2011}
+Takeshi Saito.
+\newblock The discriminant and the determinant of a hypersurface of even
+  dimension.
+\newblock arXiv:1110.1717v2, 2011.
+\newblock URL \url{https://arxiv.org/abs/1110.1717v2}.
+
+\bibitem[{The Stacks Project Authors}(2026)]{Stacks}
+{The Stacks Project Authors}.
+\newblock {The Stacks Project}, 2026.
+\newblock URL \url{https://stacks.math.columbia.edu}.
+
+\end{thebibliography}
+\endgroup
+\end{document}

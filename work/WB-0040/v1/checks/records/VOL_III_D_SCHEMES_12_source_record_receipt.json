@@ -1,0 +1,100 @@
+{
+  "recorded_at": "2026-11-29T22:35:36.052684+00:00",
+  "source_files": {
+    "attached_discriminant_section": {
+      "path": "source/returns/RESEARCH_SA23/RESEARCH_SA23/sections/geometry_E.tex",
+      "bytes": 6713,
+      "sha256": "3a7130f3827d15225464e54631246c7cc42af95e99fb0ed336b4800d7fc930fa"
+    },
+    "archive005_transcription": {
+      "path": "source/his_text/23/23_scan005.tex",
+      "bytes": 1846,
+      "sha256": "3e30301586a55e13f75ab58d75d8e0d9c74900bcea2bff2c02d0946f268e62c7"
+    },
+    "archive006_transcription": {
+      "path": "source/his_text/23/23_scan006.tex",
+      "bytes": 2063,
+      "sha256": "6b1e3875aa9a9add751456f4ddb68d99b302cdb6da9b00e1175b1f9d6ee3b782"
+    },
+    "original_archive_pdf": {
+      "path": "research_cache/paper09/Grothendieck_cote23.pdf",
+      "bytes": 38145060,
+      "sha256": "4e34450a12349194215f837a7d683c4fc45255ebd60a69ffa09dd5ff12420a6c"
+    },
+    "Demazure_publisher_pdf": {
+      "path": "research_cache/paper12/Demazure2012.pdf",
+      "bytes": 433529,
+      "sha256": "6f0508d7c1a0d4e6c64eeb79fd1d9ae8116e72d863bc1683b4e64267ea225461"
+    },
+    "Saito_original_tex": {
+      "path": "research_cache/paper12/Saito1110.1717v2/main.tex",
+      "bytes": 59415,
+      "sha256": "2b9575d98db7e3aeecd6170b394bf916bebcd76b302e053194f99a66ea383efc"
+    },
+    "Mordant_original_tex": {
+      "path": "research_cache/paper12/Mordant2212.11019v3/main.tex",
+      "bytes": 335059,
+      "sha256": "5aef17fb99e95849c5661b13dc564901bedb6f8eb365f17d386a47c772b9440e"
+    },
+    "EGA_III_projective_cohomology": {
+      "path": "source/latex_sources/EGA_FR/source/ega3/ega3-2.tex",
+      "bytes": 73476,
+      "sha256": "400612eb3cc7f564ac8f1ad2701c2b42f7c91c29398539c01ad8c0284d9f9c59"
+    },
+    "Stacks_Euler": {
+      "path": "source/stacks/source/derham.tex",
+      "bytes": 236881,
+      "sha256": "324f0d4eccc882a66628c24a329bc3689bfadece749400b868ce4d752e692f00"
+    },
+    "Stacks_conormal": {
+      "path": "source/stacks/source/morphisms.tex",
+      "bytes": 602810,
+      "sha256": "2609ef10df87edc05541e672b57fbffe67367f413e3f776c4e7fba149f72ac68"
+    },
+    "Stacks_Cartier": {
+      "path": "source/stacks/source/divisors.tex",
+      "bytes": 383637,
+      "sha256": "36651a1d1c977b51afa4fc44e09711e97801372301a2a763090d1f5d17cb5f81"
+    },
+    "Stacks_projective_cohomology": {
+      "path": "source/stacks/source/coherent.tex",
+      "bytes": 321300,
+      "sha256": "d18d3d9a08988d3094be0b36bf7e4db743f86f9b808d08cf500d0e74c13fb407"
+    },
+    "Stacks_projection": {
+      "path": "source/stacks/source/cohomology.tex",
+      "bytes": 533814,
+      "sha256": "c7f3fc4d0f8b1ec61d85a2a61b6d5bf685e206e0c5afb40e3b04c4d2710b89d2"
+    },
+    "Hua_source_archive": {
+      "path": "research_cache/paper11/Hexagon2611.00125v3.zip",
+      "bytes": 2016352,
+      "sha256": "d4daedc47b2537c89d6464a10e638d4ec66a004e0257e43a3684e925727ea748"
+    },
+    "statement_only_packet": {
+      "path": "checks/records/VOL_III_D_SCHEMES_12_statement_only_packet.md",
+      "bytes": 5045,
+      "sha256": "eb1d466a0298e234d545fd8ff146394211128b0b1a775a834d54f9f5cf322a1b"
+    },
+    "blind_original": {
+      "path": "checks/records/discriminant_blind/VOL_III_D_SCHEMES_12_original_reconstruction.md",
+      "bytes": 28689,
+      "sha256": "0b12b5c88d7159b6506ee54e92051b172833220e78c7912b176e381cad04aed5"
+    }
+  },
+  "root_reading_record": "checks/records/VOL_III_D_SCHEMES_12_root_source_reading.md",
+  "root_reading_sha256": "8d934379bd0c3b5f2928e20584e4321b548d25b7c871a36a3dc08d6a05404cae",
+  "own_program_copies": [
+    {
+      "source": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER12_COMPUTATION_CHECKS.py",
+      "path": "checks/code/VOL_III_D_SCHEMES_discriminant_checks.py",
+      "sha256": "4bf42098f812fd4768095529603deace727b192d2fc97db6cfc415ce8b976602"
+    },
+    {
+      "source": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER12_WEIERSTRASS_CHECK.py",
+      "path": "checks/code/VOL_III_D_SCHEMES_weierstrass_sign_check.py",
+      "sha256": "687d892e7905f961d27813474f6992bdefdb8d5043a78f6cee3c3eeef18d884e"
+    }
+  ],
+  "scope": "Recorded actual readings; no new execution, page viewing, blind exposure or publication completion asserted by this script."
+}

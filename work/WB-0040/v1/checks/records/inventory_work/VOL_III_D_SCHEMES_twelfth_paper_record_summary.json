@@ -1,0 +1,143 @@
+{
+  "paper": "paper/VOL_III_D_SCHEMES_12_discriminants.tex",
+  "source_sha256": "8234a0ca80deb37e666e05a8aa45ca5a317b80c72730fd53ba8714c44836fe09",
+  "bibliography_sha256": "5e5ec860cd2ab4f7ea7daaf80a05b007a423cc120d972a44e29769c5870b335c",
+  "units": 9,
+  "source_identities": 14,
+  "qualified_note_occurrences": 10,
+  "exclusions": 21,
+  "whole_same_links": 1,
+  "stacks_comparisons": 13,
+  "valid_section_locators": 3,
+  "bucket_indexed_declarations_read": 74,
+  "original_placement_rows_decided": 1,
+  "current_check_events": 78,
+  "imported_ega_source_events": 22,
+  "imported_ega_review_events": 7,
+  "imported_root_events": 9,
+  "parent_visual_event": 1,
+  "imported_independent_worker_events": 3,
+  "own_unit_review_events": 9,
+  "own_identity_events": 14,
+  "own_stacks_reading_events": 13,
+  "stacks_errata_added": 0,
+  "stacks_errata_through_paper12": 11,
+  "inventory_input_sha256": "c636c1f57d81da1d1b476b2c4c77755fbe48555ea79937b07f4ea92574f7ece6",
+  "inventory_rows": 7678,
+  "unit_build": {
+    "paper": "verify_paper12_units.tex",
+    "command": "latexmk -pdf -interaction=nonstopmode -halt-on-error -g verify_paper12_units.tex",
+    "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+    "task_local_cache_repair": true,
+    "exit_code": 0,
+    "pdf_exists": true,
+    "overfull_pt": [],
+    "overfull_above_2pt": 0,
+    "unresolved_references_or_citations": false,
+    "source_sha256": "8234a0ca80deb37e666e05a8aa45ca5a317b80c72730fd53ba8714c44836fe09",
+    "bibliography_sha256": "5e5ec860cd2ab4f7ea7daaf80a05b007a423cc120d972a44e29769c5870b335c",
+    "unit_sha256": {
+      "theorem-relative-discriminant": "bc8b7780a4c0be38c61746633f88dca5dfab35e78adea1893f7ff48f5b47b978",
+      "theorem-cubic-hodge-line": "4c88c612a1901b6da93a7fb9909e95351aaacd668d6cd491dec4ee9dd87d214a",
+      "theorem-integral-discriminant": "f3a5a77ead8da0259fb97c78d4da479f1a8091aeccbf5525fd782d6713c566d1",
+      "proposition-equation-twist": "22199cf45994b173fa47c016e0f0cc8bfcef68ae1fac310b18ee057868f7f881",
+      "example-characteristic-two-conic": "0a583ae39d33ff7c3dadc0a9be8fb2b36eb7e089055e5210053190e12a886a37",
+      "example-cubic-degree": "327b669b4d2fe5d8c05a313828fed62e1f7fecf928a336965cf8571983a7f6ab",
+      "remark-weierstrass-sign": "8eaece4628d8e02a9554b1227dfc4e01a2b75a490a6e3069a2b6ab4d1b830535",
+      "example-zero-equation": "51b43c5f1580f93e1106f3a25df6cb170e88d5d1876576703b1894044bc75416",
+      "proposition-boundary-ranks": "7c8bf0f7c0f577205f1272c0dd97f0c86ba89b675982431c2a02bd73fcf86238"
+    },
+    "harness": "work/unit_checks/paper12/verify_paper12_units.tex",
+    "harness_sha256": "2d75a54896b1a4459ac0ff4e6e8d26c3f72f38d2a39bbf6f6ada9258ba34b72f",
+    "pdf_sha256": "61be0cb314e3e8e4c0b5acc8cedeef675800cbef38bdec54a630c37f07e0aea0",
+    "native_format": "Standard theorem/remark/proof environments; one label per unit, at most80 columns, no paper macros, closed chapter labels, dependency-safe order.",
+    "initial_environment_failure": "A direct latexmk invocation could not find the distribution pdflatex format. The successful build reused the already prepared task-local TeX cache via VOL_III_D_SCHEMES_build.py; no manuscript or mathematical repair was needed.",
+    "review_scope": "All nine complete generated texts and targeted final changes read; native compilation checked. No page-image inspection of this verification harness is claimed by the integrator."
+  },
+  "central_integration": "complete",
+  "gate": {
+    "recorded_at": "2026-11-29T22:43:11.719959+00:00",
+    "paper": "XII",
+    "publication_gate": "PASS",
+    "pages": 7,
+    "units": 9,
+    "tex_sha256": "8234a0ca80deb37e666e05a8aa45ca5a317b80c72730fd53ba8714c44836fe09",
+    "pdf_sha256": "dd2d97797809fc1b082437169ec678a84618e6727a530f13ac1622f942e7a604",
+    "bibliography_sha256": "5e5ec860cd2ab4f7ea7daaf80a05b007a423cc120d972a44e29769c5870b335c",
+    "independent_record_sha256": "0b12b5c88d7159b6506ee54e92051b172833220e78c7912b176e381cad04aed5",
+    "independent_self_audit_sha256": "26b801be68b0ccd1641c71024234199a27a350e1ab87515d5b150eaa813b5345",
+    "review_sha256": "1136ee6624578e3d97862638d9e66c6b7c51e66f24dd80865f11e3d0523b884b",
+    "final_pages_actually_viewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "whole_same_identity_count": 1,
+    "source_identity_rows_read": 14,
+    "Stacks_scope_comparisons_read": 13
+  },
+  "ega_source_files": [
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_CHECKS_PAPER12_SOURCE_CREDIT.tsv",
+      "sha256": "cd85a9bccea71c5d823589b7a28e8eccd517e597064ead02680a55adc12d25fc",
+      "rows": 22
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_CHECKS_PAPER12_REVIEW.tsv",
+      "sha256": "5f39ae494257b1a329a2f25e97082edca5a439e26eb261341e266693bfc7d751",
+      "rows": 7
+    }
+  ],
+  "blind_imports": [
+    {
+      "event_id": "CE-VOL-III-D-12-BLIND-ORIGINAL",
+      "path": "checks/records/discriminant_blind/VOL_III_D_SCHEMES_12_original_reconstruction.md",
+      "sha256": "0b12b5c88d7159b6506ee54e92051b172833220e78c7912b176e381cad04aed5",
+      "applicable_units": [
+        "theorem-relative-discriminant",
+        "theorem-cubic-hodge-line",
+        "proposition-equation-twist",
+        "example-characteristic-two-conic",
+        "example-cubic-degree",
+        "example-zero-equation",
+        "proposition-boundary-ranks"
+      ],
+      "scope": "One preserved same-model statement-only reconstruction of A,B and the supplied equation-twist, conic, cubic-degree, zero-equation and boundary assertions. Demazure integral theorem was a granted known input; its proof and attribution are not independently reconstructed. The known Saito Weierstrass-sign assertion was not in the packet. Only the packet was opened before sealing; no target or external proof exposure."
+    },
+    {
+      "event_id": "CE-VOL-III-D-12-BLIND-SELF-AUDIT",
+      "path": "checks/records/discriminant_blind/VOL_III_D_SCHEMES_12_independent_self_audit.md",
+      "sha256": "26b801be68b0ccd1641c71024234199a27a350e1ab87515d5b150eaa813b5345",
+      "applicable_units": [
+        "theorem-relative-discriminant",
+        "theorem-cubic-hodge-line",
+        "proposition-equation-twist",
+        "example-characteristic-two-conic",
+        "example-cubic-degree",
+        "example-zero-equation",
+        "proposition-boundary-ranks"
+      ],
+      "scope": "One same-worker revisit of the preserved reconstruction. After preservation the worker opened Stacks01XS,00T7 and0FMH and saw search snippets/proof fragments; this audit is not externally proof-blind. No target manuscript or source proof was opened. The degree-one constant is explicitly a separate convention. This is not a second independent reconstruction."
+    },
+    {
+      "event_id": "CE-VOL-III-D-12-BLIND-EXACT-CALCULATION",
+      "path": "checks/records/discriminant_blind/VOL_III_D_SCHEMES_12_independent_calculation_results.json",
+      "sha256": "933689796f9d2f8a1a48a78f501682eea93539a2ba91b93e9d347342d587c06e",
+      "applicable_units": [
+        "theorem-cubic-hodge-line",
+        "example-characteristic-two-conic",
+        "example-cubic-degree"
+      ],
+      "scope": "Actual separate exact computation at22:33:24.526083UTC: integral quadratic determinant, its F2 specialization, diagonal Macaulay exponent calculation, Fermat scaling and eight integral Cech support patterns. Background-source exposure had occurred after original preservation. These finite calculations do not mechanically prove the general discriminant theorem or sheaf arguments."
+    }
+  ],
+  "unit_records_total": 146,
+  "inventory_output_sha256": "64f01a18b4709efff4084d8c2213df13ad9eeee6c5cc7fadb6a0ca4f6185b2ed",
+  "stacks_errata_sha256_unchanged": "f5e9f33c24071a32b36138af92de2ea6b90bf4eba39ade86482c8eb3135a0a19",
+  "current_events_total": 989,
+  "crosswalk_total": 146
+}

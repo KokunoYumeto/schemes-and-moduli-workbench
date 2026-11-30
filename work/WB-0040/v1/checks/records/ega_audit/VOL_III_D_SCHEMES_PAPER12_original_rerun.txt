@@ -1,0 +1,14 @@
+Universal ternary quadratic divided discriminant: 4*a*b*c - a*f**2 - b*e**2 - c*d**2 + d*e*f
+Characteristic-two example: q=x^2+y*z
+Naive Hessian determinant over Z: -2
+Divided discriminant over Z: -1
+Chart x=1, singular-locus Groebner basis over F_2: [1]
+Chart y=1, singular-locus Groebner basis over F_2: [1]
+Chart z=1, singular-locus Groebner basis over F_2: [1]
+All three affine charts have empty geometric singular locus.
+Plane Fermat cubic: Res(partials of lam*(x^3+y^3+z^3)) = 531441*lam**12
+Normalization divisor: 27
+Divided discriminant: 19683*lam**12
+Coefficient scaling degree: 12
+Original proposed degree: 6
+Elapsed seconds: 0.04852979399947799

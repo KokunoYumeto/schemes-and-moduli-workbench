@@ -1,0 +1,247 @@
+{
+  "volume": "VOL_III_D_SCHEMES",
+  "paper": "XII",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed by the runtime",
+  "checked_at_utc": "2026-11-29T22:33:24.526083+00:00",
+  "python_version": "3.12.14",
+  "sympy_version": "1.14.0",
+  "ternary_quadratic": {
+    "hessian_determinant": "8*a*b*c - 2*a*t**2 - 2*b*v**2 - 2*c*u**2 + 2*t*u*v",
+    "discriminant": "4*a*b*c - a*t**2 - b*v**2 - c*u**2 + t*u*v",
+    "determinant_equals_twice_discriminant": true,
+    "x_squared_plus_yz_disc_over_Z": -1,
+    "x_squared_plus_yz_disc_mod_2": 1,
+    "derivative_resultant_mod_2": 0
+  },
+  "ternary_cubic": {
+    "macaulay_matrix_size": 15,
+    "numerator_scalar_counts": [
+      6,
+      5,
+      4
+    ],
+    "extraneous_scalar_counts": [
+      2,
+      1,
+      0
+    ],
+    "diagonal_resultant": "alpha**4*beta**4*gamma**4",
+    "fermat_derivative_resultant": "531441*lambda**12",
+    "content_divisor": 27,
+    "fermat_discriminant": "19683*lambda**12",
+    "lambda_degree": 12
+  },
+  "cech_support_checks": [
+    {
+      "negative_support": [],
+      "term_ranks": [
+        3,
+        3,
+        1
+      ],
+      "differential_ranks": [
+        2,
+        1
+      ],
+      "smith_nonzero_entries": [
+        [
+          1,
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "cohomology_ranks": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "negative_support": [
+        0
+      ],
+      "term_ranks": [
+        1,
+        2,
+        1
+      ],
+      "differential_ranks": [
+        1,
+        1
+      ],
+      "smith_nonzero_entries": [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "cohomology_ranks": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "negative_support": [
+        1
+      ],
+      "term_ranks": [
+        1,
+        2,
+        1
+      ],
+      "differential_ranks": [
+        1,
+        1
+      ],
+      "smith_nonzero_entries": [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "cohomology_ranks": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "negative_support": [
+        0,
+        1
+      ],
+      "term_ranks": [
+        0,
+        1,
+        1
+      ],
+      "differential_ranks": [
+        0,
+        1
+      ],
+      "smith_nonzero_entries": [
+        [],
+        [
+          1
+        ]
+      ],
+      "cohomology_ranks": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "negative_support": [
+        2
+      ],
+      "term_ranks": [
+        1,
+        2,
+        1
+      ],
+      "differential_ranks": [
+        1,
+        1
+      ],
+      "smith_nonzero_entries": [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "cohomology_ranks": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "negative_support": [
+        0,
+        2
+      ],
+      "term_ranks": [
+        0,
+        1,
+        1
+      ],
+      "differential_ranks": [
+        0,
+        1
+      ],
+      "smith_nonzero_entries": [
+        [],
+        [
+          1
+        ]
+      ],
+      "cohomology_ranks": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "negative_support": [
+        1,
+        2
+      ],
+      "term_ranks": [
+        0,
+        1,
+        1
+      ],
+      "differential_ranks": [
+        0,
+        1
+      ],
+      "smith_nonzero_entries": [
+        [],
+        [
+          1
+        ]
+      ],
+      "cohomology_ranks": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "negative_support": [
+        0,
+        1,
+        2
+      ],
+      "term_ranks": [
+        0,
+        0,
+        1
+      ],
+      "differential_ranks": [
+        0,
+        0
+      ],
+      "smith_nonzero_entries": [
+        [],
+        []
+      ],
+      "cohomology_ranks": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "all_assertions_passed": true
+}

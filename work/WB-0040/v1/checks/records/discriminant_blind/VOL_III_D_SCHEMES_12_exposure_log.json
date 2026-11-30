@@ -1,0 +1,70 @@
+{
+  "volume": "VOL_III_D_SCHEMES",
+  "paper": "XII",
+  "worker": "discriminant_blind",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed by the runtime",
+  "original_sealed_at_utc": "2026-11-29T22:29:44.276734+00:00",
+  "original_sha256": "0b12b5c88d7159b6506ee54e92051b172833220e78c7912b176e381cad04aed5",
+  "before_preservation": {
+    "read_sources": [
+      "checks/records/VOL_III_D_SCHEMES_12_statement_only_packet.md"
+    ],
+    "other_read_material": "This worker's own newly written original file, clock results, and preservation metadata.",
+    "target_proof_exposure": false,
+    "external_proof_exposure": false
+  },
+  "after_preservation": {
+    "timing": "The external search and page openings occurred after sealing and before the clock observation 2026-11-29 22:33:24 UTC. Exact individual web-call timestamps were not exposed and are not invented here.",
+    "queries": [
+      "site:stacks.math.columbia.edu/tag cohomology of projective space ring monomial O(d)",
+      "site:stacks.math.columbia.edu/tag standard smooth algebra Jacobian determinant smooth"
+    ],
+    "opened_pages": [
+      {
+        "url": "https://stacks.math.columbia.edu/tag/01XS",
+        "source_ref": "turn392493395view0",
+        "exposure": "Displayed lines 0-123, including the full proof of Lemma 30.8.1 and the statement of Lemma 30.8.2. The earlier search result also contained proof text from this page."
+      },
+      {
+        "url": "https://stacks.math.columbia.edu/tag/00T7",
+        "source_ref": "turn392493395view1",
+        "exposure": "Displayed full page, including statement and proof of the standard-smooth-algebra lemma."
+      },
+      {
+        "url": "https://stacks.math.columbia.edu/tag/0FMH",
+        "source_ref": "turn392493395view2",
+        "exposure": "Displayed full page, including the Euler sequence and its coordinate proof/description."
+      }
+    ],
+    "search_only_result_urls": [
+      "https://stacks.math.columbia.edu/download/book.pdf",
+      "https://stacks.math.columbia.edu/tag/00T6",
+      "https://stacks.math.columbia.edu/tag/01V4",
+      "https://stacks.math.columbia.edu/tag/0FMG",
+      "https://stacks.math.columbia.edu/tag/01V5",
+      "https://stacks.math.columbia.edu/tag/00TQ",
+      "https://stacks.math.columbia.edu/tag/0D8X",
+      "https://stacks.math.columbia.edu/tag/00T1",
+      "https://stacks.math.columbia.edu/tag/07CD",
+      "https://stacks.math.columbia.edu/tag/0D8P",
+      "https://stacks.math.columbia.edu/tag/01XX",
+      "https://stacks.math.columbia.edu/tag/0D8W",
+      "https://stacks.math.columbia.edu/tag/00T8",
+      "https://stacks.math.columbia.edu/tag/01XU",
+      "https://stacks.math.columbia.edu/tag/07CH",
+      "https://stacks.math.columbia.edu/tag/01V7",
+      "https://stacks.math.columbia.edu/tag/00T9",
+      "https://stacks.math.columbia.edu/tag/07CK",
+      "https://stacks.math.columbia.edu/browse",
+      "https://stacks.math.columbia.edu/tag/0FMJ",
+      "https://stacks.math.columbia.edu/tag/0DAI",
+      "https://stacks.math.columbia.edu/tag/0BQU"
+    ],
+    "search_only_exposure_description": "These URLs were not opened. Returned snippets, and for some results longer excerpts including definitions or proof fragments, were visible in the search output. Only the three opened pages were used for the cited independent-background comparison.",
+    "target_manuscript_or_proof_exposure": false,
+    "external_background_proof_exposure": true,
+    "other_read_material": "This worker's own reconstruction, self-audit, exact-check script, generated calculation results, and preservation metadata."
+  },
+  "prohibited_sources_opened": [],
+  "attribution_status": "Demazure's theorem and Mordant's cited formation theorem are accepted as granted or attributed in the packet; this worker did not open those target sources."
+}

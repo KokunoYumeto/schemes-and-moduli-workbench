@@ -1,0 +1,10 @@
+{
+  "started_utc": "2026-11-29T22:22:35.501905+00:00",
+  "finished_utc": "2026-11-29T22:22:35.843218+00:00",
+  "script": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER12_WEIERSTRASS_CHECK.py",
+  "script_sha256": "687d892e7905f961d27813474f6992bdefdb8d5043a78f6cee3c3eeef18d884e",
+  "output": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER12_weierstrass_output.txt",
+  "output_sha256": "4b33295c58a4be337037bb2bdfd4e9fd27b3529f578da26a4ef70f534af0fdfc",
+  "returncode": 0,
+  "scope": "source-aware universal Weierstrass algebraic normalization check; not a proof of the arbitrary discriminant theorem"
+}

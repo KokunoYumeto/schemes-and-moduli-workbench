@@ -1,0 +1,11 @@
+{
+  "label": "original_rerun",
+  "started_utc": "2026-11-29T22:13:53.270547+00:00",
+  "finished_utc": "2026-11-29T22:13:53.614147+00:00",
+  "script": "source/returns/RESEARCH_SA23/RESEARCH_SA23/code/geometry_discriminant.py",
+  "script_sha256": "cb1cdaa7a516c555b582cbe6c1371d033df75f2fedab15246a4b62fe54fc01ff",
+  "returncode": 0,
+  "output": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER12_original_rerun.txt",
+  "output_sha256": "c5a040b5abf41b2e39a7f846e41b0f3efeea80178838adb048fe5644d721adfc",
+  "scope": "finite/symbolic examples only; source-aware checks; not the general theorem"
+}

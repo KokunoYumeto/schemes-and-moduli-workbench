@@ -1,0 +1,11 @@
+{
+  "label": "independent_finite",
+  "started_utc": "2026-11-29T22:13:53.614496+00:00",
+  "finished_utc": "2026-11-29T22:13:54.261121+00:00",
+  "script": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER12_COMPUTATION_CHECKS.py",
+  "script_sha256": "4bf42098f812fd4768095529603deace727b192d2fc97db6cfc415ce8b976602",
+  "returncode": 0,
+  "output": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER12_independent_finite.txt",
+  "output_sha256": "1fba0ef2af3d6a30bd7fd1efbaa85173e05f9e34f989ae7d928bd09e08afd173",
+  "scope": "finite/symbolic examples only; source-aware checks; not the general theorem"
+}

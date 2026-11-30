@@ -1,0 +1,45 @@
+{
+  "volume": "VOL_III_D_SCHEMES",
+  "paper": "XII",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed by the runtime",
+  "completed_at_utc": "2026-11-29T22:37:55.900130+00:00",
+  "original_unchanged": true,
+  "original_before_external_proof_exposure": true,
+  "target_proof_exposure_at_any_time": false,
+  "main_statement_A": "PASS subject to granted integral discriminant theorem",
+  "main_statement_B": "PASS",
+  "qualification": "Degree-one constant discriminant requires a separately declared convention outside the granted d>=2 domain.",
+  "exact_calculation_assertions": "ALL PASSED",
+  "files": [
+    {
+      "path": "checks/records/discriminant_blind/VOL_III_D_SCHEMES_12_original_reconstruction.md",
+      "sha256": "0b12b5c88d7159b6506ee54e92051b172833220e78c7912b176e381cad04aed5",
+      "bytes": 28689
+    },
+    {
+      "path": "checks/records/discriminant_blind/VOL_III_D_SCHEMES_12_original_preservation.json",
+      "sha256": "f0a6657d6654d5e68015db965b0f09b91940f2ef3424db4630317967e5b8adf8",
+      "bytes": 943
+    },
+    {
+      "path": "checks/records/discriminant_blind/VOL_III_D_SCHEMES_12_independent_self_audit.md",
+      "sha256": "26b801be68b0ccd1641c71024234199a27a350e1ab87515d5b150eaa813b5345",
+      "bytes": 19336
+    },
+    {
+      "path": "checks/records/discriminant_blind/VOL_III_D_SCHEMES_12_independent_calculation_check.py",
+      "sha256": "c9541421cb2634ee819fc69e026b4c782b33aa8af204ac62a9a5420ba0ae658e",
+      "bytes": 5864
+    },
+    {
+      "path": "checks/records/discriminant_blind/VOL_III_D_SCHEMES_12_independent_calculation_results.json",
+      "sha256": "933689796f9d2f8a1a48a78f501682eea93539a2ba91b93e9d347342d587c06e",
+      "bytes": 3884
+    },
+    {
+      "path": "checks/records/discriminant_blind/VOL_III_D_SCHEMES_12_exposure_log.json",
+      "sha256": "0a972b6ad34780a65fdbe836ce15d0e92ed41d8ff6b0f56f9570006af37de128",
+      "bytes": 3886
+    }
+  ]
+}
