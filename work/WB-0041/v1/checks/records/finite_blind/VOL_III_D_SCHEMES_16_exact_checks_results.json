@@ -1,0 +1,720 @@
+{
+  "completed_utc": "2026-11-30T02:52:50.920212Z",
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "total_checks": 101,
+  "mathematical_checks": 98,
+  "preservation_checks": 3,
+  "all_passed": true,
+  "run_scope": "One successful exact finite-check run. The threshold case count is one aggregate check, not extra independent runs. Infinite-dimensional analytic conclusions are proved in prose, not established by this script.",
+  "post_seal_additions": "The H-orthogonal full-complement repair and the F9/E[3] discussion were prompted by parent messages after original preservation. F9 calculations here are independently executed but are not represented as pre-seal discoveries.",
+  "checks": [
+    {
+      "name": "original digest before",
+      "kind": "preservation",
+      "passed": true,
+      "inputs": "checks/records/finite_blind/VOL_III_D_SCHEMES_16_original_reconstruction.md",
+      "evidence": "80e5d15a230f93990e4a0600fed957a39214bee6b02cab0dbd92a1460ffff535"
+    },
+    {
+      "name": "original read-only mode",
+      "kind": "preservation",
+      "passed": true,
+      "inputs": "checks/records/finite_blind/VOL_III_D_SCHEMES_16_original_reconstruction.md",
+      "evidence": "0444"
+    },
+    {
+      "name": "F3 Fourier orthogonality",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "canonical psi(1)=exp(2*pi*i/3)",
+      "evidence": "exact difference Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])"
+    },
+    {
+      "name": "F3 odd eigenvector",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "canonical character",
+      "evidence": "exact difference Matrix([[0], [0], [0]])"
+    },
+    {
+      "name": "F3 characteristic polynomial",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "canonical character",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "F3 trace square",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "canonical character",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "F3 trace cube",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "canonical character",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "F3 conjugate-character trace cube",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "other nontrivial additive character",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "F3 open path S3",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "t identically 1",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "F3 odd sharp path k=3",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "t=1, canonical nonzero h",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "F3 odd sharp path k=5",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "t=1, canonical nonzero h",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "rank-one determinant path generating function",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "q=3,t=1",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "F4 Fourier orthogonality h=1",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "F4=F2[alpha], alpha^2=alpha+1",
+      "evidence": "exact difference Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])"
+    },
+    {
+      "name": "F4 Fourier orthogonality h=2",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "F4=F2[alpha], alpha^2=alpha+1",
+      "evidence": "exact difference Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])"
+    },
+    {
+      "name": "F4 Fourier orthogonality h=3",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "F4=F2[alpha], alpha^2=alpha+1",
+      "evidence": "exact difference Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])"
+    },
+    {
+      "name": "F4 weighted orthogonality count k=2",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "t=(1,1/2,3/2,0)",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "F4 weighted bound k=2",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "same weights",
+      "evidence": "R=11, bound=21"
+    },
+    {
+      "name": "F4 weighted open matrix action k=2",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "h=1",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "F4 weighted orthogonality count k=3",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "t=(1,1/2,3/2,0)",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "F4 weighted bound k=3",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "same weights",
+      "evidence": "R=37, bound=63"
+    },
+    {
+      "name": "F4 weighted open matrix action k=3",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "h=1",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "F4 weighted orthogonality count k=4",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "t=(1,1/2,3/2,0)",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "F4 weighted bound k=4",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "same weights",
+      "evidence": "R=95/2, bound=189"
+    },
+    {
+      "name": "F4 weighted open matrix action k=4",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "h=1",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "Z4 Fourier squared singular values h=1",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "gcd(h,4)=1",
+      "evidence": "exact difference Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])"
+    },
+    {
+      "name": "Z4 Fourier rank h=1",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "same matrix",
+      "evidence": "rank=4"
+    },
+    {
+      "name": "Z4 Fourier squared singular values h=2",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "gcd(h,4)=2",
+      "evidence": "exact difference Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])"
+    },
+    {
+      "name": "Z4 Fourier rank h=2",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "same matrix",
+      "evidence": "rank=2"
+    },
+    {
+      "name": "Z4 Fourier squared singular values h=3",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "gcd(h,4)=1",
+      "evidence": "exact difference Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])"
+    },
+    {
+      "name": "Z4 Fourier rank h=3",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "same matrix",
+      "evidence": "rank=4"
+    },
+    {
+      "name": "Z4 count N3",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "t=1",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "Z4 remainder R3",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "t=1",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "Z4 prime-form counterexample",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "q=4,t=1,k=3",
+      "evidence": "64 > 48"
+    },
+    {
+      "name": "k1 positive-weight counterexample",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "q=2,t=(1,1/2)",
+      "evidence": "remainder 3/2 > proposed bound 5/4"
+    },
+    {
+      "name": "Gram chart admissibility E-null",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "r=1,k=2,H=diag(1,1,1,-1,-1)",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "Gram chart admissibility F-null",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "same",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "Gram chart signed determinant",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "q=r+1=2",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "Gram chart scalar value",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "C=2,T=1,Tprime=3",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "Gram chart positive projection",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "exact p",
+      "evidence": "exact difference Matrix([[0], [0], [0], [0], [0]])"
+    },
+    {
+      "name": "Gram chart squared norm",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "exact chart norm identity",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "Gram exact inertia congruence",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "basis of the same 4-space",
+      "evidence": "exact difference Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])"
+    },
+    {
+      "name": "Gram exact signature (2,2)",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "congruence diagonal 4,-4,-1,1",
+      "evidence": "two positive and two negative squares"
+    },
+    {
+      "name": "singular-C chart",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "independent E,F, admissible negative z,y",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "singular-C positive scalar",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "det C=0",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "singular-C signed determinant",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "q=2",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "singular-C exact inertia",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "same 4-space",
+      "evidence": "exact difference Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])"
+    },
+    {
+      "name": "k0 Gram degeneracy",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "r=1,k=0",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "raw Gram counterexample matrix",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "negative unit vectors",
+      "evidence": "exact difference Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])"
+    },
+    {
+      "name": "raw kernel PSD failure",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "two-point zero-diagonal counterexample",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "raw kernel CND failure",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "coefficients sum to zero",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "signed ambient exterior indefiniteness",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "r=0,k=2; signed wedge signs for (e1,e2),(e1,e3),(e2,e3)",
+      "evidence": "one negative and two positive directions"
+    },
+    {
+      "name": "normalized three-point kernel positive a=1/2",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "ball coordinates -sqrt(3)/2,0,sqrt(3)/2",
+      "evidence": "positive exact leading principal minors"
+    },
+    {
+      "name": "normalized three-point kernel positive a=1",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "ball coordinates -sqrt(3)/2,0,sqrt(3)/2",
+      "evidence": "positive exact leading principal minors"
+    },
+    {
+      "name": "normalized three-point kernel positive a=2",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "ball coordinates -sqrt(3)/2,0,sqrt(3)/2",
+      "evidence": "positive exact leading principal minors"
+    },
+    {
+      "name": "atomic/frame trace",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "weights 1,2,3,0; repeated points",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "atomic/frame Sylvester determinant",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "rank deficiency and zero weight included",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "atomic/frame polynomial",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "two distinct unit feature vectors with inner product 1/4",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "positive Gram minors second coefficient",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "all six principal 2-minors",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "empty determinant",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "zero total measure / empty frame convention",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "unit spike L2 norm",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "phi_n=sqrt(3n/2)(1-n|x|)_+",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "weighted point-value divergence term",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "weights 2^-j, spike index 2^j",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "signed period coefficient counterexample",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "epsilon=-1,kappa0=kappa1=1,d=1",
+      "evidence": "negative coefficient cannot itself be a positive Gram minor"
+    },
+    {
+      "name": "weighted L2 kernel integral action",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "three-atom measure weights 1,2,3",
+      "evidence": "exact difference Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])"
+    },
+    {
+      "name": "kernel product-L2 norm",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "beta=(1/2,-i/3,0)",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "orthogonal diagonal trace",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "finite exact analogue",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "geometric positive weight trace N=1",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "weights 2^-j",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "geometric positive weight trace N=2",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "weights 2^-j",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "geometric positive weight trace N=5",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "weights 2^-j",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "arithmetic atom scalar transform",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "lambda>0, m>0, a=m/(lambda^2+1/4)",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "atom mass-version transform",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "same symbols",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "split multiplicity determinant",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "lambda=1,m=2",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "raw mass transformed weight",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "lambda=1,m=2; no splitting",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "raw mass loses determinant multiplicity",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "same finite diagnostic",
+      "evidence": "the two determinant polynomials differ"
+    },
+    {
+      "name": "correct full-block boost preservation",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "t=log 2, H=diag(1,-1,1)",
+      "evidence": "exact difference Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])"
+    },
+    {
+      "name": "weaker plane hypothesis counterexample",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "H restriction diag(1,-1), but complement is not H-orthogonal",
+      "evidence": "exact difference Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])"
+    },
+    {
+      "name": "weaker H signature",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "same H",
+      "evidence": "signature (2,1)"
+    },
+    {
+      "name": "general-H Sylvester congruence",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "explicit S",
+      "evidence": "exact difference Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])"
+    },
+    {
+      "name": "conjugated boost repairs general H",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "S^-1 boost S",
+      "evidence": "exact difference Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])"
+    },
+    {
+      "name": "standard boost norm eigenvalues",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "symmetric positive matrix at t=log 2",
+      "evidence": "operator norm 2"
+    },
+    {
+      "name": "threshold determinants exhaustive small patterns",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "k=1,...,4; every nondecreasing threshold pattern",
+      "evidence": "98 exact matrices checked in this aggregate test"
+    },
+    {
+      "name": "ordered highest-weight value n=2",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "matrix algebra with no Lie assumptions",
+      "evidence": "exact difference Matrix([[0], [0]])"
+    },
+    {
+      "name": "ordered monic leading coefficient n=2",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "central variable u",
+      "evidence": "exact difference Matrix([[0, 0], [0, 0]])"
+    },
+    {
+      "name": "test matrices violate Lie relation n=2",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "compare [E00,E01] to E01",
+      "evidence": "the value formula holds without this commutator relation"
+    },
+    {
+      "name": "ordered highest-weight value n=3",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "matrix algebra with no Lie assumptions",
+      "evidence": "exact difference Matrix([[0], [0]])"
+    },
+    {
+      "name": "ordered monic leading coefficient n=3",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "central variable u",
+      "evidence": "exact difference Matrix([[0, 0], [0, 0]])"
+    },
+    {
+      "name": "test matrices violate Lie relation n=3",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "compare [E00,E01] to E01",
+      "evidence": "the value formula holds without this commutator relation"
+    },
+    {
+      "name": "prescribed rightmost raising factor kills",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "column-increasing order",
+      "evidence": "exact difference Matrix([[0], [0]])"
+    },
+    {
+      "name": "reversing the factors need not kill",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "order matters",
+      "evidence": "exact difference Matrix([[0], [0]])"
+    },
+    {
+      "name": "finite exterior trace identity",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "nonnormal triangular finite matrix",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "finite exterior test nonnormal",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "same real matrix",
+      "evidence": "A A* differs from A* A"
+    },
+    {
+      "name": "elliptic F3 point count",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "y^2=x^3-x; one point at infinity",
+      "evidence": "[(0, 0), (1, 0), (2, 0)]"
+    },
+    {
+      "name": "characteristic-three X derivative",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "global projective smoothness calculation",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "point-at-infinity derivative",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "point [0:1:0]",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "F9 x-cube-minus-x identity",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "F9=F3[i], i^2=-1, x=a+b i",
+      "evidence": "x^3-x=b i for all nine elements"
+    },
+    {
+      "name": "F9 square root of i",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "1-i represented by 7",
+      "evidence": "(1-i)^2=i"
+    },
+    {
+      "name": "F9 square root of minus i",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "1+i represented by 4",
+      "evidence": "(1+i)^2=-i"
+    },
+    {
+      "name": "elliptic F9 point count",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "exact enumeration of 81 affine pairs",
+      "evidence": "15 affine points plus the point at infinity"
+    },
+    {
+      "name": "Frobenius numerator",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "known genus-one degree-two zeta theorem",
+      "evidence": "exact difference 0"
+    },
+    {
+      "name": "extension point counts finite congruence check",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "m=1,...,12",
+      "evidence": "finite check only; all-m proof is separate in audit"
+    },
+    {
+      "name": "F3 and F9 first two extension counts",
+      "kind": "mathematical",
+      "passed": true,
+      "inputs": "alpha=i sqrt(3), beta=-i sqrt(3)",
+      "evidence": "exact difference Matrix([[0], [0]])"
+    },
+    {
+      "name": "original digest after",
+      "kind": "preservation",
+      "passed": true,
+      "inputs": "checks/records/finite_blind/VOL_III_D_SCHEMES_16_original_reconstruction.md",
+      "evidence": "80e5d15a230f93990e4a0600fed957a39214bee6b02cab0dbd92a1460ffff535"
+    }
+  ]
+}

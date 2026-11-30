@@ -1,0 +1,47 @@
+{
+  "record_type": "same_model_source_aware_two_pass_review_seal",
+  "paper": "VOL_III_D_SCHEMES_16_period_operators",
+  "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed",
+  "expert": {
+    "started_at_utc": "2026-11-30 02:59:23 UTC",
+    "completed_by_utc": "2026-11-30 03:05:18 UTC",
+    "scope": "all 1715 initial TeX lines and all 118 bibliography lines",
+    "initial_tex_sha256": "15443853ae6ef2b1396d05d949859ee450cc3236181c19a78fcecd443b5731e3",
+    "targeted_corrected_tex_sha256": "deb36167807f8d0e7443b0b4587813fdaebdf109d9cea32083d20dd286ea49a3",
+    "outcome": "PASS after targeted sign-wording correction"
+  },
+  "newcomer": {
+    "started_at_utc": "2026-11-30 03:07:16 UTC",
+    "completed_by_utc": "2026-11-30 03:08:51 UTC",
+    "scope": "all 22 pages of extracted rebuilt PDF text",
+    "pdf_sha256": "c46f0bbcee04a11461271fefb27f7a601c99430346cd4314bb02525352ef0f37",
+    "tex_sha256": "deb36167807f8d0e7443b0b4587813fdaebdf109d9cea32083d20dd286ea49a3",
+    "bib_sha256": "e482afd4bcb40333a471261ed258c3082d526349f91cb2b0479c7ae529f8fbd5",
+    "outcome": "PASS; optional explicit scalar-weight typing noted"
+  },
+  "event_count": 3,
+  "blind_proof_opened": false,
+  "own_lean_run": false,
+  "own_pdf_image_inspection": false,
+  "central_files_modified": false,
+  "publication_gate_claimed": false,
+  "files": [
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_EXPERT_REVIEW.md",
+      "sha256": "9c8cebe98553bff51ecb28f462f4cffc6b97ca333dcd6a0894cf6ad8909c0897",
+      "bytes": 11602
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_NEWCOMER_REVIEW.md",
+      "sha256": "157fc433bca9bbb647baf1621b3e3abd11acd2c5a992575c53d83b5a16133ca9",
+      "bytes": 10010
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_REVIEW_CHECKS.tsv",
+      "sha256": "94fa980d1e5955380b30abc3c831063471de1409bb9022368dd06f6c5b733220",
+      "bytes": 1388
+    }
+  ],
+  "seal_excludes_itself": true,
+  "later_changes": "Any later source or bibliography edit requires a separately timestamped targeted event; the original whole-pass hashes remain preserved."
+}

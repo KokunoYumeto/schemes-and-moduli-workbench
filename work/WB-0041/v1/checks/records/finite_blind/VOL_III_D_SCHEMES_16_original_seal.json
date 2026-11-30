@@ -1,0 +1,44 @@
+{
+  "record": "Paper XVI complete independent original reconstruction, A-G plus pre-seal E1-E2 supplement",
+  "path": "checks/records/finite_blind/VOL_III_D_SCHEMES_16_original_reconstruction.md",
+  "sha256": "80e5d15a230f93990e4a0600fed957a39214bee6b02cab0dbd92a1460ffff535",
+  "sealed_utc": "2026-11-30T02:37:49.708707Z",
+  "mode": "0444",
+  "bytes": 51712,
+  "words": 6967,
+  "lines": 894,
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "effort": "not exposed by runtime",
+  "complete_scope": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "E1 supplement",
+    "E2 supplement"
+  ],
+  "source_inputs": [
+    {
+      "file": "VOL_III_D_SCHEMES_16_statement_only_packet.md",
+      "sha256": "f2fcf00ecadf6ca30b17199ce80f8ca21125704e04d5926eb51b957ccfb6da13",
+      "read_utc": "2026-11-30T01:52:40.043920Z",
+      "bytes": 17427
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_16_statement_only_supplement.md",
+      "sha256": "273f6e97c62402ea6dbb2f6c56bb704bfdc4eaf7ab02dd7bf3cb662bb19d5786",
+      "read_utc": "2026-11-30T02:33:55.055120Z",
+      "bytes": 2941
+    }
+  ],
+  "pre_seal_exposure_file": "checks/records/finite_blind/VOL_III_D_SCHEMES_16_pre_seal_exposure.json",
+  "pre_seal_exposure_sha256": "09906acdf395b3b8c379c8cf001dd7d8de552c78a1f3462458ece11c5361a1a3",
+  "statement_qualification": "The signed q=3 spectral example uses psi(x)=exp(2*pi*i*x/3); the other nontrivial character gives the conjugated imaginary eigenvalue and cubic trace.",
+  "external_Paper_XVI_proof_or_source_exposure_before_seal": false
+}

@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "recorded_at": "2026-11-30T03:10:42.213374+00:00",
+  "source_sha256": "aeaf44b55dacb48260266d5408a0c67fd1205e0d36616f436f3b3735616c548f",
+  "bibliography_sha256": "e482afd4bcb40333a471261ed258c3082d526349f91cb2b0479c7ae529f8fbd5",
+  "native_units": 2,
+  "unit_sha256": {
+    "proposition-frobenius-nonpositive": "17b766161860adc0c2e8f1ad56c74f133cb189019c4fa638ae4459a032fcab65",
+    "lemma-multiplication-boundaries": "f311207d6b0b685d2908f60f2d6fa851c818698ae5f58c875903744406733199"
+  },
+  "final_pdf_sha256": "a02de9cb170a8e1678281a6b9175db05ce47727e49d8aee2445d6f1368071a9c",
+  "build": {
+    "paper": "verify_paper16_units.tex",
+    "command": "latexmk -pdf -interaction=nonstopmode -halt-on-error -g verify_paper16_units.tex",
+    "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+    "task_local_cache_repair": true,
+    "exit_code": 0,
+    "pdf_exists": true,
+    "overfull_pt": [],
+    "overfull_above_2pt": 0,
+    "unresolved_references_or_citations": false
+  },
+  "full_generated_text_read": true,
+  "actual_reading": "Both generated native files were displayed in full and read. The mapper checked the direct F3/F9 counts, alpha/beta recovery, all-extension mod3 torsion argument, fixed-point scheme identity, [0] fibre and dimension-zero etaleness counterexample. The degree-to-length sentence was sharpened to its sole rational point O, then reread and rebuilt.",
+  "actual_page_review": "Both initial raster pages were actually displayed. After the sole rational-point wording refinement, final page1 was displayed again; final page2 was verified pixel-identical to the displayed page2. Both final pages are covered. No overfull box, missing formula or unresolved reference was found.",
+  "pages": [
+    {
+      "page": 1,
+      "path": "work/unit_checks/paper16/native_page_1.png",
+      "sha256": "19a540720b5d28a2b7f48ac0829224c81aa9a64f33e2fbf7fb45bd1fe956e54f",
+      "pixel_identical_to_previously_viewed": false
+    },
+    {
+      "page": 2,
+      "path": "work/unit_checks/paper16/native_page_2.png",
+      "sha256": "623c96c3e3443137275a3d3a91704aa6217f689441c25b6e04836929360d7f2c",
+      "pixel_identical_to_previously_viewed": true
+    }
+  ],
+  "reference_labels_closed": true,
+  "no_self_dependency": true,
+  "initial_environment_failure": "The first bare latexmk invocation failed before TeX processing because the global pdflatex format cache was unavailable. The existing task-local build wrapper repaired that environment; both subsequent native builds succeeded. No mathematical failure is hidden.",
+  "central_mutations": false,
+  "native_deliverable_files_mutated": false,
+  "recorded_by": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit"
+}

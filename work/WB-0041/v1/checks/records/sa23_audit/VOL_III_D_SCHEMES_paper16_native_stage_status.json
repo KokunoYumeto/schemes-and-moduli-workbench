@@ -1,0 +1,14 @@
+{
+  "recorded_at": "2026-11-30T03:10:41.933044+00:00",
+  "source_sha256": "aeaf44b55dacb48260266d5408a0c67fd1205e0d36616f436f3b3735616c548f",
+  "bibliography_sha256": "e482afd4bcb40333a471261ed258c3082d526349f91cb2b0479c7ae529f8fbd5",
+  "native_units": 2,
+  "staged_errata": 3,
+  "central_mutations": false,
+  "native_deliverable_files_mutated": false,
+  "harness": "work/unit_checks/paper16/verify_paper16_units.tex",
+  "status": "PASS: complete generated text read, two-page native build clean, both final pages actually covered.",
+  "native_format": "One standard proposition/lemma and complete proof per file; one unique label; complete hypotheses; no private macros; existing chapter references; at most80 columns.",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit",
+  "validation_record": "checks/records/sa23_audit/VOL_III_D_SCHEMES_paper16_native_validation.json"
+}

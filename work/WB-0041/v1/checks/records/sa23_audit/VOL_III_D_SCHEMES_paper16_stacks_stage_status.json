@@ -1,0 +1,10 @@
+{
+  "recorded_at": "2026-11-30T02:58:21.349420+00:00",
+  "comparisons": 16,
+  "native_units": 2,
+  "staged_errata": 3,
+  "central_mutations": false,
+  "source": "stacks a04446e",
+  "status": "Source comparisons ready; final target/natively rendered text and build still pending.",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit"
+}

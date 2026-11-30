@@ -1,0 +1,14 @@
+{
+  "recorded_utc": "2026-11-30T02:52:47.825945Z",
+  "event": "First mathematical-check execution aborted due to a test-harness type conversion error, after earlier assertions had passed but before a result file was written.",
+  "exception": "TypeError: int() argument must be a string, a bytes-like object or a real number, not BooleanTrue",
+  "location": "threshold-matrix constructor, first case; original script line 223",
+  "cause": "SymPy supplies its own integer/Boolean objects to a Matrix constructor callback; bool must precede int.",
+  "before": "mat=sp.Matrix(k,k,lambda i,j:int(j>=thresholds[i]))",
+  "after": "mat=sp.Matrix(k,k,lambda i,j:int(bool(j>=thresholds[int(i)])))",
+  "aborted_script_sha256": "e6a21407a020d1791c14b6a66e42f3a661a6f30fe564143f46cc82ab3a5517b5",
+  "mathematical_assertion_failure": false,
+  "partial_check_count": "Not serialized; not counted as a completed run.",
+  "completed_successful_runs_at_this_point": 0,
+  "original_reconstruction_modified": false
+}

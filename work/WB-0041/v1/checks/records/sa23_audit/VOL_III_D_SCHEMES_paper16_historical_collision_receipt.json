@@ -1,0 +1,239 @@
+{
+  "selected_source_rows": 139,
+  "existing_events_matched": 23,
+  "added_historical_events": 116,
+  "scope_disambiguations": 25,
+  "normalizations": [
+    {
+      "source_catalog_record": 116615,
+      "eid": "E:TRACE_DET:DET-16",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:18",
+      "original_row_sha256": "63e3ea728e4e6bd83bf681d943752f8b7b12de609dbc1ca23c20a68d41b23942",
+      "original_scope_sha256": "08a9c4df743f352df6a546ceb481dcb42bed54bf38daaebd9b6bf2c7ec94a8d6",
+      "normalized_scope_sha256": "5f37b9f1a56a56de0759040464ced8fef493f20d10029950b8a5a316cfae70ff",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116616,
+      "eid": "E:TRACE_DET:DET-16",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:19",
+      "original_row_sha256": "cb4e391e62351d66caed094493db27f1a56d932af597df64aafcf621e19c0a4e",
+      "original_scope_sha256": "08a9c4df743f352df6a546ceb481dcb42bed54bf38daaebd9b6bf2c7ec94a8d6",
+      "normalized_scope_sha256": "3279c2850aab1eaa30cf0033fc12a2a0bcfb3e9f6158958b2440f6e276395857",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116618,
+      "eid": "E:TRACE_DET:DET-16",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:21",
+      "original_row_sha256": "3321f691e9078829d4eef723a401098c9f2967d7613c1534f72e0b71df990aa8",
+      "original_scope_sha256": "aa0eabdf3e36674aef47d5ca992a9146049137d50db0121dafead91910a52616",
+      "normalized_scope_sha256": "1a367147f3a554fdbf8418d6161d593efe1fe85d03af81458ded6276d1ef9715",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116621,
+      "eid": "E:TRACE_DET:DET-16",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:24",
+      "original_row_sha256": "d00f73a4729d316fd523d5ad037c617ac5bc7b0359728fcbf69bed416c18ee1d",
+      "original_scope_sha256": "aa0eabdf3e36674aef47d5ca992a9146049137d50db0121dafead91910a52616",
+      "normalized_scope_sha256": "7ecc20a834b95f6057a8b0a159c7718872252cbc66d2e5671f029e0bc789a22e",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116622,
+      "eid": "E:TRACE_DET:DET-16",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:25",
+      "original_row_sha256": "34ca33df0eaecac177035a07a35ed428d8b90cc5a4679442dc49379b825bab60",
+      "original_scope_sha256": "aa0eabdf3e36674aef47d5ca992a9146049137d50db0121dafead91910a52616",
+      "normalized_scope_sha256": "c60375f0d8af9dd4202c6a8224fff0cc83958922e7c1ed6ac46957c3159d1fa4",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116623,
+      "eid": "E:TRACE_DET:DET-16",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:26",
+      "original_row_sha256": "7189cffcb0af44088b88b8364809c350df6c8585cab7b23fed84cad9519b5e76",
+      "original_scope_sha256": "aa0eabdf3e36674aef47d5ca992a9146049137d50db0121dafead91910a52616",
+      "normalized_scope_sha256": "2f43d514651ec015c207abd3083c689f43fe599abaa1e81fd99210bd6b22cdc8",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116624,
+      "eid": "E:TRACE_DET:DET-16",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:27",
+      "original_row_sha256": "398f4a34083f9a1728933cdd3f139840cbb870f354fe0ee811565d571b664b2b",
+      "original_scope_sha256": "aa0eabdf3e36674aef47d5ca992a9146049137d50db0121dafead91910a52616",
+      "normalized_scope_sha256": "b7357c5ff7350332d9985c43c158bb3959c90e2bb70ac52d2d24aa98d887b041",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116625,
+      "eid": "E:TRACE_DET:DET-16",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:28",
+      "original_row_sha256": "37a850a91650a2a49aaf139d81ba8a7e83d4259b81f51275d16604d9a9685409",
+      "original_scope_sha256": "aa0eabdf3e36674aef47d5ca992a9146049137d50db0121dafead91910a52616",
+      "normalized_scope_sha256": "a1eadd5c4e5c9b259a9201b60e6d9d8e17749a32f773f017cf213b2fb76a84e9",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116626,
+      "eid": "E:TRACE_DET:DET-16",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:29",
+      "original_row_sha256": "a9b7f87d311dd10e20965e3c959f437d1a26e39982a4c956ea08fc013cdad1bd",
+      "original_scope_sha256": "aa0eabdf3e36674aef47d5ca992a9146049137d50db0121dafead91910a52616",
+      "normalized_scope_sha256": "7d34916086b052145adee784756c6c3d422a22c501f013c2ad88e188ad7b137d",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116629,
+      "eid": "E:TRACE_DET:DET-19",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:32",
+      "original_row_sha256": "2e5804907780c9b1abed94b816a8b5a76b644ceb5a16be06f75fd96a0de11618",
+      "original_scope_sha256": "473f824027eb6979810573e5899e942616d87e9e61a8fcec6644e655e4c893db",
+      "normalized_scope_sha256": "fc034f98433c859da30fd3fb1c59fa1b71a3b80ef29158b9cc154908c8222d6d",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116630,
+      "eid": "E:TRACE_DET:DET-19",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:33",
+      "original_row_sha256": "b2aff509d8094b8da6d8fba62ac3feca1219cf46ce5287ec69f270505f709014",
+      "original_scope_sha256": "473f824027eb6979810573e5899e942616d87e9e61a8fcec6644e655e4c893db",
+      "normalized_scope_sha256": "6229a68cfa965e494c40ae361a00896b676ecd5c03bccf62ce403bdde4251c5b",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116631,
+      "eid": "E:TRACE_DET:DET-19",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:34",
+      "original_row_sha256": "473db58a4a1b8451a1ddbc81dc97d5d6f5875ff8eabd5d9629829430df7fb9b0",
+      "original_scope_sha256": "473f824027eb6979810573e5899e942616d87e9e61a8fcec6644e655e4c893db",
+      "normalized_scope_sha256": "fb2b30debcf1b7e599192dac0ae4dfea911bf4cf8f13985b02ec7a5f06d59314",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116632,
+      "eid": "E:TRACE_DET:DET-19",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:35",
+      "original_row_sha256": "c54fa32b1c5389d46739f098b31176295c30a128815fc90e1d00326b06dc1965",
+      "original_scope_sha256": "473f824027eb6979810573e5899e942616d87e9e61a8fcec6644e655e4c893db",
+      "normalized_scope_sha256": "9c1c50ba4d2216251c2c47165afc39c84d126fe290d6934ddd7812f60d248033",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116633,
+      "eid": "E:TRACE_DET:DET-19",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:36",
+      "original_row_sha256": "68efe958b7b389870c7f0dcb8b83eb6c416eb9e6ecb98533a42102425de46bf8",
+      "original_scope_sha256": "473f824027eb6979810573e5899e942616d87e9e61a8fcec6644e655e4c893db",
+      "normalized_scope_sha256": "f760574245ce83f378f150aec8a2511049f9960139d43239c0b4c02f6019673c",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116634,
+      "eid": "E:TRACE_DET:DET-19",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:37",
+      "original_row_sha256": "c1ed3baf1ba21e48cb47412cab0228449ce1e3257e69f6ea392ee25a7265f7db",
+      "original_scope_sha256": "473f824027eb6979810573e5899e942616d87e9e61a8fcec6644e655e4c893db",
+      "normalized_scope_sha256": "2774858435559eb465576b421aa3c8624b93a07d5b8b0a6323560b60f77fe5f3",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116635,
+      "eid": "E:TRACE_DET:DET-19",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:38",
+      "original_row_sha256": "8170fa63c8fed0cc7a8395a794dafb3154ae0b23086e8482478fef9d52c7a7d1",
+      "original_scope_sha256": "473f824027eb6979810573e5899e942616d87e9e61a8fcec6644e655e4c893db",
+      "normalized_scope_sha256": "12c5760b5318bea375fdd01e9788401b9fa90911069b8016d3b9657555cc3115",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116637,
+      "eid": "E:TRACE_DET:DET-19",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:40",
+      "original_row_sha256": "15c5288277930490cd079f02113dd4de29ca2bf6e03989085529333bac2ee263",
+      "original_scope_sha256": "5ceeb097eeb1a443b35866b0afc4e8b5a269da00108c7ae8fce4efa5a0711bd2",
+      "normalized_scope_sha256": "687bb29ac4305e314850afb2826ef0a8eba79c6167dd7b001e68c272f6e32e51",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116638,
+      "eid": "E:TRACE_DET:DET-19",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:41",
+      "original_row_sha256": "5b1de806d1eccb5f333fd6d22b5df92c248f71bb16ac32c777d4c25175d26609",
+      "original_scope_sha256": "5ceeb097eeb1a443b35866b0afc4e8b5a269da00108c7ae8fce4efa5a0711bd2",
+      "normalized_scope_sha256": "69ff2a689540dc4bb7428f90cbba36683e7614a8d2b1b8e0447c90a324831b4d",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116713,
+      "eid": "E:TRACE_DET:DET-05",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:151",
+      "original_row_sha256": "cf46c7a06cbfa1351b2a73db152230f070f5315841f55b4191ae43dfa510b03d",
+      "original_scope_sha256": "a401cf15c93e6528646b82b6173d40797a4841c068452b0ef3ab0b12c6470cbc",
+      "normalized_scope_sha256": "0a2b6cf9986880e8566002fb242a50b854721f8b7a67403d4576a1be3851eac8",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116722,
+      "eid": "E:TRACE_DET:DET-19",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:170",
+      "original_row_sha256": "b166025b267c1e2168d2c2802d9f07a629802f0765a116b6e9f22411274e9b69",
+      "original_scope_sha256": "5ceeb097eeb1a443b35866b0afc4e8b5a269da00108c7ae8fce4efa5a0711bd2",
+      "normalized_scope_sha256": "51f7758417ee8975e4e1c88837308d4ce812108df9716a0e52d61ecc5194772b",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116787,
+      "eid": "E:TRACE_DET:eq:positive-gram-transform",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:264",
+      "original_row_sha256": "7c425790e5d56fce1c8350ce9475cbe947ae3397da7ea85d36ed1a43a7c0bbd7",
+      "original_scope_sha256": "55f8154692dcfc4e31219b851fa3c9a19718105a5837fbe1712117593713268a",
+      "normalized_scope_sha256": "4c2cc1dd44cc68a61c986491b52215da95a59bb6b1a61791bcbf6d340ca625a6",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116788,
+      "eid": "E:TRACE_DET:eq:positive-gram-transform",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:265",
+      "original_row_sha256": "9caf685c862d5c29b5ac19befb7e60b6e88b6c0657d27271c03c509076675162",
+      "original_scope_sha256": "55f8154692dcfc4e31219b851fa3c9a19718105a5837fbe1712117593713268a",
+      "normalized_scope_sha256": "332fec19d2ed2a43cfd1edc772f8da49ef0c810ac2d88a5126db066e329c46cf",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116829,
+      "eid": "E:TRACE_DET:DET-16",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:359",
+      "original_row_sha256": "e7dfee0f88dcf1016587aa1a0f562633ef8c146e9f9af37dc033b0ed4e48b4c8",
+      "original_scope_sha256": "aa0eabdf3e36674aef47d5ca992a9146049137d50db0121dafead91910a52616",
+      "normalized_scope_sha256": "d56da862f62f589e9d72c2e9a90aaffd6cabc2700a20ddf4cd2546bd8f24438a",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116836,
+      "eid": "E:TRACE_DET:U-STEP-14",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:370",
+      "original_row_sha256": "eee039936208a3be8ef295e6c21b8155c13e576d47ae9e9243852dc4cf835be8",
+      "original_scope_sha256": "6ddd56be61a6258ed60013edf673896fd43696c5c7cb64286e416a8b421ab295",
+      "normalized_scope_sha256": "1adb8706952e5be67c9cfa38b3085e6632ed94bfe27d5edca2f7405b84bee08f",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    },
+    {
+      "source_catalog_record": 116838,
+      "eid": "E:TRACE_DET:U-STEP-14",
+      "original_event_at": "grothendieck_archive_transcription_20261110/research_returns/TRACE_DET_final_20261121T0218Z_unzipped/CHECK_EVENTS.tsv:375",
+      "original_row_sha256": "9cd8983ee48c7d9ccab9592eb1e2480f0d68805ebed3c771b26ba4d7f7b34309",
+      "original_scope_sha256": "6ddd56be61a6258ed60013edf673896fd43696c5c7cb64286e416a8b421ab295",
+      "normalized_scope_sha256": "ebcd823f6fd6283dfcdffa275a56894e1bae80cfa5f714e74c8e0622b1e25da7",
+      "transformation": "Append the exact original event locator in a bracketed historical-source qualifier. All source date, actor, type, outcome, record_at and recorded_by values remain unchanged."
+    }
+  ],
+  "current_check_events_added": 0,
+  "source_dates_actors_outcomes_unchanged": true,
+  "record_rule": "Distinct original event locators/outcomes are preserved even if the older five-field catalog key collides. Raw extraction remains under work only; no historical event is recast as current proof.",
+  "source_file": "source/RESULTS_LEDGER_20261128/tables/CHECKS.tsv",
+  "source_sha256": "b2094d3d82c52ff1e586fa210fdf985c2365c3fd0d9830211043fff4059fa5c3",
+  "recorded_by": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit"
+}

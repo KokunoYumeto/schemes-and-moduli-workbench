@@ -1,0 +1,60 @@
+[
+  {
+    "label": "proposition-frobenius-nonpositive",
+    "unit_label": "proposition-frobenius-nonpositive",
+    "kind": "proposition",
+    "paper_kind": "proposition",
+    "chapter": "trace",
+    "statement_at": "paper/VOL_III_D_SCHEMES_16_period_operators.tex:1487-1503",
+    "proof_at": "paper/VOL_III_D_SCHEMES_16_period_operators.tex:1505-1570",
+    "full_hypothesis_scope": "The projective cubic E/F3: y^2 z=x^3−xz^2 with O=(0:1:0) is elliptic, has four F3-points, and has P1(T)=1+3T^2. A complex realization of degree-one Frobenius has normalized eigenvalues i,−i, so no nonzero scalar multiple is positive for any positive inner product. E[n] means the group-scheme kernel. E[3](F3bar)={0} but E[3] has scheme length nine; [4] has one geometric fixed point with total fixed length nine. The proof computes sixteen F9-points and then uses the precise curve trace formula; it does not rely on an unproved Tate-module characteristic-polynomial bridge.",
+    "unit_file": "checks/stacks_units/trace/proposition-frobenius-nonpositive.tex",
+    "staged_file": "work/unit_checks/paper16/units/trace/proposition-frobenius-nonpositive.tex",
+    "source_sha256": "aeaf44b55dacb48260266d5408a0c67fd1205e0d36616f436f3b3735616c548f",
+    "bibliography_sha256": "e482afd4bcb40333a471261ed258c3082d526349f91cb2b0479c7ae529f8fbd5",
+    "unit_sha256": "17b766161860adc0c2e8f1ad56c74f133cb189019c4fa638ae4459a032fcab65",
+    "stacks_uses": [
+      "00TE",
+      "0BYD",
+      "072J",
+      "03V7",
+      "03V8",
+      "03RP"
+    ],
+    "unit_dependencies": [],
+    "rendered": "% Original exposition CC0-1.0; known inputs remain cited.\n\\begin{proposition}\n\\label{proposition-frobenius-nonpositive}\nLet $E$ be the projective curve over $\\mathbf F_3$ with equation\n$y^2z=x^3-xz^2$ and distinguished point $O=(0:1:0)$.\nThen $E$ is an elliptic curve and $\\#E(\\mathbf F_3)=4$.\nIts degree-one zeta factor is $P_1(T)=1+3T^2$.\nIn a complex realization of the degree-one Frobenius polynomial,\nthe normalized Frobenius has eigenvalues $i,-i$.\nNo nonzero complex scalar multiple of this Frobenius is positive\nfor any positive Hilbert inner product.\n\nWrite $E[n]=\\operatorname{Ker}([n]:E\\longrightarrow E)$ for the\ngroup scheme of $n$-torsion. Then\n$E[3](\\overline{\\mathbf F}_3)=\\{O\\}$, but $E[3]$ has scheme\nlength nine. Multiplication by four has one geometric fixed\npoint, with total fixed-point length nine.\n\\end{proposition}\n\n\\begin{proof}\nOn the affine chart $z=1$, the polynomial $f=y^2-x^3+x$ has\n$\\partial f/\\partial x=1$. At $z=0$ the only projective point\nis $(0:1:0)$, where the derivative with respect to $z$ of\n$y^2z-x^3+xz^2$ is $y^2+2xz=1$ in the chart $y=1$.\nThese statements hold over the algebraic closure as well.\nThe Jacobian criterion\n(Algebra, Lemma\n\\ref{algebra-lemma-relative-global-complete-intersection-smooth})\ntherefore shows that $E$ is a smooth projective plane cubic.\nBy Curves, Lemma \\ref{curves-lemma-genus-plane-curve}, applied\nalso after algebraic base change,\n$H^0(E_{\\overline{\\mathbf F}_3},\\mathcal O)\n=\\overline{\\mathbf F}_3$ and the genus is one.\nIn particular, the base-changed curve is connected.\nThe irreducible components of a smooth curve are disjoint,\nso it is geometrically integral. Together with $O$, these\nfacts make it an elliptic curve in the convention of\nIntroduction to Stacks, Section\n\\ref{stacks-introduction-section-preliminary}.\n\nFor every $x\\in\\mathbf F_3$, one has $x^3-x=0$, and $y=0$\nis the unique solution of $y^2=0$. These three affine points\nand $O$ give the first point count.\nFor the second count write $\\mathbf F_9=\\mathbf F_3[i]$,\nwhere $i^2=-1$. If $x=a+bi$, then $x^3-x=bi$.\nWhen $b=0$, there are three choices of $x$ and one $y$ each.\nWhen $b=1$ or $-1$, the two values $i$ and $-i$ are nonzero\nsquares, since $(1-i)^2=i$ and $(1+i)^2=-i$.\nEach of the other six values of $x$ therefore has two\nvalues of $y$. Hence $\\#E(\\mathbf F_9)=3+12+1=16$.\n\nBy Section \\ref{trace-section-L-function-constant-sheaf} and\nLemma \\ref{trace-lemma-count-points-projective}, there are two\ndegree-one Frobenius eigenvalues $\\alpha,\\beta$ satisfying\n\\[\n\\alpha+\\beta=1+3-4=0,\\qquad\n\\alpha^2+\\beta^2=1+9-16=-6.\n\\]\nIt follows that $\\alpha\\beta=3$ and\n$P_1(T)=(1-\\alpha T)(1-\\beta T)=1+3T^2$.\nThe characteristic polynomial is $X^2+3$, whose complex\nroots are $i\\sqrt 3,-i\\sqrt 3$.\nAfter division by $\\sqrt 3$ the eigenvalues are $i,-i$.\nAny nonzero scalar multiple still has two opposite nonzero\neigenvalues. They cannot both be nonnegative real numbers,\nas positivity would require. A change of positive inner\nproduct does not change the eigenvalues.\n\nThe same curve trace formula gives, for every integer $m\\geq1$,\n\\[\n\\#E(\\mathbf F_{3^m})=\n\\begin{cases}\n3^m+1,&m\\text{ odd},\\\\\n3^m+1-2(-3)^{m/2},&m\\text{ even}.\n\\end{cases}\n\\]\nEach count is congruent to one modulo three.\nEvery geometric point is rational over some finite extension.\nA nonzero geometric point killed by three would therefore\ngive an element of order three in one of these finite groups,\ncontradicting its order. Thus $E[3](\\overline{\\mathbf F}_3)=\\{O\\}$.\nBy Groupoid Schemes, Proposition\n\\ref{groupoids-proposition-review-abelian-varieties} (5),\nthe finite group scheme $E[3]$ has degree $3^{2\\dim E}=9$.\nIts only point is the rational point $O$, so this degree\nequals its scheme length.\nThe fixed-point scheme of $[4]$ is the kernel of $[4]-[1]=[3]$,\nwhich proves the last assertion.\n\\end{proof}\n",
+    "relation": "none",
+    "extends_chapter": "trace",
+    "placement": "after Tag03V8",
+    "known_credit": "Classical smooth cubic/genus, finite-field trace and torsion-degree facts applied to the explicit curve. Direct finite counts and the scheme-length distinction are fully displayed; no first-priority claim."
+  },
+  {
+    "label": "lemma-multiplication-boundaries",
+    "unit_label": "lemma-multiplication-boundaries",
+    "kind": "lemma",
+    "paper_kind": "proposition",
+    "chapter": "groupoids",
+    "statement_at": "paper/VOL_III_D_SCHEMES_16_period_operators.tex:1584-1595",
+    "proof_at": "paper/VOL_III_D_SCHEMES_16_period_operators.tex:1597-1615",
+    "full_hypothesis_scope": "For the preceding positive-dimensional elliptic E, [0]:E→E is not finite because its identity fibre is E. Thus finite locally free degree d^(2dimA) requires d≠0. For the abelian variety Spec(F3), its 3-torsion group scheme is Spec(F3), hence etale even though 3 is not invertible. Thus the equivalence A[n] etale iff n invertible requires positive dimension. Corrected known multiplication statements are credited to 0BFG with d≠0 and to 0BFH with its existing nonzero hypothesis; negative d follows by inversion.",
+    "unit_file": "checks/stacks_units/groupoids/lemma-multiplication-boundaries.tex",
+    "staged_file": "work/unit_checks/paper16/units/groupoids/lemma-multiplication-boundaries.tex",
+    "source_sha256": "aeaf44b55dacb48260266d5408a0c67fd1205e0d36616f436f3b3735616c548f",
+    "bibliography_sha256": "e482afd4bcb40333a471261ed258c3082d526349f91cb2b0479c7ae529f8fbd5",
+    "unit_sha256": "f311207d6b0b685d2908f60f2d6fa851c818698ae5f58c875903744406733199",
+    "stacks_uses": [
+      "03RP",
+      "03RO",
+      "0BFG",
+      "0BFH"
+    ],
+    "unit_dependencies": [
+      "proposition-frobenius-nonpositive"
+    ],
+    "rendered": "% Original exposition CC0-1.0; corrected known inputs remain cited.\n\\begin{lemma}\n\\label{lemma-multiplication-boundaries}\nLet $E/\\mathbf F_3$ be the elliptic curve\n$y^2z=x^3-xz^2$ with identity $(0:1:0)$.\nThen $[0]:E\\longrightarrow E$ is not finite.\nThus the assertion that $[d]$ is finite locally free of\ndegree $d^{2\\dim A}$ for an abelian variety $A$ requires\nthe hypothesis $d\\ne0$.\n\nThe zero-dimensional abelian variety $A=\\operatorname{Spec}\\mathbf F_3$\nsatisfies $A[3]=\\operatorname{Spec}\\mathbf F_3$.\nThis torsion scheme is etale although $3$ is not invertible\nin $\\mathbf F_3$. Thus the equivalence between etaleness\nof $A[n]$ and invertibility of $n$ requires a\npositive-dimensional abelian variety.\n\\end{lemma}\n\n\\begin{proof}\nThe stated curve is elliptic by Trace Formula, Proposition\n\\ref{trace-proposition-frobenius-nonpositive}.\nThe map $[0]$ is constant with value the identity.\nIts fibre over the identity is $E$, a positive-dimensional\ncurve, which is not a finite scheme over the field.\nA finite morphism has finite fibres, so $[0]$ is not finite.\n\nBy Definition \\ref{groupoids-definition-abelian-variety},\nthe point scheme is an abelian variety: it is proper and\ngeometrically integral, with its unique group law.\nEvery multiplication map on it is the identity, and every\ngroup-scheme kernel is the point scheme.\nThe map $A[3]\\longrightarrow\\operatorname{Spec}\\mathbf F_3$\nis consequently the identity and is etale, although $3=0$\nin the field.\n\nThe corrected known multiplication assertion is Lemma\n\\ref{groupoids-lemma-degree-multiplication-by-d} with\n$d\\in\\mathbf Z\\setminus\\{0\\}$.\nIts negative case follows from the positive case by\ncomposition with the inversion automorphism.\nThe corrected etaleness assertion is Lemma\n\\ref{groupoids-lemma-abelian-variety-multiplication-by-d-etale},\nwhich already assumes a nonzero abelian variety.\nThat same hypothesis is needed for the equivalence in\nProposition \\ref{groupoids-proposition-review-abelian-varieties} (6).\n\\end{proof}\n",
+    "relation": "none",
+    "extends_chapter": "groupoids",
+    "placement": "after Tag03RP",
+    "known_credit": "Two bounded counterexamples to literal missing hypotheses, followed by corrected known multiplication statements. Tag03RO permits the point scheme; Tag0BFH already includes the necessary nonzero assumption."
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-berezin-measure",
+    "kind": "same",
+    "b": "E:TRACE_DET:eq:positive-gram-transform",
+    "map": "Complete mathematical hypotheses and conclusions agree, including the explicit empty/degenerate conventions. Historical checks remain historical. The historical source-declaration qualification is retained."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-berezin-measure",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:theorem-hilbert-trace-product",
+    "map": "The normalized Berezin kernel is known. Its explicit feature coordinates and Bochner/exterior derivation are printed; XIV supplies the ordinary Hilbert determinant coefficient and continuity input."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-period-frames",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:theorem-hilbert-trace-product",
+    "map": "Rank-one factorization is a hypothesis. The exact positive frame criterion is proved; XIV supplies determinant continuity. The source existence exports are credited separately, not reproved as an abstract existence theorem."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-common-convolution",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:theorem-hilbert-trace-product",
+    "map": "The original Schur, mixed-norm and convolution identities are hypotheses whose source contracts are stated in Section6. XV A/B supply only the designated zero weights/recovered multiplicities and XV D the prime zero-count obstruction; this is not an independent derivation of arithmetic weights. No circular reliance on F for infinite dimensionality: the proof uses a direct finite-dimensional Schur contradiction."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-common-convolution",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:theorem-xi-determinants",
+    "map": "The original Schur, mixed-norm and convolution identities are hypotheses whose source contracts are stated in Section6. XV A/B supply only the designated zero weights/recovered multiplicities and XV D the prime zero-count obstruction; this is not an independent derivation of arithmetic weights. No circular reliance on F for infinite dimensionality: the proof uses a direct finite-dimensional Schur contradiction."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-common-convolution",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:theorem-arithmetic-kernel",
+    "map": "The original Schur, mixed-norm and convolution identities are hypotheses whose source contracts are stated in Section6. XV A/B supply only the designated zero weights/recovered multiplicities and XV D the prime zero-count obstruction; this is not an independent derivation of arithmetic weights. No circular reliance on F for infinite dimensionality: the proof uses a direct finite-dimensional Schur contradiction."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-common-convolution",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:theorem-determinant-obstructions",
+    "map": "The original Schur, mixed-norm and convolution identities are hypotheses whose source contracts are stated in Section6. XV A/B supply only the designated zero weights/recovered multiplicities and XV D the prime zero-count obstruction; this is not an independent derivation of arithmetic weights. No circular reliance on F for infinite dimensionality: the proof uses a direct finite-dimensional Schur contradiction."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-boost",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:theorem-common-convolution",
+    "map": "Uses E for the coefficient-image isometry and the original decay input. XV supplies arithmetic-kernel nondecay and pure-point model comparisons. It does not assert density of the image in ambient L2."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-boost",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:theorem-arithmetic-kernel",
+    "map": "Uses E for the coefficient-image isometry and the original decay input. XV supplies arithmetic-kernel nondecay and pure-point model comparisons. It does not assert density of the image in ambient L2."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:theorem-boost",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:proposition-explicit-kernel",
+    "map": "Uses E for the coefficient-image isometry and the original decay input. XV supplies arithmetic-kernel nondecay and pure-point model comparisons. It does not assert density of the image in ambient L2."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:proposition-interlacing-determinant",
+    "kind": "same",
+    "b": "E:TRACE_DET:STEP7-01",
+    "map": "Complete mathematical hypotheses and conclusions agree, including the explicit empty/degenerate conventions. Historical checks remain historical. The historical source-declaration qualification is retained."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:proposition-finite-exterior",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:theorem-hilbert-trace-product",
+    "map": "The exterior coefficient identity is elementary and credited to SGA6. XIV supplies the exact determinant continuity theorem; XV supplies the already proved infinite-zero property of G."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:proposition-finite-exterior",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:theorem-xi-determinants",
+    "map": "The exterior coefficient identity is elementary and credited to SGA6. XIV supplies the exact determinant continuity theorem; XV supplies the already proved infinite-zero property of G."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:lemma-multiplication-boundaries",
+    "kind": "rests_on",
+    "b": "E:VOL_III_D_SCHEMES:proposition-frobenius-nonpositive",
+    "map": "The first counterexample uses the preceding elliptic curve only as a positive-dimensional abelian variety. The zero-dimensional example is direct from the abelian-variety definition; corrected assertions are cited known inputs."
+  },
+  {
+    "a": "E:VOL_III_D_SCHEMES:proposition-frobenius-nonpositive",
+    "kind": "sharpens",
+    "b": "E:TRACE_DET:proposition-3afb5cc0",
+    "map": "Retains the entire explicit elliptic Frobenius nonpositivity statement and adds the rational point count, group-scheme torsion length versus geometric points, and multiplication-by-four fixed-point distinction. No whole equality is inferred."
+  }
+]

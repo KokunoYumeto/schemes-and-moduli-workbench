@@ -1,0 +1,148 @@
+{
+  "status": "READY: actual scoped records reviewed",
+  "recorded_at": "2026-11-30T03:15:46.729360+00:00",
+  "paper_sha256": "aeaf44b55dacb48260266d5408a0c67fd1205e0d36616f436f3b3735616c548f",
+  "events": 35,
+  "source_audit_events": 10,
+  "reader_events": 5,
+  "root_full_proof_events": 11,
+  "root_bounded_definition_event": 1,
+  "root_page_events": 2,
+  "root_native_event": 1,
+  "blind_original_event": 1,
+  "post_seal_audit_event": 1,
+  "successful_computation_event": 1,
+  "integrity_event": 1,
+  "aborted_harness_event": 1,
+  "successful_computation_runs": 1,
+  "mathematical_checks": 98,
+  "preservation_checks": 3,
+  "future_events_invented": 0,
+  "historical_checks_promoted": 0,
+  "mapper_reruns": 0,
+  "source_files": [
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_SOURCE_AUDIT_SEAL.json",
+      "sha256": "dce9ef3feb8bd00741f909778986cec48184ce86444c9be6d04441ed0b16e88a"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_SOURCE_CHECKS.tsv",
+      "sha256": "959bb493cb46d2e39694710e9e4c1918d9eb789713cc9e3287606ece5dab4d0c"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_SOURCE_READS.tsv",
+      "sha256": "ad0701e1f28d65cd74c0c9009abf5f7d721d1b7cd384a94fc7386125bbf61c10"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_SOURCE_CREDIT_AUDIT.md",
+      "sha256": "5cabbdbefc8ca00c9caa345d58afe0364b9694e2d68f5816182cc945a5bc5177"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_SOURCE_AUDIT_METADATA.json",
+      "sha256": "51f1e46eb9feb54edc6418d423c3292892e901c50899be9b338a1450768c0388"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_LITERATURE_LOG.md",
+      "sha256": "ee1996b8cb44e82a6ab3a24e786e1f4d8181be5efbc6846494ef13269f7a915b"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_REFERENCES.bib",
+      "sha256": "f110bdcf381d3d45a178fe10c8ddb7efadeb21d3dc3aae2d449b0e1a6313591b"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_FINAL_REVIEW_SEAL.json",
+      "sha256": "7caee6be60b6f697a1c29ffb341db569314d631a2d8df1a250e254cb7d101293"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_EXPERT_REVIEW.md",
+      "sha256": "9c8cebe98553bff51ecb28f462f4cffc6b97ca333dcd6a0894cf6ad8909c0897"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_NEWCOMER_REVIEW.md",
+      "sha256": "157fc433bca9bbb647baf1621b3e3abd11acd2c5a992575c53d83b5a16133ca9"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_REVIEW_CHECKS.tsv",
+      "sha256": "94fa980d1e5955380b30abc3c831063471de1409bb9022368dd06f6c5b733220"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_REVIEW_SEAL.json",
+      "sha256": "2e688f3b6bd2489ef58ccd0703fd4d2408d7d414585b77f608c245ee9083c88f"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_FINAL_TARGETED_REVIEW.md",
+      "sha256": "334868030f6bf8b6f2fb5affb5a5538a5e1b112abe0f32dec043a25aa0772786"
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_FINAL_TARGETED_CHECKS.tsv",
+      "sha256": "985bc5a068beb4130236fd1df4e83acc1aacd159c845af8aeace7a5a45949614"
+    },
+    {
+      "path": "checks/records/VOL_III_D_SCHEMES_16_root_checks.tsv",
+      "sha256": "97d54ad18672f43adbbf0fb98d93f9cf04cbc489c741372b61b99ffa6404dede"
+    },
+    {
+      "path": "checks/records/VOL_III_D_SCHEMES_16_root_source_reading.md",
+      "sha256": "3bc007172ade456f8b09530bcbce8604b7d9a262fd83db224c6b7e23035c4164"
+    },
+    {
+      "path": "checks/records/VOL_III_D_SCHEMES_16_root_records_receipt.json",
+      "sha256": "6efed1effe3c10f14be09d01ba82bdf246cf8e5f6e22b10f144def85ced34bf0"
+    },
+    {
+      "path": "checks/records/VOL_III_D_SCHEMES_16_final_root_receipt.json",
+      "sha256": "bd2331bd6ee42340d124200e5da5c0a1db77c72282c97c533ea7d6677ece3afc"
+    },
+    {
+      "path": "checks/records/VOL_III_D_SCHEMES_16_final_root_addendum.md",
+      "sha256": "2e84a2bb4890cdae05b42fb2b047d81973959e21bd067558255f68ad1db70b8b"
+    },
+    {
+      "path": "checks/records/VOL_III_D_SCHEMES_16_page_review.json",
+      "sha256": "fbf2475d14db8ba1e1fa490c7193034c7c551a69f8c5091748a1c6a64260d1bd"
+    },
+    {
+      "path": "checks/records/VOL_III_D_SCHEMES_16_final_page_review.json",
+      "sha256": "feae94d256645a4e2cd7e5b9bb66972cc5aca13344227e35ec2afb54381cc78b"
+    },
+    {
+      "path": "checks/records/finite_blind/VOL_III_D_SCHEMES_16_original_seal.json",
+      "sha256": "9de1053f6755679b4ce91aeb1b93cdf99deffa433caeb8e9729cf30de7be8cf2"
+    },
+    {
+      "path": "checks/records/finite_blind/VOL_III_D_SCHEMES_16_audit_seal_manifest.json",
+      "sha256": "901c395df442cc09a966ed8610eac5348e4102f47fd5bc8c5b1f65b86d36ecc3"
+    },
+    {
+      "path": "checks/records/finite_blind/VOL_III_D_SCHEMES_16_check_harness_event.json",
+      "sha256": "76704d0fdd5e35addd900bbd638f326cee4839d9e89df0c188c8ca2b7a47353f"
+    },
+    {
+      "path": "checks/records/finite_blind/VOL_III_D_SCHEMES_16_exact_checks.py",
+      "sha256": "f352b568b2f868570222ba38479c04a27e8a7767ea929d78c1dc8b1867c8ca28"
+    },
+    {
+      "path": "checks/records/finite_blind/VOL_III_D_SCHEMES_16_exact_checks_results.json",
+      "sha256": "b5f24a6cfef970bdae7d73e1dfeccfe68d1f8b4cc62c7086e4cc9ed4514d9131"
+    },
+    {
+      "path": "checks/records/finite_blind/VOL_III_D_SCHEMES_16_independent_self_audit.md",
+      "sha256": "e81fba3c2118643500ff977e6e1c85ab2375684acf74c836c8fa8483e02445af"
+    },
+    {
+      "path": "checks/records/finite_blind/VOL_III_D_SCHEMES_16_original_reconstruction.md",
+      "sha256": "80e5d15a230f93990e4a0600fed957a39214bee6b02cab0dbd92a1460ffff535"
+    },
+    {
+      "path": "checks/records/finite_blind/VOL_III_D_SCHEMES_16_post_seal_exposure.json",
+      "sha256": "9b4d1ccddc811a4a6241c1535870c6b4282650d01203fac8de60ce7dd3a97b0c"
+    },
+    {
+      "path": "checks/records/finite_blind/VOL_III_D_SCHEMES_16_pre_seal_exposure.json",
+      "sha256": "09906acdf395b3b8c379c8cf001dd7d8de552c78a1f3462458ece11c5361a1a3"
+    }
+  ],
+  "mapper_read_scope": "After completing the own source/target comparison, the mapper read both complete reviewer reports and targeted addendum, all event tables, the root final addendum/page receipts, the full post-seal self-audit and exposure/harness records, and every named result/flag in the finite result table. The original894-line reconstruction and full check program were read by root, as expressly recorded; the mapper verified their sealed hashes without claiming its own full original/code reading.",
+  "raw_ids_retained": "All source record paths and original event identifiers remain in the imported scopes/manifest. Versions and correction outcomes are not overwritten by final PASS.",
+  "recorded_by": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit"
+}

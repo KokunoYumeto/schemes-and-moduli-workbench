@@ -1,0 +1,15 @@
+{
+  "printed_units": 11,
+  "native_stacks_units_required": 2,
+  "stacks_homes_rows_required": 2,
+  "non_ag_units": 9,
+  "existing_placement_matches": 0,
+  "whole_relations": {
+    "proposition-frobenius-nonpositive": "none",
+    "lemma-multiplication-boundaries": "none"
+  },
+  "reason": "ITEM_FORMAT sections3\u20134 require native units for the two AG statements even without an existing placement row. The remaining nine operator/linear-algebra statements are non-AG with no placement match, so their native-file and Stacks-relation fields stay blank. No tags are minted.",
+  "full_comparisons": "checks/records/sa23_audit/VOL_III_D_SCHEMES_paper16_stacks_comparisons.tsv",
+  "central_mutations": false,
+  "recorded_by": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit"
+}

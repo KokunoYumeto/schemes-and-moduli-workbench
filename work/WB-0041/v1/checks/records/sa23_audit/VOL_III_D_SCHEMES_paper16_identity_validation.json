@@ -1,0 +1,22 @@
+{
+  "recorded_at": "2026-11-30T03:10:41.622130+00:00",
+  "comparison_recorded_at": "2026-11-30T03:10:41.622130+00:00",
+  "paper_sha256": "aeaf44b55dacb48260266d5408a0c67fd1205e0d36616f436f3b3735616c548f",
+  "bibliography_sha256": "e482afd4bcb40333a471261ed258c3082d526349f91cb2b0479c7ae529f8fbd5",
+  "mathematical_source_comparisons": 21,
+  "documentary_background_gates": 1,
+  "total_identity_rows": 22,
+  "whole_same": 2,
+  "printed_units": 11,
+  "native_units": 2,
+  "non_ag_units": 9,
+  "stacks_comparisons": 16,
+  "approved_errata_staged": 3,
+  "existing_questions": 6,
+  "settlement_links": 0,
+  "central_mutations": false,
+  "independent_original_opened": false,
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit",
+  "identity_review_sha256": "29e133d4cf20ad82dc4c40b21eb9b76d5ceaef0e84b1a9dcefc5211ff3b4b7d7",
+  "limitations": "Preparation only. Later target changes require bounded rereading and hash refresh. Native rendering/build and actual final external-event import remain distinct gates."
+}

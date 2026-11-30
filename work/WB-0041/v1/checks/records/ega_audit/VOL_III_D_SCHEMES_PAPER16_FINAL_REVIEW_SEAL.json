@@ -1,0 +1,55 @@
+{
+  "record_type": "final_same_model_source_aware_two_pass_review_seal",
+  "paper": "VOL_III_D_SCHEMES_16_period_operators",
+  "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed",
+  "completed_by_utc": "2026-11-30 03:10:54 UTC",
+  "final_tex_sha256": "aeaf44b55dacb48260266d5408a0c67fd1205e0d36616f436f3b3735616c548f",
+  "final_bib_sha256": "e482afd4bcb40333a471261ed258c3082d526349f91cb2b0479c7ae529f8fbd5",
+  "final_pdf_sha256": "c70595396eca0b148e4169ee249636956a073d2a42f96e4884158007c7624901",
+  "full_expert_passes": 1,
+  "full_newcomer_passes": 1,
+  "targeted_expert_events": 2,
+  "targeted_newcomer_events": 1,
+  "total_review_events": 5,
+  "coverage": "Entire initial TeX and bibliography; separate entire corrected PDF text; complete final source diff and changed final PDF page",
+  "outcome": "PASS; no outstanding reader correction",
+  "blind_proof_opened": false,
+  "own_lean_run": false,
+  "own_pdf_image_inspection": false,
+  "central_mutations": false,
+  "publication_gate_claimed": false,
+  "earlier_pass_versions_preserved": true,
+  "files": [
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_EXPERT_REVIEW.md",
+      "sha256": "9c8cebe98553bff51ecb28f462f4cffc6b97ca333dcd6a0894cf6ad8909c0897",
+      "bytes": 11602
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_NEWCOMER_REVIEW.md",
+      "sha256": "157fc433bca9bbb647baf1621b3e3abd11acd2c5a992575c53d83b5a16133ca9",
+      "bytes": 10010
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_REVIEW_CHECKS.tsv",
+      "sha256": "94fa980d1e5955380b30abc3c831063471de1409bb9022368dd06f6c5b733220",
+      "bytes": 1388
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_REVIEW_SEAL.json",
+      "sha256": "2e688f3b6bd2489ef58ccd0703fd4d2408d7d414585b77f608c245ee9083c88f",
+      "bytes": 2146
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_FINAL_TARGETED_REVIEW.md",
+      "sha256": "334868030f6bf8b6f2fb5affb5a5538a5e1b112abe0f32dec043a25aa0772786",
+      "bytes": 2936
+    },
+    {
+      "path": "checks/records/ega_audit/VOL_III_D_SCHEMES_PAPER16_FINAL_TARGETED_CHECKS.tsv",
+      "sha256": "985bc5a068beb4130236fd1df4e83acc1aacd159c845af8aeace7a5a45949614",
+      "bytes": 805
+    }
+  ],
+  "seal_excludes_itself": true
+}

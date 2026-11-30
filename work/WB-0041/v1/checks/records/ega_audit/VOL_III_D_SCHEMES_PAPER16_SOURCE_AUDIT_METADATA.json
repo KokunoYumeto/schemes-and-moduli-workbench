@@ -1,0 +1,52 @@
+{
+  "recorded_utc": "2026-11-30 02:10:17 UTC",
+  "reading_completed_by_utc": "2026-11-30 01:59:17 UTC",
+  "model": "GPT-6 Astra (OpenAI)",
+  "mode": "ChatGPT Pro",
+  "effort": "not exposed",
+  "source_commit": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "source_ledger_sha256": "cdb559e64ab2d6e6c9e82ed13137a25b680b8ce42302f8fd932f0daf03ed10aa",
+  "ledger_indices_zero_based": [
+    25,
+    26,
+    27,
+    28,
+    29,
+    31,
+    32,
+    33,
+    41
+  ],
+  "ledger_eids": [
+    "E:TRACE_DET:DET-06",
+    "E:TRACE_DET:DET-10",
+    "E:TRACE_DET:DET-07",
+    "E:TRACE_DET:STEP7-01",
+    "E:TRACE_DET:STEP7-02",
+    "E:TRACE_DET:DET-12",
+    "E:TRACE_DET:DET-14",
+    "E:TRACE_DET:DET-15",
+    "E:TRACE_DET:DET-19"
+  ],
+  "cached_source_files": 45,
+  "failed_guessed_paths": 1,
+  "own_lean_run": false,
+  "future_blind_proof_exposure": false,
+  "central_edits": false,
+  "scope": "bounded original-source audit; no manuscript review or drafting",
+  "source_table_status_counts": {
+    "complete": 31,
+    "discovery_only": 2,
+    "partial": 9,
+    "retrieval_failed": 1,
+    "unread_cached": 3
+  },
+  "later_packet_comparison": {
+    "path": "checks/records/VOL_III_D_SCHEMES_16_statement_only_packet.md",
+    "sha256": "f2fcf00ecadf6ca30b17199ce80f8ca21125704e04d5926eb51b957ccfb6da13",
+    "lines": 210,
+    "read_scope": "complete statement-only packet; no target proof",
+    "completed_by_utc": "2026-11-30 02:10:17 UTC",
+    "finding": "Clarify H-orthogonality of the boost plane to its complement; canonical character qualification already root-accepted"
+  }
+}

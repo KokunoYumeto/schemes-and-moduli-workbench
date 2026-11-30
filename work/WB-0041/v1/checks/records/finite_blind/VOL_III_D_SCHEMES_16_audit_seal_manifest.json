@@ -1,0 +1,76 @@
+{
+  "record": "Paper XVI separate self-audit seal manifest",
+  "sealed_utc": "2026-11-30T02:58:00.721444Z",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed",
+  "original_and_seal_byte_identical": true,
+  "target_manuscript_read": false,
+  "new_external_document_or_web_reads": 0,
+  "verdict": "All intended clauses pass with the recorded full H-orthogonal boost-plane hypothesis clarification. The canonical-character qualification was already in the original.",
+  "post_seal_repair": "H=diag(1,-1) direct-sum H_rest for the displayed coordinate boost; general-H noncompactness in E follows by conjugating a standard boost.",
+  "checks": {
+    "total": 101,
+    "mathematical": 98,
+    "preservation": 3,
+    "all_passed": true,
+    "successful_complete_runs": 1,
+    "earlier_aborted_execution": "One test-harness SymPy Boolean conversion TypeError; no mathematical assertion failed; event logged."
+  },
+  "records": [
+    {
+      "file": "VOL_III_D_SCHEMES_16_check_harness_event.json",
+      "path": "checks/records/finite_blind/VOL_III_D_SCHEMES_16_check_harness_event.json",
+      "sha256": "76704d0fdd5e35addd900bbd638f326cee4839d9e89df0c188c8ca2b7a47353f",
+      "bytes": 997,
+      "mode": "0444"
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_16_exact_checks.py",
+      "path": "checks/records/finite_blind/VOL_III_D_SCHEMES_16_exact_checks.py",
+      "sha256": "f352b568b2f868570222ba38479c04a27e8a7767ea929d78c1dc8b1867c8ca28",
+      "bytes": 17044,
+      "mode": "0444"
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_16_exact_checks_results.json",
+      "path": "checks/records/finite_blind/VOL_III_D_SCHEMES_16_exact_checks_results.json",
+      "sha256": "b5f24a6cfef970bdae7d73e1dfeccfe68d1f8b4cc62c7086e4cc9ed4514d9131",
+      "bytes": 21779,
+      "mode": "0444"
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_16_independent_self_audit.md",
+      "path": "checks/records/finite_blind/VOL_III_D_SCHEMES_16_independent_self_audit.md",
+      "sha256": "e81fba3c2118643500ff977e6e1c85ab2375684acf74c836c8fa8483e02445af",
+      "bytes": 22745,
+      "mode": "0444"
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_16_original_reconstruction.md",
+      "path": "checks/records/finite_blind/VOL_III_D_SCHEMES_16_original_reconstruction.md",
+      "sha256": "80e5d15a230f93990e4a0600fed957a39214bee6b02cab0dbd92a1460ffff535",
+      "bytes": 51712,
+      "mode": "0444"
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_16_original_seal.json",
+      "path": "checks/records/finite_blind/VOL_III_D_SCHEMES_16_original_seal.json",
+      "sha256": "9de1053f6755679b4ce91aeb1b93cdf99deffa433caeb8e9729cf30de7be8cf2",
+      "bytes": 1663,
+      "mode": "0444"
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_16_post_seal_exposure.json",
+      "path": "checks/records/finite_blind/VOL_III_D_SCHEMES_16_post_seal_exposure.json",
+      "sha256": "9b4d1ccddc811a4a6241c1535870c6b4282650d01203fac8de60ce7dd3a97b0c",
+      "bytes": 3199,
+      "mode": "0444"
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_16_pre_seal_exposure.json",
+      "path": "checks/records/finite_blind/VOL_III_D_SCHEMES_16_pre_seal_exposure.json",
+      "sha256": "09906acdf395b3b8c379c8cf001dd7d8de552c78a1f3462458ece11c5361a1a3",
+      "bytes": 2046,
+      "mode": "0444"
+    }
+  ]
+}

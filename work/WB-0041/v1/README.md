@@ -1,0 +1,7 @@
+# Alpöge's period identities and Grothendieck's trace formula
+
+WB-0041, version 1: [hexagon:2611.01500](https://hexagonmath.org/2611.01500), deposited 30 November 2026.
+
+Alpöge's period identities provide signed Gram determinants, normalized Bessel maps and convolution projections, while Grothendieck's Fredholm theory explains when finite operators have a meaningful determinant limit. We determine the positive operators furnished by these identities and the additional conditions needed for an arithmetic determinant. The signed Gram scalar is nonnegative but fails positive definiteness as a kernel; its normalized negative-line transform is the known Berezin kernel. Finite positive period sums admit a trace-class continuation exactly when their squared vector norms are summable in one Hilbert space. With the original analytic Bessel identities as explicit inputs, one fixed convolution model realizes every summable diagonal spectrum. The natural boost action is nevertheless mixing and cannot realize the arithmetic pure-point flow. Exact weighted path counts and a Frobenius example distinguish finite determinants, positivity and the spectral information required by Riemann's xi function.
+
+Files: the paper (`alpoges_period_identities_and_grothendiecks_trace_formula.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); records of the writing run for the paper in `checks/`.

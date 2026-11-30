@@ -1,0 +1,41 @@
+{
+  "record": "Paper XVI complete separate post-preservation exposure record",
+  "created_utc": "2026-11-30T02:57:18.382120Z",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed",
+  "original_sha256": "80e5d15a230f93990e4a0600fed957a39214bee6b02cab0dbd92a1460ffff535",
+  "original_sealed_utc": "2026-11-30T02:37:49.708707Z",
+  "new_web_tool_calls": 0,
+  "new_external_document_reads": 0,
+  "target_manuscript_read": false,
+  "TRACE_source_read": false,
+  "research_cache_read": false,
+  "other_worker_proof_read": false,
+  "post_seal_parent_exposures": [
+    {
+      "sequence": 1,
+      "time_scope": "after the original seal and before working-note preservation at 02:42:43 UTC",
+      "content": "Parent supplied a source-aware hypothesis clarification: the boost plane must be H-orthogonal to its entire coordinate complement, explicitly H=diag(1,-1) direct-sum H_rest; the target has that precise assumption. The worker then independently constructed the rational counterexample and general-H conjugation repair. This was not a pre-seal discovery."
+    },
+    {
+      "sequence": 2,
+      "time_scope": "after checkpoint 15 release and before the exact-check run",
+      "content": "Parent supplied a proposed post-seal elliptic supplement: F9=F3[i], i^2=-1, x^3-x=b i, (1-i)^2=i, (1+i)^2=-i, #E(F9)=16, numerator 1+3T^2, all extension counts congruent to 1 mod 3, geometric E[3] trivial, and scheme length 9; named Stacks tags 03V8 and 03RP(5). The worker independently calculated F9 and the group-theoretic consequences. The tags and their proof texts were not opened; the length-9 theorem is identified as the stated standard input, not a newly source-verified claim."
+    },
+    {
+      "sequence": 3,
+      "time_scope": "after the check program was written and before its completed run",
+      "content": "Parent reported a full reading of the 894-line original, accepted its substantive arguments subject to the block clarification, canonical character and source credits, and said that two original examples had been included in the target. Parent requested bounded completion and no further literature expansion. No target text or proof was opened."
+    }
+  ],
+  "prior_exposure": "Own XIII-XV mathematics and their declared earlier post-seal standard-fact source exposures remain prior knowledge. In particular XV included a primary Simon theorem/proof read. These are disclosed in the original and earlier logs, not counted as new XVI browsing.",
+  "own_records_used": "The original packet and pre-seal supplement; own preserved reconstruction; own scratch audit notes, exact-check program, result and harness-event records.",
+  "operational_scope": "Checkpoint hold respected; scratch-only notes were written during the hold, and deliverable writes resumed after release. No observed reasoning interruption was invented from an inventory omission.",
+  "checks_summary": {
+    "successful_complete_runs": 1,
+    "total_checks": 101,
+    "mathematical_checks": 98,
+    "preservation_checks": 3,
+    "all_passed": true,
+    "earlier_aborted_execution": "One runtime harness type-conversion error; no mathematical assertion failed. Fully recorded separately."
+  }
+}

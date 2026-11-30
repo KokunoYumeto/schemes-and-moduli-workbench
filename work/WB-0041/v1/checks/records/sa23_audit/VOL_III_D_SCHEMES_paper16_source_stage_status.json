@@ -1,0 +1,15 @@
+{
+  "recorded_at": "2026-11-30T03:02:22.863965+00:00",
+  "source_cache_sha256": "cdb559e64ab2d6e6c9e82ed13137a25b680b8ce42302f8fd932f0daf03ed10aa",
+  "source_rows_read": 21,
+  "existing_questions_read": 6,
+  "trace_placement_rows": 0,
+  "planned_printed_units": 11,
+  "planned_native_units": 2,
+  "planned_non_ag_units": 9,
+  "central_mutations": false,
+  "independent_original_opened": false,
+  "central_baseline_captured": false,
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit",
+  "limits": "Stage only. No final target equality or publication claim. All 58 TRACE IDs were admitted by root; source admission is not a proof check. Further dossier overlays may change inventory before the later transaction."
+}

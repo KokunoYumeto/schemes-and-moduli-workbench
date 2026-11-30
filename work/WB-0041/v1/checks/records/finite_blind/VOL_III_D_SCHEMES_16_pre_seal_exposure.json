@@ -1,0 +1,33 @@
+{
+  "record": "Paper XVI original pre-preservation exposure record",
+  "sealed_utc": "2026-11-30T02:37:49.708707Z",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed",
+  "new_mathematical_inputs": [
+    {
+      "file": "VOL_III_D_SCHEMES_16_statement_only_packet.md",
+      "sha256": "f2fcf00ecadf6ca30b17199ce80f8ca21125704e04d5926eb51b957ccfb6da13",
+      "read_utc": "2026-11-30T01:52:40.043920Z",
+      "bytes": 17427
+    },
+    {
+      "file": "VOL_III_D_SCHEMES_16_statement_only_supplement.md",
+      "sha256": "273f6e97c62402ea6dbb2f6c56bb704bfdc4eaf7ab02dd7bf3cb662bb19d5786",
+      "read_utc": "2026-11-30T02:33:55.055120Z",
+      "bytes": 2941
+    }
+  ],
+  "prior_knowledge": "Own Papers XIII-XV reconstructions and audits, declared standard mathematics and model training. Prior source exposure is retained, not treated as blindness.",
+  "prior_Paper_XV_audit_sha256": "ccb806fcd91fddce59ff01bb0bfd5aafd2932c6fc1740b6c46ff0acf7e41404b",
+  "prior_Paper_XV_exposure_log_sha256": "78d3598430450a400d57d93eaf998e930d5c0e01df344c1550bc01c97f4326af",
+  "prior_Paper_XIV_audit_sha256": "c993eb55133550fb454dbe1a3b2907cb9e5685dacf9bbde36b6f6471e3c0acdb",
+  "Paper_XVI_external_lookup_before_seal": false,
+  "TRACE_source_read_before_seal": false,
+  "research_cache_read_before_seal": false,
+  "target_manuscript_read_before_seal": false,
+  "other_worker_proof_read_before_seal": false,
+  "delegated_proof_work": false,
+  "human_or_different_model_check_claimed": false,
+  "parent_statement_messages": "Original A-G task; checkpoint hold/release and status queries; acceptance of the canonical additive-character qualification; new statement-only E1-E2 supplement. No target proof was supplied.",
+  "operational_note": "Parent reported an inventory omission and sent a resume message. No actual interruption was observed by this worker; none is invented.",
+  "automatic_exact_checks_before_seal": "None. General proofs and hand calculations are in the original. Any subsequent script/run belongs to the separate audit."
+}

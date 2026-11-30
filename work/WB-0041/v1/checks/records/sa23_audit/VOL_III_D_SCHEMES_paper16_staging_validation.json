@@ -1,0 +1,38 @@
+{
+  "status": "PASS: staged transaction; no central mutation",
+  "recorded_at": "2026-11-30T03:20:33.617404+00:00",
+  "paper_sha256": "aeaf44b55dacb48260266d5408a0c67fd1205e0d36616f436f3b3735616c548f",
+  "checks": [
+    "Final publication/source/native hashes agree",
+    "All22 source maps retain full scope",
+    "Exactly2 whole same links",
+    "No settlement or self-dependency",
+    "Two native full proofs have closed references and valid format",
+    "Actual external event manifests and exposures retained",
+    "Raw historical extraction stays outside deliverables",
+    "Read-only dry run validates all table headers and prepared counts",
+    "Fresh overlay13 baseline unchanged",
+    "All116 missing historical events preserved without current-proof promotion"
+  ],
+  "projected_counts": {
+    "inventory_rows": 7813,
+    "crosswalk_total": 200,
+    "native_units_total": 159,
+    "current_events_total": 1351,
+    "stacks_homes_total": 359,
+    "stacks_errata_total": 19,
+    "index_rows": {
+      "INDEX_STAGING/QUESTIONS.tsv": 39,
+      "INDEX_STAGING/OBJECTS.tsv": 33,
+      "INDEX_STAGING/ENTRIES.tsv": 667,
+      "INDEX_STAGING/LINKS.tsv": 517,
+      "INDEX_STAGING/CHECKS.tsv": 2202,
+      "INDEX_STAGING/TODO.tsv": 0
+    }
+  },
+  "current_events_added": 87,
+  "historical_index_events_added": 116,
+  "historical_scope_disambiguations": 25,
+  "central_mutations": false,
+  "recorded_by": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime; worker /root/sa23_audit"
+}
