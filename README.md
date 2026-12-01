@@ -30,6 +30,7 @@ Grothendieck and his school.
 | [WB-0040](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0040.md) | [Discriminants of projective hypersurfaces and plane cubics, after Demazure and Mordant](https://hexagonmath.org/2611.01499) | deposited, version 1 | [`work/WB-0040/v1`](work/WB-0040/v1/README.md) |
 | [WB-0041](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0041.md) | [Alpöge's period identities and Grothendieck's trace formula](https://hexagonmath.org/2611.01500) | deposited, version 1 | [`work/WB-0041/v1`](work/WB-0041/v1/README.md) |
 | [WB-0042](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0042.md) | [A reduced counterexample to Grothendieck's full-faithfulness question for Dieudonné crystals](https://hexagonmath.org/2611.01501) | deposited, version 1 | [`work/WB-0042/v1`](work/WB-0042/v1/README.md) |
+| [WB-0100](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0100.md) | [Integral and rational cohomology of Grothendieck's weak-formal site](https://hexagonmath.org/2612.00012) | deposited, version 1 | [`work/WB-0100/v1`](work/WB-0100/v1/README.md) |
 
 ## How this repository works
 
