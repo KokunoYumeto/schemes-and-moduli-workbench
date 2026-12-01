@@ -1,0 +1,55 @@
+{
+  "schema": "VOL_III_B_CRYSTALS.statement_only_proof_freeze.v1",
+  "worker_identity": "GPT-6 Astra (OpenAI), ChatGPT Pro mode, 30 November 2026",
+  "worker_task": "/root/wl_saturation_blind",
+  "frozen_at_utc": "2026-11-30T13:16:23Z",
+  "clock_cross_check": "clock__curr_time returned 2026-11-30 13:16:00 UTC immediately before this freeze operation",
+  "verdict": "proved",
+  "assertion": "For every prime p, every d >= p^2-p, and every smooth Y in |B^d| for the packet construction, the full integral cokernel H^2_cris(Z/W) -> H^2_cris(Y/W) is torsion-free.",
+  "additional_immediate_conclusions": [
+    "The same restriction map is injective and its cokernel is finite free over W.",
+    "The proof requires only a positive product degree m; in particular it applies to the specified m.",
+    "Degree-one de Rham restriction is an isomorphism and degree-two de Rham restriction is injective in the assigned range."
+  ],
+  "mathematical_scope": {
+    "given_geometric_data": "Exactly the approved statement packet, Section 2",
+    "specialized_input_used": "Berthelot-Ogus crystalline perfectness and natural derived reduction, packet Section 4.1",
+    "rational_weak_lefschetz_used": false,
+    "construction_specific_vanishing_assumed": false,
+    "full_integral_torsion_retained": true,
+    "characteristic_two_endpoint_covered": true
+  },
+  "exposure_declaration": {
+    "same_model_separate_current_reconstruction": true,
+    "candidate_proof_exposure_before_freeze": false,
+    "other_project_proof_exposure_before_freeze": false,
+    "prior_worker_history_exposure_before_freeze": false,
+    "proof_hints_received_from_other_workers": false,
+    "proof_unexposed_at_freeze": true,
+    "actual_classical_source_exposures": "Enumerated completely in the hashed exposure record; raw external sources remain outside the delivered audit directory."
+  },
+  "files": {
+    "proof": {
+      "path": "/workspace/scratch/7059b408b64b/VOL_III_B_CRYSTALS_work/audits/wl_saturation_blind/VOL_III_B_CRYSTALS_wl_saturation_blind_proof.md",
+      "sha256": "1111fe8fccead665619b40c860e574e6a9dc660292990fa73eda6a99cb495e44",
+      "size_bytes": 23684
+    },
+    "exposure_record": {
+      "path": "/workspace/scratch/7059b408b64b/VOL_III_B_CRYSTALS_work/audits/wl_saturation_blind/VOL_III_B_CRYSTALS_wl_saturation_blind_exposure.md",
+      "sha256": "428ccb0f0c7a8e2b52619d61e04ad9b3fa4fd14cf282efbaf6489b04f6e76b1a",
+      "size_bytes": 14837
+    },
+    "source_asset_metadata": {
+      "path": "/workspace/scratch/7059b408b64b/VOL_III_B_CRYSTALS_work/audits/wl_saturation_blind/VOL_III_B_CRYSTALS_source_asset_metadata.json",
+      "sha256": "45d3e2d926155d89e240a422170e9d8b5b645b0cb0e7e78989be0ddefb709508",
+      "size_bytes": 2080
+    },
+    "statement_packet": {
+      "path": "/workspace/scratch/7059b408b64b/VOL_III_B_CRYSTALS_work/audits/crystalline/wl_saturation_statement/VOL_III_B_CRYSTALS_wl_saturation_statement_packet.md",
+      "sha256": "11f446d88f14ffc669b3e2d6e7df08bc74d231f6c683b204f1f790e91a5ff45b",
+      "size_bytes": 9123
+    }
+  },
+  "immutability_policy": "These original proof, exposure, metadata, and freeze bytes are closed and will not be modified after this timestamp. Any later comparison or correction must be a separate artifact. Files are set read-only; SHA-256 values identify the frozen contents.",
+  "third_party_source_bytes_in_audit_directory": false
+}

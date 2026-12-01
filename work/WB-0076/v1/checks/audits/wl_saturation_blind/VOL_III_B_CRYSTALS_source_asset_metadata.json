@@ -1,0 +1,39 @@
+[
+  {
+    "event": "web_01",
+    "path": "/workspace/scratch/7059b408b64b/tmp/VOL_III_B_CRYSTALS_wl_saturation_blind_sources/VOL_III_B_CRYSTALS_web_01_retrieval.json",
+    "sha256": "9ce6b181be84cee91ef2ea1281c970759f613036e23a5a9a7206c68194e3d417",
+    "operation": "system2_search_query",
+    "description": "Official Stacks searches for coherent Kunneth, conormal sequences, and projective-bundle cohomology"
+  },
+  {
+    "event": "web_02",
+    "path": "/workspace/scratch/7059b408b64b/tmp/VOL_III_B_CRYSTALS_wl_saturation_blind_sources/VOL_III_B_CRYSTALS_web_02_retrieval.json",
+    "sha256": "19cddde6481cc3d9aff8ddeae7423bca0449ab33647cfd1a8a1dc1cf08632e28",
+    "operation": "open_and_system1_search_query",
+    "description": "Opened Stacks 0BED, 01XS and 06BB; searched official Stacks for hypercohomology"
+  },
+  {
+    "event": "web_03",
+    "path": "/workspace/scratch/7059b408b64b/tmp/VOL_III_B_CRYSTALS_wl_saturation_blind_sources/VOL_III_B_CRYSTALS_web_03_retrieval.json",
+    "sha256": "79ad037da1b99b9a552ea9244d9c4f06c603167d81b6dac8ac49e06068735765",
+    "operation": "open",
+    "description": "Opened focused portions of 01XS, 01FP and 012X"
+  },
+  {
+    "path": "/workspace/scratch/7059b408b64b/tmp/VOL_III_B_CRYSTALS_wl_saturation_blind_sources/VOL_III_B_CRYSTALS_bo_located_excerpt.json",
+    "sha256": "2c9088f76d0ae67b69f11950534dbf1f5d4dd6535eb07a8d5efcbf0a67ce6d15"
+  },
+  {
+    "path": "/workspace/scratch/7059b408b64b/tmp/VOL_III_B_CRYSTALS_wl_saturation_blind_sources/VOL_III_B_CRYSTALS_bo_pdf_page_150.png",
+    "sha256": "4ae369f928bdd6b68fbfced4c684cbbe776ac83ef3484ada81e4256397447abf"
+  },
+  {
+    "path": "/workspace/scratch/7059b408b64b/tmp/VOL_III_B_CRYSTALS_wl_saturation_blind_sources/VOL_III_B_CRYSTALS_bo_pdf_page_166.png",
+    "sha256": "68777033be3cddd65f1f8af4190d15ee63dac604c3128dad92fa731ac7c47fa7"
+  },
+  {
+    "path": "/workspace/scratch/7059b408b64b/tmp/VOL_III_B_CRYSTALS_wl_saturation_blind_sources/VOL_III_B_CRYSTALS_bo_pdf_page_167.png",
+    "sha256": "649ace1683c9c92074d0cef6633ec2c6765f9a88bdafb05591be10e8c3b99a0f"
+  }
+]

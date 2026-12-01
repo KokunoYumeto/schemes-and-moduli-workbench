@@ -1,0 +1,153 @@
+[
+  {
+    "name": "calendar",
+    "url": "https://gallica.bnf.fr/ark:/12148/cb34416987n/date1973",
+    "utc": "2026-11-30T03:37:29.482596+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "date",
+    "url": "https://gallica.bnf.fr/ark:/12148/cb34416987n/date19731112",
+    "utc": "2026-11-30T03:37:29.484014+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "oai",
+    "url": "https://gallica.bnf.fr/services/Issues?ark=ark:/12148/cb34416987n/date&date=1973",
+    "utc": "2026-11-30T03:37:29.484691+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "sru",
+    "url": "https://gallica.bnf.fr/SRU?version=1.2&operation=searchRetrieve&query=dc.relation%20all%20%22cb34416987n%22%20and%20dc.date%20all%20%221973%22&maximumRecords=50",
+    "utc": "2026-11-30T03:37:29.485560+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://web.math.princeton.edu/~nmk/old/katzmessing.pdf",
+    "utc": "2026-11-30T03:38:04.929763+00:00",
+    "status": 200,
+    "bytes": 423170,
+    "sha256": "9283138c8620fe8570f217c41d9a077f0b5fbc7d793ea97f4aed12396c2afa53",
+    "path": "VOL_III_B_CRYSTALS_research_sources/crystalline/berthelot1973/katz_messing1974.pdf"
+  },
+  {
+    "name": "author_home",
+    "url": "https://perso.univ-rennes1.fr/pierre.berthelot/",
+    "utc": "2026-11-30T03:39:16.279902+00:00",
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+    "name": "finitude",
+    "url": "https://perso.univ-rennes1.fr/pierre.berthelot/publis/Finitude.pdf",
+    "utc": "2026-11-30T03:39:16.280638+00:00",
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+    "name": "rigide86",
+    "url": "https://numdam.org/item/MSMF_1986_2_23__R3_0.pdf",
+    "utc": "2026-11-30T03:39:16.281412+00:00",
+    "status": 200,
+    "bytes": 1700787,
+    "sha256": "dcbbfffefeb2b80a13de43c6d98ff3778792ea193839ba476c09517c4f827ad3",
+    "local_path": "VOL_III_B_CRYSTALS_research_sources/crystalline/berthelot1973/rigide86.pdf",
+    "final_url": "https://numdam.org/item/MSMF_1986_2_23__R3_0.pdf"
+  },
+  {
+    "name": "finitude_wstein",
+    "url": "https://wstein.org/people/berthelo/publis/Finitude.pdf",
+    "utc": "2026-11-30T03:40:10.404718+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "rigidI_wstein",
+    "url": "https://wstein.org/people/berthelo/publis/Cohomologie_Rigide_I.pdf",
+    "utc": "2026-11-30T03:40:10.405437+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "author_new",
+    "url": "https://perso.univ-rennes.fr/pierre.berthelot/",
+    "utc": "2026-11-30T03:40:10.405999+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "finitude_new",
+    "url": "https://perso.univ-rennes.fr/pierre.berthelot/publis/Finitude.pdf",
+    "utc": "2026-11-30T03:40:10.406619+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "rigidI_new",
+    "url": "https://perso.univ-rennes.fr/pierre.berthelot/publis/Cohomologie_Rigide_I.pdf",
+    "utc": "2026-11-30T03:40:10.407379+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "finitude_springer",
+    "url": "https://link.springer.com/content/pdf/10.1007/s002220050143.pdf",
+    "utc": "2026-11-30T03:40:10.408709+00:00",
+    "status": 200,
+    "bytes": 222659,
+    "sha256": "a7d1fa2be2610b3fc25b2cb9b6aa75a26cc07f713ad872d4afd4d08f4a1e71d7",
+    "local_path": "VOL_III_B_CRYSTALS_research_sources/crystalline/berthelot1973/finitude_springer.html",
+    "final_url": "https://link.springer.com/article/10.1007/s002220050143?error=cookies_not_supported&code=c1720d27-5d19-4222-bca5-55cf6ed884ac"
+  },
+  {
+    "name": "duality_publisher",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0764444297888957/pdf?md5=69748dfc6ad60e0171200c6394dcee30&pid=1-s2.0-S0764444297888957-main.pdf",
+    "utc": "2026-11-30T03:41:13.302232+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "rigidI_old",
+    "url": "http://name.math.univ-rennes1.fr/pierre.berthelot/publis/Cohomologie_Rigide_I.pdf",
+    "utc": "2026-11-30T03:41:13.303120+00:00",
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+    "name": "author_old",
+    "url": "http://name.math.univ-rennes1.fr/pierre.berthelot/",
+    "utc": "2026-11-30T03:41:13.304537+00:00",
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+    "name": "lestum_ch8",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7B4A970114F61DBF6B800EC667E264AE/9780511543128c8_p264-298_CBO.pdf/rigid_cohomology.pdf",
+    "utc": "2026-11-30T03:41:13.305908+00:00",
+    "status": 200,
+    "bytes": 862851,
+    "sha256": "2e63aa924bb1cc4bf6091aced0fa6e9dc049cfec61001c63847f813d0248c601",
+    "local_path": "VOL_III_B_CRYSTALS_research_sources/crystalline/berthelot1973/lestum_ch8.html",
+    "final_url": "https://www.cambridge.org/core/books/abs/rigid-cohomology/rigid-cohomology/7B4A970114F61DBF6B800EC667E264AE"
+  },
+  {
+    "name": "kedlaya0208027v6.pdf",
+    "url": "https://arxiv.org/pdf/math/0208027v6",
+    "utc": "2026-11-30T03:41:33.351409+00:00",
+    "status": 200,
+    "bytes": 723053,
+    "sha256": "a4668e61edff20999f5634b19fa372dbf29cbffe50d14180219d175c98583ba3",
+    "local_path": "VOL_III_B_CRYSTALS_research_sources/crystalline/berthelot1973/kedlaya0208027v6.pdf",
+    "final_url": "https://arxiv.org/pdf/math/0208027v6"
+  },
+  {
+    "name": "kedlaya0208027v6.src",
+    "url": "https://arxiv.org/src/math/0208027v6",
+    "utc": "2026-11-30T03:41:33.352174+00:00",
+    "status": 200,
+    "bytes": 64678,
+    "sha256": "58d381444da2c21f119db2550316440b352d535d1c429ee4da4695e7cf771087",
+    "local_path": "VOL_III_B_CRYSTALS_research_sources/crystalline/berthelot1973/kedlaya0208027v6.src",
+    "final_url": "https://arxiv.org/src/math/0208027v6",
+    "error": "file could not be opened successfully:\n- method gz: ReadError('invalid header')\n- method bz2: ReadError('not a bzip2 file')\n- method xz: ReadError('not an lzma file')\n- method tar: ReadError('invalid header')"
+  },
+  {
+    "name": "kedlaya0208027v6.tex",
+    "artifact_role": "decompressed_original_TeX",
+    "local_path": "VOL_III_B_CRYSTALS_research_sources/crystalline/berthelot1973/kedlaya0208027v6.tex",
+    "bytes": 214864,
+    "sha256": "604addafdd352a2ad408a5db5bf1176b764a76a633c0e1bc286c8698371d5528",
+    "derived_from_sha256": "58d381444da2c21f119db2550316440b352d535d1c429ee4da4695e7cf771087"
+  }
+]

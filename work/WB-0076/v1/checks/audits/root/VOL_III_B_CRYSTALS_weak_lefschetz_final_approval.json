@@ -1,0 +1,148 @@
+{
+  "paper": "06_weak_lefschetz",
+  "approved_utc": "2026-11-30T05:14:25.567229+00:00",
+  "all_proof_gates": "pass",
+  "all_pages_inspected": true,
+  "expert_reading": true,
+  "newcomer_reading": true,
+  "pages": 29,
+  "tex_sha256": "cf359f333755d88364e6235d8a2c0d141f812487873a80c70398da31611647ca",
+  "pdf_sha256": "750db10fdce1ad989c573ecca2516169bb97a1d2cdc83ea0ff1693044800b423",
+  "visual_record": "All 29 pages individually viewed at 100dpi with full per-page text. Final edits changed pages 7,10,27,28,29; each was individually viewed and reread. All other final page images are byte-identical to those inspected. No clipping, overlap, missing formula or overfull box. Final scope restoration changed only pages25\u201328; each was individually inspected and the new perfect-field/coherent clauses and their proof read as expert and newcomer. Other25images are byte-identical to inspected images.",
+  "expert_scope": "Whole assembled proof chain and dependencies read; all 24 formal environments, all 50 labels; source locators verified; two alternative proof mechanisms included. The precise 445th-root model and first-lattice lemma are after-exposure checks, distinct from the frozen C existence reconstruction. The exact source A-high-degree/A-all-degree-ranges statements were compared; Section8 explicitly restores every perfect field and the full-range coherent conclusion, by the same checked Hodge proof.",
+  "newcomer_scope": "Whole PDF read through all 29 pages. Main assertions, source claim, scope, known/new relations, smallest characteristic-two arithmetic and every construction explained. Degree convention, persistence of very ampleness, reflexive extension and exact Mukai preprint locators clarified. All predecessor open questions preserved.",
+  "render_manifest": {
+    "pdf_sha256": "750db10fdce1ad989c573ecca2516169bb97a1d2cdc83ea0ff1693044800b423",
+    "pages": 29,
+    "changed_pages": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "images": [
+      {
+        "name": "page-01.png",
+        "sha256": "e001fb753bb162ea2f1fbb7d7f91bec39a2c956ed2ecb0c8f3b397f43c9e92b6"
+      },
+      {
+        "name": "page-02.png",
+        "sha256": "19461981f0afbb820c72c41278e859450a875288cc999ea42fea7992298cf72a"
+      },
+      {
+        "name": "page-03.png",
+        "sha256": "f34e5ba288aad348f3dae75e5d5798cb12bb8150e81521248b43f260671f99b0"
+      },
+      {
+        "name": "page-04.png",
+        "sha256": "c0a13fef7db7343cc51e04f0e4c36733abf6864ca13b79c41924734e6fe3ef1e"
+      },
+      {
+        "name": "page-05.png",
+        "sha256": "10185f11c520ba3a471843a7e8b3d2de37b97e46354e1cb9d3b48707ebb1a911"
+      },
+      {
+        "name": "page-06.png",
+        "sha256": "b585831ec85a0d3b0e5523e724ef4ee1ee70c14196bd8f19c3b781aa142856b1"
+      },
+      {
+        "name": "page-07.png",
+        "sha256": "4b108087bd218bcc32537000d653f6f628669054c80ca9f66b7be0e547d5e8a9"
+      },
+      {
+        "name": "page-08.png",
+        "sha256": "e7f311a0d6a3bf48daa18a7cb8f470aa6ccb3e6ef5c3f55d134298c27fea4f5c"
+      },
+      {
+        "name": "page-09.png",
+        "sha256": "f4075acf36746f42323e6c59fd719457c5b8d23b606dfb30e6979304c69f2635"
+      },
+      {
+        "name": "page-10.png",
+        "sha256": "5f05471b0b678be9c06d5605c6fd761c027f7402e6d30a750d61e3558d5d5c98"
+      },
+      {
+        "name": "page-11.png",
+        "sha256": "6148529cbd1196c9c54d88e5bab1deda09f46f31cd9b9ad066b7fab655ea1f77"
+      },
+      {
+        "name": "page-12.png",
+        "sha256": "507ed4cf5fd09687cdb66ebdd1dbc2e7eef76c0bcd003f2d95b0a1c087c5d1fd"
+      },
+      {
+        "name": "page-13.png",
+        "sha256": "a683a6baf63bfc6c1c8f8945b92c7bafb020d30e86a5802d34763d09b23d7236"
+      },
+      {
+        "name": "page-14.png",
+        "sha256": "63ce7c3b1371553a98292745c4feec3b6104aa6fd5863f9ce676da63e2b6cedf"
+      },
+      {
+        "name": "page-15.png",
+        "sha256": "5a86d755a5022e65af34cb11c0deac75687e1793e4db9f663e4ba64106da54e7"
+      },
+      {
+        "name": "page-16.png",
+        "sha256": "9850ffd882990eac22456aeece5fb472273a40729b2c8d866853d338fa20e8ef"
+      },
+      {
+        "name": "page-17.png",
+        "sha256": "ebd5797930de1237f14aed5c79c80b01064b8b616adb96b94c0f4f459b2068cd"
+      },
+      {
+        "name": "page-18.png",
+        "sha256": "b326775408fc353eef3fdc749672edd6d5ee54c253aa1e8af5c1731b40f68407"
+      },
+      {
+        "name": "page-19.png",
+        "sha256": "c070946dddbea95c7827bb7f6b7036f93055ca9c9762e59f196018090a04897c"
+      },
+      {
+        "name": "page-20.png",
+        "sha256": "fb35827b139f79329cb56c190ff65615c6b586640d9dca9cf0fc67db1ef7a111"
+      },
+      {
+        "name": "page-21.png",
+        "sha256": "f32f6d21f33eace9b796d2436e77852358e9b75e5f4c03c28c53bf4a50d935a0"
+      },
+      {
+        "name": "page-22.png",
+        "sha256": "9027c2befcbb1301e23ee75bdfbb406e4ba3d4de37bab18da0503811aa06d22c"
+      },
+      {
+        "name": "page-23.png",
+        "sha256": "67e9098fb54284f3d8872f04c760ee7ab58f78e25ed256b48c3b091ab0ac7b8a"
+      },
+      {
+        "name": "page-24.png",
+        "sha256": "0257b8ee79bf3153061e8cc475746290588577785d143cf2c34a0c188cac3fd7"
+      },
+      {
+        "name": "page-25.png",
+        "sha256": "23d251a88c498c4a669f198298bce451490cba460a76c635f65329a2f44e1803"
+      },
+      {
+        "name": "page-26.png",
+        "sha256": "9cf421b3f0fc42843a79b3e442ca2b73a1a124728632d0975b4f7d0036874c92"
+      },
+      {
+        "name": "page-27.png",
+        "sha256": "535dda335e6c888755e1eee433b4a9294d85714b798e62d6cb9e7a70cfc4804e"
+      },
+      {
+        "name": "page-28.png",
+        "sha256": "8afcb8102f8492d9612ed6063cca9e2aba07c7b3bd2e1751ea4a3aba96842c60"
+      },
+      {
+        "name": "page-29.png",
+        "sha256": "fb24b181f764b75fb25a8e14dea9f310f4a0c45d7926c109beb7c694da561191"
+      }
+    ]
+  },
+  "credit": "GPT-6 Astra (OpenAI), ChatGPT Pro mode, 30 November 2026; no human verification.",
+  "prior_approved_hashes": {
+    "tex": "d323dc61a1e03c538a46ac4e0c28a78131afe00be4c11d3ff7f3cabc817107b7",
+    "pdf": "78e4f0e6797fcf9e89ed04c738ac68dc09ff76ea308c5b2d2e4b5789f249848a",
+    "approved_utc": "2026-11-30T05:06:16.616724+00:00"
+  }
+}

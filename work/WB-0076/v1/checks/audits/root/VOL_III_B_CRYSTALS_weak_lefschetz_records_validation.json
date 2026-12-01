@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "paper": "06_weak_lefschetz",
+  "formal_statements": 24,
+  "current_check_events": 77,
+  "fully_represented_A_family_ids": [
+    "E:RESEARCH_SA15:thm:A-high-degree",
+    "E:RESEARCH_SA15:thm:A-all-degree-ranges"
+  ],
+  "remaining_A_family_scopes": 13,
+  "permanent_tags_preserved": 4,
+  "verified_bibliography_entries": 16,
+  "workbench_manifest": "PASS",
+  "crosswalk_event_and_inventory_links": "PASS",
+  "source_and_pdf_approval_hashes": "PASS",
+  "inventory_rows": 3541,
+  "events": 659,
+  "crosswalk_rows": 107
+}
