@@ -1,0 +1,7 @@
+# Grothendieck's henselian comparison question: closed points, proper components and a torsion counterexample
+
+WB-0065, version 1: [hexagon:2612.00026](https://hexagonmath.org/2612.00026), deposited 1 December 2026.
+
+Grothendieck asked whether comparison of sections with a closed subscheme forces comparison in higher étale cohomology. The precise torsion version appears in SGA 4, Exposé XII, 6.13. Gabber's theorem answers the affine question, and proper comparison gives another positive class. We prove comparison for separated schemes of finite type over a Noetherian henselian ring pair whenever every closed point lies in the prescribed closed fibre. A local curve argument makes the horizontal components proper and reduces the cohomology to the known proper theorem. For arbitrary scheme pairs the torsion assertion is false: Nagata's corrected nonvaluation example leads to a quasi-compact quasi-separated double with comparison for every sheaf of sets in degree zero but failure in degree one for every constant cyclic group of order greater than one. The counterexample is nonseparated and non-Noetherian.
+
+Files: the paper (`grothendiecks_henselian_comparison_question.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); records of the writing run for the paper in `checks/`.

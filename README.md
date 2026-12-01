@@ -34,6 +34,7 @@ Grothendieck and his school.
 | [WB-0075](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0075.md) | [Birational invariance and stabilization of Picard schemes, after Grothendieck](https://hexagonmath.org/2612.00016) | deposited, version 1 | [`work/WB-0075/v1`](work/WB-0075/v1/README.md) |
 | [WB-0076](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0076.md) | [Counterexamples to integral weak Lefschetz in Grothendieck's Cristaux, after Raynaud and Mukai](https://hexagonmath.org/2612.00022) | deposited, version 1 | [`work/WB-0076/v1`](work/WB-0076/v1/README.md) |
 | [WB-0074](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0074.md) | [Grothendieck's two Lubin-Tate lattices and their elementary divisors](https://hexagonmath.org/2612.00023) | deposited, version 1 | [`work/WB-0074/v1`](work/WB-0074/v1/README.md) |
+| [WB-0065](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0065.md) | [Grothendieck's henselian comparison question: closed points, proper components and a torsion counterexample](https://hexagonmath.org/2612.00026) | deposited, version 1 | [`work/WB-0065/v1`](work/WB-0065/v1/README.md) |
 
 ## How this repository works
 

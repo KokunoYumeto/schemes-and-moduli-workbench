@@ -1,0 +1,23 @@
+existing_id	reason	statement
+E:RESEARCH_SA22_run2:B:local-Hurewicz	SGA2 local Hurewicz/topological-depth result, not subject21 henselian comparison; keyword hit only.	"\begin{proposition}[Refuted: the original local Hurewicz conjecture; exact conical repair]\label{B:local-Hurewicz}
+There is a finite polyhedral pair $(X,Y)$, with $Y$ a single point $v$, such that
+\[
+ \mathcal H^i_Y(\mathbb Z_X)=0\quad(i<4),\qquad
+ \pi_2^Y(X,v)=0,\qquad
+ \pi_3^Y(X,v)=\mathbb Z/2.
+\]
+It refutes SGA~2, Expos\'e XIII, \S6, Conjecture A, which is stated for topological locally triangulable pairs and includes the local fundamental-group condition.
+
+For an arbitrary nonempty connected finite polyhedron $L$, let $X=cL$ be its cone and $Y=\{v\}$ its vertex. For every $n\geq3$, the exact replacement is
+\[
+ \operatorname{prof\,hpt}_{Y}(X)\geq n
+ \quad\Longleftrightarrow\quad
+ \begin{cases}
+  \pi_1(L)=0,\\
+  \widetilde H^j(L,\mathbb Z)=0& (j<n-1),\\
+  H^{n-1}(L,\mathbb Z)\text{ is torsion-free}.
+ \end{cases}
+\]
+The last condition is equivalently torsion-freeness of
+$\mathcal H^n_Y(\mathbb Z_X)_v$.
+\end{proposition}"

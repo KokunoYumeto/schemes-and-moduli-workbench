@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-29",
+  "checker": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime",
+  "source_draft_sha256": "a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1",
+  "identities": 37,
+  "research_identities": 32,
+  "dossier_and_primary_background_identities": 5,
+  "identities_not_in_limited_keyword_cache": 12,
+  "excluded_keyword_hits": [
+    "E:RESEARCH_SA22_run2:B:local-Hurewicz"
+  ],
+  "unresolved_printed_label_names": [],
+  "no_central_mutation": true,
+  "this_audit_does_not_extract_units": true
+}

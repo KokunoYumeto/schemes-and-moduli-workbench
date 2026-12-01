@@ -1,0 +1,662 @@
+existing_id	kind	source_statement	statement_at	proof_at	ledger_at	aliases	target_coverage	relation	comparison	in_limited_keyword_file	missing_draft_labels	draft_sha256	current_action	checker	date
+E:RESEARCH_SA22:thm:B3-21	theorem	"\begin{theorem}[Proved from Gabber; universal degree-zero test]\label{thm:B3-21}
+Let $A$ be a commutative ring, $I\subset A$ an ideal,
+$X=\operatorname{Spec}A$, $Z=\operatorname{Spec}(A/I)$, and $i:Z\to X$.
+The following statements are equivalent:
+\begin{enumerate}[label=(\roman*)]
+\item $(A,I)$ is a henselian pair.
+\item For every torsion abelian \'etale sheaf $F$ on $X$, the restriction
+$H^0(X,F)\to H^0(Z,i^*F)$ is an isomorphism.
+\item For every such $F$ and every $q\ge0$, the restriction
+$H^q(X,F)\to H^q(Z,i^*F)$ is an isomorphism.
+\end{enumerate}
+In particular $I$-adic completeness is sufficient, without a noetherian
+hypothesis. The quantifier ``every sheaf'' cannot be replaced by ``one
+fixed sheaf'' in the degree-zero test.
+\end{theorem}"	source/returns/RESEARCH_SA22/RESEARCH_SA22/sections/part_b.tex:530-544	source/returns/RESEARCH_SA22/RESEARCH_SA22/sections/part_b.tex:545-587	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:61275-61308	RESEARCH_SA22:thm:B3-21 ; RESEARCH_SA22:B.3.21 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22::thm:B3-21	proposition-known-henselian-criteria;example-one-sheaf-kummer	split across clauses	The source equates henselianity, all-torsion H0, and all-torsion cohomology, and separately refutes testing one fixed sheaf. The draft affine clause now includes the torsion H0 test and even the F2-vector-space test. Its qcqs geometric/global-sections clauses are additional. The fixed-sheaf boundary needs its separate example; no whole-proposition same merge.	no		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22:thm:B3-fujiwara	theorem	"\begin{theorem}[Known with checked application; the distinct completion theorem]\label{thm:B3-fujiwara}
+Let $(A,I)$ be a henselian pair with $I$ finitely generated, let
+$\widehat A$ be its $I$-adic completion, and let
+$U\subset\operatorname{Spec}A$ be an open subset containing
+$\operatorname{Spec}A\setminus V(I)$.
+Put $\widehat U=U\times_A\widehat A$ and let
+$\pi:\widehat U\to U$ be the projection.
+For every torsion abelian \'etale sheaf $F$ on $U$ and every $q\ge0$,
+\[
+ H^q(U,F)\ \xrightarrow{\ \sim\ }\
+ H^q(\widehat U,\pi^*F).
+\]
+\end{theorem}"	source/returns/RESEARCH_SA22/RESEARCH_SA22/sections/part_b.tex:589-601	source/returns/RESEARCH_SA22/RESEARCH_SA22/sections/part_b.tex:602-637	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:61310-61341	RESEARCH_SA22:thm:B3-fujiwara ; RESEARCH_SA22:B.3.21.completion ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22::thm:B3-fujiwara	theorem-known-nonabelian-henselian-comparisons	broader containing-open scope retained	The source allows every open U containing Spec(A) minus V(I), not just the punctured spectrum. A statement for that punctured spectrum alone covers a proper special case. HHW Corollary 2.36 with Notation 2.33 has the full containing-open scope, a finitely generated ideal, and torsion sheaves of spaces; the abelian source follows via K(F,q).	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:B:henselian	theorem	"\begin{theorem}[Known, with derivation: the affine answer to subject 21]\label{B:henselian}
+Let $A$ be a commutative ring and $I\subset A$ an ideal, with $X=\operatorname{Spec}A$ and $Z=\operatorname{Spec}(A/I)$. The following are equivalent:
+\begin{enumerate}
+\item $(A,I)$ is a henselian pair;
+\item $\Gamma(X,\mathcal F)\to\Gamma(Z,\mathcal F|_Z)$ is bijective for every sheaf of sets on $X_{\acute et}$.
+\end{enumerate}
+Under these equivalent conditions, for every torsion abelian \'etale sheaf $\mathcal F$ and every integer $q\ge0$, restriction is an isomorphism
+\[
+ H^q_{\acute et}(X,\mathcal F)\longrightarrow H^q_{\acute et}(Z,\mathcal F|_Z).
+\]
+No noetherian hypothesis or invertibility of the torsion orders is needed. In particular the assertion holds if $A\simeq\varprojlim_n A/I^n$, and for the henselization $A^h$ of $A$ along $I$.
+\end{theorem}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:201-212	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:213-219	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:66644-66671	RESEARCH_SA22_run2:B:henselian ; RESEARCH_SA22_run2:B.12 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::B:henselian	proposition-known-henselian-criteria	proper clause same	Exact arbitrary-ring/ideal affine henselian iff all-set H0 criterion, all torsion groups in every degree, and completeness/henselization consequences. This is one proper clause of the combined current proposition, not its entire statement.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:B:henselian-general	theorem	"\begin{theorem}[Known, with derivation: the general degree-zero criterion]\label{B:henselian-general}
+Let $X$ be a quasi-compact quasi-separated scheme and $i:Z\hookrightarrow X$ a closed immersion. The following conditions are equivalent:
+\begin{enumerate}
+\item $H^0(X,\mathcal F)\to H^0(Z,i^*\mathcal F)$ is bijective for every \'etale sheaf of sets $\mathcal F$;
+\item for every finite $X$-scheme $X'$, restriction induces a bijection between the clopen subsets of $X'$ and those of $X'\times_X Z$.
+\end{enumerate}
+Condition~(2) is the geometric definition of a \emph{henselian pair} $(X,Z)$. If these conditions hold, then
+\[
+ \bigl(B,J\bigr)=\bigl(\Gamma(X,\mathcal O_X),
+ \ker[\Gamma(X,\mathcal O_X)\to\Gamma(Z,\mathcal O_Z)]\bigr)
+\]
+is a henselian ring pair. If, additionally, $X$ is proper over a noetherian ring $A$ and $Z=X\times_A A/I$ for some ideal $I\subset A$, the comparison is an isomorphism in every degree for every torsion abelian \'etale sheaf on $X$.
+\end{theorem}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:221-233	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:234-240	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:66673-66701	RESEARCH_SA22_run2:B:henselian-general ; RESEARCH_SA22_run2:B.13 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::B:henselian-general	proposition-known-henselian-criteria;proposition-pippi-proper-pair	split across exact clauses	The qcqs finite-clopen criterion and henselian global-section ring are in the first label. The source additionally treats X proper over an arbitrary Noetherian ring A under H0, with Z its I-fibre and no henselian hypothesis on (A,I); that entire proper clause is in the separate Pippi proposition. The already-henselian-base proposition is not an equal substitute.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:B:H1-gate	proposition	"\begin{proposition}[Proved: the exact supported-cohomology obstruction]\label{B:H1-gate}
+Let $i:Z\hookrightarrow X$ be any closed immersion of schemes, and let $j:U=X\setminus Z\hookrightarrow X$ be its complement. Assume that $H^0(X,\mathcal F)\to H^0(Z,i^*\mathcal F)$ is bijective for every \'etale sheaf of sets $\mathcal F$. Then restriction is fully faithful on finite \'etale covers and is injective on the nonabelian pointed sets $H^1(X,G)\to H^1(Z,i^*G)$ for every \'etale sheaf of groups $G$. Moreover the following conditions are equivalent:
+\begin{enumerate}
+\item restriction is an isomorphism in every degree for every torsion abelian \'etale sheaf on $X$;
+\item $H^q(X,j_!\mathcal G)=0$ for every torsion abelian \'etale sheaf $\mathcal G$ on $U$ and every $q\ge2$.
+\end{enumerate}
+The analogous vanishings in degrees zero and one already follow from the hypothesis. In particular the full torsion comparison holds whenever the torsion \'etale cohomological dimension of $X$ is at most one. None of these assertions needs quasi-compactness.
+\end{proposition}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:244-251	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:252-261	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:66703-66722	RESEARCH_SA22_run2:B:H1-gate ; RESEARCH_SA22_run2:B.14 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::B:H1-gate	proposition-supported-cohomology-obstruction	covered with explicit all-abelian low-degree clause	Same no-quasi-compactness H0 hypothesis; full faithfulness for finite etale covers; H1 injectivity for every group sheaf; all-torsion comparison iff supported q>=2 vanishings; cd<=1 consequence. Current H0/H1 supported vanishings are explicitly for every abelian sheaf, which follows from the source all-group H1 assertion. No finite or bounded-exponent restriction is introduced.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:C:torsion-degree-two-reduction	proposition	"\begin{proposition}[Known, with complete derivation: a cyclic-torsor test for the degree-two obstruction]\label{C:torsion-degree-two-reduction}
+Let $X$ be a quasi-compact quasi-separated scheme, let
+$i:Z\hookrightarrow X$ be a closed immersion, and let
+$j:U=X\setminus Z\hookrightarrow X$ be its open complement.
+Assume that
+\[
+ H^0(X,\mathcal F)\longrightarrow H^0(Z,i^{-1}\mathcal F)
+\]
+is bijective for every \'etale sheaf of sets $\mathcal F$ on $X$.
+The following are equivalent:
+\begin{enumerate}
+\item $H^2(X,j_!\mathcal G)=0$ for every torsion abelian \'etale
+sheaf $\mathcal G$ on $U$.
+\item For every torsion abelian \'etale sheaf $\mathcal F$ on $X$,
+restriction on $H^1$ is surjective, and hence bijective.
+\item For every finite morphism $f:Y\to X$, every prime $\ell$, and
+every integer $\nu>0$, every torsor under the constant group
+$\mathbb Z/\ell^\nu\mathbb Z$ on $Y\times_XZ$ is the restriction of
+such a torsor on $Y$.
+\end{enumerate}
+In condition~(3), it suffices to test finite morphisms of finite
+presentation. If these conditions hold, restriction on $H^2$ is
+injective for every torsion abelian sheaf on $X$.
+\end{proposition}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_q2_reduction.tex:3-26	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_q2_reduction.tex:27-129	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:64776-64813	RESEARCH_SA22_run2:C:torsion-degree-two-reduction ; RESEARCH_SA22_run2:B.15 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::C:torsion-degree-two-reduction	proposition-cyclic-torsor-test	same	Full qcqs H0 hypothesis; equivalent supported H2 vanishing, all-torsion H1 surjectivity, and constant prime-power cyclic torsor lifting on every finite X-scheme; finite-presentation refinement and H2 injectivity are both retained. The source is explicitly a known SGA4 deduction, not a new finite-cover criterion.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:C:henselian-flat-trait-proper@C_subject21_DVR	lemma	"\begin{lemma}[Proved: a flat finite-type henselian pair over a trait is proper]\label{C:henselian-flat-trait-proper}
+Let $R$ be a henselian discrete valuation ring, with fraction field
+$K$, residue field $k$, generic point $\eta$ and closed point $s$.
+Let $X$ be a flat separated scheme of finite type over $R$.
+Assume that restriction
+\[
+ H^0(X,\mathcal F)\longrightarrow H^0(X_s,\mathcal F|_{X_s})
+\]
+is bijective for every \'etale sheaf of sets $\mathcal F$ on $X$.
+Then $X$ is proper over $R$. Neither excellence nor completeness of
+$R$ is required. More generally, the conclusion holds under the
+weaker hypothesis that every closed point of $X$ lies in $X_s$.
+\end{lemma}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_DVR.tex:3-15	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_DVR.tex:16-70	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:64319-64339	RESEARCH_SA22_run2:C:henselian-flat-trait-proper	corollary-flat-local-properness	proper special case	Henselian DVR, flat separated finite-type X, every closed point in the special fibre (H0 suffices), implies proper. The other source copy and CSV register have the same entire mathematical assertion; there is only minor wording and additional citation/explanation in the copied proof. Current flat-local statement allows any positive-dimensional Noetherian henselian local base.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:C:henselian-flat-trait-proper@part_B	lemma	"\begin{lemma}[Proved: a flat finite-type henselian pair over a trait is proper]\label{C:henselian-flat-trait-proper}
+Let $R$ be a henselian discrete valuation ring, with fraction field
+$K$, residue field $k$, generic point $\eta$ and closed point $s$.
+Let $X$ be a flat separated scheme of finite type over $R$.
+Assume that restriction
+\[
+ H^0(X,\mathcal F)\longrightarrow H^0(X_s,\mathcal F|_{X_s})
+\]
+is bijective for every \'etale sheaf of sets $\mathcal F$ on $X$.
+Then $X$ is proper over $R$. Neither excellence nor completeness of
+$R$ is required. The same conclusion holds under the weaker hypothesis
+that every closed point of $X$ lies in $X_s$.
+\end{lemma}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:401-413	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:414-471	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:64341-64361	RESEARCH_SA22_run2:C:henselian-flat-trait-proper	corollary-flat-local-properness	proper special case; exact source duplicate	Full hypotheses and conclusions agree with the C_subject21_DVR copy. Text differs only in wording of the closed-point weakening; proof differences add its explanation and a Stacks citation. This source-to-source equivalence does not make the more general current corollary an equal statement.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:B.16	claim	"B.16,""Let $R$ be a henselian discrete valuation ring, with fraction field $K$, residue field $k$, generic point $\eta$ and closed point $s$. Let $X$ be a flat separated scheme of finite type over $R$. Assume that restriction \[ H^0(X,\mathcal F)\longrightarrow H^0(X_s,\mathcal F|_{X_s}) \] is bijective for every \'etale sheaf of sets $\mathcal F$ on $X$. Then $X$ is proper over $R$. Neither excellence nor completeness of $R$ is required. The same conclusion holds under the weaker hypothesis that every closed point of $X$ lies in $X_s$."",Proved,""sections/part_B.tex, label C:henselian-flat-trait-proper"",,66/004,""For a flat separated finite-type scheme over a henselian DVR, all closed points lying in the special fibre forces properness. Universal H0 implies this condition. Complete Nagata compactification, specialization-density, valuation-dimension and finite-domain henselian proof; no excellence or completeness required."""	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/B_results.csv:17-17		source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:68835-68842	RESEARCH_SA22_run2:B.16	corollary-flat-local-properness	proper special case; exact register duplicate	The CSV identity states the same henselian-DVR flat-properness result including the closed-point weakening and no excellence/completeness. It is a distinct ledger identity even though its theorem text duplicates the two TeX occurrences; no separate proof is attached to the CSV row.	no		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:C:henselian-trait-comparison	theorem	"\begin{theorem}[Proved: torsion comparison for every separated finite-type pair over a henselian trait]\label{C:henselian-trait-comparison}
+Let $R$ be a henselian discrete valuation ring, let $X$ be a separated
+scheme of finite type over $R$, and put $Z=X_s$. Assume the universal
+degree-zero comparison for $(X,Z)$. Then, for every torsion abelian
+\'etale sheaf $\mathcal F$ on $X$ and every $q\ge0$,
+\[
+ H^q(X,\mathcal F)\xrightarrow{\sim}H^q(Z,i^{-1}\mathcal F).
+\]
+No flatness or properness hypothesis on $X$ is imposed.
+\end{theorem}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_DVR.tex:72-81	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_DVR.tex:82-138	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:64363-64388	RESEARCH_SA22_run2:C:henselian-trait-comparison ; RESEARCH_SA22_run2:B.17 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::C:henselian-trait-comparison	theorem-noetherian-henselian-comparison;corollary-flat-local-properness	proper special case	Source: separated finite-type X over a henselian DVR, with H0 for the closed fibre; no flatness or properness. The main theorem covers every Noetherian henselian ring pair under the weaker closed-point condition. The DVR sentence is a stated specialization, not the whole main theorem.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:C:henselian-proper-closed-fibre	corollary	"\begin{corollary}[Known reduction when the closed fibre is proper]\label{C:henselian-proper-closed-fibre}
+Let $(A,I)$ be a henselian ring pair and let $X$ be separated and of
+finite type over $A$. Put $Z=X\times_A A/I$. If $Z$ is proper over
+$A/I$ and $(X,Z)$ satisfies the universal degree-zero comparison,
+then $X$ is proper over $A$. If $A$ is noetherian, the all-degree
+torsion comparison of Theorem~\ref{B:henselian-general} follows.
+\end{corollary}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_DVR.tex:140-146	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_DVR.tex:147-154	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:64390-64411	RESEARCH_SA22_run2:C:henselian-proper-closed-fibre ; RESEARCH_SA22_run2:B.18 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::C:henselian-proper-closed-fibre	corollary-proper-or-affine-closed-fibre	proper clause strengthened	Properness conclusion has exactly the source scope: arbitrary henselian (A,I), separated finite type, proper closed fibre, H0. The source only asserted the consequent torsion comparison when A is Noetherian; the current clause gives it for arbitrary A by known proper-pair comparison. The affine clause of the current corollary is separate.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:C:henselian-affine-closed-fibre	proposition	"\begin{proposition}[Known, with derivation: an affine closed fibre forces affineness]\label{C:henselian-affine-closed-fibre}
+Let $X$ be a quasi-separated scheme and let $i:Z\hookrightarrow X$
+be an affine closed subscheme. Suppose that
+\[
+ H^0(X,\mathcal F)\longrightarrow H^0(Z,i^{-1}\mathcal F)
+\]
+is bijective for every \'etale sheaf of sets on $X$. Then $X$ is
+affine. Consequently restriction induces an isomorphism on $H^q$
+for every $q\ge0$ and every torsion abelian \'etale sheaf on $X$.
+No quasi-compactness, noetherianity, or finite-presentation assumption
+on the original pair is required beyond the stated quasi-separatedness
+of $X$ and affineness of $Z$.
+\end{proposition}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_affine_closed.tex:1-13	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_affine_closed.tex:14-35	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:64613-64642	RESEARCH_SA22_run2:C:henselian-affine-closed-fibre ; RESEARCH_SA22_run2:B.27 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::C:henselian-affine-closed-fibre	corollary-proper-or-affine-closed-fibre	proper clause same	X quasi-separated, Z affine closed, H0 for all etale sets: X affine and every torsion comparison holds. No initial quasi-compactness, finite-presentation, or Noetherian assumption is introduced. This is exactly clause (2) of the current combined corollary.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:B:henselian-local-flat-proper	theorem	"\begin{theorem}[Proved: properness over every positive-dimensional henselian noetherian local base]\label{B:henselian-local-flat-proper}
+Let $(R,\mathfrak m,k)$ be a henselian noetherian local ring with
+$\dim R>0$. Let $X$ be flat, separated and of finite type over $R$.
+If every point closed in $X$ belongs to the closed fibre $X_k$,
+then $X$ is proper over $R$. In particular, universal degree-zero
+comparison for $(X,X_k)$ implies properness and, for every torsion
+abelian \'etale sheaf $\mathcal F$ and every $q\geq0$,
+\[
+ H^q(X,\mathcal F)\xrightarrow{\sim}
+ H^q(X_k,\mathcal F|_{X_k}).
+\]
+No excellence, Nagata, reducedness, irreducibility, completeness,
+or dimension-one hypothesis is imposed on $R$.
+\end{theorem}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:562-575	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:576-631	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:66724-66751	RESEARCH_SA22_run2:B:henselian-local-flat-proper ; RESEARCH_SA22_run2:B.19 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::B:henselian-local-flat-proper	corollary-flat-local-properness;theorem-noetherian-henselian-comparison	covered across theorem and proper clause	The original already uses the closed-point condition, not merely H0. Properness over positive-dimensional Noetherian henselian local bases is unchanged. Its all-torsion consequence is supplied by the main theorem; the current corollary also contains a separate nonflat DVR specialization.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:C:local-curve-avoidance	lemma	"\begin{lemma}[Proved: a local curve avoiding a prescribed equation]\label{C:local-curve-avoidance}
+Let $(A,\mathfrak n)$ be a noetherian local domain and let
+$0\ne a\in\mathfrak n$. There is a prime $\mathfrak p\subset A$
+such that $a\notin\mathfrak p$ and $\dim(A/\mathfrak p)=1$.
+\end{lemma}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_noetherian_pair.tex:5-9	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_noetherian_pair.tex:10-28	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:64644-64667	RESEARCH_SA22_run2:C:local-curve-avoidance ; RESEARCH_SA22_run2:B.20 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::C:local-curve-avoidance	lemma-local-curve-avoidance	same with redundant radical conclusion	Both assume a Noetherian local domain and nonzero nonunit h, and produce p avoiding h with dim(B/p)=1. In that local one-dimensional domain every nonzero prime is maximal, so sqrt(p+(h))=m follows already. Its explicit addition is not a new scope assertion.	no		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:C:henselian-horizontal-proper	theorem	"\begin{theorem}[Proved: horizontal properness over every noetherian henselian ring pair]\label{C:henselian-horizontal-proper}
+Let $(A,I)$ be a henselian ring pair with $A$ noetherian.
+Let $X$ be an integral separated scheme of finite type over $A$,
+whose generic point lies outside $X_I=X\times_A A/I$.
+If every point closed in $X$ belongs to $X_I$, then $X$ is proper
+over $A$. Locality of $A$, flatness, catenarity, excellence,
+normality, and a finite normalization hypothesis are not required.
+\end{theorem}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_noetherian_pair.tex:30-37	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_noetherian_pair.tex:38-120	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:64669-64698	RESEARCH_SA22_run2:C:henselian-horizontal-proper ; RESEARCH_SA22_run2:B.21 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::C:henselian-horizontal-proper	proposition-horizontal-properness	same	All hypotheses match: Noetherian henselian pair, integral separated finite-type scheme whose generic point is outside the closed fibre, every closed point in that fibre. Both conclude properness without flatness, locality, excellence, catenarity, normality or finite normalization.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:C:henselian-noetherian-pair-comparison	theorem	"\begin{theorem}[Proved: all-degree torsion comparison over every noetherian henselian ring pair]\label{C:henselian-noetherian-pair-comparison}
+Let $(A,I)$ be a henselian ring pair with $A$ noetherian,
+let $X$ be any separated scheme of finite
+type over $A$, and set $Z=X\times_A A/I$. Suppose every closed point of $X$
+lies in $Z$. Then for every torsion abelian \'etale sheaf
+$\mathcal F$ on $X$ and every $q\ge0$,
+\[
+ H^q(X,\mathcal F)\xrightarrow{\sim}
+ H^q(Z,i^{-1}\mathcal F).
+\]
+In particular this holds if $(X,Z)$ satisfies the universal
+degree-zero comparison for \'etale sheaves of sets. Neither
+flatness nor properness of $X$ is required. No locality,
+catenarity, excellence, completeness, or dimension hypothesis is
+imposed on $A$.
+\end{theorem}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_noetherian_pair.tex:122-137	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_noetherian_pair.tex:138-194	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:64700-64740	RESEARCH_SA22_run2:C:henselian-noetherian-pair-comparison ; RESEARCH_SA22_run2:B.22 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::C:henselian-noetherian-pair-comparison	theorem-noetherian-henselian-comparison	same cohomology theorem; geometric clause separate	Exact arbitrary Noetherian henselian base, separated finite type, closed-point condition, all torsion sheaves with no uniform exponent and all nonnegative degrees. Horizontal properness is a separately proved stronger geometric assertion, not silently part of this source theorem.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:C:henselian-noetherian-closedpoint-criterion	corollary	"\begin{corollary}[Proved: the degree-zero criterion in the finite-type henselian-base class]\label{C:henselian-noetherian-closedpoint-criterion}
+Let $(A,I)$ be a noetherian henselian ring pair, let $X$ be
+separated and of finite type over $A$, and put $Z=X\times_A A/I$.
+Then the following conditions are equivalent:
+\begin{enumerate}
+\item every point closed in $X$ belongs to $Z$;
+\item restriction $H^0(X,\mathcal H)\to H^0(Z,i^{-1}\mathcal H)$
+is bijective for every \'etale sheaf of sets $\mathcal H$.
+\end{enumerate}
+Either condition therefore gives the all-degree torsion comparison
+of Theorem~\ref{C:henselian-noetherian-pair-comparison}.
+\end{corollary}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_noetherian_pair.tex:196-207	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_noetherian_pair.tex:208-234	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:64742-64774	RESEARCH_SA22_run2:C:henselian-noetherian-closedpoint-criterion ; RESEARCH_SA22_run2:B.23 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::C:henselian-noetherian-closedpoint-criterion	corollary-closed-point-criterion	expanded equivalence	The source states closed points in Z iff all-set H0 and gives all-degree torsion comparison as a consequence. The current corollary explicitly adds equivalence with all-degree all-torsion comparison; its converse follows from a nonzero torsion skyscraper at a closed point outside Z. Preserve the extra reverse implication in the map.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:C:Nagata-input	lemma	"\begin{lemma}[The corrected Nagata input]\label{C:Nagata-input}
+There are a normal local domain $(R,\mathfrak m)$, a nonzero
+$d\in\mathfrak m$, and $a,b\in\operatorname{Frac}(R)$ such that
+\[
+ R\text{ is henselian},\qquad R[1/d]=\operatorname{Frac}(R),
+ \qquad ab=d,
+ \qquad a,a^{-1},b,b^{-1}\notin R.
+\]
+\end{lemma}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_Nagata_counterexample.tex:5-13	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_Nagata_counterexample.tex:14-85	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:64495-64526	RESEARCH_SA22_run2:C:Nagata-input ; RESEARCH_SA22_run2:B.24 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::C:Nagata-input	lemma-nagata-fractions	same	Exact existential tuple: henselian normal local domain R, nonzero d in its maximal ideal, R[1/d]=Frac(R), ab=d, and all four exclusions a,a^-1,b,b^-1 not in R. The chosen numerical valuation witnesses are a proof presentation, not a distinct existential identity.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:C:Goldman-branches	lemma	"\begin{lemma}[A normal Goldman local ring with two surviving branches]
+\label{C:Goldman-branches}
+For $R,d,a,b$ as in Lemma~\ref{C:Nagata-input}, there is a normal
+local domain $(B,\mathfrak n)$ containing $R[a,b]$ such that
+\[
+ B[1/d]=\operatorname{Frac}(B),\qquad d\in\mathfrak n,
+\]
+and two primes $\mathfrak p,\mathfrak q\subsetneq\mathfrak n$ satisfy
+\[
+ b\in\mathfrak p,\quad a\notin\mathfrak p,
+ \qquad a\in\mathfrak q,\quad b\notin\mathfrak q.
+\]
+In particular $V(d)\cap D(a+b)$ is nonempty and disconnected in
+$\operatorname{Spec}B$.
+\end{lemma}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_Nagata_counterexample.tex:87-101	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_Nagata_counterexample.tex:102-212	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:64528-64564	RESEARCH_SA22_run2:C:Goldman-branches ; RESEARCH_SA22_run2:B.25 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::C:Goldman-branches	lemma-normal-overring-two-branches;theorem-torsion-comparison-counterexample	strengthened branch lemma; consequence explicit in main proof	Source requires the full Nagata-input tuple, including henselianity, Goldman property and inverse exclusions. The new branch lemma only needs normal local R, ab=d nonzero in its maximal ideal, a,b not in R, and constructs B inside the same fraction field. Goldman identity is conditional, henselianity and inverse exclusions unnecessary. Source disconnected V(d) cap D(a+b) consequence is proved explicitly in the main theorem proof.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:C:Goldman-double-conditional	proposition	"\begin{proposition}[Proved conditional construction; ring existence unresolved]\label{C:Goldman-double-conditional}
+Suppose that $(A,\mathfrak m)$ is a strictly henselian local domain
+and that $f,b\in A$ satisfy
+\[
+ 0\ne f\in\mathfrak m,\qquad
+ A[1/f]=\operatorname{Frac}(A),\qquad
+ T=D(b)\cap V(f)\ne\varnothing,
+\]
+with $T$ disconnected. Glue two copies of $S=\operatorname{Spec}A$
+by the identity on $U=D(b)$, and call the resulting scheme $X$.
+Let $Z\hookrightarrow X$ be the closed subscheme defined by the
+global function $f$. Then $X$ is quasi-compact and quasi-separated,
+and restriction
+\[
+ H^0(X,\mathcal F)\longrightarrow H^0(Z,i^{-1}\mathcal F)
+\]
+is bijective for every \'etale sheaf of sets. Nevertheless, for every
+integer $n>1$, with $\Lambda=\mathbb Z/n\mathbb Z$, one has
+\[
+ H^1(X,\underline\Lambda)=0,
+ \qquad
+ H^1(Z,\underline\Lambda)
+ \simeq H^0(T,\underline\Lambda)/\Lambda\ne0.
+\]
+Thus the asserted ring, if constructed, would give a counterexample
+to the unrestricted geometric-henselian torsion comparison.
+No such ring has been constructed in this work.
+\end{proposition}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_Goldman_double.tex:12-39	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_Goldman_double.tex:40-96	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:64413-64452	RESEARCH_SA22_run2:C:Goldman-double-conditional	proposition-goldman-double	strengthened	Same strictly henselian local Goldman domain and nonempty disconnected punctured closed-fibre input. Current statement also records integrality, Cartier divisor, optional normality, cohomology formula for every abelian group, and a split copy of that group. Original finite cyclic conclusion is a proper consequence. Its sentence saying ring existence was not constructed is historical and is superseded by the later source/main theorem, not an unresolved mathematical premise.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:C:Jacobson-localization-double-conditional	proposition	"\begin{proposition}[Proved weaker conditional construction]\label{C:Jacobson-localization-double-conditional}
+Let $(A,\mathfrak m)$ be a strictly henselian local ring, let
+$I\subseteq\mathfrak m$ be an ideal, and let $b\in A$. Suppose that
+$U=\operatorname{Spec}A_b$ is nonempty and connected,
+\[
+ IA_b\subseteq\operatorname{Jac}(A_b),
+ \qquad T=\operatorname{Spec}(A_b/IA_b)
+ \text{ is disconnected}.
+\]
+Then the double $X$ of $\operatorname{Spec}A$ along $U$, with the
+closed subscheme $Z$ obtained by doubling $\operatorname{Spec}(A/I)$
+along $T$, satisfies universal degree-zero comparison for all \'etale
+sheaves of sets, but fails restriction on $H^1$ for every nonzero
+constant cyclic finite coefficient group. Such a ring and ideal
+have not been constructed in this work.
+\end{proposition}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_Goldman_double.tex:104-119	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_Goldman_double.tex:120-148	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:64454-64478	RESEARCH_SA22_run2:C:Jacobson-localization-double-conditional	proposition-jacobson-overlap-double	strengthened; distinct from Goldman input	Strictly henselian local ring need not be a domain; I arbitrary in the maximal ideal; connected nonempty U=Spec(A_h); IA_h in its Jacobson radical; disconnected T. Current formula for all abelian groups and direct summand strengthens the original finite cyclic failure. Do not merge this input with the special Goldman-domain construction.	no		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:C:Goldman-dimension-two-conditional	corollary	"\begin{corollary}[Proved reduction to a local normal ring]\label{C:Goldman-dimension-two-conditional}
+A normal local Goldman domain of dimension two with two distinct
+height-one primes would yield the input of
+Proposition~\ref{C:Goldman-double-conditional} after strict
+henselization. Existence of such a local ring is not asserted here.
+\end{corollary}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_Goldman_double.tex:150-155	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_Goldman_double.tex:156-183	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:64480-64493	RESEARCH_SA22_run2:C:Goldman-dimension-two-conditional	corollary-dimension-two-goldman-input	same conditional ring criterion; enhanced downstream conclusion	Normal local Goldman domain of dimension exactly two with two height-one primes supplies the double input after strict henselization. Neither source nor current proof claims existence of such a dimension-two ring. The unconditional construction has two branches but is not asserted to have dimension exactly two.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:C:subject21-torsion-counterexample	theorem	"\begin{theorem}[Counterexample to unrestricted torsion comparison]
+\label{C:subject21-torsion-counterexample}
+There exist a quasi-compact quasi-separated scheme $X$ and a
+principal closed subscheme $i:Z\hookrightarrow X$ for which
+\[
+ H^0(X,\mathcal F)\xrightarrow{\ \sim\ }
+ H^0(Z,i^{-1}\mathcal F)
+ \quad\text{for every \'etale sheaf of sets }\mathcal F,
+\]
+but, for every integer $n>1$,
+\[
+ H^1(X,\underline{\mathbb Z/n\mathbb Z})=0,
+ \qquad H^1(Z,\underline{\mathbb Z/n\mathbb Z})\ne0.
+\]
+In particular, degree-zero comparison for all \'etale sheaves of
+sets does not imply higher torsion comparison for arbitrary
+scheme pairs.
+\end{theorem}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_Nagata_counterexample.tex:214-231	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/C_subject21_Nagata_counterexample.tex:232-293	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:64566-64611	RESEARCH_SA22_run2:C:subject21-torsion-counterexample ; RESEARCH_SA22_run2:B.26 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::C:subject21-torsion-counterexample	theorem-torsion-comparison-counterexample	strengthened	Original whole statement only guarantees qcqs X, principal closed Z, universal H0 and H1 failure for every constant Z/n. Current whole theorem adds normal integral X, effective Cartier Z, a split copy of Z/n, nonseparatedness, non-Noetherianity, and the two-strict-local-affine description. Those extra conclusions require the actual current construction and must not be erased by a same link.	no		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:B:henselized-affine-cover	lemma	"\begin{lemma}[Proved: affine henselizations give a cohomological cover]\label{B:henselized-affine-cover}
+Let $X$ be qcqs, let $i:Z\hookrightarrow X$ be closed, and assume
+universal degree-zero comparison for every \'etale sheaf of sets.
+Choose finitely many affine open subschemes
+$U_a=\operatorname{Spec}A_a$ whose union contains $Z$, and write
+$Z\cap U_a=\operatorname{Spec}(A_a/I_a)$. Then
+\[
+ W=\coprod_a\operatorname{Spec}(A_a)^h_{I_a}\longrightarrow X
+\]
+is an fpqc cover and a $v$-cover, with each displayed affine term
+a henselian pair along its inverse image of $Z$. Torsion \'etale
+cohomology satisfies descent along this cover. This statement
+does not assert that its \v Cech intersections are henselian pairs.
+\end{lemma}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:1243-1256	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:1257-1295	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:66753-66777	RESEARCH_SA22_run2:B:henselized-affine-cover ; RESEARCH_SA22_run2:B.28 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::B:henselized-affine-cover	proposition-henselized-affine-cover	same full statement; final manuscript read	Exact source includes fpqc and v covering, torsion etale cohomological descent, finitely many chosen affine opens merely containing Z, and henselian chart pairs. It makes no claim that Cech intersections are henselian. Coverage requires all these clauses, not only surjectivity.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:B:henselized-Cech-obstruction	proposition	"\begin{proposition}[Refuted: automatic henselianity of the intersections in that cover]\label{B:henselized-Cech-obstruction}
+Let $k$ be a characteristic-zero field and put
+\[
+ A=k[[x,t]],\qquad X=\operatorname{Spec}A,\qquad Z=V(t),
+ \qquad B=(A[1/x])^h_{(t)}.
+\]
+The affine henselian pair $(X,Z)$ has universal degree-zero
+comparison. Nevertheless, with $C=B\otimes_A B$, the map
+\[
+ H^0(\operatorname{Spec}C,\{0,1\})\longrightarrow
+ H^0(\operatorname{Spec}(C/tC),\{0,1\})
+\]
+is not injective. Thus a \v Cech self-intersection in the
+henselization cover associated with $\{X,D(x)\}$ fails even the
+degree-zero hypothesis. Henselizing that intersection along $t$
+does not produce an arc-cover of the original intersection.
+This refutes an automatic termwise descent argument, not torsion
+comparison for general henselian scheme pairs.
+\end{proposition}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:1297-1315	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:1316-1374	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:66779-66808	RESEARCH_SA22_run2:B:henselized-Cech-obstruction ; RESEARCH_SA22_run2:B.29 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::B:henselized-Cech-obstruction	proposition-henselized-cech-obstruction	same full statement; final manuscript read	Exact characteristic-zero k[[x,t]] localization/henselization self-intersection has a nonzero idempotent killed modulo t. Includes noninjective H0, its occurrence for the redundant cover {X,D(x)}, and failure of the henselized intersection to be an arc-cover (proof also gives not a v-cover). This is separate from the unconditional global torsion counterexample.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:B:H0-counterexample	proposition	"\begin{proposition}[Refuted: degree zero for one coefficient sheaf does not suffice]\label{B:H0-counterexample}
+Even for an affine smooth complex scheme, an isomorphism in degree zero for a fixed torsion \'etale sheaf does not imply isomorphisms in higher degrees. Take $X=\operatorname{Spec}\mathbb C[t,t^{-1}]$, $Z=\{t=1\}$ and $\mathcal F=\mu_n$ for any integer $n>1$.
+\end{proposition}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:1504-1506	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:1507-1515	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:66810-66824	RESEARCH_SA22_run2:B:H0-counterexample ; RESEARCH_SA22_run2:B.31 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::B:H0-counterexample	example-one-sheaf-kummer	same full statement; final manuscript read	Exact elementary fixed-sheaf witness is G_m over C with point 1 and mu_n, n>1; H0 agrees and H1 does not. Different from the dossier P1/H2 witness; both refute one-fixed-sheaf testing but are not the same example.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:B:constant-integer-rigidity	proposition	"\begin{proposition}[Refuted even for constant integer coefficients; explicit published-type counterexample]\label{B:constant-integer-rigidity}
+Set
+\[
+ f=y^2-x^2(x+1),\qquad
+ A=\varprojlim_{n\geq1}\mathbb C[x,y]/(f^n),\qquad
+ X=\operatorname{Spec}A,\quad Z=V(f)\subset X.
+\]
+Then $(A,fA)$ is a noetherian henselian pair, $X$ is regular and
+integral, and restriction on $H^0$ is bijective for every \'etale
+sheaf of sets. Nevertheless, for the constant abelian sheaf
+$\underline{\mathbb Z}$,
+\[
+ H^1_{\acute et}(X,\underline{\mathbb Z})=0,
+ \qquad
+ H^1_{\acute et}(Z,\underline{\mathbb Z})\simeq\mathbb Z.
+\]
+Thus the unrestricted-coefficient implication in subject~21 is
+false even for a constant, finitely generated, torsion-free
+coefficient group. For this very same pair, the comparison remains
+an isomorphism in all degrees for every torsion abelian \'etale
+sheaf, by Theorem~\ref{B:henselian}.
+\end{proposition}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/ROOT_constant_integer_counterexample.tex:1-22	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/notes/ROOT_constant_integer_counterexample.tex:23-117	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:64866-64904	RESEARCH_SA22_run2:B:constant-integer-rigidity ; RESEARCH_SA22_run2:B.30 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::B:constant-integer-rigidity	proposition-nodal-integer-counterexample	same full statement; final manuscript read	Must retain A=f-adic completion of C[x,y], f=y^2-x^2(x+1), A regular integral Noetherian henselian, universal H0, H1(X,Z)=0 and H1(Z,Z)=Z, plus all-torsion comparison for the same pair. AHHR Example3.1 is known credit, not a fresh counterexample.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:B:nontorsion-rigidity	proposition	"\begin{proposition}[Refuted: unrestricted coefficients even under universal degree zero]\label{B:nontorsion-rigidity}
+Let $R=\mathbb C[[t]]$ and let $B=(R[x])^h_{(t)}$ be the henselization along the ideal $(t)$. Set $X=\operatorname{Spec}B$ and $i:Z=\operatorname{Spec}(B/tB)\hookrightarrow X$, so $Z\simeq\mathbb A^1_{\mathbb C}$. Restriction is bijective on $H^0$ for every \'etale sheaf of sets on $X$. Nevertheless, for the additive \'etale structure sheaf $\mathcal F=\mathcal O_X$,
+\[
+ H^1_{\acute et}(X,\mathcal F)=0,
+ \qquad H^1_{\acute et}(Z,i^*\mathcal F)\ne0.
+\]
+Here $i^*\mathcal F$ means inverse image as an abelian \'etale sheaf, not the tensor-product structure sheaf $\mathcal O_Z$. Thus the literally unrestricted-sheaf reading of subject~21 is false, even for an affine henselian pair satisfying its strongest degree-zero hypothesis. The torsion theorem remains the valid replacement.
+\end{proposition}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:1517-1524	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:1525-1557	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:66826-66846	RESEARCH_SA22_run2:B:nontorsion-rigidity ; RESEARCH_SA22_run2:B.32 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::B:nontorsion-rigidity	proposition-additive-inverse-image-counterexample	same full statement; final manuscript read	Exact affine pair B=(C[[t]][x])^h_(t), Z=A1_C, all-set H0; H1(X,O_X)=0 while H1(Z,i^-1 O_X) is nonzero. Inverse image is in abelian etale sheaves and is not O_Z. Primary GKU theorem/source and its proof are the other worker's audit scope.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:B:Fujiwara	theorem	"\begin{theorem}[Known, with derivation: completion of a punctured henselian pair]\label{B:Fujiwara}
+Let $(R,I)$ be a henselian pair, with $I$ finitely generated, let $\widehat R=\varprojlim R/I^n$, and put $U=\operatorname{Spec}R\setminus V(I)$ and $\widehat U=\operatorname{Spec}\widehat R\setminus V(I\widehat R)$. For every torsion abelian \'etale sheaf $\mathcal G$ on $U$, pullback induces a quasi-isomorphism
+\[
+ R\Gamma(U,\mathcal G)\simeq R\Gamma(\widehat U,\mathcal G|_{\widehat U}).
+\]
+This is the Fujiwara--Gabber punctured comparison. It is distinct from comparing an affine scheme with its closed fibre in Theorem~\ref{B:henselian}.
+\end{theorem}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:1559-1565	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:1566-1574	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:66848-66865	RESEARCH_SA22_run2:B:Fujiwara ; RESEARCH_SA22_run2:B.33 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::B:Fujiwara	theorem-punctured-henselian-completion;theorem-known-nonabelian-henselian-comparisons	proper abelian punctured clause	Exact punctured-completion comparison for a henselian pair with finitely generated ideal, arbitrary torsion abelian sheaf and all degrees. HHW spaces statement contains it. Run1 permits larger opens; neither is a theorem comparing a punctured scheme with a closed fibre.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:B:subject21	corollary	"\begin{corollary}[Known, with the two comparisons distinguished]\label{B:subject21}
+For a quasi-compact quasi-separated closed pair, degree-zero comparison for every \'etale sheaf of sets is equivalent to geometric henselianity. In the affine case it implies comparison in every degree for every torsion abelian \'etale sheaf; the same conclusion holds in the proper situation of Theorem~\ref{B:henselian-general}, and for every separated finite-type scheme over a henselian discrete valuation ring by Theorem~\ref{C:henselian-trait-comparison}. If $Z$ is affine and $X$ is quasi-separated, Proposition~\ref{C:henselian-affine-closed-fibre} forces $X$ to be affine and gives the same conclusion. Theorem~\ref{C:henselian-noetherian-pair-comparison} proves the torsion comparison for every separated finite-type scheme over any noetherian henselian ring pair $(A,I)$ with $Z=X\times_A A/I$, assuming only that every closed point of $X$ lies in $Z$. Corollary~\ref{C:henselian-noetherian-closedpoint-criterion} proves that, in this class, the closed-point condition is equivalent to universal degree-zero comparison. No flatness, locality, catenarity, excellence or properness of $X$ is required. Theorem~\ref{C:henselian-horizontal-proper} identifies the proper horizontal components; Theorem~\ref{B:henselian-local-flat-proper} remains a separate proof for flat positive-dimensional local bases. Completeness and henselization give the two affine cases named on scan~4. Completion of a punctured henselian pair with finitely generated ideal gives a second, distinct comparison. The affine and punctured statements extend to torsion sheaves of spaces, and consequently to the associated profinite \'etale homotopy types. The assertion with arbitrary abelian coefficients is false even for the constant integer sheaf on an affine henselian pair, by Proposition~\ref{B:constant-integer-rigidity}; Proposition~\ref{B:nontorsion-rigidity} supplies a separate coherent-sheaf example; the torsion implication for arbitrary closed pairs is also false: Theorem~\ref{C:subject21-torsion-counterexample} constructs a qcqs nonseparated nonnoetherian pair with universal degree-zero comparison but failure of degree-one comparison for every constant $\mathbf Z/n\mathbf Z$, $n>1$. It realizes the supported-degree-two obstruction of Proposition~\ref{B:H1-gate} and the cyclic-torsor failure characterized by Proposition~\ref{C:torsion-degree-two-reduction}.
+\end{corollary}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:3040-3042	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:3043-3045	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:67624-67652	RESEARCH_SA22_run2:B:subject21 ; RESEARCH_SA22_run2:B.71 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::B:subject21	all subject21 labels and known nonabelian comparison background	compound coverage; no whole same link	Aggregate statement combines affine, geometric H0, Pippi proper, DVR, affine closed fibre, main Noetherian finite-type result, horizontal/flat properness, completeness/henselization, punctured completion, torsion spaces/profinite shapes, constant-Z and inverse-image-O failures, unconditional torsion counterexample, supported obstruction and cyclic-torsor test. Preserve as an aggregate identity with clause routes. Inherited special_case_of 09Z8 is valid only for its affine clause.	no		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:B:subject15	theorem	"\begin{theorem}[Known: schematization and a nonabelian comparison]\label{B:subject15}
+For every field $k$ and pointed connected simplicial set $T$, there is a schematization $(T\otimes k)^{\mathrm{sch}}$, characterized by the universal map from $T$ to a pointed schematic homotopy type. Its fundamental group is the affine proalgebraic completion of $\pi_1(T)$; for simply connected finite-type $T$ in characteristic zero its higher homotopy groups are the additive group schemes of $\pi_i(T)\otimes_{\mathbb Z}k$. Separately, for a henselian pair $(A,I)$ and a proper $X/A$, the closed fibre $Z=X_{A/I}$ has the same profinite \'etale homotopy type as $X$.
+\end{theorem}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:1958-1960	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/part_B.tex:1961-1965	source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:67315-67331	RESEARCH_SA22_run2:B:subject15 ; RESEARCH_SA22_run2:B.54 ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::B:subject15	theorem-known-nonabelian-henselian-comparisons	proper henselian shape clause only	The full source separately states field schematization and proper henselian profinite etale homotopy comparison. Only the latter clause is covered here, by the known HHW Corollary2.34. The schematization theorem is neither rechecked nor consolidated into the present comparison theorem.	no		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:RESEARCH_SA22_run2:U:henselian-comparison	conjecture	"\begin{question}[B.3, subject 21: the remaining original-source gates]
+\label{U:henselian-comparison}
+Universal degree-zero comparison for a quasi-compact quasi-separated
+closed pair is characterized exactly, and higher torsion comparison is
+established for the affine and stated proper cases. Under the same
+universal degree-zero hypothesis, it is now also proved whenever the
+closed subscheme is affine and the ambient scheme is
+quasi-separated (Theorem~\ref{C:henselian-affine-closed-fibre}), and for
+all separated finite-type schemes over any noetherian henselian ring
+pair $(A,I)$ with $Z=X_I$ and every closed point of $X$ lying in $Z$
+(Theorem~\ref{C:henselian-noetherian-pair-comparison}). In this class,
+the closed-point condition is exactly equivalent to universal
+degree-zero comparison
+(Corollary~\ref{C:henselian-noetherian-closedpoint-criterion});
+flatness, locality and catenarity are unnecessary. The earlier
+henselian-DVR argument remains as an independent special-case proof.
+The unrestricted
+coefficient version is refuted even for an affine henselian pair by
+Propositions~\ref{B:nontorsion-rigidity} and~\ref{B:constant-integer-rigidity};
+the latter uses constant integer coefficients. The unrestricted torsion
+assertion is now also refuted by the completely constructed
+nonnoetherian nonseparated pair in
+Theorem~\ref{C:subject21-torsion-counterexample}. Its degree-zero
+comparison holds for every \'etale sheaf of sets, while comparison fails
+in degree one for every nonzero constant finite cyclic group. The
+construction uses Nagata's explicit1952 example with its essential1955
+correction, followed by a proper graph and an inverse limit of finite
+partial normalizations. Every hypothesis, including universal
+degree-zero comparison, is proved. Thus the general mathematical gate
+is closed by a counterexample, together with the positive replacement
+classes above. Universal degree-zero
+comparison also gives injectivity for torsors and full faithfulness for
+finite \'etale covers, by Theorem~\ref{B:H1-gate}. The exact higher-torsion
+gate is the vanishing of $H^q(X,j_!G)$ for every torsion abelian sheaf
+$G$ on the open complement and every $q\ge2$.
+The first degree is characterized exactly in
+Theorem~\ref{C:torsion-degree-two-reduction} by extension of every
+constant cyclic prime-power torsor from the closed fibre of every
+finite finitely presented scheme over the ambient scheme.
+The earlier conditional construction is preserved as a dated research
+step in \texttt{notes/C\_subject21\_Goldman\_double.tex}; its ring-existence
+gate is discharged by Lemmas~\ref{C:Nagata-input}
+and~\ref{C:Goldman-branches}. The explicit \v Cech obstruction in
+Proposition~\ref{B:henselized-Cech-obstruction} prevents automatic
+termwise comparison on a henselized affine cover; the separate Nagata
+construction supplies the actual refutation. The necessary original Gabber1994
+and Fujiwara1995 theorem passages and their definition dependencies
+have not yet been retrieved for the direct audit requested by the
+prompt. A sufficient original preview would meet this requirement.
+Opened modern primary proofs establish
+the scoped comparison results but do not remove that original-source
+audit obligation.
+\end{question}"	source/returns/RESEARCH_SA22_run2/RESEARCH_SA22/sections/unresolved.tex:35-87		source/RESULTS_LEDGER_20261128/results/S11_sweep_3_RESEARCH_SA_2.tex:68816-68824	RESEARCH_SA22_run2:U:henselian-comparison ; POLISH_TOPOLOGY_PERIODS:RESEARCH_SA22_run2::U:henselian-comparison	historical unresolved register; current positive and negative main theorems	mathematical gate closed; original-source documentary gate disclosed	The full question body is present in sections/unresolved.tex, lines35-87, label U:henselian-comparison; the earlier extractor retained only its CSV shorthand. It explicitly closes the general mathematical gate by the counterexample plus positive replacement classes. Its only remaining stated gate is direct retrieval of original Gabber1994 and Fujiwara1995 passages and definition dependencies. Current proofs substitute opened exact Stacks/Bhatt-Mathew/Haine-Holzschuh-Wolf forms; this is not successful original retrieval. Preserve the question identity and distinguish mathematical settlement from that documentary limitation.	yes		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-3030	claim	"{
+    ""id"": ""D14-3030"",
+    ""sources"": [
+      ""SR15_26-156-3#3""
+    ],
+    ""kind"": ""conjecture"",
+    ""cote"": [
+      66
+    ],
+    ""scans"": [
+      4
+    ],
+    ""lines"": [
+      {
+        ""file"": ""DOSSIER_STRATIFIED_FORMS_TEACHING_texts/66/66_scan004.tex"",
+        ""lines"": ""5""
+      }
+    ],
+    ""his_words"": ""Suffit-il que ce soit vrai en dim0?"",
+    ""statement"": ""Two levels of question: whether one degree-zero comparison suffices in general, and whether the all-degree comparison holds for an affine complete or étale-localized closed pair. Modern precise comparison (our reconstruction): For a henselian pair(A,I) and a torsion abelian étale sheaf F, restriction gives isomorphisms in all degrees. Equality of H0 for a single F on an arbitrary closed pair does not suffice: X=P1 over C, X0 a point, F=Z/ell has equal H0 and unequal H2."",
+    ""reconstruction"": ""Retains inherited claim CL-SA22-057. general H0 implication separated from affine complete/henselian cases. Modern exact hypotheses in the claim are editorial reconstruction, not missing manuscript words."",
+    ""check"": ""agrees"",
+    ""check_reason"": ""Read actual current page together with SR15 second-pass scope/cancellation notes; general H0 implication separated from affine complete/henselian cases.""
+  },"	grothendieck_archive_transcription_20261110/research_returns/DOSSIER_STRATIFIED_FORMS_TEACHING_final_20261127T0513Z_unzipped/parts/teaching/items.json:9715-9738		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:800057-800087	DOSSIER_STRATIFIED_FORMS_TEACHING:D14-3030	archive cote66/004; criteria and fixed-sheaf boundary	question/reconstruction; no same link	The authorial phrase asks whether degree zero suffices. The dossier adds an affine henselian torsion reconstruction and a P1/point constant-Z/ell H2 counterexample. The current G_m/H1 example is a different witness.	no		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:DOSSIER_STRATIFIED_FORMS_TEACHING:CL-SA22-057	claim	"{
+    ""id"": ""CL-SA22-057"",
+    ""items"": [
+      ""D14-3030""
+    ],
+    ""cote"": [
+      66
+    ],
+    ""scans"": [
+      4
+    ],
+    ""lines"": [
+      {
+        ""file"": ""DOSSIER_STRATIFIED_FORMS_TEACHING_texts/66/66_scan004.tex"",
+        ""lines"": ""1-48""
+      }
+    ],
+    ""his_statement"": ""H*(X,F)→H*(X0,F0) ... Suffit-il ... dim0?"",
+    ""statement"": ""Two levels of question: whether one degree-zero comparison suffices in general, and whether the all-degree comparison holds for an affine complete or étale-localized closed pair. Modern precise comparison (our reconstruction): For a henselian pair(A,I) and a torsion abelian étale sheaf F, restriction gives isomorphisms in all degrees. Equality of H0 for a single F on an arbitrary closed pair does not suffice: X=P1 over C, X0 a point, F=Z/ell has equal H0 and unequal H2."",
+    ""status_on_pages"": ""open on the pages"",
+    ""computation"": {
+      ""needed"": false,
+      ""reason"": ""No numerical computation of the manuscript is needed for this logical, geometric or programme statement. Historical proof/source references are treated in fate and our_results, not as executed code.""
+    },
+    ""class"": ""B"",
+    ""fate"": ""Reconciliation starts from the inherited C66 and C66-extra search records, read in full. Current source locators and the scope of each reading are in source_readings.json. Stacks59.82.7/Gabber establishes all-degree torsion comparison for henselian ring pairs without noetherianity. Haine–Holzschuh–Wolf (2024), Corollaries2.34/2.36, gives proper henselian and punctured-completion comparisons for torsion sheaves of spaces, the latter with finitely generated ideal. The attached research provides the genuinely stronger separated finite-type closed-point criterion and the unrestricted qcqs counterexample; these are not presented as published literature."",
+    ""fate_date"": {
+      ""first_circulation"": ""Not independently established for the exact formulation; dates of matched works are distinguished in refs and source_readings."",
+      ""publication"": ""See exact work/theorem dates in fate; no date inferred from manuscript ink."",
+      ""present_status_as_of"": ""2026-11-27""
+    },
+    ""present_status"": ""The affine henselian torsion assertion is true. A single-sheaf H0 test is false, and even universal H0 is insufficient for arbitrary qcqs pairs; an exact separated finite-type noetherian henselian-base class is positive."",
+    ""refs"": [
+      ""R-Gabber1994"",
+      ""R-Stacks09Z8"",
+      ""HaineHolzschuhWolf2024""
+    ],
+    ""confidence"": ""high"",
+    ""search_ids"": [
+      ""root-Q005"",
+      ""root-Q006"",
+      ""root-Q029"",
+      ""TEACH-W005"",
+      ""TEACH-W006"",
+      ""TEACH-W007"",
+      ""TEACH-W008"",
+      ""TEACH-W009"",
+      ""TEACH-W013"",
+      ""TEACH-W014"",
+      ""TEACH-W015""
+    ],
+    ""as_of"": ""2026-11-27"",
+    ""record_role"": ""manuscript claim, computation, construction or programme"",
+    ""page_status_category"": ""open on the pages"",
+    ""historical_lines"": [
+      {
+        ""file"": ""H66-01_transcription.tex"",
+        ""lines"": ""84""
+      }
+    ],
+    ""our_results"": [
+      {
+        ""id"": ""E:RESEARCH_SA22_run2:B:H0-counterexample"",
+        ""relation"": ""refutes"",
+        ""exact_match"": ""Already G_m over C with closed point1 and mu_n has equal H0 but unequal H1 for a fixed sheaf."",
+        ""statement_at"": ""RESULTS_LEDGER_20261126T1811Z/results/S11_sweep_3_RESEARCH_SA_2.tex:63862"",
+        ""check_state"": ""Attached ledger statement and recorded check history read; historical proof/certificate checks remain attributed to their original run. This run checks the hypotheses and conclusion for this use, not the entire ledger proof."",
+        ""used_as_of"": ""2026-11-27""
+      },
+      {
+        ""id"": ""E:RESEARCH_SA22_run2:C:subject21-torsion-counterexample"",
+        ""relation"": ""refutes"",
+        ""exact_match"": ""A nonseparated nonnoetherian qcqs pair has universal H0 comparison for all étale sets but fails H1 for every constant Z/n, n>1."",
+        ""statement_at"": ""RESULTS_LEDGER_20261126T1811Z/results/S11_sweep_3_RESEARCH_SA_2.tex:61869"",
+        ""check_state"": ""Attached ledger statement and recorded check history read; historical proof/certificate checks remain attributed to their original run. This run checks the hypotheses and conclusion for this use, not the entire ledger proof."",
+        ""used_as_of"": ""2026-11-27""
+      },
+      {
+        ""id"": ""E:RESEARCH_SA22_run2:C:henselian-noetherian-pair-comparison"",
+        ""relation"": ""sharpens"",
+        ""exact_match"": ""For noetherian henselian(A, I), separated finite-type X, Z=X_I and every closed point in Z, all-degree torsion comparison holds; no flatness/properness/excellence assumption."",
+        ""statement_at"": ""RESULTS_LEDGER_20261126T1811Z/results/S11_sweep_3_RESEARCH_SA_2.tex:61998"",
+        ""check_state"": ""Attached ledger statement and recorded check history read; historical proof/certificate checks remain attributed to their original run. This run checks the hypotheses and conclusion for this use, not the entire ledger proof."",
+        ""used_as_of"": ""2026-11-27""
+      },
+      {
+        ""id"": ""E:RESEARCH_SA22_run2:C:henselian-noetherian-closedpoint-criterion"",
+        ""relation"": ""same"",
+        ""exact_match"": ""In that exact class, every closed point lying in Z is equivalent to universal H0 comparison for all étale sheaves of sets."",
+        ""statement_at"": ""RESULTS_LEDGER_20261126T1811Z/results/S11_sweep_3_RESEARCH_SA_2.tex:62037"",
+        ""check_state"": ""Attached ledger statement and recorded check history read; historical proof/certificate checks remain attributed to their original run. This run checks the hypotheses and conclusion for this use, not the entire ledger proof."",
+        ""used_as_of"": ""2026-11-27""
+      },
+      {
+        ""id"": ""E:RESEARCH_SA22_run2:B:constant-integer-rigidity"",
+        ""relation"": ""refutes"",
+        ""exact_match"": ""Arbitrary abelian coefficients cannot replace torsion even in affine henselian settings."",
+        ""statement_at"": ""RESULTS_LEDGER_20261126T1811Z/results/S11_sweep_3_RESEARCH_SA_2.tex:62153"",
+        ""check_state"": ""Attached ledger statement and recorded check history read; historical proof/certificate checks remain attributed to their original run. This run checks the hypotheses and conclusion for this use, not the entire ledger proof."",
+        ""used_as_of"": ""2026-11-27""
+      }
+    ],
+    ""historical_fate"": ""Gabber1994 and Stacks59.82.7 settle the affine henselian formulation; Stacks59.82.6 explains the stronger all-sheaf H0 property. The P1 counterexample to the single-sheaf reading is independently checked from the étale cohomology of P1. The source does not specify whether its dim0 test quantifies over every coefficient sheaf, so these readings stay distinct. Search C66: title/topic queries and backward references in the opened primary works; exact query log in research/root_queries.json and per-claim search map. No full solution is inferred from a shared subject name."",
+    ""historical_fate_date"": {
+      ""first_circulation"": ""not verified for Gabber’s first announcement"",
+      ""publication"": ""1994"",
+      ""present_status_as_of"": ""2026-11-19""
+    },
+    ""historical_present_status"": ""As of2026-11-19: For a henselian pair(A,I) and a torsion abelian étale sheaf F, restriction gives isomorphisms in all degrees. Equality of H0 for a single F on an arbitrary closed pair does not suffice: X=P1 over C, X0 a point, F=Z/ell has equal H0 and unequal H2. This record tracks the stated programme or question, not a theorem asserted on the sheet."",
+    ""research_audit"": {
+      ""prior_search_record"": ""SA22_literature_searches.tsv: retained search_ids denote inherited operations, not repeated queries. Their relevant records were read before the new source checks."",
+      ""current_source_reads"": ""parts/teaching/source_readings.json and SOURCE_MANIFEST.tsv"",
+      ""current_searches"": [
+        ""TEACH-W005"",
+        ""TEACH-W006"",
+        ""TEACH-W007"",
+        ""TEACH-W008"",
+        ""TEACH-W009"",
+        ""TEACH-W013"",
+        ""TEACH-W014"",
+        ""TEACH-W015""
+      ],
+      ""scope"": ""Author manuscript statement preserved separately; literature and attached research-run conclusions are not conflated.""
+    },
+    ""historical_computation"": {
+      ""needed"": false,
+      ""reason"": ""The manuscript contains a research heading/question and no numerical computation. Counterexamples or implications are checked in the stated sources or root_cote66_checks.md.""
+    }
+  },"	grothendieck_archive_transcription_20261110/research_returns/DOSSIER_STRATIFIED_FORMS_TEACHING_final_20261127T0513Z_unzipped/parts/teaching/claims.json:5561-5689		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:806973-807115	DOSSIER_STRATIFIED_FORMS_TEACHING:CL-SA22-057	main positive/negative; criteria; coefficient boundaries; known spaces comparison	compound question/reconstruction; no same link	Full statement, fate and our_results have different roles. Its inherited same link to the closed-point criterion describes one current-result clause, not equality with the whole question/reconstruction. Its archive quotation does not itself impose the later universal-set or torsion quantifiers.	no		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:DOSSIER_STRATIFIED_FORMS_TEACHING:MP-SA22-041	claim	"{
+    ""id"": ""MP-SA22-041"",
+    ""title"": ""Cohomology of a closed pair and the degree-zero test"",
+    ""occurrences"": [
+      {
+        ""cote"": 66,
+        ""scan"": 4,
+        ""file"": ""DOSSIER_STRATIFIED_FORMS_TEACHING_texts/66/66_scan004.tex"",
+        ""lines"": ""1-48"",
+        ""locator_scope"": ""Current supplied scan, read in full; historical pinpoint retained separately.""
+      }
+    ],
+    ""as_he_states"": ""H*(X,F)→H*(X0,F0) ... Suffit-il ... dim0? Two levels of question: whether one degree-zero comparison suffices in general, and whether the all-degree comparison holds for an affine complete or étale-localized closed pair."",
+    ""plausible_today"": ""For a noetherian henselian pair (A,I) and separated finite-type X over A, all closed points lying in X_I is equivalent to universal H0 comparison for étale sets and implies all-degree torsion comparison. For arbitrary qcqs pairs, even universal H0 comparison does not imply H1 comparison."",
+    ""state_of_art"": ""CL-SA22-057: Reconciliation starts from the inherited C66 and C66-extra search records, read in full. Current source locators and the scope of each reading are in source_readings.json. Stacks59.82.7/Gabber establishes all-degree torsion comparison for henselian ring pairs without noetherianity. Haine–Holzschuh–Wolf (2024), Corollaries2.34/2.36, gives proper henselian and punctured-completion comparisons for torsion sheaves of spaces, the latter with finitely generated ideal. The attached research provides the genuinely stronger separated finite-type closed-point criterion and the unrestricted qcqs counterexample; these are not presented as published literature."",
+    ""why_open"": ""The supplied sheet gives no reason for delay or abandonment. A modern limitation stated here is an analytical distinction, not a documented historical motive. Current audit: The exact finite-type henselian theorem is settled in the attached research; unrestricted H0-to-all-degrees and arbitrary abelian-coefficient extrapolations are false."",
+    ""worth"": ""High value for a focused companion statement with the qcqs counterexample and the exact closed-point criterion; no broad open H0 principle should remain."",
+    ""refs"": [
+      ""R-Gabber1994"",
+      ""R-Stacks09Z8"",
+      ""HaineHolzschuhWolf2024""
+    ],
+    ""as_of"": ""2026-11-27"",
+    ""historical_occurrences"": [
+      {
+        ""cote"": ""66"",
+        ""scan"": 4,
+        ""file"": ""H66-01_transcription.tex"",
+        ""physical_lines"": ""84"",
+        ""subject"": ""21""
+      }
+    ],
+    ""present_status"": ""The exact finite-type henselian theorem is settled in the attached research; unrestricted H0-to-all-degrees and arbitrary abelian-coefficient extrapolations are false."",
+    ""current_remaining_question"": ""The exact finite-type henselian theorem is settled in the attached research; unrestricted H0-to-all-degrees and arbitrary abelian-coefficient extrapolations are false."",
+    ""claims"": [
+      ""CL-SA22-057""
+    ],
+    ""our_results"": [
+      {
+        ""id"": ""E:RESEARCH_SA22_run2:B:H0-counterexample"",
+        ""relation"": ""refutes"",
+        ""exact_match"": ""Already G_m over C with closed point1 and mu_n has equal H0 but unequal H1 for a fixed sheaf."",
+        ""statement_at"": ""RESULTS_LEDGER_20261126T1811Z/results/S11_sweep_3_RESEARCH_SA_2.tex:63862"",
+        ""check_state"": ""Attached ledger statement and recorded check history read; historical proof/certificate checks remain attributed to their original run. This run checks the hypotheses and conclusion for this use, not the entire ledger proof."",
+        ""used_as_of"": ""2026-11-27""
+      },
+      {
+        ""id"": ""E:RESEARCH_SA22_run2:C:subject21-torsion-counterexample"",
+        ""relation"": ""refutes"",
+        ""exact_match"": ""A nonseparated nonnoetherian qcqs pair has universal H0 comparison for all étale sets but fails H1 for every constant Z/n, n>1."",
+        ""statement_at"": ""RESULTS_LEDGER_20261126T1811Z/results/S11_sweep_3_RESEARCH_SA_2.tex:61869"",
+        ""check_state"": ""Attached ledger statement and recorded check history read; historical proof/certificate checks remain attributed to their original run. This run checks the hypotheses and conclusion for this use, not the entire ledger proof."",
+        ""used_as_of"": ""2026-11-27""
+      },
+      {
+        ""id"": ""E:RESEARCH_SA22_run2:C:henselian-noetherian-pair-comparison"",
+        ""relation"": ""sharpens"",
+        ""exact_match"": ""For noetherian henselian(A, I), separated finite-type X, Z=X_I and every closed point in Z, all-degree torsion comparison holds; no flatness/properness/excellence assumption."",
+        ""statement_at"": ""RESULTS_LEDGER_20261126T1811Z/results/S11_sweep_3_RESEARCH_SA_2.tex:61998"",
+        ""check_state"": ""Attached ledger statement and recorded check history read; historical proof/certificate checks remain attributed to their original run. This run checks the hypotheses and conclusion for this use, not the entire ledger proof."",
+        ""used_as_of"": ""2026-11-27""
+      },
+      {
+        ""id"": ""E:RESEARCH_SA22_run2:C:henselian-noetherian-closedpoint-criterion"",
+        ""relation"": ""same"",
+        ""exact_match"": ""In that exact class, every closed point lying in Z is equivalent to universal H0 comparison for all étale sheaves of sets."",
+        ""statement_at"": ""RESULTS_LEDGER_20261126T1811Z/results/S11_sweep_3_RESEARCH_SA_2.tex:62037"",
+        ""check_state"": ""Attached ledger statement and recorded check history read; historical proof/certificate checks remain attributed to their original run. This run checks the hypotheses and conclusion for this use, not the entire ledger proof."",
+        ""used_as_of"": ""2026-11-27""
+      },
+      {
+        ""id"": ""E:RESEARCH_SA22_run2:B:constant-integer-rigidity"",
+        ""relation"": ""refutes"",
+        ""exact_match"": ""Arbitrary abelian coefficients cannot replace torsion even in affine henselian settings."",
+        ""statement_at"": ""RESULTS_LEDGER_20261126T1811Z/results/S11_sweep_3_RESEARCH_SA_2.tex:62153"",
+        ""check_state"": ""Attached ledger statement and recorded check history read; historical proof/certificate checks remain attributed to their original run. This run checks the hypotheses and conclusion for this use, not the entire ledger proof."",
+        ""used_as_of"": ""2026-11-27""
+      }
+    ],
+    ""historical_plausible_today"": ""For a henselian pair(A,I) and a torsion abelian étale sheaf F, restriction gives isomorphisms in all degrees. Equality of H0 for a single F on an arbitrary closed pair does not suffice: X=P1 over C, X0 a point, F=Z/ell has equal H0 and unequal H2."",
+    ""historical_state_of_art"": ""Gabber1994 and Stacks59.82.7 settle the affine henselian formulation; Stacks59.82.6 explains the stronger all-sheaf H0 property. The P1 counterexample to the single-sheaf reading is independently checked from the étale cohomology of P1. The source does not specify whether its dim0 test quantifies over every coefficient sheaf, so these readings stay distinct."",
+    ""historical_worth"": ""High value for the commentary: identify the quantifier on F before comparing the question to Gabber; no new broad theorem is needed."",
+    ""historical_as_of"": ""2026-11-19"",
+    ""audit_scope"": ""Current strongest formulation manually selected after reading this problem, corresponding manuscript, primary references and exact attached results. Prior proof checks are attributed; no new proof certification is implied.""
+  },"	grothendieck_archive_transcription_20261110/research_returns/DOSSIER_STRATIFIED_FORMS_TEACHING_final_20261127T0513Z_unzipped/parts/teaching/problems.json:2048-2132		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:830155-830246	DOSSIER_STRATIFIED_FORMS_TEACHING:MP-SA22-041	main positive/negative; criteria; coefficient boundaries	problem identity retained	Separate problem-formulation and state-of-art reconciliation, not a theorem identity; the actual question and later mathematical statements are kept distinct.	no		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:TEACHING_PRIMARY:R-Stacks09Z8:CL-SA22-057	claim	%% (statement text not in the index's TEXT.jsonl: open the place)	cite: The Stacks Project Authors, Affine analog of proper base change (2026), Physical143–220 and335–387, Lemmas59.82.1/2/6 and Theorem59.82.7		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:1175812-1175823	TEACHING_PRIMARY:R-Stacks09Z8:CL-SA22-057	proposition-known-henselian-criteria affine clause	known background identity; exact locators refined	Ledger stores source attribution/locators but no theorem body. Current attached 09ZH/09ZI statements and proofs were opened and compared. Section tag09Z8 is not itself an equal theorem statement.	no		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
+E:TEACHING_PRIMARY:HaineHolzschuhWolf2024:CL-SA22-057	claim	%% (statement text not in the index's TEXT.jsonl: open the place)	cite: Peter J. Haine and Tim Holzschuh and Sebastian Wolf, Nonabelian basechange theorems and étale homotopy theory (2024), Physical1104–1156,1355–1410;Corollaries2.34/2.36,Proposition2.49		source/RESULTS_LEDGER_20261128/results/OTHER_other_sources_notes_papers_outside_results.tex:1179603-1179613	TEACHING_PRIMARY:HaineHolzschuhWolf2024:CL-SA22-057	proposition-proper-henselian-comparison;theorem-known-nonabelian-henselian-comparisons	known background identity	Current v2 primary source Definition1.9, Notation2.33 and Corollaries2.34/2.36 opened. Proper henselian comparison and containing-open completion comparison for torsion spaces and profinite shapes; not an extension of the new nonproper theorem to all sheaves of spaces.	no		a2ced1637739165557fd45cc823d1004263f21e13d1a8d119dea3f22ba57f4e1	coverage audit only; no central identity mutation or unit extraction	GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort not exposed by the runtime	2026-11-29
