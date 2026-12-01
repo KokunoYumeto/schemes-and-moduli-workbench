@@ -1,0 +1,16 @@
+{
+  "materialized_at": "2026-11-29T19:58:33.404176+00:00",
+  "version": "work/PENDING_VOL_III_C_PICARD_02/v0-draft",
+  "files": 111,
+  "manifest_sha256": "d3820020434ec8d04058fcff5b2c91670bc8ca7ab3c93ff5096948f728360a0f",
+  "numbered_statements": 25,
+  "unnumbered_known_formulas": 1,
+  "canonical_units": 26,
+  "translated_mathematical_event_rows": 58,
+  "auxiliary_events": 1,
+  "sources": 37,
+  "format_sha256": "b6cff6c746787fc706e3db621a372b83ab49b84e76b218776807154a7cd92832",
+  "permanent_tags_assigned": false,
+  "deposited": false,
+  "first_paper_version_unchanged": true
+}

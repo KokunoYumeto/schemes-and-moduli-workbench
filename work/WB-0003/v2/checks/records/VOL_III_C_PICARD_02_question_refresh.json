@@ -1,0 +1,41 @@
+{
+  "updated_at": "2026-11-29T19:51:47.181367+00:00",
+  "questions": [
+    "Q:area-picard-fundamental-groups",
+    "Q:kweon-q7.7"
+  ],
+  "unrelated_questions_preserved": 639,
+  "canonical_wording_and_historical_fields_preserved": true,
+  "inventory_written": false,
+  "current_entries": {
+    "Q:area-picard-fundamental-groups": "78",
+    "Q:kweon-q7.7": "2"
+  },
+  "files": [
+    {
+      "path": "QUESTIONS.tsv",
+      "before_sha256": "de803a2be37f5a2cdd0648ccd120395a11f5e0e2fb86d78883063173b1c197b8",
+      "after_sha256": "de803a2be37f5a2cdd0648ccd120395a11f5e0e2fb86d78883063173b1c197b8"
+    },
+    {
+      "path": "records/VOL_III_C_PICARD_question_item_links.tsv",
+      "before_sha256": "aeb492762ad214a2d150e47a17e7203f7a9ad694b14ef166bd33b0e19a6c1cb5",
+      "after_sha256": "a47f3e26b080dfa339a4b3138721ea592327a56f2d2aff319433f602b9aae229"
+    },
+    {
+      "path": "records/VOL_III_C_PICARD_question_current_links.tsv",
+      "before_sha256": "a4522e2e7dffed4c4403884bacfd281bdf6a5bab7ba19fac0fb0841a851d0272",
+      "after_sha256": "a4522e2e7dffed4c4403884bacfd281bdf6a5bab7ba19fac0fb0841a851d0272"
+    },
+    {
+      "path": "records/VOL_III_C_PICARD_question_current_events.tsv",
+      "before_sha256": "8db93e570a9abb48ce4f25554214c261bd70fd0817475537244d1e3fbeeb39b1",
+      "after_sha256": "8db93e570a9abb48ce4f25554214c261bd70fd0817475537244d1e3fbeeb39b1"
+    },
+    {
+      "path": "records/VOL_III_C_PICARD_question_check_membership.tsv",
+      "before_sha256": "1aabfbdb33c04c8917795c0023db445c401b1b58c892cd03fc06e21c748233fa",
+      "after_sha256": "1aabfbdb33c04c8917795c0023db445c401b1b58c892cd03fc06e21c748233fa"
+    }
+  ]
+}

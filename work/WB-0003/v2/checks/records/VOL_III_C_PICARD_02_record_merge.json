@@ -1,0 +1,234 @@
+{
+  "merged_at": "2026-11-29T19:38:16.436897+00:00",
+  "recorded_by": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed, agent /root/inventory",
+  "inventory_written": false,
+  "canonical_check_events_written": false,
+  "paper01_assembler_run": false,
+  "scope": "Only current paper02-owned entries/links/units plus missing canonical IDs and new bibliography keys.",
+  "files": [
+    {
+      "path": "INDEX_STAGING/QUESTIONS.tsv",
+      "old_rows": 13,
+      "new_rows": 13,
+      "untouched_rows": 13,
+      "before_sha256": "ef45a2ff59a7f738cabcffd2bc81df5d1d323e7095c06a885c7bed81ca1b2c57",
+      "after_sha256": "ef45a2ff59a7f738cabcffd2bc81df5d1d323e7095c06a885c7bed81ca1b2c57"
+    },
+    {
+      "path": "INDEX_STAGING/OBJECTS.tsv",
+      "old_rows": 3,
+      "new_rows": 3,
+      "untouched_rows": 3,
+      "before_sha256": "5dd42e4fb5c1d43828d04a93446870e9cac306f85e8e71da69406a8f97662c1b",
+      "after_sha256": "5dd42e4fb5c1d43828d04a93446870e9cac306f85e8e71da69406a8f97662c1b"
+    },
+    {
+      "path": "INDEX_STAGING/ENTRIES.tsv",
+      "old_rows": 147,
+      "new_rows": 148,
+      "untouched_rows": 122,
+      "before_sha256": "1f2e0d76bb6b1b4ea5d8184411a3260e7330a182f59ea196ed73f38a8f2dbbb3",
+      "after_sha256": "53fb481681c04b7e0c6aef9514b5a9d596d8d793538265f1d0d018c0a8aa6b39"
+    },
+    {
+      "path": "INDEX_STAGING/LINKS.tsv",
+      "old_rows": 208,
+      "new_rows": 209,
+      "untouched_rows": 148,
+      "before_sha256": "d0fa99b7f56779f2f0de5cac3c23edfd4926a7e5089053690d9d9a2afba17fed",
+      "after_sha256": "076e7c4bcf4a5dbc8e855cc4b9b4fa68f70ff76e959228e9f90cda111a835b33"
+    },
+    {
+      "path": "INDEX_STAGING/TODO.tsv",
+      "old_rows": 96,
+      "new_rows": 97,
+      "untouched_rows": 71,
+      "before_sha256": "f1fe97886a24852a4deee69db7da3e59996ad8fdda0d83331cd5256704af03b4",
+      "after_sha256": "8453c8744353bbd3bc733ede33dfcca8613839a8b6b0f6dbfb052943e350bc2d"
+    },
+    {
+      "path": "VOL_III_C_PICARD_STACKS_HOMES.tsv",
+      "old_rows": 77,
+      "new_rows": 78,
+      "untouched_rows": 52,
+      "before_sha256": "90615e47527970e5ea66d50b73aacfd7d2962f4103a5c5af230e0c9d57b7014f",
+      "after_sha256": "0c1813d956fb38c131dac31c1ccb416f83313f0bfc7bfa976336400c54b777bd"
+    },
+    {
+      "path": "CROSSWALK.tsv",
+      "old_rows": 78,
+      "new_rows": 79,
+      "untouched_rows": 53,
+      "before_sha256": "54af2bdd20ffc9af5b20dcecfb2cc92275a2d6caf089b9a016da8861e40eedd8",
+      "after_sha256": "9a1230aa45bc4b96e727cea296e14fea7aaf8dd70ea2411edb0d65cc62cc4fa0"
+    },
+    {
+      "path": "stacks_units/RECORDS.jsonl",
+      "old_rows": 77,
+      "new_rows": 78,
+      "untouched_rows": 52,
+      "before_sha256": "ea18869c8bc904b707f9ac73fa6f9c1c15251e4e3343c4ba7c0014e79128f265",
+      "after_sha256": "fb9cd55fb9faf082bd33f7b0cd1741fa855884e48dccdae87581a622fd8f4030"
+    },
+    {
+      "path": "stacks_units/varieties/theorem-kodaira-main-allp.tex",
+      "before_sha256": "22caa8dda5fadaec07bf5f3377c89a22134ebe5c3c351e58156e6a1c79aec856",
+      "after_sha256": "22caa8dda5fadaec07bf5f3377c89a22134ebe5c3c351e58156e6a1c79aec856"
+    },
+    {
+      "path": "stacks_units/varieties/theorem-kodaira-main-roots.tex",
+      "before_sha256": "c075562bfcb5190854278f0e287dee1e7c0b60d32d342b7625bcb4f0730fa40a",
+      "after_sha256": "c075562bfcb5190854278f0e287dee1e7c0b60d32d342b7625bcb4f0730fa40a"
+    },
+    {
+      "path": "stacks_units/varieties/theorem-kodaira-main-two.tex",
+      "before_sha256": "4be59111a3159729a0c44352f6ae34d76cc199bb8fb4834795abccbd5aaa75df",
+      "after_sha256": "4be59111a3159729a0c44352f6ae34d76cc199bb8fb4834795abccbd5aaa75df"
+    },
+    {
+      "path": "stacks_units/varieties/remark-kodaira-root-diagonal.tex",
+      "before_sha256": "28cbf722b241015383df7d34c3008b18559ccd8d1b3c8d80f7b19407efae0712",
+      "after_sha256": "28cbf722b241015383df7d34c3008b18559ccd8d1b3c8d80f7b19407efae0712"
+    },
+    {
+      "path": "stacks_units/varieties/lemma-kodaira-ruled-embedding.tex",
+      "before_sha256": "077054bdf399aad56604a3de08346a9c52f5ba82150c9c6c3e8f1f262c9ab770",
+      "after_sha256": "077054bdf399aad56604a3de08346a9c52f5ba82150c9c6c3e8f1f262c9ab770"
+    },
+    {
+      "path": "stacks_units/varieties/lemma-kodaira-finite-embedding.tex",
+      "before_sha256": "c5c1c44760c76ff9b686664436b8fb82d324970d9755be464c8dcbbb52e54bbf",
+      "after_sha256": "c5c1c44760c76ff9b686664436b8fb82d324970d9755be464c8dcbbb52e54bbf"
+    },
+    {
+      "path": "stacks_units/curves/lemma-kodaira-family-hom.tex",
+      "before_sha256": "8865fdf9190927d843773096c59daf2719f5f986e037e2a62cde4af50049cb97",
+      "after_sha256": "8865fdf9190927d843773096c59daf2719f5f986e037e2a62cde4af50049cb97"
+    },
+    {
+      "path": "stacks_units/coherent/lemma-kodaira-family-eigen.tex",
+      "before_sha256": "8a48fd541e50ac1dd6b131d5043e5a83fea257957d22e1dba7f0daa64e34ee25",
+      "after_sha256": "8a48fd541e50ac1dd6b131d5043e5a83fea257957d22e1dba7f0daa64e34ee25"
+    },
+    {
+      "path": "stacks_units/varieties/lemma-kodaira-family-ample.tex",
+      "before_sha256": "f714462886b4f3c848fd8652d29dbb85bab11c32ac9780526e2bda1aac5ea63e",
+      "after_sha256": "f714462886b4f3c848fd8652d29dbb85bab11c32ac9780526e2bda1aac5ea63e"
+    },
+    {
+      "path": "stacks_units/coherent/proposition-kodaira-family-range.tex",
+      "before_sha256": "2e78d3c2d88803e0dfaedf09259b3922e088ca22efdd669a1747d5f24f7274a5",
+      "after_sha256": "2e78d3c2d88803e0dfaedf09259b3922e088ca22efdd669a1747d5f24f7274a5"
+    },
+    {
+      "path": "stacks_units/curves/lemma-kodaira-cuspidal-fibre.tex",
+      "before_sha256": "21f403313fc0144c6263565e3df66eb42fcecedfa1c1c47db532b47f601b5b67",
+      "after_sha256": "21f403313fc0144c6263565e3df66eb42fcecedfa1c1c47db532b47f601b5b67"
+    },
+    {
+      "path": "stacks_units/varieties/proposition-kodaira-family-no-embedding.tex",
+      "before_sha256": "f868d60713e8f357fec8503946cefbf60575609404c521a0e2c12c627ffca7db",
+      "after_sha256": "f868d60713e8f357fec8503946cefbf60575609404c521a0e2c12c627ffca7db"
+    },
+    {
+      "path": "stacks_units/curves/lemma-kodaira-lem-allp-curve.tex",
+      "before_sha256": "c1417b12d49d120e9f0a637c6430ac9ef67c289302c992c25c5921b0f405ca83",
+      "after_sha256": "c1417b12d49d120e9f0a637c6430ac9ef67c289302c992c25c5921b0f405ca83"
+    },
+    {
+      "path": "stacks_units/varieties/proposition-kodaira-prop-allp-Q.tex",
+      "before_sha256": "24e3d53adb71fbc8dca847f4d9cd611758dc45686fc041ec83dd12de0650edf4",
+      "after_sha256": "24e3d53adb71fbc8dca847f4d9cd611758dc45686fc041ec83dd12de0650edf4"
+    },
+    {
+      "path": "stacks_units/curves/lemma-kodaira-branch-hom.tex",
+      "before_sha256": "09f359e1bf70b9441c544c6dc16804b46e3e951dc1bffbfb460c1ed5f6518fae",
+      "after_sha256": "09f359e1bf70b9441c544c6dc16804b46e3e951dc1bffbfb460c1ed5f6518fae"
+    },
+    {
+      "path": "stacks_units/varieties/proposition-kodaira-prop-Q.tex",
+      "before_sha256": "f3d0a9d8be51d6561aee353898ea52aedc26d778dcba9da428e8aaa9339dab51",
+      "after_sha256": "f3d0a9d8be51d6561aee353898ea52aedc26d778dcba9da428e8aaa9339dab51"
+    },
+    {
+      "path": "stacks_units/varieties/proposition-kodaira-prop-Q9.tex",
+      "before_sha256": "422edb203971c4ab72ed3db5e3f16be6f62765bee40d91cd9f1aa2b5375906f3",
+      "after_sha256": "422edb203971c4ab72ed3db5e3f16be6f62765bee40d91cd9f1aa2b5375906f3"
+    },
+    {
+      "path": "stacks_units/coherent/proposition-kodaira-surface-reduction.tex",
+      "before_sha256": "69efcc7395b53140edeb37759abbbe656b245b6d30ae359eb71efaa096ef5a87",
+      "after_sha256": "69efcc7395b53140edeb37759abbbe656b245b6d30ae359eb71efaa096ef5a87"
+    },
+    {
+      "path": "stacks_units/coherent/proposition-kodaira-nilpotence-bound.tex",
+      "before_sha256": "bff1a5cd59cb9ac664a025a015d6c8b530a93a3d2c5af5a3161cae63fc13e59f",
+      "after_sha256": "bff1a5cd59cb9ac664a025a015d6c8b530a93a3d2c5af5a3161cae63fc13e59f"
+    },
+    {
+      "path": "stacks_units/varieties/proposition-kodaira-general-type.tex",
+      "before_sha256": "cc799e0c28532593e9542964f41037bc80307665bf834876e95e5648fbd2a924",
+      "after_sha256": "cc799e0c28532593e9542964f41037bc80307665bf834876e95e5648fbd2a924"
+    },
+    {
+      "path": "stacks_units/coherent/lemma-kodaira-relative-duality.tex",
+      "before_sha256": null,
+      "after_sha256": "7a211f4a03c7ec0a141b19ba4419cd7ebb060c70c083d4a979b8ad1bcea25cc0"
+    },
+    {
+      "path": "stacks_units/coherent/example-kodaira-symmetric-dual-counterexample.tex",
+      "before_sha256": "65964bf18f079cc93191aaa9aa1dee8eb831dda8ac594ff8a056f356cbb78843",
+      "after_sha256": "65964bf18f079cc93191aaa9aa1dee8eb831dda8ac594ff8a056f356cbb78843"
+    },
+    {
+      "path": "stacks_units/varieties/proposition-kodaira-zheng-cor44-counterexample.tex",
+      "before_sha256": "b02679c3e656bcc9065bd142a91d86994d43bae051cc4f8a351b9e3d2b9a4b63",
+      "after_sha256": "b02679c3e656bcc9065bd142a91d86994d43bae051cc4f8a351b9e3d2b9a4b63"
+    },
+    {
+      "path": "stacks_units/more-morphisms/proposition-kodaira-mukai-inverse.tex",
+      "before_sha256": "99022893f33ad9d09b0af945c5a29e4a1e67172fe9b7739c3125f5e0ee9ae2ce",
+      "after_sha256": "99022893f33ad9d09b0af945c5a29e4a1e67172fe9b7739c3125f5e0ee9ae2ce"
+    },
+    {
+      "path": "stacks_units/varieties/proposition-kodaira-shepherd-sign.tex",
+      "before_sha256": "dad6a7680eddb805f19a419b4c9de100c80ccb8edf922373221ce4bd39f93ec7",
+      "after_sha256": "dad6a7680eddb805f19a419b4c9de100c80ccb8edf922373221ce4bd39f93ec7"
+    },
+    {
+      "path": "stacks_units/varieties/proposition-kodaira-shepherd-index.tex",
+      "before_sha256": "e1de1b89a02feb29d1ae8cac5bcbdce5fa31e58f31515e066f3068f745fe5aa6",
+      "after_sha256": "e1de1b89a02feb29d1ae8cac5bcbdce5fa31e58f31515e066f3068f745fe5aa6"
+    },
+    {
+      "path": "stacks_units/coherent/coherent.bib",
+      "added_keys": [],
+      "before_sha256": "1c252eabde7acb0ac2725b846ecf6dddce0e78579c0996df8676afc8e9f6a420",
+      "after_sha256": "1c252eabde7acb0ac2725b846ecf6dddce0e78579c0996df8676afc8e9f6a420"
+    },
+    {
+      "path": "stacks_units/curves/curves.bib",
+      "added_keys": [],
+      "before_sha256": "5754ae263a0c9599bc9975180cca82f13327f59d2bdf474ee508cc5b6eb63b6a",
+      "after_sha256": "5754ae263a0c9599bc9975180cca82f13327f59d2bdf474ee508cc5b6eb63b6a"
+    },
+    {
+      "path": "stacks_units/varieties/varieties.bib",
+      "added_keys": [],
+      "before_sha256": "bccbdec3cd5d648507aad868939aa38b96d5036080e517d766044e69c62fd5ed",
+      "after_sha256": "bccbdec3cd5d648507aad868939aa38b96d5036080e517d766044e69c62fd5ed"
+    },
+    {
+      "path": "stacks_units/more-morphisms/more-morphisms.bib",
+      "added_keys": [],
+      "before_sha256": "b416944546d001e381c8bbfedd64f7b4a363f606dda62a2db9802b270e8c1b17",
+      "after_sha256": "b416944546d001e381c8bbfedd64f7b4a363f606dda62a2db9802b270e8c1b17"
+    },
+    {
+      "path": "VOL_III_C_PICARD_references.bib",
+      "added_keys": [],
+      "before_sha256": "6b85e1e3c6bbcfcff62b6188dcce83d1eaee207d601b84f287530734d84dba93",
+      "after_sha256": "6b85e1e3c6bbcfcff62b6188dcce83d1eaee207d601b84f287530734d84dba93"
+    }
+  ]
+}

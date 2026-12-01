@@ -1,0 +1,48 @@
+{
+  "accepted_at": "2026-11-29T19:09:28.873388+00:00",
+  "accepted_by": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed; primary reader /root",
+  "decision": "accepted at stated main-theorem scopes",
+  "targets": [
+    "E:VOL_III_C_PICARD:kodaira:main-allp",
+    "E:VOL_III_C_PICARD:kodaira:main-roots",
+    "E:VOL_III_C_PICARD:kodaira:main-two"
+  ],
+  "evidence": [
+    {
+      "path": "audits/VOL_III_C_PICARD_fresh_kodaira_strict.md",
+      "bytes": 31224,
+      "sha256": "9bfb3a564871d3f765b0ab8bc23eb9de9e5211f67b3ac4c59a24ea154e66c6a7"
+    },
+    {
+      "path": "audits/VOL_III_C_PICARD_fresh_kodaira_strict_sources.json",
+      "bytes": 7029,
+      "sha256": "a43b623937382cc7b0b7be417e6d662157e994c4b9b5ab5fa0a094adc35a26f0"
+    },
+    {
+      "path": "audits/VOL_III_C_PICARD_02_independent_acceptance.md",
+      "bytes": 6897,
+      "sha256": "87d760259fd5d7d6ca366af98f8668fda37ed5b9f537e20dcd23bd097b0a5c51"
+    },
+    {
+      "path": "audits/VOL_III_C_PICARD_fresh_kodaira.md",
+      "bytes": 23797,
+      "sha256": "98a8d4fb85b880800c92a4caac16eafadd0503621b5a65e6a348c1972b4293f5"
+    },
+    {
+      "path": "audits/VOL_III_C_PICARD_fresh_kodaira_sources.json",
+      "bytes": 12249,
+      "sha256": "9490d372620745a9dfba13e83df6cb3432bb386c3c54dbbf5229c9cef8553e55"
+    }
+  ],
+  "strict_worker": "/root/fresh_imperfect",
+  "other_worker_qualification": "/root/fresh_curve full roots proof read, related-source snippet exposure; not used for strict independent gate",
+  "failed_attack": "Degree-p symmetric-dual interchange withdrawn; independent replacement retained",
+  "human_check": false,
+  "formal_proof": false,
+  "paper_complete": false,
+  "remaining_paper_gates": [
+    "newcomer whole read",
+    "final all-page visual review",
+    "record synchronization"
+  ]
+}

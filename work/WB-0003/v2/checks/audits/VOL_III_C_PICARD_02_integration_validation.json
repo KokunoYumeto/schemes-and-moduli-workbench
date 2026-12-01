@@ -1,0 +1,30 @@
+{
+  "validated_at": "2026-11-29T19:45:49.292504+00:00",
+  "outcome": "PASS",
+  "errors": [],
+  "numbered_statements": 25,
+  "unnumbered_known_formulas": 1,
+  "checked_units": 26,
+  "original_ids": 25,
+  "original_relation_rows": 29,
+  "same_links": 12,
+  "canonical_events": 215,
+  "paper02_events": 57,
+  "paper02_event_types": {
+    "targeted-proof-check": 50,
+    "independent-re-proof": 3,
+    "other": 1,
+    "computation-or-formal-certificate": 1,
+    "used-and-rechecked": 2
+  },
+  "source_snapshot_sha256": "79ecd5bb974700213b86607d4fe1fe575c1ae28ab4b6f9a95b8cd3b375bbab10",
+  "pdf": {
+    "path": "papers/paper_02/VOL_III_C_PICARD_02.pdf",
+    "sha256": "8bf67105598c5a6d617052da9daf3f30a218f05099cba2d59b17aa0614bc2fe5"
+  },
+  "paper01_unit_hashes_and_pdf_preserved": true,
+  "inventory_written": false,
+  "proof_events_created": 0,
+  "paper_complete": false,
+  "remaining_gate": "Root accepts this structural reconciliation, then synchronizes final closure status; permanent registry allocation and external filing remain external steps."
+}

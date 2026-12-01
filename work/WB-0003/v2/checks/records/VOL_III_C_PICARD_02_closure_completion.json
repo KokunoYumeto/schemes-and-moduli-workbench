@@ -1,0 +1,78 @@
+{
+  "completed_at": "2026-11-29T19:59:12.467017+00:00",
+  "recorded_by": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed; agent /root",
+  "paper": "paper_02",
+  "status": "complete at the accepted mathematical and editorial scopes",
+  "sequential_next_paper_gate": "cleared",
+  "canonical_units": 26,
+  "numbered_statements": 25,
+  "unnumbered_known_formulas": 1,
+  "original_ids": 25,
+  "closed_inventory_rows": 22,
+  "historical_board_mathematics_complete_but_provenance_unrecertified_rows": 1,
+  "broader_original_source_statements_still_open": 2,
+  "unrelated_inventory_rows_preserved_during_patch": 6605,
+  "first_paper_inventory_rows_preserved": 88,
+  "paper_canonical_events": 57,
+  "current_global_canonical_events": 215,
+  "pdf_pages": 23,
+  "pdf_sha256": "8bf67105598c5a6d617052da9daf3f30a218f05099cba2d59b17aa0614bc2fe5",
+  "workbench_manifest_sha256": "d3820020434ec8d04058fcff5b2c91670bc8ca7ab3c93ff5096948f728360a0f",
+  "workbench_files": 111,
+  "workbench_statements": 26,
+  "translated_mathematical_events": 58,
+  "workbench_sources": 37,
+  "upstream_checker_scope": "Previous structural reconciliation ran the canonical checker: 290 expected unallocated-tag/work-number failures across both papers, zero unexpected. Final metadata-only rebuild passed the dedicated structural validator; no canonical upstream PASS is claimed.",
+  "all_record_validations_passed": true,
+  "proof_events_created_by_closure": 0,
+  "genuine_event_tables_unchanged": true,
+  "source_scope_limits": "a:tangent and SA14-H1 remain open at their broader original scopes. The Hexagon board mathematical components are complete but historical posting, priority and checking prose is not independently recertified. Tangent-kernel results do not imply a nontrivial kernel on geometric points.",
+  "external_filing": "Permanent registry allocation and actual public filing remain pending; these are not mathematical incompleteness.",
+  "volume_complete": false,
+  "external_deposit_made": false,
+  "permanent_tags_minted": false,
+  "human_check": false,
+  "formal_proof_certificate": false,
+  "evidence": [
+    {
+      "path": "records/VOL_III_C_PICARD_02_structural_reconciliation.json",
+      "sha256": "aa7e78231c28a719264d1a7a378671209a43ce52614a13c7666d7757a031faa1"
+    },
+    {
+      "path": "records/VOL_III_C_PICARD_02_reading_acceptance.json",
+      "sha256": "2e2efadebe20d71ab986d1529cb3df09beb874721e93a443e189a04012215283"
+    },
+    {
+      "path": "records/VOL_III_C_PICARD_02_independent_acceptance.json",
+      "sha256": "2fb90f0746cfffd6ae9a2851e9bcf0021f86f07512138fa38c4aafa1cd684a94"
+    },
+    {
+      "path": "records/VOL_III_C_PICARD_02_check_integration.json",
+      "sha256": "562e7d0f5ec3a6e9a8c6d480c8f41f5ed498edbf18899515408a53f797122444"
+    },
+    {
+      "path": "records/VOL_III_C_PICARD_02_record_gates_complete.json",
+      "sha256": "26182a54effd123cf1f728f45a460d34af1699bab3829d0a0dd391cd7764e7e1"
+    },
+    {
+      "path": "records/subject_routing/parent_paper02_final_closure_apply.json",
+      "sha256": "4ec878ce467ca290f3690a603881b8644a79ce476b79affb138a3c5725eb9f93"
+    },
+    {
+      "path": "audits/VOL_III_C_PICARD_02_workbench_materialization.json",
+      "sha256": "49b2b258683fe0176c8a9ac7a2392b7d0fda414b0faa7b44d3a6b892b473a40d"
+    },
+    {
+      "path": "audits/VOL_III_C_PICARD_02_workbench_final_validation.json",
+      "sha256": "8337d34cd3f7f7eb2de786eca603c73b40f56a89f85b371cbdd4862733870219"
+    },
+    {
+      "path": "qa/VOL_III_C_PICARD_02/visual_review.json",
+      "sha256": "4f88605320afd647074710cd8a8e177ddefaec23aebe153f9d806a9364b9457e"
+    },
+    {
+      "path": "workbench/VERSION_MANIFEST_RECEIPT_02.json",
+      "sha256": "49b2b258683fe0176c8a9ac7a2392b7d0fda414b0faa7b44d3a6b892b473a40d"
+    }
+  ]
+}

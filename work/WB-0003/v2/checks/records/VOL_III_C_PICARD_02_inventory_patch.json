@@ -1,0 +1,652 @@
+{
+  "generated_at": "2026-11-29T19:38:16.389688+00:00",
+  "recorded_by": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed, agent /root/inventory",
+  "source_inventory_sha256": "92a18c2e12ddbbe73c4effe5821695bfdb5f6a1a840be55c411c5ae3a40dc9f0",
+  "source_inventory_rows": 6630,
+  "policy": "Prepared only. Root applies by item_id with fresh-field preconditions; unrelated routing rows must be preserved.",
+  "proof_or_completion_promotion": "Genuine completed current checks only; root final closure pending.",
+  "rows": [
+    {
+      "item_id": "E:POLISH_ALGEBRAIC_GEOMETRY:ROOT:A3-relative-duality-correct",
+      "before_row_sha256": "d713fd9e97311f6dd064f649bda68dca3ca84636c267114a7dc535244072b0db",
+      "before": {
+        "printed_label": "kodaira:symmetric-dual-counterexample",
+        "merged_into": "",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:symmetric-dual-counterexample ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:symmetric-dual-counterexample",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/POLISH_ALGEBRAIC_GEOMETRY_checkpoint_35_20261124T0416Z_unzipped/REGISTER.tsv:86-86 | Original source resolution: source-file-omitted-or-not-attached | Statement retained in attached ledger; missing original source is not treated as freshly read | Original proof resolution: not-recorded | Subject placement only; mathematical proof review pending. routing_016_polish_050_099: The corrected rank-two projective-bundle duality formula uses the dual of Sym^r(E), not Sym^r(E dual), in arbitrary characteristic. It is the explicitly requested own-proof correction for paper_02 and is assigned only for future proof writing/checking. Routing receipt: records/subject_routing/routing_016_polish_050_099.patch.tsv | Paper02 statement map: rests_on E:VOL_III_C_PICARD:kodaira:symmetric-dual-counterexample. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": ""
+      },
+      "set": {
+        "printed_label": "kodaira:relative-duality",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:relative-duality",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:relative-duality ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:relative-duality",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/POLISH_ALGEBRAIC_GEOMETRY_checkpoint_35_20261124T0416Z_unzipped/REGISTER.tsv:86-86 | Original source resolution: source-file-omitted-or-not-attached | Statement retained in attached ledger; missing original source is not treated as freshly read | Original proof resolution: not-recorded | Subject placement only; mathematical proof review pending. routing_016_polish_050_099: The corrected rank-two projective-bundle duality formula uses the dual of Sym^r(E), not Sym^r(E dual), in arbitrary characteristic. It is the explicitly requested own-proof correction for paper_02 and is assigned only for future proof writing/checking. Routing receipt: records/subject_routing/routing_016_polish_050_099.patch.tsv | Paper02 statement map: rests_on E:VOL_III_C_PICARD:kodaira:symmetric-dual-counterexample. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:relative-duality. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:relative-duality"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:POLISH_ALGEBRAIC_GEOMETRY:ROOT:A3-relative-duality-display",
+      "before_row_sha256": "0ce65edba426ff3dd5d7716963d06a259f18561d331d6e38121984ebdfba5dee",
+      "before": {
+        "printed_label": "kodaira:symmetric-dual-counterexample",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:symmetric-dual-counterexample",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:symmetric-dual-counterexample ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:symmetric-dual-counterexample",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/POLISH_ALGEBRAIC_GEOMETRY_checkpoint_35_20261124T0416Z_unzipped/REGISTER.tsv:87-87 | Original source resolution: source-file-omitted-or-not-attached | Statement retained in attached ledger; missing original source is not treated as freshly read | Original proof resolution: not-recorded | Subject placement only; mathematical proof review pending. routing_016_polish_050_099: The characteristic-two symmetric-square discrepancy refutes the earlier own display and explains the corrected relative-duality formula needed by the Kodaira construction. It is not a claimed error of an external author. Routing receipt: records/subject_routing/routing_016_polish_050_099.patch.tsv | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:symmetric-dual-counterexample. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:symmetric-dual-counterexample"
+      },
+      "set": {
+        "printed_label": "kodaira:symmetric-dual-counterexample",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:symmetric-dual-counterexample",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:symmetric-dual-counterexample ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:symmetric-dual-counterexample",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/POLISH_ALGEBRAIC_GEOMETRY_checkpoint_35_20261124T0416Z_unzipped/REGISTER.tsv:87-87 | Original source resolution: source-file-omitted-or-not-attached | Statement retained in attached ledger; missing original source is not treated as freshly read | Original proof resolution: not-recorded | Subject placement only; mathematical proof review pending. routing_016_polish_050_099: The characteristic-two symmetric-square discrepancy refutes the earlier own display and explains the corrected relative-duality formula needed by the Kodaira construction. It is not a claimed error of an external author. Routing receipt: records/subject_routing/routing_016_polish_050_099.patch.tsv | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:symmetric-dual-counterexample. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:symmetric-dual-counterexample. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:symmetric-dual-counterexample"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:POLISH_ALGEBRAIC_GEOMETRY:ROOT:Mukai-prop32-inverse-repair",
+      "before_row_sha256": "8929b5a2067b40f09c1110cd0ab9b102e81dbe6dd8d0037e6b77f98ccf31de5f",
+      "before": {
+        "printed_label": "kodaira:mukai-inverse",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:mukai-inverse",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:mukai-inverse ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:mukai-inverse",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/POLISH_ALGEBRAIC_GEOMETRY_checkpoint_35_20261124T0416Z_unzipped/REGISTER.tsv:119-119 | Original source resolution: source-file-omitted-or-not-attached | Statement retained in attached ledger; missing original source is not treated as freshly read | Original proof resolution: not-recorded | Subject placement only; mathematical proof review pending. routing_016_polish_050_099: The inverse-sign repair restores the blowup-invariance calculation for H1 of an inverse nef-and-big line bundle. It is vanishing-specific supporting source material; the unchanged proposition and exact author-version boundary are retained. Routing receipt: records/subject_routing/routing_016_polish_050_099.patch.tsv | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:mukai-inverse. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:mukai-inverse"
+      },
+      "set": {
+        "printed_label": "kodaira:mukai-inverse",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:mukai-inverse",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:mukai-inverse ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:mukai-inverse",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/POLISH_ALGEBRAIC_GEOMETRY_checkpoint_35_20261124T0416Z_unzipped/REGISTER.tsv:119-119 | Original source resolution: source-file-omitted-or-not-attached | Statement retained in attached ledger; missing original source is not treated as freshly read | Original proof resolution: not-recorded | Subject placement only; mathematical proof review pending. routing_016_polish_050_099: The inverse-sign repair restores the blowup-invariance calculation for H1 of an inverse nef-and-big line bundle. It is vanishing-specific supporting source material; the unchanged proposition and exact author-version boundary are retained. Routing receipt: records/subject_routing/routing_016_polish_050_099.patch.tsv | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:mukai-inverse. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:mukai-inverse. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:mukai-inverse"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:POLISH_ALGEBRAIC_GEOMETRY:ROOT:Shepherd-Barron1991-cor5-proof-sign",
+      "before_row_sha256": "d0535be14b3d3910240b938e76dea9e0da294bc1524f5d1dd2538ab2be5be4a2",
+      "before": {
+        "printed_label": "kodaira:shepherd-sign",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:shepherd-sign",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:shepherd-sign ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:shepherd-sign",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/POLISH_ALGEBRAIC_GEOMETRY_checkpoint_35_20261124T0416Z_unzipped/REGISTER.tsv:122-122 | Original source resolution: source-file-omitted-or-not-attached | Statement retained in attached ledger; missing original source is not treated as freshly read | Original proof resolution: not-recorded | Subject placement only; mathematical proof review pending. routing_016_polish_050_099: The minus-sign correction is in the canonical calculation of the Frobenius-instability method used for surface vanishing. It is a proof-display repair agreeing with the theorem, not a new vanishing counterexample. Routing receipt: records/subject_routing/routing_016_polish_050_099.patch.tsv | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:shepherd-sign. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:shepherd-sign"
+      },
+      "set": {
+        "printed_label": "kodaira:shepherd-sign",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:shepherd-sign",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:shepherd-sign ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:shepherd-sign",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/POLISH_ALGEBRAIC_GEOMETRY_checkpoint_35_20261124T0416Z_unzipped/REGISTER.tsv:122-122 | Original source resolution: source-file-omitted-or-not-attached | Statement retained in attached ledger; missing original source is not treated as freshly read | Original proof resolution: not-recorded | Subject placement only; mathematical proof review pending. routing_016_polish_050_099: The minus-sign correction is in the canonical calculation of the Frobenius-instability method used for surface vanishing. It is a proof-display repair agreeing with the theorem, not a new vanishing counterexample. Routing receipt: records/subject_routing/routing_016_polish_050_099.patch.tsv | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:shepherd-sign. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:shepherd-sign. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:shepherd-sign"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:POLISH_ALGEBRAIC_GEOMETRY:ROOT:Zheng-v1-cor44-counterexample",
+      "before_row_sha256": "0b5cceddc3ad2c7e7eab2b70f5bd4a117df8badca7d512ff3047b647a1c3553d",
+      "before": {
+        "printed_label": "kodaira:zheng-cor44-counterexample",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:zheng-cor44-counterexample",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:zheng-cor44-counterexample ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:zheng-cor44-counterexample",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/POLISH_ALGEBRAIC_GEOMETRY_checkpoint_35_20261124T0416Z_unzipped/REGISTER.tsv:125-125 | Original source resolution: source-file-omitted-or-not-attached | Statement retained in attached ledger; missing original source is not treated as freshly read | Original proof resolution: not-recorded | Subject placement only; mathematical proof review pending. routing_016_polish_050_099: The explicit characteristic-five minimal general-type surface has ample Z, ample 24Z-K and nonzero H1(-Z), refuting the existential-exponent Corollary 4.4 in Zheng arXiv v1. Parent explicitly included this Kodaira-specific comparison in paper_02; final journal wording remains unasserted. Routing receipt: records/subject_routing/routing_016_polish_050_099.patch.tsv | Paper02 statement map: sharpens E:VOL_III_C_PICARD:kodaira:zheng-cor44-counterexample. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02"
+      },
+      "set": {
+        "printed_label": "kodaira:zheng-cor44-counterexample",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:zheng-cor44-counterexample",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:zheng-cor44-counterexample ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:zheng-cor44-counterexample",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/POLISH_ALGEBRAIC_GEOMETRY_checkpoint_35_20261124T0416Z_unzipped/REGISTER.tsv:125-125 | Original source resolution: source-file-omitted-or-not-attached | Statement retained in attached ledger; missing original source is not treated as freshly read | Original proof resolution: not-recorded | Subject placement only; mathematical proof review pending. routing_016_polish_050_099: The explicit characteristic-five minimal general-type surface has ample Z, ample 24Z-K and nonzero H1(-Z), refuting the existential-exponent Corollary 4.4 in Zheng arXiv v1. Parent explicitly included this Kodaira-specific comparison in paper_02; final journal wording remains unasserted. Routing receipt: records/subject_routing/routing_016_polish_050_099.patch.tsv | Paper02 statement map: sharpens E:VOL_III_C_PICARD:kodaira:zheng-cor44-counterexample. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: sharpens E:VOL_III_C_PICARD:kodaira:zheng-cor44-counterexample. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:POLISH_ALGEBRAIC_GEOMETRY:thm:surface",
+      "before_row_sha256": "b098777d6dd8daaafd7e91076910dc6bff7242b9da193e3c84c45a2fdcf0de15",
+      "before": {
+        "printed_label": "kodaira:main-allp ; kodaira:main-two",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:main-allp ; E:VOL_III_C_PICARD:kodaira:main-two",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Relevant main conclusions also have accepted strict independent reconstructions. Checks: C:VOL_III_C_PICARD:20261129:paper02:computation:characteristic-two ; C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-two ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-two ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-two",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/POLISH_ALGEBRAIC_GEOMETRY_checkpoint_35_20261124T0416Z_unzipped/workbench/papers/paper_02/main.tex:65-71 | Original source resolution: present | same_as lists prior ledger links only; current full-statement comparison remains pending | Original proof resolution: not-recorded | Subject placement only; mathematical proof review pending. routing_019_polish_200_249: The precise characteristic-two very-ample surface has h0(L)=562, h1(L^-1)=1 and h1(O)=565, with one-dimensional tangent Picard restriction kernel. It matches the parent-authorized current paper_02 construction; no geometric-point kernel is claimed. Routing receipt: records/subject_routing/routing_019_polish_200_249.patch.tsv | Paper02 statement map: rests_on E:VOL_III_C_PICARD:kodaira:main-allp ; rests_on E:VOL_III_C_PICARD:kodaira:main-two. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02"
+      },
+      "set": {
+        "printed_label": "kodaira:main-allp ; kodaira:main-two",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:main-allp ; E:VOL_III_C_PICARD:kodaira:main-two",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Relevant main conclusions also have accepted strict independent reconstructions. Checks: C:VOL_III_C_PICARD:20261129:paper02:computation:characteristic-two ; C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-two ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-two ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-two",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/POLISH_ALGEBRAIC_GEOMETRY_checkpoint_35_20261124T0416Z_unzipped/workbench/papers/paper_02/main.tex:65-71 | Original source resolution: present | same_as lists prior ledger links only; current full-statement comparison remains pending | Original proof resolution: not-recorded | Subject placement only; mathematical proof review pending. routing_019_polish_200_249: The precise characteristic-two very-ample surface has h0(L)=562, h1(L^-1)=1 and h1(O)=565, with one-dimensional tangent Picard restriction kernel. It matches the parent-authorized current paper_02 construction; no geometric-point kernel is claimed. Routing receipt: records/subject_routing/routing_019_polish_200_249.patch.tsv | Paper02 statement map: rests_on E:VOL_III_C_PICARD:kodaira:main-allp ; rests_on E:VOL_III_C_PICARD:kodaira:main-two. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: rests_on E:VOL_III_C_PICARD:kodaira:main-allp ; rests_on E:VOL_III_C_PICARD:kodaira:main-two. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:RESEARCH_SA14_SA19:SA14-H1",
+      "before_row_sha256": "b045d70c18461fd90d70f778f09fa6b82c83b9c7436c760eaf36b9c9055feaf7",
+      "before": {
+        "printed_label": "kodaira:main-allp",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:main-allp",
+        "state": "paper02-partly-treated-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Relevant main conclusions also have accepted strict independent reconstructions. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-allp",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. Remaining source scope is retained in the mapping limitation. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA14_SA19_checkpoint_08_20261120T2005Z_unzipped/RESEARCH_SA14_SA19_results.csv:41-41 | Original source resolution: present | Original proof resolution: not-recorded | Subject placement only; mathematical proof review pending. routing_013_sa14_sa19_150_199: The geometric-generic hyperplane kernel in Pic-tau is finite connected unipotent for normal projective varieties in positive characteristic, with tangent H1(L^-1); an explicit nonzero surface example is a separate retained component. Routing receipt: records/subject_routing/routing_013_sa14_sa19_150_199.patch.tsv | Paper02 statement map: partly_settles E:VOL_III_C_PICARD:kodaira:main-allp. The nonzero infinitesimal surface example is included; the general normal-variety finite-connected-unipotent kernel theorem remains separate. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv"
+      },
+      "set": {
+        "printed_label": "kodaira:main-allp",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:main-allp",
+        "state": "paper02-partly-treated-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Relevant main conclusions also have accepted strict independent reconstructions. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-allp",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. Remaining source scope is retained in the mapping limitation. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA14_SA19_checkpoint_08_20261120T2005Z_unzipped/RESEARCH_SA14_SA19_results.csv:41-41 | Original source resolution: present | Original proof resolution: not-recorded | Subject placement only; mathematical proof review pending. routing_013_sa14_sa19_150_199: The geometric-generic hyperplane kernel in Pic-tau is finite connected unipotent for normal projective varieties in positive characteristic, with tangent H1(L^-1); an explicit nonzero surface example is a separate retained component. Routing receipt: records/subject_routing/routing_013_sa14_sa19_150_199.patch.tsv | Paper02 statement map: partly_settles E:VOL_III_C_PICARD:kodaira:main-allp. The nonzero infinitesimal surface example is included; the general normal-variety finite-connected-unipotent kernel theorem remains separate. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: partly_settles E:VOL_III_C_PICARD:kodaira:main-allp. The nonzero infinitesimal surface example is included; the general normal-variety finite-connected-unipotent kernel theorem remains separate. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:RESEARCH_SA14_SA19:a:connection-bound",
+      "before_row_sha256": "ca9a216b952bbaba7d72c6440b56cb309a33bc91ac7af2e6b7a69bc4e5b52ba3",
+      "before": {
+        "printed_label": "kodaira:family-hom",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:family-hom",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:family-hom ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:family-hom",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA14_SA19_checkpoint_08_20261120T2005Z_unzipped/sections/A.tex:470-476 | Original source resolution: present | Subject placement only; mathematical proof review pending. routing_014_sa14_sa19_200_260: The connection lemma bounds morphisms from low symmetric powers of a Frobenius-split nonsplit curve extension and is the explicit vanishing dependency for the Raynaud surface Picard example search. Routing receipt: records/subject_routing/routing_014_sa14_sa19_200_260.patch.tsv | Parent-authorized paper_02 placement after paper_01 closure: Exact Frobenius-split-extension symmetric-power lemma requested as a dependency of the two-parameter vanishing exclusion. Placement only; current proof/certificate/manuscript checking is owned by root. Existing state and check fields unchanged. | Paper02 statement map: sharpens E:VOL_III_C_PICARD:kodaira:family-hom. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02"
+      },
+      "set": {
+        "printed_label": "kodaira:family-hom",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:family-hom",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:family-hom ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:family-hom",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA14_SA19_checkpoint_08_20261120T2005Z_unzipped/sections/A.tex:470-476 | Original source resolution: present | Subject placement only; mathematical proof review pending. routing_014_sa14_sa19_200_260: The connection lemma bounds morphisms from low symmetric powers of a Frobenius-split nonsplit curve extension and is the explicit vanishing dependency for the Raynaud surface Picard example search. Routing receipt: records/subject_routing/routing_014_sa14_sa19_200_260.patch.tsv | Parent-authorized paper_02 placement after paper_01 closure: Exact Frobenius-split-extension symmetric-power lemma requested as a dependency of the two-parameter vanishing exclusion. Placement only; current proof/certificate/manuscript checking is owned by root. Existing state and check fields unchanged. | Paper02 statement map: sharpens E:VOL_III_C_PICARD:kodaira:family-hom. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: sharpens E:VOL_III_C_PICARD:kodaira:family-hom. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:RESEARCH_SA14_SA19:a:fibre",
+      "before_row_sha256": "b513a894c28918e1af89ed50779d7edbd1578f5a18cc09634c637bb62d4b4041",
+      "before": {
+        "printed_label": "kodaira:cuspidal-fibre",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:cuspidal-fibre",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:cuspidal-fibre ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:cuspidal-fibre",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA14_SA19_checkpoint_08_20261120T2005Z_unzipped/sections/A.tex:405-414 | Original source resolution: present | Subject placement only; mathematical proof review pending. routing_014_sa14_sa19_200_260: The cusp-fibre calculation shows that the indicated Raynaud polarizations fail very ampleness when the coefficient is below ell; it is an explicit limitation in the very-ample negative-H1 construction. Routing receipt: records/subject_routing/routing_014_sa14_sa19_200_260.patch.tsv | Parent-authorized paper_02 placement after paper_01 closure: Exact semigroup/cuspidal-fibre exclusion for the Raynaud polarizations requested in paper_02. Placement only; current proof/certificate/manuscript checking is owned by root. Existing state and check fields unchanged. | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:cuspidal-fibre. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:cuspidal-fibre"
+      },
+      "set": {
+        "printed_label": "kodaira:cuspidal-fibre",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:cuspidal-fibre",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:cuspidal-fibre ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:cuspidal-fibre",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA14_SA19_checkpoint_08_20261120T2005Z_unzipped/sections/A.tex:405-414 | Original source resolution: present | Subject placement only; mathematical proof review pending. routing_014_sa14_sa19_200_260: The cusp-fibre calculation shows that the indicated Raynaud polarizations fail very ampleness when the coefficient is below ell; it is an explicit limitation in the very-ample negative-H1 construction. Routing receipt: records/subject_routing/routing_014_sa14_sa19_200_260.patch.tsv | Parent-authorized paper_02 placement after paper_01 closure: Exact semigroup/cuspidal-fibre exclusion for the Raynaud polarizations requested in paper_02. Placement only; current proof/certificate/manuscript checking is owned by root. Existing state and check fields unchanged. | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:cuspidal-fibre. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:cuspidal-fibre. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:cuspidal-fibre"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:RESEARCH_SA14_SA19:a:generaltype",
+      "before_row_sha256": "079ba8ac6af14e03d3c0089da9a516824f9045c06acd51f0b3bcc461edc89d64",
+      "before": {
+        "printed_label": "kodaira:general-type",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:general-type",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:general-type ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:general-type",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA14_SA19_checkpoint_08_20261120T2005Z_unzipped/sections/A.tex:361-374 | Original source resolution: present | Subject placement only; mathematical proof review pending. routing_014_sa14_sa19_200_260: A surface with a very ample line bundle and nonzero negative H1 must be of general type, satisfy the stated characteristic-dependent numerical bounds and fail smooth W2 lifting; this is the vanishing problem, not an unrestricted classification of surfaces. Routing receipt: records/subject_routing/routing_014_sa14_sa19_200_260.patch.tsv | Parent-authorized paper_02 placement after paper_01 closure: Exact general-type, numerical and W2-nonlifting necessary conditions for very-ample negative H1 requested in paper_02. Placement only; current proof/certificate/manuscript checking is owned by root. Existing state and check fields unchanged. | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:general-type. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:general-type"
+      },
+      "set": {
+        "printed_label": "kodaira:general-type",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:general-type",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:general-type ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:general-type",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA14_SA19_checkpoint_08_20261120T2005Z_unzipped/sections/A.tex:361-374 | Original source resolution: present | Subject placement only; mathematical proof review pending. routing_014_sa14_sa19_200_260: A surface with a very ample line bundle and nonzero negative H1 must be of general type, satisfy the stated characteristic-dependent numerical bounds and fail smooth W2 lifting; this is the vanishing problem, not an unrestricted classification of surfaces. Routing receipt: records/subject_routing/routing_014_sa14_sa19_200_260.patch.tsv | Parent-authorized paper_02 placement after paper_01 closure: Exact general-type, numerical and W2-nonlifting necessary conditions for very-ample negative H1 requested in paper_02. Placement only; current proof/certificate/manuscript checking is owned by root. Existing state and check fields unchanged. | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:general-type. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:general-type. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:general-type"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:RESEARCH_SA14_SA19:a:nilpotence",
+      "before_row_sha256": "2b221222642a65194f14c954f170a253f9d141e7a5cec0793344758cf3bec1cf",
+      "before": {
+        "printed_label": "kodaira:nilpotence-bound",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:nilpotence-bound",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:nilpotence-bound ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:nilpotence-bound",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA14_SA19_checkpoint_08_20261120T2005Z_unzipped/sections/A.tex:327-339 | Original source resolution: present | Subject placement only; mathematical proof review pending. routing_014_sa14_sa19_200_260: The Frobenius-nilpotent dimension bound is a necessary condition for very-ample negative H1, including the surface lower bound h0 at least five; it does not assert existence or identify this dimension with nonreduced Picard dimension. Routing receipt: records/subject_routing/routing_014_sa14_sa19_200_260.patch.tsv | Parent-authorized paper_02 placement after paper_01 closure: Exact Frobenius-nilpotent H1 necessary bound and h0 lower bound requested in paper_02. Placement only; current proof/certificate/manuscript checking is owned by root. Existing state and check fields unchanged. | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:nilpotence-bound. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:nilpotence-bound"
+      },
+      "set": {
+        "printed_label": "kodaira:nilpotence-bound",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:nilpotence-bound",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:nilpotence-bound ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:nilpotence-bound",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA14_SA19_checkpoint_08_20261120T2005Z_unzipped/sections/A.tex:327-339 | Original source resolution: present | Subject placement only; mathematical proof review pending. routing_014_sa14_sa19_200_260: The Frobenius-nilpotent dimension bound is a necessary condition for very-ample negative H1, including the surface lower bound h0 at least five; it does not assert existence or identify this dimension with nonreduced Picard dimension. Routing receipt: records/subject_routing/routing_014_sa14_sa19_200_260.patch.tsv | Parent-authorized paper_02 placement after paper_01 closure: Exact Frobenius-nilpotent H1 necessary bound and h0 lower bound requested in paper_02. Placement only; current proof/certificate/manuscript checking is owned by root. Existing state and check fields unchanged. | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:nilpotence-bound. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:nilpotence-bound. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:nilpotence-bound"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:RESEARCH_SA14_SA19:a:raynaud-all",
+      "before_row_sha256": "bf34d69e3a24d34beda85d8a1ea152275b07b4e5dc5706b58a80e7edc26cfe35",
+      "before": {
+        "printed_label": "kodaira:family-no-embedding",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:family-no-embedding",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:family-no-embedding ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:family-no-embedding",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA14_SA19_checkpoint_08_20261120T2005Z_unzipped/sections/A.tex:497-504 | Original source resolution: present | Subject placement only; mathematical proof review pending. routing_014_sa14_sa19_200_260: The full displayed two-parameter Raynaud bundle family cannot simultaneously be very ample and have nonzero negative H1; the argument does not exclude other bundles or surfaces. Routing receipt: records/subject_routing/routing_014_sa14_sa19_200_260.patch.tsv | Parent-authorized paper_02 placement after paper_01 closure: Exact two-parameter Raynaud bundle exclusion requested in paper_02, separate from geometric-point torsion conductor results. Placement only; current proof/certificate/manuscript checking is owned by root. Existing state and check fields unchanged. | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:family-no-embedding. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:family-no-embedding"
+      },
+      "set": {
+        "printed_label": "kodaira:family-no-embedding",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:family-no-embedding",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:family-no-embedding ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:family-no-embedding",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA14_SA19_checkpoint_08_20261120T2005Z_unzipped/sections/A.tex:497-504 | Original source resolution: present | Subject placement only; mathematical proof review pending. routing_014_sa14_sa19_200_260: The full displayed two-parameter Raynaud bundle family cannot simultaneously be very ample and have nonzero negative H1; the argument does not exclude other bundles or surfaces. Routing receipt: records/subject_routing/routing_014_sa14_sa19_200_260.patch.tsv | Parent-authorized paper_02 placement after paper_01 closure: Exact two-parameter Raynaud bundle exclusion requested in paper_02, separate from geometric-point torsion conductor results. Placement only; current proof/certificate/manuscript checking is owned by root. Existing state and check fields unchanged. | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:family-no-embedding. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:family-no-embedding. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:family-no-embedding"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:RESEARCH_SA14_SA19:a:surface",
+      "before_row_sha256": "18124f69a701270a747a66e8e64a16c5aa9b5ec496155804e52c0e811de5bfa6",
+      "before": {
+        "printed_label": "kodaira:surface-reduction",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:surface-reduction",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:surface-reduction ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:surface-reduction",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA14_SA19_checkpoint_08_20261120T2005Z_unzipped/sections/A.tex:161-165 | Original source resolution: present | Subject placement only; mathematical proof review pending. routing_014_sa14_sa19_200_260: The existence problem for very-ample negative first cohomology reduces to a smooth projective surface, establishing the least requested dimension only conditionally on existence. Routing receipt: records/subject_routing/routing_014_sa14_sa19_200_260.patch.tsv | Parent-authorized paper_02 placement after paper_01 closure: Exact reduction of very-ample negative-H1 existence to surfaces requested in paper_02. Placement only; current proof/certificate/manuscript checking is owned by root. Existing state and check fields unchanged. | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:surface-reduction. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:surface-reduction"
+      },
+      "set": {
+        "printed_label": "kodaira:surface-reduction",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:surface-reduction",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:surface-reduction ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:surface-reduction",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA14_SA19_checkpoint_08_20261120T2005Z_unzipped/sections/A.tex:161-165 | Original source resolution: present | Subject placement only; mathematical proof review pending. routing_014_sa14_sa19_200_260: The existence problem for very-ample negative first cohomology reduces to a smooth projective surface, establishing the least requested dimension only conditionally on existence. Routing receipt: records/subject_routing/routing_014_sa14_sa19_200_260.patch.tsv | Parent-authorized paper_02 placement after paper_01 closure: Exact reduction of very-ample negative-H1 existence to surfaces requested in paper_02. Placement only; current proof/certificate/manuscript checking is owned by root. Existing state and check fields unchanged. | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:surface-reduction. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:surface-reduction. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:surface-reduction"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:RESEARCH_SA14_SA19:a:tangent",
+      "before_row_sha256": "1bac1e1f1c0903d299f2cf36acf7ea4b6dd08282cc1a2890e2a2f480537f0c69",
+      "before": {
+        "printed_label": "kodaira:main-allp",
+        "merged_into": "",
+        "state": "paper02-partly-treated-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Relevant main conclusions also have accepted strict independent reconstructions. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-allp",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. Remaining source scope is retained in the mapping limitation. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA14_SA19_checkpoint_08_20261120T2005Z_unzipped/sections/A.tex:230-240 | Original source resolution: present | Subject placement only; mathematical proof review pending. routing_014_sa14_sa19_200_260: The tangent space of the scheme-theoretic Picard restriction kernel is identified with negative H1; triviality from tangent vanishing additionally requires the kernel to be finite connected. Routing receipt: records/subject_routing/routing_014_sa14_sa19_200_260.patch.tsv | Paper02 statement map: rests_on E:VOL_III_C_PICARD:kodaira:main-allp. Used on the constructed surface; the full all-pairs tangent criterion and finite-connected conclusion are not a standalone result here. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv"
+      },
+      "set": {
+        "printed_label": "kodaira:main-allp",
+        "merged_into": "",
+        "state": "paper02-partly-treated-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Relevant main conclusions also have accepted strict independent reconstructions. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-allp",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. Remaining source scope is retained in the mapping limitation. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA14_SA19_checkpoint_08_20261120T2005Z_unzipped/sections/A.tex:230-240 | Original source resolution: present | Subject placement only; mathematical proof review pending. routing_014_sa14_sa19_200_260: The tangent space of the scheme-theoretic Picard restriction kernel is identified with negative H1; triviality from tangent vanishing additionally requires the kernel to be finite connected. Routing receipt: records/subject_routing/routing_014_sa14_sa19_200_260.patch.tsv | Paper02 statement map: rests_on E:VOL_III_C_PICARD:kodaira:main-allp. Used on the constructed surface; the full all-pairs tangent criterion and finite-connected conclusion are not a standalone result here. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: rests_on E:VOL_III_C_PICARD:kodaira:main-allp. Used on the constructed surface; the full all-pairs tangent criterion and finite-connected conclusion are not a standalone result here. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:RESEARCH_SA14_SA19:a:very-ample-example",
+      "before_row_sha256": "215c16681480caa88d2eee7110d194fb2a2be43511d15b503c87c86eb6b357b4",
+      "before": {
+        "printed_label": "kodaira:main-allp ; kodaira:main-two",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:main-allp ; E:VOL_III_C_PICARD:kodaira:main-two",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Relevant main conclusions also have accepted strict independent reconstructions. Checks: C:VOL_III_C_PICARD:20261129:paper02:computation:characteristic-two ; C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-two ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-two ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-two",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA14_SA19_checkpoint_08_20261120T2005Z_unzipped/sections/A.tex:540-553 | Original source resolution: present | same_as lists prior ledger links only; current full-statement comparison remains pending | Original proof resolution: not-recorded | Subject placement only; mathematical proof review pending. routing_014_sa14_sa19_200_260: The explicit characteristic-two surface has h0(L)=562, h1(L^-1)=1 and h1(O)=565; it produces a nontrivial infinitesimal generic Pic-tau kernel and does not supply a geometric-point counterexample to universal injectivity. Routing receipt: records/subject_routing/routing_014_sa14_sa19_200_260.patch.tsv | Parent-authorized paper_02 placement after paper_01 closure: Exact characteristic-two smooth surface with h0=562, negative h1=1 and irregularity565; retained as the source special case for the stronger all-characteristic construction. Placement only; current proof/certificate/manuscript checking is owned by root. Existing state and check fields unchanged. | Paper02 statement map: rests_on E:VOL_III_C_PICARD:kodaira:main-allp ; rests_on E:VOL_III_C_PICARD:kodaira:main-two. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02"
+      },
+      "set": {
+        "printed_label": "kodaira:main-allp ; kodaira:main-two",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:main-allp ; E:VOL_III_C_PICARD:kodaira:main-two",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Relevant main conclusions also have accepted strict independent reconstructions. Checks: C:VOL_III_C_PICARD:20261129:paper02:computation:characteristic-two ; C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-two ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-two ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-two",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA14_SA19_checkpoint_08_20261120T2005Z_unzipped/sections/A.tex:540-553 | Original source resolution: present | same_as lists prior ledger links only; current full-statement comparison remains pending | Original proof resolution: not-recorded | Subject placement only; mathematical proof review pending. routing_014_sa14_sa19_200_260: The explicit characteristic-two surface has h0(L)=562, h1(L^-1)=1 and h1(O)=565; it produces a nontrivial infinitesimal generic Pic-tau kernel and does not supply a geometric-point counterexample to universal injectivity. Routing receipt: records/subject_routing/routing_014_sa14_sa19_200_260.patch.tsv | Parent-authorized paper_02 placement after paper_01 closure: Exact characteristic-two smooth surface with h0=562, negative h1=1 and irregularity565; retained as the source special case for the stronger all-characteristic construction. Placement only; current proof/certificate/manuscript checking is owned by root. Existing state and check fields unchanged. | Paper02 statement map: rests_on E:VOL_III_C_PICARD:kodaira:main-allp ; rests_on E:VOL_III_C_PICARD:kodaira:main-two. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: rests_on E:VOL_III_C_PICARD:kodaira:main-allp ; rests_on E:VOL_III_C_PICARD:kodaira:main-two. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:hexagon-2611.00936:cor:kweon",
+      "before_row_sha256": "88acf8a2090493e7fab29725e8584a7dc8c9d3a119a48a4510d2bc22db213861",
+      "before": {
+        "printed_label": "kodaira:main-allp",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:main-allp",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Relevant main conclusions also have accepted strict independent reconstructions. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-allp",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "explicitly required published-note record; absent from VOLUME_ITEMS.tsv | Original statement: reports_20261123/p90a_note/v3_upload/kodaira_very_ample_surface.tex:114-118 | Original source resolution: external-original-not-attached | Original proof resolution: not-recorded | Paper02 statement map: generalizes E:VOL_III_C_PICARD:kodaira:main-allp. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02"
+      },
+      "set": {
+        "printed_label": "kodaira:main-allp",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:main-allp",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Relevant main conclusions also have accepted strict independent reconstructions. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-allp",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "explicitly required published-note record; absent from VOLUME_ITEMS.tsv | Original statement: reports_20261123/p90a_note/v3_upload/kodaira_very_ample_surface.tex:114-118 | Original source resolution: external-original-not-attached | Original proof resolution: not-recorded | Paper02 statement map: generalizes E:VOL_III_C_PICARD:kodaira:main-allp. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: generalizes E:VOL_III_C_PICARD:kodaira:main-allp. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:hexagon-2611.00936:lem:allp-curve",
+      "before_row_sha256": "9f74c9162f6a53f2776f00906de00d9a04db46dab66619ec3fa13919a3333436",
+      "before": {
+        "printed_label": "kodaira:lem:allp-curve",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:lem:allp-curve",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:lem:allp-curve ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:lem:allp-curve",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "explicitly required published-note record; absent from VOLUME_ITEMS.tsv | Original statement: reports_20261123/p90a_note/v3_upload/kodaira_very_ample_surface.tex:490-495 | Original source resolution: external-original-not-attached | Original proof resolution: not-recorded | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:lem:allp-curve. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:lem:allp-curve"
+      },
+      "set": {
+        "printed_label": "kodaira:lem:allp-curve",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:lem:allp-curve",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:lem:allp-curve ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:lem:allp-curve",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "explicitly required published-note record; absent from VOLUME_ITEMS.tsv | Original statement: reports_20261123/p90a_note/v3_upload/kodaira_very_ample_surface.tex:490-495 | Original source resolution: external-original-not-attached | Original proof resolution: not-recorded | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:lem:allp-curve. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:lem:allp-curve. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:lem:allp-curve"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:hexagon-2611.00936:lem:floor",
+      "before_row_sha256": "60ad96661c76ee54de58bce9468b33bde006c849cf81025987155eb33a0e946c",
+      "before": {
+        "printed_label": "kodaira:family-eigen",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:family-eigen",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:family-eigen ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:family-eigen",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "explicitly required published-note record; absent from VOLUME_ITEMS.tsv | Original statement: reports_20261123/p90a_note/v3_upload/kodaira_very_ample_surface.tex:361-364 | Original source resolution: external-original-not-attached | Original proof resolution: not-recorded | Paper02 statement map: generalizes E:VOL_III_C_PICARD:kodaira:family-eigen. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02"
+      },
+      "set": {
+        "printed_label": "kodaira:family-eigen",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:family-eigen",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:family-eigen ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:family-eigen",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "explicitly required published-note record; absent from VOLUME_ITEMS.tsv | Original statement: reports_20261123/p90a_note/v3_upload/kodaira_very_ample_surface.tex:361-364 | Original source resolution: external-original-not-attached | Original proof resolution: not-recorded | Paper02 statement map: generalizes E:VOL_III_C_PICARD:kodaira:family-eigen. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: generalizes E:VOL_III_C_PICARD:kodaira:family-eigen. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:hexagon-2611.00936:p90a",
+      "before_row_sha256": "f6ee010b53886edf3389732d4bb9bf5cc68df6baa4e8502d64b7aad31e1ab9b2",
+      "before": {
+        "printed_label": "kodaira:main-allp ; kodaira:main-two",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:main-allp ; E:VOL_III_C_PICARD:kodaira:main-two",
+        "state": "paper02-partly-treated-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Relevant main conclusions also have accepted strict independent reconstructions. Checks: C:VOL_III_C_PICARD:20261129:paper02:computation:characteristic-two ; C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-two ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-two ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-two",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. Remaining source scope is retained in the mapping limitation. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "explicitly required published-note record; absent from VOLUME_ITEMS.tsv | Original statement: field_experts/hexagon/HEXAGON_BOARD.tsv:62 | Original source resolution: external-original-not-attached | same_as lists prior ledger links only; current full-statement comparison remains pending | Original proof resolution: not-recorded | Paper02 statement map: partly_settles E:VOL_III_C_PICARD:kodaira:main-allp ; partly_settles E:VOL_III_C_PICARD:kodaira:main-two. Mathematical existence and invariant components are covered; historical posting/check/priority prose is preserved without new certification. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02"
+      },
+      "set": {
+        "printed_label": "kodaira:main-allp ; kodaira:main-two",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:main-allp ; E:VOL_III_C_PICARD:kodaira:main-two",
+        "state": "paper02-partly-treated-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Relevant main conclusions also have accepted strict independent reconstructions. Checks: C:VOL_III_C_PICARD:20261129:paper02:computation:characteristic-two ; C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-two ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-two ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-two",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. Remaining source scope is retained in the mapping limitation. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "explicitly required published-note record; absent from VOLUME_ITEMS.tsv | Original statement: field_experts/hexagon/HEXAGON_BOARD.tsv:62 | Original source resolution: external-original-not-attached | same_as lists prior ledger links only; current full-statement comparison remains pending | Original proof resolution: not-recorded | Paper02 statement map: partly_settles E:VOL_III_C_PICARD:kodaira:main-allp ; partly_settles E:VOL_III_C_PICARD:kodaira:main-two. Mathematical existence and invariant components are covered; historical posting/check/priority prose is preserved without new certification. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: partly_settles E:VOL_III_C_PICARD:kodaira:main-allp ; partly_settles E:VOL_III_C_PICARD:kodaira:main-two. Mathematical existence and invariant components are covered; historical posting/check/priority prose is preserved without new certification. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:hexagon-2611.00936:prop:Q",
+      "before_row_sha256": "199700d68d2cf5bb3b9b5e8a1391868df6653e730441b8ea85a1b805cc301b1b",
+      "before": {
+        "printed_label": "kodaira:prop:Q",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:prop:Q",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:computation:characteristic-two ; C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:prop:Q ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:prop:Q",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "explicitly required published-note record; absent from VOLUME_ITEMS.tsv | Original statement: reports_20261123/p90a_note/v3_upload/kodaira_very_ample_surface.tex:373-378 | Original source resolution: external-original-not-attached | Original proof resolution: not-recorded | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:prop:Q. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:prop:Q"
+      },
+      "set": {
+        "printed_label": "kodaira:prop:Q",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:prop:Q",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:computation:characteristic-two ; C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:prop:Q ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:prop:Q",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "explicitly required published-note record; absent from VOLUME_ITEMS.tsv | Original statement: reports_20261123/p90a_note/v3_upload/kodaira_very_ample_surface.tex:373-378 | Original source resolution: external-original-not-attached | Original proof resolution: not-recorded | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:prop:Q. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:prop:Q. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:prop:Q"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:hexagon-2611.00936:prop:Q9",
+      "before_row_sha256": "910eba25156aa7a61249b31585a2ba88c62286f1d37568dcbaf565ca300a583d",
+      "before": {
+        "printed_label": "kodaira:prop:Q9",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:prop:Q9",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:computation:characteristic-two ; C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:prop:Q9 ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:prop:Q9",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "explicitly required published-note record; absent from VOLUME_ITEMS.tsv | Original statement: reports_20261123/p90a_note/v3_upload/kodaira_very_ample_surface.tex:419-421 | Original source resolution: external-original-not-attached | Original proof resolution: not-recorded | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:prop:Q9. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:prop:Q9"
+      },
+      "set": {
+        "printed_label": "kodaira:prop:Q9",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:prop:Q9",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:computation:characteristic-two ; C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:prop:Q9 ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:prop:Q9",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "explicitly required published-note record; absent from VOLUME_ITEMS.tsv | Original statement: reports_20261123/p90a_note/v3_upload/kodaira_very_ample_surface.tex:419-421 | Original source resolution: external-original-not-attached | Original proof resolution: not-recorded | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:prop:Q9. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:prop:Q9. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:prop:Q9"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:hexagon-2611.00936:prop:allp-Q",
+      "before_row_sha256": "987508702a3df172c0e28d35553ee7d75f373963fcae431c44baf2bceaceb11c",
+      "before": {
+        "printed_label": "kodaira:prop:allp-Q",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:prop:allp-Q",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:prop:allp-Q ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:prop:allp-Q",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "explicitly required published-note record; absent from VOLUME_ITEMS.tsv | Original statement: reports_20261123/p90a_note/v3_upload/kodaira_very_ample_surface.tex:550-553 | Original source resolution: external-original-not-attached | Original proof resolution: not-recorded | Paper02 statement map: sharpens E:VOL_III_C_PICARD:kodaira:prop:allp-Q. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02"
+      },
+      "set": {
+        "printed_label": "kodaira:prop:allp-Q",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:prop:allp-Q",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:prop:allp-Q ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:prop:allp-Q",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "explicitly required published-note record; absent from VOLUME_ITEMS.tsv | Original statement: reports_20261123/p90a_note/v3_upload/kodaira_very_ample_surface.tex:550-553 | Original source resolution: external-original-not-attached | Original proof resolution: not-recorded | Paper02 statement map: sharpens E:VOL_III_C_PICARD:kodaira:prop:allp-Q. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: sharpens E:VOL_III_C_PICARD:kodaira:prop:allp-Q. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:hexagon-2611.00936:thm:allp",
+      "before_row_sha256": "1e378d36d4dd4cd870118dcc25c2b5dd779f46d42755fcda70df8bf800fd4644",
+      "before": {
+        "printed_label": "kodaira:main-allp",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:main-allp",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Relevant main conclusions also have accepted strict independent reconstructions. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-allp",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "explicitly required published-note record; absent from VOLUME_ITEMS.tsv | Original statement: reports_20261123/p90a_note/v3_upload/kodaira_very_ample_surface.tex:148-155 | Original source resolution: external-original-not-attached | Original proof resolution: not-recorded | Paper02 statement map: sharpens E:VOL_III_C_PICARD:kodaira:main-allp. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02"
+      },
+      "set": {
+        "printed_label": "kodaira:main-allp",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:main-allp",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Relevant main conclusions also have accepted strict independent reconstructions. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-allp",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "explicitly required published-note record; absent from VOLUME_ITEMS.tsv | Original statement: reports_20261123/p90a_note/v3_upload/kodaira_very_ample_surface.tex:148-155 | Original source resolution: external-original-not-attached | Original proof resolution: not-recorded | Paper02 statement map: sharpens E:VOL_III_C_PICARD:kodaira:main-allp. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: sharpens E:VOL_III_C_PICARD:kodaira:main-allp. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:hexagon-2611.00936:thm:main",
+      "before_row_sha256": "9e17f8d5138fa93891fbb81de0b3ee0d0ebfa2c039407763e7ba87dfbc9b8897",
+      "before": {
+        "printed_label": "kodaira:main-allp ; kodaira:main-two",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:main-allp ; E:VOL_III_C_PICARD:kodaira:main-two",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Relevant main conclusions also have accepted strict independent reconstructions. Checks: C:VOL_III_C_PICARD:20261129:paper02:computation:characteristic-two ; C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-two ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-two ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-two",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "explicitly required published-note record; absent from VOLUME_ITEMS.tsv | Original statement: reports_20261123/p90a_note/v3_upload/kodaira_very_ample_surface.tex:91-107 | Original source resolution: external-original-not-attached | Original proof resolution: not-recorded | Paper02 statement map: rests_on E:VOL_III_C_PICARD:kodaira:main-allp ; rests_on E:VOL_III_C_PICARD:kodaira:main-two. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02"
+      },
+      "set": {
+        "printed_label": "kodaira:main-allp ; kodaira:main-two",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:main-allp ; E:VOL_III_C_PICARD:kodaira:main-two",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Relevant main conclusions also have accepted strict independent reconstructions. Checks: C:VOL_III_C_PICARD:20261129:paper02:computation:characteristic-two ; C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-two ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-two ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-allp ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-two",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "explicitly required published-note record; absent from VOLUME_ITEMS.tsv | Original statement: reports_20261123/p90a_note/v3_upload/kodaira_very_ample_surface.tex:91-107 | Original source resolution: external-original-not-attached | Original proof resolution: not-recorded | Paper02 statement map: rests_on E:VOL_III_C_PICARD:kodaira:main-allp ; rests_on E:VOL_III_C_PICARD:kodaira:main-two. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: rests_on E:VOL_III_C_PICARD:kodaira:main-allp ; rests_on E:VOL_III_C_PICARD:kodaira:main-two. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    },
+    {
+      "item_id": "E:hexagon-2611.00936:thm:roots",
+      "before_row_sha256": "adb0147ad02d7958a212e8fe62181aa869b5dc67a7db0406745b83052b560ae0",
+      "before": {
+        "printed_label": "kodaira:main-roots",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:main-roots",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Relevant main conclusions also have accepted strict independent reconstructions. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-roots ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-roots ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-roots",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "explicitly required published-note record; absent from VOLUME_ITEMS.tsv | Original statement: reports_20261123/p90a_note/v3_upload/kodaira_very_ample_surface.tex:131-142 | Original source resolution: external-original-not-attached | Original proof resolution: not-recorded | Paper02 statement map: sharpens E:VOL_III_C_PICARD:kodaira:main-roots. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02"
+      },
+      "set": {
+        "printed_label": "kodaira:main-roots",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:main-roots",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Relevant main conclusions also have accepted strict independent reconstructions. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:main-roots ; C:VOL_III_C_PICARD:20261129:paper02:independent:kodaira:main-roots ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:main-roots",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "explicitly required published-note record; absent from VOLUME_ITEMS.tsv | Original statement: reports_20261123/p90a_note/v3_upload/kodaira_very_ample_surface.tex:131-142 | Original source resolution: external-original-not-attached | Original proof resolution: not-recorded | Paper02 statement map: sharpens E:VOL_III_C_PICARD:kodaira:main-roots. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: sharpens E:VOL_III_C_PICARD:kodaira:main-roots. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    }
+  ],
+  "check_integration": "records/VOL_III_C_PICARD_02_check_integration.json"
+}

@@ -1,0 +1,18 @@
+{
+  "validation": "isolated second-paper draft structure",
+  "outcome": "PASS",
+  "errors": [],
+  "files": 111,
+  "canonical_units": 26,
+  "numbered_statements": 25,
+  "unnumbered_known_formulas": 1,
+  "translated_mathematical_event_rows": 58,
+  "sources": 37,
+  "pending_external_steps": [
+    "Central registry allocation of permanent work and statement identifiers",
+    "Record the assigned work-page, manifest and actual commit at filing",
+    "Authorized external deposit; no deposit is claimed"
+  ],
+  "deposited": false,
+  "permanent_tags_assigned": false
+}

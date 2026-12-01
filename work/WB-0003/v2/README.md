@@ -1,0 +1,9 @@
+# Very ample counterexamples to Kodaira vanishing on surfaces, after Raynaud
+
+WB-0003, version 2: [hexagon:2611.00936v4](https://hexagonmath.org/2611.00936v4), deposited 1 December 2026. Earlier versions are in [`../v1`](../v1/README.md).
+
+Raynaud constructed ample counterexamples to Kodaira vanishing and asked whether the nonvanishing line bundle could be globally generated, or even very ample. We answer this question on smooth projective surfaces in every positive characteristic. A different twist on a tame cyclic cover of a Tango ruled surface is ample and globally generated, has one-dimensional negative first cohomology, and has no first cohomology in any higher negative power. Taking roots of a general basis of a sufficiently positive complete linear system makes its pullback very ample and preserves precisely that one-dimensional group. In characteristic two we give the complete construction and the numerical invariants: the resulting very ample bundle has 562 sections and the surface has irregularity 565. We also determine the exact nonvanishing range in the positive two-parameter family of these cyclic-cover polarizations. Picard restriction to every smooth connected divisor in the constructed very ample system has a one-dimensional tangent kernel.
+
+Version 4 of the Hexagon work contains the results of its version 3 (the records of version 1 here: Theorem 1(a), 2, 1(b) and Proposition 6 are Proposition 7.1, Theorem B, Theorem C and Proposition 7.2) and adds the exact negative cohomology in every characteristic, the exact range of the cyclic family, the restrictions of Section 8 and the corrections of Section 9.
+
+Files: the paper (`kodaira_very_ample_surface.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); records of the writing run for the paper in `checks/`.

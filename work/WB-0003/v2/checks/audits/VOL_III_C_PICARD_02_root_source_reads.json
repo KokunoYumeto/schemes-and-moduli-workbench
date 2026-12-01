@@ -1,0 +1,64 @@
+{
+  "recorded_at_utc": "2026-11-29T19:26:58.917279+00:00",
+  "reader": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed; root exposed source reading",
+  "source_copies_in_return": false,
+  "earlier_readings_preserved": "audits/VOL_III_C_PICARD_kodaira_sources.json; audits/VOL_III_C_PICARD_lazarsfeld_nakai_receipt.json",
+  "reads": [
+    {
+      "source": "base/stacks/source/varieties.tex",
+      "kind": "Attached Stacks original TeX at a04446e",
+      "url": "https://stacks.math.columbia.edu/tag/0FD6",
+      "bytes": 458720,
+      "sha256": "6d7b8d7fd0122922f411297fca82e51f916a9725a2cf1c7f2eb672143a9a1823",
+      "root_read_scope": "Tag0FD6: full Bertini lemma and proof, around lines10812--11100; Tags0E8S/0E8T: full point/tangent and length-two embedding criteria and proofs, around lines4300--4415."
+    },
+    {
+      "source": "base/stacks/source/curves.tex",
+      "kind": "Attached Stacks original TeX at a04446e",
+      "url": "https://stacks.math.columbia.edu/tag/0BS2",
+      "bytes": 277627,
+      "sha256": "de75b6d3761e8d25bfe82a16714aeebc65e4b378c01f9de787c142adee48189d",
+      "root_read_scope": "Tag0BS2: full curve-duality statement and proof with locally-free-sheaf consequence, around lines579--716."
+    },
+    {
+      "source": "base/latex_sources/FGA_FR/current/fr/236.tex",
+      "kind": "Attached original French machine-readable source",
+      "url": "https://www.numdam.org/item/SB_1961-1962__7__221_0/",
+      "bytes": 74215,
+      "sha256": "63b4adc124eac2d993042dd415f984d4e4a02847b86623e0e3e944cff8de5482",
+      "root_read_scope": "Expose236, Proposition2.10(iii) and complete proof on printed p236; tangent formula and functoriality."
+    },
+    {
+      "source": "base/latex_sources/FGA_FR/current/fr/e236.tex",
+      "kind": "Attached original French erratum",
+      "url": "https://www.numdam.org/item/SB_1961-1962__7__221_0/",
+      "bytes": 11411,
+      "sha256": "126267490750cba72e2d01c2eccd8bfd3e299d0113d313d3c8f3d7d56cb3e74c",
+      "root_read_scope": "Complete erratum read; the corrections about multiplicative group, locally constant sheaves and finiteness do not change the tangent assertion."
+    },
+    {
+      "source": "tmp/primary/kodaira/mukai_RIMS1736_pdf.pdf",
+      "kind": "Primary RIMS preprint PDF",
+      "url": "https://www.kurims.kyoto-u.ac.jp/preprint/file/RIMS1736.pdf",
+      "bytes": 169254,
+      "sha256": "eced1e8f3c08bc31ab59cad86d1dc532d1ff44752733f3f5591776adfc20e67a",
+      "root_read_scope": "Proposition3.2 and full proof on printed p15; text and rendered page viewed, three missing inverse occurrences checked."
+    },
+    {
+      "source": "tmp/primary/kodaira/shepherd_barron_1991_pdf.pdf",
+      "kind": "Primary GDZ journal scan",
+      "url": "https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0106/LOG_0024.pdf",
+      "bytes": 1592774,
+      "sha256": "985de21cf8fc4bff00e56a9f702c8d08e7fa43008e2613ac4db2c950a3d21f44",
+      "root_read_scope": "Theorem1 and least-exponent setup pp245--246; complete Corollary5 computation pp247--248 (both pages visually viewed); complete Lemma16 p256 (text and page visually viewed); Lemmas18--20 p257. Corrected local sign and factor, unchanged theorem statements."
+    },
+    {
+      "source": "tmp/primary/kodaira/zheng_1509_04993v1_source/original_source.tex",
+      "kind": "Original arXiv v1 TeX",
+      "url": "https://arxiv.org/abs/1509.04993v1",
+      "bytes": 51285,
+      "sha256": "f28e96154fe940efd7d76e0dcc340cf0232f999f66d32db13c188a4a35e75fa1",
+      "root_read_scope": "Corollary4.4 and full proof, source lines479--504, printed preprint p11; theorem3.7 scope separately checked. No assertion about unseen journal wording."
+    }
+  ]
+}

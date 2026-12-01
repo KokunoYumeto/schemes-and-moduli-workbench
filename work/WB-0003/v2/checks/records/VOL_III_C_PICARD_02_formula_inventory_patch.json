@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-11-29T19:38:16.389688+00:00",
+  "recorded_by": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed, agent /root/inventory",
+  "source_inventory_sha256": "92a18c2e12ddbbe73c4effe5821695bfdb5f6a1a840be55c411c5ae3a40dc9f0",
+  "source_inventory_rows": 6630,
+  "policy": "One-row supplemental formula integration; all previously applied fields retained except explicit new own formula mapping and same relation. Apply guarded fresh-row preconditions.",
+  "proof_or_completion_promotion": "Genuine completed current checks only; root final closure pending.",
+  "rows": [
+    {
+      "item_id": "E:POLISH_ALGEBRAIC_GEOMETRY:ROOT:A3-relative-duality-correct",
+      "before_row_sha256": "d713fd9e97311f6dd064f649bda68dca3ca84636c267114a7dc535244072b0db",
+      "before": {
+        "printed_label": "kodaira:symmetric-dual-counterexample",
+        "merged_into": "",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:symmetric-dual-counterexample ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:symmetric-dual-counterexample",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/POLISH_ALGEBRAIC_GEOMETRY_checkpoint_35_20261124T0416Z_unzipped/REGISTER.tsv:86-86 | Original source resolution: source-file-omitted-or-not-attached | Statement retained in attached ledger; missing original source is not treated as freshly read | Original proof resolution: not-recorded | Subject placement only; mathematical proof review pending. routing_016_polish_050_099: The corrected rank-two projective-bundle duality formula uses the dual of Sym^r(E), not Sym^r(E dual), in arbitrary characteristic. It is the explicitly requested own-proof correction for paper_02 and is assigned only for future proof writing/checking. Routing receipt: records/subject_routing/routing_016_polish_050_099.patch.tsv | Paper02 statement map: rests_on E:VOL_III_C_PICARD:kodaira:symmetric-dual-counterexample. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": ""
+      },
+      "set": {
+        "printed_label": "kodaira:relative-duality",
+        "merged_into": "E:VOL_III_C_PICARD:kodaira:relative-duality",
+        "state": "paper02-checked-closure-pending",
+        "your_check": "Exact source-statement comparison; complete current exposed expert and newcomer proof checks via mapped draft entries. Checks: C:VOL_III_C_PICARD:20261129:paper02:expert:kodaira:relative-duality ; C:VOL_III_C_PICARD:20261129:paper02:newcomer:kodaira:relative-duality",
+        "check_outcome": "No unresolved proof gap found at the explicitly mapped scope. All mathematical, exposed-reading, strict independent-main and layout gates accepted; final structural reconciliation and root closure receipt pending. Registry allocation and external filing are separate external steps.",
+        "notes": "selected in VOLUME_ITEMS.tsv | Original statement: grothendieck_archive_transcription_20261110/research_returns/POLISH_ALGEBRAIC_GEOMETRY_checkpoint_35_20261124T0416Z_unzipped/REGISTER.tsv:86-86 | Original source resolution: source-file-omitted-or-not-attached | Statement retained in attached ledger; missing original source is not treated as freshly read | Original proof resolution: not-recorded | Subject placement only; mathematical proof review pending. routing_016_polish_050_099: The corrected rank-two projective-bundle duality formula uses the dual of Sym^r(E), not Sym^r(E dual), in arbitrary characteristic. It is the explicitly requested own-proof correction for paper_02 and is assigned only for future proof writing/checking. Routing receipt: records/subject_routing/routing_016_polish_050_099.patch.tsv | Paper02 statement map: rests_on E:VOL_III_C_PICARD:kodaira:symmetric-dual-counterexample. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv | Paper02 statement map: same E:VOL_III_C_PICARD:kodaira:relative-duality. Current exact proof/event synchronization completed; final root closure receipt pending. Mapping audit: audits/VOL_III_C_PICARD_second_paper_original_coverage.tsv",
+        "volume": "III.C",
+        "paper": "paper_02",
+        "same_as": "E:VOL_III_C_PICARD:kodaira:relative-duality"
+      },
+      "scope": "narrow paper02 field update; no inventory write performed"
+    }
+  ],
+  "check_integration": "records/VOL_III_C_PICARD_02_check_integration.json"
+}

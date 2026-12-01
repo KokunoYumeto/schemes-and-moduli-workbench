@@ -1,0 +1,10 @@
+{
+  "date_utc": "2026-11-29T19:44:45.362110+00:00",
+  "reader": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed; root",
+  "tag": "01XX",
+  "source": "base/stacks/source/coherent.tex at a04446e",
+  "source_sha256": "d18d3d9a08988d3094be0b36bf7e4db743f86f9b808d08cf500d0e74c13fb407",
+  "source_url": "https://stacks.math.columbia.edu/tag/01XX",
+  "read_scope": "Complete statement and proof, lines2054--2200, reopened and read in full; Koszul spectral-sequence construction of the determinant inverse, local cohomological vanishings, and perfect pairing for d<-n-1. Rank-two specialization is n=1,d=-m.",
+  "result": "The dual is the sheaf dual of the whole symmetric-power tensor determinant. The manuscript unnumbered formula is exactly the rank-two specialization; no symmetric-dual interchange in characteristic p."
+}

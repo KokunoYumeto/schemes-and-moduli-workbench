@@ -1,0 +1,80 @@
+{
+  "format_version": "1, 22 November 2026",
+  "home": "schemes-and-moduli-workbench",
+  "planned_version": "work/PENDING_VOL_III_C_PICARD_02/v0-draft",
+  "allocation": "External registry allocation pending; no permanent work/statement tags or commit minted.",
+  "format_source": "../tmp/primary/mathematics_workbenches/FORMAT.md",
+  "format_sha256": "b6cff6c746787fc706e3db621a372b83ab49b84e76b218776807154a7cd92832",
+  "title": "Very ample counterexamples to Kodaira vanishing on surfaces, after Raynaud",
+  "statements": 26,
+  "paper_complete": false,
+  "paper_source_files": [
+    {
+      "path": "papers/paper_02/VOL_III_C_PICARD_02.tex",
+      "bytes": 14245,
+      "sha256": "f41ad2fefab3ace2917ae96b79dc347eda62bd82c511bac528c71746ffab7568"
+    },
+    {
+      "path": "papers/paper_02/VOL_III_C_PICARD_02_roots.tex",
+      "bytes": 4497,
+      "sha256": "5e32444d9a5312b170fa469428b4678523606cfd4288467762049e92ad249786"
+    },
+    {
+      "path": "papers/paper_02/VOL_III_C_PICARD_02_embedding.tex",
+      "bytes": 2997,
+      "sha256": "310b8666e1c05697e8abdbfddcfcab6207e9ef375644061b17657f768716f33d"
+    },
+    {
+      "path": "papers/paper_02/VOL_III_C_PICARD_02_family.tex",
+      "bytes": 11751,
+      "sha256": "1caf13b96833fbf6aed744e7d5f2a818381dca71a41c7d19f8b6992f13f26830"
+    },
+    {
+      "path": "papers/paper_02/VOL_III_C_PICARD_02_allp.tex",
+      "bytes": 8114,
+      "sha256": "4cc6949263c560ae6dd6782be4fcb7001e7e110727ac7a86f048c2617043f600"
+    },
+    {
+      "path": "papers/paper_02/VOL_III_C_PICARD_02_branch_duality.tex",
+      "bytes": 3763,
+      "sha256": "1092b8c6dc68183b3c442e29030a8f174db6915f0bb291a9ccc15239e6df2cc3"
+    },
+    {
+      "path": "papers/paper_02/VOL_III_C_PICARD_02_two.tex",
+      "bytes": 11660,
+      "sha256": "e7bdfcdb91e3cfdc978370264845f82e23cb21a947239f231ad7ab384f042cc9"
+    },
+    {
+      "path": "papers/paper_02/VOL_III_C_PICARD_02_restrictions.tex",
+      "bytes": 7890,
+      "sha256": "bffdfa70ae4688c15fd247b1709b10a83166120944aab5b01bb2de889f92c93c"
+    },
+    {
+      "path": "papers/paper_02/VOL_III_C_PICARD_02_source_corrections.tex",
+      "bytes": 8837,
+      "sha256": "08c4289ec9d83c00a36f7ad028f28b40d9c753d67a27558bf5aef0d3168c6795"
+    },
+    {
+      "path": "papers/paper_02/VOL_III_C_PICARD_02_references.bib",
+      "bytes": 13236,
+      "sha256": "f4d2be8dbad54891438310da53a6a148cddc92be4287512781d7290914d7f8b8"
+    }
+  ],
+  "sources_policy": "Citations, read scopes, addresses and hashes only. No attached or fetched third-party source files.",
+  "strict_independent_acceptance": "records/VOL_III_C_PICARD_02_independent_acceptance.json",
+  "other_worker_qualification": "fresh_curve related-source exposure is not the strict independent gate.",
+  "required_own_programs": [
+    "code/VOL_III_C_PICARD_kodaira_certificate.py",
+    "code/VOL_III_C_PICARD_build_second_paper_records.py",
+    "code/VOL_III_C_PICARD_second_paper_config.py"
+  ],
+  "required_own_records": [
+    "audits/VOL_III_C_PICARD_fresh_kodaira_strict.md",
+    "audits/VOL_III_C_PICARD_fresh_kodaira_strict_sources.json",
+    "audits/VOL_III_C_PICARD_kodaira_sources.md",
+    "audits/VOL_III_C_PICARD_kodaira_sources.json"
+  ],
+  "current_gate": "All mathematical, exposed-reader, independent-main and layout checks accepted. Structural reconciliation and final root closure are recorded separately; registry allocation and external filing remain external steps.",
+  "numbered_statements": 25,
+  "unnumbered_known_formulas": 1
+}
