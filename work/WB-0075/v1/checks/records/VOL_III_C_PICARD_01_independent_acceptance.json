@@ -1,0 +1,38 @@
+{
+  "accepted_at": "2026-11-29T18:14:37.613261+00:00",
+  "accepted_by": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed; agent /root",
+  "decision": "accepted",
+  "scope": "Whole independent arbitrary-field upper-cone proof, §§17.1–17.9; §13 supplies the independently established geometric ambient group; §18 records source-format verification.",
+  "targets": [
+    "E:VOL_III_C_PICARD:main:stabilization",
+    "E:VOL_III_C_PICARD:thm:upper-cone"
+  ],
+  "reconstruction": {
+    "path": "audits/VOL_III_C_PICARD_fresh_picard.md",
+    "sha256": "a63e9330f777086a161485545db120901754bbede5e4f68a3d6cd3dd6d0ea323",
+    "bytes": 108175
+  },
+  "primary_source_receipts": {
+    "path": "audits/VOL_III_C_PICARD_fresh_picard_sources.json",
+    "sha256": "8e3c064cc722f3c61980eac1814261a4f66880bf7327c06fac3af35520fb96b8",
+    "bytes": 20897
+  },
+  "primary_reader_acceptance": {
+    "path": "audits/VOL_III_C_PICARD_01_independent_acceptance.md",
+    "sha256": "e5c4c66fc128326d360e85704c9d9a7340eab9178a34c5bf2623e443f2d74b3e",
+    "bytes": 10683
+  },
+  "separate_partial_attempt": {
+    "path": "audits/VOL_III_C_PICARD_fresh_imperfect.md",
+    "sha256": "3d59ee73132a63e5c6200303139a8f96bcddedfd8a500248fdf77d641e4a559c",
+    "bytes": 23083,
+    "full_pass": false
+  },
+  "source_format": {
+    "Brion2017": "Original arXiv v3 TeX read by reconstructing worker and primary reader at the exact labels recorded in the acceptance audit.",
+    "JiEtAl2017": "Primary author PDF embedded text read. Original TeX not located in the documented search. No original-TeX reading is claimed."
+  },
+  "human_check": false,
+  "formal_certificate": false,
+  "printed_proof_changed": false
+}

@@ -1,0 +1,3577 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools}
+\usepackage[a4paper,margin=29mm]{geometry}
+\usepackage{microtype,booktabs,longtable,array,enumitem}
+\usepackage[round,authoryear]{natbib}
+\usepackage[hidelinks,breaklinks]{hyperref}
+\usepackage{xurl}
+\setlength{\emergencystretch}{1.5em}
+\setlist{topsep=4pt,itemsep=3pt}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\PicTau}{\operatorname{Pic}^{\tau}}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\Alb}{\operatorname{Alb}}
+\newcommand{\kkbar}{\overline{k}}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\title{Birational invariance and stabilization of Picard schemes,\protect\\ after Grothendieck\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing section for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}}
+\author{}
+\date{29 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Grothendieck's Montpellier notes sketch birational invariance of the torsion Picard scheme for a regular target and ask for uniform bounds and stabilization as the proper model of a function field varies. We prove the regular-target statement over every field of positive characteristic, with a normal, geometrically integral source, by combining finite-flat torsor purity with Cartier duality. A single geometric generic curve detects the entire torsion Picard scheme of every normal modification of a fixed projective model. This gives a uniform bound for first coherent cohomology and controls the finite subgroup schemes needed for stabilization. Over a perfect field the system is eventually constant. Over an arbitrary field it becomes constant above a suitable geometrically normal modification of any given geometrically normal proper model. Explicit examples show that such models need not have common refinements, and that a constant collection cofinal among all models need not exist.
+\end{abstract}
+
+\section*{The volume and this paper}
+This is the first paper of \emph{Cohomology and motives, III: Picard schemes, fundamental groups, abelian varieties and curves}. The volume follows the mathematical questions in Grothendieck's Montpellier manuscripts: the relation between line bundles and finite torsors; vanishing and its failure in positive characteristic; restriction to ample divisors; the fundamental groups of proper and local schemes; and the geometry of Jacobians, abelian varieties and elliptic curves. Statements from the manuscripts are distinguished from their later proofs, counterexamples and remaining obstructions. The manuscripts are cited by cote and scan in the transcription of record.
+
+The Picard scheme connects these subjects. Its tangent space is coherent cohomology, and its finite subgroup schemes record finite commutative torsors through Cartier duality. For a proper geometrically integral variety, the maximal abelian subvariety of the Picard scheme is dual to the Albanese variety \citep[Theorem 3.2 and Remark 3.3]{C_ACMV2026}. In positive characteristic these are different kinds of information: a tangent-space calculation does not determine an infinitesimal group scheme, and a calculation of prime-to-characteristic Tate modules does not determine its local torsion. This paper establishes the birational comparison and model bounds that make those distinctions precise.
+
+The papers on vanishing and Lefschetz restriction study what changes when a model is replaced by an ample divisor. The papers on fundamental groups separate tame coverings, wild coverings and formal neighbourhoods. The papers on abelian varieties and curves treat the corresponding representability, polarization and explicit curve questions. Results about crystals and de Rham descent belong to the preceding volume; general results about schemes and the EGA and SGA themes belong to the following volume. No result from those volumes is an unstated premise of a proof here.
+
+\section{The theorems and their scope}
+We state the distinctions between birational invariance, boundedness and eventual constancy before proving them. A variety over a field means an integral separated scheme of finite type. A proper model of a finitely generated extension $K/k$ has a specified identification of its function field with $K$. A modification is a proper birational morphism preserving that identification. For a proper $k$-scheme $X$, $\PicTau_{X/k}$ is the union of the connected components of $\Pic_{X/k}$ whose classes in the N\'eron--Severi group are torsion. Equivalently, its geometric points are the numerically trivial invertible sheaves. All assertions about Picard schemes are assertions about fppf sheaves, including their nonreduced structure.
+
+A finitely generated extension $K/k$ is called regular if it is separably generated and $k$ is algebraically closed in $K$; equivalently, its function field is geometrically integral over $k$. The upper cone above a model consists of all permitted models equipped with a modification to it. A collection is domination-cofinal if every permitted model is dominated by a member of the collection. For a finite $k$-group scheme $G$, its order $|G|$ means its scheme-theoretic length $\dim_k H^0(G,\OO_G)$, which need not equal its number of geometric points.
+
+\begin{mainthm}[Birational invariance with a regular target]\label{main:regular}
+Let $k$ be a field of characteristic $p>0$. Let $f:X\to Y$ be a proper birational morphism between proper geometrically integral $k$-varieties. If $X$ is normal and $Y$ is regular, pullback induces an isomorphism
+\[
+ f^*: \PicTau_{Y/k}\xrightarrow{\sim}\PicTau_{X/k}.
+\]
+Neither variety is required to be geometrically normal.
+\end{mainthm}
+
+Grothendieck proposes the corresponding birational statement in cote 29, scans 071--074 \citep{GrothendieckNotes}. In the displayed restriction isomorphism on scan 071, the regularity argument gives $\Pic(Y)\simeq\Pic(U)$; the displayed $X$ must be replaced by $Y$. The inference from equal geometric points and equal tangent spaces on scan 072 is insufficient: Example~\ref{ex:infinitesimal} gives the smallest general obstruction. Theorem~\ref{main:regular} repairs the infinitesimal step through all finite subgroup schemes. Moret--Bailly's finite-flat purity theorem, in \citet[Theorem 6]{Marrama2026}, and Raynaud's Picard--torsor correspondence \citep[Proposition 6.2.1]{Raynaud1970} carry this proof. Over a perfect field the Picard conclusion also follows from the more general fundamental-group-scheme comparison of \citet[Corollary 4.6]{LiWang2026}; the arbitrary-field regular-target formulation here requires separate attention.
+
+\begin{mainthm}[One curve for every modification]\label{main:curve}
+Let $k$ be algebraically closed of characteristic $p>0$, and let $M$ be a normal projective $k$-variety of dimension at least two. There exist an algebraically closed extension $E/k$ and a smooth proper connected curve $C\subset (M_{\mathrm{reg}})_E$ such that the inverse of every normal proper modification $W\to M$ is defined on $C$, and restriction induces a closed immersion
+\[
+ \PicTau_{W/k}\times_kE\hookrightarrow \Pic^0_{C/E}.
+\]
+The immersions commute with pullback between modifications. In particular, $h^1(W,\OO_W)\leq g(C)$ for all such $W$.
+
+More generally, for every field $k$ of positive characteristic and every finitely generated extension $K/k$, there is an integer $b(K/k)$ such that
+\[
+ h^1(X,\OO_X)\leq b(K/k),\qquad
+ \dim\Pic_{X/k}\leq b(K/k)
+\]
+for every proper geometrically normal model $X$ of $K/k$.
+\end{mainthm}
+
+The curve is geometric generic over a fixed parameter space. It tests every model defined over the original field $k$; there is no assertion that it tests every modification defined over $E$. This order of quantifiers is essential. The coherent bound answers the question in cote 29, scans 076--077, and its proof does not use a structure theorem for the fundamental group or properness of the Picard scheme.
+
+\begin{mainthm}[Stabilization above a model]\label{main:stabilization}
+Let $k$ be a field of characteristic $p>0$, and let $K/k$ be finitely generated. Suppose $X_*$ is a proper geometrically normal model of $K/k$. There is a proper geometrically normal modification $X_0\to X_*$ such that, for every proper geometrically normal modification $W\to X_0$, pullback
+\[
+ \PicTau_{X_0/k}\xrightarrow{\sim}\PicTau_{W/k}
+\]
+is an isomorphism. If $k$ is perfect, normal proper models form a filtered category and the direct system of their torsion Picard schemes is essentially constant.
+\end{mainthm}
+
+On scan 075 Grothendieck asks whether the system of torsion Picard schemes of the normal models is still essentially constant when $K$ is only known to have a model normal over~$k$. Over a perfect field the answer is yes; Theorems~\ref{main:stabilization} and~\ref{main:noncofinal} say what holds and what fails over an imperfect one. Here ``essentially constant'' in the perfect-field case means that all transition maps above one model are isomorphisms and the models above that model form a domination-cofinal collection. Over an imperfect field the first property still holds, but the second is a different statement.
+
+\begin{mainthm}[Failure of constant cofinality]\label{main:noncofinal}
+There are a field $k$ of characteristic three, a regular extension $K/k$ of transcendence degree three, and two proper geometrically normal models $G_1,G_2$ of $K/k$ such that, for every proper geometrically normal modification $W\to G_i$, the reduced identity component of $\Pic_{W_{\kkbar}/\kkbar}$ is an elliptic curve $E_i$. The curves $E_1,E_2$ are not geometrically isogenous. Consequently no domination-cofinal collection of proper geometrically normal models has all its torsion Picard schemes isomorphic to a single group scheme.
+
+Already for $k=\mathbb F_p(a,b)$ and $K=k(x,y,z)$, two marked copies of $\mathbb P^2\times\mathbb P^1$ can have no common geometrically normal proper dominating model.
+\end{mainthm}
+
+These examples delimit the interpretation of stabilization in the manuscript. They do not contradict Theorem~\ref{main:stabilization}. One can be unable to compare two branches of models while having eventual constancy along every branch above a suitable choice of starting model.
+
+\subsection{Earlier results and the present arguments}
+Kleiman's account of the Picard scheme gives representability, finite type of $\PicTau$, numerical equivalence and tangent spaces \citep[Corollary 4.18.3, Theorems 5.4, 5.11, 6.3, Proposition 6.12 and Remarks 5.6, 6.14, 6.19]{Kleiman2005}. These facts are used as known results. Ishii and Yoshida prove $R^1f_*\OO_X=0$ for a proper birational morphism with normal source and regular target, in every characteristic \citep[Corollary 1.4]{IshiiYoshida2025}. Thus the cohomological part of the regular-target comparison is already known; we use it without reproducing a competing proof. Their Remark 1.5 credits Lodh's earlier vanishing theorem under the stronger quasi-excellence hypothesis, and identifies local quasi-unmixedness as their improvement.
+
+Schr\"oer studies Albanese maps and their behaviour under modifications \citep[Theorem 2.2, Proposition 2.3 and Proposition 3.3]{Schroer2024}. His corrected argument separates the abelian part from the remaining affine Picard quotient. That separation matters here: uniform dimension alone permits the strictly increasing sequence $\alpha_p\subset\alpha_{p^2}\subset\cdots$. De Jong's Galois alterations \citep[Situation 5.3 and Theorem 5.13]{deJong1997} supply a fixed smooth alteration, whose invariant field may be purely inseparable over the original function field. We keep that inseparable step in the proof.
+
+For constants $k=\overline{\mathbb F}_p$ and $\ell\ne p$, \citet[Section 5, Lemma 5.1]{BogomolovTschinkel2011} establish eventual constancy of the $\ell$-adic Tate module for normal projective models in transcendence degree at least three. Their proof bounds Albanese dimensions by the genus of flexible curves. This is earlier work on both the curve method and the stabilization question. A dimension bound for the Albanese variety alone does not bound the tangent space of a nonreduced Picard scheme. Theorem~\ref{main:curve} controls that tangent space and the finite subgroup schemes as well.
+
+A recent preprint by \citet[Lemmas 4.1 and 6.3]{OpenAIReconstruction2026} uses residual curves for finite collections of Kummer tests and a common Hilbert-incidence curve for power-splitting tests. The first curve may depend on the finite collection and the exponent; the second has a different splitting conclusion. These statements concern nearby curve-testing methods and do not enter the proofs below.
+
+The contributions proved below are the simultaneous curve construction with its full group-scheme consequence, the resulting control of finite kernels, the distinction between perfect-field and arbitrary-field stabilization, and the explicit failures of common refinement and constant cofinality. No priority claim is made. The regular-target theorem is presented as an application of the precise purity and duality inputs just named. The finite-subgroup criterion is a short consequence of Frobenius and \citet[Theorem 1.1]{Brion2015}.
+
+\begin{center}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.35\linewidth}>{\raggedright\arraybackslash}p{0.35\linewidth}@{}}
+\toprule
+\textbf{Question} & \textbf{Earlier input} & \textbf{Result proved or application given here} \\
+\midrule
+Regular target & Moret--Bailly purity; Raynaud duality; Brion's finite supplement & Full $\PicTau$ comparison over an arbitrary field (Theorem~\ref{main:regular}). \\
+\addlinespace
+Coherent comparison & Ishii--Yoshida's $R^1$ vanishing & Formal Picard consequence; the vanishing itself is credited as known. \\
+\addlinespace
+Models and curves & Bogomolov--Tschinkel's flexible-curve bound and prime-to-$p$ Tate stabilization & One generic curve detecting coherent $H^1$ and full $\PicTau$ (Theorem~\ref{main:curve}). \\
+\addlinespace
+Imperfect constants & Galois alterations; Albanese--Picard duality & Constancy above a model, with counterexamples to common refinement and constant cofinality (Theorems~\ref{main:stabilization}--\ref{main:noncofinal}). \\
+\addlinespace
+Manuscript proof steps & Negativity; Frobenius semilinear algebra; Grothendieck's specialization argument & Exceptional divisors, iterated kernels and arithmetic specialization (Section~\ref{sec:manuscript-questions}). \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Proof overview}
+The regular-target comparison begins on the open set where the modification is an isomorphism. Its complement in the regular target has codimension at least two. Purity extends finite flat torsors across that complement; normality gives uniqueness on the source. Cartier duality turns the resulting comparison into a test by every finite subgroup of the Picard scheme. Frobenius kernels detect its infinitesimal structure, while a finite subgroup lifting the component quotient detects the remaining components.
+
+For the uniform curve, one first embeds the reflexive differentials of the normal projective model into a sum of positive line bundles. A sufficiently high geometric generic complete intersection then detects these differentials, avoids every original codimension-two set, and has irreducible inverse image in every original integral finite cover. Frobenius splits a possible cohomology kernel into a nilpotent part, detected by exact differentials, and a bijective part, detected by Artin--Schreier torsors. Kummer torsors and logarithmic differentials remove the finite kernel left after the tangent calculation. The resulting Jacobian is fixed while the model varies.
+
+Over an algebraically closed field, a Galois alteration reduces stabilization to a finite quotient of a smooth variety and a purely inseparable descent step. A bounded degree kills every alteration kernel; the fixed Jacobian bounds the order of the killed subgroup. Maximizing that order forces later immersions to be isomorphisms. Galois descent gives the perfect-field theorem.
+
+A second proof over perfect fields starts from a generically \'etale alteration, available by \citet[Theorem~4.1]{deJong1996}. A trivialized line bundle on the normalization in a Galois closure determines a character of the Galois group. This places every alteration kernel inside one fixed finite diagonalizable group. Extending the trace of the alteration's Albanese map then makes a fixed multiplication map on every later Picard scheme factor through the Picard scheme of the trace model. Norms of the Poincar\'e family establish this identity also on nonreduced parameter schemes. The resulting uniform bound on quotient orders gives stabilization by a second maximality argument.
+
+Over an imperfect field, normalized graphs may cease to be geometrically normal. The argument must therefore work inside the permitted collection of models. It first maximizes the abelian part. Whenever the alteration contains an extra abelian direction, a divisor in the graph of the associated Albanese map detects the obstruction to geometric normality. Choosing a model on which the centre of that valuation has maximal dimension imposes a further closed subgroup condition on every later Picard image. After finitely many such conditions only a bounded-exponent quotient remains; the fixed Jacobian then gives the same finite-order argument. The counterexamples explain why this method proves constancy above a model without producing a cofinal common refinement.
+
+\section{Birational comparison and infinitesimal structure}
+We establish the regular-target theorem by testing finite subgroup schemes, and then separate its known cohomological consequence from the stronger group-scheme assertion.
+
+\subsection{The manuscript's infinitesimal inference}
+In cote 29, scan 071, the identification with line bundles on the common open must concern the regular target: it is $\Pic(Y)\simeq\Pic(U)$, as the following diagram on that page also indicates. On scan 072, equality of geometric points and of tangent spaces is used to conclude that a closed immersion is an isomorphism; the word \emph{insuffisant} stands in the margin beside it. The following example disproves that inference, without disproving the proposed birational theorem.
+
+\begin{example}\label{ex:infinitesimal}
+For a field $k$ of characteristic $p>0$, the closed immersion
+\[
+ \alpha_p=\Spec k[t]/(t^p)\hookrightarrow
+ \alpha_{p^2}=\Spec k[t]/(t^{p^2})
+\]
+is bijective on geometric points and an isomorphism on identity tangent spaces, but is not an isomorphism.
+\end{example}
+\begin{proof}
+Both coordinate rings have comultiplication $t\mapsto t\otimes1+1\otimes t$.
+The ideals $(t^p)$ and $(t^{p^2})$ are Hopf ideals, since the intermediate
+binomial coefficients of a $p$-power vanish in characteristic $p$.
+The quotient map from the second ring to the first is therefore a
+homomorphism of group schemes. Both spectra have one geometric point;
+their augmentation ideals modulo their squares are one-dimensional,
+and the quotient induces the identity on the class of $t$. Their
+coordinate rings have different dimensions, $p$ and $p^2$.
+For example, when $p=2$, both tangent spaces have basis $t$, but the
+element $t^2$ vanishes in the first coordinate ring and survives in
+the second. This is precisely the higher infinitesimal information
+that a tangent-space comparison loses.
+\end{proof}
+
+\subsection{Finite subgroup schemes detect an algebraic group}
+The next criterion is a short consequence of a theorem of Brion; it is not a new structural theorem about algebraic groups.
+
+\begin{lemma}\label{lem:finite-subgroup-detection}
+Let $k$ have characteristic $p>0$, let $P$ be a commutative group scheme of finite type over $k$, and let $Q\subset P$ be a closed subgroup. If every finite $k$-subgroup scheme of $P$ is contained in $Q$, then $Q=P$.
+\end{lemma}
+\begin{proof}
+For each $r\geq1$, relative Frobenius $F^r:P\to P^{(p^r)}$ is finite:
+on an affine chart a finitely generated $k$-algebra is finite over
+the subalgebra generated by $k$ and the $p^r$-th powers of its
+generators. Hence its kernel is a finite subgroup and lies in $Q$.
+After extension to $\kkbar$, let $R=\OO_{P_{\kkbar},e}$ and let
+$\mathfrak m$ be its maximal ideal. If $I\subset R$ is the ideal
+of $Q_{\kkbar}$, containment of the Frobenius kernels gives
+\[
+ I\subset (a^{p^r}:a\in\mathfrak m)\subset\mathfrak m^{p^r}
+ \quad\text{for all }r.
+\]
+The Krull intersection theorem \citep[Tag 00IP]{StacksB} yields $I=0$. Since the defining
+ideal sheaf is coherent, it vanishes on a neighbourhood of $e$.
+Translation makes $Q_{\kkbar}$ an open and closed subgroup; it
+therefore contains the scheme-theoretic identity component of
+$P_{\kkbar}$. Formation of that component commutes with field
+extension, so faithful flatness gives $P^0\subset Q$ over $k$.
+
+The quotient $P/P^0$ is finite. Brion's finite-quotient lifting
+theorem \citep[Theorem 1.1]{Brion2015} gives a finite subgroup
+$F\subset P$ with $P=P^0F$. The hypothesis gives $F\subset Q$,
+and consequently $P=Q$.
+\end{proof}
+
+The use of Frobenius kernels cannot be replaced by geometric torsion
+points. Example~\ref{ex:infinitesimal} already shows that the latter
+miss all the structure under discussion. Related criteria for
+commutative groups are developed by
+\citet[Lemmas 3.4.1--3.4.3]{CotnerZavyalov2024B}.
+
+\subsection{Torsor purity and Cartier duality}
+The purity input is Moret--Bailly's theorem for finite flat groups on a regular scheme. We use its statement and detailed proof in \citet[Theorem 6, pp.~433--434]{Marrama2026}, together with the full faithfulness on normal schemes in his Proposition 3.
+
+\begin{lemma}\label{lem:torsor-purity}
+Let $f:X\to Y$ be a proper birational morphism of integral locally noetherian schemes, with $X$ normal and $Y$ regular. For every finite flat $Y$-group scheme $G$, pullback is an equivalence
+\[
+ \operatorname{Tors}_{\mathrm{fppf}}(Y,G)
+ \xrightarrow{\sim}
+ \operatorname{Tors}_{\mathrm{fppf}}(X,f^*G).
+\]
+The group $G$ need not be commutative.
+\end{lemma}
+\begin{proof}
+There is a dense open $U\subset Y$, containing all codimension-one
+points, over which $f$ is an isomorphism \citep[Tag 0BFP]{StacksB}.
+For a torsor on $X$, its restriction to $U$ extends
+to a torsor on $Y$ by finite-flat purity. Pulling that extension
+back to $X$ recovers the original torsor: their isomorphism on the
+dense open extends uniquely over normal $X$ by full faithfulness.
+The same full faithfulness on $Y$ proves that morphisms between
+pullbacks descend uniquely. These are essential surjectivity and
+full faithfulness of the asserted functor.
+\end{proof}
+
+\begin{theorem}\label{thm:regular-target}
+Let $k$ have characteristic $p>0$ and let $f:X\to Y$ be a proper birational morphism of proper geometrically integral $k$-varieties. If $X$ is normal and $Y$ is regular, then
+\[
+ f^*: \PicTau_{Y/k}\xrightarrow{\sim}\PicTau_{X/k}.
+\]
+\end{theorem}
+\begin{proof}
+The Picard schemes exist and their torsion components are of finite
+type \citep[Corollary 4.18.3, Proposition 6.12 and Remark 6.14]{Kleiman2005}.
+Normality and proper birationality give $f_*\OO_X=\OO_Y$.
+This equality persists after every base change over $k$, by flat
+base change. If a line bundle on $Y_T$ pulls back to the trivial
+bundle on $X_T$, the projection formula shows it was trivial;
+the same argument after fppf localization on $T$ proves that
+$f^*$ is a monomorphism of relative Picard sheaves. A monomorphism
+of finite-type group schemes is a closed immersion
+\citep[Theorem 5.34, p.~107]{MilneAG2022B}.
+Write its image as $Q\subset P=\PicTau_{X/k}$.
+
+The smooth locus of $X/k$ is nonempty because its function field
+is separably generated over $k$. A nonempty smooth variety has
+a point over a finite separable extension $l/k$. We may make
+this extension: normality and regularity are preserved by
+separable field extension, Picard formation commutes with field
+extension, and an isomorphism descends. Thus we may assume there
+are compatible rational points of $X$ and $Y$.
+
+For a finite commutative $k$-group scheme $H$, put
+$H^D=\underline{\operatorname{Hom}}(H,\mathbb G_m)$.
+Raynaud's Picard--torsor correspondence
+\citep[Proposition 6.2.1, pp.~50--51]{Raynaud1970} identifies the
+relative sheaf $R^1q_*H^D$ for $q:Z\to\Spec k$ with
+$\underline{\operatorname{Hom}}(H,\Pic_{Z/k})$ when
+$q_*\OO_Z=\OO_k$ universally. This applies to $Z=X,Y$.
+The chosen rational point splits the cohomology maps from the
+base. The low-degree Leray sequence therefore gives the natural
+identification
+\begin{equation}\label{eq:torsor-duality}
+ \operatorname{Hom}_k(H,\Pic_{Z/k})
+ \simeq H^1_{\mathrm{fppf}}(Z,H^D)/H^1_{\mathrm{fppf}}(k,H^D).
+\end{equation}
+More explicitly, the obstruction at the right edge belongs to
+the kernel of $H^2(k,H^D)\to H^2(Z,H^D)$, which is zero because
+of the section. Thus this use of absolute cohomology follows
+from the relative statement; no vanishing of $H^1(k,H^D)$ is
+assumed.
+
+Lemma~\ref{lem:torsor-purity}, applied to the constant group
+$H^D\times_kY$, makes the two groups in
+\eqref{eq:torsor-duality} isomorphic. Every homomorphism from
+$H$ to a Picard scheme lands in its torsion component: its
+image in the component group is finite, hence torsion.
+Consequently every finite subgroup of $P$ factors through $Q$.
+Lemma~\ref{lem:finite-subgroup-detection} gives $Q=P$.
+This proves Theorem~\ref{main:regular}, including the case where
+the source becomes nonnormal after an inseparable field extension.
+\end{proof}
+
+\subsection{Known vanishing and formal Picard functors}
+The full group-scheme comparison above has a cohomological companion
+which is already a theorem of Ishii and Yoshida.
+
+\begin{theorem}[Ishii--Yoshida]\label{thm:regular-r1}
+Let $f:X\to Y$ be a proper birational morphism of integral noetherian schemes with $X$ normal and $Y$ regular. Then $R^1f_*\OO_X=0$. In particular, for proper geometrically integral varieties over a field, pullback is an isomorphism on $H^1(\OO)$ and injective on $H^2(\OO)$.
+\end{theorem}
+\noindent
+For finite-dimensional $Y$, the vanishing is
+\citet[Corollary 1.4]{IshiiYoshida2025}. The unrestricted noetherian
+case follows locally: at a point $y$, the noetherian regular local
+ring $\OO_{Y,y}$ has finite dimension, so the cited corollary applies
+after localization. Flat base change identifies its $R^1$ with
+the stalk of $R^1f_*\OO_X$. The Leray exact sequence and
+$f_*\OO_X=\OO_Y$ give the stated consequences.
+This theorem holds in every characteristic.
+
+\begin{lemma}\label{lem:formal-picard}
+Let $f:X\to Y$ be a morphism of proper geometrically integral schemes over $k$. If pullback is an isomorphism on $H^1(\OO)$ and injective on $H^2(\OO)$, then it is an isomorphism on the formal Picard functors at the identity.
+\end{lemma}
+\begin{proof}
+Consider line bundles trivial modulo the maximal ideal of a local
+Artinian $k$-algebra, modulo bundles from that algebra. We induct
+on its length. For a small extension
+$0\to I\to R'\to R\to0$, with $\mathfrak m_{R'}I=0$,
+the sequence
+\[
+ 1\longrightarrow1+I\OO_Z\longrightarrow
+ \OO_{Z_{R'}}^\times\longrightarrow\OO_{Z_R}^\times
+ \longrightarrow1
+\]
+identifies $1+I\OO_Z$ with $\OO_Z\otimes_kI$.
+Global units lift because $H^0(Z_{R'},\OO)=R'$.
+Thus the obstruction to lifting a line bundle lies in
+$H^2(Z,\OO_Z)\otimes_kI$, and, if it vanishes, the set of
+lifts is a torsor under $H^1(Z,\OO_Z)\otimes_kI$.
+
+Given a formal line bundle on $X_{R'}$, induction gives its
+unique preimage on $Y_R$. Its obstruction maps to zero on $X$,
+so is zero by the assumed injectivity. Choose a lift on $Y_{R'}$.
+The difference between its pullback and the original bundle is
+a unique class in $H^1(X,\OO_X)\otimes I$. The isomorphism on
+$H^1$ supplies a unique adjustment on $Y$. This proves existence
+and uniqueness at every induction step, hence the formal
+isomorphism.
+\end{proof}
+
+\begin{corollary}\label{cor:surface-rationality}
+Let $f:X\to Y$ be a proper birational morphism of normal excellent noetherian integral surfaces, with $Y$ regular. Then $Rf_*\OO_X=\OO_Y$, and $X$ has rational singularities.
+\end{corollary}
+\begin{proof}
+Choose a resolution $g:Z\to X$ by
+\citet[Introduction, Theorem, p.~151]{Lipman1978}.
+Theorem~\ref{thm:regular-r1} gives
+$R^1f_*\OO_X=R^1(fg)_*\OO_Z=0$.
+Every fibre of $f$ has dimension at most one, so $R^2f_*\OO_X=0$.
+Leray gives $f_*R^1g_*\OO_Z=0$. The coherent sheaf
+$R^1g_*\OO_Z$ has zero-dimensional support in the singular
+locus of $X$; pushforward along a proper morphism is faithful
+on a coherent sheaf with such support. Hence $R^1g_*\OO_Z=0$,
+the resolution criterion for rational surface singularities.
+Higher direct images vanish by the same fibre-dimension bound.
+\end{proof}
+
+For a proper birational morphism between smooth varieties over a
+field, the stronger equality $Rf_*\OO_X=\OO_Y$ is due to
+\citet[Corollary 3.2.7]{ChatzistamatiouRulling2011}.
+The correction in their erratum does not change that corollary
+\citep{ChatzistamatiouRullingErratum}. We use the first-direct-image
+vanishing above in the surface arguments below; no resolution
+theorem in arbitrary dimension is assumed.
+\section{A curve detecting every modification}
+This section constructs a single curve that controls the coherent and Picard-theoretic invariants of every modification.
+
+\begin{lemma}[A geometric generic curve]\label{lem:generic-curve}
+Let $k$ be algebraically closed of characteristic $p>0$, and let
+$M$ be a normal projective integral $k$-scheme of dimension $d\geq2$.
+Let $U=M_{\mathrm{reg}}$ and
+$V=H^0(U,\Omega^1_{U/k})$.  There are a field extension $E/k$ with
+$E$ algebraically closed and a smooth proper connected curve
+$C\hookrightarrow U_E$ with these properties:
+\begin{enumerate}
+\item $V\otimes_kE\to H^0(C,\Omega^1_{C/E})$ is injective.
+\item For every closed $k$-subscheme $Z\subset M$ of codimension at
+least two, $C\cap Z_E=\varnothing$.
+\item For every finite surjection $q:N\to M$ with $N$ integral,
+the inverse image $q_E^{-1}(C)$ is geometrically irreducible.
+\end{enumerate}
+The curve is the geometric generic complete intersection of
+$d-1$ hypersurfaces of one fixed sufficiently large degree.
+The quantifiers in (2) and (3) refer to objects defined over $k$;
+we do not assert these properties for all objects defined over $E$.
+\end{lemma}
+\begin{proof}
+Choose a very ample invertible sheaf $\mathcal O_M(1)$.  Normality, together with \citep[Tag 0EBJ]{StacksB},
+gives a coherent reflexive sheaf
+$\mathcal F=j_*\Omega^1_{U/k}$, where $j:U\hookrightarrow M$,
+and $V=H^0(M,\mathcal F)$ is finite dimensional.  Choose $m$ so
+that $\mathcal F^\vee(m)$ is generated by finitely many global
+sections.  Dualizing the resulting surjection and using
+$\mathcal F=\mathcal F^{\vee\vee}$ gives
+\begin{equation}\label{eq:differentials-embedding}
+\mathcal F\hookrightarrow\mathcal O_M(m)^{\oplus r}.
+\end{equation}
+On $U$ this is a locally split injection of vector bundles.
+
+Fix $n>m$ for which $\mathcal O_M(n)$ is very ample.  Let $L$ be
+the function field of the product of $d-1$ copies of the
+parameter space of hypersurfaces in
+$H^0(M,\mathcal O_M(n))$.  Successively cutting by the universal
+generic members gives $M_L=M_0\supset M_1\supset\cdots
+\supset M_{d-1}=C_L$.  Each $M_i$ is integral over the field
+containing the parameters introduced through stage $i$, and
+remains integral after the further purely transcendental
+extensions of parameters.  Indeed, for an integral scheme with
+a base point free linear system the universal incidence divisor
+is a projective bundle over that scheme; it is integral, and its
+generic fibre over the parameter space is integral.  This proves
+the assertion at each stage without requiring normality of the
+intermediate hyperplane sections.
+
+At each stage, the divisor sequence, twisted by $m$, has the form
+\[
+ 0\longrightarrow\mathcal O_{M_i}(m-n)
+ \longrightarrow\mathcal O_{M_i}(m)
+ \longrightarrow\mathcal O_{M_{i+1}}(m)
+ \longrightarrow0.
+\]
+The first term has no global sections: it is the negative of a
+positive power of an ample sheaf on an integral proper scheme
+of positive dimension.  Thus
+$H^0(M,\mathcal O_M(m))\otimes_kL\to
+H^0(C_L,\mathcal O_{C_L}(m))$ is injective.  By \eqref{eq:differentials-embedding},
+restriction of $V\otimes_kL$ to
+$H^0(C_L,\Omega^1_{U_L/L}|_{C_L})$ is injective too.
+
+Bertini smoothness and geometric irreducibility apply to these
+generic members: we use \cite[Tags 0FD6 and 0G4F]{StacksB}.
+The codimension of $M\setminus U$ is at least two, so a generic
+complete intersection of $d-1$ hypersurfaces misses it.  After
+extending $L$ to an algebraic closure $E$, $C=C_L\times_LE$ is
+therefore smooth, proper, and geometrically integral.  Flat base
+change preserves the injection just proved.  Its conormal sequence
+in $U_E$ is
+\[
+ 0\longrightarrow\mathcal O_C(-n)^{\oplus(d-1)}
+ \longrightarrow\Omega^1_{U_E/E}|_C
+ \longrightarrow\Omega^1_{C/E}\longrightarrow0.
+\]
+The first sheaf has no global sections.  This proves (1).
+
+For a fixed closed $Z\subset M$ of dimension at most $d-2$,
+successive general hypersurfaces reduce its dimension until the
+intersection is empty.  The locus of such tuples is a nonempty
+open subset of the parameter space, hence contains its generic
+point.  This proves (2) for every $k$-defined $Z$, without
+intersecting a collection of open subsets at a closed point.
+
+For (3), we apply the geometric irreducibility form of Bertini
+to the pullback linear system on $N$, and then successively to
+its generic sections.  Since $q$ is finite, this linear system
+is base point free and its image has the same dimension as the
+scheme being cut.  At every stage that dimension is at least two.
+The precise hypotheses of Stacks Tag 0G4F are satisfied: two
+general members have a component of codimension two, and a third
+member misses its generic point; the base locus is empty.
+The conclusion at each stage is geometric irreducibility, which
+does not require reducedness.  Iteration gives (3).
+\end{proof}
+
+\begin{lemma}[Detection of first coherent cohomology]\label{lem:curve-h1}
+With $M,E,C$ as in Lemma~\ref{lem:generic-curve}, let $a:W\to M$ be any proper birational
+morphism with $W$ normal and integral.  The inverse of $a$ is
+defined on $C$, and the resulting map $i_W:C\to W_E$ induces an
+injection
+\begin{equation}\label{eq:curve-h1}
+i_W^*:H^1(W_E,\mathcal O_{W_E})
+ \hookrightarrow H^1(C,\mathcal O_C).
+\end{equation}
+\end{lemma}
+\begin{proof}
+There is a $k$-defined open $M^\circ\subset M$, containing every
+codimension one point, over which $a$ is an isomorphism.  By
+Lemma~\ref{lem:generic-curve}(2), $C\subset M^\circ_E$, so $i_W$ is defined.
+Let $T$ be the kernel of \eqref{eq:curve-h1}.  Absolute Frobenius acts
+$p$-semilinearly on both cohomology groups and commutes with
+restriction, so $T$ is stable under this action.  Because $E$
+is perfect, the finite dimensional semilinear Fitting decomposition
+writes $T=T_{\mathrm{nil}}\oplus T_{\mathrm{bij}}$, where Frobenius
+is nilpotent on the first summand and bijective on the second.
+We show that both summands vanish.
+
+Suppose first that $T_{\mathrm{nil}}\ne0$.  It contains
+$0\ne c$ with $F(c)=0$.  For a normal integral $E$-scheme $Z$,
+put $B_Z=F_*\mathcal O_Z/\mathcal O_Z$, with the first map
+$a\mapsto a^p$.  The derivative gives an injection of this
+sheaf into the rational differentials $F_*\Omega^1_{E(Z)/E}$:
+if $db=0$ then $b$ is a $p$-th power in $E(Z)$, and its
+$p$-th root, being integral over every local ring in which $b$
+is regular, is regular by normality.  As
+$H^0(W_E,\mathcal O_{W_E})=E$ and $F:E\to E$ is onto, the
+cohomology sequence identifies
+\begin{equation}\label{eq:frobenius-kernel}
+H^0(W_E,B_{W_E})
+ \simeq \ker\bigl(F:H^1(W_E,\mathcal O_{W_E})
+                         \to H^1(W_E,\mathcal O_{W_E})\bigr).
+\end{equation}
+The class $c$ therefore gives a nonzero rational differential
+$\omega$.  It is regular on $(M^\circ\cap U)_E$, and extends
+across the codimension at least two complement to a section of
+$\Omega^1_{U_E/E}$ by Hartogs extension for a vector bundle on
+the regular scheme $U_E$.  Flat base change identifies this
+space with $V\otimes_kE$.  The identifications in \eqref{eq:frobenius-kernel} are
+functorial for restriction to $C$.  Since $c|_C=0$, the
+restricted differential $\omega|_C$ is zero.  Lemma~\ref{lem:generic-curve}(1) gives
+$\omega=0$, contradicting \eqref{eq:frobenius-kernel}.  Hence $T_{\mathrm{nil}}=0$.
+
+Suppose next that $T_{\mathrm{bij}}\ne0$.  A bijective
+$p$-semilinear endomorphism over an algebraically closed field
+has a basis of fixed vectors; in particular there is
+$0\ne c\in T$ with $F(c)=c$.  The Artin--Schreier exact sequence
+and the surjectivity of $F-1:E\to E$ identify these fixed vectors
+with $H^1_{\mathrm{\acute et}}(W_E,\mathbb F_p)$.  For proper
+$W$, extension of algebraically closed ground fields preserves
+this latter group; here this follows already from semilinear
+linear algebra and flat base change on coherent cohomology
+\cite[Lemmas 59.63.3 and 59.63.6, Tag 0A3P]{StacksB}.
+Thus $c$ comes from a nontrivial $\mathbb F_p$-torsor $P\to W$
+defined over $k$.
+
+This torsor is connected.  Indeed, translations act transitively
+on its connected components, and each component is finite
+\'etale of a constant positive degree over connected $W$.
+The number of components divides $p$; if it were $p$, each
+component would have degree one and give a section, making
+the torsor trivial.  Since $W$ is normal, $P$ is normal; a
+connected normal finite type scheme is integral.  Let $N$ be
+the normalization of $M$ in the finite field extension
+$k(P)/k(M)$.  It is finite over $M$, since a variety over a
+field is excellent.  Over $M^\circ$ it agrees with
+$P|_{M^\circ}$, by uniqueness of normalization.  Lemma~\ref{lem:generic-curve}(3) makes
+$N_E\times_{M_E}C$ geometrically irreducible.  But this scheme
+is $P_E|_C$, a finite \emph{\'etale} cover of $C$, so it is
+reduced and connected.  Consequently that $\mathbb F_p$-torsor
+is nontrivial.  This contradicts $c|_C=0$.  Hence
+$T_{\mathrm{bij}}=0$ also, and \eqref{eq:curve-h1} is injective.
+\end{proof}
+
+\begin{theorem}[Uniform boundedness over every field]\label{thm:h1-bound}
+For every finitely generated extension $K/k$ of characteristic
+$p>0$, there is an integer $b(K/k)$ such that
+\begin{equation}\label{eq:cohomology-bound}
+\dim_k H^1(X,\mathcal O_X)\leq b(K/k)
+\end{equation}
+for every proper geometrically normal model $X$ of $K/k$.
+For algebraically closed $k$ and transcendence degree at least
+two, we may take $b(K/k)=g(C)$ for the single curve of Lemma~\ref{lem:generic-curve}
+constructed on any fixed normal projective model of $K$.
+\end{theorem}
+\begin{proof}
+First suppose $k$ algebraically closed.  If the transcendence
+degree is zero, the only model is $\operatorname{Spec}k$ and
+the bound is zero.  If it is one, every normal proper model is
+the unique smooth proper curve of the function field; its
+genus is a bound.  Suppose the transcendence degree is at
+least two and fix a normal projective model $M$.
+For a given proper normal model $X$, let $W$ be the normalization
+of the closure of the graph of the birational map $M\dashrightarrow X$.
+There are proper birational morphisms $a:W\to M$ and $b:W\to X$.
+Since $X$ is normal, $b_*\mathcal O_W=\mathcal O_X$; the
+low degree Leray sequence therefore gives an injection
+$H^1(X,\mathcal O_X)\hookrightarrow H^1(W,\mathcal O_W)$.
+Flat base change and Lemma~\ref{lem:curve-h1} then give
+\[
+ \dim_k H^1(X,\mathcal O_X)
+ \leq\dim_E H^1(W_E,\mathcal O_{W_E})
+ \leq\dim_E H^1(C,\mathcal O_C)=g(C).
+\]
+
+Now let $k$ be arbitrary.  If there is no proper geometrically
+normal model the assertion is vacuous.  Otherwise let $k_0$
+be the algebraic closure of $k$ in $K$.  On every such model
+$X$, normality and properness identify
+$H^0(X,\mathcal O_X)$ with $k_0$: an element of $K$ algebraic
+over $k$ is integral over each local ring, and hence is regular;
+the reverse inclusion follows from properness.  The extension
+$k_0/k$ is finite and separable, because geometric normality
+implies geometric reducedness.  After extension to an algebraic
+closure $\bar k$, $X_{\bar k}$ is a disjoint union of finitely
+many normal integral proper schemes indexed by the embeddings
+$\sigma:k_0\hookrightarrow\bar k$.  Their function fields
+$K_\sigma=\operatorname{Frac}(K\otimes_{k_0,\sigma}\bar k)$
+depend only on $K/k$, and each is a regular function field
+over $\bar k$.  Apply the algebraically closed case to each
+$K_\sigma$ and add the resulting bounds.  Flat base change
+and additivity of cohomology on a finite disjoint union give
+\eqref{eq:cohomology-bound}, with
+$b(K/k)=\sum_\sigma b(K_\sigma/\bar k)$.
+\end{proof}
+
+\begin{corollary}[Stabilization of tangent spaces]\label{cor:tangent-stabilization}
+Choose a geometrically normal proper model whose $h^1(\mathcal O)$
+is maximal among the bounded dimensions of Theorem~\ref{thm:h1-bound}.  Every geometrically
+normal proper model dominating it has the same first cohomology,
+via pullback.  If $k$ is perfect, the normal-model category is
+filtered, and this is eventual constancy of its tangent system.
+Over an arbitrary field, every proper birational morphism from a
+geometrically normal model to a smooth proper model induces an
+isomorphism on $\operatorname{Pic}^{\tau}$.
+\end{corollary}
+\begin{proof}
+Pullback on $H^1$ is injective by Leray and $f_*\mathcal O=\mathcal O$.
+Maximal dimension therefore makes it an isomorphism.  Over a perfect
+field, normalization of a graph is geometrically normal and gives a
+common dominating model.  For the last assertion, base change to an
+algebraic closure and apply Theorem~\ref{thm:regular-target} to each geometric component, then
+use faithfully flat descent of an isomorphism.
+
+A tangent bound alone does not imply a group-scheme stabilization
+bound: the proper finite groups $\alpha_{p^r}$ form a strictly
+increasing system with constant tangent dimension one.  The following
+statements supply the additional geometric control over an
+algebraically closed field.  Over an imperfect field, a normalized
+graph need not be geometrically normal; we do not silently use that
+false cofinality assertion.
+\end{proof}
+
+\begin{theorem}[Simultaneous embedding into a Jacobian]\label{thm:curve-picard}
+Under the hypotheses and choices of Lemma~\ref{lem:generic-curve}, write $J=\operatorname{Pic}^0_{C/E}$.
+For every proper normal modification $W\to M$, the unique lift
+$C\to W_E$ induces a closed immersion
+\begin{equation}\label{eq:jacobian-embedding}
+\operatorname{Pic}^{\tau}_{W/k}\times_kE\hookrightarrow J.
+\end{equation}
+These immersions commute with pullback between modifications.
+\end{theorem}
+\begin{proof}
+The curve lies in the isomorphism locus of $W\to M$, and this determines
+its lift uniquely.  Restriction takes torsion-equivalent line bundles to
+degree-zero line bundles, so the displayed map is defined.  Its source
+is a proper commutative group of finite type.  Its kernel has zero Lie
+algebra by Lemma~\ref{lem:curve-h1}.  A finite type group scheme over the algebraically closed
+field $E$ with zero Lie algebra is reduced of dimension zero: at the
+identity its maximal ideal satisfies $\mathfrak m/\mathfrak m^2=0$,
+hence $\mathfrak m=0$ by Nakayama's lemma, and translation treats every
+closed point.  The kernel is proper, so it is finite \'etale.
+
+If this kernel were nontrivial, its group of $E$-points would have a
+nonzero element of prime order $\ell$.  Write
+$P=\operatorname{Pic}^{\tau}_{W/k}$.  The group scheme $P[\ell]$ is
+finite, even when $\ell=p$: on every component of $P_{\mathrm{red}}$,
+multiplication by $\ell$ has finite fibres, because its identity component
+is an abelian variety.  Thus $[\ell]:P\to P$ is proper and quasi-finite,
+hence finite.  Every $E$-point of the finite $k$-scheme $P[\ell]$ is a
+$k$-point, since $k$ is algebraically closed.  Consequently our element
+is represented by a line bundle $L$ on $W$ of exact order $\ell$, whose
+restriction to $C$ is trivial.
+
+Suppose first that $\ell\ne p$.  The Kummer sequence, together with
+$\Gamma(W,\mathcal O_W)^*=k^*$, gives a nontrivial
+$\mu_\ell$-torsor $Q\to W$.  It is connected, since a torsor under
+a cyclic group of prime order is either connected or trivial.  It is
+normal and therefore integral.  Its normalization over $M$ in $k(Q)$
+is finite and integral.  By Lemma~\ref{lem:generic-curve} its inverse image over $C$ is
+geometrically irreducible, hence the \'etale cover $Q_E|_C$ is connected.
+But $L|_C$ is trivial and $E^*$ is $\ell$-divisible, so this cover is
+trivial.  This is a contradiction.
+
+Now let $\ell=p$.  The Kummer sequence gives a nontrivial
+$\mu_p$-torsor on $W$.  Restriction to the generic point is injective
+for finite torsors on a normal integral scheme, by the normal full
+faithfulness used in Lemma~\ref{lem:torsor-purity}.  Its generic class is therefore represented
+by $a\in k(W)^*$ with $a\notin k(W)^{*p}$.  The logarithmic differential
+$da/a$ is nonzero, since the kernel of $d:k(W)\to
+\Omega^1_{k(W)/k}$ is $k(W)^p$.  Local equations for the torsor are
+$t^p=u$ with $u$ a unit; changing a trivialization multiplies $u$ by a
+$p$-th power.  Hence $da/a$ is regular on $W_{\mathrm{reg}}$.
+On the common open of $M$ and $W$ it extends, by Hartogs on the smooth
+scheme $U$, to an element of $V=H^0(U,\Omega^1_{U/k})$.
+The triviality of $L|_C$, and the surjectivity of $E^*\xrightarrow{p}E^*$,
+make the restricted $\mu_p$-torsor trivial.  Thus $da/a$ restricts to
+zero on $C$, contradicting Lemma~\ref{lem:generic-curve}(1).
+
+The kernel is therefore trivial.  A homomorphism of group schemes with
+trivial scheme-theoretic kernel is a monomorphism, and a proper
+monomorphism is a closed immersion.  Compatibility follows from
+uniqueness of the lifted curve.
+\end{proof}
+
+
+\begin{corollary}[A bound for the Picard dimension]\label{cor:picard-dimension}
+For the models in Theorem~\ref{thm:h1-bound},
+$\dim\Pic_{X/k}\leq h^1(X,\OO_X)\leq b(K/k)$.
+\end{corollary}
+\begin{proof}
+The identity tangent space is $H^1(X,\OO_X)$
+\citep[Theorem 5.11 and Corollary 5.13]{Kleiman2005}.
+The dimension of a noetherian local ring is at most its embedding
+dimension. Translation after an algebraic closure gives the same
+dimension for every component of the group scheme. The coherent
+bound just proved gives the assertion. Its proof uses exact and
+logarithmic differentials, finite covers and Artin--Schreier
+cohomology; no fundamental-group structure theorem or properness
+of the Picard scheme enters this dimension estimate.
+\end{proof}
+\section{Stabilization over perfect fields}
+We first prove stabilization where normal graphs remain geometrically normal.
+
+\begin{proposition}[Finite quotients of smooth models]\label{prop:finite-quotient-stabilization}
+Let $k$ be algebraically closed of characteristic $p>0$, and let $Y$ be a smooth projective integral
+$k$-scheme, and let a finite group $\Gamma$ act faithfully on $Y$.
+Set $K=k(Y)^\Gamma$.  The direct system of
+$\operatorname{Pic}^{\tau}$ of proper normal models of $K/k$ is
+essentially constant.
+\end{proposition}
+\begin{proof}
+The quotient $T=Y/\Gamma$ is a normal projective scheme and
+$q:Y\to T$ is finite.  We write $n=|\Gamma|$ and
+$P=\operatorname{Pic}^{\tau}_{Y/k}$.
+For a normal proper modification $W\to T$, let $Y_W$ be the
+normalization of $W$ in $k(Y)$.  It is finite over $W$ and has a
+proper birational morphism to $Y$; its $\Gamma$-quotient is $W$.
+By Theorem~\ref{thm:regular-target}, pullback identifies $\operatorname{Pic}^{\tau}_{Y_W/k}$
+with $P$, compatibly with $\Gamma$ and with further modifications.
+Thus pullback gives a map
+\[
+ h_W:P_W:=\operatorname{Pic}^{\tau}_{W/k}\longrightarrow
+ A:=P^\Gamma.
+\]
+Here $A$ is the closed fixed subgroup scheme.
+
+The kernel of $h_W$ embeds in
+$D(\Gamma^{\mathrm{ab}})=\underline{\operatorname{Hom}}(\Gamma,\mathbb G_m)$.
+Indeed, after an fppf base change on a test scheme, a line bundle in
+the kernel has a trivialization on $Y_W$.  Its canonical
+$\Gamma$-linearization becomes a character, because
+$\Gamma(Y_W\times_kS,\mathcal O)=\Gamma(S,\mathcal O)$ universally.
+Changing the trivialization by a scalar does not change this character.
+If it is trivial, the trivializing section and its inverse are invariant;
+they descend because $(q_*\mathcal O_{Y_W})^\Gamma=\mathcal O_W$
+universally after base change over $k$.  The descended section
+trivializes the original line bundle.  This proves injectivity as
+fppf sheaves.  The kernel is proper, so this monomorphism into the
+finite group $D(\Gamma^{\mathrm{ab}})$ is a closed immersion.
+Its order is at most $|\Gamma^{\mathrm{ab}}|\le n$.
+
+Let $B_T\subset A$ be the image of $h_T$.  We claim that
+$A_{\mathrm{red}}^0\subset B_T$.  Take $[L]\in A(k)$ and choose
+a Cartier divisor $D$ representing $L$ on the regular scheme $Y$.
+The divisor $D_\Sigma=\sum_{\gamma\in\Gamma}\gamma D$ is invariant.
+At a prime divisor above a prime divisor of $T$, its coefficient is
+divisible by the order of the decomposition group, hence by the
+ramification index.  Therefore $D_\Sigma=q^*E$ for an integral Weil
+divisor $E$ on $T$.  The divisor $nE$ is Cartier.  To verify this at
+$x\in T$, trivialize $D_\Sigma$ on the semilocal scheme at the
+finitely many points above $x$ and represent it by a rational
+function $u$.  After shrinking around $x$, its norm has divisor
+$q_*D_\Sigma=nE$.  Thus $nE$ is locally principal.
+Since $[L]$ is $\Gamma$-invariant, we have
+\[
+ q^*\mathcal O_T(nE)\simeq L^{\otimes n^2}.
+\]
+If $L$ is torsion-equivalent to zero, this pullback is numerically
+trivial.  Finite surjective pullback detects numerical triviality,
+by degrees on integral curves.  Numerical triviality is equivalent
+to torsion equivalence for projective schemes
+\cite[Theorem 6.3]{Kleiman2005}.  Hence
+$\mathcal O_T(nE)\in P_T(k)$, and $n^2[L]\in B_T(k)$.
+Multiplication by $n^2$ is surjective on the abelian variety
+$A_{\mathrm{red}}^0$, so the claim follows by density of its $k$-points.
+
+The quotient $A/B_T$ is therefore a fixed finite group scheme, of
+some order $N$.  Since $P_T\hookrightarrow P_W$ is a closed immersion,
+the quotient $P_W/P_T$ maps to $A/B_T$; its kernel is a quotient
+of $\ker(h_W)$.  For clarity, if $h_W(x)$ belongs to $B_T$, then
+fppf locally it equals $h_T(y)$ for some $y\in P_T$, because a
+homomorphism onto its scheme-theoretic group image is faithfully flat.
+Thus $x-y\in\ker h_W$, and the kernel is exactly
+$\ker(h_W)/(\ker(h_W)\cap P_T)$.  Quotients by closed normal
+subgroups exist as group schemes in this finite-type commutative
+setting \cite[Theorems 5.14, 5.28 and 5.39]{MilneAG2022B}.  Hence $P_W/P_T$ is finite of order at most $nN$.
+As $W$ varies, these finite quotients form a directed system of
+closed immersions with uniformly bounded orders.  Choose one whose
+order is maximal.  Every later closed immersion has equal order,
+hence is an isomorphism.  This proves eventual constancy.  Normalized
+graphs show that modifications of $T$ form a cofinal subsystem of
+all proper normal models of $K/k$.
+\end{proof}
+
+\begin{proposition}[Purely inseparable descent]\label{prop:purely-inseparable-descent}
+Let $k$ be algebraically closed of characteristic $p>0$, let $K'/K$
+be a finite purely inseparable extension of finitely generated
+$k$-fields, and assume that the Picard system for $K'/k$ is
+essentially constant.  Then the same holds for $K/k$.
+\end{proposition}
+\begin{proof}
+In transcendence degrees zero and one, the unique normal proper model
+proves the assertion.  We may therefore assume transcendence degree at
+least two.  Choose $e$ with $(K')^{p^e}\subset K$, and put $q=p^e$.
+Choose a normal projective model $T'$ of $K'$ after which its
+Picard system is constant.  The relative Frobenius twist
+$(T')^{(q)}$ has function field identified with $(K')^q$;
+normalizing it in the intermediate field $K$ gives a normal
+projective model $T$.  The normalization of $T$ in $K'$ is
+exactly $T'$.  Thus $\pi:T'\to T$ is finite and purely inseparable.
+
+For any normal proper modification $W\to T$, its normalization
+$W'$ in $K'$ is finite over $W$ and maps birationally to $T'$.
+The assumed stabilization identifies
+$P_{W'}=\operatorname{Pic}^{\tau}_{W'/k}$ with the fixed group
+$P'=\operatorname{Pic}^{\tau}_{T'/k}$.  Write
+$h_W:P_W\to P'$ for pullback, and $B_T$ for the image of $h_T$.
+
+The field inclusion $(K')^q\subset K$ and normality imply
+$\mathcal O_{W'}^q\subset\mathcal O_W$ locally.  They give a
+morphism $r_W:W\to(W')^{(q)}$ with
+\[
+ r_W\pi_W=F^e_{W'/k},\qquad
+ \pi_W^{(q)}r_W=F^e_{W/k}.
+\]
+The two factorizations of relative Frobenius imply, on Picard
+group schemes, that $[q]$ kills $\ker h_W$ and that
+$[q]P'\subset B_T$.  More explicitly, relative Frobenius on a
+scheme induces Verschiebung on its Picard scheme, and composing
+this map with relative Frobenius of the Picard scheme is $[q]$;
+the displayed factorizations give the two assertions by
+functoriality.  Equivalently they follow directly by raising
+transition functions of line bundles and their trivializations
+to their $q$-th powers.
+
+The second assertion contains $(P')_{\mathrm{red}}^0$ in $B_T$,
+since $[q]$ is surjective on that abelian variety.  Therefore
+$P'/B_T$ is finite, of some fixed order $N$.
+Apply Theorem~\ref{thm:curve-picard} with $M=T$.  After the one fixed extension $E/k$,
+every $P_W$ embeds in the same Jacobian $J$.  Since $[q]$
+kills $\ker h_W$, its base change embeds in $J[q]$, whose
+order is $q^{2g}$, where $g=\dim J$.  Thus
+$|\ker h_W|\le q^{2g}$ uniformly in $W$.
+
+The proper quotient $P_W/P_T$ maps to $P'/B_T$ with kernel a
+quotient of $\ker h_W$, so it is finite of order at most
+$q^{2g}N$.  The maximal-order argument of Proposition~\ref{prop:finite-quotient-stabilization} now proves
+essential constancy over modifications of $T$, hence over all
+normal proper models of $K/k$.
+\end{proof}
+
+\begin{theorem}[Stabilization over an algebraically closed field]\label{thm:algebraically-closed-stabilization}
+If $k$ is algebraically closed of positive characteristic and
+$K/k$ is finitely generated, the full direct system
+$\operatorname{Pic}^{\tau}_{X/k}$ over proper normal models of
+$K/k$ is essentially constant.
+\end{theorem}
+\begin{proof}
+By the regular Galois alteration theorem of de Jong
+\cite[Situation 5.3, Theorem 5.13 and Corollary 5.15, pp.~613, 619--620]{deJong1997},
+there are a smooth projective integral $Y$ and an action of a
+finite group $\Gamma$ on $Y$ such that
+$K'=k(Y)^\Gamma$ is finite purely inseparable over $K$.
+The construction is projective: its semistable fibrations and
+the equivariant modifications in Proposition 5.11 are projective,
+starting with a projective model of $K$.
+Dividing $\Gamma$ by the kernel of its action does not change
+$K'$.  Proposition~\ref{prop:finite-quotient-stabilization} proves stabilization for $K'/k$, and Proposition~\ref{prop:purely-inseparable-descent} descends
+it to $K/k$.
+\end{proof}
+
+\begin{theorem}[Stabilization over a perfect field]\label{thm:perfect-stabilization}
+Let $k$ be perfect of characteristic $p>0$, and let $K/k$ be finitely
+generated.  The direct system of $\operatorname{Pic}^{\tau}_{X/k}$ over
+all proper normal models of $K/k$ is essentially constant.
+\end{theorem}
+\begin{proof}
+Let $k_0$ be the algebraic closure of $k$ in $K$.  It is a finite
+separable extension.  Every proper normal model has its canonical
+$k_0$-structure because its ring of global functions is $k_0$, and
+every domination preserving the marking by $K$ is $k_0$-linear.
+An isomorphism of the Picard schemes over $k_0$ gives an isomorphism
+over $k$, as can be checked after extending to $\bar k$ and taking
+the product over the embeddings of $k_0$.  We may therefore assume
+that $k$ is algebraically closed in $K$.
+
+By Theorem~\ref{thm:algebraically-closed-stabilization} choose a normal projective model $S$ of $K\bar k/\bar k$
+after which the geometric system is constant.  Its equations and
+function-field marking descend to a finite extension of $k$.  Since
+$k$ is perfect, enlarge this to a finite Galois extension $l/k$.
+Write $S_l$ for the descended model and $\Delta=\operatorname{Gal}(l/k)$.
+Take the closure of the rational diagonal with function field $Kl$
+in the product of the $\Delta$-conjugates of $S_l$, and normalize it.
+The resulting projective normal $l$-scheme $N_l$ has the canonical
+semilinear $\Delta$-action and dominates every conjugate of $S_l$.
+Its descent datum is effective by
+\cite[Lemma 39.25.3, Tag 0CCJ]{StacksB}; equivalently, one can descend
+a tensor product of the conjugate ample line bundles and its graded
+section algebra.  We obtain a normal projective $k$-model $N$ of $K$.
+Normality is geometric here because the ground fields are perfect.
+
+For every normal proper $W\to N$, the base change $W_{\bar k}$ is
+normal and dominates $S$.  Thus the map
+$\operatorname{Pic}^{\tau}_{N/k}\to\operatorname{Pic}^{\tau}_{W/k}$
+becomes an isomorphism over $\bar k$ and is therefore an isomorphism.
+Normalized graphs give a common normal model of any two proper
+models over the perfect field.  Consequently the models dominating
+$N$ form a cofinal subsystem, and the isomorphisms just obtained
+give essential constancy in the usual filtered sense.
+\end{proof}
+\section{A trace argument for stabilization over perfect fields}
+\label{sec:albanese-trace}
+
+We give a second argument for stabilization over perfect fields.  Its two
+ingredients are a uniform bound on the kernel of pullback to one separable
+alteration, and a norm identity obtained by extending the trace of an Albanese
+map.  All kernels, images, and quotients in this section are group schemes, or
+equivalently the corresponding fppf sheaves; their orders include their
+nonreduced structure.
+
+\begin{lemma}[The kernel of pullback to a separable alteration]
+\label{lem:separable-alteration-kernel}
+Let $k$ be an algebraically closed field of characteristic $p>0$, let $K/k$ be
+a finitely generated field extension, and let $M$ be a normal projective model
+of $K$.  Choose a smooth projective alteration $Y\to M$ for which
+$L=k(Y)$ is separable over $K$.  Set
+\[
+ P=\operatorname{Pic}^{\tau}_{Y/k},\qquad
+ P_W=\operatorname{Pic}^{\tau}_{W/k}
+\]
+for a proper normal model $W$ of $K$.  If $\widetilde L/K$ is a Galois closure
+of $L/K$ with group $G$, there are homomorphisms
+\[
+ \phi_W:P_W\longrightarrow P
+\]
+compatible with domination, such that
+\[
+ \ker(\phi_W)\hookrightarrow
+ D_G:=\underline{\operatorname{Hom}}(G,\mathbf G_m)
+       =D(G^{\mathrm{ab}})
+\]
+is a closed immersion.  In particular,
+\[
+ |\ker(\phi_W)|\le |G^{\mathrm{ab}}|,
+ \qquad
+ h^1(W,\mathcal O_W)
+ \le h^1(Y,\mathcal O_Y)+\dim_k\operatorname{Lie}(D_G).
+\]
+Consequently, over any field $k$ of characteristic $p>0$ and for any fixed
+finitely generated $K/k$, the numbers $h^1(W,\mathcal O_W)$ are uniformly
+bounded as $W$ ranges over the proper geometrically normal integral models
+of $K$.
+\end{lemma}
+
+\begin{proof}
+The existence of $Y$ with the stated separability follows from
+\cite[Theorem~4.1 and Remark~4.2, p.~66]{deJong1996}.  For each $W$, normalize the graph of
+$Y\dashrightarrow W$, obtaining proper maps
+\[
+ Y\xleftarrow{a_W}Z_W\xrightarrow{b_W}W,
+\]
+where $a_W$ is birational.  Theorem~\ref{thm:regular-target} gives
+$a_W^*:P\xrightarrow{\sim}\operatorname{Pic}^{\tau}_{Z_W/k}$, so define
+\[
+ \phi_W=(a_W^*)^{-1}b_W^*.
+\]
+Taking a normalized graph of the relevant maps together proves compatibility
+with domination.
+
+Let $N_W$ be the normalization of $W$ in $\widetilde L$.  It is finite over
+$W$, normal, proper, and integral.  The action of $G$ on its function field
+extends to $N_W$, and $N_W/G=W$: on an affine normal domain $R$ in $W$,
+the invariant subring of its integral closure in $\widetilde L$ is $R$.
+Moreover, $H^0(N_W,\mathcal O_{N_W})=k$.
+
+Every element of $\ker(\phi_W)$ becomes trivial on $N_W$.  To verify this,
+normalize the graph of $N_W\dashrightarrow Z_W$ induced by
+$L\subset\widetilde L$.  Its map to $N_W$ is proper birational, and therefore
+has structure-sheaf pushforward $\mathcal O_{N_W}$.  This remains true after
+every ground-field parameter change and makes pullback on Picard sheaves
+injective.  The claimed triviality follows from triviality on $Z_W$.
+
+We construct a monomorphism
+\[
+ \ker\bigl(\operatorname{Pic}_{W/k}\longrightarrow
+                 \operatorname{Pic}_{N_W/k}\bigr)\longrightarrow D_G.
+\]
+Let $T$ be a $k$-scheme.  Fppf locally on $T$, a class in this kernel is
+represented by an invertible sheaf $\mathcal L$ on $W_T$ whose pullback to
+$(N_W)_T$ is trivialized.  Transport its canonical $G$-linearization through
+this trivialization.  Since
+\[
+ H^0((N_W)_T,\mathcal O)=H^0(T,\mathcal O_T),
+\]
+the resulting automorphisms are multiplication by a character
+$G_T\to\mathbf G_{m,T}$.  A different trivialization differs by a unit from
+$T$ and gives the same character.  The construction is therefore independent
+of choices, descends fppf locally, and respects tensor products.
+
+If the character is trivial, the trivializing section and its inverse are
+$G$-invariant.  They descend to $W_T$.  Indeed,
+\[
+ \bigl((N_W\to W)_*\mathcal O_{N_W}\bigr)^G=\mathcal O_W,
+\]
+and the equality commutes with every $k$-base change: invariants are the
+kernel of finitely many $k$-linear maps, and every $k$-module is flat.
+The projection formula applies to $\mathcal L$, so the descended sections
+trivialize it.  This proves the monomorphism, including for nonreduced $T$.
+Restricting to $\ker(\phi_W)$ gives the assertion, since a monomorphism of
+finite-type group schemes over a field is a closed immersion; see
+\cite[Theorem~5.34]{MilneAG2022B}.
+
+The finite diagonalizable group $D_G$ has order $|G^{\mathrm{ab}}|$.
+Taking tangent spaces gives
+\[
+ \dim\operatorname{Lie}(P_W)
+ \le\dim\operatorname{Lie}(P)+\dim\operatorname{Lie}(D_G).
+\]
+The tangent space at the identity of the Picard scheme is $H^1(\mathcal O)$,
+which proves the displayed cohomological bound.
+
+For the last assertion, suppose a proper geometrically normal integral model
+exists.  Its constant field is the algebraic closure of $k$ in $K$, which is
+a finite separable extension.  Over $\bar k$ every such model splits into
+the same finite number of normal integral components, with function fields
+the field factors of $K\otimes_k\bar k$.  Apply the bound just proved to
+each field factor and add.  Flat base change for coherent cohomology gives
+the asserted bound over $k$.  If there is no such model, the assertion is
+vacuous.
+\end{proof}
+
+\begin{proposition}[Stabilization by the Albanese trace]
+\label{prop:albanese-trace-stabilization}
+Use the notation and hypotheses of
+Lemma~\ref{lem:separable-alteration-kernel}.  Put
+\[
+ n=[L:K],\qquad A=(P^0)_{\mathrm{red}},\qquad B=A^{\vee},
+\]
+and choose $m\ge1$ such that $[m]P\subset A$.  There is a normal projective
+modification $X_0\to M$ such that, for every proper normal modification
+$W\to X_0$, the quotient
+\[
+ Q_W=\operatorname{Pic}^{\tau}_{W/k}/
+             \operatorname{Pic}^{\tau}_{X_0/k}
+\]
+is finite and is killed by $nm$.  More precisely, if
+\[
+ H_0=\phi_{X_0}(\operatorname{Pic}^{\tau}_{X_0/k})\subset P,
+\]
+then
+\begin{equation}
+ |Q_W|\le |G^{\mathrm{ab}}|\,\bigl|(P/H_0)[nm]\bigr|.
+ \label{eq:trace-quotient-bound}
+\end{equation}
+The group scheme on the right is fixed and finite.  There is consequently a
+proper normal modification $X_1\to X_0$ such that every proper normal
+modification $W\to X_1$ induces an isomorphism
+\[
+ \operatorname{Pic}^{\tau}_{X_1/k}
+       \xrightarrow{\sim}\operatorname{Pic}^{\tau}_{W/k}.
+\]
+After descent, the same stabilization conclusion holds over every perfect
+field of characteristic $p>0$, and the system over all proper normal models
+is essentially constant.
+\end{proposition}
+
+\begin{proof}
+For a proper normal variety over the algebraically closed field $k$, its
+Picard scheme has proper identity component, whose reduction is an abelian
+variety, and its tau part is proper and of finite type; see
+\cite[Theorem~5.4, Remark~5.6, Proposition~6.12, and Remark~6.14]{Kleiman2005}.
+Thus $P/A$ is finite, and an integer $m$ as in the statement exists.
+For example, first kill the finite \'etale component group of $P/A$.  The
+remaining finite connected group has nilpotent augmentation ideal $I$;
+the regular representation and the identity $g^p-1=(g-1)^p$ give
+$[p]^*I\subset I^p$.  A sufficiently large power of $p$ kills it.
+
+Choose a $k$-point of $Y$, and let $a:Y\to B$ be the pointed Albanese map.
+Write $\mathcal P$ for the Poincar\'e line bundle on $B\times A$, normalized
+on both zero sections.  By Picard--Albanese duality,
+$(a\times1)^*\mathcal P$ represents the inclusion $A\hookrightarrow P$;
+see \cite[Remark~5.25]{Kleiman2005}.
+The trace of the generic Albanese point is
+\[
+ t_K=\operatorname{Tr}_{L/K}(a(\eta_Y))\in B(K),
+\]
+where the trace is the sum over the $K$-embeddings of the finite separable
+extension $L/K$.  Normalize the closed graph of the resulting rational map
+$M\dashrightarrow B$.  This gives a normal projective modification
+$X_0\to M$ and a morphism
+\[
+ t_0:X_0\longrightarrow B.
+\]
+
+Fix $W\to X_0$ as in the statement and write
+$Z=Z_W$, with maps $a_W:Z\to Y$ and $b_W:Z\to W$.  There is an open
+$U\subset W$, whose complement has codimension at least two, over which
+$b_W$ is finite locally free of degree $n$.  In fact, let $N$ be the
+normalization of $W$ in $L$.  The map $Z\to N$ is proper birational and is
+an isomorphism around every codimension-one point of $N$
+\cite[Tag~0BFP]{StacksB}.  The finite map $N\to W$ takes the remaining
+locus to codimension at least two.  Also, its defining finite torsion-free
+module is free at each codimension-one local ring of $W$, since that ring
+is a DVR.  Removing the nonflat locus gives the asserted $U$.  We may
+also require $U$ to be regular.
+
+We shall use the norm on this finite locally free map.  Such norms of
+invertible sheaves are multiplicative, commute with arbitrary base change,
+and satisfy
+\[
+ \operatorname{Nm}_f(f^*\mathcal L)=\mathcal L^{\otimes n};
+\]
+see \cite[Tags~0BD2 and 0BCY]{StacksB}.  Apply the norm along
+$Z_U\times A\to U\times A$ to
+\[
+ (a\circ a_W\times1_A)^*\mathcal P.
+\]
+The resulting invertible sheaf $\mathcal N$ on $U\times A$ is rigidified
+on $U\times\{0\}$.  Its class on every geometric fiber $A$ is algebraically
+trivial: it is the tensor product of the classes associated with the points
+of the finite fiber of $Z_U\to U$, with their lengths as multiplicities.
+Consequently $\mathcal N$ defines a morphism
+\[
+ \theta:U\longrightarrow\operatorname{Pic}^0(A)=B.
+\]
+Generically this is $t_K$.  Since $U$ is integral and $B$ is separated,
+$\theta$ equals the restriction of $t_W=t_0\circ(W\to X_0)$.  The
+rigidification at zero gives an isomorphism of families
+\begin{equation}
+ \mathcal N\simeq(t_W|_U\times1_A)^*\mathcal P.
+ \label{eq:trace-norm-poincare}
+\end{equation}
+In particular, the comparison is made as a family on $U\times A$ and
+commutes with arbitrary parameter change.  No \'etaleness along the branch
+divisors of $Z_U\to U$ is needed.
+
+Let $T$ be any $k$-scheme and $\xi\in P_W(T)$.  Put
+$\beta=[m]\phi_W(\xi)\in A(T)$.  Fppf locally on $T$, represent $\xi$ by
+an invertible sheaf $\mathcal L$ on $W_T$.  Its $m$-th power pulls back
+to the class represented by $\beta$ on $Z_T$.  Applying the norm over
+$U_T$, and then \eqref{eq:trace-norm-poincare}, gives
+\[
+ \mathcal L^{\otimes nm}|_{U_T}\equiv t_W^*\beta|_{U_T}
+\]
+in the relative Picard sheaf.
+
+Restriction from $W_T$ to $U_T$ is injective on relative Picard sheaves,
+even when $T$ is nonreduced.  Indeed, normal Hartogs gives
+$j_*\mathcal O_U=\mathcal O_W$ for $j:U\hookrightarrow W$, and flat
+base change gives $(j_T)_*\mathcal O_{U_T}=\mathcal O_{W_T}$.  For an
+invertible sheaf, the projection formula then shows that a trivialization
+on $U_T$ extends to $W_T$.  Applying this after any required fppf change
+of $T$ proves injectivity for the relative Picard sheaves.  Hence the
+preceding norm equality holds on $W_T$.
+
+If $i_W:P_0=\operatorname{Pic}^{\tau}_{X_0/k}\hookrightarrow P_W$ denotes
+pullback, we have therefore proved the identity of group-scheme
+homomorphisms
+\begin{equation}
+ [nm]_{P_W}
+ =i_W\circ t_0^*\circ([m]_P:P\to A)\circ\phi_W.
+ \label{eq:trace-multiplication-factorization}
+\end{equation}
+This proves that $nm$ kills $Q_W$.
+
+Let $H_W=\phi_W(P_W)\subset P$.  Properness makes these images closed
+subgroup schemes, and compatibility with domination gives
+$H_0\subset H_W$.  Equation~\eqref{eq:trace-multiplication-factorization}
+implies
+\[
+ H_W/H_0\hookrightarrow(P/H_0)[nm].
+\]
+The target is finite.  To see this, recall that the reduced identity
+component of any proper finite-type group scheme over $k$ is an abelian
+variety.  Multiplication by a positive integer has finite geometric fibers
+on each component, since its restriction to that abelian variety is an
+isogeny.  Being proper and quasi-finite, it is finite.  Apply this observation
+to the proper commutative group $P/H_0$; standard quotient and image facts
+may be found in \cite[Theorems~5.14, 5.39 and 8.27]{MilneAG2022B}.
+
+The quotient $Q_W$ is finite as well.  Multiplication by $nm$ on $P_W$ is
+finite, so its image has dimension $\dim P_W$.  Its containment in
+$i_W(P_0)$, together with $P_0\hookrightarrow P_W$, gives equality of
+dimensions.  The proper quotient $Q_W$ is therefore zero-dimensional.
+There is an exact sequence of finite group schemes
+\[
+ 0\longrightarrow
+ \frac{\ker(\phi_W)}{\ker(\phi_W)\cap i_W(P_0)}
+ \longrightarrow Q_W\longrightarrow H_W/H_0\longrightarrow0.
+\]
+Lemma~\ref{lem:separable-alteration-kernel} now proves
+\eqref{eq:trace-quotient-bound}.
+
+Choose $X_1\to X_0$ for which the positive integer $|Q_{X_1}|$ is maximal.
+For every further proper normal modification $W\to X_1$, multiplicativity
+of orders gives
+\[
+ |Q_W|=|Q_{X_1}|\,
+ \left|\operatorname{Pic}^{\tau}_{W/k}/
+             \operatorname{Pic}^{\tau}_{X_1/k}\right|.
+\]
+The last factor must be one, proving stability above $X_1$.
+
+For completeness, descent to a perfect ground field uses only finite
+presentation and common normal graphs, as in the descent step of
+Theorem~\ref{thm:perfect-stabilization}.  Over an algebraic closure, apply
+the result to the finitely many geometric components.  The stable model
+may be taken projective by a projective modification, which preserves
+maximality of the quotient order.  Descend the models and maps to a finite
+extension, enlarge it to a finite Galois extension, and normalize the graph
+dominating all conjugates.  Projective Galois descent gives a normal model
+over the original field.  Its geometric base change dominates the stable
+models, so stability descends faithfully flatly.  Over a perfect field,
+normal models are geometrically normal and common normalized graphs are
+available.  The models dominating the resulting stable model form a
+cofinal subsystem, proving essential constancy.
+\end{proof}
+\section{Uniform control of alteration kernels}
+The norm gives a bound on the whole scheme-theoretic kernel, including nonreduced test schemes.
+
+\begin{lemma}[A degree bound for the alteration kernel]\label{lem:alteration-degree}
+Let $k$ be a field and let $f:Y\to X$ be a proper dominant
+generically finite morphism of proper integral $k$-schemes.  Suppose
+that $X$ and $Y$ are normal and put $d=[k(Y):k(X)]$.  Then the kernel
+of the homomorphism of fppf Picard sheaves
+\[
+ f^*:\operatorname{Pic}_{X/k}\longrightarrow
+       \operatorname{Pic}_{Y/k}
+\]
+is annihilated by $d$.  The assertion includes its infinitesimal
+scheme structure, whenever the Picard functors are representable.
+\end{lemma}
+\begin{proof}
+Write $Y\xrightarrow{h}Z\xrightarrow{\pi}X$ for the Stein
+factorization.  The scheme $Z$ is normal: on an affine open of $X$,
+its ring is the ring of regular functions on the inverse image in
+the normal integral scheme $Y$, hence is integrally closed in its
+fraction field.  Thus $Z$ is the finite normalization of $X$ in
+$k(Y)$, and $h_*\mathcal O_Y=\mathcal O_Z$.
+This last identity remains true after every $k$-base change by flat
+base change for quasi-coherent cohomology
+\cite[Lemma 30.5.2, Tag 02KH]{StacksB}.
+The projection formula therefore makes $h^*$ a monomorphism of
+relative Picard sheaves.
+
+The finite torsion-free $\mathcal O_X$-module $\pi_*\mathcal O_Z$
+has rank $d$.  At every point of codimension one the local ring of
+$X$ is a discrete valuation ring, so this module is free there.
+Consequently there is an open $j:V\hookrightarrow X$ whose complement
+has codimension at least two and over which $\pi$ is finite locally
+free of rank $d$.
+
+We record explicitly why restriction to $V$ detects line bundles
+universally.  Normality gives $\mathcal O_X=j_*\mathcal O_V$ by
+the depth-two extension theorem
+\cite[Lemma 31.13.12, Tag 0EBJ]{StacksB}.
+Flat base change along $X_T\to X$, for any $k$-scheme $T$, gives
+\[
+ \mathcal O_{X_T}=(j_T)_*\mathcal O_{V_T}.
+\]
+For any invertible sheaf $\mathcal L$ on $X_T$, the projection
+formula gives $\mathcal L=(j_T)_*j_T^*\mathcal L$.
+An isomorphism of two invertible sheaves over $V_T$, and its inverse,
+therefore extend uniquely to mutually inverse homomorphisms on $X_T$.
+In particular $\operatorname{Pic}(X_T)\to\operatorname{Pic}(V_T)$
+is injective.  No normality or reducedness of $T$ is being assumed.
+
+Let a section of the kernel be represented, fppf locally on $T$,
+by an invertible sheaf $\mathcal L$ on $X_T$ whose pullback to
+$Y_T$ is trivial.  The monomorphism for $h$ shows that
+$\pi_T^*\mathcal L$ is trivial on $Z_T$.  Over $V_T$, the norm
+for the finite locally free map has the identity
+\[
+ \operatorname{Nm}_{\pi_T}(\pi_T^*\mathcal L)
+       \simeq\mathcal L^{\otimes d};
+\]
+the norm and this identity commute with arbitrary base change
+\cite[Lemmas 31.18.2 and 31.18.6, Tags 0BCY and 0BD2]
+{StacksB}.  Hence $\mathcal L^{\otimes d}$ is trivial on
+$V_T$, and the preceding extension argument makes it trivial on
+$X_T$.  The result descends as an assertion about fppf sheaves.
+\end{proof}
+
+\begin{corollary}[Uniform kernel along a fixed alteration]
+\label{cor:fixed-alteration-kernel}
+Assume characteristic $p>0$.  Let $X_0$ be a proper geometrically
+normal geometrically integral $k$-scheme and let $Y\to X_0$ be a
+proper generically finite map of degree $d$ with $Y$ regular and
+geometrically integral.  For every proper geometrically normal
+modification $X\to X_0$, let $Y_X$ be the normalization of the
+main component of $Y\times_{X_0}X$.  Then
+\[
+ \operatorname{Pic}^{\tau}_{Y_X/k}
+       =\operatorname{Pic}^{\tau}_{Y/k}
+\]
+canonically by Theorem~\ref{thm:regular-target}, and the kernel of the resulting map
+\[
+ h_X:\operatorname{Pic}^{\tau}_{X/k}\longrightarrow
+             \operatorname{Pic}^{\tau}_{Y/k}
+\]
+is killed by $d$.  If, after a fixed algebraically closed extension,
+the Picard groups of these modifications embed in a fixed
+$g$-dimensional Jacobian as in Theorem~\ref{thm:curve-picard}, then
+\[
+             |\ker h_X|\leq d^{2g}
+\]
+for every $X$.
+\end{corollary}
+\begin{proof}
+The map $Y_X\to Y$ is proper birational with normal source and
+regular target, and all schemes have geometrically integral
+function fields.  Theorem~\ref{thm:regular-target} applies without requiring $Y_X$
+to be geometrically normal.  The map $Y_X\to X$ has degree $d$,
+so the lemma kills its Picard kernel by $d$.  Under the stipulated
+closed immersion into the fixed Jacobian $J$, that kernel is a
+closed subgroup of $J[d]$, whose rank is $d^{2g}$.
+\end{proof}
+
+\begin{remark}[The separate image problem]\label{rem:alteration-image}
+
+These bounds alone do not settle stabilization over an imperfect
+field.  They do not show that the images $h_X$ have uniformly
+bounded finite quotients over the image of one initial model.
+Choosing a model with maximal dimension of its abelian Picard part
+does not by itself supply this bound: a fixed abelian quotient can
+contain finite subgroup schemes of unbounded order.  A quotient
+model furnished after a purely inseparable extension may fail
+geometric normality over $k$, so the filtered normalized-graph
+argument cannot be silently imported into the permitted category.
+Theorem~\ref{thm:upper-cone} solve this image problem by successive
+restrictions at bad divisorial valuations.
+\end{remark}
+
+\begin{proposition}
+\label{prop:finite-constant-stabilization}
+Let $k$ have characteristic $p>0$ and let $K/k$ be a finitely
+generated geometrically integral field extension.  There exist a
+finite purely inseparable extension $k'/k$ and a geometrically normal
+projective model $S$ of $Kk'/k'$ such that, for every proper
+geometrically normal model $W$ with a birational morphism $W\to S$,
+the pullback
+\[
+ \operatorname{Pic}^{\tau}_{S/k'}\longrightarrow
+ \operatorname{Pic}^{\tau}_{W/k'}
+\]
+is an isomorphism.
+\end{proposition}
+\begin{proof}
+Let $k^{\mathrm{perf}}$ be the perfect closure of $k$ in an algebraic
+closure.  Geometric integrality ensures that
+$K\otimes_k k^{\mathrm{perf}}$ is a field.  By Theorem~\ref{thm:perfect-stabilization},
+we may choose a projective normal model $S_{\infty}$ of this field
+over $k^{\mathrm{perf}}$ above which all proper normal birational
+models have the same $\operatorname{Pic}^{\tau}$.
+
+The scheme $S_{\infty}$, a projective embedding, and the marking
+of its function field by $Kk^{\mathrm{perf}}$ use only finitely
+many coefficients.  Thus they descend to a finite purely inseparable
+subextension $k'/k$ of $k^{\mathrm{perf}}/k$, giving a projective
+model $S$ of $Kk'/k'$ whose base change is $S_{\infty}$.
+To make the function-field statement explicit, we descend mutually
+inverse birational maps between $S_{\infty}$ and a fixed projective
+model of $K$ after base change; their identities on dense opens
+also descend after enlarging $k'$ finitely
+\cite[Lemma 32.10.1, Tag 01ZM]{StacksB}.
+Since $S_{\infty}$ is normal over a perfect field, it is
+geometrically normal.  The same follows for $S$ by the field-extension
+criterion for geometric normality
+\cite[Lemmas 33.10.3--4, Tags 038O and 038P]{StacksB}.
+
+Now let $W\to S$ have the asserted properties.  Its base change
+to $k^{\mathrm{perf}}$ is a proper birational morphism of normal
+models.  The defining property of $S_{\infty}$ gives the required
+Picard isomorphism after this faithfully flat field extension.
+Formation of the relative Picard scheme and its $\tau$-part commutes
+with field extension, so the isomorphism descends to $k'$.
+\end{proof}
+
+\begin{remark}[The precise descent left over]\label{rem:constant-descent}
+
+The proposition proves the weak upper-cone assertion after one
+finite extension of constants.  It neither produces the model $S$
+over the original field $k$ nor makes its upper cone cofinal among
+the geometrically normal models over $k'$.  In particular it does
+not erase the obstruction of Example~\ref{ex:nonfiltered}.  The additional
+original-field realization is proved in Theorem~\ref{thm:upper-cone}; its proof
+uses semilinear alteration constants and valuation restrictions,
+rather than only a finite field of definition for this model.
+\end{remark}
+
+\begin{proposition}
+\label{prop:alteration-constants}
+Let $X_0$ be a proper geometrically normal geometrically integral
+$k$-scheme of characteristic $p>0$.  We may choose a finite field
+extension $l/k$, a smooth projective geometrically integral
+$l$-scheme $Y$, and a proper generically finite $k$-morphism
+$Y\to X_0$.  Put $d=[k(Y):k(X_0)]$ and
+\[
+ P=\operatorname{Pic}^{\tau}_{Y/l},\qquad
+ \mathcal R=\operatorname{Res}_{l/k}(P),
+ \quad\mathcal R(T)=P(T\times_k l).
+\]
+For each proper geometrically normal modification $X\to X_0$,
+there is a compatible homomorphism of fppf sheaves
+\[
+ h_X:\operatorname{Pic}^{\tau}_{X/k}\longrightarrow\mathcal R
+\]
+whose kernel is killed by $d$.  There is an integer $g$ depending
+only on $k(X_0)/k$ such that all these kernels are finite of rank
+at most $d^{2g}$.  Thus a fixed comparison sheaf and a uniform
+kernel bound are available without assuming that an alteration
+is geometrically integral over the original field.
+\end{proposition}
+\begin{proof}
+For existence, apply the alteration theorem over an algebraic
+closure of $k$, and descend the smooth projective geometrically
+integral source and its proper generically finite morphism to a
+finite extension $l/k$, enlarging $l$ if necessary.  Smoothness,
+geometric integrality and projectivity descend, and the finite
+generic degree can be descended on an open where the map is finite
+locally free.  This uses the projective alteration given by
+\cite[Corollary 5.15, with the projectivity assertion in
+Theorem 5.9 and Proposition 5.11]{deJong1997} and finite-presentation
+descent \cite[Tag 01ZM]{StacksB}.  No separability assertion about
+$l/k$ is required.
+
+Let $Y_X$ be the normalization of the main component of
+$Y\times_{X_0}X$.  The projection $Y_X\to Y$ is a proper
+birational morphism of $l$-schemes.  Its source is normal and
+geometrically integral over $l$: its function field is $k(Y)$,
+which is a regular extension of $l$.  Theorem~\ref{thm:regular-target} over $l$
+therefore identifies
+\[
+ \operatorname{Pic}^{\tau}_{Y_X/l}=P.
+\]
+Pullback from $X_l$ to $Y_X$, followed by this identification,
+defines $h_X$.  Pullback preserves the $\tau$-part, so its target
+is the indicated Weil restriction.  Formation of Weil restriction
+commutes with base change, and $\mathcal R$ is an algebraic space
+\cite[Lemma 97.11.2 and Proposition 97.11.5, Tag 05Y8]{StacksB}.
+It is separated: restriction of scalars along a finite locally
+free map preserves a closed immersion, as is checked by the
+finitely many coefficient equations of its ideal, and we apply
+this to the diagonal of $P$.  In particular the kernels under
+discussion are closed subgroup schemes of
+$\operatorname{Pic}^{\tau}_{X/k}$.
+
+We verify that passing from relative Picard classes over $k$ to
+relative classes over $l$ has not enlarged the kernel.  Work fppf
+locally on a $k$-scheme $T$ so that a section of
+$\operatorname{Pic}^{\tau}_{X/k}$ is represented by a line bundle
+$\mathcal L$ on $X_T$.  Write $T_l=T\times_k l$.
+If $h_X(\mathcal L)=0$, then the pullback of $\mathcal L$ to
+$(Y_X)_T$ has zero class in the relative Picard sheaf for
+$(Y_X)_T\to T_l$.  Since
+$\mathcal O_{T_l}=q_*\mathcal O_{(Y_X)_T}$ universally, the
+low-degree Leray sequence for $\mathbf G_m$ says that this line
+bundle is pulled back from a line bundle $\mathcal M$ on $T_l$.
+
+Such an $\mathcal M$ becomes trivial after an fppf cover of $T$,
+even if $l/k$ is inseparable and $T$ is nonreduced.  Indeed let
+$\pi:T_l\to T$.  The functor of generators of $\mathcal M$ as
+an $\mathcal O_{T_l}$-module is an open subscheme of the vector
+bundle associated with the finite locally free
+$\mathcal O_T$-module $\pi_*\mathcal M$.
+The open condition is that the determinant of
+$\mathcal O_{T_l}\to\mathcal M$, $1\mapsto m$, is invertible.
+It is smooth over $T$ and has a point over every geometric
+fibre, since an invertible module over a finite product of Artin
+local rings is free of rank one.  Hence it is a smooth surjective,
+and therefore fppf, cover of $T$ trivializing $\mathcal M$.
+Consequently $\ker h_X$ is exactly the kernel of the ordinary
+$k$-relative Picard pullback along $Y_X\to X$.
+
+The latter proper dominant map has generic degree $d$ and normal
+source and target.  Lemma~\ref{lem:alteration-degree} therefore kills its entire
+fppf Picard kernel by $d$.  If $\dim X_0=0$, all the source
+Picard schemes are trivial, and we take $g=0$.  If $\dim X_0=1$,
+the proper normal model is unique; after an algebraic closure,
+its torsion Picard scheme is the Jacobian of that smooth proper
+curve, and we take $g$ to be its genus.  In dimension at least
+two, extend to an algebraic closure and then to the fixed
+generic-curve field used in Theorem~\ref{thm:curve-picard}.
+If $X_0$ is not projective, take the normalization of
+the graph between $X$ and a fixed projective normal model before
+restricting to that curve.  Pullback from $X$ to the graph is a
+closed immersion on $\operatorname{Pic}^{\tau}$, and Theorem~\ref{thm:curve-picard} embeds
+the latter into one fixed $g$-dimensional Jacobian $J$.
+The kernel is therefore a closed subgroup of $J[d]$ and has
+rank at most $d^{2g}$.  Finiteness and this rank bound descend
+through the field extensions.
+\end{proof}
+
+\begin{remark}\label{rem:relative-constants}
+We have not identified the $\tau$-part of the Picard scheme of
+the possibly geometrically nonreduced $k$-scheme $Y$ with a Weil
+restriction.  The kernel calculation only uses the relative
+Picard scheme over $l$, the explicit fppf trivialization of base
+line bundles, and the norm argument of Lemma~\ref{lem:alteration-degree}.  The separate
+uniform bound for the relevant image quotients is proved in
+Theorem~\ref{thm:upper-cone} by a valuation restriction argument.
+\end{remark}
+\section{A direct surface argument}
+For surfaces, the first direct image of the structure sheaf provides another finite measure of the remaining birational change. The argument in this section works in every characteristic.
+
+\begin{proposition}
+\label{prop:surface-rational-step}
+Let $f:W\to X$ be a proper birational morphism of proper
+geometrically normal geometrically integral surfaces over a field
+$k$.  If $R^1f_*\mathcal O_W=0$, then
+\[
+ f^*:\operatorname{Pic}^{\tau}_{X/k}
+       \xrightarrow{\ \sim\ }\operatorname{Pic}^{\tau}_{W/k}.
+\]
+\end{proposition}
+\begin{proof}
+We may extend $k$ to an algebraic closure: normality is preserved,
+and the higher-direct-image hypothesis is preserved by flat base
+change.  The pullback of Picard schemes is a closed immersion
+because $f_*\mathcal O_W=\mathcal O_X$ universally.  Leray gives
+an isomorphism on $H^1(\mathcal O)$ and an injection on
+$H^2(\mathcal O)$.  By Lemma~\ref{lem:formal-picard} the formal Picard functors at the
+identity are isomorphic.
+
+We next prove surjectivity on geometric points.  Let $\mathcal L$
+represent a point of $\operatorname{Pic}^{\tau}_{W/k}(k)$.
+It is numerically trivial.  For a closed point $x\in X$, set
+$A=\mathcal O_{X,x}$ and $W_A=W\times_X\operatorname{Spec}A$.
+This proper map has fibres of dimension at most one and
+$H^1(W_A,\mathcal O_{W_A})=0$.  The degree of $\mathcal L$
+on each integral exceptional curve is zero.  The numerical
+triviality criterion of \cite[Theorem 12.1(i), pp.~220--221]
+{Lipman1969B} gives
+$\mathcal L|_{W_A}\simeq\mathcal O_{W_A}$.
+This trivialization spreads to a neighbourhood of $x$ by finite
+presentation.  Equivalently, $f_*\mathcal L$ is locally free of
+rank one near $x$ and its adjunction pullback is $\mathcal L$.
+Thus these local descents glue, using $f_*\mathcal O_W=\mathcal O_X$,
+to an invertible sheaf $\mathcal N=f_*\mathcal L$ on $X$.
+For each integral curve on $X$, its strict transform on $W$
+shows that $\mathcal N$ has degree zero.  Hence $\mathcal N$
+is numerically trivial and belongs to $\operatorname{Pic}^{\tau}_{X/k}$
+\cite[Theorem 6.3 and Remark 6.19]{Kleiman2005}.
+
+Finally, a closed immersion of finite-type group schemes that
+is an isomorphism on formal completions at the identity has
+zero defining ideal in the identity local ring: completion is
+faithfully flat, or one may use Krull intersection.  It is
+therefore an isomorphism on a neighbourhood of the identity.
+Translation by the points just lifted treats every geometric
+closed point.  The coherent defining ideal is zero everywhere,
+so the immersion is an isomorphism.  Faithfully flat descent
+returns the conclusion over the original field.
+\end{proof}
+
+\begin{theorem}
+\label{thm:surface-stabilization}
+Let $K/k$ be geometrically integral of transcendence degree two,
+and suppose it has a proper geometrically normal model $X_0$.
+There exists a proper geometrically normal modification $X_1\to X_0$
+such that every proper geometrically normal modification $W\to X_1$
+induces an isomorphism
+\[
+ \operatorname{Pic}^{\tau}_{X_1/k}
+       \xrightarrow{\ \sim\ }\operatorname{Pic}^{\tau}_{W/k}.
+\]
+The field $k$ may be imperfect.  This is the weak upper-cone
+formulation and does not assume filteredness of the allowed model
+category.
+\end{theorem}
+\begin{proof}
+Choose a regular proper resolution $\pi:Y\to X_0$, which exists
+for excellent surfaces \cite[Introduction, Theorem, p.~151]
+{Lipman1978}, and put
+\[
+                 \mathcal F=R^1\pi_*\mathcal O_Y.
+\]
+This coherent sheaf is supported on finitely many closed points,
+so it has finite total length.
+
+We need the regular-target vanishing over the original field.  A regular two-dimensional local
+ring is rational by taking its identity resolution.  Thus
+\cite[Definition 1.1 and Proposition 1.2(2), pp.~199--200]
+{Lipman1969B} imply $R^1a_*\mathcal O_Z=0$ for every proper
+birational normal surface $a:Z\to Y$ with $Y$ regular.
+Together with $a_*\mathcal O_Z=\mathcal O_Y$, this makes
+the sheaf $\mathcal F$ independent of a further regular resolution.
+
+For any proper geometrically normal modification $b:X\to X_0$,
+resolve the normalization of the graph of $X\dashrightarrow Y$.
+We obtain a regular surface $Z$ with proper birational maps to
+both $X$ and $Y$.  Leray and the preceding vanishing give a
+canonical injection
+\begin{equation}\label{eq:surface-cover}
+R^1b_*\mathcal O_X\hookrightarrow\mathcal F.
+\end{equation}
+These injections are compatible with domination: two choices of
+$Z$ are compared by a common regular resolution, on which all
+pullback identifications agree.
+
+Choose an allowed $b_1:X_1\to X_0$ for which the total length
+of $R^1(b_1)_*\mathcal O_{X_1}$ is maximal.  Such a maximum
+exists among the integers between zero and the length of
+$\mathcal F$; the identity model is an allowed choice.
+For $g:W\to X_1$ as in the statement, \eqref{eq:surface-cover} and maximality
+make the natural map
+\[
+ R^1(b_1)_*\mathcal O_{X_1}
+       \longrightarrow R^1(b_1g)_*\mathcal O_W
+\]
+an isomorphism.  Every fibre of $b_1$ has dimension at most one,
+so $R^2(b_1)_*\mathcal O_{X_1}=0$
+\cite[Tag 0A4T]{StacksB}.  The low-degree Leray sequence now gives
+\[
+                   (b_1)_*R^1g_*\mathcal O_W=0.
+\]
+The coherent sheaf $R^1g_*\mathcal O_W$ is supported on finitely
+many closed points of $X_1$.  Pushforward is faithful on sheaves
+with such support, so $R^1g_*\mathcal O_W=0$.
+Proposition~\ref{prop:surface-rational-step} applies and proves the claimed isomorphism.
+\end{proof}
+
+\begin{remark}[Low-dimensional scope]\label{rem:surface-low-dimension}
+
+For transcendence degree zero the model is fixed, and for
+transcendence degree one every proper normal model is the unique
+regular proper curve with that function field.  Accordingly the
+weak upper-cone stabilization holds in dimensions at most
+two over arbitrary fields whenever the stipulated models exist.
+If $k$ is not algebraically closed in $K$, we first replace it by
+its finite constant field $k_0\subset K$.  Existence of a
+geometrically normal model makes $k_0/k$ separable.  All marked
+models and their maps are canonically $k_0$-schemes; applying the
+result over $k_0$ and checking the finitely many geometric
+components after an algebraic closure gives the same assertion
+over $k$.
+No common geometrically normal refinement was used: the common
+regular surfaces in the proof were auxiliary objects only.
+\end{remark}
+\section{Geometric normality and incompatible models}
+The examples show exactly why normalized graphs cannot supply cofinality over an imperfect field.
+
+\begin{example}[Two models with no geometrically normal common refinement]\label{ex:nonfiltered}
+The category of marked proper geometrically normal models of a fixed
+function field need not be filtered under domination.  This failure
+already occurs for two smooth projective rational threefolds over an
+imperfect field.  It invalidates a normalized-graph cofinality argument
+in that generality; it does not itself refute a Picard-constancy
+assertion formulated for a nonfiltered category.
+\end{example}
+\begin{proof}
+Let $k=\mathbb F_p(a,b)$, with $a,b$ algebraically independent, and
+let $K=k(x,y,z)$.  Take $X=\mathbb P^2_k\times\mathbb P^1_k$ with
+its standard marking.  Take a second copy $Y$ with the marking given
+on dense affine charts by
+\[
+ (x,y,z)\dashrightarrow (x,y,w),\qquad
+ w=z\frac{x^p-a}{y^p-b}.
+\]
+The inverse multiplies $w$ by $(y^p-b)/(x^p-a)$, so the map is
+birational.  Both models are smooth and projective over $k$.
+Put $f=x^p-a$ and $g=y^p-b$.  On the open where $z,w$ are invertible,
+the closure of the graph has coordinate ring
+\begin{equation}\label{eq:rational-graph}
+R=B[w,w^{-1}],\qquad
+ B=k[x,y,t,t^{-1}]/(y^p-b-t(x^p-a)),\quad t=z/w.
+\end{equation}
+The polynomial in $y$ is irreducible over $k(x,t)$, since
+$b+t(x^p-a)$ is not a $p$-th power: its $t$-derivative is $x^p-a\ne0$.
+Thus these rings are domains.
+
+We verify that $B$, and hence $R$, is regular over $k$.  Where
+$f\ne0$, the derivative of the defining equation with respect to
+$t$ is nonzero, so the hypersurface is smooth.  On $f=0$, its
+quotient is
+\[
+ B/(f)=l[t,t^{-1}],\qquad l=k(a^{1/p},b^{1/p}),\quad [l:k]=p^2.
+\]
+The element $f$ is a nonzerodivisor.  At every prime above $(f)$,
+the local ring modulo $f$ is regular; lifts of its regular parameters,
+together with $f$, generate the maximal ideal in the dimension
+required for regularity.  This proves the assertion.  In particular
+the normalization of the entire graph leaves this open unchanged.
+
+After extending to $\bar k$ and putting
+$u=x-a^{1/p}$ and $v=y-b^{1/p}$, the same open becomes
+\[
+ \bar k[u,v,t,t^{-1},w,w^{-1}]/(v^p-tu^p).
+\]
+At the codimension-one prime $(u,v)$, the local ring has dimension
+one and its maximal ideal needs the two generators $u,v$; the
+relation has degree at least two.  It is not regular, and therefore
+is not normal.  Explicitly, its normalization adjoins $s=v/u$, with
+$s^p=t$, and is $\bar k[u,s,s^{-1},w,w^{-1}]$.
+
+Suppose a proper geometrically normal model $Z$ dominated both
+marked models.  Its map to $X\times_kY$ factors through the graph
+and then through the normalization of the graph, by normality.
+This is a proper birational morphism.  It is an isomorphism over
+an open containing the generic point of the divisor $f=0$ in
+\eqref{eq:rational-graph}, because the target is normal.  Consequently $Z$ has the
+same geometrically nonnormal local open near that divisor,
+contradicting geometric normality.  No common such refinement exists.
+The argument applies to every prime.
+\end{proof}
+
+\begin{proposition}
+\label{prop:elliptic-graph}
+There is a geometrically normal projective integral surface $M$
+over an imperfect field $k$, an elliptic curve $E/k$, and a rational
+map $M\dashrightarrow E$ for which no proper geometrically normal
+modification of $M$ resolves the map.  In particular, the normalization
+of a graph with an abelian target need not be geometrically normal.
+\end{proposition}
+\begin{proof}
+We work in characteristic three and put $k=\mathbf F_3(a)$, where
+$a$ is transcendental.  In $\mathbf P^2_k$ let
+\[
+ E:\quad F:=Y^2Z-X^3+XZ^2=0,\qquad Q:=Y^2+Z^2.
+\]
+The gradient of $F$ is
+$(Z^2,-YZ,Y^2-XZ)$.  Its simultaneous vanishing on $F=0$
+would first give $Z=0$, then $X=0$, then $Y=0$, which is
+impossible in projective space.  Thus $E$ is a smooth plane cubic.
+With origin $[0:1:0]$ it is an elliptic curve.  The divisor
+$E\cap\{Q=0\}$ consists of six distinct geometric points.
+Indeed none lies on $Z=0$, and in the chart $Z=1$ its equations
+are
+\[
+                    y^2+1=0,\qquad x^3-x+1=0.
+\]
+Both polynomials are separable, and their degrees are two and
+three.  The gradients of $F$ and $Q$ are independent at all
+these points: the first has nonzero $X$-component $Z^2$,
+whereas the second has zero $X$-component and nonzero
+$Y$-component $-Y$.
+
+Let $C\subset\mathbf P^3_k$, with coordinates $[X:Y:Z:W]$,
+be the projective cone $F=0$.  Define $M\subset\mathbf P^4_k$
+by
+\begin{equation}\label{eq:elliptic-graph-local}
+F=0,\qquad V^3=aW^3+WQ.
+\end{equation}
+Projection forgetting $V$ is a finite flat map $M\to C$ of
+degree three: on each standard affine chart of $C$ the equation
+for the appropriately scaled $V$ is monic of degree three.
+The projection centre does not meet $M$.
+
+We verify geometric normality directly.  Over an algebraic closure
+$\bar k$, choose $b^3=a$ and write $V'=V-bW$.  The equations
+become
+\[
+                         F=0,\qquad (V')^3=WQ.
+\]
+The coordinate ring of the affine cone over $E_{\bar k}$ is a
+domain, and $WQ$ is not a cube in its rational function field:
+its $W$-adic valuation is one.  Hence the latter equation is
+irreducible over that function field.  Since it is monic, the
+homogeneous coordinate ring of $M_{\bar k}$ is a domain.
+The two displayed equations form a regular sequence, so
+$M_{\bar k}$ is Cohen--Macaulay and in particular satisfies $S_2$.
+
+At a point with $(X,Y,Z)\ne(0,0,0)$, the gradient of $F$ is
+nonzero.  If $Q\ne0$, the $W$-component of the gradient of
+$(V')^3-WQ$ is nonzero, so the two gradients are independent.
+If $Q=0$, we have $Z\ne0$ and $Y\ne0$.  A proportionality
+between the gradients would have proportionality factor zero,
+by their $X$-components; it therefore forces $W=0$ and then
+$V'=0$.  These are precisely the six points just described.
+The remaining possible singular point is
+$[0:0:0:1:0]$.  Thus the geometric singular locus is finite.
+As $M_{\bar k}$ has dimension two, it is regular in codimension
+one.  Serre's criterion now proves that $M$ is geometrically
+normal, as asserted.
+
+For completeness we describe the graph without invoking an
+unspecified resolution.  The incidence variety
+\[
+ Y_0=\{(c,e)\in C\times E:
+              (X,Y,Z)\text{ is proportional to the coordinates of }e\}
+\]
+is a ruled surface over $E$, isomorphic to
+$\mathbf P_E(\mathcal O_E\oplus\mathcal O_E(1))$
+with the quotient convention for projective bundles.  Its map to
+$C$ is an isomorphism away from the cone vertex and contracts
+one section $E_0$ to that vertex.  The displayed incidence
+condition consists of the three $2\times2$ minors, so $Y_0$
+is a closed subscheme of $C\times E$.
+Put
+\[
+                         \Gamma=M\times_CY_0.
+\]
+It is finite flat over $Y_0$ and integral, by the same monic
+generic-field argument used above.  It is a closed subscheme
+of $M\times E$, and is proper birational over $M$.
+
+Near the exceptional section choose a local trivialization of
+$\mathcal O_E(1)$ and a transverse parameter $t$, so that the
+cone coordinates are $t$ times the coordinates on $E$ and
+$W=1$.  The local equation of $\Gamma$ is
+\begin{equation}\label{eq:elliptic-cusp}
+v^3=a+t^2q,
+\end{equation}
+where $q$ represents the section $Q$ in this trivialization.
+The equation $t=0$ cuts out the Cartier divisor
+$D=E_l$, where $l=k(a^{1/3})$.  This is a regular scheme:
+$E_l$ is smooth over the field $l$, including at its closed
+points whose residue fields may be inseparable over $k$.
+Since $t$ is a nonzerodivisor, regularity of the quotient by
+$t$ implies regularity of $\Gamma$ along $D$.  Away from $D$,
+the map $\Gamma\to M$ is an isomorphism.  Therefore $\Gamma$
+is normal everywhere.  We do not claim that it is regular
+at the six other singular points.
+
+Because $\Gamma$ is integral and contains the graph over the
+dense open on which the projection $M\dashrightarrow E$ is
+defined, its closed incidence embedding identifies it with
+the graph closure.  It is already normal, so it is also the
+normalized graph.
+
+After extension to $\bar k$, the local equation at the generic
+point of the reduced exceptional divisor is
+\[
+            s^3=t^2q,\qquad q\in\bar k(E)^\times,
+            \quad s=v-b.
+\]
+Its local ring at $(s,t)$ is a one-dimensional local domain
+of embedding dimension two, hence is not a discrete valuation
+ring and is not normal.  One can also see the defect explicitly:
+$h=s^2/t$ is integral because $h^3=tq^2$, and
+$t=h^3/q^2$, $s=h^2/q$.  The cusp ring has value semigroup
+generated by two and three, whereas $h$ has value one, so
+$h$ does not belong to it.
+
+Finally, suppose a proper geometrically normal modification
+$N\to M$ resolved the rational map to $E$.  The resulting
+map $N\to M\times E$ factors through the graph $\Gamma$;
+it is proper and birational.  At the generic point of the
+$k$-divisor $D$, the scheme $\Gamma$ is regular of dimension
+one.  A proper birational morphism between normal integral
+schemes is an isomorphism over a neighbourhood of such a
+codimension-one point.  Thus an open neighbourhood in $N$
+would be isomorphic to an open neighbourhood of that point
+in $\Gamma$.  After passage to $\bar k$ this neighbourhood
+contains the nonnormal codimension-one ring just computed,
+contrary to geometric normality of $N$.
+
+\end{proof}
+
+\begin{remark}[What this counterexample resolves]\label{rem:graph-obstruction}
+
+The ordinary normal graph always exists, and over a perfect
+field its normality is geometric normality.  The extra hypothesis
+that the target is an abelian variety does not provide this
+conclusion over an imperfect field.  Thus the proposed abelian
+graph construction cannot be assumed to produce a geometrically
+normal model over the original imperfect field, even when its
+target is an abelian variety.
+This proposition is not a counterexample to weak upper-cone
+Picard stabilization; indeed Theorem~\ref{thm:surface-stabilization} proves that weak assertion for
+the surface in \eqref{eq:elliptic-graph-local}.
+\end{remark}
+
+\begin{theorem}
+\label{thm:noncofinal}
+There is an imperfect field $k$ of characteristic $3$, a regular
+function field $K/k$ of transcendence degree three, and two proper
+geometrically normal models $G_1,G_2$ of $K/k$ with the following
+property.  For every proper geometrically normal modification
+$W\to G_i$, the geometric reduced identity component of
+$\operatorname{Pic}_{W/k}$ is isomorphic to an elliptic curve
+$E_i$.  The curves $E_1$ and $E_2$ are not geometrically isogenous.
+
+Consequently there is no domination-cofinal collection of the
+proper geometrically normal models of $K/k$ on which all the
+$\operatorname{Pic}^{\tau}$ are isomorphic to one fixed group
+scheme.  In particular a constant cofinal Picard diagram, with
+comparison maps given by birational pullback, does not exist.
+This does not refute the weak upper-cone formulation.
+\end{theorem}
+
+\begin{proof}
+We give the construction and the Picard comparison separately.
+
+\par\smallskip\noindent\textbf{The two elliptic factors and the generic section.}\quad
+Over $\mathbf F_3$ put
+\[
+ E_1:\ y^2=x^3-x,\qquad
+ E_2:\ y^2=x^3+x^2+1,
+ \qquad A=E_1\times E_2.
+\]
+Both plane cubics are smooth.  Write
+$L=\mathcal O_{E_1}(1)\boxtimes\mathcal O_{E_2}(1)$.
+This gives a projectively normal Segre embedding of $A$.
+For completeness, each cubic section ring is its normal
+homogeneous hypersurface coordinate ring: the affine cone is
+regular off its vertex and satisfies $S_2$.  Their Segre product
+is normal, since it is the invariant subring of their normal
+tensor product for the action having weights $1$ and $-1$.
+It is generated in degree one.  These arguments remain valid
+after every field extension.
+
+On each plane cubic, the six quadratic monomials
+$X^2,XY,XZ,Y^2,YZ,Z^2$ form a basis of
+$H^0(E_i,\mathcal O_{E_i}(2))$.  Let
+$q_1,\ldots,q_{36}$ be their pairwise external products,
+a basis of $H^0(A,L^2)$, and set
+\[
+ k=\mathbf F_3(a,c_1,\ldots,c_{36}),\qquad
+ Q=\sum_{r=1}^{36}c_rq_r,
+ \qquad l=k(a^{1/3}),
+\]
+where all the displayed variables are algebraically independent.
+The divisor of $Q$ on $A_k$ is geometrically smooth.  One can
+check the generic-section assertion directly: very ampleness of
+$L^2$ makes vanishing of the value and the two first derivatives
+at a geometric point three independent linear conditions on a
+section.  The incidence of singular sections thus has dimension
+at most $34$ in the product with the $35$-dimensional projective
+linear system.  Its image is closed because $A$ is proper, and
+does not contain the generic section.  The integer $36$ follows
+from $h^0(E_i,\mathcal O_{E_i}(2))=6$ and the product formula.
+
+\par\smallskip\noindent\textbf{The cone and its purely inseparable triple cover.}\quad
+Let $C$ be the projective cone over $(A_k,L)$, with cone coordinate
+$W$ and vertex $o$.  Its homogeneous coordinate ring is
+$S_A[W]$, where $S_A=\bigoplus_{n\ge0}H^0(A_k,L^n)$.
+Define
+\begin{equation}\label{eq:threefold-cover}
+M=\operatorname{Proj}
+ \frac{S_A[W,V]}{(V^3-aW^3-WQ)}.
+\end{equation}
+Forgetting $V$ gives a finite flat map $M\to C$ of degree three,
+with algebra
+$\mathcal O_C\oplus\mathcal O_C(-1)\oplus\mathcal O_C(-2)$.
+The unique point of $M$ over $o$ has residue field $l$; denote it
+by $P$.
+
+The threefold $M$ is geometrically integral and geometrically
+normal.  Indeed, after adjoining $a^{1/3}$, the change
+$V'=V-a^{1/3}W$ gives $V'^3=WQ$.  In the function field of the
+cone the right side is not a cube, as its order in the variable
+$W$ is one.  This proves geometric integrality.
+The cone is geometrically normal and hence geometrically $S_2$;
+the finite flat triple cover has zero-dimensional
+Cohen--Macaulay fibres, so $M$ is geometrically $S_2$.
+Away from its vertex $o$, the cone $C$ is smooth.  Over this open
+set the only singularities
+of the displayed equation after an algebraic closure occur at
+$W=V'=Q=0$.  Since $Q=0$ is smooth on the surface $A$, this is
+a curve, of codimension two in $M$; the point $P$ has codimension
+three.  Thus the geometric $R_1$ condition also holds, and
+Serre's criterion proves geometric normality.  The commutative
+algebra inputs for $S_2$ under field extension and flat maps are
+\cite[Tags 045M, 0339 and 031S]{StacksB}.
+
+\par\smallskip\noindent\textbf{The normal graph and its bad divisor.}\quad
+Let $p:R\to A_k$ be the ruled resolution of the cone, with
+exceptional section $D_0$ of normal bundle $L^{-1}$, and let
+$\rho:R\to C$ be the contraction.  Put
+$H=\rho^*\mathcal O_C(1)$, so that $H=D_0+p^*L$.
+Form the finite flat pullback
+\[
+                    \Gamma=M\times_C R.
+\]
+The incidence description of the ruled resolution embeds
+$R$ as a closed subscheme of $C\times A_k$; hence $\Gamma$
+is a closed subscheme of $M\times A_k$.
+It is integral and isomorphic to $M$ away from $P$.
+Its exceptional divisor is
+\[
+                       D=A_l.
+\]
+Locally along $D_0$, with parameter $t$ normal to the section
+and a trivialization $q$ of $Q$, its equation is
+\begin{equation}\label{eq:abelian-graph-local}
+v^3=a+t^2q.
+\end{equation}
+The quotient by $t$ is the regular scheme $A_l$.
+Since $t$ is a nonzerodivisor, this shows that $\Gamma$ is
+regular at every point of $D$.  Away from $D$ it is the normal
+scheme $M\setminus\{P\}$.  Thus $\Gamma$ is normal, and its
+closed incidence embedding identifies it with the normal graph
+of the rational map $M\dashrightarrow A_k$.
+
+It is not geometrically normal.  At the generic point of
+$D_{\bar k}$, equation \eqref{eq:abelian-graph-local} becomes
+\[
+                    v'^3=t^2q,\qquad q\ne0.
+\]
+This is a one-dimensional local domain of embedding dimension
+two.  It is therefore not a discrete valuation ring and is not
+normal.  A proper birational morphism between normal schemes is
+an isomorphism over a neighbourhood of each codimension-one
+point of the target.  Consequently no geometrically normal
+proper model over $M$ can resolve $M\dashrightarrow A_k$:
+such a resolution would factor through its closed graph
+$\Gamma$ and would retain this geometrically nonnormal
+codimension-one local ring.  The same obstruction persists
+after every finite separable extension of $k$, because
+$a^{1/3}$ remains outside such an extension.
+
+\par\smallskip\noindent\textbf{Two geometrically normal partial graphs.}\quad
+For $i=1,2$, let $G_i$ be the normalization of the image of
+\[
+       \Gamma\longrightarrow M\times E_i,
+\]
+where the second component is the appropriate projection of
+$A=E_1\times E_2$.  Normality of $\Gamma$ gives a proper
+birational map $r_i:\Gamma\to G_i$.  Off $D$ it is an
+isomorphism.  It contracts $D=A_l$ onto the curve $(E_i)_l$;
+its fibres on $D$ are the other elliptic factor over $l$.
+Indeed, the reduced image curve in $G_i$ is finite over
+$(E_i)_l$, while the projection $A_l\to(E_i)_l$ has direct
+image of its structure sheaf equal to $\mathcal O_{(E_i)_l}$.
+Its Stein factorization therefore forces this finite
+intermediate curve to be $(E_i)_l$ itself.
+In particular $G_i\to M$ has no
+exceptional divisor.
+
+Every codimension-one point of $G_i$ therefore has a
+neighbourhood isomorphic to an open of $\Gamma\setminus D$,
+which is geometrically normal.  Thus $G_i$ is geometrically
+$R_1$.  It is geometrically $S_2$ because it is normal:
+field extensions have Cohen--Macaulay fibres, and $S_2$
+ascends by the cited flat-map criterion.  Its function field
+is the regular extension $k(M)/k$, so its geometric generic
+fibre is integral.  Serre's criterion now proves that both
+$G_i$ are geometrically normal.  They are projective, being
+finite over closed subvarieties of $M\times E_i$.
+
+\par\smallskip\noindent\textbf{The connected Picard scheme of the graph.}\quad
+For the degree-three map $\pi:\Gamma\to R$ we have
+\[
+ \pi_*\mathcal O_\Gamma
+ =\mathcal O_R\oplus\mathcal O_R(-H)\oplus\mathcal O_R(-2H).
+\]
+The projective-bundle calculation gives
+\[
+ p_*\mathcal O_R=\mathcal O_A,\quad R^1p_*\mathcal O_R=0,
+ \qquad Rp_*\mathcal O_R(-H)=0,
+\]
+and
+\[
+ p_*\mathcal O_R(-2H)=0,\qquad
+ R^1p_*\mathcal O_R(-2H)=L^{-1}.
+\]
+The last identity also follows from relative duality, since
+$\omega_{R/A}=\mathcal O_R(-2H)\otimes p^*L$.
+As $H^0(A,L^{-1})=0$, we conclude that
+\[
+ H^1(\Gamma,\mathcal O_\Gamma)=H^1(A,\mathcal O_A),
+ \qquad h^1(\Gamma,\mathcal O_\Gamma)=2.
+\]
+The map $\Gamma\to A$ has universal direct image of its
+structure sheaf equal to $\mathcal O_A$, so pullback embeds
+$A^\vee$ as a closed subgroup of $\operatorname{Pic}^0_{\Gamma/k}$.
+This subgroup has dimension two, equal to the tangent dimension
+of the ambient connected group scheme.  The latter is therefore
+smooth of dimension two and equals $A^\vee$.
+
+We also need a regular birational model with the same connected
+Picard scheme.  The singularities of $\Gamma$ off $D$ are
+\'etale locally the product of the surface
+$xy=z^3$ with a smooth curve: replace $q$ locally by
+$q+aW^2$ before using the equation.  Blowing up its reduced singular
+locus resolves these singularities.  On the three charts of
+the blowup of $(x,y,z)$ the strict transforms are respectively
+$y_1=xz_1^3$, $x_1=yz_1^3$, and $z=x_1y_1$, hence smooth.
+The exceptional surface-resolution fibre is a chain of two
+projective lines of self-intersection $-2$.
+For its reduced union $E$, the restriction of
+$\mathcal O_E(-nE)$ has degree $n$ on each component for
+$n\ge0$.  The normalization exact sequence at their one
+intersection gives $H^1(E,\mathcal O_E(-nE))=0$.
+Induction on infinitesimal neighbourhoods and formal functions
+give $R^1$ of this surface resolution equal to zero; flat and
+\'etale base change give the same conclusion for the local
+products.  We thus obtain a proper regular model
+$s:Y\to\Gamma$, unchanged near $D$, with
+$R^1s_*\mathcal O_Y=0$.  Consequently
+\begin{equation}\label{eq:regular-model-picard}
+\operatorname{Pic}^0_{Y/k}=A^\vee
+\end{equation}
+by the same tangent-dimension argument.
+
+Pullback along $r_i$ is a closed immersion of Picard schemes.
+Its image in $\operatorname{Pic}^0_\Gamma=A^\vee$ contains
+$E_i^\vee$, because $G_i$ maps to $E_i$.  On the other hand,
+its restriction to every contracted fibre of
+$A_l\to(E_i)_l$ is trivial.  On $A^\vee$ this condition is
+exactly the vanishing of the other projection, after the
+faithfully flat extension $l/k$.  It follows scheme-theoretically
+that
+\begin{equation}\label{eq:partial-graph-picard}
+\operatorname{Pic}^0_{G_i/k}=E_i^\vee.
+\end{equation}
+
+\par\smallskip\noindent\textbf{Every permitted domination stays on its elliptic branch.}\quad
+Let $W\to G_i$ be any proper geometrically normal modification.
+Take the normalization $T$ of the main graph between $W$ and
+the fixed regular model $Y$.  The map $T\to Y$ has normal
+source and regular target, so Theorem~\ref{thm:regular-target} identifies
+$\operatorname{Pic}^{\tau}_T$ with
+$\operatorname{Pic}^{\tau}_Y$.  Pullback from $W$ is a closed
+immersion.  We obtain compatible closed immersions
+\begin{equation}\label{eq:elliptic-branch}
+E_i^\vee\ \subseteq\ \operatorname{Pic}^0_{W/k}
+              \ \subseteq\ A^\vee.
+\end{equation}
+Suppose the middle group has dimension two.  A closed subgroup
+of the abelian surface with that dimension and connected
+underlying space is the whole abelian surface.  Hence the
+second immersion is an isomorphism over $k$.
+
+To turn this equality into the needed morphism, we may make a
+finite separable field extension and choose a rational point
+in the common smooth birational locus of $T,Y,W$.  Their
+Albanese torsors then acquire compatible origins.  For proper
+geometrically integral schemes the Albanese variety is dual to
+the maximal abelian subvariety of the Picard scheme
+\cite[Theorem 3.2 and Remark 3.3, pp.~807--808]{C_ACMV2026}.
+The two pullback isomorphisms to
+$\operatorname{Pic}^0_T=A^\vee$ therefore dualize to
+isomorphisms of Albanese varieties.  The morphism
+$T\to Y\to A$ factors through a morphism $W\to A$, up to
+the translation fixed by the chosen origin.  This extends the
+original rational map $M\dashrightarrow A$ on $W$.
+It contradicts the bad-divisor obstruction, which survives
+this separable extension.  Thus the middle group in \eqref{eq:elliptic-branch}
+has dimension one.  After an algebraic closure its reduced
+identity component is exactly $E_i^\vee$.
+
+\par\smallskip\noindent\textbf{A second argument through the generic curve.}\quad
+There is also a direct bound for the Albanese dimension that
+does not require the regular model $Y$ or its Picard calculation.
+Let $W$ be any proper geometrically normal model mapping to $M$.
+After a finite separable extension, choose a point in its smooth
+locus and write $b:W\to B$ for the pointed Albanese map.
+For this proper geometrically integral scheme, Albanese formation
+commutes with field extension and $B^\vee$ is the maximal abelian
+subvariety of its Picard scheme
+\cite[Theorem 3.2 and Remark 3.3]{C_ACMV2026}.
+In particular, $\dim B$ is the dimension of the geometric reduced
+identity component.  The bad divisor of $\Gamma$ persists under
+the chosen separable extension.
+
+Put $F=k(A)$.  The generic fibre of $\Gamma\to A$ is the proper
+regular curve
+\[
+ V^3-aW^3-W\lambda^2q=0
+ \quad\text{in }\mathbf P^2_F,
+ \qquad q\in F^\times.
+\]
+On $\lambda=1$ its derivative with respect to $W$ is $-q$.
+Its unique point on $\lambda=0$ has the discrete valuation ring
+computed above.  Thus the curve is regular.  After adjoining
+$a^{1/3}$, write $U=V-a^{1/3}W$; on $\lambda=1$ the equation is
+$W=U^3/q$.  Its geometric normalization is therefore
+$\mathbf P^1$.
+
+The rational map $\Gamma\dashrightarrow W\to B$ extends over
+this regular generic curve by properness.  Its composite with
+the geometric normalization is constant, because every morphism
+from $\mathbf P^1$ to an abelian variety is constant
+\cite[Chapter I, Proposition 3.9, pp.~19--20]{MilneAV2008}.
+The generic curve is geometrically integral and has field of
+global functions $F$, so this constant map descends to an
+$F$-point of $B$.  Hence the rational map factors through
+$A\dashrightarrow B$.  Weil's extension theorem and rigidity
+make this a morphism $a_B:A\to B$ which is a homomorphism
+followed by a translation
+\cite[Chapter I, Theorem 3.2 and Corollary 3.7, pp.~17--19]{MilneAV2008}.
+Its image contains $b(W)$: it contains its dense rational image
+and is closed, since $A$ is proper.  The pointed Albanese image
+contains the origin, so this translated abelian subvariety is
+a subgroup of $B$.  Since $b(W)$ generates $B$, the map $a_B$
+is surjective and $\dim B\leq2$.
+
+If $\dim B=2$, then $a_B$ is finite and surjective.  The rational
+map $r:W\dashrightarrow A$ satisfies $a_Br=b$ and gives a
+generic section of $W\times_B A\to W$.  Such a section extends
+over a normal integral scheme: on an affine normal ring every
+element of the finite algebra maps to an element of its fraction
+field integral over that ring, and hence lies in the ring.
+The extension gives a morphism $W\to A$.  Together with $W\to M$
+it factors through the normal graph $\Gamma$, contradicting its
+bad divisor.  Thus $\dim B\leq1$.
+For $W\to G_i$, pullback from $E_i$ has one-dimensional abelian
+image: the proper map $W\to E_i$ has geometrically integral
+generic fibre, as its function field after algebraic closure is
+$\bar k(E_1\times E_2)(U)$.  Its Stein factorization therefore
+has trivial finite part, so this pullback is a closed immersion.
+The geometric reduced identity component must again be
+$E_i^\vee$.  This proves the same branch conclusion by the
+generic curve and a finite lifting argument.
+
+\par\smallskip\noindent\textbf{The two branches cannot have one constant value.}\quad
+We finish by checking the distinction between the elliptic
+curves without an unverified Hasse-invariant calculation.
+The chord-and-tangent law
+\cite[Chapter I, Section 3, Theorem 3.1, pp.~25--27]{MilneEC2021B}
+says that a finite point of a smooth plane cubic is killed by
+$3$ precisely when its tangent is a flex.  For
+$y^2=x^3+a_2x^2+a_4x+a_6$ in characteristic three and $y\ne0$,
+substitution of the tangent line shows that this condition is
+$m^2=a_2$, where $m$ is its slope.  On $E_1$ we have
+$a_2=0$ and $m=-1/(2y)\ne0$, so there is no such finite point;
+the points with $y=0$ are of order two.  On $E_2$ we have
+$m=x/y$, so the flex condition gives $y^2=x^2$, hence
+$x^3+1=0$.  The two solutions are $(-1,1)$ and $(-1,-1)$.
+Thus
+\[
+ \#E_1[3](\bar k)=1,\qquad \#E_2[3](\bar k)=3.
+\]
+Surjectivity of multiplication by $3$ on geometric points
+gives respectively $1$ and $3^r$ points killed by $3^r$.
+If the two curves were isogenous, dualizing if necessary would
+give an isogeny $E_2\to E_1$.  It would kill every geometric
+$3^r$-torsion point of $E_2$, placing $3^r$ distinct points in
+one fixed finite kernel for every $r$, which is impossible.
+The two curves are not geometrically isogenous.
+
+Finally, a domination-cofinal collection must contain a model
+dominating $G_1$ and a model dominating $G_2$.  An isomorphism
+between their $\operatorname{Pic}^{\tau}$ would induce an
+isomorphism of their geometric reduced identity components,
+contradicting the preceding calculation.  This proves the
+asserted failure of the strong cofinal-diagram formulation.
+\end{proof}
+
+\begin{remark}[Scope]\label{rem:branch-scope}
+
+We have not asserted that the entire torsion Picard group is
+constant on either upper cone.  Finite infinitesimal subgroup
+schemes in the other elliptic factor may still occur in
+\eqref{eq:elliptic-branch}.  The reduced identity components already distinguish
+the two cofinal requirements and suffice for the counterexample.
+\end{remark}
+
+\subsection{The rank formula and its characteristic restriction}
+The familiar prime-to-characteristic formula has a different scope from control of the full Picard scheme.
+
+\begin{proposition}[The prime-to-characteristic rank formula]\label{prop:tate-rank}
+Let $X$ be proper and geometrically normal over an algebraically
+closed field of characteristic $p>0$, and let
+$A=(\operatorname{Pic}^{0}_{X/k})_{\mathrm{red}}$, of dimension
+$a$.  For every prime $\ell\ne p$,
+\begin{equation}\label{eq:tate-rank}
+\operatorname{rank}_{\mathbb Z_\ell}T_\ell A
+ =2a
+ =\dim_{\mathbb Q_\ell}H^1_{\mathrm{\acute et}}
+       (X,\mathbb Q_\ell).
+\end{equation}
+The analogous assertion with $\ell=p$ is false.
+\end{proposition}
+\begin{proof}
+Multiplication by $\ell^r$ on the abelian variety $A$ is finite
+\'etale of degree $\ell^{2ra}$, giving
+$A[\ell^r](k)\simeq(\mathbb Z/\ell^r)^{2a}$
+\cite[Tag 03RP]{StacksB}.  The Kummer
+sequence, and divisibility of $k^\times$, identify
+$H^1_{\mathrm{\acute et}}(X,\mu_{\ell^r})$ with
+$\operatorname{Pic}(X)[\ell^r]$.  The torsion subgroup of the N\'eron--Severi group is
+finite
+\cite[Remark 6.19]{Kleiman2005}; passage to the
+Tate module removes that finite component group.  These
+observations give \eqref{eq:tate-rank}, up to the usual Tate twist, which
+does not affect rank or dimension.
+
+For a completely explicit characteristic two example take
+the smooth plane cubic
+$E: y^2+y=x^3$ with the point at infinity as identity over
+$\bar{\mathbb F}_2$.  Its inverse map is
+$(x,y)\mapsto(x,y+1)$, so no affine point equals its inverse.
+Consequently $E[2](\bar{\mathbb F}_2)=\{0\}$, and by induction
+$E[2^r](\bar{\mathbb F}_2)=\{0\}$ for every $r$.
+The $2$-adic Tate module is zero, whereas $2\dim E=2$.
+Smoothness follows directly from the homogeneous equation
+$Y^2Z+YZ^2=X^3$: its partial derivatives in characteristic
+two are $X^2,Z^2,Y^2$, with no simultaneous projective zero.
+This supplies a smooth proper normal counterexample to the
+uncorrected formula.  The displayed calculation proves the assertion over the algebraic closure.
+\end{proof}
+\section{Stabilization over an arbitrary field}
+\label{sec:arbitrary-fields}
+
+Throughout this section $k$ has characteristic $p>0$.
+A permitted modification is a proper birational morphism between
+proper geometrically normal models of the specified function field.
+Normal graphs used to compare such models need not themselves be
+geometrically normal.  We will use them to define homomorphisms of
+Picard schemes, but will only choose permitted modifications as the
+successive models in the stabilization argument.
+
+\subsection{Tori, abelian subgroups, and finite exponents}
+
+\begin{proposition}\label{lem:no-torus-exponent}
+The following assertions hold.
+\begin{enumerate}
+\item If $Y$ is a proper normal $k$-variety, then
+$\operatorname{Pic}^{\tau}_{Y/k}\times_k\overline{k}$ contains
+no nontrivial torus.
+\item Let $H$ be a commutative $k$-group scheme of finite type
+containing no geometric torus.  There is a largest abelian
+subvariety $A_H\subset H$, and $H/A_H$ is killed by a positive
+integer.  For all sufficiently large $r$,
+\[
+ A_H=\operatorname{im}\bigl([p^r]:H^0\longrightarrow H^0\bigr),
+\]
+where the image is the scheme-theoretic image.
+\item If $l/k$ is finite and $P$ is a proper commutative
+$l$-group scheme of finite type, then
+$\operatorname{Res}_{l/k}P$ is a finite-type $k$-group scheme
+containing no geometric torus.  In particular, assertion
+\textup{(2)} applies to its closed subgroup schemes.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Put $\Omega=\overline{k}$.  To prove (1), let
+$X=Y_\Omega$ and let
+\[
+ \nu:Z=(X_{\mathrm{red}})^{\mathrm{norm}}\longrightarrow X.
+\]
+Normalization is finite here.  Moreover, normalization of the
+reduction after an arbitrary field extension of a normal variety
+is a universal homeomorphism
+\citep[Lemma 2.2(2)]{Tanaka2015D}.  Thus $\nu$ is a finite
+universal homeomorphism.  Its kernel on structure sheaves is
+nilpotent, so a power of absolute Frobenius factors through it:
+there are $e\geq 0$ and a morphism $\sigma:X\to Z$ with
+\[
+ \nu\sigma=F_X^e,\qquad \sigma\nu=F_Z^e
+\]
+\citep[Corollary 20]{Kelly2018D}.  The morphism $\sigma$ is
+$F_\Omega^e$-semilinear.
+
+We check the induced Picard kernel on all parameter schemes.
+An element of
+$\ker(\nu^*: \operatorname{Pic}_{X/\Omega}\to
+\operatorname{Pic}_{Z/\Omega})$ is, fppf locally on a parameter
+$T$, represented by a line bundle $\mathcal L$ on $X_T$ whose
+pullback to $Z_T$ comes from $T$.  The semilinear maps $\sigma$
+and $F_T^e$ define a morphism $X_T\to Z_T$ whose composite
+with $\nu_T$ is $F_{X_T}^e$.  Hence
+$\mathcal L^{\otimes p^e}$ comes from $T$.  The entire fppf
+kernel is therefore killed by $p^e$.
+
+The normal proper $\Omega$-scheme $Z$ has proper
+$\operatorname{Pic}^{\tau}$: its identity component is proper,
+and its torsion component is a finite union of translates of
+that component \citep[Theorem 5.4 and Remarks 5.6, 6.19]{Kleiman2005}.
+A homomorphism from a torus to a proper algebraic group is zero,
+since its image is a torus quotient and is proper.  Thus every
+torus in $\operatorname{Pic}^{\tau}_{X/\Omega}$ lies in the
+$p^e$-killed kernel of $\nu^*$.  Multiplication by $p^e$ is
+surjective on a torus, so that torus is trivial.  Picard base
+change proves (1).
+
+For (2), consider
+\[
+ H_r=\operatorname{im}([p^r]:H^0\longrightarrow H^0).
+\]
+The homomorphism theorem identifies a group homomorphism onto
+its scheme-theoretic image as faithfully flat
+\citep[Theorem 5.39]{MilneAG2022B}.
+The closed subgroups $H_r$ form a descending chain.  Their
+defining ideal sheaves form an ascending chain in the
+noetherian scheme $H^0$, so the chain stabilizes, say at $K$.
+It follows that $[p]:K\to K$ is faithfully flat.
+Scheme-theoretic images commute with field extension, so these
+properties remain true over $\Omega$.
+
+The reduction $(K_\Omega)_{\mathrm{red}}$ is a smooth connected
+subgroup.  The quotient
+\[
+ Q=K_\Omega/(K_\Omega)_{\mathrm{red}}
+\]
+is finite and infinitesimal.  It is killed by a power of $p$.
+Indeed, its augmentation ideal $I$ is nilpotent and
+$[p]^*I\subset I^2$, because the differential of multiplication
+by $p$ is zero.  Iteration sends $I$ into $I^{2^a}$, which is
+zero for sufficiently large $a$.  But $[p]$ is faithfully flat
+on $Q$, and a faithfully flat zero endomorphism of a group
+scheme forces that group to be trivial.  Thus $K_\Omega$ is
+smooth.
+
+The Barsotti--Chevalley theorem over $\Omega$ gives
+\[
+ 0\longrightarrow U\longrightarrow K_\Omega
+   \longrightarrow B\longrightarrow 0,
+\]
+with $U$ smooth connected affine and $B$ an abelian variety
+\citep[Theorem 8.27]{MilneAG2022B}.  The absence of a torus
+implies that $U$ is unipotent.  It is killed by some $p^a$:
+embed it in upper triangular unipotent matrices and choose
+$p^a$ at least the matrix size.  Thus $[p^a]$ on $K_\Omega$
+factors through $B$.  Since it is surjective, $K_\Omega$ is
+proper.  Smoothness and properness descend to $K$, which is
+therefore an abelian variety over $k$.
+
+Every abelian subvariety $A\subset H$ lies in $H^0$ and
+satisfies $[p^r]A=A$.  Hence $A\subset H_r$ for every $r$,
+and $K$ is the largest such subvariety.  Finally $H/H^0$ is
+finite \'etale.  If $c$ kills this quotient and $r$ is a stable
+index, then $[cp^r]H\subset K$.  This proves (2), including
+the infinitesimal structure and the components of $H$.
+
+For (3), finite restriction of scalars is representable for
+quasi-projective schemes, and algebraic groups over a field
+are quasi-projective; see \citet[Section 2i]{MilneAG2022B}.
+Write
+\[
+ l\otimes_k\Omega=\prod_\sigma A_\sigma,
+\]
+where $A_\sigma$ is an Artin local $\Omega$-algebra with
+residue field $\Omega$ and maximal ideal $J_\sigma$.
+Reduction gives
+\[
+ (\operatorname{Res}_{l/k}P)_\Omega
+   \longrightarrow\prod_\sigma P\otimes_{l,\sigma}\Omega.
+\]
+Its kernel is killed by one $p$-power.  To verify this, fix
+one factor $A=A_\sigma$, with ideal $J$.  On a test
+$\Omega$-algebra $S$, a kernel point is an $S\otimes_\Omega A$
+point reducing to the identity modulo $S\otimes_\Omega J$.
+It lies in an affine neighbourhood of the identity.  On the
+formal algebra along the identity section, $[p]^*$ sends the
+augmentation ideal into its square.  Thus $[p]$ sends a
+congruence modulo $J^a$ to a congruence modulo $J^{2a}$.
+Choosing $e$ with $J^{2^e}=0$ kills every such kernel point,
+uniformly for all $S$.  Taking one exponent for the finitely
+many factors proves the assertion as a group-scheme assertion.
+The argument requires neither smoothness of $P$ nor
+surjectivity of reduction.
+
+A geometric torus in the restriction of scalars maps trivially
+to the proper product on the right.  It would therefore lie
+in a group killed by a power of $p$, which is impossible
+unless it is trivial.  Closed subgroup schemes inherit the
+same exclusion.
+\end{proof}
+
+\subsection{Picard sheaves with finite constants}
+
+\begin{lemma}[Local triviality along a finite morphism]
+\label{lem:finite-algebra-generators}
+Let $T'\to T$ be finite locally free, and let $\mathcal M$
+be an invertible sheaf on $T'$.  There is a smooth surjective
+cover $S\to T$ such that $\mathcal M|_{T'\times_T S}$ is
+trivial.
+\end{lemma}
+
+\begin{proof}
+In fact, Zariski locally on $T$ the sheaf $\mathcal M$ is
+trivial on the whole inverse image.  This is the more general
+finite-morphism statement of \citet[Lemma 31.18.1,
+Tag 0BUT]{StacksB}.
+The disjoint union of these open neighbourhoods is the
+required smooth surjective cover.
+\end{proof}
+
+\begin{lemma}\label{lem:finite-constants-picard}
+Let $l/k$ be finite, and let $Z/l$ be proper and geometrically
+integral with a nonempty smooth open subscheme.  There is a
+canonical isomorphism of full fppf Picard sheaves
+\[
+ \operatorname{Pic}_{Z/k}\simeq
+ \operatorname{Res}_{l/k}\operatorname{Pic}_{Z/l}.
+\]
+\end{lemma}
+
+\begin{proof}
+Choose a nonempty affine smooth open $U\subset Z$.  Its
+restriction of scalars $S=\operatorname{Res}_{l/k}U$ is smooth
+and surjective over $k$.  Finite locally free restriction of
+scalars preserves formal smoothness and finite presentation.
+For surjectivity, extend to an algebraic closure.  The
+constant algebra becomes a product of Artin local algebras;
+a point of each nonempty smooth geometric fibre lifts through
+its nilpotent thickening.  Thus $S$ has a point over the
+algebraic closure.  The universal point supplies a section of
+$Z_{S_l}\to S_l$.
+
+The natural map from the left-hand Picard sheaf to the
+right-hand one is induced by regarding a line bundle modulo
+pullbacks from $T$ as a line bundle modulo pullbacks from
+$T_l=T\times_k l$.  We construct its inverse locally for the
+fppf topology on $T$.  After replacing $T$ by $T\times_k S$,
+the section just constructed permits rigidification of line
+bundles over $T_l$.  Since
+$\mathcal O_{T_l}\simeq (Z_{T_l}\to T_l)_*\mathcal O_{Z_{T_l}}$
+universally, a rigidified line bundle has no nontrivial
+rigidified automorphism.  Local representatives of a relative
+Picard class therefore descend effectively to a line bundle
+on $Z_{T_l}$.
+
+Two such representatives differ by a line bundle from $T_l$.
+Lemma~\ref{lem:finite-algebra-generators} makes that line
+bundle trivial after an fppf cover of $T$.  Sending a
+representative to its $k$-relative Picard class is consequently
+well-defined as a map of sheaves, and is inverse to the
+natural map.  This proves the full-sheaf assertion; no
+assertion about commuting $\operatorname{Pic}^{\tau}$ with
+inseparable restriction of scalars is required.
+\end{proof}
+
+\subsection{Equivariant alterations and abelian torsors}
+
+\begin{lemma}\label{lem:equivariant-alteration}
+Let $K/k$ be a finitely generated regular extension and let
+$X$ be a proper geometrically normal model.  There exist a
+finite field extension $l/k$, a smooth projective geometrically
+integral $l$-scheme $Y$, a proper generically finite
+$k$-morphism $Y\to X$, and a finite group $\Gamma$ acting on
+this morphism, such that $\Gamma$ preserves $l$, acts
+semilinearly on $Y/l$, and
+\[
+ L=k(Y),\qquad K'=L^\Gamma,
+ \qquad K'/K\text{ is finite purely inseparable}.
+\]
+Moreover, $l_0=l^\Gamma$ is finite purely inseparable over $k$,
+and $l/l_0$ is finite Galois for the effective action of
+$\Gamma$ on $l$.
+\end{lemma}
+
+\begin{proof}
+Over $k^{\mathrm{perf}}$, apply the regular Galois alteration
+theorem to $X\times_k k^{\mathrm{perf}}$, after a projective
+birational modification if necessary.  We use the definition
+of Galois alteration in Situation 5.3 and the construction in
+Theorem 5.13 and Corollary 5.15 of \citet{deJong1997};
+projectivity is retained in Theorem 5.9 and Proposition 5.11.
+We obtain a regular projective integral $\widetilde Y$ with
+a finite group $\Gamma$ whose invariant function field is
+purely inseparable over $Kk^{\mathrm{perf}}$.
+
+The scheme $\widetilde Y$ is smooth because the field is
+perfect.  Its algebraic constant field $\widetilde l$ is
+finite separable over $k^{\mathrm{perf}}$, and
+$\widetilde Y$ is geometrically integral over $\widetilde l$.
+The group preserves $\widetilde l$, and
+$\widetilde l^\Gamma=k^{\mathrm{perf}}$.  Indeed, an
+invariant algebraic constant lies in a purely inseparable
+extension of $Kk^{\mathrm{perf}}$ and is separable over
+$k^{\mathrm{perf}}$; regularity of
+$Kk^{\mathrm{perf}}/k^{\mathrm{perf}}$ forces it to belong
+to $k^{\mathrm{perf}}$.
+
+Choose a finite extension $l/k$ inside $\widetilde l$
+containing a primitive generator of
+$\widetilde l/k^{\mathrm{perf}}$ and the finitely many
+coefficients needed to define the scheme, the map, the group
+action, and its action identities.  Adjoin the finitely many
+$\Gamma$-conjugates of these coefficients.  Finite-presentation
+descent, enlarging $l$ when needed, gives the data over $l$,
+with $lk^{\mathrm{perf}}=\widetilde l$.
+Smoothness, projectivity, and geometric integrality of $Y/l$
+descend through the field extension.  The map to $X$ is
+proper and dominant of the same dimension, so $L/K$ is finite.
+
+The embedding $L\subset k(\widetilde Y)$ is compatible with
+the action.  Hence $L^\Gamma$ lies in the purely inseparable
+extension $k(\widetilde Y)^\Gamma$ of $Kk^{\mathrm{perf}}$.
+Since $Kk^{\mathrm{perf}}/K$ is purely inseparable,
+$K'/K$ is purely inseparable, and it is finite because $L/K$
+is finite.  The equality of invariant constant fields gives
+$l^\Gamma=l\cap k^{\mathrm{perf}}$.  The fixed-field theorem
+for a finite group of automorphisms then shows that
+$l/l_0$ is Galois.  In particular, the construction retains
+the possible separable constants of the alteration.
+\end{proof}
+
+\begin{lemma}\label{lem:invariant-abelian-realization}
+Choose the data of Lemma~\ref{lem:equivariant-alteration}, and
+put
+\[
+ P=\operatorname{Pic}^{\tau}_{Y/l},\qquad
+ R=\operatorname{Res}_{l/k}P,
+ \qquad A=R^\Gamma.
+\]
+For every abelian subvariety $H\subset A$, there are a torsor
+$Q/k$ under an abelian variety and a rational map $X\dashrightarrow Q$
+whose pullback on connected Picard schemes, evaluated on $Y$,
+has scheme-theoretic image $H$ in $R$.
+
+More precisely, let $\Gamma_0$ be the kernel of the action on
+$l$, set $n=|\Gamma_0|$, and choose $q=p^e$ such that
+$K'^q\subset K$.  One can take $Q$ under $(H^\vee)^{(q)}$,
+with the indicated Picard homomorphism
+\begin{equation}\label{eq:invariant-realization}
+ H^{(q)}\xrightarrow{\,V_H^e\,}H
+       \xrightarrow{[n]}H\hookrightarrow R.
+\end{equation}
+Here $V_H^e$ is dual to the relative Frobenius of $H^\vee$.
+\end{lemma}
+
+\begin{proof}
+Adjunction gives $u:H_l\to P$.  We first show that its kernel
+is finite.  Over $\Omega=\overline{k}$, write
+$l\otimes_k\Omega=\prod_\sigma A_\sigma$ as before.
+The kernel of the reduction-evaluation homomorphism
+\[
+ R_\Omega\longrightarrow
+       \prod_\sigma P\otimes_{l,\sigma}\Omega
+\]
+is affine.  On each factor, choose an affine neighbourhood
+of the identity.  A point over an Artin thickening which
+reduces to the identity lands in that neighbourhood, since
+the reduction is a homeomorphism on underlying spaces.  The
+kernel is thus a closed subscheme of the restriction of
+scalars of an affine scheme, which is affine.
+
+The group $\Gamma$ is transitive on the embeddings indexed
+by $\sigma$: its fixed constant field is purely inseparable
+over $k$.  Since $H$ lies in the fixed subgroup, the kernels
+of its geometric evaluation maps are the same.  Their common
+kernel is both a closed subgroup of the proper scheme
+$H_\Omega$ and a closed subscheme of the affine reduction
+kernel.  It is proper and affine, hence finite.  Choosing
+one embedding $l\to\Omega$ identifies this kernel with the
+geometric kernel of $u$, so $\ker u$ is finite.
+
+The image of $u$ is an abelian subvariety of the Picard
+scheme.  Proper Albanese--Picard duality gives a surjective
+homomorphism
+\[
+ \operatorname{Alb}_{Y/l}\longrightarrow H_l^\vee.
+\]
+Push out the Albanese torsor along this homomorphism.  This
+gives a torsor $T/l$ under $H_l^\vee$ and a morphism
+$f:Y\to T$ whose Picard pullback is $u$.  The duality and
+its field-base-change property hold for proper geometrically
+connected and geometrically reduced schemes
+\citep[Theorem 3.2 and Remark 3.3, pp.~807--808]{C_ACMV2026};
+the full maximal-abelian-subvariety argument is given by
+\citet{ConradAlbanese2017}.
+
+The invariance of $H\subset R^\Gamma$ and functoriality of
+the Albanese torsor give $T$ a semilinear $\Gamma$-action
+making $f$ equivariant.  Its linear action is the natural
+semilinear action on the group $H^\vee_l$ defined over $k$.
+An element $\gamma\in\Gamma_0$ consequently acts by a
+translation $c_\gamma\in H^\vee(l)$.  The assignment
+$\gamma\mapsto c_\gamma$ is a homomorphism, since
+$\Gamma_0$ acts trivially on $l$ and on the acting group.
+Thus $[n]c_\gamma=0$.
+
+Push out $T$ by $[n]:H_l^\vee\to H_l^\vee$.  On the
+resulting torsor $T_n$ the action of $\Gamma_0$ is trivial.
+The remaining action gives Galois descent from $l$ to
+$l_0=l^\Gamma$, producing an $H_{l_0}^\vee$-torsor $T_0$.
+The generic value of the equivariant map $Y\to T_n$ is a
+$\Gamma$-invariant element of $T_0(L)$, hence a point of
+$T_0(K')$.
+
+Because $K'^q\subset K$ and $k$ is algebraically closed in
+$K$, we have $l_0^q\subset k$.  The homomorphism
+$a\mapsto a^q:l_0\to k$ therefore defines
+\[
+ Q=T_0\times_{\operatorname{Spec}l_0,\;a\mapsto a^q}
+          \operatorname{Spec}k.
+\]
+Its acting group is $(H^\vee)^{(q)}$, with Frobenius twist
+taken over $k$.  Applying $b\mapsto b^q:K'\to K$ to the
+point of $T_0(K')$ gives a point of $Q(K)$, and thus a
+rational map $X\dashrightarrow Q$.
+
+For clarity, the associated morphism of $k$-schemes
+$T_0\to Q$ has coordinate formula
+\[
+ b\otimes c\longmapsto b^q c.
+\]
+Using the given $l_0$-structure on its domain, this lifts to
+an $l_0$-morphism $T_0\to Q_{l_0}$.  There is a canonical
+identification $Q_{l_0}=T_0^{(q/l_0)}$, under which that map
+is the relative Frobenius of $T_0/l_0$.
+Consequently its pullback on connected Picard schemes is
+$V_H^e:H^{(q)}\to H$.  Combining it with the $[n]$ pushout
+and the original homomorphism $u$ gives
+\eqref{eq:invariant-realization}.  Both $V_H^e$ and $[n]$
+are finite faithfully flat isogenies, so the image in $R$
+is exactly $H$.
+\end{proof}
+
+\subsection{Restrictions at divisorial valuations}
+
+\begin{lemma}\label{lem:coefficient-kernel}
+Let $G$ be a finite-type $k$-group scheme, let $F/k$ be any
+field extension, and let $J_F\subset G_F$ be a closed
+subgroup scheme.  There is a closed $k$-subgroup $J\subset G$
+such that, for every $k$-scheme $T$ and morphism $t:T\to G$,
+\[
+ t\text{ factors through }J
+ \quad\Longleftrightarrow\quad
+ t_F\text{ factors through }J_F.
+\]
+In particular, $J$ is the largest closed $k$-subgroup whose
+base change is contained in $J_F$.
+\end{lemma}
+
+\begin{proof}
+On an affine open $\operatorname{Spec}B$ of $G$, take finite
+generators of the ideal of $J_F$ in $B\otimes_k F$.
+Expand them in a $k$-basis of $F$, and let $I\subset B$ be
+generated by all the resulting coefficients.  For every
+$k$-algebra $C$, a map $B\to C$ kills $I$ if and only if its
+extension $B\otimes_k F\to C\otimes_k F$ kills the original
+ideal.  This follows from linear independence of the chosen
+basis over $C$.  The condition commutes with localization in
+$B$, so these closed subschemes glue.  The same universal
+property restricts the identity, inverse, and group law to
+the resulting closed subscheme, which is therefore a subgroup.
+\end{proof}
+
+\begin{lemma}\label{lem:bad-divisorial-valuation}
+Let $K/k$ be finitely generated and regular.  If a proper
+normal model $G$ of $K/k$ is not geometrically normal, there
+is a codimension-one point of $G$ whose associated divisorial
+valuation $v$ has no codimension-one centre on any proper
+geometrically normal model of $K/k$.
+\end{lemma}
+
+\begin{proof}
+A normal finite-type $k$-scheme is geometrically $S_2$.
+Indeed, normality implies $S_2$, and local fibres of a field
+extension are localizations of tensor products of fields.
+These rings are Cohen--Macaulay, so $S_2$ ascends through
+the flat field extension
+\citep[Tags 045M, 0339, and 031S]{StacksB}.
+Regularity of $K/k$ also makes $G$ geometrically integral.
+Its failure of geometric normality is therefore a failure of
+geometric $R_1$.
+
+That failure is detected after a finite algebraic extension
+of $k$.  A bad codimension-one point after that extension
+lies over a codimension-one point $x$ of $G$, since the field
+extension is finite flat and preserves these codimensions.
+The DVR $\mathcal O_{G,x}$ is thus not geometrically normal
+over $k$; let $v$ be its valuation.  If $v$ had a
+codimension-one centre on a geometrically normal proper
+model, a normal common graph would identify its DVR with
+$\mathcal O_{G,x}$.  This uses that a proper birational
+morphism to a normal scheme is an isomorphism near every
+codimension-one point.  The identification would make the
+bad DVR geometrically normal, a contradiction.
+\end{proof}
+
+\subsection{The stabilization theorem}
+
+\begin{theorem}\label{thm:upper-cone}
+Let $K/k$ be finitely generated and admit a proper
+geometrically normal model.  For each such model $X_*$,
+there is a proper geometrically normal modification
+$X_0\to X_*$ such that every proper geometrically normal
+modification $W\to X_0$ induces an isomorphism
+\[
+ \operatorname{Pic}^{\tau}_{X_0/k}
+       \xrightarrow{\ \sim\ }
+ \operatorname{Pic}^{\tau}_{W/k}.
+\]
+\end{theorem}
+
+\begin{proof}
+In transcendence degrees zero and one a proper normal model
+is unique, so every permitted modification is an isomorphism.
+We may assume $\operatorname{trdeg}_k K\geq2$.
+First suppose $K/k$ is regular.  Choose the equivariant
+alteration of Lemma~\ref{lem:equivariant-alteration}, and put
+\[
+ d=[L:K],\qquad
+ P=\operatorname{Pic}^{\tau}_{Y/l},\qquad
+ R=\operatorname{Res}_{l/k}P,\qquad A=R^\Gamma.
+\]
+For every permitted $X\to X_*$, the normalization $Y_X$ of
+the main graph between $Y$ and $X$ is normal and birational
+over the regular $l$-scheme $Y$.  Theorem~\ref{thm:regular-target}
+identifies its torsion Picard scheme over $l$ with $P$.
+The identification is equivariant for the semilinear action.
+Proposition~\ref{prop:alteration-constants} therefore gives
+compatible homomorphisms
+\[
+ h_X:P_X:=\operatorname{Pic}^{\tau}_{X/k}
+               \longrightarrow A\subset R
+\]
+with finite kernels killed by $d$.  They land in the fixed
+subgroup because pullback from $X$ is invariant.  Pullback
+between the $P_X$ is a closed immersion: universal direct
+image of the structure sheaf gives a Picard monomorphism,
+and properness of these torsion Picard schemes makes it
+a closed immersion.  The group $R$ is
+of finite type and has no geometric torus by
+Proposition~\ref{lem:no-torus-exponent}.
+
+\smallskip\noindent
+\emph{The maximal source abelian variety.}
+Choose $X_1\to X_*$ maximizing $\dim P_X$.  This dimension
+is bounded by $\dim R$ because the comparison kernels are
+finite.  Let $A_*\subset P_{X_1}$ be its largest abelian
+subvariety.  Since $P_{X_1}$ is proper, the construction in
+Proposition~\ref{lem:no-torus-exponent} gives
+$\dim A_*=\dim P_{X_1}$; hence $P_{X_1}/A_*$ is finite.
+Every later permitted $W\to X_1$ has the same largest
+abelian subvariety under pullback.  In fact it contains
+$A_*$, and maximality of the dimension forces equality of
+these abelian varieties.  Set
+\[
+ A_0=h_{X_1}(A_*)\subset A.
+\]
+This is an abelian variety isogenous to $A_*$.  We keep the
+source $A_*$ distinct from its image $A_0$.
+
+\smallskip\noindent
+\emph{Cutting the excessive ambient abelian subgroups.}
+Initially let $H=A$.  We will replace $H$ by closed
+subgroups and the current model by permitted modifications,
+always retaining every subsequent image $h_W(P_W)$ inside
+$H$.  Its largest abelian subvariety $B$ exists by
+Proposition~\ref{lem:no-torus-exponent} and contains $A_0$.
+If $B=A_0$, this part of the construction is finished.
+Otherwise $\dim B>\dim A_0$.
+
+Lemma~\ref{lem:invariant-abelian-realization} gives a torsor
+$Q/k$ and a rational map $X_1\dashrightarrow Q$ whose
+connected Picard pullback has image exactly $B$ in $R$.
+Let $G$ be the normalization of its closed graph in
+$X_1\times_k Q$.  If $G$ were geometrically normal, it would
+be a permitted modification and $h_G(P_G)$ would contain
+$B$.  This contradicts maximality of $\dim P_{X_1}$, since
+$h_G$ has finite kernel.  Thus $G$ is not geometrically normal.
+
+By Lemma~\ref{lem:bad-divisorial-valuation}, it has a bad
+divisorial valuation $v$ which cannot have a divisorial centre
+on a permitted model.  If $m=\operatorname{trdeg}_k K$,
+each such centre has dimension at most $m-2$.  The divisor
+on $G$ has image of dimension $m-1$ in $X_1\times Q$,
+because normalization of the graph is finite.
+
+Choose a permitted modification $X_2\to X_1$ on which the
+reduced centre $C_2$ of $v$ has maximal dimension.  For every
+later permitted $W\to X_2$, its centre $C_W$ maps properly
+and dominantly to $C_2$ and has the same dimension.  Hence
+\[
+ F=k(C_2)\subset F_W=k(C_W)
+\]
+is a finite extension inside the fixed residue field
+$\kappa(v)$.
+
+Extend $v$ to a valuation $w$ of the finite extension $L/K$.
+It is divisorial, and $\kappa(w)/\kappa(v)$ is finite.
+Normalize $G$ in $L$ and choose a normal proper common graph
+$Z$ over that normalization, $Y$, and $X_2$, with function
+field $L$.  By Chow's lemma followed by normalization, $Z$
+may be chosen projective over $k$
+\citep[Tag 0200]{StacksB}.  Its map to $Y$ is birational
+over $l$.  The divisor belonging to $w$ persists on $Z$,
+because the proper birational map to the normalization of
+$G$ is an isomorphism at its generic point.
+
+Let $D$ be the normalization of that divisor, with its
+dominant morphism to $C_2$, and define
+\[
+ D_F=D\times_{C_2}\operatorname{Spec}F.
+\]
+This is a normal integral projective $F$-scheme with function
+field $\kappa(w)$.  Normality follows by localization to
+the generic point of $C_2$, and projectivity follows from
+that of $D\to C_2$.
+
+The restriction condition must be defined on the whole
+ambient group $R$.  The regular-target theorem over $l$
+identifies $P$ with $\operatorname{Pic}^{\tau}_{Z/l}$.
+The function field $L/l$ is regular, so $Z/l$ has a nonempty
+smooth open and is geometrically integral.
+Lemma~\ref{lem:finite-constants-picard} gives
+\[
+ \operatorname{Pic}_{Z/k}\simeq
+       \operatorname{Res}_{l/k}\operatorname{Pic}_{Z/l}.
+\]
+Thus restriction of line bundles defines a homomorphism
+\[
+ R_F\longrightarrow\operatorname{Pic}_{D_F/F}.
+\]
+Its kernel is closed.  Applying
+Lemma~\ref{lem:coefficient-kernel} to this kernel gives a
+closed $k$-subgroup $J_w\subset R$ with the prescribed
+vanishing condition on all parameters.
+
+Every later image $h_W(P_W)$ is contained in $J_w$.
+Indeed, choose a further normal common graph over $Z$ and
+$W$, and normalize the strict transform $D'$ of the divisor.
+On this graph the regular-target identifications compare
+the class defined by $h_W$ with ordinary pullback from $W$.
+Its generic fibre $D'_F\to D_F$ is proper birational between
+normal integral schemes, so its direct image of the structure
+sheaf is $\mathcal O_{D_F}$.  This remains true under every
+parameter base change over $F$, because every $F$-scheme is
+flat over $F$.  Projection formula therefore gives injectivity
+of relative Picard pullback on all parameter schemes.
+
+The map $D'_F\to W$ factors through
+$\operatorname{Spec}F_W$.  To see this, its image is in
+$C_W$, and the generic fibre of $C_W\to C_2$ is the
+zero-dimensional proper integral $F$-scheme
+$\operatorname{Spec}F_W$.
+A line bundle from $W$ thus restricts to one pulled back
+from the finite locally free algebra
+$F_W\otimes_F\mathcal O_T$ on any parameter $T$.
+Lemma~\ref{lem:finite-algebra-generators} makes its class
+zero fppf locally on $T$.  The Picard injection for
+$D'_F\to D_F$ proves the required vanishing on $D_F$.
+This proves the containment of subgroup schemes, including
+their infinitesimal structure.
+
+In contrast, $B$ is not contained in $J_w$.
+The image of $D$ in $X_1\times Q$ has dimension $m-1$:
+the finite extension $\kappa(w)/\kappa(v)$ does not change
+the image dimension of the graph divisor.  Its image in
+$C_2\times Q$ dominates that image, whereas
+$\dim C_2\leq m-2$.  Consequently
+$D_F\to Q_F$ has positive-dimensional image.
+After extending $F$ to an algebraic closure, at least one
+reduced irreducible component, and then its normalization,
+has a nonconstant map to the torsor.  This normalization is
+proper and geometrically integral.  Its Albanese universal
+property and Picard duality imply nonzero pullback on
+$\operatorname{Pic}^0_Q$.  If $B\subset J_w$, that pullback
+would be zero, since its homomorphism to $R$ has image $B$.
+This contradiction proves $B\not\subset J_w$.
+
+Replace $H$ by $H\cap J_w$ and the current model by $X_2$.
+The largest abelian subvariety of the new group is contained
+in the proper closed subgroup $B\cap J_w$ of the abelian
+variety $B$, so its dimension strictly decreases.  It still
+contains $A_0$, and all later Picard images remain in $H$.
+Repeating this construction finitely many times gives a
+permitted model $X_3$ and a closed subgroup $H\subset A$
+containing all later images, with largest abelian subvariety
+exactly $A_0$.  At each repetition the current model is
+renamed $X_1$; the source group $A_*$ and its image $A_0$
+remain fixed.
+
+\smallskip\noindent
+\emph{Bounding the finite quotient.}
+Proposition~\ref{lem:no-torus-exponent} gives an integer
+$N>0$ with $[N]H\subset A_0$.  For every later $W$ we claim
+\[
+ [dN]P_W\subset A_*.
+\]
+Let $x$ be a local section of $P_W$.  The section $Nh_W(x)$
+lies in $A_0$.  Since $A_*\to A_0$ is an isogeny, fppf
+locally it lifts to $a\in A_*$.  Then
+$Nx-a\in\ker h_W$, which is killed by $d$.
+Thus $dNx=da\in A_*$, proving the claim on all parameters.
+
+The quotient $P_W/A_*$ is finite.  It is killed by $dN$,
+and $P_W[dN]\to P_W/A_*$ is fppf-surjective: from a local
+lift $x$, subtract a $(dN)$-division in $A_*$ of $(dN)x$.
+After one fixed algebraically closed extension, all these
+Picard groups embed in a fixed $g$-dimensional Jacobian by
+Theorem~\ref{thm:curve-picard}.  If a model is not projective,
+first take its normal common graph with a fixed normal
+projective model over the algebraic closure.  Pullback to
+that graph is a closed immersion, so the same bound applies.
+The length of a finite group scheme is preserved by field
+extension, and hence
+\[
+ |P_W/A_*|\leq |P_W[dN]|\leq (dN)^{2g}.
+\]
+Choose $X_0\to X_3$ maximizing this finite length.  For every
+later permitted $W\to X_0$, pullback gives a closed
+immersion between the quotients by $A_*$ of the same finite
+length.  It is therefore an isomorphism.  Since pullback
+is already the identity on $A_*$, it is an isomorphism on
+$P_{X_0}\to P_W$.  This proves the regular-field case.
+
+For general $K/k$, let $k_0$ be the algebraic closure of $k$
+in $K$.  Existence of a geometrically normal model implies
+that $K/k$ is separably generated.  Consequently $k_0/k$
+is finite separable and $K/k_0$ is regular.  Every proper
+normal model has ring of global functions $k_0$; its
+structure morphism factors through $k_0$.  Viewed over
+$k_0$, a geometrically normal model over $k$ is geometrically
+integral and geometrically normal, and the same is true
+conversely for its permitted modifications.
+
+Apply the proved theorem over $k_0$.  The underlying proper
+modifications are the same.  The resulting Picard
+isomorphisms over $k$ follow either by finite \'etale
+restriction of scalars or by extending to a finite separable
+field which splits $k_0/k$ and taking the product of the
+corresponding Picard isomorphisms.  Faithfully flat descent
+then proves the assertion over $k$.
+\end{proof}
+
+\subsection{A direct argument with a regular birational model}
+
+The alteration is unnecessary when the function field has a
+regular proper model.  The following refinement records the
+ambient subgroup control supplied by that direct argument.
+
+\begin{proposition}\label{thm:regular-model-cone}
+Suppose $K/k$ is regular and has a proper regular model $Y$.
+Put $P=\operatorname{Pic}^{\tau}_{Y/k}$.  For every proper
+geometrically normal model $X_*$ there are a permitted
+modification $X_3\to X_*$, an abelian subvariety $A_0\subset P$,
+a closed subgroup $H\subset P$, and an integer $N>0$ such that
+the compatible Picard embeddings associated with every
+permitted $W\to X_3$ satisfy
+\[
+ A_0\subset P_W\subset H,\qquad
+ \dim A_0=\dim P_W,\qquad [N]H\subset A_0.
+\]
+In particular, the final finite-quotient argument proving
+Theorem~\ref{thm:upper-cone} can be carried out inside $P$,
+with no alteration-degree factor.
+\end{proposition}
+
+\begin{proof}
+If $\operatorname{trdeg}_k K\leq1$, the proper normal model
+is unique, so every model under consideration is $Y$ and its
+Picard scheme is proper.  Take $H=P$ and let $A_0$ be its
+largest abelian subvariety; Proposition~\ref{lem:no-torus-exponent}
+gives the required dimension equality and exponent.
+We may therefore assume $\operatorname{trdeg}_k K\geq2$.
+For each permitted $X\to X_*$, a normal common graph $T$
+over $X$ and $Y$ has
+$\operatorname{Pic}^{\tau}_{T/k}=P$ by
+Theorem~\ref{thm:regular-target}.  Universal direct image
+of the structure sheaf under $T\to X$ makes
+$P_X\to P$ a closed immersion.  Further normal common
+graphs show independence of the choice and compatibility
+with permitted pullbacks.  The group $P$ need not be proper,
+but it has no geometric torus by
+Proposition~\ref{lem:no-torus-exponent}(1).
+
+Choose a permitted model of maximal Picard dimension and
+let $A_0$ be its largest abelian subvariety.  As above,
+properness of the permitted Picard schemes makes their
+quotients by $A_0$ finite, and every later permitted model
+has this same abelian subgroup.  Start with $H=P$.
+
+If the largest abelian subgroup $B\subset H$ is larger
+than $A_0$, proper Albanese--Picard duality for the
+geometrically integral $Y$ pushes its Albanese torsor out
+to a $B^\vee$-torsor $Q$ with a morphism $Y\to Q$ whose
+Picard pullback is $B\hookrightarrow P$.
+This gives a rational map from the current permitted model
+to $Q$.  Its normalized graph cannot be geometrically
+normal, by maximality of the permitted Picard dimension.
+
+Apply Lemma~\ref{lem:bad-divisorial-valuation} and maximize
+the dimension of the centre of the resulting valuation
+$v$.  On a normal proper common graph over this normalized
+graph, $Y$, and the new permitted model, normalize the
+divisor for $v$.  Its generic fibre over the maximal
+centre is proper normal integral.  Pullback from $Y$
+followed by restriction gives
+$P_F\to\operatorname{Pic}_{D_F/F}$ directly.
+Lemma~\ref{lem:coefficient-kernel} defines its closed
+$k$-kernel condition.
+
+The argument in the proof of Theorem~\ref{thm:upper-cone}
+now applies with $L=K$: the centre fields of all later
+models are finite over $F$; the normal generic-fibre
+pullback is injective on all parameters; and
+Lemma~\ref{lem:finite-algebra-generators} makes every
+later Picard image vanish under the restriction.
+The divisor has image dimension $\operatorname{trdeg}_kK-1$
+in the graph, strictly larger than its centre dimension,
+so its generic-fibre map to $Q$ has positive-dimensional
+image.  Albanese duality then shows that $B$ does not
+satisfy the restriction condition.  Intersecting $H$
+with the closed kernel strictly lowers its largest abelian
+dimension while retaining $A_0$ and every later $P_W$.
+
+After finitely many such cuts the largest abelian subgroup
+of $H$ is $A_0$.  Proposition~\ref{lem:no-torus-exponent}(2)
+gives $[N]H\subset A_0$.  The fixed Jacobian bounds
+$|P_W/A_0|$ by $N^{2g}$, because $P_W[N]$ surjects fppf
+onto that quotient.  Maximizing the finite length gives
+stabilization exactly as in the preceding proof.
+\end{proof}
+
+\begin{remark}\label{rem:stabilization-scope}
+Theorem~\ref{thm:upper-cone} asserts constancy above a
+suitable permitted model.  It makes no cofinality assertion
+among all proper geometrically normal models.
+Theorem~\ref{thm:noncofinal} shows that two such collections
+of dominating models can have nonisomorphic reduced Picard
+varieties throughout.  In particular, uniform cohomological
+bounds, constancy above a model, and constant domination-cofinality
+are three different statements over an imperfect field.
+\end{remark}
+\section{Three manuscript proof questions}
+\label{sec:manuscript-questions}
+
+We now separate three steps in Grothendieck's proposed argument from the
+theorems they were intended to prove. The exceptional-divisor assertion is a
+standard consequence of negativity. The Frobenius comparison needs all
+sufficiently high kernels, and the characteristic-zero argument needs a
+simultaneous spreading and constant-rank construction.
+
+\subsection{The exceptional-divisor assertion}
+
+In cote~29, scans~071--072, Grothendieck reduces the comparison of line
+bundles to a Cartier divisor supported on the exceptional locus and asks
+that a tau-trivial such divisor vanish. This is a statement about the
+divisor and all its coefficients, not just its class in the Picard group.
+The following familiar form does not require the target to be regular.
+We use the negativity lemma in the arbitrary-characteristic formulation of
+\citet[Theorem~1.6.34 and Corollary~1.6.36, pp.~67--70]{deFernexEinMustata2014}.
+
+\begin{proposition}[Tau-trivial exceptional divisors]
+\label{prop:exceptional-tau-divisor}
+Let $k$ be any field and let $f:X\to Y$ be a proper birational morphism of
+proper normal integral $k$-varieties. Let $D$ be a Cartier divisor on $X$
+whose associated Weil divisor is supported on prime divisors whose images
+in $Y$ have codimension at least two. If
+$\mathcal O_X(D)$ belongs to $\operatorname{Pic}^{\tau}_{X/k}$, then $D=0$.
+\end{proposition}
+
+\begin{proof}
+First suppose that $k$ is algebraically closed. By Chow's lemma and
+normalization, choose a proper birational morphism $r:\widetilde X\to X$
+with $\widetilde X$ normal and projective over $k$. The composite
+$g=f\circ r$ is projective, since $Y$ is separated and $\widetilde X$ is
+projective over $k$. The divisor $\widetilde D=r^*D$ is $g$-exceptional:
+its support is contained in the inverse image of the support of $D$.
+Pullback preserves tau equivalence. On the projective variety
+$\widetilde X$, tau equivalence is numerical triviality
+\cite[Theorem~6.3]{Kleiman2005}. Hence both $\widetilde D$ and
+$-\widetilde D$ are $g$-nef. Their pushforward Weil divisors are zero.
+The cited negativity lemma, applied with both signs, makes both divisors
+effective. Thus $\widetilde D=0$, and proper birational pushforward gives
+$D=0$.
+
+For general $k$, pass to an algebraic closure. Normalize each reduced
+irreducible component of $X_{\bar k}$ and the corresponding component of
+$Y_{\bar k}$. The birational map is an isomorphism on a dense open set
+meeting every component, so it induces proper birational maps between
+these normalizations. The pullbacks of $D$ remain exceptional: field
+extension preserves codimension, and normalization is finite. Their line
+bundles remain tau-equivalent to zero. The algebraically closed case
+therefore makes every such pullback divisor zero.
+
+These pullbacks detect the coefficients of $D$. For each prime divisor
+$E$ of $X$, choose a codimension-one branch $z$ above its generic point
+on one of these normalizations $Z$. Such branches exist because algebraic
+field extension and finite normalization preserve the dimensions of the
+components above $E$. The local homomorphism
+$\mathcal O_{X,E}\to\mathcal O_{Z,z}$ is an injective local map of
+DVRs. If $\pi$ is a uniformizer of the first DVR, then
+$e=v_z(\pi)>0$, and every unit of the first DVR remains a unit in the
+second. Hence $v_z(a)=e\,v_E(a)$ for every $a\in k(X)^\times$.
+The coefficient of the pullback divisor is therefore a positive multiple
+of the coefficient at $E$. All coefficients of $D$ are zero. On a normal
+integral scheme the map from Cartier divisors to Weil divisors is
+injective, so $D=0$ as a Cartier divisor.
+\end{proof}
+
+This establishes the exceptional-divisor assertion in the manuscript,
+including its reduction to a projective situation. It does not justify
+the later inference from geometric points and first tangent spaces to an
+isomorphism of group schemes; Example~\ref{ex:infinitesimal} addresses that
+different step.
+
+\subsection{Which Frobenius kernels are needed?}
+
+On scans~072--073 the transcription leaves an exponent uncertain between
+$\nu$ and $1$. The mathematical comparison can be stated without deciding
+that palaeographical question. A $p$-semilinear map $F$ on a $k$-vector
+space satisfies $F(av)=a^pF(v)$.
+
+\begin{lemma}[A Frobenius comparison criterion]
+\label{lem:frobenius-comparison}
+Let $k$ be algebraically closed of characteristic $p>0$. Let $V$ and $W$
+be finite-dimensional $k$-vector spaces with $p$-semilinear endomorphisms
+$F_V$ and $F_W$, and let $u:V\to W$ be a $k$-linear map commuting with
+them. Then $u$ is an isomorphism if and only if it induces isomorphisms
+\[
+ V^{F_V=1}\longrightarrow W^{F_W=1},\qquad
+ \ker(F_V^r)\longrightarrow\ker(F_W^r)
+ \quad(r\ge1).
+\]
+For the kernel condition it is enough to use one
+$r\ge\max\{\dim_k V,\dim_k W\}$.
+\end{lemma}
+
+\begin{proof}
+The forward implication is immediate. Since $k$ is perfect, the usual
+stabilization of the kernels and images of the iterates of a semilinear
+endomorphism gives functorial decompositions
+\[
+ V=V_{\mathrm{nil}}\oplus V_{\mathrm{bij}},\qquad
+ W=W_{\mathrm{nil}}\oplus W_{\mathrm{bij}}.
+\]
+Explicitly, for the indicated $r$, the two summands are respectively
+$\ker(F^r)$ and $\operatorname{im}(F^r)$. Their intersection is zero
+because the kernels have stabilized; their dimensions add to the full
+dimension. Frobenius is nilpotent on the first and bijective on the
+second. Commutation with $F$ makes $u$ preserve these decompositions.
+The kernel hypothesis is exactly that $u$ is an isomorphism on the
+nilpotent summands.
+
+A bijective $p$-semilinear endomorphism over an algebraically closed field
+has a basis of fixed vectors; equivalently,
+$k\otimes_{\mathbb F_p}V^{F=1}\to V$ is an isomorphism for such a space.
+This is the semilinear calculation in
+\cite[Lemma~59.63.3, Tag~0A3L]{StacksB}.
+More explicitly, that calculation gives exactly $p^n$ fixed vectors in
+dimension $n$ when $F$ is bijective. The $k$-span $S$ of these vectors
+is stable under $F$ and its inverse. Its fixed vectors are the same as
+those of the whole space. Applying the same count to $S$ gives
+$p^{\dim S}=p^n$, so $S$ is the whole space and an
+$\mathbb F_p$-basis of the fixed vectors is a $k$-basis.
+The nilpotent summands have no nonzero fixed vectors. The fixed-vector
+hypothesis therefore makes $u$ an isomorphism on the bijective summands
+as well, proving the assertion.
+\end{proof}
+
+\begin{example}[The first kernel alone does not suffice]
+\label{ex:first-frobenius-kernel}
+Even over an algebraically closed field, an injective map can be an
+isomorphism on fixed vectors and on the first Frobenius kernels without
+being an isomorphism.
+\end{example}
+
+\begin{proof}
+Take $W=ke_1\oplus ke_2$ with
+\[
+ F_W(ae_1+be_2)=b^p e_1,
+\]
+and take $V=ke_1\subset W$, with $F_V=0$. The inclusion commutes with
+Frobenius. Both fixed-vector spaces are zero, and both first kernels are
+$ke_1$. But $\ker F_W^2=W$, whereas $\ker F_V^2=V$, so the map is not
+surjective. This explicitly locates the missing information in the higher
+nilpotent layers.
+\end{proof}
+
+Thus the comparison using all iterated kernels is valid, while the
+unqualified comparison using only the first kernel is false. This
+distinguishes the two possible mathematical readings of the exponent;
+it does not resolve the uncertain character in the transcription.
+\subsection{Characteristic zero by arithmetic specialization}
+
+The argument in cote 29, scan 074 and the first line of scan 075
+passes from positive characteristic to characteristic zero by
+spreading out and keeping a cohomology cokernel of constant rank
+\citep{GrothendieckNotes}.  The following proof gives the required
+geometric and cohomological conditions.  Its conclusion is already
+contained in Theorem~\ref{thm:regular-r1}; here only that theorem's
+positive-characteristic case is used.
+
+\begin{proposition}[The characteristic-zero spreading argument]
+\label{prop:characteristic-zero-spreading}
+Let $k$ be a field of characteristic zero, and let
+$f:X\to Y$ be a proper birational morphism of proper
+geometrically integral $k$-varieties.  If $X$ is normal and
+$Y$ is regular, then pullback induces an isomorphism
+\[
+ H^1(Y,\mathcal O_Y)\xrightarrow{\ \sim\ }
+ H^1(X,\mathcal O_X).
+\]
+This assertion follows from the corresponding assertion over
+fields of positive characteristic by arithmetic specialization.
+\end{proposition}
+
+\begin{proof}
+Every characteristic-zero field is perfect.  Thus $X$ is
+geometrically normal and $Y$ is smooth over $k$
+\citep[Tags 038O, 038V and 038X]{StacksB}.
+Choose a nonempty open $V\subset Y$ such that
+$f^{-1}(V)\to V$ is an isomorphism.
+Write $k$ as the filtered union of its finitely generated
+$\mathbf Z$-subalgebras.  Finite-presentation descent, including
+descent of morphisms and their equalities, gives a finitely
+generated integral $\mathbf Z$-subalgebra $A\subset k$, schemes
+$\mathcal X,\mathcal Y$ of finite presentation over
+$S=\operatorname{Spec}A$, and a morphism
+$F:\mathcal X\to\mathcal Y$ whose base change to $k$ is $f$.
+We descend the finite diagram containing $V$, its inverse image,
+and the two inverse morphisms as well.  Enlarging $A$ if necessary,
+properness, the open immersion and the inverse identities descend.
+Consequently the structural morphisms
+\[
+ p:\mathcal X\longrightarrow S,\qquad
+ q:\mathcal Y\longrightarrow S
+\]
+are proper, and there is an open
+$\mathcal V\subset\mathcal Y$ such that
+$F^{-1}(\mathcal V)\to\mathcal V$ is an isomorphism
+\citep[Tags 01ZM, 081F, 0EUU and 081E]{StacksB}.
+The morphism $F$ is proper, since $p$ is proper and $q$ is
+separated.
+
+Let $K_0=\operatorname{Frac}(A)$ and let $\eta$ be the generic
+point of $S$.  The extension $K_0\subset k$ is faithfully flat.
+Geometric integrality and geometric normality descend under field
+extension; smoothness does as well
+\citep[Tags 038P and 02VL]{StacksB}.  Hence
+$\mathcal X_\eta$ and $\mathcal Y_\eta$ are geometrically integral,
+$\mathcal X_\eta$ is geometrically normal, and
+$\mathcal Y_\eta$ is smooth.  In particular the descended
+isomorphism locus $\mathcal V_\eta$ is nonempty.
+
+We now replace $S$ by successive nonempty principal open subsets;
+this preserves finite type over $\mathbf Z$ and does not change
+the generic fibre or the base change to $k$.
+Generic flatness first makes $p$ and $q$ flat
+\citep[Tag 052A]{StacksB}.
+For a proper flat morphism of finite presentation the loci of
+geometrically normal fibres and of geometrically integral fibres
+are open
+\citep[Th\'eor\`eme 12.2.4(iv), (viii)]{EGAIV3}.
+We may therefore suppose that every fibre of $p$ is geometrically
+normal and geometrically integral, and every fibre of $q$ is
+geometrically integral.  Smoothness of $q$ holds after another
+shrinking: the nonsmooth locus in $\mathcal Y$ is closed, misses
+the generic fibre, and has closed image under the proper map $q$.
+Finally, because $\mathcal V_\eta$ is nonempty, shrink once more
+so that $\mathcal V_s$ is nonempty for every $s\in S$
+\citep[Tag 05F5]{StacksB}.
+For every such $s$ the morphism
+\[
+ F_s:\mathcal X_s\longrightarrow\mathcal Y_s
+\]
+is now proper and birational: it is an isomorphism on the nonempty
+open $\mathcal V_s$, and both fibres are integral.
+Its source is normal and its target is smooth, hence regular.
+
+Next we arrange cohomological base change.
+Since $A$ is noetherian, $p$ and $q$ are proper, and their
+structure sheaves are flat over $A$, the two derived cohomology
+complexes are represented by bounded complexes of finite
+projective $A$-modules which compute cohomology after every
+$A$-algebra base change
+\citep[Tags 07VK--07VL]{StacksB}.
+After localizing $A$ at a nonzero element, make their finitely many
+projective terms free.  A further localization makes each complex split
+as the direct sum of its finite free cohomology modules, with zero
+differential, and contractible two-term complexes.
+Indeed, such a splitting exists over $K_0$ by linear algebra;
+choose bases over $K_0$ and invert the finitely many denominators
+needed for these bases and their inverses.  The splitting
+identities then hold over that localization.
+It follows that
+\[
+ E_Y=R^1q_*\mathcal O_{\mathcal Y},\qquad
+ E_X=R^1p_*\mathcal O_{\mathcal X}
+\]
+are finite free $\mathcal O_S$-modules and commute with every
+base change.  In particular, for each $s\in S$ their fibres are
+$H^1(\mathcal Y_s,\mathcal O_{\mathcal Y_s})$ and
+$H^1(\mathcal X_s,\mathcal O_{\mathcal X_s})$.
+The natural pullback map
+\[
+                 \alpha:E_Y\longrightarrow E_X
+\]
+has fibre $F_s^*$ under these identifications, by functoriality
+of cohomological base change.
+
+For a proper birational morphism to a normal integral scheme,
+the direct image of the structure sheaf is the structure sheaf.
+Indeed, over an affine open of the target, properness makes the
+algebra of global functions finite over the target ring; it
+embeds in their common function field, so normality gives
+equality.  Applied to $F_\eta$, the low-degree Leray sequence
+therefore shows that $\alpha_\eta$ is injective, without using
+the desired characteristic-zero vanishing.
+If $a$ and $b$ are the ranks of $E_Y$ and $E_X$, invert a nonzero
+$a\times a$ minor of a matrix for $\alpha$; when $a=0$ no
+localization is needed.  Row and column operations then put
+$\alpha$ in the form of the standard inclusion
+$A^a\hookrightarrow A^b$.  Thus its cokernel $C$ is free of rank
+\[
+ r=b-a
+  =\dim_{K_0}\operatorname{coker}
+       \bigl(H^1(\mathcal Y_\eta,\mathcal O)
+               \longrightarrow H^1(\mathcal X_\eta,\mathcal O)\bigr).
+\]
+For every $s\in S$, right exactness of tensor product and the
+base-change identifications give
+\[
+ C\otimes_A\kappa(s)
+   =\operatorname{coker}
+       \bigl(H^1(\mathcal Y_s,\mathcal O)
+               \longrightarrow H^1(\mathcal X_s,\mathcal O)\bigr).
+\]
+This is the required persistence of the generic cokernel rank.
+
+The final ring $A$ is a nonzero finitely generated
+$\mathbf Z$-algebra.  It has a maximal ideal, and the residue
+field at every maximal ideal is finite: finite-type maps from a
+Jacobson ring send closed points to closed points and induce
+finite residue-field extensions
+\citep[Tags 00GB--00GC]{StacksB}.
+Choose such a closed point $s$; then
+$\operatorname{char}\kappa(s)>0$.
+The positive-characteristic case of
+Theorem~\ref{thm:regular-r1} applies to $F_s$ and gives
+$R^1(F_s)_*\mathcal O_{\mathcal X_s}=0$.
+Together with $(F_s)_*\mathcal O_{\mathcal X_s}
+=\mathcal O_{\mathcal Y_s}$, Leray shows that $F_s^*$ is an
+isomorphism on $H^1$.  Hence $C\otimes_A\kappa(s)=0$.
+Since $C$ is free of rank $r$, this forces $r=0$.
+The map $\alpha$ is consequently an isomorphism, and its base
+change to $k$ is the asserted isomorphism for $f$.
+\end{proof}
+
+\section{Scope and further questions}
+Theorem~\ref{main:stabilization} concerns the full torsion Picard scheme and every geometrically normal proper modification above its chosen model. It gives no common refinement of arbitrary models over an imperfect field, and Theorem~\ref{main:noncofinal} rules out the proposed constant cofinal conclusion in general. The curve construction permits an extension to a geometric generic parameter field. It does not assert the existence of one curve over the original field that works for every modification.
+
+The bounds in the proof are existence bounds. Making them effective from equations requires effective control of the alteration, the curve degree, and the subgroup conditions associated with divisorial valuations. No such algorithm or numerical complexity bound is asserted here. The argument uses the properness of the torsion Picard scheme supplied by geometric normality; it does not establish stabilization for all normal models over an imperfect field.
+
+\section*{Method and licence}
+The mathematics and text are AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 29 November 2026. Checks distinguish complete proof inspection, statement-only independent attempts by the same model, source comparisons and exact polynomial calculations; an independent attempt that does not reach a proof is not reported as a reproof. Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page, compared the statements on the manuscript with the transcription of scans 070--077, opened the cited statements of Ishii and Yoshida and of Li and Wang, and added the sentence on the marginal note of scan 072 and the sentence on the question of scan 075. No human has checked the mathematics. The text is dedicated to the public domain under CC0 1.0. The canonical repository for the accompanying program \emph{Picard polynomial checks} and its scoped check records is the \href{\workbenchurl}{schemes and moduli workbench}. The index of the records is at \href{\recordurl}{mathematics-workbenches}.
+
+\begin{thebibliography}{}
+
+\bibitem[Achter et~al., 2026]{C_ACMV2026}
+Achter, J.~D., Casalaina-Martin, S., and Vial, C. (2026).
+\newblock A complete answer to {Albanese} base change for incomplete varieties.
+\newblock {\em Annales de l'Institut Fourier}, 76(2):789--828.
+\newblock \url{https://doi.org/10.5802/aif.3721}.
+
+\bibitem[Bogomolov and Tschinkel, 2011]{BogomolovTschinkel2011}
+Bogomolov, F. and Tschinkel, Y. (2011).
+\newblock Reconstruction of higher-dimensional function fields.
+\newblock {\em Moscow Mathematical Journal}, 11(2):185--204.
+\newblock \url{https://doi.org/10.17323/1609-4514-2011-11-2-185-204}.
+
+\bibitem[Brion, 2015]{Brion2015}
+Brion, M. (2015).
+\newblock On extensions of algebraic groups with finite quotient.
+\newblock {\em Pacific Journal of Mathematics}, 279(1--2):135--153.
+\newblock \url{https://doi.org/10.2140/pjm.2015.279.135}.
+
+\bibitem[Chatzistamatiou and R{\"u}lling, 2011]{ChatzistamatiouRulling2011}
+Chatzistamatiou, A. and R{\"u}lling, K. (2011).
+\newblock Higher direct images of the structure sheaf in positive
+  characteristic.
+\newblock {\em Algebra \& Number Theory}, 5(6):693--775.
+\newblock \url{https://doi.org/10.2140/ant.2011.5.693}.
+
+\bibitem[Chatzistamatiou and R{\"u}lling, n.d.]{ChatzistamatiouRullingErratum}
+Chatzistamatiou, A. and R{\"u}lling, K. (n.d.).
+\newblock Erratum: Higher direct images of the structure sheaf in positive
+  characteristic.
+\newblock
+  \url{https://www2.math.uni-wuppertal.de/~ruelling/erratum-corcohadd.pdf}.
+
+\bibitem[Conrad, 2017]{ConradAlbanese2017}
+Conrad, B. (2017).
+\newblock {Albanese} variety over non-perfect fields.
+\newblock MathOverflow, answer 261032.
+\newblock \url{https://mathoverflow.net/a/261032}.
+
+\bibitem[Cotner and Zavyalov, 2024]{CotnerZavyalov2024B}
+Cotner, S. and Zavyalov, B. (2024).
+\newblock {Lefschetz} theorems in flat cohomology and applications.
+\newblock {\em Compositio Mathematica}, 160:1850--1870.
+\newblock \url{https://doi.org/10.1112/S0010437X24007231}.
+
+\bibitem[de~Fernex et~al., 2014]{deFernexEinMustata2014}
+de~Fernex, T., Ein, L., and Musta{\c t}{\u a}, M. (2014).
+\newblock Vanishing theorems and singularities in birational geometry.
+\newblock Preliminary monograph draft, December 8.
+\newblock \url{https://homepages.math.uic.edu/~ein/DFEM.pdf}.
+
+\bibitem[de~Jong, 1996]{deJong1996}
+de~Jong, A.~J. (1996).
+\newblock Smoothness, semi-stability and alterations.
+\newblock {\em Publications Math\'ematiques de l'IH\'ES}, 83:51--93.
+\newblock \url{https://doi.org/10.1007/BF02698644}.
+
+\bibitem[de~Jong, 1997]{deJong1997}
+de~Jong, A.~J. (1997).
+\newblock Families of curves and alterations.
+\newblock {\em Annales de l'Institut Fourier}, 47(2):599--621.
+\newblock \url{https://doi.org/10.5802/aif.1575}.
+
+\bibitem[Grothendieck, 1966]{EGAIV3}
+Grothendieck, A. (1966).
+\newblock {\'E}l{\'e}ments de g{\'e}om{\'e}trie alg{\'e}brique: {IV}. {\'E}tude
+  locale des sch{\'e}mas et des morphismes de sch{\'e}mas, {Troisi\`eme
+  partie}.
+\newblock {\em Publications Math\'ematiques de l'IH\'ES}, 28:5--255.
+\newblock Written with the collaboration of J. Dieudonn{\'e}.
+  \url{https://doi.org/10.1007/BF02684343}.
+
+\bibitem[Grothendieck, n.d.]{GrothendieckNotes}
+Grothendieck, A. (n.d.).
+\newblock Montpellier working notes: {Picard} schemes and birational models.
+\newblock Cote 29, scans 068--077, transcription of record.
+
+\bibitem[Ishii and Yoshida, 2025]{IshiiYoshida2025}
+Ishii, S. and Yoshida, K.-i. (2025).
+\newblock On vanishing of higher direct images of the structure sheaf.
+\newblock arXiv:2410.15282v3.
+\newblock \url{https://arxiv.org/abs/2410.15282v3}.
+
+\bibitem[Kelly, 2018]{Kelly2018D}
+Kelly, S. (2018).
+\newblock Universal homeomorphisms of and not of finite presentation.
+\newblock \url{https://www.ms.u-tokyo.ac.jp/~kelly/pdfs/uh%20non-fp.pdf}.
+
+\bibitem[Kleiman, 2005]{Kleiman2005}
+Kleiman, S.~L. (2005).
+\newblock The {Picard} scheme.
+\newblock In {\em Fundamental Algebraic Geometry: Grothendieck's FGA
+  Explained}, volume 123 of {\em Mathematical Surveys and Monographs}, pages
+  235--321. American Mathematical Society.
+\newblock Citations use the numbering of arXiv:math/0504020v1.
+  \url{https://arxiv.org/pdf/math/0504020}.
+
+\bibitem[Li and Wang, 2026]{LiWang2026}
+Li, L. and Wang, H. (2026).
+\newblock The birational invariance of fundamental group schemes.
+\newblock arXiv:2604.23997v2.
+\newblock \url{https://arxiv.org/abs/2604.23997v2}.
+
+\bibitem[Lipman, 1969]{Lipman1969B}
+Lipman, J. (1969).
+\newblock Rational singularities, with applications to algebraic surfaces and
+  unique factorization.
+\newblock {\em Publications Math\'ematiques de l'IH\'ES}, 36:195--279.
+\newblock \url{https://doi.org/10.1007/BF02684604}.
+
+\bibitem[Lipman, 1978]{Lipman1978}
+Lipman, J. (1978).
+\newblock Desingularization of two-dimensional schemes.
+\newblock {\em Annals of Mathematics}, 107:151--207.
+\newblock
+  \url{https://www.math.purdue.edu/~jlipman/papers-older/%5B1978%5D%20Desingularization%20of%20two-dimensional%20schemes.pdf}.
+
+\bibitem[Marrama, 2026]{Marrama2026}
+Marrama, A. (2026).
+\newblock On the restriction of finite torsors.
+\newblock {\em Comptes Rendus. Math\'ematique}, 364:431--435.
+\newblock \url{https://doi.org/10.5802/crmath.836}.
+
+\bibitem[Milne, 2008]{MilneAV2008}
+Milne, J.~S. (2008).
+\newblock Abelian varieties.
+\newblock Course notes, version 2.00.
+\newblock \url{https://www.jmilne.org/math/CourseNotes/AV.pdf}.
+
+\bibitem[Milne, 2021]{MilneEC2021B}
+Milne, J.~S. (2021).
+\newblock {\em Elliptic Curves}.
+\newblock World Scientific, 2 edition.
+\newblock \url{https://jmilne.org/math/Books/EC2.pdf}.
+
+\bibitem[Milne, 2022]{MilneAG2022B}
+Milne, J.~S. (2022).
+\newblock {\em Algebraic Groups: The Theory of Group Schemes of Finite Type
+  over a Field}.
+\newblock Cambridge University Press.
+\newblock Corrected reprint.
+  \url{https://www.jmilne.org/math/Books/iAG2022.pdf}.
+
+\bibitem[{OpenAI}, 2026]{OpenAIReconstruction2026}
+{OpenAI} (2026).
+\newblock The {Bogomolov--Pop} reconstruction theorem.
+\newblock Preprint.
+\newblock
+  \url{https://github.com/openai/math/blob/main/preprints/The-Bogomolov-Pop-reconstruction-theorem-September-23-2026/paper.pdf}.
+
+\bibitem[Raynaud, 1970]{Raynaud1970}
+Raynaud, M. (1970).
+\newblock Sp\'ecialisation du foncteur de {Picard}.
+\newblock {\em Publications Math\'ematiques de l'IH\'ES}, 38:27--76.
+\newblock \url{https://www.numdam.org/item/PMIHES_1970__38__27_0.pdf}.
+
+\bibitem[Schr{\"o}er, 2024]{Schroer2024}
+Schr{\"o}er, S. (2024).
+\newblock {Albanese} maps for open algebraic spaces.
+\newblock {\em International Mathematics Research Notices}, 2024(6):4963--5004.
+\newblock \url{https://doi.org/10.1093/imrn/rnad187}.
+
+\bibitem[Tanaka, 2016]{Tanaka2015D}
+Tanaka, H. (2016).
+\newblock Behavior of canonical divisors under purely inseparable base changes.
+\newblock \url{https://arxiv.org/abs/1502.01381v4}.
+
+\bibitem[{The Stacks Project Authors}, 2026]{StacksB}
+{The Stacks Project Authors} (2026).
+\newblock The Stacks project.
+\newblock \url{https://stacks.math.columbia.edu}.
+
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,83 @@
+{
+  "verified_at_utc": "2026-11-29 17:24:32 UTC",
+  "actor": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed",
+  "agent": "/root/scope_audit",
+  "check_type": "complete exposed newcomer/proof read of two new manuscript files in assembled context",
+  "independent_credit": false,
+  "blind_credit": false,
+  "verdict": "sound at stated scopes; no unresolved proof gap; optional introduction wording refinement only",
+  "source_receipts": [
+    {
+      "path": "VOL_III_C_PICARD/papers/paper_01/VOL_III_C_PICARD_01.tex",
+      "sha256": "c14c5a5a154bdc931ecf20700b36d4a97d87d30255791d83179b0c4b406caee2",
+      "bytes": 20302,
+      "scope_read": "all161 lines; assembled definitions, literature credit, input order"
+    },
+    {
+      "path": "VOL_III_C_PICARD/papers/paper_01/VOL_III_C_PICARD_01_manuscript.tex",
+      "sha256": "3253ab50e9118c276fd43372db15c47a0dc63f51593d377db894b7364b4b7638",
+      "bytes": 7373,
+      "scope_read": "all150 lines; final revised DVR paragraph53-65 reread"
+    },
+    {
+      "path": "VOL_III_C_PICARD/papers/paper_01/VOL_III_C_PICARD_01_spreading.tex",
+      "sha256": "8cebd25a78727d2ca68d3f72246fc6a66547a283d07fe5ef700b5a86eb8f15d6",
+      "bytes": 7321,
+      "scope_read": "all165 lines; final subsection reread"
+    },
+    {
+      "path": "base/his_text/29/29_scan071.tex",
+      "sha256": "2cf47fa435a6c5dc8bde8f3f7e90e21a9d806adbe6e3ec050e0be4386e039066",
+      "bytes": 2384,
+      "scope_read": "entire60-line transcription"
+    },
+    {
+      "path": "base/his_text/29/29_scan072.tex",
+      "sha256": "7d9322b07d63e16bbc3339f30392a49fe656a1f39a3400e5f489b04dc447dc12",
+      "bytes": 1388,
+      "scope_read": "entire43-line transcription"
+    },
+    {
+      "path": "base/his_text/29/29_scan073.tex",
+      "sha256": "36c334effe451d82651a25126a71993f11cfde66ad8f49fd0478bdac881212b0",
+      "bytes": 1289,
+      "scope_read": "entire38-line transcription"
+    },
+    {
+      "path": "tmp/primary/DFEM.pdf",
+      "sha256": "0e2cdb2e53bc74ae049fbd4d06f445b27a0cf4f9d1dd34a38b8a43fa3388783b",
+      "bytes": 1956183,
+      "scope_read": "printed pp67-70=PDF77-80; full negativity subsection1.6.4"
+    },
+    {
+      "path": "tmp/primary/Kleiman2005/main.tex",
+      "sha256": "c229f152995ae3bf1a0a6938c83cfdfe24777e9eb92b0db5097768d9b3f787f1",
+      "bytes": 325849,
+      "scope_read": "4059-4075 definition;4085-4116 fullTheorem6.3statement;4117-4155,4169-4170 used proof implication tau=>numerical"
+    },
+    {
+      "path": "base/stacks/source/etale-cohomology.tex",
+      "sha256": "015f27b1d332cc096b1f323daeeb855b299bb5a08f43c05131f196d4c183e7bf",
+      "bytes": 909671,
+      "scope_read": "9640-9689 complete lemma0A3L statement/proof"
+    },
+    {
+      "path": "VOL_III_C_PICARD/audits/VOL_III_C_PICARD_characteristic_zero_spreading_audit.md",
+      "sha256": "32deca87c6ece30649ceb6eb436b25b30d476a6d33ccfccee940058ac9a51281",
+      "bytes": 24816,
+      "scope_read": "full proof audit; current actor spelling normalized, historical quotations unchanged"
+    },
+    {
+      "path": "VOL_III_C_PICARD/audits/VOL_III_C_PICARD_characteristic_zero_spreading_receipts.json",
+      "sha256": "f0f0e3ad0705557b1890560bfad5a4e27141d57e2265c78991c77c4deeb5f292",
+      "bytes": 9622,
+      "scope_read": "23 current source receipts; actor metadata normalized"
+    },
+    {
+      "path": "VOL_III_C_PICARD/audits/VOL_III_C_PICARD_01_manuscript_newcomer_exposed.md",
+      "sha256": "ac3dd94f772a018cf3c1f52618a644c80fc4ef8c96709cc995fbdd981151133a",
+      "bytes": 18831,
+      "scope_read": "current exposed newcomer/proof check report"
+    }
+  ]
+}

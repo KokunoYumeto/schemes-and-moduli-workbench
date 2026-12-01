@@ -1,0 +1,66 @@
+{
+  "completed_at": "2026-11-29T18:24:40.533396+00:00",
+  "recorded_by": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed; agent /root/inventory",
+  "paper": "paper_01",
+  "status": "complete at the accepted mathematical and editorial scopes",
+  "sequential_next_paper_gate": "cleared",
+  "canonical_units": 52,
+  "printed_statements": 53,
+  "closed_inventory_rows": 88,
+  "unrelated_inventory_rows_preserved_during_patch": 6542,
+  "canonical_events": 158,
+  "relevant_question_events": 157,
+  "question_rows": 641,
+  "pdf_pages": 48,
+  "pdf_sha256": "e8a0ee34b5c7c7302f46791f91ae1d5c966f6b2d0f8327107c062084c65f81c5",
+  "workbench_manifest_sha256": "d7852356f77053d3c7ee30b440ddbba1ca1fba664203420bf370286124505433",
+  "workbench_statements": 52,
+  "translated_mathematical_events": 152,
+  "workbench_sources": 31,
+  "workbench_upstream_expected_allocation_failures": 205,
+  "workbench_upstream_unexpected_failures": [],
+  "all_record_validations_passed": true,
+  "proof_events_created_by_closure": 0,
+  "genuine_event_tables_unchanged": true,
+  "source_scope_limits": "Uncertain manuscript exponent, model-category/torsion distinctions, partial historical answers and the separate partial independent attempt retain their exact limits.",
+  "external_filing": "Permanent registry allocation and actual public filing remain pending; these are not mathematical incompleteness.",
+  "volume_complete": false,
+  "external_deposit_made": false,
+  "permanent_tags_minted": false,
+  "human_check": false,
+  "formal_proof_certificate": false,
+  "evidence": [
+    {
+      "path": "audits/VOL_III_C_PICARD_first_paper_record_validation.json",
+      "sha256": "e2960e0e5c7a9e0447a34cb11482300c34728fe2665d2ca0828eeeb683e1e792"
+    },
+    {
+      "path": "audits/VOL_III_C_PICARD_first_paper_claim_validation.json",
+      "sha256": "2d02d33cca9cd1d9a816ea16d74d094e4e12851dde98f9c4ddcf911b69f2aef8"
+    },
+    {
+      "path": "audits/VOL_III_C_PICARD_question_register_validation.json",
+      "sha256": "ee624d62ddf126e974e655110662bf4411abdb97af0d8c9cff34ff93b116d249"
+    },
+    {
+      "path": "audits/VOL_III_C_PICARD_01_workbench_closure_validation.json",
+      "sha256": "0f2e73b9ca5ad5cf51fe5ff719094d50526cfd4b9daceeed4ec487563be13a59"
+    },
+    {
+      "path": "records/VOL_III_C_PICARD_01_acceptance.json",
+      "sha256": "3aca01adb615496b3e62672e72cc3230b2adfa1c63563d8c7c43ad34dbc5a240"
+    },
+    {
+      "path": "records/VOL_III_C_PICARD_01_independent_acceptance.json",
+      "sha256": "199c507823cacc976f30979cf264b3c2d86d43ed7bbf2c1846e20b815b5d18bf"
+    },
+    {
+      "path": "records/VOL_III_C_PICARD_01_closure_applied.json",
+      "sha256": "6544192a836377b00c2e70fb0396f63a7326e47dbd95d14e3557688aaab06b1a"
+    },
+    {
+      "path": "audits/VOL_III_C_PICARD_workbench_materialization.json",
+      "sha256": "e3176dc349527a5b803ef58d370b9ca8313e03d2b6b9bd2237d51433b2a8c88b"
+    }
+  ]
+}

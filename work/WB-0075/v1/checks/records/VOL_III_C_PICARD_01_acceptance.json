@@ -1,0 +1,82 @@
+{
+  "accepted_at": "2026-11-29T18:14:37.613261+00:00",
+  "accepted_by": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed; agent /root",
+  "decision": "accepted",
+  "decision_scope": "All mathematical, bibliography, reader and PDF gates passed; downstream record synchronization is authorized and remains to be completed.",
+  "pdf": {
+    "path": "papers/paper_01/VOL_III_C_PICARD_01.pdf",
+    "sha256": "e8a0ee34b5c7c7302f46791f91ae1d5c966f6b2d0f8327107c062084c65f81c5",
+    "bytes": 614494,
+    "pages": 48
+  },
+  "source_snapshot": {
+    "path": "records/VOL_III_C_PICARD_first_check_snapshot.json",
+    "sha256": "bcaa11d9d1e8735a8206947b34e943875f16332ceb51a2685e893636dbaa0520",
+    "bytes": 2143
+  },
+  "independent_event_ids": [
+    "C:VOL_III_C_PICARD:20261129:fresh_picard:independent-arbitrary-field:main:stabilization",
+    "C:VOL_III_C_PICARD:20261129:fresh_picard:independent-arbitrary-field:thm:upper-cone"
+  ],
+  "source_verification_evidence": [
+    {
+      "path": "audits/VOL_III_C_PICARD_fresh_picard_sources.json",
+      "sha256": "8e3c064cc722f3c61980eac1814261a4f66880bf7327c06fac3af35520fb96b8",
+      "bytes": 20897
+    },
+    {
+      "path": "records/VOL_III_C_PICARD_01_independent_acceptance.json",
+      "sha256": "199c507823cacc976f30979cf264b3c2d86d43ed7bbf2c1846e20b815b5d18bf",
+      "bytes": 1699
+    },
+    {
+      "path": "audits/VOL_III_C_PICARD_01_independent_acceptance.md",
+      "sha256": "e5c4c66fc128326d360e85704c9d9a7340eab9178a34c5bf2623e443f2d74b3e",
+      "bytes": 10683
+    }
+  ],
+  "gates": {
+    "expert_full_read": "complete",
+    "newcomer_full_read": "complete",
+    "bibliography": "complete: 27 scoped verified entries",
+    "main_theorem_independent_reproofs": "complete at all four stated scopes",
+    "computation": "complete: four programs, 65 finite-algebra assertions; geometry separately read",
+    "layout": "complete: all 48 pages viewed; no overfull boxes or unresolved warnings"
+  },
+  "gate_evidence": [
+    {
+      "path": "audits/VOL_III_C_PICARD_01_expert_read.md",
+      "sha256": "39db0144cfa099c13b6f7fbd75794575c4113fda0b6c33bb4e154ae56baf9832",
+      "bytes": 25102
+    },
+    {
+      "path": "audits/VOL_III_C_PICARD_01_newcomer_read.md",
+      "sha256": "dc9febdc032e010cd1bfdc706d197d47720cb50b9b0f8c50900d84148d6e131f",
+      "bytes": 28700
+    },
+    {
+      "path": "audits/VOL_III_C_PICARD_01_trace_newcomer_read.md",
+      "sha256": "867468db8c2f544e4335972014bfac171dcb00819d034ba0c2d089df621ffc47",
+      "bytes": 1625
+    },
+    {
+      "path": "audits/VOL_III_C_PICARD_01_manuscript_newcomer_exposed.md",
+      "sha256": "ac3dd94f772a018cf3c1f52618a644c80fc4ef8c96709cc995fbdd981151133a",
+      "bytes": 18831
+    },
+    {
+      "path": "qa/VOL_III_C_PICARD_01/VOL_III_C_PICARD_01_visual_review_e8a0ee34.json",
+      "sha256": "702981b0b401d6e498606fd6fb38c16de0ec2978207e6db429a7813c3fa85309",
+      "bytes": 10622
+    },
+    {
+      "path": "papers/paper_01/VOL_III_C_PICARD_01_references.bib",
+      "sha256": "77f19a9978181ee557e4080f38be787bd9c1366d7c61d2448ce837d01d2cb469",
+      "bytes": 19793
+    }
+  ],
+  "record_synchronization": "authorized; completion receipt to be written by the integrating worker",
+  "permanent_public_tag_allocation": "pending later filing; no tags minted",
+  "human_check": false,
+  "formal_proof_certificate": false
+}

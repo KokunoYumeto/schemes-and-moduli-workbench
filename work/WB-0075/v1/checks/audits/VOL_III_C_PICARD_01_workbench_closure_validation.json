@@ -1,0 +1,17 @@
+{
+  "validation": "unregistered-draft structure only; no publication or proof certification",
+  "errors": [],
+  "pending_release_gates": [
+    "Central registry must allocate the work number and permanent statement tags.",
+    "Paper must record its assigned stable work page, version-manifest identity, and actual repository commit.",
+    "Run the primary repository's canonical checker before any authorized push; the present pending tags intentionally fail its allocation gates."
+  ],
+  "files": 217,
+  "canonical_statements": 52,
+  "translated_mathematical_event_rows": 152,
+  "cited_sources": 31,
+  "draft_structure_passes": true,
+  "paper_mathematical_editorial_complete": true,
+  "deposited": false,
+  "permanent_tags_assigned": false
+}

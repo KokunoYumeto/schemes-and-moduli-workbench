@@ -1,0 +1,23 @@
+{
+  "decision": "accepted",
+  "record_sync_applied_at": "2026-11-29T18:21:29.980233+00:00",
+  "recorded_by": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed, agent /root/inventory:paper-01-closure",
+  "acceptance": "records/VOL_III_C_PICARD_01_acceptance.json",
+  "acceptance_sha256": "3aca01adb615496b3e62672e72cc3230b2adfa1c63563d8c7c43ad34dbc5a240",
+  "canonical_units": 52,
+  "printed_statements": 53,
+  "inventory_rows_updated": 88,
+  "unrelated_inventory_rows_preserved": 6542,
+  "unrelated_inventory_fields_preserved": true,
+  "inventory_before_sha256": "108992ada2950986d958ca28ba5765bba965f53c36e6a3f4dc28fcc455777f88",
+  "inventory_after_sha256": "533aa408c5eed1480a9d74a2008b54eff0e40b1f958b7dec91b74cfb504ba99c",
+  "canonical_events": 158,
+  "proof_events_created": 0,
+  "event_tables_unchanged": true,
+  "pdf_sha256": "e8a0ee34b5c7c7302f46791f91ae1d5c966f6b2d0f8327107c062084c65f81c5",
+  "validation": "First-paper record, claim-coverage and canonical question validators passed without errors; workbench validation follows separately.",
+  "paper_scope": "Paper01 is complete at its stated mathematical and editorial scopes. Permanent registry allocation and external filing remain pending.",
+  "volume_complete": false,
+  "external_deposit": false,
+  "permanent_tags_minted": false
+}

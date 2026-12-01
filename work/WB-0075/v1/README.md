@@ -1,0 +1,7 @@
+# Birational invariance and stabilization of Picard schemes, after Grothendieck
+
+WB-0075, version 1: [hexagon:2612.00016](https://hexagonmath.org/2612.00016), deposited 1 December 2026.
+
+Grothendieck's Montpellier notes sketch birational invariance of the torsion Picard scheme for a regular target and ask for uniform bounds and stabilization as the proper model of a function field varies. We prove the regular-target statement over every field of positive characteristic, with a normal, geometrically integral source, by combining finite-flat torsor purity with Cartier duality. A single geometric generic curve detects the entire torsion Picard scheme of every normal modification of a fixed projective model. This gives a uniform bound for first coherent cohomology and controls the finite subgroup schemes needed for stabilization. Over a perfect field the system is eventually constant. Over an arbitrary field it becomes constant above a suitable geometrically normal modification of any given geometrically normal proper model. Explicit examples show that such models need not have common refinements, and that a constant collection cofinal among all models need not exist.
+
+Files: the paper (`birational_invariance_and_stabilization_of_picard_schemes.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); records of the writing run for the paper in `checks/`.

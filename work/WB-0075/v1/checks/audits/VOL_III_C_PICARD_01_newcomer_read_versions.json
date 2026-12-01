@@ -1,0 +1,88 @@
+{
+  "utc": "2026-11-29T16:24:52.719326+00:00",
+  "actor": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; effort setting not exposed",
+  "read_type": "complete exposed newcomer/editorial reading, not independent reproof",
+  "files": [
+    {
+      "path": "VOL_III_C_PICARD/papers/paper_01/VOL_III_C_PICARD_01.tex",
+      "sha256": "490d72c3e1b6e0e4185c50e5dc95dabf55aa456cd5b5204fbb006fe185098efb",
+      "lines": 154
+    },
+    {
+      "path": "VOL_III_C_PICARD/papers/paper_01/VOL_III_C_PICARD_01_alterations.tex",
+      "sha256": "bf7b91947a5e5eb420fd43a9f9b3d7ce956133889ef9be6424f04f6f9cc8751e",
+      "lines": 286
+    },
+    {
+      "path": "VOL_III_C_PICARD/papers/paper_01/VOL_III_C_PICARD_01_arbitrary_fields.tex",
+      "sha256": "4a6d4c88ebc7bbf525b428e063a4a5389e262a47d2a5feb70e7941e059ff7cf4",
+      "lines": 815
+    },
+    {
+      "path": "VOL_III_C_PICARD/papers/paper_01/VOL_III_C_PICARD_01_counterexamples.tex",
+      "sha256": "370d998f51e1b597f030547381db36c91dc47af1cfc8dd467964b693002d1874",
+      "lines": 644
+    },
+    {
+      "path": "VOL_III_C_PICARD/papers/paper_01/VOL_III_C_PICARD_01_curve.tex",
+      "sha256": "50111180bfc8003bb6612a88ec1856a51192e389194430746313406e04f98833",
+      "lines": 334
+    },
+    {
+      "path": "VOL_III_C_PICARD/papers/paper_01/VOL_III_C_PICARD_01_foundations.tex",
+      "sha256": "8f5446770c0de4646ba4abf9350fa953b4d2c94eff8e11eeab7697e0c27b626c",
+      "lines": 219
+    },
+    {
+      "path": "VOL_III_C_PICARD/papers/paper_01/VOL_III_C_PICARD_01_perfect.tex",
+      "sha256": "0b93bb3229ac3b5c1ce7bcacff7ce0aa57863afd383b422778cfb6f0847ed821",
+      "lines": 201
+    },
+    {
+      "path": "VOL_III_C_PICARD/papers/paper_01/VOL_III_C_PICARD_01_surfaces.tex",
+      "sha256": "6c588e58ad4a21d8f2cc353e066dec6ad676bd740dc2ab77ce86a73e8355ca1b",
+      "lines": 138
+    },
+    {
+      "path": "VOL_III_C_PICARD/papers/paper_01/VOL_III_C_PICARD_01_arbitrary_fields_references.bib",
+      "sha256": "cc6bbd8a30e73601cc5e6141a85e1de4b58a5377684101f7775cd5068f20aba3",
+      "lines": 78
+    },
+    {
+      "path": "VOL_III_C_PICARD/papers/paper_01/VOL_III_C_PICARD_01_references.bib",
+      "sha256": "1bb6728b5c36400fdf6049bbc6b82a39cd094a9c856f2db9483a5e95288cec71",
+      "lines": 349
+    },
+    {
+      "path": "base/stacks/source/divisors.tex",
+      "sha256": "36651a1d1c977b51afa4fc44e09711e97801372301a2a763090d1f5d17cb5f81",
+      "lines": 9492
+    },
+    {
+      "path": "tmp/primary/Lipman1969.txt",
+      "sha256": "41ae71ec8d5f3586f6c888c3145d4d910054a47673a9e0a4700c837e23ae0d66",
+      "lines": 4020
+    }
+  ],
+  "follow_up_generic_curve": {
+    "utc": "2026-11-29T16:29:52.490600+00:00",
+    "scope": "new generic-curve argument, surrounding transitions, Milne AV entry and cited primary passages read; subsequent main-source edits owned by coordinating worker",
+    "files": [
+      {
+        "path": "VOL_III_C_PICARD/papers/paper_01/VOL_III_C_PICARD_01_counterexamples.tex",
+        "sha256": "9e9bdd5c78ec9143010fde048dbe2179d7131732dfe66f581341020704460d2f",
+        "bytes": 29540
+      },
+      {
+        "path": "tmp/primary/MilneAV2008.txt",
+        "sha256": "fbf25b2b599899a3a31adf9fb45a780b59f7cd744b414e755c74af76b36a6eb0",
+        "bytes": 497838
+      },
+      {
+        "path": "tmp/primary/MilneAV2008.pdf",
+        "sha256": "f5ca4e63e5092a4b102daad1470e4cbed5fe8f82115e3a28c8881e3f67f6aaef",
+        "bytes": 1291594
+      }
+    ]
+  }
+}
