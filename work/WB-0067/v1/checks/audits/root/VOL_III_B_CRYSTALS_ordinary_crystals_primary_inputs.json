@@ -1,0 +1,143 @@
+{
+  "created_utc": "2026-11-30T06:46:15.108133+00:00",
+  "phase": "source-exposed literature comparison after unchanged independent freeze",
+  "sources": [
+    {
+      "path": "tmp/crystals/ordinary_independent/jiang2023v1.src",
+      "url": "https://arxiv.org/src/2303.16083v1",
+      "bytes": 38345,
+      "sha256": "509e16d20501d70162805c484ac1348db9bb54f6d93b6262b8b35760f007c8cc",
+      "opened_scope": "Original TeX report.tex: Theorem 2.1 and Remark 2.4 (910\u2013990); \u00a76 (1682\u20131781), Proposition 6.2 and Theorem 6.3 with whole proof; Appendix B (2350\u20132450), definitions and Theorem B.5 with whole proof. PDF corresponding pp.16\u201317,32\u201334,43\u201345 first opened before obtaining TeX.",
+      "kind": "primary original arXiv source"
+    },
+    {
+      "path": "tmp/crystals/ordinary_independent/benzvi_nevins.src",
+      "url": "https://arxiv.org/src/math/0212094v3",
+      "bytes": 28681,
+      "sha256": "1d95b572bf040b1c80c6bb727be8ad917d2206de9f6398a1bcc9c86e15c2aa79",
+      "opened_scope": "Original TeX main.tex: Convention 2.1/Definition 2.3 (PDF p5); Definition 2.9/Proposition 2.11 with proof (649\u2013735); Theorem 3.11/Lemma 3.12 with proof (1044\u20131131); Theorem 4.3 with whole proof and Corollary 4.4(1) (1320\u20131409); Remark 4.5 (1409\u20131427). PDF counterparts pp5,7,11\u201316 read first. Right !-crystal claim distinguished, not used for ordinary *-crystals.",
+      "kind": "primary original arXiv source"
+    },
+    {
+      "path": "tmp/crystals/ordinary_independent/tonini_zhang.src",
+      "url": "https://arxiv.org/src/1605.01332",
+      "bytes": 60901,
+      "sha256": "6c05895038252be87812ea616bc45e179a19f1f02da78a6ae0fa364627210551",
+      "opened_scope": "Original Tannakian_Gerbes.tex 1604\u20131682, Definitions/Proposition 6.20\u20136.21, Remark 6.22, Lemma 6.24 with proof and Corollary 6.25; PDF pp29\u201331. Context only: field base/fibered categories, not an unopened arbitrary-base equivalence input. Subsequent source-exposed reading: original TeX1250\u20131420, complete Theorem6.8(3)(4) first assertions and proofs, Proposition6.11, Lemmas6.10/6.15 and Examples6.14/6.16. Local freeness and earlier nonfaithfulness matched; no finite-presentation claim attributed to Example6.16.",
+      "kind": "primary original arXiv source"
+    },
+    {
+      "path": "tmp/crystals/ordinary_independent/kollar1995.src",
+      "url": "https://arxiv.org/src/alg-geom/9503007v1",
+      "bytes": 33603,
+      "sha256": "ac72348e0681bc7b8ff34a57bfbc7499b4ade6f24433a027c759f1e90d74bc3e",
+      "opened_scope": "Original main.tex 2220\u20132339 for \u00a76.2 relative Frobenius conventions and Proposition 6.6; 2320\u20132407 complete factorization theorem and proof. Published journal metadata independently verified on Annals page: 145 (1997), 33\u201379.",
+      "kind": "primary original arXiv source"
+    },
+    {
+      "path": "VOL_III_B_CRYSTALS_base/stacks/source/algebra.tex",
+      "url": "https://stacks.math.columbia.edu",
+      "bytes": 1819115,
+      "sha256": "fdbe752528ebb5c0487904cc2655b99710d3dd18c21363ac1363953128123ed4",
+      "opened_scope": "Tags 00MA,00MB (22897\u201322980), 031D (22859\u201322888), 09B8 (23245\u201323302): exact statements and proofs opened. Tag00R4 at32650\u201332695, miracle flatness statement and complete proof.",
+      "kind": "attached original Stacks source at a04446e; no copied source in output"
+    },
+    {
+      "path": "VOL_III_B_CRYSTALS_base/stacks/source/descent.tex",
+      "url": "https://stacks.math.columbia.edu",
+      "bytes": 363216,
+      "sha256": "0450e50f96ece0b3acad28fb02ca1bf8a91d62eefd5f0652f4e1c04de6f33b54",
+      "opened_scope": "Tag 08XA (1289\u20131325) exact theorem and proof; Tag 023T (1583\u20131671) exact theorem and relevant proof, known flat descent input.",
+      "kind": "attached original Stacks source at a04446e; no copied source in output"
+    },
+    {
+      "path": "VOL_III_B_CRYSTALS_base/stacks/source/more-algebra.tex",
+      "url": "https://stacks.math.columbia.edu",
+      "bytes": 1531261,
+      "sha256": "ebd7a98350960545d81d56202c18f91ba33dbc0a44c19d53510ead45677e471e",
+      "opened_scope": "Tag 091T (26044\u201326066), ordinary completeness implies derived completeness; other flat completion lemmas inspected but not used as sole inputs.",
+      "kind": "attached original Stacks source at a04446e; no copied source in output"
+    },
+    {
+      "path": "VOL_III_B_CRYSTALS_base/stacks/source/stacks-sheaves.tex",
+      "url": "https://stacks.math.columbia.edu",
+      "bytes": 197173,
+      "sha256": "8711279d9aa590a9687fe6bd95f448581cb52f6ea943c88aa0ccb46ed79fd8a1",
+      "opened_scope": "Tag 0H0L (4915\u20134963) exact proposition and proof on QCoh formal spectrum and derived completeness.",
+      "kind": "attached original Stacks source at a04446e; no copied source in output"
+    },
+    {
+      "path": "VOL_III_B_CRYSTALS_base/library/013_Crystals and the De Rham Cohomology of Schemes/WS23.Padische.1966.Grothendieck.CRCSscan.pdf",
+      "url": "https://download.uni-mainz.de/mathematik/Algebraische%20Geometrie/Lehre/WS23.Padische.1966.Grothendieck.CRCSscan.pdf",
+      "bytes": 1599311,
+      "sha256": "9f601c6f6a72b68255b99c0c57bc51790bc423096c63c280dec8a7f2f7cc499d",
+      "opened_scope": "Original pp332\u2013333, \u00a74.2, complete construction of stratifications as crystals on the retracted subsite; text extraction lines1338\u20131459. Printed original PDF only, no TeX located.",
+      "kind": "attached original scan"
+    },
+    {
+      "path": "tmp/crystals/ordinary_independent/mesablishvili2000.pdf",
+      "url": "https://ftp.gwdg.de/pub/misc/EMIS/journals/TAC/volumes/7/n3/n3.pdf",
+      "bytes": 102034,
+      "sha256": "cff514f7533a953811732a85d9329c96c705581603871337125119be8f09765c",
+      "opened_scope": "Original published pp38\u201341 read throughout, Lemma1, Propositions2\u20133 and Theorem4 including whole proof. Official TAC endpoint failed503; EMIS mirror original PDF acquired. No TeX source offered at the opened publication location.",
+      "kind": "primary original source"
+    },
+    {
+      "path": "tmp/crystals/ordinary_independent/yang2022v2.src",
+      "url": "https://arxiv.org/src/2110.03100v2",
+      "bytes": 30641,
+      "sha256": "ac6b0e9cc014e73eb3309299cde30bb1aa23412e6887af393bfca4370b0c2e2a",
+      "opened_scope": "Original ms.tex abstract, introduction, Theorem1.1 and cuspidal discussion, lines76\u2013112. Context only: complex affine varieties and dg correction, not an arbitrary-base ordinary comparison.",
+      "kind": "primary original source"
+    },
+    {
+      "path": "tmp/crystals/ordinary_independent/jeffries2026v2.src",
+      "url": "https://arxiv.org/src/2610.23778v2",
+      "bytes": 108325,
+      "sha256": "371481fde65b4d82a1b5bf53b899b9cca5ebd196fa4334d0563f4daac91c2048",
+      "opened_scope": "Original DDO_arxiv.tex abstract/introduction, full TheoremA and TheoremB, lines80\u2013141. Context only. General base commutative Noetherian; Frobenius statement requires reduced essentially finite-type algebra over perfect characteristic-p field.",
+      "kind": "primary original source"
+    },
+    {
+      "path": "VOL_III_B_CRYSTALS_research_sources/crystalline/hua_00125v3/source.zip",
+      "url": "https://hexagonmath.org/2611.00125v3",
+      "bytes": 2016352,
+      "sha256": "d4daedc47b2537c89d6464a10e638d4ec66a004e0257e43a3684e925727ea748",
+      "opened_scope": "Original TeX Part17, lines1\u201389: complete universal truncated PD algebra presentation, universal property, normal form and published verification scope; no Lean run claimed here. Version3 used, replacing stale version2 locator.",
+      "kind": "primary original source"
+    },
+    {
+      "path": "VOL_III_B_CRYSTALS_base/stacks/source/morphisms.tex",
+      "url": "https://stacks.math.columbia.edu/tag/0CNF",
+      "bytes": 602810,
+      "sha256": "2609ef10df87edc05541e672b57fbffe67367f413e3f776c4e7fba149f72ac68",
+      "opened_scope": "Tag0CNF at11823\u201311878, exact finite-universal-homeomorphism power property and full proof. Attached original a04446e.",
+      "kind": "attached original source; no copied source in output"
+    },
+    {
+      "path": "VOL_III_B_CRYSTALS_base/his_text/6/6_scan006.tex",
+      "url": "https://grothendieck.umontpellier.fr/6.pdf",
+      "bytes": 2711,
+      "sha256": "2dc5184347154f982a16e5deac21a6de3397524806eb8a817fe3a3c6395993f0",
+      "opened_scope": "Transcription of record: scan6, whole \u00a71.8 discussion. Comparison begins scan6, manuscript4; qualified Noetherian/coherent prediction scan7, manuscript5. Grothendieck already notes nonfaithfulness. Paraphrased only.",
+      "kind": "attached transcription of record; no copy in output"
+    },
+    {
+      "path": "VOL_III_B_CRYSTALS_base/his_text/6/6_scan007.tex",
+      "url": "https://grothendieck.umontpellier.fr/6.pdf",
+      "bytes": 2936,
+      "sha256": "8f9f643d7a4b8912019167359bc2533536f78048f69aaeb925c3a94f4f2ff0fd",
+      "opened_scope": "Transcription of record: scan7, whole \u00a71.8 discussion. Comparison begins scan6, manuscript4; qualified Noetherian/coherent prediction scan7, manuscript5. Grothendieck already notes nonfaithfulness. Paraphrased only.",
+      "kind": "attached transcription of record; no copy in output"
+    },
+    {
+      "path": "VOL_III_B_CRYSTALS_base/stacks/source/divisors.tex",
+      "url": "https://stacks.math.columbia.edu/tag/0BXJ",
+      "bytes": 383637,
+      "sha256": "36651a1d1c977b51afa4fc44e09711e97801372301a2a763090d1f5d17cb5f81",
+      "opened_scope": "Original statement and complete proof7254\u20137300, Picard group of projective space over a UFD; used for the elementary one-Frobenius-division example.",
+      "kind": "attached original Stacks source at a04446e; no copy in output"
+    }
+  ],
+  "not_used": "Unopened sources found by search, including Shiho log-smooth comparison and Jiang2025 thesis, support no relied-on assertion."
+}

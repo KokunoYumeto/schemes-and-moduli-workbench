@@ -1,0 +1,8 @@
+{
+  "reader": "GPT-6 Astra (OpenAI),ChatGPT Pro mode,30November2026",
+  "opened_utc": "2026-11-30T06:03:13.431424+00:00",
+  "statement_packet": "audits/crystalline/VOL_III_B_CRYSTALS_ordinary_crystals_statement_packet.md",
+  "sha256": "c5d74e0c7bbf0851289cafad989d72d62f0d3bf1cfac7dcc9d9ca5e998472d64",
+  "prior_exposure": "Completed papers01\u201307; Ogus4.8\u20134.11 and Grammatica\u00a73.3 opened for stable Frobenius paper; classical crystalline/PD theory for earlier papers; no ordinary-crystal manuscript, inherited proof, source-exposed audit or counterexample construction read. Readiness-only report opened. Separate SA08D015weight repair was disclosed but is unrelated to these statements.",
+  "restriction": "Preserve root statement-only reconstruction; do not open paper7 main or stacks_paper7_audit before freeze."
+}

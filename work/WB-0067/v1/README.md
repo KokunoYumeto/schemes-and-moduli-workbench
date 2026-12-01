@@ -1,0 +1,7 @@
+# Grothendieck's comparison of infinitesimal crystals and stratifications, after Jiang
+
+WB-0067, version 1: [hexagon:2612.00027](https://hexagonmath.org/2612.00027), deposited 1 December 2026.
+
+Grothendieck proposed extending the comparison of infinitesimal crystals with stratified modules from smooth morphisms to flat morphisms of finite presentation, with a proviso on Noetherian bases and coherent coefficients. We prove this qualified assertion in every characteristic, using Jiang's derived comparison and a passage to ordinary coherent modules. We also prove the comparison for arbitrary flat coefficients over a Noetherian base. Explicit finite free families show why these hypotheses matter: over a non-Noetherian base an automorphism of the structure crystal can be invisible on the scheme, and over a regular Noetherian base a nonzero morphism with noncoherent target can be invisible. In positive characteristic we give an arbitrary-base description by relative Frobenius-divided modules, including the pure-Frobenius criterion, and a direct proof of the established cuspidal comparison.
+
+Files: the paper (`grothendiecks_comparison_of_infinitesimal_crystals_and_stratifications.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); records of the writing run for the paper in `checks/`.

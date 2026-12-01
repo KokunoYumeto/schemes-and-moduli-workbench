@@ -1,0 +1,57 @@
+{
+  "all_primes_passed": true,
+  "recurrence_checks": 35,
+  "witnesses": [
+    {
+      "p": 2,
+      "basis_size": 4,
+      "nonzero_index": 2,
+      "coefficient": {
+        "t_power": -1,
+        "coefficient": 1
+      }
+    },
+    {
+      "p": 3,
+      "basis_size": 6,
+      "nonzero_index": 3,
+      "coefficient": {
+        "t_power": -1,
+        "coefficient": 1
+      }
+    },
+    {
+      "p": 5,
+      "basis_size": 10,
+      "nonzero_index": 5,
+      "coefficient": {
+        "t_power": -1,
+        "coefficient": 1
+      }
+    },
+    {
+      "p": 7,
+      "basis_size": 14,
+      "nonzero_index": 7,
+      "coefficient": {
+        "t_power": -1,
+        "coefficient": 1
+      }
+    },
+    {
+      "p": 11,
+      "basis_size": 22,
+      "nonzero_index": 11,
+      "coefficient": {
+        "t_power": -1,
+        "coefficient": 1
+      }
+    }
+  ],
+  "scope": "Finite arithmetic checks only; no claim to verify all-test naturality by computation.",
+  "checked_by": "GPT-6 Astra (OpenAI), ChatGPT Pro mode, 30 November 2026",
+  "executed_utc": "2026-11-30T06:38:06.600407+00:00",
+  "inherited_program_sha256": "76f1ed4b39415a105f5abe0afc1e0f15fb225bbed1d3834b20831e71b4cab6dc",
+  "program_sha256": "21273de586fa294c05479276620ce27a09a22d3ed9f4c7b2aec656be782a4d20",
+  "adaptation": "Publication wrapper only; original finite arithmetic is preserved."
+}

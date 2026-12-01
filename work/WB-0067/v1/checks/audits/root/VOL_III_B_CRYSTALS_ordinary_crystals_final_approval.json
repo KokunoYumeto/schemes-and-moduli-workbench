@@ -1,0 +1,131 @@
+{
+  "paper": "08_ordinary_crystals",
+  "approved_utc": "2026-11-30T07:04:53.698774+00:00",
+  "all_proof_gates": "pass",
+  "all_pages_inspected": true,
+  "expert_reading": true,
+  "newcomer_reading": true,
+  "pages": 20,
+  "tex_sha256": "2f58b942d14d06d058eac5e6cb10ef3eee6b945f7ddbb05909fe4272ef8f947f",
+  "pdf_sha256": "95e55ed70e7855a8b39b75281e49c39f1a4072411c5cbfe8656f45d207cf3256",
+  "visual_record": "All final20page images inspected at105dpi:11identical pages inherit the full v1inspection;6,13\u201315viewed in v3;16\u201320viewed in v4. Full text read as expert and newcomer. No clipping, overlap or missing glyphs.",
+  "expert_scope": "All15formal statements and proofs, both coherent fullness routes, direct and Frobenius counterexample proofs, exact primary inputs. See root_proof_review.md. Frozen E omission and dependent C/D/F scopes qualified in separate postfreeze record.",
+  "newcomer_scope": "Complete text including first-page explanation, full Section1 main statements, source context, Proof overview, definitions, examples, final scope and references. Last alternative-proof addition read in TeX and final PDF.",
+  "render_manifest": {
+    "pdf_sha256": "95e55ed70e7855a8b39b75281e49c39f1a4072411c5cbfe8656f45d207cf3256",
+    "pages": 20,
+    "final_changed_pages": [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "images": [
+      {
+        "name": "page-01.png",
+        "sha256": "1a4d570a384f90db22caa1b2bfb8e6a3a4adf0695366e30b7fd22bf21c6233c0",
+        "inspection": "v1 whole view; exact pixels unchanged in v4"
+      },
+      {
+        "name": "page-02.png",
+        "sha256": "a333e66ea7c3338784af526313feeb8a33cfa9a7c00b061be747d9149828681c",
+        "inspection": "v1 whole view; exact pixels unchanged in v4"
+      },
+      {
+        "name": "page-03.png",
+        "sha256": "958d8752261aafbf11b46811016d4d51c9c0bc09c2bc75891ce6806d18334212",
+        "inspection": "v1 whole view; exact pixels unchanged in v4"
+      },
+      {
+        "name": "page-04.png",
+        "sha256": "caed25c7d0ba56d1340a5d2bcb7a4703560f6d992a2176a96b02fc5afe8a747e",
+        "inspection": "v1 whole view; exact pixels unchanged in v4"
+      },
+      {
+        "name": "page-05.png",
+        "sha256": "f7b215f614aa3db031594b2b967bfe66c6515403d48c6e3d7952792624764c80",
+        "inspection": "v1 whole view; exact pixels unchanged in v4"
+      },
+      {
+        "name": "page-06.png",
+        "sha256": "495cdd53bd0392320ccc05ef5975132913659ee1ba0dcc21a9d280067d2ca24d",
+        "inspection": "v3 final view"
+      },
+      {
+        "name": "page-07.png",
+        "sha256": "fc0a82979cd37010bc7a85d24e6739806c3114b7f1e9e975f1811f299e852b46",
+        "inspection": "v1 whole view; exact pixels unchanged in v4"
+      },
+      {
+        "name": "page-08.png",
+        "sha256": "51840b62ab2be24f92f604811c098dfbcec255f51995024b8b5c539e126d4706",
+        "inspection": "v1 whole view; exact pixels unchanged in v4"
+      },
+      {
+        "name": "page-09.png",
+        "sha256": "a49ea7d5bd6185f43e889dd620e5668d7e12d1b9d6023cfa7d50d7f58f5a75fc",
+        "inspection": "v1 whole view; exact pixels unchanged in v4"
+      },
+      {
+        "name": "page-10.png",
+        "sha256": "0e17d2623e53ff4caa693debd971fc8cc0a22e32578bdd2d3050679e50a994fd",
+        "inspection": "v1 whole view; exact pixels unchanged in v4"
+      },
+      {
+        "name": "page-11.png",
+        "sha256": "5f3488a79fa21555574b864615b097e69eb4495e7d4c2ab27f5486294d32b624",
+        "inspection": "v1 whole view; exact pixels unchanged in v4"
+      },
+      {
+        "name": "page-12.png",
+        "sha256": "b9efec077e3d3d0ca100c8d8f6d049d5ecbb6e3aa687c6d5d6c840709e2dc53a",
+        "inspection": "v1 whole view; exact pixels unchanged in v4"
+      },
+      {
+        "name": "page-13.png",
+        "sha256": "b4b73f5802281b04b91d743a200d0d5efe0e281fe99c9cf46c7bb76cdf721c72",
+        "inspection": "v3 final view"
+      },
+      {
+        "name": "page-14.png",
+        "sha256": "a101a6185ae16e28107b523097a5da9469c0965d1540862884132eadd8e91c53",
+        "inspection": "v3 final view"
+      },
+      {
+        "name": "page-15.png",
+        "sha256": "1b0f1979da938b69827a90bb6eb4a6c0541b827ac75d004e1097d351f025a34b",
+        "inspection": "v3 final view"
+      },
+      {
+        "name": "page-16.png",
+        "sha256": "24f9c6c85e6d2941277ca0b600e1316cdfe136892d24fa540ec48fd4d5e798c8",
+        "inspection": "v4 final view"
+      },
+      {
+        "name": "page-17.png",
+        "sha256": "aa33cff3823bab11f513e2b9691b46fd6aac7d1934a9f39d451e4b43e0c62734",
+        "inspection": "v4 final view"
+      },
+      {
+        "name": "page-18.png",
+        "sha256": "eb378ff132243a9a5cbe95f03da90681423dc2080cd366a4cd087d6d5cae6097",
+        "inspection": "v4 final view"
+      },
+      {
+        "name": "page-19.png",
+        "sha256": "e1cebff13c4d245ef9500566e8b601bf9bdeb9105d350fd4c5fbdfa042c68f4c",
+        "inspection": "v4 final view"
+      },
+      {
+        "name": "page-20.png",
+        "sha256": "cb138e002ac85b4ec3239e87f3640ba5b9bee3b614f095c838d0d454ba1c9b54",
+        "inspection": "v4 final view"
+      }
+    ]
+  },
+  "formal_environments": 15,
+  "main_theorems": 4,
+  "unique_labels": 19,
+  "bibliography_entries": 11
+}

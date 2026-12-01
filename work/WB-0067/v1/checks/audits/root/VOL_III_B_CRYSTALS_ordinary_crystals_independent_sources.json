@@ -1,0 +1,77 @@
+{
+  "created_utc": "2026-11-30T06:25:33.504115+00:00",
+  "sources": [
+    {
+      "path": "tmp/crystals/ordinary_independent/jiang2023v1.src",
+      "url": "https://arxiv.org/src/2303.16083v1",
+      "bytes": 38345,
+      "sha256": "509e16d20501d70162805c484ac1348db9bb54f6d93b6262b8b35760f007c8cc",
+      "opened_scope": "Original TeX report.tex: Theorem 2.1 and Remark 2.4 (910–990); §6 (1682–1781), Proposition 6.2 and Theorem 6.3 with whole proof; Appendix B (2350–2450), definitions and Theorem B.5 with whole proof. PDF corresponding pp.16–17,32–34,43–45 first opened before obtaining TeX.",
+      "kind": "primary original arXiv source"
+    },
+    {
+      "path": "tmp/crystals/ordinary_independent/benzvi_nevins.src",
+      "url": "https://arxiv.org/src/math/0212094v3",
+      "bytes": 28681,
+      "sha256": "1d95b572bf040b1c80c6bb727be8ad917d2206de9f6398a1bcc9c86e15c2aa79",
+      "opened_scope": "Original TeX main.tex: Convention 2.1/Definition 2.3 (PDF p5); Definition 2.9/Proposition 2.11 with proof (649–735); Theorem 3.11/Lemma 3.12 with proof (1044–1131); Theorem 4.3 with whole proof and Corollary 4.4(1) (1320–1409); Remark 4.5 (1409–1427). PDF counterparts pp5,7,11–16 read first. Right !-crystal claim distinguished, not used for ordinary *-crystals.",
+      "kind": "primary original arXiv source"
+    },
+    {
+      "path": "tmp/crystals/ordinary_independent/tonini_zhang.src",
+      "url": "https://arxiv.org/src/1605.01332",
+      "bytes": 60901,
+      "sha256": "6c05895038252be87812ea616bc45e179a19f1f02da78a6ae0fa364627210551",
+      "opened_scope": "Original Tannakian_Gerbes.tex 1604–1682, Definitions/Proposition 6.20–6.21, Remark 6.22, Lemma 6.24 with proof and Corollary 6.25; PDF pp29–31. Context only: field base/fibered categories, not an unopened arbitrary-base equivalence input.",
+      "kind": "primary original arXiv source"
+    },
+    {
+      "path": "tmp/crystals/ordinary_independent/kollar1995.src",
+      "url": "https://arxiv.org/src/alg-geom/9503007v1",
+      "bytes": 33603,
+      "sha256": "ac72348e0681bc7b8ff34a57bfbc7499b4ade6f24433a027c759f1e90d74bc3e",
+      "opened_scope": "Original main.tex 2220–2339 for §6.2 relative Frobenius conventions and Proposition 6.6; 2320–2407 complete factorization theorem and proof. Published journal metadata independently verified on Annals page: 145 (1997), 33–79.",
+      "kind": "primary original arXiv source"
+    },
+    {
+      "path": "VOL_III_B_CRYSTALS_base/stacks/source/algebra.tex",
+      "url": "https://stacks.math.columbia.edu",
+      "bytes": 1819115,
+      "sha256": "fdbe752528ebb5c0487904cc2655b99710d3dd18c21363ac1363953128123ed4",
+      "opened_scope": "Tags 00MA,00MB (22897–22980), 031D (22859–22888), 09B8 (23245–23302): exact statements and proofs opened.",
+      "kind": "attached original Stacks source at a04446e; no copied source in output"
+    },
+    {
+      "path": "VOL_III_B_CRYSTALS_base/stacks/source/descent.tex",
+      "url": "https://stacks.math.columbia.edu",
+      "bytes": 363216,
+      "sha256": "0450e50f96ece0b3acad28fb02ca1bf8a91d62eefd5f0652f4e1c04de6f33b54",
+      "opened_scope": "Tag 08XA (1289–1325) exact theorem and proof; Tag 023T (1583–1671) exact theorem and relevant proof, known flat descent input.",
+      "kind": "attached original Stacks source at a04446e; no copied source in output"
+    },
+    {
+      "path": "VOL_III_B_CRYSTALS_base/stacks/source/more-algebra.tex",
+      "url": "https://stacks.math.columbia.edu",
+      "bytes": 1531261,
+      "sha256": "ebd7a98350960545d81d56202c18f91ba33dbc0a44c19d53510ead45677e471e",
+      "opened_scope": "Tag 091T (26044–26066), ordinary completeness implies derived completeness; other flat completion lemmas inspected but not used as sole inputs.",
+      "kind": "attached original Stacks source at a04446e; no copied source in output"
+    },
+    {
+      "path": "VOL_III_B_CRYSTALS_base/stacks/source/stacks-sheaves.tex",
+      "url": "https://stacks.math.columbia.edu",
+      "bytes": 197173,
+      "sha256": "8711279d9aa590a9687fe6bd95f448581cb52f6ea943c88aa0ccb46ed79fd8a1",
+      "opened_scope": "Tag 0H0L (4915–4963) exact proposition and proof on QCoh formal spectrum and derived completeness.",
+      "kind": "attached original Stacks source at a04446e; no copied source in output"
+    },
+    {
+      "path": "VOL_III_B_CRYSTALS_base/library/013_Crystals and the De Rham Cohomology of Schemes/WS23.Padische.1966.Grothendieck.CRCSscan.pdf",
+      "url": "https://download.uni-mainz.de/mathematik/Algebraische%20Geometrie/Lehre/WS23.Padische.1966.Grothendieck.CRCSscan.pdf",
+      "bytes": 1599311,
+      "sha256": "9f601c6f6a72b68255b99c0c57bc51790bc423096c63c280dec8a7f2f7cc499d",
+      "opened_scope": "Original pp332–333, §4.2, complete construction of stratifications as crystals on the retracted subsite; text extraction lines1338–1459. Printed original PDF only, no TeX located.",
+      "kind": "attached original scan"
+    }
+  ]
+}

@@ -1,0 +1,594 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools}
+\usepackage[textwidth=145mm,textheight=225mm,centering]{geometry}
+\usepackage{microtype,booktabs,enumitem}
+\usepackage[authoryear,round]{natbib}
+\usepackage{xurl,xcolor}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\Fp}{\mathbf F_p}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\QCoh}{QCoh}
+\DeclareMathOperator{\Crys}{Crys}
+\DeclareMathOperator{\Strat}{Strat}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+\numberwithin{equation}{section}
+\emergencystretch=2em
+\title{Grothendieck's comparison of infinitesimal crystals\\ and stratifications, after Jiang\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing note for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}}
+\author{}
+\date{30 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Grothendieck proposed extending the comparison of infinitesimal crystals with stratified modules from smooth morphisms to flat morphisms of finite presentation, with a proviso on Noetherian bases and coherent coefficients. We prove this qualified assertion in every characteristic, using Jiang's derived comparison and a passage to ordinary coherent modules. We also prove the comparison for arbitrary flat coefficients over a Noetherian base. Explicit finite free families show why these hypotheses matter: over a non-Noetherian base an automorphism of the structure crystal can be invisible on the scheme, and over a regular Noetherian base a nonzero morphism with noncoherent target can be invisible. In positive characteristic we give an arbitrary-base description by relative Frobenius-divided modules, including the pure-Frobenius criterion, and a direct proof of the established cuspidal comparison.
+\end{abstract}
+
+\section{Grothendieck's question and the comparison theorems}
+
+This paper belongs to the series \emph{Cohomology and motives, II: crystals, the de Rham complex and descent}. An infinitesimal crystal specifies a module on every nilpotent thickening, compatibly with pullback. A stratification records transport between infinitesimally close points of the scheme itself. Smoothness allows the needed maps to lift locally, so in that case stratifications determine crystals. For a singular flat scheme such lifts can fail; recovering the crystal is a descent problem.
+
+In \S1.8 of his notes on crystals, Grothendieck proposes the comparison for a flat morphism locally of finite presentation, qualifying the assertion by a locally Noetherian base and coherent coefficients. The definition and the surrounding discussion are in cote~6, scans~6--7; the qualified assertion is on manuscript page~5, scan~7 \citep{GrothendieckNotes}. He also observes the possible failure of faithfulness in the surrounding discussion. Theorem~\ref{thm-oc-coherent} proves the qualified assertion. Theorems~\ref{thm-oc-counterexample} and~\ref{thm-oc-noetherian-counterexample} give finite free families explaining its boundary; they do not contradict his qualified sentence.
+
+\begin{definition}\label{def-oc-ordinary-crystals-stratifications}
+The ordinary infinitesimal site $(X/S)_{\mathrm{inf}}$ has tests $U\hookrightarrow T$ over $S$, where $U$ is open in $X$ and the closed immersion is defined by a nilpotent ideal. A quasi-coherent crystal $\mathcal E$ assigns a quasi-coherent $\OO_T$-module $\mathcal E_T$ to each test, with compatible isomorphisms $h^*\mathcal E_{T'}\simeq\mathcal E_T$ for morphisms of tests. Pullback means ordinary tensor product. On the big site $U$ may be any $X$-scheme. We use the Zariski topology and allow arbitrary classical test schemes.
+
+An ordinary stratification on $M\in\QCoh(X)$ is a compatible system of isomorphisms between its two pullbacks to all finite infinitesimal neighborhoods of the diagonal in $X\times_SX$. It is the identity on the diagonal and satisfies the cocycle on triple neighborhoods. These definitions are local on $X$ and $S$, and apply without a separatedness hypothesis. The diagonal crystal transitions define
+\[
+ \mathrm{res}:\Crys(X/S)\longrightarrow\Strat(X/S).
+\]
+Neither category uses divided powers.
+\end{definition}
+
+\begin{maintheorem}[Coherent coefficients]\label{thm-oc-coherent}
+Let $S$ be locally Noetherian and let $X\to S$ be flat and locally of finite presentation. Restriction is an equivalence between quasi-coherent infinitesimal crystals with coherent value on $X$ and ordinary coherent stratified $\OO_X$-modules over $S$.
+
+Both categories use ordinary tensor pullback. The assertion holds on the small and big sites, with arbitrary classical tests. Values on Noetherian tests are coherent, and values on arbitrary tests are of finite presentation. There is no flatness assumption on the coefficient module and no restriction on the characteristic.
+\end{maintheorem}
+
+Thus a singular flat family over a Noetherian base still has the expected coherent comparison. For example, a coherent module on the base gives a constant-base crystal even when it has torsion; coefficient flatness is not implicit in this theorem.
+
+\begin{maintheorem}[Flat coefficients of arbitrary rank]\label{thm-oc-flat}
+Let $S$ be locally Noetherian and let $X\to S$ be flat and locally of finite presentation. Restriction is an equivalence between quasi-coherent crystals whose values on every test are flat modules and ordinary stratified quasi-coherent $\OO_X$-modules flat over $\OO_X$.
+
+There is no finite-generation hypothesis and no restriction on the characteristic. The equivalence restricts to finite locally free coefficients and holds on the small and big sites with arbitrary classical tests.
+\end{maintheorem}
+
+The next two statements distinguish the roles of base and coefficient finiteness. A morphism of stratifications is a morphism of the underlying modules satisfying compatibility; its vanishing is detected on $X$.
+
+\begin{maintheorem}[Failure over a non-Noetherian base]\label{thm-oc-counterexample}
+For every prime $p$ there is a non-Noetherian $\Fp$-algebra $R$ and a finite free morphism $X\to\Spec R$ of rank $p$, with complete-intersection fibers, for which restriction from quasi-coherent infinitesimal crystals to ordinary stratifications is not faithful. The failure occurs among automorphisms of the rank-one structure crystal, on either infinitesimal site.
+\end{maintheorem}
+
+\begin{maintheorem}[Failure for noncoherent coefficients over a regular base]\label{thm-oc-noetherian-counterexample}
+For every prime $p$, put $R=\Fp[t]$ and
+\[
+ X=\Spec R[x]/(x^p-tx),\qquad V=R[t^{-1}]/R.
+\]
+The morphism $X\to\Spec R$ is finite free of rank $p$ with complete-intersection fibers. The constant-base crystal $\mathcal N_T=\OO_T\otimes_R V$ receives a nonzero morphism from the structure crystal whose restriction to $X$ is zero. The module $\mathcal N_X$ is neither finitely generated nor flat. Thus restriction can fail to be faithful over a regular Noetherian base when arbitrary quasi-coherent coefficients are allowed.
+\end{maintheorem}
+
+\subsection{Established results and the ordinary coefficient passage}
+
+Grothendieck's published account distinguishes the infinitesimal and stratifying sites and proves their agreement in the formally smooth setting \citep[\S4.2, pp.~332--333]{Grothendieck1968}. Tonini and Zhang give an earlier nonfaithfulness example over an imperfect field, using its perfect closure, in a setting without the finite-presentation hypothesis here \citep[Example~6.16]{ToniniZhang}. Accordingly the existence of nonfaithfulness is not a new phenomenon; the finite free families in Theorems~\ref{thm-oc-counterexample} and~\ref{thm-oc-noetherian-counterexample} locate it within the geometric scope of Grothendieck's question.
+
+The main comparison input is Jiang's derived theorem for a separated finite-type morphism of finite Tor-amplitude over a Noetherian base \citep[Theorem~2.1, Remark~2.4, Proposition~6.2, Theorem~6.3 and Appendix~B, Theorem~B.5]{Jiang}. Flatness ensures these hypotheses locally. A derived equivalence alone does not identify ordinary coefficient categories. For coherent modules we prove that the stratification lifts to the completed derived nerve and that taking $H^0$ produces a crystal; an ordinary completed \v{C}ech argument proves full faithfulness. A second proof uses a completed graph to show that the ambient derived enhancement restricts to a discrete module on $X$. For flat modules a nilpotent filtration proves that every derived test value is already an ordinary flat module.
+
+The derived-operator context has continued to develop. Yang constructs a differential graded algebra describing the derived category over complex affine varieties and recovers the ordinary differential-operator algebra in the cuspidal case \citep[Theorem~1.1 and the following discussion, p.~2]{Yang}. Jeffries, Mallory, Miller, Pollitz and Quinlan-Gallego construct differential graded models for essentially finite-type algebras over a commutative Noetherian base; over a perfect field of characteristic $p$, their Frobenius formula applies to reduced essentially finite-type algebras \citep[Theorems~A--B, pp.~2--3]{JeffriesEtAl}. Those derived results provide context for the ordinary coefficient arguments here.
+
+In positive characteristic, Theorem~\ref{thm-oc-frobenius} describes arbitrary quasi-coherent crystals by relative Frobenius-divided modules over an arbitrary base. Under pure relative Frobenius, effective descent for modules gives the ordinary comparison. The descent theorem is due to Joyal--Tierney, with a published proof by \citet[Theorem~4, p.~41]{Mesablishvili}; see also \citet[Tag~08XA]{StacksProject}. Tonini--Zhang treat the Frobenius-divided comparison in their field setting \citep[\S6.2, Proposition~6.21 and Corollary~6.25]{ToniniZhang}. We spell out the arbitrary-base construction and its inverse on all classical tests.
+
+The cuspidal conclusion of Proposition~\ref{prop-oc-cusps} belongs to Ben-Zvi--Nevins's theory of cusps and differential operators: their ordinary left-module comparison is in Theorems~3.11 and~4.3, with ordinary pullback specified in Remark~4.5 \citep[pp.~11--16]{BenZviNevins}. Their separate right-module statement uses $!$-crystals. Our direct positive-characteristic proof uses a finite faithfully flat reverse Frobenius factor and ordinary descent. It also makes clear why purity of Frobenius is sufficient but not necessary. Coherent local freeness over a field is the established theorem of \citet[Theorem~6.8(3)--(4)]{ToniniZhang}.
+
+A recent AI-produced treatment of the archive, Hua's edition, proves the truncated divided-power algebra presentation and reports Lean verification of its universal property and normal form \citep[Version~3, Part~17, section on cote~5]{Hua}. That is divided-power algebra. The present paper concerns ordinary nilpotent thickenings; no Lean verification of the comparison theorems is claimed. We make no priority claim for consequences of the cited work.
+
+\section*{Proof overview}
+
+The difficulty in Theorem~\ref{thm-oc-coherent} is that derived pullback of a nonflat module can have negative cohomology. Flatness of $X/S$ makes each completed diagonal ring flat over its chosen factor. A coherent stratification therefore gives a derived object on the formal nerve. Jiang's comparison extends it to a derived crystal. On a nilpotent test, a finite filtration by powers of the test ideal proves that this object has no positive cohomology; taking degree zero then commutes with ordinary pullback. The same filtration applied to every module proves the stronger flatness assertion in Theorem~\ref{thm-oc-flat}.
+
+Full faithfulness has a direct ordinary proof. The completed graph nerve of a test becomes split after reduction by its nilpotent ideal. A finite filtration makes its augmented complex exact before reduction, so a compatible map descends uniquely. In the alternative proof, the two projections from an ambient completed graph force the derived restriction of a coherent ambient module to $X$ to be discrete. Noetherianity enters through exact completion and finite-module algebra, and flatness of the family enters through the vertex and graph maps.
+
+The counterexamples use principal parts of unbounded order. A recurrence produces sections compatible at every Frobenius level, vanishing on $X$ but surviving on one square-zero thickening. The proof constructs these sections on every test directly. Separately, affine-space Frobenius gives a finite faithfully flat nilpotent thickening at each level, yielding the arbitrary-base Frobenius description. For cusps, a reverse Frobenius factor becomes flat by Cohen--Macaulayness and miracle flatness. These positive-characteristic arguments do not require coefficient finiteness.
+
+\section{Completed descent for ordinary coherent modules}
+
+This section proves that a morphism of coherent crystals is recovered from its stratified value and prepares the ordinary part of the comparison. Completion is taken only over Noetherian rings and on finite modules when tensor products and inverse limits are compared.
+
+\begin{lemma}[An exact completed \v{C}ech complex over a nilpotent test]\label{lem-oc-cech}
+Let $R$ be Noetherian, let $A$ be a flat finitely presented $R$-algebra, and let $B$ be a Noetherian $R$-algebra with a nilpotent ideal $I$.  Put $C=B/I$ and fix an $R$-algebra map $a:A\to C$.  For $q\geq0$ put
+\[
+ D^q=B\otimes_R A^{\otimes_R(q+1)},\qquad
+ J_q=\ker(D^q\longrightarrow C),\qquad
+ P^q=\varprojlim_n D^q/J_q^n,
+\]
+where the map to $C$ uses $B\to C$ and $a$ on every $A$-factor.  The usual coface maps, inserting $1$ in an $A$-factor, define an augmented cosimplicial $B$-algebra
+\[
+                    B\longrightarrow P^0\rightrightarrows P^1
+                              \longrightarrow P^2\longrightarrow\cdots.
+\]
+For every $B$-module $N$ its alternating augmented complex
+\[
+ 0\longrightarrow N\longrightarrow P^0\otimes_BN
+       \longrightarrow P^1\otimes_BN\longrightarrow\cdots
+\]
+is exact.  In particular the first two arrows exhibit $N$ as the equalizer of the two coface maps from $P^0\otimes_BN$ to $P^1\otimes_BN$.
+\end{lemma}
+\begin{proof}
+Every $D^q$ is a Noetherian ring and is flat over $B$.  Noetherian adic completion is flat, so every $P^q$ is flat over $B$.  Completion is exact on finite modules and commutes with their tensor description; consequently
+\[
+ P^q/IP^q\simeq
+ \widehat{C\otimes_R A^{\otimes_R(q+1)}},
+\]
+where the completion on the right is along the graph ideal.  These are the precise Noetherian completion facts in \citet[Lemmas~10.97.1--6, especially Tags~00MA and~00MB]{StacksProject}.
+
+Modulo $I$, the augmented formal \v{C}ech nerve has a section.  Explicitly, applying $a$ to the first $A$-factor and multiplying its image into the $C$-factor gives continuous homomorphisms
+\[
+ C\otimes_R A^{\otimes_R(q+1)}
+       \longrightarrow C\otimes_R A^{\otimes_R q}.
+\]
+They preserve the graph ideals and hence extend to the completions.  For $q=0$ the target is $C$.  These maps are extra codegeneracies: their identities with insertion of $1$ are the usual split augmented \v{C}ech identities.  The resulting alternating complex is therefore contractible after augmentation, and remains so after tensoring over $C$ with any $C$-module.
+
+Filter $N$ by the finite filtration $I^jN$.  Since all $P^q$ are $B$-flat, this induces a filtration by subcomplexes whose successive quotient for $Q_j=I^jN/I^{j+1}N$ is the just-described split complex
+\[
+ 0\longrightarrow Q_j\longrightarrow
+ (P^0/IP^0)\otimes_CQ_j\longrightarrow
+ (P^1/IP^1)\otimes_CQ_j\longrightarrow\cdots.
+\]
+Every quotient is exact.  Induction on the finite filtration, using the long exact cohomology sequence, proves exactness of the original complex.  No finiteness condition on $N$ was used.
+\end{proof}
+
+\begin{proposition}\label{prop-oc-faithfulness}
+Let $S$ be locally Noetherian and let $X\to S$ be flat and locally of finite presentation.  Let $\mathcal E,\mathcal F$ be quasi-coherent crystals on the ordinary infinitesimal site of $X/S$, with $\mathcal F_X$ coherent.  Then evaluation on $X$ is injective on morphisms:
+\[
+ \Hom_{(X/S)_{\rm inf}}(\mathcal E,\mathcal F)
+       \longrightarrow \Hom_{\OO_X}(\mathcal E_X,\mathcal F_X).
+\]
+In particular the restriction functor from coherent crystals to ordinary coherent stratified modules is faithful.  The assertion holds for the small and the big infinitesimal site, including when arbitrary, possibly non-Noetherian, test schemes are allowed.  No finiteness assumption on $\mathcal E$ is required.
+\end{proposition}
+\begin{proof}
+Let $u:\mathcal E\to\mathcal F$ have $u_X=0$. Work over affine opens $S=\Spec R$ and $V=\Spec A\subset X$. First let $U=\Spec C\hookrightarrow T=\Spec B$ be a Noetherian test with $U\to V$, and write $I=\ker(B\to C)$. The crystal property gives
+\[
+ \mathcal F_T/I\mathcal F_T=C\otimes_A\mathcal F_V.
+\]
+This is finite over $C$. Lift generators and iterate $I^N=0$ to see that $F_T=\Gamma(T,\mathcal F_T)$ is finite over $B$; finiteness need not be assumed before this nilpotent Nakayama argument. Write $E_T=\Gamma(T,\mathcal E_T)$ as well.
+
+Put $D=B\otimes_R A$, let $J$ be its graph ideal for $D\to C$, and put $P=\widehat D_J$. For every $n$, the test $U\hookrightarrow\Spec(D/J^n)$ maps to both $T$ and $V$. Its pullback of $u$ is zero because $u_V=0$. Consequently the image of
+\[
+ P\otimes_Bu_T:P\otimes_BE_T\longrightarrow P\otimes_BF_T
+\]
+vanishes modulo $J^n$ for every $n$. The target is the completion of the finite $D$-module $D\otimes_BF_T$, hence is separated and complete \citep[Tag~00MA]{StacksProject}. The displayed map is therefore zero. Lemma~\ref{lem-oc-cech} shows that $B\to P$ is faithfully flat: it is flat and $N\to P\otimes_BN$ is injective for every $N$. Thus $u_T=0$. No finiteness of $E_T$ has been used.
+
+For an arbitrary affine test, choose a presentation $A=R[z_1,\ldots,z_d]/K$, lift the images of $z_i$ to $B$, and choose $N$ with $I^N=0$. The map from the polynomial ring annihilates $K^N$, so the test maps to
+\[
+ V\hookrightarrow\Spec\bigl(R[z_1,\ldots,z_d]/K^N\bigr).
+\]
+This is a Noetherian finite-type test on which $u$ is zero. Crystal pullback gives $u_T=0$. The construction is valid for both sites and glues over the affine opens, proving the proposition.
+\end{proof}
+
+\section{Coherent and flat coefficients}
+
+We now apply the derived comparison in a form that records the difference between derived and ordinary pullback. We write $D(B)$ for the unbounded derived category of $B$-modules, with cohomological grading; $D^{\leq0}(B)$ consists of complexes with no positive cohomology. Derived tensor product is right t-exact in this convention.
+
+\begin{proof}[Proof of Theorem~\ref{thm-oc-coherent}]
+We divide the proof into ordinary full faithfulness and essential surjectivity.  Only the latter uses a derived comparison theorem.  In that step we take zeroth cohomology; we do not assert that the intermediate derived crystal is concentrated in degree zero.
+
+\emph{Full faithfulness on Noetherian tests.}
+Let $\mathcal E,\mathcal F$ be the crystals in the statement and let
+$f_X:\mathcal E_X\to\mathcal F_X$ be a morphism of their ordinary stratified modules.  Work over $S=\Spec R$ and an affine open $V=\Spec A\subset X$.  On an affine Noetherian test $U=\Spec C\hookrightarrow T=\Spec B$ whose map to $X$ factors through $V$, retain the notation $I,D^q,J_q,P^q$ from Lemma~\ref{lem-oc-cech}.  In the small site we may take $U=V$ after localization.  Since $I$ is nilpotent, lifting a finite set of generators modulo $I$ shows that both $E_T=\Gamma(T,\mathcal E_T)$ and $F_T=\Gamma(T,\mathcal F_T)$ are finite $B$-modules.  Hence they are finitely presented.
+
+For every $q,n$, the test $U\hookrightarrow\Spec(D^q/J_q^n)$ maps both to $T$ and, using any selected $A$-factor, to $V$.  The crystal identifications, followed by completion of finite modules, give canonical isomorphisms
+\begin{equation}\label{eq-oc-formal-values}
+ P^q\otimes_BE_T\simeq P^q\otimes_AE_V,\qquad
+ P^q\otimes_BF_T\simeq P^q\otimes_AF_V.
+\end{equation}
+Here the chosen $A$-factor specifies the right-hand tensor product.  This passage to completion is justified because $D^q\otimes_BE_T$ and $D^q\otimes_AE_V$, and likewise the two modules for $F$, are finite over the Noetherian ring $D^q$.  No tensor product with an arbitrary inverse limit is interchanged.
+
+Use \eqref{eq-oc-formal-values} for $q=0$ to transport $P^0\otimes_Af_V$ to a homomorphism
+\[
+                 \widetilde f:P^0\otimes_BE_T\longrightarrow P^0\otimes_BF_T.
+\]
+Its two pullbacks to $P^1$ agree.  Indeed the two choices of $A$-factor in \eqref{eq-oc-formal-values} differ by the given stratification: this follows already on each finite graph neighbourhood from the crystal cocycle, and then by completion.  Compatibility of $f_X$ with these stratifications is exactly the required equality.
+
+Put $H=\Hom_B(E_T,F_T)$, a finite $B$-module.  Since $E_T$ is finitely presented and $P^q$ is $B$-flat, the canonical map
+\[
+ P^q\otimes_BH\ \simeq\
+ \Hom_{P^q}(P^q\otimes_BE_T,P^q\otimes_BF_T)
+\]
+is an isomorphism; it follows by applying $\Hom(-,F_T)$ to a finite presentation of $E_T$ and using flatness to preserve its kernel.  The equalizer assertion of Lemma~\ref{lem-oc-cech} therefore descends $\widetilde f$ to a unique $B$-linear map $f_T:E_T\to F_T$.
+
+These maps are compatible with morphisms and open restrictions of Noetherian tests.  To check this, pull both proposed maps to the completion $P^0$ for the source test.  The maps of finite graph neighbourhoods, and hence their completions, identify both pullbacks with the given map $f_V$.  The map $B\to P^0$ is faithfully flat: it is flat by Lemma~\ref{lem-oc-cech} and its composition with $P^0\twoheadrightarrow C$ is the nilpotent quotient $B\twoheadrightarrow C$, whose spectrum is surjective.  The two maps on the test are consequently equal.  The same equalizer uniqueness shows that a morphism of crystals is uniquely determined by its value on $X$.  This proves ordinary full faithfulness on Noetherian tests.
+
+\emph{Lifting a coherent stratification to the derived formal nerve.}
+Let $M$ be a coherent ordinary stratified module on $X/S$.  Continue locally with $X=\Spec A$ and $S=\Spec R$.  Let $Q_q$ be the completion of $A^{\otimes_R(q+1)}$ along the intrinsic diagonal.  Each projection $A\to Q_q$ is flat: tensoring the other flat $R$-factors is flat, and Noetherian completion is flat.  Therefore
+\[
+                    Q_q\otimes_A^{\mathbf L}M=Q_q\otimes_AM[0].
+\]
+These finite $Q_q$-modules are complete for the diagonal ideal.  The compatible ordinary stratification isomorphisms on the finite diagonal neighbourhoods give isomorphisms between these completed modules, because completion commutes with finite modules.  The identities and cocycle conditions continue to hold after completion.
+
+These are derived stratification data as well.  Namely, derived pullback along a map between terms of the formal nerve is derived completed pullback; on a module of the displayed form it gives the corresponding $Q_r\otimes_A^{\mathbf L}M$, which is again the ordinary module because $Q_r$ is $A$-flat.  All mapping spaces between these modules are zero-truncated, so the ordinary identities and cocycles supply the coherent derived data.  This reasoning concerns the complete coherent modules; it does not assert that the finite diagonal neighbourhoods are flat over $A$.
+
+Jiang's Theorem~2.1 and Remark~2.4 identify this intrinsic derived stratifying category; Proposition~6.2 identifies a formal neighbourhood with derived complete modules (equivalently supported modules); and Theorem~6.3 identifies the category with derived quasi-coherent infinitesimal crystals, compatibly with evaluation and restriction.  The hypotheses hold because $A$ is finitely presented and flat over the Noetherian ring $R$, hence has finite Tor-amplitude.  See \citet[pp.~16--17, 32--34; also Theorem~B.5, pp.~43--45]{Jiang}.  We obtain a derived crystal $K$ with $K_X=M[0]$ and with the prescribed completed stratification.
+
+\emph{Zeroth cohomology gives an ordinary coherent crystal.}
+For every finite-type test $U=\Spec C\hookrightarrow T=\Spec B$, its derived reduction satisfies
+\[
+ K_T\otimes_B^{\mathbf L}C=K_U\in D^{\leq0}(C).
+\]
+Indeed $K_U$ is the derived pullback of the ordinary module $M$ along $U\to X$.  For every $C$-module $Q$, associativity and right t-exactness give
+\[
+                   K_T\otimes_B^{\mathbf L}Q
+                   =K_U\otimes_C^{\mathbf L}Q\in D^{\leq0}(B).
+\]
+Filter $B$ by the finitely many powers of the nilpotent ideal $I$.  Its successive quotients are $C$-modules.  The exact triangles of this finite filtration show that $K_T\in D^{\leq0}(B)$.  No bounded-below assumption has been used.
+
+Set $G_T=H^0(K_T)$.  If $h:T\to T'$ is a morphism of tests, derived crystal compatibility and right t-exactness imply
+\[
+ H^0(K_T)=H^0(Lh^*K_{T'})=h^*H^0(K_{T'}).
+\]
+The last equality follows, for any complex in $D^{\leq0}$, by its truncation triangle: derived pullback sends the $D^{\leq-1}$ term into $D^{\leq-1}$.  Thus the $G_T$ form an ordinary quasi-coherent crystal.  Moreover
+\[
+          G_T/IG_T=H^0(K_U)=C\otimes_AM,
+\]
+which is a finite $C$-module.  Nilpotent Nakayama makes $G_T$ finite over $B$, and hence coherent on these Noetherian tests.  On $X$ its value is $M$, and on the finite intrinsic diagonal neighbourhoods its ordinary stratification is exactly the original one: zeroth cohomology of the derived reduction of the completed isomorphism is its ordinary reduction.  This proves essential surjectivity on finite-type tests.
+
+\emph{Arbitrary tests and gluing.}
+Work over $V=\Spec A$ and choose a presentation
+\[ A=R[z_1,\ldots,z_r]/K_0. \]
+Every affine test over $V$ maps to a Noetherian finite-type test
+\[
+        V\hookrightarrow\Spec\bigl(R[z_1,\ldots,z_r]/K_0^N\bigr)
+\]
+by lifting the $z_i$ and choosing $N$ large enough to annihilate the nilpotent ideal of the given test.  Any two choices admit a common refinement, obtained from their finite-type product by taking a sufficiently high graph neighbourhood of $V$.  Parallel compatible maps are equalized by their closed equalizer, which is still a Noetherian finite-type thickening of $V$.  Consequently pullback extends the ordinary crystal uniquely, on objects and morphisms, from finite-type tests to arbitrary classical tests.  The values on arbitrary tests are of finite presentation, because they are pullbacks of finite modules over Noetherian rings.
+
+Full faithfulness, already proved locally, makes the local constructions for $M$ glue uniquely on overlaps of affine opens of $X$ and $S$; their cocycle relations follow from the same uniqueness.  The argument works on either infinitesimal site, with the domain of a big test mapping to the chosen affine open.  We have therefore obtained the claimed equivalence with ordinary tensor pullback in the full stated scope.
+\end{proof}
+
+The construction in this proof does not say that every derived test value has only degree-zero cohomology. Nonflat coefficients can produce negative cohomology. The upper bound is the precise fact needed for $H^0$ to supply an ordinary crystal.
+
+
+\subsection{An alternative proof through the completed graph}
+
+The ordinary \v{C}ech proof also has a derived counterpart. The following calculation explains precisely why an ordinary coherent crystal has a derived enhancement whose restriction to $X$ is a module.
+
+\begin{lemma}[The completed graph calculation]\label{lem-oc-graph-tor}
+Let $R$ be Noetherian, let $P=R[t_1,\ldots,t_d]$, and let $A=P/I$ be flat over $R$. Put $Q=\widehat P_I$, and let $C$ be the completion of $P\otimes_RP$ along the diagonal copy of $\Spec A$. Suppose $N$ is a finite $Q$-module with an isomorphism
+\[
+ C\otimes_{Q,p_1}N\simeq C\otimes_{Q,p_2}N.
+\]
+Then $A\otimes_Q^{\mathbf L}N$ is concentrated in degree zero, where its value is $N/IN$.
+\end{lemma}
+\begin{proof}
+First consider a flat finite-type map $P_0\to B_0$ of Noetherian rings, with ideals $I_0\subset P_0$ and $J_0\subset B_0$ satisfying $I_0B_0\subset J_0$. Set $Q_0=\widehat{P_0}_{I_0}$. The ring $Q_0\otimes_{P_0}B_0$ is Noetherian and flat over $Q_0$, and
+\[
+ (Q_0\otimes_{P_0}B_0)/J_0^n
+ =Q_0\otimes_{P_0}(B_0/J_0^n)=B_0/J_0^n.
+\]
+The last identity follows because $I_0^n$ annihilates $B_0/J_0^n$. Completing and using flatness of Noetherian completion \citep[Tag~00MB]{StacksProject} shows that $\widehat{B_0}_{J_0}$ is flat over $Q_0$. This argument does not require the two original ideals to define an adic morphism.
+
+Writing $z_i=t_i^{(2)}-t_i^{(1)}$ identifies $C$ with $Q[[z_1,\ldots,z_d]]$, so both vertex maps $Q\to C$ are flat. Put
+\[
+ D=C/I_{p_1}C=A[[z_1,\ldots,z_d]].
+\]
+Through $p_1$, this ring is faithfully flat over $A$. Through $p_2$, it is the graph completion of $A\otimes_RP$. The map $P\to A\otimes_RP$ is flat because $A/R$ is flat. Applying the preceding completion calculation proves that $Q\to D$ through $p_2$ is flat.
+
+The given isomorphism can be read with derived tensor products because the vertex maps to $C$ are flat. Tensoring it derivedly with $D$ gives
+\[
+ D\otimes_A^{\mathbf L}(A\otimes_Q^{\mathbf L}N)
+ \simeq D\otimes_{Q,p_2}^{\mathbf L}N.
+\]
+The right side is a module in degree zero. Faithful flatness of $A\to D$ makes all negative cohomology on the left vanish before this base change. There is no positive cohomology because $N$ is a module. Its degree-zero reduction is $N/IN$, as asserted.
+\end{proof}
+
+Here is the resulting alternative proof of full faithfulness in Theorem~\ref{thm-oc-coherent}. Choose locally a polynomial presentation $X=\Spec A\hookrightarrow\Spec P$. For an ordinary coherent crystal $\mathcal E$, its values $N_n$ on $\Spec(P/I^n)$ are finite compatible modules. Their inverse limit is a finite $Q$-module $N$ with $N/I^nN=N_n$; this is the complete-module effectivity theorem \citep[Tags~031D and~09B8]{StacksProject}. On the completed ambient nerve, crystal transitions give compatible isomorphisms between the vertex pullbacks of $N$. These are derived descent data because every ambient vertex ring is a power-series ring over $Q$, hence flat over it. Coherence and the finite-module completion theorem identify the ordinary finite-neighborhood data with these complete modules. Ordinary complete modules are derived complete \citep[Tag~091T]{StacksProject}; the formal-spectrum interpretation is \citet[Tag~0H0L]{StacksProject}.
+
+The ambient formal nerve covers the infinitesimal prestack: on an affine nilpotent test, the finitely many polynomial coordinates lift, and a power of $I$ vanishes on those lifts. Jiang's comparison, in the ambient form used in the proof of his Theorem~6.3, therefore gives a derived crystal $K_{\mathcal E}$. Its derived restriction to $X$ is $A\otimes_Q^{\mathbf L}N$. Lemma~\ref{lem-oc-graph-tor} proves that this restriction is the ordinary module $\mathcal E_X$.
+
+On a test admitting a lift to $\Spec(P/I^n)$, the value of $K_{\mathcal E}$ is the derived pullback of $N$. Its zeroth cohomology is the ordinary pullback of $N_n$, and hence equals the original value $\mathcal E_T$. Such lifts exist locally on every test, and the ambient descent identifications make the equality compatible on overlaps. Thus $H^0(K_{\mathcal E})=\mathcal E$, including on morphisms. The intrinsic stratification of $K_{\mathcal E}$ is the derived enhancement of the ordinary stratification of $\mathcal E_X$ constructed in the proof of Theorem~\ref{thm-oc-coherent}.
+
+A stratified morphism on $X$ consequently extends uniquely to a derived morphism by Jiang's equivalence, and taking $H^0$ extends it to an ordinary crystal morphism. Conversely every ordinary crystal morphism induces the ambient derived morphism just constructed, so uniqueness follows from the same equivalence. This gives full faithfulness again. The completed graph calculation is what permits this argument for nonflat coherent coefficients.
+
+\begin{proof}[Proof of Theorem~\ref{thm-oc-flat}]
+We state explicitly the relative derived comparison being used.  Zariski locally, $S$ and $X$ are affine Noetherian schemes and $X/S$ is separated, of finite type and of finite Tor-amplitude.  Jiang's Theorem~2.1 and Remark~2.4 identify the category of derived stratifications on the intrinsic formal diagonal nerve with modules over his derived differential-operator algebra.  His Theorem~6.3 identifies the latter category with derived quasi-coherent crystals on $(X/S)_{\rm inf}$, compatibly with evaluation on $X$; Appendix~B, Theorem~B.5, identifies the small and big versions \citep[pp.~16--17, 32--34 and 43--45]{Jiang}.
+
+For clarity, the formal-diagonal interpretation uses Jiang's Proposition~6.2: on an affine closed immersion with ideal $J$, the category of derived sheaves on the formal completion is
+\[
+       \varprojlim_n D(B/J^n),
+\]
+with derived pullback transitions.  Equivalently it is the category of derived $J$-complete objects, or, by the local-cohomology/completion equivalence, the category denoted $\Gamma_J(\mathrm{QCoh}(\Spec B))$ in his Theorem~2.1.  The pullbacks in that theorem are the corresponding supported pullbacks.  Remark~2.4 gives precisely the resulting derived stratifying category.  We use this comparison only after checking that the ordinary data define objects and morphisms in these derived categories.  Flatness of $X/S$ ensures that its iterated products over $S$ here are the ordinary products, without extra derived structure.
+
+Let $M$ be an ordinary flat stratified $\OO_X$-module.  On every finite diagonal neighbourhood, all its pullbacks are flat over that neighbourhood.  Their ordinary pullbacks therefore equal their derived pullbacks.  The given compatible isomorphisms and cocycle conditions define an object on the derived formal diagonal nerve.  Mapping spaces between the ordinary modules at each level have no positive homotopy groups, so these ordinary cocycle identities supply the required coherent identifications.  The cited comparison supplies a derived crystal $\mathcal K$ with $\mathcal K_X=M[0]$.
+
+We now prove that its values are ordinary flat modules; this is a separate step from the cited comparison.  Let $B$ be any ring, let $I^N=0$, and let $K\in D(B)$ satisfy
+\[
+          K\otimes_B^{\mathbf L}B/I\simeq P[0],
+          \qquad P\text{ flat over }B/I.
+\]
+For every $B/I$-module $Q$, tensor associativity gives
+$K\otimes_B^{\mathbf L}Q\simeq(P\otimes_{B/I}Q)[0]$.
+Filter an arbitrary $B$-module $Q'$ by the finite filtration $I^jQ'$.  Each successive quotient is a $B/I$-module, so the associated exact triangles show that $K\otimes_B^{\mathbf L}Q'$ is concentrated in degree zero.  Taking $Q'=B$ proves that $K$ is an ordinary module, and varying $Q'$ proves that it is flat.  This argument allows unbounded $K$ and imposes no Noetherian condition on $B$.
+
+For a test $U\hookrightarrow T$, apply this argument to $K=\mathcal K_T$, whose derived reduction is the flat module pulled back from $M$ on $U$.  Thus $\mathcal K$ is an ordinary flat crystal.  Conversely an ordinary flat crystal has derived Cartesian transition maps, so defines a derived crystal.  The two constructions are inverse by the cited comparison, and the same reasoning on the zero-truncated mapping spaces identifies their ordinary morphisms.
+
+These arguments initially use Jiang's finite-type classical tests.  They extend to arbitrary tests without an assumption about infinite completed tensor products.  Indeed, locally a test $\Spec C\hookrightarrow\Spec B$ mapping to an affine $\Spec A\subset X$, with $A=R[z_1,\ldots,z_r]/K$, maps to a finite-type test
+\[
+ \Spec A\hookrightarrow\Spec\bigl(R[z_1,\ldots,z_r]/K^N\bigr)
+\]
+by lifting the $z_i$, for sufficiently large $N$.  Two such choices have a common refinement: use the finite-type product of their ambient thickenings, then a sufficiently high infinitesimal neighbourhood of the diagonal copy of $\Spec A$.  Parallel compatible maps are equalized by their closed equalizer, which still contains that copy of $\Spec A$.  Pullback of the finite-type crystal is therefore independent of all choices and gives the unique extension, on objects and morphisms.  This also proves compatibility with affine localization and gluing.
+
+Finally, if $M$ is finite locally free, nilpotent Nakayama shows that every test value is finitely generated.  At a local test ring, lift a basis of its reduction and use flatness to identify the kernel modulo the nilpotent ideal; a second nilpotent Nakayama argument makes that kernel zero.  The test value is consequently finite locally free.  The equivalence thus restricts as asserted.
+\end{proof}
+
+\begin{corollary}\label{cor-oc-field}
+For every field $k$ and every $k$-scheme $X$ locally of finite type, restriction gives an equivalence between coherent infinitesimal crystals and ordinary coherent stratified $\OO_X$-modules.  Smoothness, reducedness and $F$-purity are unnecessary.  Every coefficient module in either category is locally free of finite rank.
+\end{corollary}
+\begin{proof}
+Tonini--Zhang's Theorem~6.8(3) makes coherent stratified coefficients locally free in this setting: the faithfully flat cover obtained by extending the ground field to its perfect closure satisfies their adic-separation hypothesis. Their Theorem~6.8(4) gives local freeness for coherent infinitesimal crystals on locally finite-type schemes over any field \citep[pp.~22--25]{ToniniZhang}. Theorem~\ref{thm-oc-coherent}, or equivalently the finite locally free part of Theorem~\ref{thm-oc-flat}, then gives the comparison. These are consequences of the cited field theorem, not additional claims of novelty.
+\end{proof}
+
+\section{Relative Frobenius and arbitrary coefficients}
+
+Affine space supplies a faithfully flat thickening at every Frobenius level. This replaces a local lift to a singular scheme by ordinary module descent, with no Noetherian requirement.
+
+A ring map $A\to B$ is \emph{pure} if $L\to B\otimes_A L$ is injective for every $A$-module $L$. For a morphism of schemes this is understood locally on affine opens.
+
+\begin{theorem}[Relative Frobenius and arbitrary coefficients]\label{thm-oc-frobenius}
+Let $S$ be any scheme of characteristic $p$ and let $X\to S$ be locally of finite presentation. Put $X^{(n)}=X\times_{S,F_S^n}S$. Quasi-coherent crystals on either ordinary infinitesimal site are equivalent to systems
+\[
+ M_n\in\QCoh(X^{(n)}),\qquad
+ F_{X^{(n)}/S}^*M_{n+1}\simeq M_n
+\]
+of arbitrary quasi-coherent modules. If every relative Frobenius $F_{X^{(n)}/S}$ is pure, restriction also identifies these categories with ordinary stratified quasi-coherent $\OO_X$-modules. The base may be nonreduced and non-Noetherian. The morphism $X/S$ need not be flat, and the coefficients need not be finite or flat.
+\end{theorem}
+
+\begin{proof}[Proof of Theorem~\ref{thm-oc-frobenius}]
+We construct the equivalence locally and then identify its inverse on every infinitesimal test.  Write $R$ for the base in this local construction. Locally on $X$ and $R$, choose a finitely presented closed immersion $X\hookrightarrow Y=\mathbf A_R^d$.  The iterated relative Frobenius $F_{Y/R}^n:Y\to Y^{(n)}$ is finite faithfully flat: in coordinates its module basis consists of the monomials with all exponents less than $p^n$.  
+
+Put $Y_n=Y\times_{Y^{(n)}}X^{(n)}$.  If $I=(f_1,\ldots,f_s)$ defines $X$ in $Y$, then $Y_n$ is defined by $(f_1^{p^n},\ldots,f_s^{p^n})$.  This remains true even though $F_R$ need not be flat: the ideal of a base-changed closed immersion is the image of the tensor product ideal, and relative Frobenius sends $f_i\otimes1$ to $f_i^{p^n}$.  Thus $X\hookrightarrow Y_n$ is nilpotent, and $Y_n\to X^{(n)}$ is finite faithfully flat.  Its double and triple fibre products are nilpotent thickenings of the diagonal copy of $X$.  Indeed, their defining difference ideals have finitely many generators killed by $p^n$th powers, in addition to the displayed nilpotent ideal.  A crystal therefore descends on this finite faithfully flat cover to a module $M_n$ on $X^{(n)}$.
+
+The inclusion $Y_n\hookrightarrow Y_{n+1}$ and its maps on the double and triple products descend to $M_n\simeq F_{X^{(n)}/R}^*M_{n+1}$.  Conversely, for any nilpotent test $U\hookrightarrow T$ with ideal $J$, choose $n$ such that $J^{[p^n]}=0$.  In affine coordinates, the rule
+\[
+ (\OO_T/J)\otimes_{\OO_R,F_R^n}\OO_R
+        \longrightarrow\OO_T,
+       \qquad \overline b\otimes r\longmapsto b^{p^n}r
+\]
+is well defined and gives the relative Frobenius factor $\rho_n:T\to U^{(n)}$.  Set $\mathcal E_T=\rho_n^*(M_n|_{U^{(n)}})$.  The structural isomorphisms make this independent of $n$ and give the crystal transitions.
+
+The inverse comparison is detected on
+\[
+                 Z=Y_n\times_{X^{(n)},\rho_n}T.
+\]
+The map $Z\to T$ is finite faithfully flat. Give $Z$ the \emph{diagonal} closed immersion $U\hookrightarrow Z$ determined by $U\hookrightarrow T$ and its prescribed map $U\to X\hookrightarrow Y_n$. This is a nilpotent immersion: locally its ideal is generated by $J$ and the differences between the finitely many ambient coordinates and chosen lifts in $T$. Modulo $J$ these differences have $p^n$th power zero, because the fiber product is over $X^{(n)}$. An ideal with $d$ such generators has power $d(p^n-1)+1$ equal to zero; adding the nilpotent ideal $J$ preserves nilpotence. The two resulting maps of infinitesimal tests agree over $X$, because their common underlying map is the specified map from $U$.  This argument does not require $T$ to be Noetherian.  Ordinary faithfully flat module descent, including the double-product datum, proves that the constructions are inverse on all objects and morphisms.  Independence of the smooth embedding and gluing follow by the same canonical comparison.
+
+Finally the relations $X\times_{X^{(n)}}X$ are cofinal among diagonal neighbourhoods: if $D$ is the diagonal ideal, their ideals are $D^{[p^n]}$, and, for $s$ generators of $D$, one has
+\[D^{s(p^n-1)+1}\subseteq D^{[p^n]}\subseteq D^{p^n}.\]
+The same bound applies to the triple diagonal ideals. Thus an ordinary stratification is exactly a compatible family of descent data at these levels.  Under the stated purity hypotheses all iterated relative Frobenius maps are pure.  Effective module descent \cite[Tag~08XA]{StacksProject} supplies $M_n$ from the stratification at every level; full faithfulness supplies the transition identifications.  This proves the second assertion.
+\end{proof}
+
+\begin{corollary}\label{cor-oc-node}
+For every $\Fp$-algebra $R$, the flat finitely presented nodal family
+\[
+                    X=\Spec R[x,y]/(xy)\longrightarrow\Spec R
+\]
+satisfies the crystal--stratification equivalence for arbitrary quasi-coherent coefficients.
+\end{corollary}
+\begin{proof}
+As an $R$-module its algebra is free on $1,x,x^2,\ldots,y,y^2,\ldots$, so the family is flat.  Every twist has the same displayed presentation.  The relative Frobenius $R[x_n,y_n]/(x_ny_n)\to R[x,y]/(xy)$ sends $x_n$ to $x^p$, $y_n$ to $y^p$, and fixes $R$.  It has an $R[x_n,y_n]/(x_ny_n)$-linear retraction: retain precisely the monomials whose exponent is divisible by $p$, divide that exponent by $p$, and keep their coefficients in $R$.  Linearity follows directly from $xy=0$.  Hence all relative Frobenius maps are split, in particular pure, and Theorem~\ref{thm-oc-frobenius} applies.
+\end{proof}
+
+Over a perfect field, the pure-relative-Frobenius hypothesis includes every $F$-pure scheme of finite type: twists identify the required maps with iterates of absolute Frobenius. The nodal example proves a relative statement over every $\Fp$-algebra, including nonreduced and non-Noetherian bases.
+
+The infinite sequence in Theorem~\ref{thm-oc-frobenius} is essential. One Frobenius division, even with its resulting flat connection, does not supply the whole sequence.
+
+\begin{example}[One Frobenius division does not give a stratification]\label{ex-oc-one-division}
+Let $k$ be a perfect field of characteristic $p$. The line bundle $\OO_{\mathbf P^1_k}(p)$ has an integrable connection with zero $p$-curvature, but has no ordinary stratification. This is an elementary illustration of the distinction between a connection and infinite Frobenius descent.
+\end{example}
+\begin{proof}
+The line bundle is the relative Frobenius pullback of $\OO_{(\mathbf P^1_k)^{(1)}}(1)$. In the two standard coordinate charts its transition function is $t^p$. Since $d(t^p)=0$, the trivial connections $a\mapsto da$ in those trivializations glue. They are integrable. For every local derivation $D$ their $p$-curvature is $D^p-D^{[p]}=0$, where $D^{[p]}$ denotes the $p$-fold composite derivation.
+
+If the line bundle had an ordinary stratification, the pure-Frobenius part of Theorem~\ref{thm-oc-frobenius} would give a module $L_2$ with $(F^2)^*L_2\simeq\OO(p)$. Frobenius on $\mathbf P^1$ is finite faithfully flat, as the coordinate maps $k[u]\to k[t]$, $u\mapsto t^p$, have basis $1,t,\ldots,t^{p-1}$. Descent of finite locally free modules makes $L_2$ a line bundle. Every line bundle on $\mathbf P^1$ has an integer degree \citep[Tag~0BXJ]{StacksProject}. If its degree is $a$, the degree of its second Frobenius pullback is $p^2a$: pullback raises the transition exponent by $p^2$. The equality $p=p^2a$ is impossible for an integer $a$.
+\end{proof}
+
+\section{A crystal invisible on the underlying scheme}\label{sec-oc-counterexamples}
+
+The following formulas produce an infinitely compatible failure of faithfulness. A failure of descent at one Frobenius level alone would not suffice, because it might disappear at higher levels.
+
+\begin{proof}[Proof of Theorem~\ref{thm-oc-counterexample}]
+Put
+\[
+ R_0=\Fp[t],\qquad I=\Fp[t,t^{-1}]/\Fp[t],\qquad
+ R=R_0\ltimes I.
+\]
+Here the last expression is the square-zero extension with multiplication
+$(a,u)(b,v)=(ab,av+bu)$.  We regard $t$ as $(t,0)$ and $I$ as the ideal $0\oplus I$ of $R$. The ring $R$ is not Noetherian: finitely many elements of $I$ have bounded pole order in $t$, and multiplication by $R_0$ cannot increase that order. As $I^2=0$, the ideal $I$ cannot be finitely generated over $R$.  For $n\geq0$ set
+\[
+ s_n=1+p+\cdots+p^{n-1}=\frac{p^n-1}{p-1},\qquad
+ b_n=(0,[t^{-s_n}])\in I,
+\]
+where $s_0=0$, so that $b_0=0$.  These elements satisfy
+\begin{equation}\label{eq-oc-recurrence}
+ t^{p^n}b_{n+1}=b_n\quad(n\geq0),\qquad
+ tb_1=0,\qquad b_1\ne0.
+\end{equation}
+Let
+\[
+ f=x^p-tx,\qquad A=R[x]/(f),\qquad X=\Spec A.
+\]
+The polynomial $f$ is monic.  Hence $A$ is a free $R$-module with basis $1,x,\ldots,x^{p-1}$; in particular $X/R$ is flat and finitely presented.  Moreover $f$ is a non-zero-divisor in $R[x]$, and every fibre is a zero-dimensional hypersurface over a field, hence a complete intersection and Cohen--Macaulay.  The example does not rely on a failure of the Cohen--Macaulay property of the fibres.
+
+We construct a nonzero endomorphism $\delta$ of the structure crystal whose evaluation on $X$ is zero.  Let $U\hookrightarrow T$ be any infinitesimal test object, with nilpotent ideal $J$.  Locally on $T$, choose an integer $n$ such that $J^{[p^n]}=0$ and a lift $z\in\OO_T$ of the function $x|_U$.  Define
+\begin{equation}\label{eq-oc-phantom}
+                     \delta_T=b_nz^{p^n}\in\OO_T.
+\end{equation}
+Changing $z$ by an element of $J$ does not change this function, because $T$ has characteristic $p$.  Also $z^p-tz\in J$, and therefore
+\[
+ b_{n+1}z^{p^{n+1}}-b_nz^{p^n}
+       =b_{n+1}(z^p-tz)^{p^n}=0
+\]
+by \eqref{eq-oc-recurrence}.  The definition is consequently independent of every sufficiently large $n$.  These two observations show that the local functions glue, including when only local nilpotence bounds have been chosen.
+
+For a morphism of infinitesimal test objects, choose a common sufficiently large $n$ and pull back a local lift $z$.  Formula~\eqref{eq-oc-phantom} is then preserved by pullback.  Thus the functions $\delta_T$ define a natural $\OO$-linear endomorphism of the structure crystal.  This construction works on all test objects, without a finiteness or quasi-coherence restriction on their nilpotent ideals.  It also works for the big infinitesimal site if that convention is adopted.
+
+On the test object $X\hookrightarrow X$ one may take $n=0$, giving
+$\delta_X=b_0x=0$.  On the other hand, take the square-zero test
+\[
+             X\hookrightarrow T=\Spec B,\qquad B=R[x]/(f^2).
+\]
+Here $J=(f)/(f^2)$ satisfies $J^2=0$, so $n=1$ is allowed for every $p$.  Formula~\eqref{eq-oc-phantom} gives
+\[
+                  \delta_T=b_1x^p=b_1f\ne0.
+\]
+The equality uses $tb_1=0$.  Nonvanishing follows from the monicity of $f^2$: the classes of $1,x,\ldots,x^{2p-1}$ form an $R$-basis of $B$, and the coefficient of $x^p$ is $b_1\ne0$.  In fact this test $T$ is itself finite free over $R$.
+
+Finally, $I^2=0$ implies $\delta_T^2=0$ for every $T$.  Hence $1+\delta$ is an automorphism of the rank-one structure crystal, with inverse $1-\delta$, and its restriction to the ordinary stratified module $\OO_X$ is the identity.  The restriction functor is not faithful, proving the assertion.
+\end{proof}
+
+
+\begin{proof}[Proof of Theorem~\ref{thm-oc-noetherian-counterexample}]
+Use $R=\Fp[t]$, the $R$-module $V=R[t^{-1}]/R$, and $A=R[x]/(x^p-tx)$.  We use no square-zero extension of the base.  Besides the structure crystal, consider the constant-base coefficient crystal
+\[
+                 \mathcal N_T=\OO_T\otimes_R V.
+\]
+Its crystal transition isomorphisms are ordinary tensor associativity, so no flatness assumption on $V$ is required.  Each value is a quasi-coherent module.
+
+With $s_n$ and $b_n=[t^{-s_n}]\in V$ as before, the sections
+\[
+                    z^{p^n}\otimes b_n\in\mathcal N_T
+\]
+define a morphism $\OO_{\rm inf}\to\mathcal N$.  The lift-independence, compatibility in $n$, gluing, and naturality on all test objects are exactly the two identities proved in Theorem~\ref{thm-oc-counterexample}, now interpreted in a module rather than a square-zero ideal.  Its value on $X$ is zero, whereas its value on $B=R[x]/(x^p-tx)^2$ is
+\[
+                         x^p\otimes b_1\ne0.
+\]
+Indeed, $B\otimes_R V$ is the direct sum of $2p$ copies of $V$ in the monic basis, and its $x^p$ coefficient is $b_1\ne0$.  This proves nonfaithfulness.  Equivalently, the upper-triangular automorphism of $\OO_{\rm inf}\oplus\mathcal N$ with this off-diagonal entry is a nonidentity automorphism invisible to restriction.
+
+The module $V$ is not finitely generated over $R$.  Since $A$ is finite faithfully flat and free over $R$, the module $A\otimes_R V$ is not finitely generated over $A$: otherwise it would be finitely generated over $R$, as would its direct summand $V$.  Moreover $1\otimes[t^{-1}]$ is nonzero in $A\otimes_R V$ and is killed by $t$, while multiplication by $t$ is injective on $A$. The module is therefore not flat over $A$. This verifies both coefficient qualifications in the theorem.
+\end{proof}
+
+For the smallest example in Theorem~\ref{thm-oc-counterexample}, take $p=2$ and its square-zero base $R=\mathbf F_2[t]\ltimes\bigl(\mathbf F_2[t,t^{-1}]/\mathbf F_2[t]\bigr)$. Then $s_0=0$, $s_1=1$, $s_2=3$ and $s_3=7$. On $R[x]/(x^2-tx)^2$, the invisible endomorphism has value $b_1x^2$, where $b_1=(0,[t^{-1}])$. Its coefficient is nonzero in the monic basis, although its value on $X$ is zero. In Theorem~\ref{thm-oc-noetherian-counterexample} the same expression is interpreted as $x^2\otimes[t^{-1}]$ in the coefficient module. The programs \emph{Crystal principal parts} and \emph{Crystal quotient algebra}, available through the workbench, check finite instances by two methods: Laurent-exponent arithmetic, and polynomial normal forms in finite quotient algebras. The latter also checks independence of chosen lifts and compatibility along finite quotient maps. These finite windows do not replace the proof of a compatible family at every level. The identities $t^{2^n}[t^{-s_{n+1}}]=[t^{-s_n}]$ explain why this finite witness extends compatibly to all thicker tests.
+
+There is also a description by infinite Frobenius descent. In either example the $n$th twist has algebra
+\[
+ A_n=R[x_n]/(x_n^p-t^{p^n}x_n).
+\]
+For Theorem~\ref{thm-oc-counterexample}, multiplication by $a_n=b_nx_n$ is an endomorphism of the unit $F$-divided system, since
+\[
+ F_{X^{(n)}/R}^{\#}(a_{n+1})
+ =b_{n+1}x_n^p=b_{n+1}t^{p^n}x_n=b_nx_n=a_n.
+\]
+Here $a_0=0$, whereas $a_1\ne0$ in the monic basis of $A_1$; also $a_n^2=0$. Thus Theorem~\ref{thm-oc-frobenius} gives a second proof that $1+a_\bullet$ is a nonidentity automorphism whose restriction is the identity. For Theorem~\ref{thm-oc-noetherian-counterexample}, the same calculation uses $a_n=x_n\otimes b_n\in A_n\otimes_R V$ and gives a nonzero morphism from the unit system to the constant-base coefficient system, again zero in degree zero. This description identifies the infinite compatibility responsible for the failure of faithfulness; the preceding testwise proofs do not require the Frobenius comparison.
+
+\section{Cuspidal normalizations}
+
+The cusp gives a useful boundary test: its Frobenius is not pure, yet arbitrary coefficient stratifications still determine crystals. We prove this by ordinary faithfully flat descent, with no flatness requirement on a coefficient module.
+
+\begin{proposition}[The cuspidal comparison]\label{prop-oc-cusps}
+Let $k$ be a perfect field of characteristic $p$, and let $X$ be an integral Cohen--Macaulay $k$-variety admitting a finite universal homeomorphism $f:Y\to X$ with $Y$ smooth. Restriction is an equivalence between quasi-coherent infinitesimal crystals and ordinary stratified quasi-coherent $\OO_X$-modules, with arbitrary coefficients. In particular the comparison holds for $\Spec k[t^2,t^3]$, although its Frobenius is not pure for any prime $p$.
+\end{proposition}
+
+\begin{lemma}\label{lem-oc-homeomorphism}
+Over a perfect field of characteristic $p$, pullback along a finite universal homeomorphism between reduced schemes locally of finite type induces an equivalence on the categories of $F$-divided quasi-coherent modules, with arbitrary quasi-coherent coefficients.
+\end{lemma}
+\begin{proof}
+Write $f:Y\to X$ for the morphism. The assertion is local on the target. For an affine such morphism write $A\subset B$; injectivity follows because the schemes are reduced and the map is surjective. The power property for finite universal homeomorphisms says that every element of $B$ has a sufficiently high $p$-power in $A$ \citep[Tag~0CNF]{StacksProject}; Koll\'ar's Proposition~6.6 gives the corresponding relative Frobenius factorization \citep{Kollar}. Since $B$ has finitely many algebra generators over $A$, one exponent $N$ works for all of $B$.
+
+The power map gives a relative Frobenius factor
+\[
+ g:X\longrightarrow Y^{(N)},\qquad
+ gf=F_{Y/k}^N,\quad f^{(N)}g=F_{X/k}^N.
+\]
+On rings it sends $b\otimes c$ to $b^{p^N}c$. For an $F$-divided system $N_\bullet$ on $Y$, set
+\[
+ Q(N)_r=(g^{(r)})^*N_{r+N}.
+\]
+The transition maps come from those of $N_\bullet$ and the commutation with relative Frobenius. The two factorization identities show
+\[
+ (f^{(r)})^*Q(N)_r\simeq N_r,\qquad
+ Q(f^*M)_r\simeq M_r.
+\]
+These isomorphisms respect all transitions and morphisms. They give inverse equivalences without any condition on the modules. The fully faithful local inverses glue, proving the assertion.
+\end{proof}
+
+\begin{lemma}\label{lem-oc-flat-homeomorphism}
+Let $h:V\to W$ be a finite faithfully flat universal homeomorphism of separated finite-type schemes over a field. Ordinary pullback is an equivalence between their categories of stratified quasi-coherent modules, with arbitrary quasi-coherent coefficients.
+\end{lemma}
+\begin{proof}
+The diagonal $V\hookrightarrow V\times_WV$ is a nilpotent closed immersion: the morphism is separated and universally injective, and the rings are Noetherian. A stratification on a quasi-coherent module $M$ on $V$ therefore restricts to a descent datum for $h$. Its cocycle is the ordinary triple identity. Faithfully flat descent gives a module $N$ on $W$ and an identification $h^*N\simeq M$.
+
+Let $D$ be a finite neighbourhood of the diagonal in $W\times W$ and put
+\[
+ D'=D\times_{W\times W}(V\times V).
+\]
+The map $D'\to D$ is finite faithfully flat. The diagonal $V\hookrightarrow D'$ is nilpotent, since it is a closed immersion onto the underlying space and the schemes are Noetherian. Hence $D'$ factors through a finite diagonal neighbourhood in $V\times V$, where the given stratification compares the two pullbacks of $M$.
+
+This comparison is compatible with descent on $D'\times_DD'$. That scheme describes four points of $V$, with the first and third images in $W$ equal, and likewise the second and fourth. It is supported on the small diagonal. The ordinary triple cocycle identities, pulled back to this quadruple neighbourhood, say that its comparison commutes with the two descent identifications. The comparison therefore descends to $D$. Identity and triple compatibility for the descended comparisons can be checked after the corresponding faithfully flat covers by products of $V$. They hold there by the given stratification, so they hold on $W$.
+
+Morphisms descend in the same way. Starting with a stratified module on $W$, the construction recovers its canonical descent datum after pullback. These constructions are inverse. Only $h$ has been required to be flat; the coefficient modules were arbitrary.
+\end{proof}
+
+
+\begin{proof}[Proof of Proposition~\ref{prop-oc-cusps}]
+Applying the power factorization in Lemma~\ref{lem-oc-homeomorphism} on a finite affine cover gives a common exponent $N$ and a map $g:X\to Y^{(N)}$ with $gf=F_{Y/k}^N$ and $f^{(N)}g=F_{X/k}^N$. These maps glue because their ring maps are the same canonical power maps on overlaps. The map $g$ is finite: $X$ is finite over its Frobenius twist, since $k$ is perfect and $X$ is of finite type, and the image of the target algebra of $g$ contains the image of this Frobenius algebra. A finite set of generators over the smaller algebra therefore also generates over the larger one. The factorization shows that $g$ is a universal homeomorphism.
+
+For every point $x$ of $X$, the local ring of $Y^{(N)}$ at $g(x)$ is regular, the local ring of $X$ at $x$ is Cohen--Macaulay, their dimensions agree, and the fibre has dimension zero. Miracle flatness \cite[Tag~00R4]{StacksProject} implies that $g$ is flat. It is surjective, so it is finite faithfully flat. This is the precise use of Cohen--Macaulayness; the original map $f$ need not be flat.
+
+By Lemma~\ref{lem-oc-flat-homeomorphism}, $g^*$ is an equivalence on arbitrary quasi-coherent stratifications. It is also an equivalence on quasi-coherent infinitesimal crystals by Theorem~\ref{thm-oc-frobenius} and Lemma~\ref{lem-oc-homeomorphism}. On the smooth scheme $Y^{(N)}$, the ordinary comparison is Grothendieck's formally smooth comparison \citep[\S4.2, pp.~332--333]{Grothendieck1968}. Restriction commutes with $g^*$, so the comparison on $X$ follows from these three equivalences.
+
+For comparison, Ben-Zvi--Nevins \cite[Proposition~2.11, pp.~7--8; Theorems~3.11 and~4.3, pp.~11--12 and~14--15; Remark~4.5, p.~16]{BenZviNevins} prove the ordinary-pullback equivalence along cuspidal quotients under these hypotheses. Their Remark~2.7 uses tensor products in the pro-category, corresponding to compatible ordinary stratifications on all finite diagonal neighbourhoods. The direct descent proof here gives the coefficient scope needed for the stated comparison.
+
+For the stated cusp, $k[t]$ is its finite normalization, and the map is bijective on geometric points, hence a universal homeomorphism.  The curve is a hypersurface and therefore Cohen--Macaulay.  To verify nonpurity directly, put $A=k[t^2,t^3]$ and $I=(t^2)$.  The class of $t^3$ in $A/I$ is nonzero, whereas its image under the Frobenius test map is zero:
+\[
+       t^3\notin(t^2),\qquad
+       (t^3)^p=t^{3p}\in(t^{2p})=I^{[p]},
+\]
+because $t^p\in A$ for every $p\geq2$.  Thus the Frobenius map is not pure, and this positive case is not a direct application of the purity criterion in Theorem~\ref{thm-oc-frobenius}.
+\end{proof}
+
+\section{The scope of the comparison}
+
+The Noetherian coherent comparison is complete under the hypotheses of Theorem~\ref{thm-oc-coherent}. For arbitrary coefficients, a useful remaining problem is to characterize flat morphisms of finite presentation for which ordinary restriction is an equivalence. Theorem~\ref{thm-oc-frobenius} gives one sufficient condition in characteristic $p$, and the cusp shows that this condition is not necessary. The counterexample over $\Fp[t]$ prevents replacing such a criterion by Noetherianity of the base alone. Its obstruction is an infinite Frobenius-compatible family of sections invisible at level zero.
+
+A second question is to identify weaker finiteness conditions on a non-Noetherian base that still give the coherent comparison. The proof here uses flatness of adic completion and exact completion of finite modules over Noetherian rings. The square-zero principal-parts base demonstrates a concrete failure when those inputs are absent. No extension to every coherent or weakly proregular non-Noetherian ring is asserted.
+
+\section*{Note on method and reuse}
+
+The mathematics and text are AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 30 November 2026. The principal statements received separate same-model reconstructions from their statements, followed by complete proof review and comparison with the named primary sources. The ordinary completed Čech and completed graph proofs, the arbitrary-rank flat passage, and the all-test counterexamples were checked separately. Every proof and relied-on primary input was read at its stated scope. The finite arithmetic was rerun by both methods described in Section~\ref{sec-oc-counterexamples}; it does not certify an infinite family by enumeration. These checks are by the same model. Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page, compared the question with the transcription of the two sheets, opened the cited theorems of Jiang, and recomputed the two counterexamples. No human has checked the mathematics, and no formal verification of the comparison theorems is claimed. The text and original computations are dedicated to the public domain under CC0~1.0. Programs, check scopes and records are in the workbench at \url{\workbenchurl}; the index of the records is at \url{\recordurl}.
+
+\begin{thebibliography}{99}
+\bibitem[Ben-Zvi and Nevins(2004)]{BenZviNevins}
+Ben-Zvi, D., \& Nevins, T. (2004). Cusps and $\mathcal D$-modules. \emph{Journal of the American Mathematical Society, 17}(1), 155--179. \url{https://doi.org/10.1090/S0894-0347-03-00439-9}. Statement numbers and preprint pages refer to \url{https://arxiv.org/abs/math/0212094v3}.
+\bibitem[Grothendieck(n.d.)]{GrothendieckNotes}
+Grothendieck, A. (n.d.). \emph{Lettre Tate (mai 66) (Cristaux)}. Archives Grothendieck, Universit\'e de Montpellier, cote~6, \S1.8, scans~6--7, especially manuscript page~5, scan~7. \url{https://grothendieck.umontpellier.fr/6.pdf}.
+\bibitem[Grothendieck(1968)]{Grothendieck1968}
+Grothendieck, A. (1968). Crystals and the de Rham cohomology of schemes. In \emph{Dix expos\'es sur la cohomologie des sch\'emas} (pp.~306--358). North-Holland and Masson. Notes by J. Coates and O. Jussila.
+\bibitem[Hua(2026)]{Hua}
+Hua, M. (2026). \emph{\'Enonc\'es des notes de travail de Grothendieck d\'emontr\'es en Lean4, et questions ouvertes} (Version~3). Hexagon, 2611.00125. \url{https://hexagonmath.org/2611.00125v3}.
+\bibitem[Jeffries et~al.(2026)]{JeffriesEtAl}
+Jeffries, J., Mallory, D., Miller, C., Pollitz, J., \& Quinlan-Gallego, E. (2026). \emph{Dg models for derived differential operators}. arXiv:2610.23778v2. \url{https://arxiv.org/abs/2610.23778v2}.
+\bibitem[Jiang(2023)]{Jiang}
+Jiang, A. (2023). \emph{The derived ring of differential operators}. arXiv:2303.16083v1. \url{https://arxiv.org/abs/2303.16083}.
+\bibitem[Koll\'ar(1997)]{Kollar}
+Koll\'ar, J. (1997). Quotient spaces modulo algebraic groups. \emph{Annals of Mathematics, 145}(1), 33--79. Proposition~6.6; original source at \url{https://arxiv.org/abs/alg-geom/9503007v1}.
+\bibitem[Mesablishvili(2000)]{Mesablishvili}
+Mesablishvili, B. (2000). Pure morphisms of commutative rings are effective descent morphisms for modules---a new proof. \emph{Theory and Applications of Categories, 7}(3), 38--42. \url{https://ftp.gwdg.de/pub/misc/EMIS/journals/TAC/volumes/7/n3/n3.pdf}.
+\bibitem[The Stacks Project Authors(2026)]{StacksProject}
+The Stacks Project Authors. (2026). \emph{The Stacks Project}. Tags 00MA, 00MB, 00R4, 031D, 09B8, 091T, 08XA, 023T, 0BXJ, 0CNF, and 0H0L. \url{https://stacks.math.columbia.edu}.
+\bibitem[Tonini and Zhang(2019)]{ToniniZhang}
+Tonini, F., \& Zhang, L. (2019). Algebraic and Nori fundamental gerbes. \emph{Journal of the Institute of Mathematics of Jussieu, 18}(4), 855--897. \url{https://doi.org/10.1017/S147474801700024X}. Preprint locators refer to \url{https://arxiv.org/abs/1605.01332v2}.
+\bibitem[Yang(2022)]{Yang}
+Yang, H. (2022). \emph{On the derived ring of differential operators on a singularity}. arXiv:2110.03100v2. \url{https://arxiv.org/abs/2110.03100v2}.
+\end{thebibliography}
+\end{document}

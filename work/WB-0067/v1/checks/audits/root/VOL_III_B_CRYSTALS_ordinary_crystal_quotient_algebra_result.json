@@ -1,0 +1,121 @@
+{
+  "status": "PASS",
+  "method": "Groebner quotient normal forms; node splitting on monomials; numerical-semigroup ideal membership",
+  "checks": {
+    "level_agreement": 84,
+    "lift_changes": 252,
+    "quotient_maps": 100,
+    "nonzero_witnesses": 8,
+    "node_splitting": 3491,
+    "cusp_nonpurity": 5
+  },
+  "windows": [
+    {
+      "p": 2,
+      "horizon": 2,
+      "coefficient_length": 3,
+      "thickening_orders": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "nonzero_r2_normal_form": "t**2*x**2"
+    },
+    {
+      "p": 2,
+      "horizon": 3,
+      "coefficient_length": 7,
+      "thickening_orders": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "nonzero_r2_normal_form": "t**6*x**2"
+    },
+    {
+      "p": 3,
+      "horizon": 2,
+      "coefficient_length": 4,
+      "thickening_orders": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "nonzero_r2_normal_form": "t**3*x**3"
+    },
+    {
+      "p": 3,
+      "horizon": 3,
+      "coefficient_length": 13,
+      "thickening_orders": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "nonzero_r2_normal_form": "t**12*x**3"
+    },
+    {
+      "p": 5,
+      "horizon": 2,
+      "coefficient_length": 6,
+      "thickening_orders": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "nonzero_r2_normal_form": "t**5*x**5"
+    },
+    {
+      "p": 5,
+      "horizon": 3,
+      "coefficient_length": 31,
+      "thickening_orders": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "nonzero_r2_normal_form": "t**30*x**5"
+    },
+    {
+      "p": 7,
+      "horizon": 2,
+      "coefficient_length": 8,
+      "thickening_orders": [
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "nonzero_r2_normal_form": "t**7*x**7"
+    },
+    {
+      "p": 7,
+      "horizon": 3,
+      "coefficient_length": 57,
+      "thickening_orders": [
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "nonzero_r2_normal_form": "t**56*x**7"
+    }
+  ],
+  "scope": "Finite arithmetic only. Truncated coefficient models do not extend to whole crystals over these Noetherian rings; the manuscript proves infinite compatibility and categorical conclusions.",
+  "program_sha256": "e2f6016a8832510eecf1775868f3b09490cc63cd1790c59ab0d58ef89e2b7443",
+  "elapsed_seconds": 8.844625197998539,
+  "checked_by": "GPT-6 Astra (OpenAI), ChatGPT Pro mode, 30 November 2026",
+  "executed_utc": "2026-11-30T06:38:15.984028+00:00",
+  "inherited_program_sha256": "388ecf5299b964d73b5a9c51abb775e06eddbfd5c864354485e56125e1d8aaf3",
+  "adaptation": "Publication wrapper only; original finite arithmetic is preserved."
+}

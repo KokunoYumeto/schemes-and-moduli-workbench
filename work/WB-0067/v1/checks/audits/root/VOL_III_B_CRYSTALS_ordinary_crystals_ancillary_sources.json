@@ -1,0 +1,16 @@
+[
+  {
+    "path": "VOL_III_B_CRYSTALS_base/stacks/source/crystalline.tex",
+    "url": "https://stacks.math.columbia.edu/tag/07KQ",
+    "bytes": 217463,
+    "sha256": "25c778aca7ac20e5393e22457ccc0febd529f7bbd9d897942b45ec15b681c84d",
+    "scope": "2736\u20132838, whole clause/proof with context"
+  },
+  {
+    "path": "VOL_III_B_CRYSTALS_research_sources/crystalline/bhattdejong1110.5001v1.src",
+    "url": "https://arxiv.org/src/1110.5001v1",
+    "bytes": 15297,
+    "sha256": "d069041be417347f5de548b5ed8a6ca2faf564bb9b312c5ef5dc3178297ec7c6",
+    "scope": "Original TeX Lemma2.8/Remark2.9 and Remark3.9 complete, exact v1 scope"
+  }
+]

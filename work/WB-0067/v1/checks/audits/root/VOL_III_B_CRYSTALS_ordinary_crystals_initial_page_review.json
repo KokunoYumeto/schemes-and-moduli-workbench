@@ -1,0 +1,35 @@
+{
+  "phase": "initial rendered whole reading",
+  "utc": "2026-11-30T06:49:54.063009+00:00",
+  "pages_seen": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "render_directory": "tmp/crystals/paper08_render_v1",
+  "reader": "GPT-6 Astra (OpenAI), ChatGPT Pro mode, 30 November2026",
+  "visual": "All19individual page images inspected at105dpi. No clipping, overlaps, missing glyphs or overfull lines.",
+  "findings": [
+    "Proof of one-sided faithfulness should define E_T as sections explicitly.",
+    "TheoremD coefficient notation should agree with its statement (V,N).",
+    "The p=2 example should specify the square-zero base for an endomorphism, and interpret the regular-base version in the coefficient module."
+  ],
+  "action": "All three clarifications applied; rebuilt PDF and final reading/page verification still required.",
+  "mathematical_assessment": "No new substantive proof gap found. Prior Frobenius diagonal omission is explicitly corrected. All ordinary/derived and finite/infinite distinctions retained."
+}
