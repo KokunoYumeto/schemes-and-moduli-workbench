@@ -1,0 +1,918 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,array}
+\usepackage[margin=28mm]{geometry}
+\usepackage{microtype,xcolor}
+\usepackage[authoryear,round]{natbib}
+\usepackage{xurl}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\ZZ}{\mathbf Z}
+\newcommand{\QQ}{\mathbf Q}
+\newcommand{\FF}{\mathbf F}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Lie}{\operatorname{Lie}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\cris}{\mathrm{cris}}
+\newcommand{\dR}{\mathrm{dR}}
+\newcommand{\act}{\mathrm{act}}
+\newcommand{\base}{\mathrm{base}}
+\newcommand{\PD}{\mathrm{PD}}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\title{Grothendieck's two Lubin--Tate lattices\\and their elementary divisors\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing note for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}}
+\author{}
+\date{30 November 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Grothendieck's crystalline notes ask how the tangent lattice and the full de Rham Dieudonn\'e lattice of a Lubin--Tate group compare with their special-fibre counterparts. For the ring of integers of every finite extension of $\QQ_p$, we prove that his normalized tangent exponent is zero. We determine every elementary divisor of the two full integral lattices, independently of the Eisenstein coefficients. The nonzero exponents occur in opposite pairs; the largest magnitude in either direction is $\max\{0,e-p\}$. In particular the full lattices are equal precisely when the absolute ramification index is at most $p$. Both assertions include $p=2$, arbitrary residue degree, and arbitrary Eisenstein equations. The proof uses Lau's all-prime window classification and crystalline comparison, together with the Lubin--Tate characterization of the formal group. An explicit convergent comparison product makes the tangent equality visible. Valued Toeplitz minors determine the complete relative position; a second proof uses a pair of direct summands and a B\'ezout matrix. Thus equality on the tangent quotient does not imply equality of the full integral structures.
+\end{abstract}
+
+\section{Grothendieck's two lattice questions}\label{sec-lt-introduction}
+
+This paper belongs to the series \emph{Cohomology and motives, II: crystals, the de Rham complex and descent}. It determines exactly when the rational crystalline comparison for a Lubin--Tate group preserves its tangent lattice and its full integral lattice. Grothendieck separates these questions in his crystalline notes. On printed archive sheet~47 of cote~8, he describes the rational tangent quotient. On printed sheet~49 he introduces an exponent $\alpha$ measuring its integral lattice and asks whether the two full lattices coincide \citep[cote~8, printed sheets~47 and~49, PDF images~48 and~50]{Grothendieck}. The answer to the tangent question is uniform in the ramification. The full lattices have an explicit relative position: we determine all their elementary divisors, including the sharp equality boundary beyond the usual small-ramification divided-power argument.
+
+Here is the precise setup. Let $p$ be any prime, let $K/\QQ_p$ be a finite extension, and let $A=\OO_K$. Write
+\[
+ k=\FF_q,\qquad q=p^f,\qquad W=W(k),\qquad
+ e=v_A(p),\qquad v_A(\pi)=1,
+\]
+where $\pi$ is a chosen uniformizer. Let $G$ be a Lubin--Tate formal $A$-module for $\pi$, regarded also as a $p$-divisible group of height $ef$ and dimension one. Thus the endomorphism $[\pi]$ has derivative $\pi$ and its reduction is the $q$-power Frobenius.
+
+We use the normalized rank-one $A$-lattice $\Omega$ of the special Dieudonn\'e module in Grothendieck's notation. More explicitly, its contravariant special module has the tensor presentation
+\begin{equation}\label{eq-lt-omega}
+ M_0=\Omega\otimes_{\ZZ_p}W.
+\end{equation}
+The $f$ unramified factors are identified by their cyclic Frobenius maps, with the full cycle equal to multiplication by $\pi$. The single noninvertible Frobenius arrow has the identity factor as its source. We take that identity factor as $\Omega$ and identify the other factors along the $f-1$ invertible arrows. This gives \eqref{eq-lt-omega}; changing an integral generator changes it by an $A$-unit. This is the normalization described on printed sheets~33--45 of the notes. Section~\ref{sec-lt-window} realizes it explicitly, so the proof does not require choosing a rational generator of $\Omega$.
+
+Let $M_{\dR}$ be the integral contravariant de Rham Dieudonn\'e module of $G$, obtained by evaluating its crystal on the de Rham base. Its rank over $A$ is $ef$. The rational crystalline comparison identifies
+\begin{equation}\label{eq-lt-comparison-intro}
+ M_{\dR}[1/p]\simeq M_0\otimes_W K.
+\end{equation}
+We normalize this comparison by the identity on the special module. Equivalently, on the divided-power presentation constructed below it is the $A$-linear Frobenius-compatible comparison whose value at the special lift is the identity. Its existence, uniqueness, and convergent formula are proved in Section~\ref{sec-lt-comparison}. We compare inside the right side of \eqref{eq-lt-comparison-intro} the transported lattice $M_{\dR}$ with
+\begin{equation}\label{eq-lt-constant-lattice}
+ M_{\mathrm{const}}=M_0\otimes_W A
+   =\Omega\otimes_{\ZZ_p}A.
+\end{equation}
+An abstract isomorphism between free $A$-modules is not the comparison in this question: the embeddings into the common rational module matter.
+
+The dual convention is equally important. Put
+\begin{equation}\label{eq-lt-L}
+ L=\Omega^\vee=\Hom_{\ZZ_p}(\Omega,\ZZ_p).
+\end{equation}
+This is a free rank-one $A$-module with the induced $A$-action. The rational tangent quotient of the covariant dual of \eqref{eq-lt-comparison-intro} identifies $\Lie(G)\otimes_A K$ with $L\otimes_A K$. Let $t_G$ denote the image of the integral tangent module in that line. Grothendieck's exponent is defined by
+\begin{equation}\label{eq-lt-alpha}
+ t_G=\pi^{-\alpha(A)}L.
+\end{equation}
+The dual in \eqref{eq-lt-L} is over $\ZZ_p$. Replacing it by $\Hom_A(\Omega,A)$ would change the normalization by the different.
+
+\begin{mainthm}[The tangent lattice]\label{thm-lt-tangent}
+For every prime $p$, every finite extension $K/\QQ_p$, and every Lubin--Tate formal $A$-module for the chosen uniformizer $\pi$, the normalized rational comparison above satisfies
+\[
+ t_G=\Omega^\vee.
+\]
+Consequently $\alpha(A)=0$, with no restriction on the absolute ramification index or residue degree.
+\end{mainthm}
+
+\begin{mainthm}[The full integral lattices]\label{thm-lt-threshold}
+Under the same hypotheses and the same normalization, the two full contravariant lattices in \eqref{eq-lt-comparison-intro} satisfy
+\[
+ M_{\dR}=M_{\mathrm{const}}
+ \quad\Longleftrightarrow\quad e\le p.
+\]
+The equivalent assertion holds for their covariant duals. The criterion is independent of the residue degree and of the coefficients of an Eisenstein equation for $\pi$.
+\end{mainthm}
+
+\begin{corollary}\label{cor-lt-counterexample}
+For every prime $p$, the Eisenstein extension
+\[
+ A=\ZZ_p[\pi],\qquad \pi^{p+1}=p,
+\]
+has $\alpha(A)=0$ but unequal full integral de Rham and special-fibre lattices. The first possible absolute ramification index for this inequality is $p+1$.
+\end{corollary}
+
+For each $i\in\{1,\ldots,f\}$, put
+\[
+ b_{i,j}=p^{i+(j-1)f},\qquad
+ S_{i,0}=0,\qquad S_{i,j}=\sum_{h=1}^j b_{i,h},\qquad
+ d_{i,j}=\max\{0,e-S_{i,j-1}-j b_{i,j}\}.
+\]
+Only finitely many $d_{i,j}$ are positive. By relative elementary exponents of lattices $L_0,L_1$ over a discrete valuation ring we mean the integers $a_h$ for which some basis $v_h$ of $L_0$ gives $L_1=\bigoplus_h A \pi^{a_h}v_h$.
+
+\begin{mainthm}[The complete relative position]\label{thm-lt-elementary-divisors}
+On the unramified factor whose comparison product has indices $n\equiv i\pmod f$, with $i=f$ representing the zero class, the nonzero relative elementary exponents of the two covariant lattices are
+\[
+             -d_{i,j},\quad d_{i,j}\qquad(d_{i,j}>0),
+\]
+each with its displayed multiplicity. All other exponents are zero, making $e$ exponents on that factor. The full comparison has the union of these multisets over $i=1,\ldots,f$ and therefore $ef$ exponents. The same multiset gives the contravariant comparison. The formula holds for every Eisenstein equation and every prime, including $2$.
+\end{mainthm}
+
+
+\begin{corollary}[Sharp containment in both directions]\label{cor-lt-sharp-containments}
+Put $\delta=\max\{0,e-p\}$. For the two contravariant lattices in~\eqref{eq-lt-comparison-intro},
+\[
+ \min\{a\geq0:\pi^aM_{\dR}\subseteq M_{\mathrm{const}}\}
+ =\min\{a\geq0:\pi^aM_{\mathrm{const}}\subseteq M_{\dR}\}
+ =\delta.
+\]
+The same equalities hold for their covariant duals. In particular each lattice contains $p$ times the other, and they are equal exactly when $e\leq p$.
+\end{corollary}
+
+These results answer different parts of Grothendieck's question. The tangent lattice is always the expected integral line. The full crystal carries more integral information, and that information first changes at ramification $p+1$. In particular, a calculation of the Hodge quotient alone cannot decide equality of the full lattices. The assertion at $e=p$ is included, and the examples in Section~\ref{sec-lt-examples} show the change directly for $p=2$.
+
+\paragraph{Published inputs and the calculation here.}
+The general classification of $p$-divisible groups by windows and the evaluation of their crystals are known theorems. We use \citet[Remark~6.3 and Corollary~6.7, pp.~2245--2248; Proposition~7.1, pp.~2248--2249]{Lau}, in the version valid also at $p=2$. The comparison underlying that proposition is Theorem~7.2, pp.~2249--2254. We use \citet[Lemma~1 and Theorem~1, pp.~381--383, and the criterion following Theorem~1 on p.~383]{LubinTate} to identify the group of the explicit window with the Lubin--Tate group. These results, including perfect-field Dieudonn\'e theory and its duality conventions, are inputs. The explicit comparison product, its effect on the tangent quotient, and the coefficient calculation giving the exact threshold are proved here. No priority claim is made.
+
+\paragraph{Related integral comparisons.}
+The surrounding classification theory addresses several kinds of integral lattice. \citet[Theorem~(0.1), p.~442]{KisinRen} classify Galois-stable $\OO_L$-lattices in $L$-crystalline representations by analytic $(\varphi_q,\Gamma)$-modules under their Lubin--Tate extension hypotheses. \citet[Theorem~1 and introduction, author-version pp.~2--3]{CaisLau} give, for $p>2$ and cyclotomic base fields, a classification of $p$-divisible groups that also recovers their Dieudonn\'e crystals by a Frobenius base change. Their explanation of that base change is closely related to the distinction between $Q$ and $Q^{(\sigma)}$ used here.
+
+Prismatic formulations extend the representation-theoretic setting. \citet[Theorem~1.3, pp.~788--789]{Marks} identifies Laurent $F$-crystals on the $L$-typical prismatic site of a bounded formal $\OO_L$-scheme with $\OO_L$-local systems on its generic fibre. \citet[Theorem~1.5, version~2, p.~2]{Pham} identifies the corresponding prismatic $F$-crystals with lattices in $E$-crystalline representations. More specifically, \citet[Proposition~3.1.13, pp.~18--19, and Proposition~3.2.1, p.~23]{SchneiderVenjakob} compute elementary divisors over an analytic period algebra and the determinant of a Galois--crystalline comparison relative to a Wach-module lattice. The two lattices in Theorem~\ref{thm-lt-threshold} are instead the de Rham evaluation and the scalar extension of a fixed special-fibre lattice under their normalized comparison. The cited results provide context for that distinction; the proof inputs remain the window and crystalline theorems of Lau and the characterization of Lubin--Tate groups stated above.
+
+\paragraph{Known inputs and conclusions proved here.}
+\begin{center}\small
+\begin{tabular}{@{}p{.30\linewidth}p{.62\linewidth}@{}}
+\toprule
+Result & Credit and role\\\midrule
+Formal complex multiplication & Lubin--Tate, Lemma~1 and the criterion following Theorem~1: existence and recognition of the formal group.\\
+Windows and crystals & Lau, Remark~6.3, Corollary~6.7 and Proposition~7.1: the all-prime classification and filtered crystalline evaluation.\\
+Symmetric-function identities & Macdonald, I.5, (5.4) and (5.12): determinant and tableau expressions used in the first matrix proof.\\
+Theorems~\ref{thm-lt-tangent}--\ref{thm-lt-elementary-divisors} & The normalized tangent equality, exact integral threshold and complete paired exponents are proved here, with both matrix proofs.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Proof overview}\label{sec-lt-proof-overview}
+There are two copies of $A$: one acts by endomorphisms, and the other is the base ring. Keeping their uniformizers separate, the window has one factor $\pi_{\act}-u$ and is trivial on the other unramified factors. Lau's crystalline module is its Frobenius pullback. This is why the comparison product begins with $u^p/\pi_{\act}$, which places its integral boundary at $e=p$. On the tangent quotient the two copies of $A$ are multiplied together, and every factor becomes a unit. In the full tensor product, however, when $e>p$ the coefficient of $\pi_{\act}^{e-1}$ has valuation $p-e$. A bound on every remaining term shows that this coefficient cannot cancel, even for an arbitrary Eisenstein equation and arbitrary residue degree.
+
+To find every elementary divisor, we first discard the integral-unit tail of each product. Multiplication by $p$ then makes both the product and its inverse integral. Modulo $p$, the Eisenstein tensor algebra becomes a truncated polynomial algebra, so its coefficients disappear from the question. For the product, strict convexity of the valuations of elementary symmetric functions controls every minor. For the inverse, the corresponding minors are skew Schur polynomials; a rectangle contained in every relevant tableau supplies the lower bound, and a single tableau attains it. Smith reduction modulo $p$ records precisely the negative exponents, and the inverse supplies the positive ones. The formal $A$-module hypothesis gives the rank-one product, while the residue degree selects its Frobenius-index subsequences. No bound on ramification and no restriction on the prime is used. A second matrix proof in Section~\ref{sec-lt-bezout} explains the symmetry of the exponents by a normal form for two direct summands modulo $p$, and computes their separation through a B\'ezout matrix.
+
+\section{The two actions and the integral dual}\label{sec-lt-normalization}
+
+We separate the two $A$-actions in order to identify exactly which quotient defines the tangent lattice. Write
+\[
+ a=\pi_{\act},\qquad b=\pi_{\base},\qquad
+ R=A_{\act}\otimes_{\ZZ_p}A_{\base}.
+\]
+The subscript records an action, not a different local field. The multiplication map is
+\begin{equation}\label{eq-lt-mu}
+ \mu:R\longrightarrow A,\qquad x\otimes y\longmapsto xy.
+\end{equation}
+The constant covariant module is $L\otimes_{\ZZ_p}A$. Its identity quotient is
+\begin{equation}\label{eq-lt-constant-quotient}
+ (L\otimes_{\ZZ_p}A)\otimes_{R,\mu}A=L.
+\end{equation}
+After inverting $p$, this is the rational line used in \eqref{eq-lt-alpha}.
+
+The tensor duality in these formulas is literal. The perfect pairing
+\[
+ \Omega\times L\longrightarrow\ZZ_p
+\]
+extends to perfect pairings over $W$ and over $A_{\base}$. In particular, the covariant special module is $L\otimes_{\ZZ_p}W$, and the two full contravariant lattices are equal if and only if their perfect $A_{\base}$-duals are equal. This permits us to compute throughout with the covariant window.
+
+For clarity, the different explains why the choice of dual cannot be suppressed. Under the trace pairing, the $\ZZ_p$-dual of $A$ is the inverse different
+\[
+ A^\vee=\{x\in K:\operatorname{Tr}_{K/\QQ_p}(xA)\subseteq\ZZ_p\}
+       =\mathfrak D_{A/\ZZ_p}^{-1}.
+\]
+This is the trace-dual lattice and the definition of the inverse different in \citet[Chapter~III, Section~2, Proposition~4, p.~49; Section~3, p.~50]{Serre}.
+Thus an $A$-basis of $\Omega$ does not identify its $\ZZ_p$-dual with $A$ by the same pairing. On the other hand, the ordinary cotangent dual of the tangent $A$-line $L$ is $\Hom_A(L,A)$. The proof will use \eqref{eq-lt-alpha} and \eqref{eq-lt-constant-quotient} directly, so no change between these duals is implicit.
+
+Let $e_i$, for $i\in\ZZ/f\ZZ$, be the unramified idempotents of $A_{\act}\otimes_{\ZZ_p}W$. Choose their indexing so that $e_0$ is the identity factor and Witt Frobenius on the second factor satisfies
+\begin{equation}\label{eq-lt-idempotents}
+ \sigma(e_i)=e_{i-1}.
+\end{equation}
+They extend to all the tensor algebras below. The multiplication map kills $e_i$ for $i\ne0$ and sends $e_0$ to one. In particular, it is only after applying $\mu$ that the symbols $a$ and $b$ may be identified.
+
+\section{A window for the Lubin--Tate group}\label{sec-lt-window}
+
+We construct the integral window and verify that its group is the specified Lubin--Tate group. Let $E(u)$ be an Eisenstein equation for $\pi$ over $W$, multiplied by a $W$-unit so that its constant term is $p$. Write
+\begin{equation}\label{eq-lt-E}
+ E(u)=p+\sum_{j=1}^{e-1}pc_j u^j+c_eu^e,
+ \qquad c_j\in W,\quad c_e\in W^\times.
+\end{equation}
+Set $\mathfrak S=W[[u]]$ and extend Witt Frobenius by $\sigma(u)=u^p$. On
+\[
+ \Lambda=A_{\act}\otimes_{\ZZ_p}\mathfrak S
+\]
+it acts as the identity on $A_{\act}$. Define
+\begin{equation}\label{eq-lt-z}
+ z(u)=1-e_0+e_0(a-u),\qquad z_0=1-e_0+e_0a.
+\end{equation}
+In the identity factor $E(a)=0$, so $a-u$ divides $E(u)$. On the other factors $z=1$. Hence
+\begin{equation}\label{eq-lt-Eoverz}
+ E(u)/z(u)\in\Lambda.
+\end{equation}
+
+Take
+\[
+ Q=L\otimes_{\ZZ_p}\mathfrak S.
+\]
+It is free of rank $ef$ over $\mathfrak S$ and invertible over $\Lambda$. The canonical tensor identification
+\[
+ Q^{(\sigma)}=\mathfrak S\otimes_{\sigma,\mathfrak S}Q
+       \simeq L\otimes_{\ZZ_p}\mathfrak S
+\]
+is $s\otimes(\ell\otimes t)\mapsto\ell\otimes s\sigma(t)$. Define the linear map
+\begin{equation}\label{eq-lt-phi}
+ \varphi:Q\longrightarrow Q^{(\sigma)},\qquad x\longmapsto z(u)x.
+\end{equation}
+It is injective. Its cokernel is killed by $E$, since multiplication by $E/z$ is a complementary map, and it is the free rank-one $A$-module $L$. Indeed, the nonidentity factors vanish in the quotient, while the identity factor is quotiented by $a-u$. The quotient identifies the endomorphism action with the base action. These are the conditions for this pair to be a Breuil window.
+
+For this choice of $\sigma$, the hypotheses in \citet[Remark~6.3]{Lau} hold. His Corollary~6.7 consequently associates a $p$-divisible group to \eqref{eq-lt-phi} for every prime, including $2$. We now check which group it is; the classification alone would not identify an arbitrarily chosen window with $G$.
+
+\begin{lemma}\label{lem-lt-LT-identification}
+The group of \eqref{eq-lt-phi} is a one-dimensional Lubin--Tate formal $A$-module for $\pi$. Its special covariant lattice is $L\otimes_{\ZZ_p}W$ with the tensor-dual normalization of Section~\ref{sec-lt-normalization}.
+\end{lemma}
+
+\begin{proof}
+The height is $ef$, the rank of $Q$, and the tangent quotient has rank one. The action of $A$ on that quotient is its structural action, by the description of the cokernel above. At $u=0$, the covariant Frobenius provided by Lau's comparison is
+\begin{equation}\label{eq-lt-F0}
+ F_0=\sigma(p/z_0)\,\sigma.
+\end{equation}
+In a full cycle the unramified factors of $z_0$ multiply to $a$. Since $\sigma^f$ is the identity on $W$, it follows that
+\[
+ F_0^f=p^f/a,\qquad V_0^f=a.
+\]
+Here $F_0V_0=p$, and the second formula uses the covariant convention. In that convention Verschiebung is the operator induced by the group Frobenius. Equivalently, on the contravariant module the full-cycle Frobenius is $a$. This has positive slope $1/(ef)$, so the special group is connected. The $p$-divisible group over the complete local ring $A$ is therefore formal. Its tangent rank is one, so it has one formal parameter.
+
+The equality $V_0^f=a$ and the faithfulness of perfect-field Dieudonn\'e theory identify $[\pi]$ on the special formal group with $q$-power Frobenius. In a formal parameter its reduction is $T^q$. Its derivative is $\pi$, since the $A$-action on the tangent line is structural. The criterion immediately following \citet[Theorem~1, p.~383]{LubinTate} now identifies the formal group with a Lubin--Tate group for $\pi$.
+
+The pairing between $L$ and $\Omega$ gives its contravariant special lattice $\Omega\otimes_{\ZZ_p}W$. In these tensor coordinates its Frobenius is $\sigma(z_0)\sigma$, so the cyclic normalization in \eqref{eq-lt-omega} is exactly the one just calculated. The identity factor is $\Omega$ itself, and the other factors are identified by integral invertible arrows. No multiplication of $\Omega$ by a power of $\pi$ enters this construction. Finally, the integral isomorphisms between the Lubin--Tate groups for $\pi$ act on their normalized lines by $A$-units \citep[Lemma~1 and Theorem~1, pp.~381--383]{LubinTate}. Transporting the calculation to the chosen $G$ thus preserves both the tangent exponent and equality of the full lattices.
+\end{proof}
+
+\begin{remark}[The identity factor and Frobenius pullback]\label{rem-lt-identity-factor}
+With $\sigma(e_i)=e_{i-1}$, the formula $\sigma(z_0)\sigma$ has its noninvertible arrow from $e_0$ to $e_{-1}$. Its Hodge line is on the identity factor. In cote~8, scan~44, the displayed coefficient of Frobenius and the inserted Hodge-filtration note use different input and output indices. The latter agrees with the Frobenius-pullback convention of Lau's Proposition~7.1 used here. We use $\Omega=e_0M_0$, as in the identity-factor construction on scan~36, throughout. More explicitly, put $F_{\mathrm{sp}}=\sigma(z_0)\sigma$. For $1\leq j<f$ the maps
+\[
+ T_j=a^{-1}F_{\mathrm{sp}}^j:e_0M_0\longrightarrow e_{-j}M_0
+\]
+are integral $A$-linear isomorphisms: each composite has passed through the single $a$-step exactly once. In tensor coordinates $T_j(e_0(\omega\otimes1))=e_{-j}(\omega\otimes1)$. The division by $a$ cancels the factor already in the transition and does not replace $\Omega$ by $a^{-1}\Omega$. Moving a coefficient past $\sigma$ is a semilinear Frobenius twist, not a $W$-linear permutation fixing the identity embedding. On the tensor presentation the twist $1\otimes\sigma$ fixes $\Omega\otimes1$; it introduces no power of $\pi$ into this reference lattice.
+\end{remark}
+
+Let $S$ be the $p$-adic completion of the divided-power envelope of $(E)$ in $\mathfrak S$, with divided powers compatible with the canonical ones on $(p)$. It has evaluation maps
+\[
+ S\longrightarrow W,\quad u\longmapsto0,
+ \qquad
+ S\longrightarrow A,\quad u\longmapsto b.
+\]
+The first is allowed because $E(0)=p$; the second because $E(b)=0$. Lau's Proposition~7.1 gives the following formulas, with their integral meaning:
+\begin{equation}\label{eq-lt-P-F}
+ P=S\otimes_{\mathfrak S}Q^{(\sigma)},\qquad
+ F=B(u)\sigma,\qquad B(u)=\sigma\bigl(E(u)/z(u)\bigr).
+\end{equation}
+The Hodge submodule is generated by $\varphi(Q)$ and the kernel of $S\to A$. In particular,
+\begin{equation}\label{eq-lt-Lie}
+ P_A=L\otimes_{\ZZ_p}A,
+ \qquad \Lie(G)=P_A/z(b)P_A=L,
+\end{equation}
+where the final quotient is \eqref{eq-lt-constant-quotient}. Notice the Frobenius pullback $Q^{(\sigma)}$ in \eqref{eq-lt-P-F}. The linear window map \eqref{eq-lt-phi} and the semilinear crystalline Frobenius are different maps; the first Frobenius pullback is responsible for the first exponent $p$ in the comparison below.
+
+\section{The normalized crystalline comparison}\label{sec-lt-comparison}
+
+We construct the comparison by a convergent Frobenius product and prove its normalization and uniqueness. Set
+\begin{equation}\label{eq-lt-HU}
+ H(u)=E(u)/p,\qquad U(u)=z(u)/z_0=1-e_0u/a.
+\end{equation}
+These expressions are considered after $p$ is inverted. We will prove that
+\begin{equation}\label{eq-lt-C}
+ C(u)=\prod_{n\ge1}\frac{\sigma^n(U(u))}{\sigma^n(H(u))}
+\end{equation}
+is an invertible element of $(A_{\act}\otimes_{\ZZ_p}S)[1/p]$. It will give the comparison from the covariant crystal to its constant special module. Thus the contravariant comparison has the dual orientation.
+
+\begin{lemma}[Convergence in the divided-power envelope]\label{lem-lt-convergence}
+The product \eqref{eq-lt-C} and its inverse converge with bounded denominators in $(A_{\act}\otimes_{\ZZ_p}S)[1/p]$. Its $n$th numerator factor is
+\begin{equation}\label{eq-lt-numerator-factor}
+ 1-e_{-n}u^{p^n}/a.
+\end{equation}
+The value of the product at $u=0$ is one.
+\end{lemma}
+
+\begin{proof}
+The divided-power description gives $u^{em}/m!\in S$ for every $m\ge0$; see \citet[Remark~7.11, p.~2254]{Lau}. One can also see this from \eqref{eq-lt-E}: $u^e$ belongs to the ideal generated by $E$ and $p$, which carries the divided powers. Consequently, for integers $N,r\ge0$,
+\begin{equation}\label{eq-lt-PD-estimate}
+ \frac{u^N}{p^r}\in
+ p^{v_p(\lfloor N/e\rfloor!)-r}S.
+\end{equation}
+In particular, $u$ is topologically nilpotent in $S$.
+
+Equation~\eqref{eq-lt-numerator-factor} follows from \eqref{eq-lt-idempotents}. Since $a^{-1}\in p^{-1}A_{\act}$, its deviation from one tends to zero $p$-adically by \eqref{eq-lt-PD-estimate}. Each element $T_n=u^{p^n}/a$ is itself topologically nilpotent after $p$ is inverted. Indeed, $a^e=p$ times an $A_{\act}$-unit, so
+\begin{equation}\label{eq-lt-T-powers}
+ T_n^{em}\in
+ p^{v_p((p^nm)!)-m}(A_{\act}\otimes_{\ZZ_p}S).
+\end{equation}
+The exponent tends to infinity: by Legendre's formula it is
+$(p^n/(p-1)-1)m+O(\log m)$, with positive linear coefficient for $n\ge1$. The finitely many remaining residue classes of powers modulo $e$ do not change this conclusion. Thus \eqref{eq-lt-numerator-factor} has an inverse given by its geometric series. The series has a bounded denominator because its terms tend to zero in a fixed integral lattice after multiplication by a sufficiently large power of $p$.
+
+For the denominator, \eqref{eq-lt-E} gives
+\begin{equation}\label{eq-lt-denom-factor}
+ \sigma^n(H(u))
+ =1+\sum_{j=1}^{e-1}\sigma^n(c_j)u^{jp^n}
+    +\sigma^n(c_e)u^{ep^n}/p.
+\end{equation}
+Each nonconstant term is topologically nilpotent. For the last one, the $m$th power lies in
+$p^{v_p((p^nm)!)-m}S$, again tending to zero. The other terms are powers of $u$. A finite sum of commuting topologically nilpotent elements is topologically nilpotent; this follows by expanding a high power and applying the multinomial formula. Hence each factor in \eqref{eq-lt-denom-factor} is an $S$-unit. Its deviation from one tends to zero as $n\to\infty$, by \eqref{eq-lt-PD-estimate}.
+
+All but finitely many numerator factors, their inverses, and the denominator factors belong to $1+p^m(A_{\act}\otimes S)$ for arbitrarily large $m$. The finite initial product and its inverse each have a bounded denominator. Completeness then proves convergence of both infinite products with a bounded denominator. Finally every factor has value one at $u=0$.
+\end{proof}
+
+\begin{proposition}\label{prop-lt-comparison}
+Multiplication by $C(u)$ is the normalized covariant rational crystalline comparison. In particular it carries the integral de Rham lattice to
+\begin{equation}\label{eq-lt-transported}
+ C(b)(L\otimes_{\ZZ_p}A)
+\end{equation}
+inside the constant rational module.
+\end{proposition}
+
+\begin{proof}
+Shifting the product indices in \eqref{eq-lt-C} gives
+\begin{equation}\label{eq-lt-functional}
+ \frac{C}{\sigma(C)}=\frac{\sigma(U)}{\sigma(H)}.
+\end{equation}
+Together with \eqref{eq-lt-P-F} and \eqref{eq-lt-F0}, this is exactly
+\begin{equation}\label{eq-lt-F-compatible}
+ C(u)B(u)=B_0\sigma(C(u)),\qquad B_0=\sigma(p/z_0).
+\end{equation}
+Thus the map is $A_{\act}$-linear, Frobenius-compatible, and equal to the identity at $u=0$.
+
+These conditions determine it uniquely. The source and target are invertible modules over the same coefficient tensor algebra. The ratio of two such maps is multiplication by a unit $T(u)$ satisfying
+\[
+ T(u)=\sigma(T(u)),\qquad T(0)=1.
+\]
+The divided-power algebra embeds after inversion of $p$ in $K_0[[u]]$, where $K_0=\operatorname{Frac}(W)$; see \citet[Proposition~7.5, pp.~2250--2251]{Lau}. The same embedding holds after tensoring with $A_{\act}$. A first nonzero coefficient of positive degree in $T-1$ cannot equal its Frobenius transform: the latter first has that degree multiplied by $p$. Hence $T=1$.
+
+For completeness this identification respects the connection as well. Transport the crystalline connection by $C$ to the constant rank-one module over the coefficient tensor algebra. Its difference from the constant connection is a scalar one-form $\Gamma(u)\,du$, because it commutes with the $A$-action. Frobenius horizontality and \eqref{eq-lt-F-compatible} give
+\[
+ \Gamma(u)=p u^{p-1}\sigma(\Gamma(u)).
+\]
+Inside the formal power-series algebra a first nonzero term of degree $r\ge0$ on the left would have degree $pr+p-1>r$ on the right. Thus $\Gamma=0$. The comparison is therefore the normalized crystalline one, not merely a comparison of abstract rational modules. Evaluating it at $u=b$ gives \eqref{eq-lt-transported}.
+\end{proof}
+
+The convergence assertion is on the divided-power algebra and at the de Rham evaluation. It does not require a quotient of infinite products to be invertible on every point of the open $p$-adic unit disc. This distinction is useful because individual numerator factors can have zeros elsewhere on that disc.
+
+\section{The tangent quotient at every ramification index}\label{sec-lt-tangent}
+
+We apply the multiplication quotient to the comparison product and show that its scalar is always a unit. To avoid ambiguity about Frobenius on the variable, let $E^{[n]}$ denote the polynomial obtained by applying Witt Frobenius $n$ times to its coefficients only. Then
+\begin{equation}\label{eq-lt-delta}
+ \Delta=\prod_{n\ge1}\frac{E^{[n]}(b^{p^n})}{p}
+       \in A_{\base}^\times.
+\end{equation}
+Indeed, its $n$th factor is
+\begin{equation}\label{eq-lt-delta-expand}
+ 1+\sum_{j=1}^{e-1}\sigma^n(c_j)b^{jp^n}
+   +\sigma^n(c_e)b^{ep^n}/p.
+\end{equation}
+Every nonconstant term has positive $b$-valuation. The last has valuation $e(p^n-1)>0$, and all these valuations tend to infinity. The product therefore converges to an $A$-unit for every $e$ and $f$.
+
+Set
+\begin{equation}\label{eq-lt-N}
+ N=\prod_{n\ge1}(1-e_{-n}b^{p^n}/a).
+\end{equation}
+By Proposition~\ref{prop-lt-comparison}, the evaluated comparison is
+\begin{equation}\label{eq-lt-C-b}
+ C(b)=\Delta^{-1}N.
+\end{equation}
+The product converges in the finite-dimensional $K$-algebra $R[1/p]$. The quotient map $\mu$ sends the $n$th numerator factor to one unless $f\mid n$. If $f\mid n$, it sends that factor to $1-\pi^{p^n-1}$. Hence
+\begin{equation}\label{eq-lt-tangent-product}
+ \mu(N)=\prod_{m\ge1}(1-\pi^{q^m-1})\in A^\times.
+\end{equation}
+The exponents are positive and tend to infinity, including when $p=2$ and $f=1$.
+
+\begin{proof}[Proof of Theorem~\ref{thm-lt-tangent}]
+The kernel of the rational multiplication quotient is preserved by $C(b)$, since the comparison is linear over the commutative algebra $R[1/p]$. Equations~\eqref{eq-lt-Lie}, \eqref{eq-lt-transported}, and \eqref{eq-lt-constant-quotient} therefore identify the transported tangent lattice with
+\[
+ t_G=\mu(C(b))L.
+\]
+Equations~\eqref{eq-lt-delta} and \eqref{eq-lt-tangent-product} show that its scalar is an $A$-unit. Thus $t_G=L=\Omega^\vee$, proving $\alpha(A)=0$.
+\end{proof}
+
+No divided powers on $\pi A$ have been used. The divided-power envelope $S$ in the comparison is a different ring and is available at every ramification index. This is why the argument for the tangent lattice has no small-ramification restriction.
+
+\section{The exact threshold for the full lattice}\label{sec-lt-threshold}
+
+We now test integrality in the full tensor product and isolate a coefficient that detects every case $e>p$. Choose an $A_{\act}$-generator of $L$. The two covariant lattices become $C(b)R$ and $R$ in $R[1/p]$. Consequently
+\begin{equation}\label{eq-lt-unit-test}
+ C(b)R=R
+ \quad\Longleftrightarrow\quad C(b)\in R^\times
+ \quad\Longleftrightarrow\quad N\in R^\times,
+\end{equation}
+where the last equivalence uses the $A_{\base}$-unit \eqref{eq-lt-delta}. The tensor ring $R$ itself occurs in this test; replacing it by its normalization could discard the integral obstruction.
+
+\begin{lemma}\label{lem-lt-sufficiency}
+If $e\le p$, then $N\in R^\times$.
+\end{lemma}
+
+\begin{proof}
+For every $n\ge1$,
+\begin{equation}\label{eq-lt-split-integral}
+ \frac{b^{p^n}}a=\frac{b^{p^n}}p\frac pa.
+\end{equation}
+The second factor belongs to $A_{\act}$. The first belongs to $A_{\base}$ because $p^n\ge p\ge e$. Thus the product is integral in $R$.
+
+Both $a$ and $b$ belong to the Jacobson radical of $R$. In fact, $R$ is finite over the local ring $A_{\base}$, so every maximal ideal lies over $(b)$. The relation $a^e=p$ times an $A_{\act}$-unit makes $a$ nilpotent modulo $b$. If $p^n>e$, the first factor in \eqref{eq-lt-split-integral} lies in $bA_{\base}$. If $p^n=e$, the assumptions force $n=1$ and $e=p\ge2$, and then $p/a$ lies in $aA_{\act}$. Thus $b^{p^n}/a$ belongs to the Jacobson radical in either case. Each factor of \eqref{eq-lt-N} is consequently an $R$-unit.
+
+The valuations of $b^{p^n}/p$ tend to infinity. The product of these units and its inverse converge in the finite, $b$-adically complete algebra $R$. Therefore $N\in R^\times$. This proves the endpoint $e=p$ as well.
+\end{proof}
+
+For the converse, assume $e>p$ and project to the factor
+\[
+ R_*=e_{-1}R.
+\]
+It is $A_{\act}\otimes_{W,\tau}A_{\base}$ for one Frobenius automorphism $\tau$ of $W$. As an $A_{\base}$-module it is free with basis
+\begin{equation}\label{eq-lt-acting-basis}
+ 1,a,a^2,\ldots,a^{e-1}.
+\end{equation}
+The twist applies a valuation-preserving automorphism to the coefficients of $E$ and preserves the unit property of its leading coefficient. We write $\widetilde c_j$ for their images. Let
+\[
+ \ell:R_*[1/p]\longrightarrow K
+\]
+select the coefficient of $a^{e-1}$ in \eqref{eq-lt-acting-basis}. It is a continuous $K$-linear map. In this factor the numerator is
+\begin{equation}\label{eq-lt-Nstar}
+ N_* =\prod_{n\in\mathcal S_f}(1-b^{p^n}/a),
+ \qquad \mathcal S_f=\{1,1+f,1+2f,\ldots\}.
+\end{equation}
+Thus the factor with exponent $p$ occurs for every residue degree.
+
+\begin{lemma}[The noncancelling coefficient]\label{lem-lt-necessity}
+If $e>p$, then
+\begin{equation}\label{eq-lt-exact-valuation}
+ v_b\bigl(\ell(N_*)\bigr)=p-e<0.
+\end{equation}
+In particular $N_*\notin R_*$ and $N\notin R$.
+\end{lemma}
+
+\begin{proof}
+Since $e>p\ge2$, we have $e\ge3$ and $\ell(1)=0$. Dividing the Eisenstein equation for $a$ by $pa$ gives
+\begin{equation}\label{eq-lt-ainverse}
+ a^{-1}=-\sum_{j=1}^{e-1}\widetilde c_j a^{j-1}
+          -\frac{\widetilde c_e}{p}a^{e-1}.
+\end{equation}
+The contribution of the first nonconstant term in \eqref{eq-lt-Nstar} is therefore
+\begin{equation}\label{eq-lt-lead}
+ \ell(-b^p/a)=\widetilde c_e b^p/p,
+ \qquad v_b\bigl(\ell(-b^p/a)\bigr)=p-e.
+\end{equation}
+It remains to bound all other terms; the first factor being nonintegral alone would not exclude cancellation by the tail.
+
+For an integer $r\ge1$, put $h=\lceil r/e\rceil$. The element $p^ha^{-r}$ belongs to $A_{\act}$, because its $a$-valuation is $eh-r\ge0$. Expand it in the integral $W$-basis $1,a,\ldots,a^{e-1}$ and then apply the chosen embedding of $W$ into $A_{\base}$. Its coefficients remain integral. Hence
+\begin{equation}\label{eq-lt-coeff-bound}
+ v_b\bigl(\ell(a^{-r})\bigr)\ge-e\lceil r/e\rceil.
+\end{equation}
+
+A nonempty finite subset $I\subset\mathcal S_f$ contributes the term
+\[
+ (-1)^r b^{s(I)}a^{-r},\qquad
+ r=|I|,\qquad s(I)=\sum_{n\in I}p^n.
+\]
+Its selected coefficient has valuation at least
+\begin{equation}\label{eq-lt-term-bound}
+ s(I)-e\lceil r/e\rceil.
+\end{equation}
+The subset $I=\{1\}$ is the term in \eqref{eq-lt-lead}. If $r=1$ and $I\ne\{1\}$, its index is at least two, so \eqref{eq-lt-term-bound} is at least $p^2-e>p-e$. If $r\ge2$, use
+\[
+ e\bigl(\lceil r/e\rceil-1\bigr)\le r-1
+\]
+to obtain
+\begin{align}\label{eq-lt-strict-bound}
+ s(I)-e\lceil r/e\rceil-(p-e)
+ &\ge s(I)-p-(r-1)\notag\\
+ &\ge(p-1)(r-1)>0.
+\end{align}
+Here every summand in $s(I)$ is at least $p$. The estimate also applies to arbitrarily large $r$ and does not require the lower Eisenstein coefficients to vanish.
+
+In each finite partial product containing the first factor, all other contributions to $\ell$ thus lie in $b^{p-e+1}A$. The partial products converge in $R_*[1/p]$, and $\ell$ is continuous. Since $b^{p-e+1}A$ is closed in $K$, we obtain
+\[
+ \ell(N_*)=\widetilde c_e b^p/p+z,
+ \qquad v_b(z)\ge p-e+1.
+\]
+The leading coefficient is a unit times $b^p/p$. The ultrametric inequality proves \eqref{eq-lt-exact-valuation}. Membership in $R_*$ would require every coefficient in \eqref{eq-lt-acting-basis} to be integral, so $N_*\notin R_*$. Projection of $R$ lands in $R_*$, giving $N\notin R$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-lt-threshold} and Corollary~\ref{cor-lt-counterexample}]
+For $e\le p$, Lemma~\ref{lem-lt-sufficiency} and \eqref{eq-lt-unit-test} give equality of the covariant lattices. For $e>p$, Lemma~\ref{lem-lt-necessity} shows that $N$ is not even integral, so it cannot be a unit; the lattices are unequal. Perfect $A_{\base}$-duality gives the stated contravariant equivalence. This proves the theorem for all residue degrees and all Eisenstein coefficients. The ring in the corollary is Eisenstein of absolute ramification $p+1$, so the theorem gives inequality and Theorem~\ref{thm-lt-tangent} gives $\alpha=0$.
+\end{proof}
+
+\section{All elementary divisors of the comparison}
+\label{sec-lt-elementary-divisors}
+
+The two containment exponents record only the largest elementary divisor in each direction. We now compute the complete relative position, including its dependence on the residue degree. All valuations in this section are normalized by $v(b)=1$ on the base ring $A$.
+
+\subsection{The extremal coefficients in both directions}
+
+The complete list also has a direct coefficient-level counterpart. This records more than the extremal Smith exponents: it identifies a specific power-basis coefficient attaining each denominator. On the residue component $B_i=A_{\base}[t]/E_i(t)$, write $\beta_i=p^i$ and
+\begin{equation}\label{eq-lt-component-product}
+ g_i=\prod_{r\geq0}(1-b^{p^{i+fr}}/t).
+\end{equation}
+Here $t$ is the acting uniformizer and $b$ the base uniformizer; $E_i$ is the monic Frobenius-twisted Eisenstein equation. The scalar denominator of the crystalline comparison is an integral unit, so these coefficients give the exact containment exponents for the comparison as well.
+
+\begin{lemma}\label{lem-lt-component-inverse}
+In $B_i[1/p]$, for every integer $m\geq1$,
+\begin{equation}\label{eq-lt-component-inversebound}
+ t^{-m}\in p^{-\lceil m/e\rceil} B_i.
+\end{equation}
+If $E_i(t)=t^e+a_{e-1}t^{e-1}+\cdots+a_0$, then
+\begin{equation}\label{eq-lt-component-leading}
+ [t^{e-1}]t^{-1}=-a_0^{-1},\qquad v_K(a_0)=e.
+\end{equation}
+The brackets denote the coefficient in the displayed power basis.
+\end{lemma}
+\begin{proof}
+The Eisenstein relation has the form $t^e=-pU(t)$, with $U(t)\in B_i^\times$. Its reduction modulo the maximal ideal $(b,t)$ is the nonzero constant $a_0/p$. Thus $pt^{-e}$ is integral and invertible. Multiplying an appropriate power of this unit by a nonnegative power of $t$ proves~\eqref{eq-lt-component-inversebound}. Dividing the Eisenstein equation by $a_0t$ gives
+\[
+ t^{-1}=-\frac{t^{e-1}+a_{e-1}t^{e-2}+\cdots+a_1}{a_0},
+\]
+which proves~\eqref{eq-lt-component-leading}.
+\end{proof}
+
+\begin{proposition}\label{prop-lt-component-coefficients}
+For each component, the least nonnegative integer $a$ making either $b^ag_i$ or $b^ag_i^{-1}$ integral is
+\[
+ \max\{0,e-\beta_i\}.
+\]
+When $e>\beta_i$, the coefficient of $t^{e-1}$ in each of $g_i$ and $g_i^{-1}$ has valuation exactly $\beta_i-e$, and every coefficient has valuation at least $\beta_i-e$.
+\end{proposition}
+\begin{proof}
+Write $\beta=\beta_i$. First suppose $e\leq \beta$. Every exponent $s=p^{i+fr}$ is at least $e$, so $b^s/p\in A$ and $b^s/t\in B_i$ by Lemma~\ref{lem-lt-component-inverse}. These ratios lie in the maximal ideal. The only boundary needing explanation is $s=e$: the formula for $t^{-1}$ reduces $b^e/t$ modulo $b$ to a scalar multiple of $t^{e-1}$. If $e>1$ that element is nilpotent; if $e=1$, the strict inequality $s\geq p\geq2$ applies instead. Thus every factor of~\eqref{eq-lt-component-product} is an integral unit. The infinite tails tend to one, proving $g_i,g_i^{-1}\in B_i^\times$.
+
+Now suppose $e>\beta$. In the expansion of $g_i$, a nonconstant monomial has the form $\pm b^s t^{-m}$, where $s$ is a sum of $m$ distinct exponents from~\eqref{eq-lt-component-product}. In the expansion of $g_i^{-1}$ the same form occurs, with repetitions allowed, by expanding every inverse factor as a geometric series. In both cases $s\geq\beta m$.
+
+By~\eqref{eq-lt-component-inversebound}, every power-basis coefficient of this monomial has valuation at least $s-e\lceil m/e\rceil$. Since
+\[
+ e\lceil m/e\rceil\leq m+e-1,
+\]
+this lower bound is at least
+\begin{equation}\label{eq-lt-component-bound}
+ (\beta-1)m-e+1.
+\end{equation}
+For $m\geq2$ it is strictly greater than $\beta-e$, because $\beta\geq2$. For $m=1$, the initial term is respectively $-b^\beta/t$ or $+b^\beta/t$; all later singleton exponents exceed $\beta$. The constant term is integral.
+
+These estimates also justify the infinite expansions. For fixed $m$, moving any selected exponent to infinity makes $s$ tend to infinity. As $m$ tends to infinity, the bound~\eqref{eq-lt-component-bound} tends to infinity. Therefore only finitely many terms can contribute below any prescribed valuation, and the sums converge coefficientwise in the complete finite free $A$-module after a fixed denominator is cleared.
+
+All coefficients consequently have valuation at least $\beta-e$. By~\eqref{eq-lt-component-leading}, the contribution of the initial term to the coefficient of $t^{e-1}$ has valuation exactly $\beta-e$. Every other contribution to that coefficient has strictly greater valuation. Cancellation is impossible, so the coefficient of $t^{e-1}$ in each full product has valuation exactly $\beta-e$. Multiplication by $b^{e-\beta}$ clears every coefficient, and any smaller nonnegative power fails to clear this one. This proves both assertions.
+\end{proof}
+
+
+\subsection{The valuations of all minors}
+
+We first prove the matrix calculation that supplies the additional elementary divisors. It is useful to separate the variables in the product from the Eisenstein equation.
+
+\begin{lemma}[Two Toeplitz matrices over a valued field]\label{lem-lt-toeplitz-valuations}
+Let $V$ be a discrete valuation ring with valuation $v$, let $c_1,\ldots,c_r\in V$ satisfy
+\[
+ 0<b_1=v(c_1)<\cdots<b_r=v(c_r),
+ \qquad S_j=b_1+\cdots+b_j,
+\]
+and let $e>r$. Define $a_m$ and $h_m$ by
+\[
+ \prod_{s=1}^r(1-c_s z)=\sum_{m=0}^r a_m z^m,
+ \qquad
+ \prod_{s=1}^r(1-c_s z)^{-1}=\sum_{m\geq0}h_m z^m.
+\]
+Set $a_m=0$ for $m>r$. Index rows and columns by $0,\ldots,e-1$ and put
+\[
+ P_{uv}=a_{e-u+v},\qquad H_{uv}=h_{e-u+v}.
+\]
+Both matrices have rank $r$. For $1\leq j\leq r$, the least valuation of a $j$-rowed minor of either matrix is $jS_j$. Their nonzero elementary exponents are consequently
+\[
+             \lambda_j=S_{j-1}+j b_j\qquad(1\leq j\leq r).
+\]
+\end{lemma}
+
+\begin{proof}
+The coefficient $a_m$ has valuation $S_m$ for $1\leq m\leq r$: its unique term of smallest valuation is $(-1)^m c_1\cdots c_m$. Consider rows $u_1<\cdots<u_j$ and columns $v_1<\cdots<v_j$ of $P$. Every nonzero term in its determinant has indices $m_s=e-u_s+v_{\sigma(s)}$ between $1$ and $r$. Their sum is at least $j^2$, because
+\[
+ e-u_s\geq j-s+1,\qquad v_s\geq s-1.
+\]
+The strictly increasing increments $S_m-S_{m-1}=b_m$ imply
+$\sum_s S_{m_s}\geq jS_j$ whenever $\sum_s m_s\geq j^2$. This follows by repeatedly replacing a pair of indices differing by at least two by two closer indices with the same sum; the sum of the $S$ values decreases strictly, and increasing any index increases its $S$ value. Thus every such minor has valuation at least $jS_j$.
+
+Take the last $j$ rows and first $j$ columns. Its entries are $a_{j-s+t}$, with $1\leq s,t\leq j$. The diagonal product has valuation $jS_j$. Every other nonzero permutation has the same total index $j^2$ but has unequal indices, so strict convexity gives larger valuation. The diagonal term cannot cancel, and this minor has valuation exactly $jS_j$. For $j=r$ it is nonzero. Only the last $r$ rows and first $r$ columns of $P$ can contain nonzero entries, so $P$ has rank $r$.
+
+For $H$ we use the skew Jacobi--Trudi identity and its tableau expansion \citep[Chapter~I, Section~5, equations~(5.4) and~(5.12), pp.~70 and~73]{Macdonald}. For clarity, the identity needed here says that
+\[
+ \det(h_{\lambda_s-\mu_t-s+t})_{s,t=1}^j
+\]
+is the sum of the monomials of semistandard tableaux of the skew diagram $\lambda/\mu$: rows are weakly increasing and columns strictly increasing, with entries in $\{1,\ldots,r\}$, and a box containing $a$ contributes $c_a$.
+
+For the selected minor of $H$, put $d_s=e-u_s$ and choose an integer $q$ large enough that
+\[
+ \lambda_s=d_s+s+q,\qquad \mu_s=s-v_s+q
+\]
+are nonnegative partitions. They are weakly decreasing because the $u_s$ and $v_s$ are strictly increasing. We have $\mu_s\leq\lambda_s$, and
+$\lambda_s-\mu_t-s+t=d_s+v_t$, so the determinant is the displayed skew-tableau polynomial. Its diagram has $j$ rows and contains at least $j$ columns meeting all these rows, since
+\[
+ \lambda_j-\mu_1=(e-u_j)+j-1+v_1\geq j.
+\]
+Each such column contributes a product of $j$ distinct $c$ variables, whose valuation is at least $S_j$. The remaining boxes have positive valuations. Every tableau monomial therefore has valuation at least $jS_j$, and the same bound holds for the minor. If $j>r$, no strictly increasing column of height $j$ is possible, so the minor is zero.
+
+For the last $j$ rows and first $j$ columns, the skew diagram is a $j$ by $j$ rectangle. Its unique tableau of least valuation has every box in row $s$ equal to $s$. Its monomial is $(c_1\cdots c_j)^j$, has coefficient one, and has valuation $jS_j$. Every different tableau has larger valuation. Hence this corner minor has valuation exactly $jS_j$ when $j\leq r$. This proves the rank and determinantal assertions for $H$. The valuations of successive determinantal divisors give
+\[
+ jS_j-(j-1)S_{j-1}=S_{j-1}+j b_j,
+\]
+which proves the elementary-exponent formula for both matrices.
+\end{proof}
+
+\begin{proposition}[A product in an Eisenstein tensor factor]\label{prop-lt-complete-component}
+Let $V$ be a complete discrete valuation ring with uniformizer $b$, let $v(p)=e$, and let
+\[
+ B=V[t]/E_*(t),\qquad
+ E_*(t)=t^e+p\sum_{m=0}^{e-1}u_mt^m,\qquad u_0\in V^\times.
+\]
+Suppose that the coefficients $u_m$ are integral, so that $t^e=pU(t)$ with $U(t)\in B^\times$. Let $c_j\in V$ have strictly increasing valuations $b_j\geq2$ tending to infinity, and suppose that $b_j\geq2^j$. Then the product
+\[
+                 g=\prod_{j\geq1}(1-c_j/t)
+\]
+and its inverse converge in $B[1/p]$. For $S_j=\sum_{h\leq j}b_h$, its nonzero relative elementary exponents are the pairs
+\[
+ \pm\max\{0,e-S_{j-1}-j b_j\}.
+\]
+In particular, their multiset depends only on these valuations and on $e$.
+\end{proposition}
+
+\begin{proof}
+The relation $t^e=pU(t)$ gives, for every $m\geq1$,
+\[
+                      t^{-m}\in p^{-\lceil m/e\rceil}B.
+\]
+Indeed, writing $a=\lceil m/e\rceil$, we have
+$p^a t^{-m}=t^{ea-m}U(t)^{-a}\in B$.
+The coefficients of a power series in $t^{-1}$ whose $m$th coefficient has valuation at least $mb_1$ therefore tend to zero, since
+$mb_1-e\lceil m/e\rceil$ tends to infinity. This proves the asserted convergence for the inverse of every finite product, and the infinite product and its inverse converge because $b_j\to\infty$.
+
+If $b_j\geq e$, then $c_j/t$ is integral. It lies in the Jacobson radical of $B$: for $e>1$ use
+$c_j/t=(c_j/p)t^{e-1}U^{-1}$ and the nilpotence of $t$ modulo the maximal ideal of $V$; for $e=1$ use $b_j\geq2$. Thus the factors with $b_j\geq e$ and their infinite product are integral units. They do not affect elementary divisors. Retain only the $r$ factors with $b_j<e$. The bound $b_j\geq2^j$ implies $r<e$. If $r=0$, the product is an integral unit and there is nothing to prove.
+
+For this finite product use the coefficients $a_m,h_m$ of Lemma~\ref{lem-lt-toeplitz-valuations}. We have
+\[
+ g=1+\sum_{m=1}^r a_m t^{-m},\qquad
+ g^{-1}=1+\sum_{m\geq1}h_m t^{-m}.
+\]
+The coefficient $h_m$ has valuation at least $mb_1$, since every monomial in it has degree $m$. For $m\geq e$, the bound
+\[
+ mb_1-e\lceil m/e\rceil\geq0
+\]
+shows that $h_mt^{-m}$ is integral; the integral tail converges. For $1\leq m<e$, multiplication by $p$ and the relation for $t^e$ give
+\[
+                   p t^{-m}=t^{e-m}U^{-1}.
+\]
+Consequently $pg$ and $pg^{-1}$ belong to $B$, and modulo $pB$ they act, up to multiplication by the integral unit $U^{-1}$, as
+\[
+ \sum_{m=1}^{e-1}a_m t^{e-m},\qquad
+ \sum_{m=1}^{e-1}h_m t^{e-m}
+\]
+on the algebra
+\[
+                    B/pB=(V/pV)[t]/t^e.
+\]
+Here $a_m=0$ for $m>r$. In the power basis the first matrix is the reduction of $P$ in Lemma~\ref{lem-lt-toeplitz-valuations}. The second is the reduction of $H$: its omitted entries have index $m\geq e$ and valuation at least $mb_1\geq e$, so they vanish modulo $p$.
+
+A matrix over $V$ and its reduction modulo $p$ determine the same elementary exponents strictly below $e=v(p)$. To see this, put the matrix in Smith form over $V$. Reduction replaces each diagonal factor $b^a$ by its image modulo $b^e$; the isomorphism class of its cokernel over $V/(b^e)$ records exactly $\min\{a,e\}$. Conversely these truncated exponents are invariants of the reduced matrix. Applying the lemma, the elementary exponents of $pg$ below $e$ are precisely
+\[
+                    \lambda_j=S_{j-1}+j b_j<e.
+\]
+Subtracting $e$ gives all negative exponents of $g$. The same calculation for $pg^{-1}$ gives exactly the same negative exponents of $g^{-1}$. Inverting a comparison negates all its elementary exponents, so these are precisely the positive exponents of $g$. All remaining exponents are zero. This proves the formula. It also ensures that the listed pairs fit in rank $e$; directly, $\lambda_j\geq j2^j\geq2j$, so $\lambda_j<e$ implies $2j<e$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-lt-elementary-divisors}]
+The decomposition by the unramified idempotents writes $R$ as $f$ finite free factors of rank $e$ over $A_{\base}$. The acting uniformizer on each factor satisfies a Frobenius-twisted Eisenstein equation. Multiplying that equation by a unit makes it monic, and its constant coefficient is $p$ times a unit, so it has the form required in Proposition~\ref{prop-lt-complete-component}. In the factor with indices $n=i+(j-1)f$, the numerator $N$ of the crystalline comparison is the product there with
+\[
+ c_j=b^{p^{i+(j-1)f}},\qquad v(c_j)=b_{i,j}.
+\]
+These valuations are strictly increasing and at least $2^j$. The scalar denominator $\Delta$ in~\eqref{eq-lt-C-b} is an integral unit and changes no elementary divisor. The proposition therefore computes the covariant comparison on every factor. Perfect base-ring duality negates the relative exponents for the contravariant comparison, and the computed multiset is invariant under negation. This proves the full statement.
+\end{proof}
+
+
+\begin{proof}[Proof of Corollary~\ref{cor-lt-sharp-containments}]
+The largest positive and negative magnitudes are both $d_{1,1}=\max\{0,e-p\}$, since every other $S_{i,j-1}+j b_{i,j}$ is at least $p$. A scalar multiplication by $b^a$ adds $a$ to each relative exponent; the two inclusions are therefore equivalent to $a\geq\delta$. Finally $\delta\leq e=v(p)$ gives the stated inclusions by $p$.
+\end{proof}
+
+\begin{example}\label{ex-lt-lt-many-pairs}
+When $p=2$, $f=1$ and $e=11$, the first valuations are $2,4,8$. Their corresponding values $S_{j-1}+jb_j$ are $2,10,30$. The complete multiset is therefore
+\[
+                  -9,-1,0,0,0,0,0,0,0,1,9.
+\]
+At $e=31$ a third nonzero pair first appears, with magnitudes $29,21,1$. Both examples work for every Eisenstein equation of the stated degree, not just for a pure equation.
+\end{example}
+
+
+\section{The boundary in residue characteristic two}\label{sec-lt-examples}
+
+We compute the two smallest boundary cases to exhibit the integral obstruction before and after the tangent quotient. More generally take $f=1$ and $A=\ZZ_p[b]$ with $b^e=p$. Then
+\[
+ E(u)=p-u^e,\qquad R=A[a]/(a^e-p),
+\]
+and the numerator and scalar denominator are
+\begin{equation}\label{eq-lt-pure-products}
+ N=\prod_{n\ge1}(1-b^{p^n}/a),\qquad
+ \Delta=\prod_{n\ge1}(1-b^{e(p^n-1)}).
+\end{equation}
+The denominator is an $A$-unit. These formulas also make the general example at $e=p+1$ elementary: the first factor is
+\begin{equation}\label{eq-lt-counter-first}
+ 1-b^p/a=1-b^{-1}a^p.
+\end{equation}
+Its coefficient of $a^p$ is not integral. Every later numerator factor is in $1+bR$, because
+\[
+ b^{p^n}/a=b^{p^n-(p+1)}a^p,
+ \qquad p^n-(p+1)\ge p^2-p-1\ge1
+ \quad(n\ge2).
+\]
+The tail is an $R$-unit and cannot repair the nonintegrality of \eqref{eq-lt-counter-first}.
+
+\begin{example}[Equality at $p=e=2$]\label{ex-lt-lt-equal-two}
+Let $A=\ZZ_2[b]$, $b^2=2$, and $R=A[a]/(a^2-2)$. Then
+\[
+ N=(1-a)(1-b^2a)(1-b^6a)\cdots,
+ \qquad
+ \Delta=(1-b^2)(1-b^6)(1-b^{14})\cdots.
+\]
+The first numerator factor is a unit because $a$ lies in the Jacobson radical. The remaining factors are in $1+bR$. The first denominator factor is $1-2=-1$, and the others are units converging to one. Hence $C(b)=\Delta^{-1}N$ is an $R$-unit: the full lattices are equal. On the tangent quotient,
+\[
+ \mu(N)=(1-b)(1-b^3)(1-b^7)\cdots\in A^\times,
+\]
+so the tangent exponent is zero as well.
+\end{example}
+
+\begin{example}[Inequality at $p=2$, $e=3$]\label{ex-lt-lt-unequal-three}
+Now let $A=\ZZ_2[b]$, $b^3=2$, and $R=A[a]/(a^3-2)$. We obtain
+\[
+ N=(1-b^{-1}a^2)(1-ba^2)(1-b^5a^2)\cdots,
+ \qquad
+ \Delta=(1-b^3)(1-b^9)(1-b^{21})\cdots.
+\]
+In the $A$-basis $1,a,a^2$, the coefficient of $a^2$ in the first factor is $-b^{-1}$. The tail is an $R$-unit, and the denominator is an $A$-unit, so the full lattices are unequal. Nevertheless
+\[
+ \mu(1-b^{-1}a^2)=1-b\in A^\times,
+\]
+and the remaining tangent factors are also units. Thus $\alpha=0$. This example shows exactly where the nonintegral coefficient disappears: the multiplication quotient replaces $b^{-1}a^2$ by $b$.
+\end{example}
+
+\section{A second proof of the paired elementary divisors}
+\label{sec-lt-bezout}
+This section explains the symmetry by comparing two direct summands modulo $p$ and computes their separation by a B\'ezout matrix. It gives a second complete proof of Proposition~\ref{prop-lt-complete-component}; the first proof computes the product and its inverse separately, whereas this proof obtains both signs from one lattice normal form.
+
+\begin{lemma}[Two direct summands over a truncated valuation ring]
+\label{lem-lt-pair-summands}
+Let $V$ be a discrete valuation ring with uniformizer $b$, let $t\geq1$, and put $O=V/(b^t)$. Suppose $U_1,U_2\subset O^n$ are direct summands of rank $r=n-m$, where $n\geq2m$. Let $N_1,N_2\subset V^n$ be their inverse images. Write the Smith entries of $U_1\to O^n/U_2$ as $b^{c_1},\ldots,b^{c_m}$, with $0\leq c_j\leq t$ and $c_j=t$ for a zero entry. Then the relative exponents of $N_2$ and $N_1$ are
+\[
+ c_j-t,\quad t-c_j\quad(1\leq j\leq m),
+\]
+together with $n-2m$ zeros.
+\end{lemma}
+\begin{proof}
+Choose $O^n=U_1\oplus W$, with $W$ free of rank $m$. A basis of $U_2$ is the column matrix $\binom{A_0}{B_0}$ with blocks of sizes $r\times r$ and $m\times r$. Its reduction modulo $b$ is injective. Thus $A_0$ is injective on $\ker B_0$ over the residue field. Choose a complement of that kernel. On its image under $B_0$, choose a linear map $X:W/bW\to U_1/bU_1$ such that $A_0+XB_0$ maps the chosen complement to a complement of $A_0(\ker B_0)$. Extend $X$ to $W/bW$ and lift it to $O$. The block shear
+\[
+ \begin{pmatrix}1&X\\0&1\end{pmatrix}
+\]
+fixes $U_1$ and makes the upper block of $U_2$ invertible. A basis change in $U_2$ therefore makes it the graph of a map $B:U_1\to W$.
+
+Smith reduction over the principal ideal ring $O$ diagonalizes $B$. The quotient $O^n/U_2$ identifies with $W$ by $(x,y)\mapsto y-Bx$, so its Smith entries are exactly the indicated $b^{c_j}$. In the resulting coordinates $U_1$ is spanned by the $x$ vectors and $U_2$ by
+\[
+ x_j+b^{c_j}y_j\ (1\leq j\leq m),\qquad
+ x_j\ (m<j\leq r).
+\]
+Every invertible coordinate change over $O$ lifts to one over $V$, since its lifted determinant is a unit. In a two-coordinate block the inverse images are
+\[
+ Vx_j+Vb^ty_j,\qquad
+ V(x_j+b^{c_j}y_j)+Vb^ty_j.
+\]
+If $c_j<t$, their relative matrix in the first basis is
+\[
+ \begin{pmatrix}1&0\\b^{c_j-t}&1\end{pmatrix}.
+\]
+Its determinant has valuation zero and its least entry valuation is $c_j-t$, giving the two exponents $c_j-t,t-c_j$. If $c_j=t$, the map is zero over $O$ and the two inverse images coincide, giving two zero exponents. The other coordinates coincide as well.
+\end{proof}
+
+\begin{lemma}[A B\'ezout computation]
+\label{lem-lt-bezout-smith}
+Let $V$ be a discrete valuation ring and let $c_1,\ldots,c_m\in V$ have strictly increasing positive valuations $b_1<\cdots<b_m$. Put
+\[
+ P(X)=\prod_{j=1}^m(X-c_j),\quad B=V[X]/P(X),\quad
+ S_j=\sum_{h=1}^j b_h,\quad S_0=0.
+\]
+The elementary exponents of multiplication by $X^m$ on $B$ are
+\[
+ \lambda_j=S_{j-1}+j b_j\qquad(1\leq j\leq m).
+\]
+\end{lemma}
+\begin{proof}
+Write $s_j$ for the $j$th elementary symmetric function of the $c_h$. Its unique summand of least valuation is $c_1\cdots c_j$, so $v(s_j)=S_j$.
+Let $C$ be the matrix of multiplication by $X$ in the power basis of $B$. Define $\mathcal B(P,Q)$ as the coefficient matrix, in powers $X^aY^b$ with $0\leq a,b<m$, of
+\[
+ \frac{P(X)Q(Y)-P(Y)Q(X)}{X-Y},\qquad \deg Q\leq m.
+\]
+For $Q=1$ this matrix is unimodular: its anti-diagonal entries are one and all entries on one side of that anti-diagonal vanish. Subtracting $Q(X)$ times the expression for $Q=1$ gives
+\[
+ P(X)\frac{Q(Y)-Q(X)}{X-Y}.
+\]
+Reduction modulo $P(X)$ therefore gives the matrix identity
+\[
+ \mathcal B(P,Q)=Q(C)\mathcal B(P,1).
+\]
+Thus $\mathcal B(P,X^m)$ and $C^m$ have the same Smith exponents.
+
+Reverse both coefficient orders in $\mathcal B(P,X^m)$. Expansion of $P$ gives the matrix
+\[
+ H_{ab}=\begin{cases}
+ (-1)^{a+b}s_{a+b-1},&a+b-1\leq m,\\
+ 0,&a+b-1>m,
+ \end{cases}\qquad 1\leq a,b\leq m.
+\]
+For an $h$-rowed minor with increasing row indices $a_1,\ldots,a_h$ and column indices $d_1,\ldots,d_h$, every nonzero determinant term has valuation
+\[
+ \sum_{j=1}^h S_{a_j+d_{\rho(j)}-1}.
+\]
+The sum of these subscripts is at least $h^2$. The successive increments of $S_j$ are positive and strictly increasing. Moving two subscripts toward each other with their sum fixed decreases the sum of their $S$ values; increasing any subscript increases it. It follows that every term has valuation at least $hS_h$.
+
+In the first $h$ rows and columns, the reverse permutation gives every subscript equal to $h$, so its term has valuation $hS_h$. Every other permutation has the same total subscript sum $h^2$ and unequal subscripts, hence strictly larger valuation. This term cannot cancel. The least valuation of an $h$-rowed minor is consequently $hS_h$. Subtracting the successive determinantal valuations gives
+\[
+ hS_h-(h-1)S_{h-1}=S_{h-1}+h b_h,
+\]
+as claimed.
+\end{proof}
+
+\begin{proof}[Second proof of Proposition~\ref{prop-lt-complete-component}]
+Use the notation of that proposition, writing $M=V[t]/E_*(t)$. The convergence and integral-unit-tail argument in its first proof uses only the relation $t^e=pU(t)$ and remains applicable. Remove the factors with $b_j\geq e$, and let $m$ be the number left. If $m=0$, the conclusion follows from their being units. Otherwise
+\[
+ e>b_m\geq2^m\geq2m.
+\]
+Put $P(t)=\prod_{j=1}^m(t-c_j)$. The relative exponents of $gM=t^{-m}P(t)M$ and $M$ are those of the sublattices
+\[
+ N_2=P(t)M,\qquad N_1=t^mM
+\]
+in $M$.
+
+Both contain $pM$, and each quotient is free of rank $m$ over $O=V/pV=V/(b^e)$. For $N_1$, reduce $E_*(t)$ in $V[t]/t^m$; it is $p$ times a unit, since its constant coefficient divided by $p$ is a unit. For $N_2$, work in $B=V[t]/P(t)$. Reduction of $t^n$ in the basis $1,t,\ldots,t^{m-1}$ gives a coefficient of $t^k$ with valuation at least $(n-k)b_1$. Indeed, each replacement of $t^m$ by lower powers uses the coefficient $s_j$ of valuation at least $jb_1$ and preserves this bound; induction on the reduced degree proves it. At $n=e$, every coefficient therefore has valuation at least
+\[
+ (e-m+1)b_1\geq2(e-m+1)>e.
+\]
+Consequently $E_*(t)/p$ in $B$ is integral and is a unit: modulo $b$, the image of $t$ is nilpotent and the remaining constant is $u_0\ne0$. This proves $M/N_2\simeq B/pB\simeq O^m$; the first quotient has the same form.
+
+The images $U_1,U_2$ of $N_1,N_2$ in $M/pM$ are thus direct summands of rank $e-m$. Under $M/N_2=B/pB$, the map
+\[
+ U_1\longrightarrow (M/pM)/U_2
+\]
+has image $t^mB/pB$. Its columns can be represented by $t^m,\ldots,t^{e-1}$. Since $e>2m$, the first $m$ such columns are the matrix of multiplication by $t^m$ on $B$; every later column is an integral combination of them. Column operations therefore reduce the map to that matrix together with zero columns. Lemma~\ref{lem-lt-bezout-smith} gives its Smith exponents, truncated at $e$, as
+\[
+ \min\{e,S_{j-1}+j b_j\}\qquad(1\leq j\leq m).
+\]
+Lemma~\ref{lem-lt-pair-summands}, with $n=t=e$, now gives exactly the nonzero pairs
+\[
+ \pm\max\{0,e-S_{j-1}-j b_j\}.
+\]
+All other exponents vanish. Reinstating the integral-unit tail completes this second proof.
+\end{proof}
+
+\section{Further integral information and method}\label{sec-lt-scope}
+
+Theorems~\ref{thm-lt-tangent} and~\ref{thm-lt-elementary-divisors} determine the tangent lattice and the complete relative position of the two full lattices for every finite local field in the stated Lubin--Tate setting. Corollary~\ref{cor-lt-sharp-containments} gives both extremal exponents and the equality threshold. The formula depends on the absolute ramification index and residue degree, but not on the coefficients of the Eisenstein equation. In higher-dimensional or higher-height formal-module problems, the crystalline comparison need not be a scalar product over this tensor algebra. Determining a replacement for that product, and controlling its matrix-valued minors, are separate questions outside the present theorem.
+
+\paragraph{Method and availability.}
+The mathematics and text are AI-produced. GPT-6 Astra (OpenAI), ChatGPT Pro mode, developed the arguments on 19--30 November 2026 and checked every proof and its named classical inputs. The denominator argument received an earlier targeted check by Claude Opus 5.5 (Anthropic), effort max, on 23 November 2026, with the window classification carried as a named input. The complete elementary-divisor formula and its present alternative proof received a separate statement-only reconstruction by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 30 November 2026, followed by comparison and repair of the window-sign normalization. These are checks by the same model, not checks by a human. Exact rational-matrix Smith calculations corroborate the symbolic proofs. Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page, compared the question with the transcription of the manuscript leaves, opened the cited statements of Lau, and computed with a program of its own the relative exponents for 210 cases with $p\le7$, $f\le3$, $e\le14$ and $e=31$, almost all with random Eisenstein equations: the formula of Theorem~\ref{thm-lt-elementary-divisors} held in each. No human has checked the mathematics. Our text is dedicated to the public domain under CC0~1.0. The accompanying files for the \href{\workbenchurl}{schemes-and-moduli workbench} contain the programs and their checks; the index of the records is at \href{\recordurl}{mathematics-workbenches}.
+
+\begin{thebibliography}{99}
+\bibitem[Cais and Lau(2017)]{CaisLau}
+Cais, B., \& Lau, E. (2017). Dieudonn\'e crystals and Wach modules for $p$-divisible groups. \emph{Proceedings of the London Mathematical Society, 114}(4), 733--763. \url{https://doi.org/10.1112/plms.12021}. Introduction locators refer to \url{https://arxiv.org/abs/1412.3174v2}.
+
+\bibitem[Grothendieck(n.d.)]{Grothendieck}
+Grothendieck, A. (n.d.). \emph{Notes de cohomologie cristalline, cote 8} [Manuscript]. Institut Montpelli\'erain Alexander Grothendieck, Universit\'e de Montpellier. \url{https://grothendieck.umontpellier.fr/8.pdf}. The Lubin--Tate discussion is on printed archive sheets~33--49; the tangent and full-lattice questions are on printed sheets~47 and~49, PDF images~48 and~50.
+
+\bibitem[Kisin and Ren(2009)]{KisinRen}
+Kisin, M., \& Ren, W. (2009). Galois representations and Lubin--Tate groups. \emph{Documenta Mathematica, 14}, 441--461. \url{https://emis.de/ft/10201}.
+
+\bibitem[Lau(2014)]{Lau}
+Lau, E. (2014). Relations between Dieudonn\'e displays and crystalline Dieudonn\'e theory. \emph{Algebra \& Number Theory, 8}(9), 2201--2262. \url{https://doi.org/10.2140/ant.2014.8.2201}.
+
+\bibitem[Lubin and Tate(1965)]{LubinTate}
+Lubin, J., \& Tate, J. (1965). Formal complex multiplication in local fields. \emph{Annals of Mathematics, 81}(2), 380--387. \url{https://doi.org/10.2307/1970622}.
+
+\bibitem[Macdonald(1995)]{Macdonald}
+Macdonald, I. G. (1995). \emph{Symmetric functions and Hall polynomials} (2nd ed.). Oxford University Press. Chapter~I, Section~5, equations~(5.4) and~(5.12), pp.~70 and~73.
+
+\bibitem[Marks(2025)]{Marks}
+Marks, S. (2025). Prismatic $F$-crystals and Lubin--Tate $(\varphi_q,\Gamma)$-modules. \emph{Documenta Mathematica, 30}(4), 787--838. \url{https://doi.org/10.4171/DM/1009}.
+
+\bibitem[Pham(2025)]{Pham}
+Pham, D. (2025). Prismatic $F$-crystals and $E$-crystalline Galois representations. \emph{Publications math\'ematiques de Besan\c{c}on. Alg\`ebre et th\'eorie des nombres, 2025}, 59--96. \url{https://doi.org/10.5802/pmb.62}. Statement numbering refers to \url{https://arxiv.org/abs/2306.13205v2}.
+
+\bibitem[Schneider and Venjakob(2023)]{SchneiderVenjakob}
+Schneider, P., \& Venjakob, O. (2023). \emph{Reciprocity laws for $(\varphi_L,\Gamma_L)$-modules over Lubin--Tate extensions}. Author version, 20 April 2023. \url{https://www.mathi.uni-heidelberg.de/~otmar/papervenjakob/Regulator-final-web.pdf}. Locators refer to this version.
+
+\bibitem[Serre(1979)]{Serre}
+Serre, J.-P. (1979). \emph{Local fields} (M. J. Greenberg, Trans.; Graduate Texts in Mathematics, Vol.~67). Springer. Chapter~III, pp.~49--50.
+
+\end{thebibliography}
+\end{document}

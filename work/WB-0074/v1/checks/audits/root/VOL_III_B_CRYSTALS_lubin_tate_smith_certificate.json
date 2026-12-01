@@ -1,0 +1,343 @@
+{
+  "program": "Lubin--Tate Smith certificate",
+  "identity": "GPT-6 Astra (OpenAI), ChatGPT Pro mode, 30 November 2026",
+  "method": "Exact rational arithmetic in Eisenstein number fields and minimum-valuation Smith pivots",
+  "scope": "Finite corroboration after proof exposure; infinite product tails are handled by the printed proof",
+  "cases": [
+    {
+      "p": 2,
+      "e": 2,
+      "f": 1,
+      "factor_i": 1,
+      "E_low": [
+        2,
+        0
+      ],
+      "retained_b": [],
+      "exponents": [
+        0,
+        0
+      ],
+      "status": "exact finite check passed"
+    },
+    {
+      "p": 2,
+      "e": 3,
+      "f": 1,
+      "factor_i": 1,
+      "E_low": [
+        2,
+        0,
+        0
+      ],
+      "retained_b": [
+        2
+      ],
+      "exponents": [
+        -1,
+        0,
+        1
+      ],
+      "status": "exact finite check passed"
+    },
+    {
+      "p": 2,
+      "e": 4,
+      "f": 1,
+      "factor_i": 1,
+      "E_low": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "retained_b": [
+        2
+      ],
+      "exponents": [
+        -2,
+        0,
+        0,
+        2
+      ],
+      "status": "exact finite check passed"
+    },
+    {
+      "p": 2,
+      "e": 5,
+      "f": 1,
+      "factor_i": 1,
+      "E_low": [
+        2,
+        0,
+        2,
+        0,
+        0
+      ],
+      "retained_b": [
+        2,
+        4
+      ],
+      "exponents": [
+        -3,
+        0,
+        0,
+        0,
+        3
+      ],
+      "status": "exact finite check passed"
+    },
+    {
+      "p": 2,
+      "e": 6,
+      "f": 1,
+      "factor_i": 1,
+      "E_low": [
+        2,
+        2,
+        0,
+        0,
+        2,
+        0
+      ],
+      "retained_b": [
+        2,
+        4
+      ],
+      "exponents": [
+        -4,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "status": "exact finite check passed"
+    },
+    {
+      "p": 2,
+      "e": 7,
+      "f": 2,
+      "factor_i": 1,
+      "E_low": [
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "retained_b": [
+        2
+      ],
+      "exponents": [
+        -5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "status": "exact finite check passed"
+    },
+    {
+      "p": 2,
+      "e": 7,
+      "f": 2,
+      "factor_i": 2,
+      "E_low": [
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "retained_b": [
+        4
+      ],
+      "exponents": [
+        -3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "status": "exact finite check passed"
+    },
+    {
+      "p": 2,
+      "e": 11,
+      "f": 1,
+      "factor_i": 1,
+      "E_low": [
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retained_b": [
+        2,
+        4,
+        8
+      ],
+      "exponents": [
+        -9,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        9
+      ],
+      "status": "exact finite check passed"
+    },
+    {
+      "p": 3,
+      "e": 3,
+      "f": 1,
+      "factor_i": 1,
+      "E_low": [
+        3,
+        0,
+        0
+      ],
+      "retained_b": [],
+      "exponents": [
+        0,
+        0,
+        0
+      ],
+      "status": "exact finite check passed"
+    },
+    {
+      "p": 3,
+      "e": 4,
+      "f": 1,
+      "factor_i": 1,
+      "E_low": [
+        3,
+        3,
+        0,
+        0
+      ],
+      "retained_b": [
+        3
+      ],
+      "exponents": [
+        -1,
+        0,
+        0,
+        1
+      ],
+      "status": "exact finite check passed"
+    },
+    {
+      "p": 3,
+      "e": 7,
+      "f": 1,
+      "factor_i": 1,
+      "E_low": [
+        3,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      "retained_b": [
+        3
+      ],
+      "exponents": [
+        -4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "status": "exact finite check passed"
+    },
+    {
+      "p": 3,
+      "e": 10,
+      "f": 1,
+      "factor_i": 1,
+      "E_low": [
+        3,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retained_b": [
+        3,
+        9
+      ],
+      "exponents": [
+        -7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7
+      ],
+      "status": "exact finite check passed"
+    },
+    {
+      "p": 5,
+      "e": 6,
+      "f": 1,
+      "factor_i": 1,
+      "E_low": [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "retained_b": [
+        5
+      ],
+      "exponents": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "status": "exact finite check passed"
+    }
+  ],
+  "all_passed": true,
+  "source_sha256": "5a40e4ffd5799162a2a616710616405ede15378f244a652747ad8a0f39ff86c6"
+}
