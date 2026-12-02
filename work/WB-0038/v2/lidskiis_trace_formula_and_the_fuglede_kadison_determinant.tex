@@ -1,0 +1,1088 @@
+% Original exposition and mathematical formulations, CC0-1.0.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=27mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,longtable}
+\usepackage[authoryear,round]{natbib}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Cohomology and motives IV: schemes}
+\fancyhead[R]{\small XIV. Trace and determinant}
+\fancyfoot[C]{\thepage}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{0.25em}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\M}{\mathcal M}
+\newcommand{\J}{\mathcal J}
+\newcommand{\D}{\mathcal D}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\title{Lidskii's trace formula in Grothendieck's archive\\
+and the Fuglede--Kadison determinant\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}\\[0.6em]
+\large Cohomology and motives IV: schemes, XIV}
+\author{}
+\date{30 November 2026; version~2, 2 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Grothendieck announced the Hilbert-space genus-zero determinant theorem
+in 1951, and his undated Montpellier notes contain a route to the trace
+formula now associated with Lidskii. We identify the exact analytic
+repairs needed by those notes and distinguish printed announcements,
+sufficient determinant foundations, complete proofs and evidence about
+the dates of individual leaves. A conditional reconstruction shows how
+the mixed coefficient estimates and zero theorem of the 1956 Fredholm
+paper imply the full trace formula. For a faithful normal semifinite
+trace, we also prove multiplicativity of the spectral-logarithm
+determinant on every bounded trace-class perturbation of the identity,
+including noninvertible elements, from the invertible theorem of
+Hochs, Kaad and Schemaitat; the statement is known from the work of
+L.~G.~Brown and is written out in a thesis of Azamov. Explicit examples separate that determinant
+from infinite decreasing rearrangements and rule out several proposed
+extension and continuity arguments. The classical trace theorem is
+cited with its complete published proof; no priority claim is made for
+the reconstruction or determinant extension.
+\end{abstract}
+
+\section{The trace formula and the determinant question}
+
+This fourteenth paper of \emph{Cohomology and motives IV: schemes}
+treats the operator-theoretic strand of Grothendieck's research folders.
+Its subject is the trace and determinant material in Montpellier cote~1,
+especially scans 027--031, 036, 071, 079--080 and 111--112
+\citep{ArchiveTrace}. The trace identity concerns arbitrary complex
+trace-class operators, including nonnormal ones. The determinant question
+asks which definition remains multiplicative when a von Neumann algebra
+has infinite trace. These two questions require different distinctions:
+eigenvalues versus singular values in the first, and a spectral integral
+versus a decreasing rearrangement in the second.
+
+For a complex Hilbert space $H$, let $\mathcal S_1(H)$ denote the
+trace-class ideal, with trace norm $\|T\|_1=\Tr|T|$ and
+$|T|=(T^*T)^{1/2}$. The nonzero eigenvalues $\lambda_j(T)$ are always
+listed with \emph{algebraic} multiplicity. Set
+\[
+ a_0(T)=1,\qquad a_n(T)=\Tr(\bigwedge^nT),\qquad
+ F_T(z)=\sum_{n\geq0}a_n(T)z^n.
+\]
+The determinant below is the ordinary Fredholm determinant, with the
+plus sign $\det(1+zT)=F_T(z)$.
+
+\begin{maintheorem}[Lidskii's trace formula]
+\label{theorem-hilbert-trace-product}
+For every $T\in\mathcal S_1(H)$ on an arbitrary complex Hilbert space,
+\[
+ \sum_j|\lambda_j(T)|\leq\|T\|_1,\qquad
+ F_T(z)=\prod_j(1+z\lambda_j(T)),\qquad
+ \Tr T=\sum_j\lambda_j(T).
+\]
+The product converges locally uniformly and the sum converges absolutely.
+No normality or separability assumption is required.
+\end{maintheorem}
+
+This is a known theorem. Lidskii's original Theorem~1 is in
+\citet[pp.~485--487]{Lidskii1959}; a complete determinant proof, with
+the analytic lemma isolated, is
+\citet[Theorems 2.3, 3.4, 4.1--4.2 and Corollary 4.3,
+pp.~251, 254, 257--258]{Simon1977}.
+For a nonseparable $H$, the space
+$\overline{\operatorname{ran}T+\operatorname{ran}T^*}$ is separable
+and reducing; $T$ is zero on its orthogonal complement. Thus the cited
+separable formulation has exactly the stated arbitrary-space consequence.
+The theorem identifies the nuclear trace, defined using orthonormal
+diagonals, with the spectral sum even when no eigenbasis exists.
+
+Now let $\M$ be a unital complex von Neumann algebra with a faithful
+normal semifinite trace $\tau$. Define
+\[
+ \J=\{K\in\M:\tau(|K|)<\infty\},\qquad \D=1+\J.
+\]
+For $K\in\J$, write $\|K\|_1=\tau(|K|)$.
+The logarithm of a positive operator is interpreted by Borel functional
+calculus. Its trace is the difference of the positive and negative
+integrals whenever the positive integral is finite; an infinite negative
+integral is allowed. Write $\exp(-\infty)=0$.
+
+\begin{maintheorem}[The spectral-logarithm determinant; known]
+\label{theorem-semifinite-determinant}
+For $A\in\D$ the positive part of $\log|A|$ is trace integrable, and
+\[
+ \Delta_\tau(A)=\exp\tau(\log|A|)\in[0,\infty)
+\]
+is well defined. For all $A,B\in\D$, including noninvertible elements,
+\[
+ \Delta_\tau(AB)=\Delta_\tau(A)\Delta_\tau(B),\qquad
+ \Delta_\tau(A^*)=\Delta_\tau(A).
+\]
+In particular, if $H_0=A^*A$, then
+\[
+ \Delta_\tau(B^*H_0B)
+   =\Delta_\tau(A^*A)\Delta_\tau(B^*B).
+\]
+If $\tau(1)<\infty$, then $\D=\M$, so these conclusions hold for
+every pair of bounded operators in $\M$.
+\end{maintheorem}
+
+The theorem is known. The determinant on $1+\J$ was developed in
+semifinite factors by \citet{Brown1986}, and for semifinite von~Neumann
+algebras, following him, by \citet[Section~1.7]{Azamov2008}:
+multiplicativity on all of $\D$ is Proposition~1.7.19 there
+(pp.~63--64), from the upper semicontinuity of $\log\Delta_\tau$ for the
+trace norm (Proposition~1.7.18, pp.~62--63), and adjoint invariance is
+Lemma~1.7.11 (p.~58). Version~1 of this paper did not name these works;
+the proof below was found without them. Azamov passes to the limit along
+the truncations $\max(1/n,|S|)$, as Remark~\ref{remark-spectral-floor-determinant}
+does in another form; the proof in \S\ref{sec-semifinite} uses the normalized
+trace logarithm of Lemma~\ref{lemma-normalized-trace-log} instead.
+The input used here is the invertible semifinite determinant of
+\citet[Definition 7.4 and Propositions 7.5--7.6, p.~205]{HKS2018}.
+The numbers here are those of the final journal publication. The proof
+in \S\ref{sec-semifinite} gives the passage to every element of $1+\J$,
+with a separate argument for zero determinants. It claims no novelty
+relative to the earlier determinant literature. In particular, the
+finite-trace conclusion belongs to the Fuglede--Kadison theory discussed
+in \citet[\S3]{deLaHarpe2013}.
+
+\begin{maintheorem}[A deduction from Grothendieck's determinant foundations]
+\label{theorem-fredholm-foundations-trace}
+Suppose the determinant coefficients on $\mathcal S_1(H)$ are given by
+continuous symmetric $n$-linear forms $a_n(T_1,\ldots,T_n)$ with
+$a_1(T)=\Tr T$ and
+\[
+ |a_n(T_1,\ldots,T_n)|\leq\frac1{n!}\prod_{i=1}^n\|T_i\|_1.
+\]
+Suppose the mixed form vanishes whenever more than $\operatorname{rank}R$
+of its arguments are one finite-rank operator $R$. Assume also that the
+zeros of $F_T$ are precisely $-1/\lambda_j(T)$, with algebraic
+multiplicity, and use the usual Riesz decompositions for compact
+operators. These foundations imply $\Tr T=\sum_j\lambda_j(T)$,
+with absolute convergence, on every complex Hilbert space.
+\end{maintheorem}
+
+Grothendieck's printed coefficient normalization, mixed-rank vanishing
+and Hilbert estimate are, respectively,
+\citet[Chapter I, \S2, equations (1)--(4), p.~328;
+Chapter I, \S1, Proposition 1 and corollary, p.~327;
+Chapter II, \S2, Proposition 1 and the Hilbert remark,
+pp.~346--348]{Groth1956Fredholm}. The zero and multiplicity statements
+are Chapter II, \S4, Theorem~2 and corollary, pp.~354--355, and
+Theorem~4, pp.~359--361. Theorem~\ref{theorem-fredholm-foundations-trace}
+isolates a complete implication from these inputs; it does not attribute
+the following deduction to the printed article.
+
+\subsection*{Credit and neighboring results}
+
+\begin{center}\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.27\textwidth}>{\raggedright\arraybackslash}p{0.64\textwidth}}
+\toprule
+Statement & Exact role here\\
+\midrule
+Hilbert trace and product & Known Lidskii theorem; Simon's complete
+proof is cited, and the archival proof mechanism is compared with it.\\
+Noninvertible semifinite determinant & Known (Brown, Azamov); complete
+deduction from the invertible theorem, with explicit domain and limiting argument.\\
+1956 foundations & Conditional reconstruction with its full proof;
+sufficiency of older inputs is distinguished from a printed completion.\\
+Counterexamples & Elementary proofs identify failures of the literal
+rearrangement, unrestricted scalar domain and continuity shortcuts.\\
+Historical conclusions & Each assertion is bounded by the dated
+publication and exact passages that support it.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Fack's determinant \emph{function} uses a finite cutoff in the decreasing
+singular values. His Remark~1.5 distinguishes its infinite-cutoff limit
+from the spectral logarithm, and Theorem~1.6 proves submultiplicativity
+of the function \citep[pp.~218--220]{Fack1983}.
+Neither statement identifies the two definitions in infinite trace.
+Among recent AI-produced work, the affine semicircular determinant
+formula of \citet[Theorem 1.1]{Yin2026} assumes a finite tracial state
+and a free semicircular pencil. The OpenAI determinant-conjecture
+formalization note treats a group-ring setting and explicitly separates
+the spectral-logarithm integral from its formalized scope
+\citep{OpenAI2026Determinant}. These are related finite-trace questions;
+they are not inputs to the extension proved here.
+
+\section{Proof overview}
+
+The trace formula has two analytic obstacles. An estimate for the
+coefficients bounds the growth of the determinant but does not by itself
+remove a linear exponential factor. Grothendieck's three-sector argument
+addresses that factor by multiplying three rotated entire functions.
+The rotations cover the plane, and exponential decay in one direction
+dominates the small growth in the other two. We specify the radial
+majorant, conjugate rotation and sector width that make this work.
+
+The deduction from the 1956 foundations has a different organization.
+A finite-rank approximation gives a polynomial times an arbitrarily
+small exponential. For a quasinilpotent operator, the zero theorem then
+gives a zero-free determinant whose entire logarithm must be constant.
+For an arbitrary compact operator, generalized eigenvectors account for
+the nonzero spectral part; the quotient by their closed span is
+quasinilpotent. This last quotient is necessary because the generalized
+eigenvectors need not be complete.
+
+For the semifinite determinant, adding a positive scalar to an operator
+requires normalization back to the identity: otherwise a scalar multiple
+of $\tau(1)$ would enter the calculation. Resolvent estimates give
+upper semicontinuity of the normalized trace logarithm, while operator
+concavity supplies a matching lower bound along the particular paths
+used in the proof. A small-spectrum projection has finite trace. It
+detects an infinite negative logarithmic integral and proves that a zero
+determinant remains zero after multiplication. These facts extend the
+known invertible product law without assuming ordinary trace-norm
+continuity.
+
+\section{The analytic content of the manuscript}
+\label{sec-analytic}
+
+This section states the known analytic inputs and records the exact
+changes that make the manuscript argument valid.
+
+An entire function has \emph{minimal exponential type} when for every
+$\epsilon>0$ its modulus is bounded by $C_\epsilon e^{\epsilon|z|}$.
+Here a \emph{genus-zero product} means
+$cz^m\prod_j(1-z/z_j)$ with $\sum_j|z_j|^{-1}<\infty$,
+without a further exponential factor.
+
+\begin{proposition}[Known coefficient and eigenvalue estimates]
+\label{proposition-hilbert-coefficient-bounds}
+For $T\in\mathcal S_1(H)$ with singular values $s_j(T)$,
+\[
+ |a_n(T)|\leq\|\bigwedge^nT\|_1
+  =\sum_{j_1<\cdots<j_n}s_{j_1}(T)\cdots s_{j_n}(T)
+  \leq\frac{\|T\|_1^n}{n!}.
+\]
+For every $\epsilon>0$ there is $C_\epsilon$ such that
+$|F_T(z)|\leq C_\epsilon e^{\epsilon|z|}$, and
+$\sum_j|\lambda_j(T)|\leq\|T\|_1$.
+\end{proposition}
+
+These are \citet[Lemma 3.1, Theorem 3.4 and Theorem 2.3]{Simon1977}.
+The eigenvalue estimate uses finite invariant primary spaces and
+finite-dimensional triangularization; it does not presuppose the
+infinite-dimensional trace identity. Ordinary eigenvectors alone would
+not count a nontrivial Jordan block with its algebraic multiplicity.
+
+\begin{lemma}[Coefficient domination and a zero at the origin]
+\label{lemma-genus-zero-domination}
+Let $f(z)=\sum_{n\geq0}b_nz^n$ be a nonzero entire function and suppose
+\[
+ |b_n|\leq[z^n]\left(Kz^q\prod_j(1+u_jz)\right),\qquad
+ K>0,\quad q\in\mathbb Z_{\geq0},\quad u_j\geq0,\quad\sum_ju_j<\infty.
+\]
+Here $[z^n]$ means the coefficient of $z^n$; the majorant coefficients
+are nonnegative. If the nonzero zeros $z_j$ of $f$, counted with
+multiplicity, satisfy $\sum_j|z_j|^{-1}<\infty$, and $m$ is the
+order of $f$ at zero, then
+\[
+ f(z)=\frac{f^{(m)}(0)}{m!}\,z^m\prod_j(1-z/z_j).
+\]
+The same conclusion holds when the coefficient bound is by
+$|[z^n]h|$ for $h(z)=cz^q\prod_j(1+v_jz)$ with
+$\sum_j|v_j|<\infty$.
+\end{lemma}
+\begin{proof}
+The first bound gives $|f(z)|\leq K|z|^q\prod_j(1+u_j|z|)$.
+Given $\epsilon>0$, choose a finite head so the sum of the remaining
+$u_j$ is less than $\epsilon/2$. The tail is at most
+$e^{\epsilon|z|/2}$; the finite head, including $|z|^q$, is a
+polynomial bounded by a constant times $e^{\epsilon|z|/2}$.
+Thus $f$ has minimal exponential type. Divide by its leading term
+$cz^m$, $c=f^{(m)}(0)/m!$, to obtain an entire function equal to one
+at zero. Division preserves the bound outside the unit disk and
+boundedness on that disk adjusts the constant. Simon's Theorem~4.1
+\citep[pp.~257--258]{Simon1977} applies and proves the formula.
+For the last assertion, expansion of the absolutely convergent product
+gives $|[z^n]h|\leq[z^n](|c|z^q\prod_j(1+|v_j|z))$.
+\end{proof}
+
+\begin{lemma}[The three-sector calculation]
+\label{lemma-three-sector-repair}
+Suppose an entire function has a representation
+$f(z)=ce^{az}g(z)$, where $c\ne0$ and
+$g(z)=z^m\prod_j(1-z/z_j)$, with $m\in\mathbb Z_{\geq0}$ and
+$\sum_j|z_j|^{-1}<\infty$. If $f$ has minimal exponential type,
+then $a=0$. In the product of three rotated factors the correct identity is
+\[
+ g(z)g(\omega z)g(\omega^2z)
+   =z^{3m}\prod_j(1-z^3/z_j^3),\qquad \omega=e^{2\pi i/3}.
+\]
+\end{lemma}
+\begin{proof}
+The finite-head and summable-tail argument just used proves that $g$
+has minimal exponential type. If $a\ne0$, replace the variable by
+$(\overline a/|a|)z$ and absorb the harmless nonzero constant into $c$.
+We may assume $a>0$. In $|\arg z|\leq\pi/3$,
+\[
+ |g(z)|=|c|^{-1}e^{-a\Re z}|f(z)|\leq C e^{-a|z|/4}.
+\]
+Set $d=a/4$ and use the global estimate $|g(z)|\leq C'e^{d|z|/3}$.
+For every nonzero $z$, one of $z,\omega z,\omega^2z$ belongs to that
+closed sector. The three-factor product is consequently at most
+$C(C')^2e^{-d|z|/3}$ in modulus. It is an entire bounded function,
+so Liouville's theorem and its decay make it identically zero. A product
+of three nonzero entire functions cannot be identically zero, a
+contradiction. Thus $a=0$. Finally
+$(1-w)(1-\omega w)(1-\omega^2w)=1-w^3$ and
+$\omega^{3m}=1$ prove the displayed identity by locally uniform
+convergence.
+\end{proof}
+
+The preceding lemma isolates the calculation on scans 111--112; the
+general normalized analytic theorem is already Simon's Theorem~4.1.
+Its use requires a product majorant, not the literal sum on scan~111.
+Coefficient domination gives the estimate at $|z|$, not an estimate
+by the modulus of the majorant at $z$. The constant function one is
+coefficientwise dominated by $1+z$, but $|1+z|$ vanishes at $z=-1$.
+The rotation making $a$ positive uses $\overline a/|a|$.
+Three sectors of half-width $\theta$ cover the circle and have positive
+real part when $\pi/3\leq\theta<\pi/2$. An interval reaching $\pi$
+does not have that property. Scan~112 leaves two exponents uncertain
+in the transcription; the calculation requires $\omega^2$ and $z^{3m}$.
+This mathematical requirement does not settle those two ink readings.
+
+On scan~071 the reduction to positive Hermitian operators is announced,
+not completed. Scans 079--080 are cancelled parallel working sheets.
+Cancellation is not evidence against a mathematical assertion.
+Proposition~\ref{proposition-hilbert-coefficient-bounds}, the Fredholm
+zero theorem and Lemma~\ref{lemma-genus-zero-domination} give a valid
+route from the positive singular-value majorant to the nonnormal trace
+formula. No equality of an operator with its positive modulus is used.
+
+\begin{remark}[The combinatorial coefficient bound]
+\label{remark-exterior-coefficient-correction}
+The printed proof of Simon's Lemma~3.1, equation (3.2), p.~253,
+repeats an increasing-index sum after inserting $1/n!$ and ends with
+an equality to $\|T\|_1^n/n!$. The intended counting identity and bound are
+\[
+ \sum_{i_1<\cdots<i_n}\prod_{k=1}^n s_{i_k}
+ =\frac1{n!}\sum_{\substack{(i_1,\ldots,i_n)\\\text{all distinct}}}
+       \prod_{k=1}^n s_{i_k}
+ \leq\frac1{n!}\left(\sum_i s_i\right)^n.
+\]
+Every unordered distinct set has exactly $n!$ orderings, and adding
+tuples with repeated indices can only increase a nonnegative sum.
+For a nonzero rank-one operator and $n=2$, the left side is zero and
+the last quantity is positive. The statement of Lemma~3.1 is the
+correct inequality; this correction concerns its printed calculation.
+\end{remark}
+
+\section{The semifinite determinant, including its zeros}
+\label{sec-semifinite}
+
+We prove Theorem~\ref{theorem-semifinite-determinant} by normalized
+regularization and the published invertible product law.
+\begin{lemma}[Normalized trace-log regularization]
+\label{lemma-normalized-trace-log}
+For positive bounded $C$ with $C-1\in\mathcal J$, write
+$\ell(C)=\tau(\log C)\in[-\infty,\infty)$. This functional is upper
+semicontinuous for trace-norm convergence within this positive set. If
+$D\geq0$, $D-1\in\mathcal J$, and $\ell(D)>-\infty$, then
+\[
+ \lim_{\epsilon\downarrow0}
+ \ell\left(\frac{C+\epsilon D}{1+\epsilon}\right)=\ell(C).
+\]
+In particular this holds for $D=1$.
+\end{lemma}
+\begin{proof}
+The inequality $\log^+s\leq|s-1|$ makes $\ell(C)$ well defined.
+For $\delta>0$ let $f_\delta(s)=\log((s+\delta)/(1+\delta))$.
+Then $f_\delta(1)=0$, $f_\delta(C)\in L^1(\tau)$, and the resolvent identity
+and the integral formula for the logarithm give
+\[
+ |\tau(f_\delta(C')-f_\delta(C))|
+ \leq\delta^{-1}\|C'-C\|_1.
+\]
+Indeed the trace norm of the difference of the two resolvents is at most
+$\|C'-C\|_1(\delta+t)^{-2}$, whose integral for $t\geq0$ is
+$\delta^{-1}\|C'-C\|_1$. On $0\leq s\leq1$, $\log s\leq f_\delta(s)$;
+on $s\geq1$,
+$\log s-f_\delta(s)\leq\delta(s-1)$. Therefore
+\[
+ \ell(C')\leq\tau(f_\delta(C'))+
+                       \delta\|C'-1\|_1.
+\]
+For $C_n\to C$ in trace norm, take the upper limit and then let
+$\delta\downarrow0$. On $s<1$ monotone convergence applies to the negative
+parts of $f_\delta(s)$; on $s\geq1$ they are dominated by $s-1$.
+Thus $\tau(f_\delta(C))\to\ell(C)$ and upper semicontinuity follows.
+
+The operators $(C+\epsilon D)/(1+\epsilon)$ converge to $C$ in trace norm,
+giving the upper bound for the asserted limit. If $\ell(C)=-\infty$, this
+already proves it. Otherwise $\log C$ and $\log D$ are trace integrable.
+Operator concavity of the logarithm, followed by the trace, gives
+\[
+ \ell\left(\frac{C+\epsilon D}{1+\epsilon}\right)
+ \geq\frac{\ell(C)+\epsilon\ell(D)}{1+\epsilon}.
+\]
+The same inequality when either operator is not bounded below follows by
+first using $(C+\delta1)/(1+\delta)$ and
+$(D+\delta1)/(1+\delta)$; their convex combination is normalized in the
+same way. Each logarithm is then trace integrable, even when $\tau(1)$ is
+infinite, and the spectral limit already proved for $f_\delta$ gives the
+inequality as $\delta\downarrow0$. No scalar multiple of $\tau(1)$ is
+subtracted. Operator concavity itself follows by integrating operator convexity
+of $X\mapsto(X+t)^{-1}$ in the resolvent formula for $\log X$; thus it
+applies inside any von Neumann algebra. This supplies the lower bound.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{theorem-semifinite-determinant}]
+First $A^*A-1\in\mathcal J$ and
+$|A|-1=(A^*A-1)(|A|+1)^{-1}\in\mathcal J$.
+The scalar inequality $\log^+s\leq|s-1|$ proves the asserted integrability.
+Products remain in $\mathcal D$.
+
+\emph{Adjoints.} The polar decomposition identifies the spectral measures
+of $A^*A$ and $AA^*$ away from zero by a partial isometry, which preserves
+$\tau$. Their kernel projections have finite trace because each is dominated
+by $|A^*A-1|$ or $|AA^*-1|$, respectively. Writing $A=1+K$ gives
+\[
+ \tau(A^*A-1)=\tau(K+K^*+K^*K)
+ =\tau(K+K^*+KK^*)=\tau(AA^*-1).
+\]
+The integrals of $s-1$ over the nonzero spectral parts agree and are
+absolutely convergent. The displayed equality therefore forces the kernel
+traces to agree as well. Integrating $\log s$, with its allowed infinite
+negative part, proves $\ell(A^*A)=\ell(AA^*)$. Hence
+$\Delta_\tau(A)=\Delta_\tau(A^*)$.
+
+\emph{Invertible input.} On the invertible group of $1+\mathcal J$,
+the spectral-logarithm formula and multiplicativity are
+\citet[Propositions 7.5--7.6, p.~205]{HKS2018}. Their norm on the
+trace ideal is $\|K\|+\|K\|_1$, so the stated Banach-ideal hypotheses
+apply to the present $\mathcal J$. We use this known theorem only on
+invertible elements.
+
+\emph{One invertible factor.} For arbitrary $A\in\mathcal D$ put
+$A_\epsilon=((A^*A+\epsilon1)/(1+\epsilon))^{1/2}$, a positive invertible
+member of $\mathcal D$. If $B$ is invertible, then
+\[
+ |A_\epsilon B|^2
+ =\frac{B^*A^*AB+\epsilon B^*B}{1+\epsilon}.
+\]
+Apply Lemma~\ref{lemma-normalized-trace-log} with $C=B^*A^*AB$ and $D=B^*B$;
+its $D$ has finite trace logarithm because it is invertible. The lemma with
+$D=1$ also gives $\Delta_\tau(A_\epsilon)\to\Delta_\tau(A)$.
+Invertible multiplicativity and these limits prove
+$\Delta_\tau(AB)=\Delta_\tau(A)\Delta_\tau(B)$ for arbitrary $A$ and
+invertible $B$. Taking adjoints proves the case with the left factor
+invertible.
+
+\emph{Zero determinants propagate.} If $\ell(B^*B)=-\infty$ and $A$ is
+bounded, put $C=B^*A^*AB$, $D=B^*B$, and $c=\max(1,\|A\|^2)$.
+Then $C\leq cD$. Let $P=1_{[0,1/(2c)]}(D)$. Its trace is finite since
+$D-1\in L^1(\tau)$. The part of $-\log D$ outside $P$ is trace integrable,
+so $\tau(P\log(cD+\eta1)P)\to-\infty$ as $\eta\downarrow0$.
+Operator monotonicity of the logarithm gives
+\[
+ \tau(P\log(C+\eta1)P)
+ \leq\tau(P\log(cD+\eta1)P).
+\]
+If $\log^-C$ had finite trace, the left side would have a finite limit
+by spectral convergence for the finite normal functional
+$X\mapsto\tau(PXP)$; its positive part is bounded there. This uses
+the compression of $\log(C+\eta1)$, not the logarithm of a compression.
+The contradiction proves $\ell(C)=-\infty$.
+Thus $\Delta_\tau(B)=0$ implies $\Delta_\tau(AB)=0$.
+
+\emph{Both factors arbitrary.} If $\Delta_\tau(B)=0$, the preceding
+paragraph proves the desired equality. Otherwise $\ell(B^*B)$ is finite.
+Use the same $A_\epsilon$ and the same identity for $|A_\epsilon B|^2$.
+The one-invertible-factor case applies to $A_\epsilon B$, and
+Lemma~\ref{lemma-normalized-trace-log} applies with $D=B^*B$ even though $B$
+need not be invertible. Taking limits proves multiplicativity. Finally
+$B^*H_0B=(AB)^*(AB)$, and two applications of multiplicativity, together
+with adjoint symmetry, prove the stated answer to the manuscript's question.
+\end{proof}
+
+\begin{remark}[A second limiting argument by spectral truncation]
+\label{remark-spectral-floor-determinant}
+The noninvertible product law also follows from upper semicontinuity
+and order, using truncation on a finite-trace spectral region. This gives
+another proof of the limiting step, including zero determinants.
+\end{remark}
+\begin{proof}
+For positive $C,D\in1+\J$ with $C\leq D$, operator monotonicity
+gives $f_\delta(C)\leq f_\delta(D)$. The traces
+$\tau(f_\delta(C))$ and $\tau(f_\delta(D))$ are finite.
+Passing to the normalized limits proves $\ell(C)\leq\ell(D)$.
+Consequently, if $C_n\geq C$ and $C_n\to C$ in trace norm, order
+and Lemma~\ref{lemma-normalized-trace-log} give
+$\ell(C_n)\to\ell(C)$, also when the limit is $-\infty$.
+
+Fix positive $H_0\in1+\J$. For $0<\eta\leq\eta_0<1$ put
+$H_\eta=H_0\vee\eta1$ by spectral calculus and
+$E=1_{[0,\eta_0]}(H_0)$. Then
+\[
+ \tau(E)\leq\frac{\|H_0-1\|_1}{1-\eta_0}<\infty,
+ \qquad 0\leq H_\eta-H_0\leq\eta E.
+\]
+Thus $H_\eta$ is an invertible member of $1+\J$ and converges
+to $H_0$ in trace norm. For every $B\in1+\J$,
+\[
+ B^*H_\eta B\geq B^*H_0B,\qquad
+ \|B^*(H_\eta-H_0)B\|_1\leq\|B\|^2\eta\tau(E).
+\]
+The order-limit observation therefore proves
+\[
+ \ell(H_\eta)\longrightarrow\ell(H_0),\qquad
+ \ell(B^*H_\eta B)\longrightarrow\ell(B^*H_0B).
+\]
+If $B$ is invertible, the known invertible product law applied to
+$H_\eta^{1/2}B$ yields
+$\ell(B^*H_\eta B)=\ell(H_\eta)+\ell(B^*B)$.
+The second term is finite, so the limits prove the product law with
+one arbitrary factor and one invertible factor. Adjoint invariance
+gives the reverse order as well.
+
+Now $B$ may be arbitrary. The one-invertible-factor result, with
+left factor $H_\eta^{1/2}$, gives the same logarithmic equality.
+If $\ell(B^*B)=-\infty$, its right side is $-\infty$ for every
+$\eta$, and order forces $\ell(B^*H_0B)=-\infty$. Otherwise the
+finite second term permits passage to the limit. In both cases
+\[
+ \ell(B^*H_0B)=\ell(H_0)+\ell(B^*B).
+\]
+All terms belong to $\mathbb R\cup\{-\infty\}$, where this
+addition is defined. Taking $H_0=A^*A$ and exponentiating half the
+identity proves the full product law. This argument uses the known
+invertible theorem, adjoint invariance, order and upper semicontinuity;
+it does not use the separate zero-propagation paragraph above.
+\end{proof}
+
+
+\section{Definitions and limiting arguments that fail}
+
+These examples explain why the domain and the particular regularization
+in the preceding theorem are necessary.
+
+\begin{example}[Infinite rearrangement is not multiplicative]
+\label{example-infinite-rearrangement}
+Let $\M=B(\ell^2(\mathbb N))$ with its ordinary trace, and let $P$ be
+a rank-one projection. Set $A=1-P/2$ and $B=1+P$. Then $AB=1$.
+The decreasing generalized singular-value function, defined by
+\[
+ \mu_t(X)=\inf\{\|X(1-E)\|:E=E^*=E^2,\ \tau(E)\leq t\},
+\]
+satisfies $\mu_t(A)=1$ for every finite $t$: the identity on an
+infinite-dimensional complement forces the norm to be at least one.
+For $B$, it equals two for $0\leq t<1$ and one for $t\geq1$.
+Thus the literal infinite rearrangement expression gives
+\[
+ \exp\!\int_0^\infty\log\mu_t(A)\,dt=1,\quad
+ \exp\!\int_0^\infty\log\mu_t(B)\,dt=2,\quad
+ \exp\!\int_0^\infty\log\mu_t(AB)\,dt=1.
+\]
+Its product law fails even for invertible finite-rank perturbations of
+the identity. The spectral-logarithm values are instead $1/2$, $2$
+and $1$, as is seen on the one-dimensional nonidentity block.
+This refutes the unqualified infinite-trace reading of scans 027--030;
+Theorem~\ref{theorem-semifinite-determinant} gives the corrected
+scalar determinant on $1+\J$.
+\end{example}
+
+\begin{example}[A total scalar-plus-compact extension]
+\label{example-total-scalar-determinant}
+On $\ell^2$, the spectral-logarithm values of $2\,1$ and
+$\tfrac12\,1$ are $+\infty$ and $0$, but their product has value one.
+The pair $2\,1,\tfrac14\,1$ has the same two determinant values and
+product value zero. The pair $2\,1,\tfrac34\,1$ has product value
+$+\infty$. Hence no single-valued rule for $0\cdot\infty$ makes a
+total extended-nonnegative-valued determinant multiplicative while
+agreeing with the spectral logarithm on all positive scalars.
+Moreover, for a rank-one projection $P$, the operator $2\,1-2P$
+has both an infinite positive and an infinite
+negative logarithmic integral. Its unregularized trace logarithm is
+undefined. This is an obstruction to the unrestricted scalar domain,
+not to the determinant on $1+\J$.
+\end{example}
+
+\begin{example}[Trace-norm continuity fails]
+\label{example-log-determinant-discontinuity}
+In $L^\infty([0,1])$ with integral trace, let $a_n=e^{-n}$ on
+$[0,1/n]$ and $a_n=1$ elsewhere. Every $a_n$ is invertible,
+\[
+ \|a_n-1\|_1=(1-e^{-n})/n\longrightarrow0,
+ \qquad \Delta(a_n)=e^{-1}\ne1=\Delta(1).
+\]
+Thus ordinary trace-norm continuity cannot justify the extension in
+scans 028--030. The upper semicontinuity and the specified normalized
+paths of Lemma~\ref{lemma-normalized-trace-log} are the valid substitute.
+\end{example}
+
+\begin{example}[Finite value does not characterize the trace ideal]
+\label{example-compact-determinant-finiteness}
+Let $K=-\operatorname{diag}(1/(2n))$ on $\ell^2$. It is compact,
+$\sum_n1/(2n)=\infty$, and $1+K$ is positive and invertible. Since
+$\log(1-x)\leq-x$ for $0<x<1$, its spectral-logarithm determinant
+is zero, a finite value. Its decreasing singular-value function is
+identically one: infinitely many diagonal entries exceed $1-\epsilon$
+for every $\epsilon>0$, and no finite-rank projection removes them.
+Thus the infinite rearrangement determinant is one.
+Both readings contradict a claim that a finite determinant alone
+characterizes trace-class compact perturbations; they give distinct
+counterexamples because they evaluate different definitions.
+\end{example}
+
+\begin{example}[A corner supremum with an at-most trace constraint]
+\label{example-corner-determinant-budget}
+Let $\M=L^\infty([0,1])$, $\tau(1)=1$, and $A=a1$ for $a>0$.
+For a projection $E$ of trace $s$, the determinant in its corner,
+with the restricted unnormalized trace, is $a^s$; the zero corner
+has determinant one. Consequently, for $0\leq t\leq1$,
+\[
+ \sup_{\tau(E)\leq t}\Delta_E(EAE)=\max(1,a^t),
+ \qquad
+ \exp\!\int_0^t\log\mu_s(A)\,ds=a^t.
+\]
+The first formula follows by maximizing $a^s$ over $0\leq s\leq t$;
+all such traces occur as interval projections. With $a=1/2$ and
+$t=1$ the two sides are $1$ and $1/2$. Thus the at-most-trace
+corner formula on scan~031 is false, even for a positive scalar.
+For scan~036's strict inequality, the supremum is still one when
+$a<1$ and $t>0$, since projections can have arbitrarily small trace.
+Its continuous-trace qualification therefore does not repair the
+formula. With the exact-trace constraint, the scalar answer is $a^t$.
+\end{example}
+
+\begin{remark}[Polar decomposition retains a conjugation]
+\label{remark-polar-congruence}
+If $B=UL$ is a polar decomposition, then $B^*H_0B=LU^*H_0UL$.
+One cannot replace this by $LH_0L$. For example, take
+$L=1$, $H_0=\operatorname{diag}(1,2)$ and
+$U=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$.
+The two matrices are $\operatorname{diag}(2,1)$ and
+$\operatorname{diag}(1,2)$. Their determinants agree, but that
+agreement needs the determinant's invariance; it does not follow
+from equality of the matrices.
+\end{remark}
+
+\section{A complete deduction from the 1956 foundations}
+
+We now prove Theorem~\ref{theorem-fredholm-foundations-trace}, keeping
+its finite-rank estimate, zero-free case and quotient argument explicit.
+\begin{proof}
+Use the symmetric multilinear forms $a_n(T_1,\ldots,T_n)$ normalized by
+\[
+ F_T(z)=\det(1+zT)=\sum_{n\geq0}z^n a_n(T,\ldots,T),
+ \qquad a_1(T)=\operatorname{Tr}T.
+\]
+The exact printed normalization is \cite[Chapter I, \S2, p.~328,
+equations (1)--(4)]{Groth1956Fredholm}: on rank-one arguments the
+coefficient is $1/n!$ times the determinant of the pairings.
+Chapter~I, \S1, Proposition~1 and its corollary, p.~327, explicitly say
+that the mixed exterior product vanishes if $k$ arguments equal an
+operator of rank less than $k$. Chapter~II, \S2, Proposition~1,
+pp.~346--348, extends the forms continuously to nuclear operators, with
+\[
+ |a_n(T_1,\ldots,T_n)|\leq\frac1{n!}
+       \prod_{i=1}^n\|T_i\|_1
+\]
+in the Hilbert case: the constant $k_n$ equals $1$ on p.~348. The
+trace-class and nuclear norms agree by the singular-value expansion.
+Continuity extends the mixed-rank vanishing rule when the other arguments
+are arbitrary trace-class operators.
+
+\emph{Minimal exponential type.}
+Given $\epsilon>0$, choose a finite-rank operator $A$ with rank $m$ and
+write $T=A+R$, where $\|R\|_1<\epsilon/2$. By multilinearity, all terms
+with more than $m$ copies of $A$ vanish. For $r=|z|$,
+\[
+\begin{aligned}
+ |F_T(z)|
+ &\leq\sum_{n\geq0}\sum_{j=0}^{\min(m,n)}
+   \binom nj\frac{r^n}{n!}\|A\|_1^j\|R\|_1^{n-j} \\
+ &=e^{r\|R\|_1}\sum_{j=0}^{m}\frac{(r\|A\|_1)^j}{j!}
+ \leq C_\epsilon e^{\epsilon r}.
+\end{aligned}
+\]
+The last step absorbs a fixed polynomial into $e^{\epsilon r/2}$.
+This obtains minimal exponential type using the printed mixed bound,
+without assuming a spectral trace formula or spectral continuity.
+
+\emph{The quasinilpotent case.}
+If $\sigma(T)\subseteq\{0\}$, the determinant zero theorem
+\cite[Chapter II, \S4, Theorem 2 and corollary, pp.~354--355]{Groth1956Fredholm}
+implies that $F_T$ is zero-free. It has an entire logarithm $h$, with
+$h(0)=0$ and
+\[
+ \Re h(z)\leq\epsilon|z|+\log C_\epsilon.
+\]
+Fix $w$ and a disk of radius $L$ around $w$. Put
+$B=\epsilon(L+|w|)+\log C_\epsilon$.
+The elementary derivative bound for an analytic function with real part
+at most $B$ on this disk gives
+\[
+ |h'(w)|\leq\frac{2}{L}\bigl(B-\Re h(w)\bigr).
+\]
+For completeness, when $B-\Re h(w)>0$ apply Schwarz's lemma to
+\[
+ \frac{(B-h(z))-(B-h(w))}
+      {(B-h(z))+\overline{B-h(w)}};
+\]
+it maps the disk to the unit disk and vanishes at $w$. When the real-part
+difference is zero, the maximum principle makes $h$ constant. Let
+$L\to\infty$ and then $\epsilon\downarrow0$. Thus $h'=0$, so $F_T=1$,
+and its linear coefficient gives $\operatorname{Tr}T=0$.
+
+\emph{The general case.}
+First reduce to the separable reducing space
+$\overline{\operatorname{ran}T+\operatorname{ran}T^*}$, on whose
+orthogonal complement $T$ is zero. Let $M$ be the closed span of the
+finite-dimensional primary spaces for all nonzero eigenvalues of $T$.
+Choose Jordan flags in these spaces, list them successively, and apply
+Gram--Schmidt along the increasing invariant finite-dimensional sums.
+This gives an orthonormal basis of $M$ in which $T|_M$ is triangular,
+with diagonal the nonzero eigenvalues counted algebraically. Since the
+restriction is trace class, its diagonal is absolutely summable, and
+\[
+ \operatorname{Tr}(T|_M)=\sum_j\lambda_j(T).
+\]
+No completeness of the generalized eigenvectors in the whole Hilbert
+space has been assumed.
+
+The quotient operator on $H/M$, or equivalently the compression $Q$ to
+$M^\perp$, is compact and has no nonzero spectral value. To verify this,
+if $\lambda\ne0$ lies outside $\sigma(T)$, the bounded inverse of
+$T-\lambda$ preserves each primary space and hence $M$, and induces
+an inverse on the quotient. If $\lambda\in\sigma(T)\setminus\{0\}$,
+the spectral projection of
+\cite[Chapter II, \S4, Theorem 4, pp.~359--361]{Groth1956Fredholm}
+splits off its finite primary space $E_\lambda\subseteq M$. On the
+complementary invariant space $N$ the operator $T-\lambda$ is invertible.
+Moreover $M=E_\lambda\oplus(M\cap N)$, and that inverse preserves the
+closed span $M\cap N$ of the remaining primary spaces. It therefore
+induces an inverse on $N/(M\cap N)\simeq H/M$. This proves
+$\sigma(Q)\subseteq\{0\}$.
+
+The compression $Q$ is trace class, so the preceding case gives
+$\operatorname{Tr}Q=0$. Taking an orthonormal basis of $M$ followed by
+one of $M^\perp$, absolute convergence of trace-class diagonals gives
+\[
+ \operatorname{Tr}T=\operatorname{Tr}(T|_M)+\operatorname{Tr}Q
+                  =\sum_j\lambda_j(T).
+\]
+This completes the deduction from the printed determinant foundations.
+\end{proof}
+
+\section{What the dated printed sources establish}
+
+The following comparison concerns published occurrences and exact
+proof dependencies. It does not date an undated archival leaf.
+
+\begin{proposition}[Published assertions and sufficient inputs]
+\label{proposition-trace-publication-evidence}
+The 1951 \emph{Comptes rendus} note announces Hilbert-space genus zero.
+The inspected fourth printing of the memoir copyrighted 1955 states
+both that conclusion and continuity of the unordered eigenvalue list
+in the actual $\ell^1$ metric. Each is sufficient for the trace
+formula. The final text of Bourbaki expos\'e~91, dated June 1957,
+explicitly states the Hilbert determinant product and extends its
+coefficient identities to trace-class operators. Lidskii's 1959
+endnote independently points to the memoir. The 1961 trace article
+uses the Hilbert trace formula as an input.
+\end{proposition}
+\begin{proof}[Source comparison and the precise implications]
+The last paragraph of \S1 on p.~1557 of
+\citet{Groth1951CR} asserts genus at most one in general and genus
+zero on a Hilbert space, with a detailed exposition promised elsewhere.
+No normality condition is imposed. The three-page note does not give
+the Hilbert genus-zero proof. Its first-page presentation footnote
+records 3 December 1951.
+
+In \citet[Chapter II, \S1, no.~4, p.~13]{GrothPTT1955}, the expansion
+$\det(1-zu)=1-z\Tr u+\cdots$, the zero-eigenvalue correspondence
+with multiplicities, and Hilbert genus zero for Schatten exponent
+$p\leq1$ are all explicit. Their combination gives the product and
+trace identities by comparing the coefficient of $z$. The inspected
+copy identifies itself as the fourth printing, 1966, with copyright
+1955; it is not a collation of the first printing.
+
+Remark~4, pp.~20--22, distinguishes $\Sigma_{(p)}$, unordered
+$p$-summable sequences, from $\Sigma_{[p]}$, the intersection of
+$\Sigma_{(q)}$ for $q>p$. Its Hilbert continuity assertion has target
+$\Sigma_{(p)}$ and includes $p=1$. Write
+\[
+ d_1(\alpha,\beta)=\inf\sum_j|\alpha_j-\beta_j|,
+\]
+where the infimum runs over enumerations padded with zeros. For any
+two absolutely summable lists,
+$|\sum\alpha_j-\sum\beta_j|\leq d_1(\alpha,\beta)$.
+If $T_n$ are finite-rank and converge to $T$ in trace norm, the
+asserted spectral continuity gives
+\[
+ \sum_j\lambda_j(T_n)\longrightarrow\sum_j\lambda_j(T).
+\]
+The finite-rank trace formula and continuity of the trace give the
+claimed identity. This is an explicit deduction from the memoir's
+assertion. Remark~4 reduces a Banach-space result to that Hilbert
+assertion and does not prove the latter in that paragraph.
+
+The dependencies in the cited no.~4 are clear: the corollary on p.~14
+invokes the Hilbert assertion recalled on p.~13; Proposition~1,
+pp.~14--16, reduces compositions to it; Theorem~4, pp.~16--19,
+obtains the general $2/3$-summability theorem. The canonical product
+on p.~18 still has a linear exponential involving the nuclear trace.
+It does not remove that factor for every trace-class Hilbert operator.
+The question on p.~20 concerns the general Banach-space situation.
+These observations concern these exact passages, not an assertion that
+every page of every printing has been collated.
+
+Bourbaki expos\'e~91 defines Fredholm operators by the completed
+projective tensor product in \S2, p.~380, hence by the trace ideal
+in the Hilbert case. In \S4(c), formula (24), p.~383, it explicitly
+states the genus-zero product and then extends coefficient identities
+(10), p.~378, to this case \citep{GrothBourbaki91}. The first such
+identity is the trace formula. Its opening page dates the lecture to
+March 1954, whereas the final page bears June 1957. The inspected
+text therefore supports the dated final assertion; it does not date
+every sentence to the earlier lecture.
+
+The 1956 erratum explains that Hilbert eigenvalue results intended
+for the Fredholm paper were removed after Grothendieck considered
+them essentially contained in Weyl's paper, leaving references in
+the memoir inadequate \citep[p.~119]{Groth1956Erratum}. The
+coefficient and zero-theorem passages used in
+Theorem~\ref{theorem-fredholm-foundations-trace} supply its
+hypotheses. The finite-rank-tail, zero-free-logarithm and global
+quotient deduction given here are not printed in those passages.
+
+Lidskii's original final paragraph and footnote refer to Weyl's
+1949 result and to Grothendieck's memoir, listed as references 11
+and 12 \citep[p.~487]{Lidskii1959}. Lidskii says that he learned
+these facts after preparing the paper for press. The receipt line,
+23 November 1958, does not therefore date the later endnote. This
+is a contemporary pointer to the memoir, not evidence that a
+particular proof or a particular Montpellier leaf had been printed.
+
+Finally \citet[Proposition (2), remark (a), p.~142]{GrothTrace1961}
+uses both the absolute summability and trace identity for a nuclear
+Hilbert-space operator. Factorization through Hilbert space then
+answers Sikorski's cyclic triple-trace question. The article records
+receipt on 20 June 1960. Its reference to Cartier's February 1961
+Bourbaki lecture is expressly an addition during proof correction.
+Neither date identifies the older trace leaves.
+\end{proof}
+
+The metric \emph{R\'esum\'e} gives a different set of Hilbert-space
+statements. Its \S3, no.~6, p.~53 defines $\rho_i(u)$ using
+$(u^*u)^{1/2}$. Theorem~5, p.~54 characterizes nuclear
+\emph{Hermitian} operators by summable eigenvalues and treats a
+general $u$ through its positive modulus. The following
+Hilbert--Schmidt identities and final note 8 bis, p.~77 concern
+singular values and duality \citep{GrothMetricResume}.
+These particular passages do not prove the trace-eigenvalue formula
+for an arbitrary nonnormal operator.
+
+\section{What remains open}
+
+The mathematical product laws above have the stated domains. An
+unrestricted determinant on every scalar-plus-compact operator,
+agreeing with the spectral-logarithm values, is refuted by
+Example~\ref{example-total-scalar-determinant}. Ordinary trace-norm
+continuity is refuted by
+Example~\ref{example-log-determinant-discontinuity}. These are
+settled obstructions, not limiting steps left implicit in the proof.
+
+The remaining archival question is the date and circulation of the
+particular cote~1 trace leaves. The inventory describes undated
+mathematical notes and a letter dated 1953
+\citep[presentation p.~9, inventory p.~34]{MontpellierCatalogue2019}.
+The folder's date does not date each note. The mathematical arguments,
+the 1951 announcement, the later
+memoir printing and Lidskii's contemporary pointer do not supply the
+missing identification. A dated original witness identifying these
+leaves, or an independently dated copy of their argument, is needed.
+Likewise, exact claims about first-printing wording require collation
+of that printing. No priority conclusion follows from the evidence
+proved here.
+
+\subsection*{Method}
+
+The mathematics and text are AI-produced by GPT-6 Astra (OpenAI),
+ChatGPT Pro mode, on 29--30 November 2026. The main mathematical statements were
+separately reconstructed from statements alone by the same model,
+and the source comparisons and complete proofs received further
+same-model review. Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page, and
+compared the statement of the invertible determinant theorem with its arXiv source and the calculation in Simon's
+Lemma~3.1 with the printed page. Version~2 (2 December 2026) adds the references to Brown and to Azamov
+and the sentences about them; Section~1.7 of Azamov's thesis was opened, Brown's paper was not. No statement or
+proof is changed. No human or formal verification is claimed.
+The original text is dedicated to the public domain under CC0 1.0.
+The \href{\workbenchurl}{Schemes and Moduli Workbench} holds the
+finite determinant checks, source-verification records and proof-check
+events. The \href{\recordurl}{permanent records directory} identifies
+their publication records. External source texts are cited and are
+not redistributed with this paper.
+
+\begingroup\small
+\begin{thebibliography}{16}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Azamov(2008)]{Azamov2008}
+Nurulla Azamov.
+\newblock \emph{Spectral shift function in von {Neumann} algebras}.
+\newblock PhD thesis, Flinders University, 2008.
+\newblock \url{https://theses.flinders.edu.au/view/0227a48c-074d-4a1c-90fd-d0af44fa0c98/1}.
+
+\bibitem[Brown(1986)]{Brown1986}
+L.~G. Brown.
+\newblock Lidskii's theorem in the type {II} case.
+\newblock In \emph{Geometric methods in operator algebras ({Kyoto}, 1983)}, Pitman Research
+  Notes in Mathematics 123, pages 1--35. Longman, 1986.
+
+\bibitem[de~la Harpe(2013)]{deLaHarpe2013}
+Pierre de~la Harpe.
+\newblock The {Fuglede--Kadison} determinant, theme and variations.
+\newblock \emph{Proceedings of the National Academy of Sciences of the United
+  States of America}, 110\penalty0 (40):\penalty0 15864--15877, 2013.
+\newblock \doi{10.1073/pnas.1202059110}.
+\newblock URL \url{https://arxiv.org/abs/1107.1059}.
+
+\bibitem[Fack(1983)]{Fack1983}
+Thierry Fack.
+\newblock Proof of the conjecture of {A. Grothendieck} on the
+  {Fuglede--Kadison} determinant.
+\newblock \emph{Journal of Functional Analysis}, 50\penalty0 (2):\penalty0
+  215--228, 1983.
+\newblock \doi{10.1016/0022-1236(83)90068-X}.
+\newblock URL
+  \url{https://www.academia.edu/23652640/Proof_of_the_conjecture_of_A_Grothendieck_on_the_Fuglede_Kadison_determinant}.
+\newblock Read in the text of the paper hosted at the linked page.
+
+\bibitem[Grothendieck(1951)]{Groth1951CR}
+Alexander Grothendieck.
+\newblock Sur une notion de produit tensoriel topologique d'espaces vectoriels
+  topologiques, et une classe remarquable d'espaces vectoriels li{\'e}e {\`a}
+  cette notion.
+\newblock \emph{Comptes rendus de l'Acad{\'e}mie des sciences de Paris},
+  233:\penalty0 1556--1558, 1951.
+\newblock URL
+  \url{https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/AG/AG-5.pdf}.
+
+\bibitem[Grothendieck(1954)]{GrothBourbaki91}
+Alexander Grothendieck.
+\newblock La th{\'e}orie de {Fredholm}.
+\newblock In \emph{S{\'e}minaire Bourbaki, ann{\'e}es
+  1951/52--1952/53--1953/54, expos{\'e}s 50--100}, number~2 in S{\'e}minaire
+  Bourbaki, pages 377--384. Soci{\'e}t{\'e} math{\'e}matique de France, 1954.
+\newblock URL \url{https://www.numdam.org/article/SB_1951-1954__2__377_0.pdf}.
+\newblock Lecture of March 1954; the printed text is dated June 1957.
+
+\bibitem[Grothendieck(1955)]{GrothPTT1955}
+Alexander Grothendieck.
+\newblock \emph{Produits tensoriels topologiques et espaces nucl{\'e}aires}.
+\newblock Number~16 in Memoirs of the American Mathematical Society. American
+  Mathematical Society, 1955.
+\newblock URL
+  \url{https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/PTT.pdf}.
+\newblock Cited from the fourth printing, 1966.
+
+\bibitem[Grothendieck(1956{\natexlab{a}})]{Groth1956Erratum}
+Alexander Grothendieck.
+\newblock Erratum au m{\'e}moire: Produits tensoriels topologiques et espaces
+  nucl{\'e}aires.
+\newblock \emph{Annales de l'Institut Fourier}, 6:\penalty0 117--120,
+  1956{\natexlab{a}}.
+\newblock URL \url{https://www.numdam.org/article/AIF_1956__6__117_0.pdf}.
+
+\bibitem[Grothendieck(1956{\natexlab{b}})]{Groth1956Fredholm}
+Alexander Grothendieck.
+\newblock La th{\'e}orie de {Fredholm}.
+\newblock \emph{Bulletin de la Soci{\'e}t{\'e} Math{\'e}matique de France},
+  84:\penalty0 319--384, 1956{\natexlab{b}}.
+\newblock \doi{10.24033/bsmf.1476}.
+\newblock URL \url{https://www.numdam.org/article/BSMF_1956__84__319_0.pdf}.
+
+\bibitem[Grothendieck(1961)]{GrothTrace1961}
+Alexander Grothendieck.
+\newblock The trace of certain operators.
+\newblock \emph{Studia Mathematica}, 20\penalty0 (2):\penalty0 141--143, 1961.
+\newblock \doi{10.4064/sm-20-2-141-143}.
+\newblock URL
+  \url{https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/AG/AG-Trace-ope.pdf}.
+
+\bibitem[Grothendieck(1996)]{GrothMetricResume}
+Alexander Grothendieck.
+\newblock R{\'e}sum{\'e} de la th{\'e}orie m{\'e}trique des produits tensoriels
+  topologiques.
+\newblock \emph{Resenhas do Instituto de Matem{\'a}tica e Estat{\'i}stica da
+  Universidade de S{\~a}o Paulo}, 2\penalty0 (4):\penalty0 401--481, 1996.
+\newblock \doi{10.11606/resimeusp.v2i4.74836}.
+\newblock URL
+  \url{https://revistas.usp.br/resenhasimeusp/article/download/74836/78406}.
+\newblock Facsimile with the original pagination; cited by its pages.
+
+\bibitem[Grothendieck(n.d.)]{ArchiveTrace}
+Alexander Grothendieck.
+\newblock Montpellier archive, cote 1: trace and determinant notes.
+\newblock Universit{\'e} de Montpellier, undated manuscript, n.d.
+\newblock URL \url{https://grothendieck.umontpellier.fr/1.pdf}.
+
+\bibitem[Hochs et~al.(2018)Hochs, Kaad, and Schemaitat]{HKS2018}
+Peter Hochs, Jens Kaad, and Andr{\'e} Schemaitat.
+\newblock Algebraic {K}-theory and a semifinite {Fuglede--Kadison} determinant.
+\newblock \emph{Annals of K-Theory}, 3\penalty0 (2):\penalty0 193--206, 2018.
+\newblock \doi{10.2140/akt.2018.3.193}.
+\newblock URL \url{https://doi.org/10.2140/akt.2018.3.193}.
+
+\bibitem[Lidskii(1959)]{Lidskii1959}
+Viktor~Borisovich Lidskii.
+\newblock Nesamosopryazhennye operatory, imeyushchie sled [non-selfadjoint
+  operators having a trace].
+\newblock \emph{Doklady Akademii Nauk SSSR}, 125\penalty0 (3):\penalty0
+  485--487, 1959.
+\newblock URL
+  \url{https://archive.org/download/rossiiskaya-akademiya-nauk-doklady_1959-03-21_125_3/rossiiskaya-akademiya-nauk-doklady_1959-03-21_125_3.pdf}.
+
+\bibitem[{OpenAI}(2026)]{OpenAI2026Determinant}
+{OpenAI}.
+\newblock Determinant-conjecture formalization: problem 197.
+\newblock OpenAI mathematics repository, explanatory note, 2026.
+\newblock URL \url{https://github.com/openai/math/blob/main/lean/docs/197.md}.
+
+\bibitem[Simon(1977)]{Simon1977}
+Barry Simon.
+\newblock Notes on infinite determinants of {Hilbert} space operators.
+\newblock \emph{Advances in Mathematics}, 24:\penalty0 244--273, 1977.
+\newblock \doi{10.1016/0001-8708(77)90057-3}.
+\newblock URL \url{https://math.caltech.edu/SimonPapers/74.pdf}.
+
+\bibitem[{Universit{\'e} de Montpellier}(2019)]{MontpellierCatalogue2019}
+{Universit{\'e} de Montpellier}.
+\newblock Retour d'exp{\'e}rience sur le traitement du fonds d'archives
+  d'{Alexander Grothendieck}, November 2019.
+\newblock URL
+  \url{https://www.cirm-math.fr/RepOrga/2095/Slides/DIAPORAMA_V2_RNBM_Groth_nov19.pptx.pdf}.
+
+\bibitem[Yin(2026)]{Yin2026}
+Sheng Yin.
+\newblock A variational formula for affine semicircular determinants.
+\newblock Hexagon 2610.00180v1, October 2026.
+\newblock URL \url{https://hexagonmath.org/2610.00180v1}.
+
+\end{thebibliography}
+\endgroup
+\end{document}
