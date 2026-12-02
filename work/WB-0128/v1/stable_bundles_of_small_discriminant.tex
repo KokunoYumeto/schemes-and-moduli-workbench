@@ -1,0 +1,392 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage{enumitem}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\usepackage{xurl}
+\setlength{\emergencystretch}{2em}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{question}[theorem]{Question}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\R}{\mathbf R}
+\newcommand{\C}{\mathbf C}
+\newcommand{\F}{\mathbf F}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cN}{\mathcal N}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\ad}{\operatorname{ad}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\ch}{\operatorname{ch}}
+\newcommand{\Hol}{\operatorname{Hol}}
+\newcommand{\NS}{\operatorname{NS}}
+\newcommand{\Br}{\operatorname{Br}}
+\newcommand{\PU}{\mathrm{PU}}
+\newcommand{\SU}{\mathrm{SU}}
+\newcommand{\U}{\mathrm{U}}
+\newcommand{\PGL}{\mathrm{PGL}}
+\newcommand{\et}{\mathrm{\acute et}}
+\newcommand{\E}{\mathbf E}
+\hypersetup{pdftitle={Stable bundles of small discriminant and the fundamental group of a surface},pdfauthor={}}
+\title{Stable bundles of small discriminant\\ and the fundamental group of a surface\thanks{AI-produced. Found, proved and
+written by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for what was checked and by whom. No human
+has checked this text. To the extent that any rights exist in it, they are dedicated to the public domain under CC0~1.0.}}
+\author{}
+\date{1 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $S$ be a simply connected compact K\"ahler surface. We prove that there is a constant $\sigma>0$, depending only on $S$ and the K\"ahler metric, such that $2rc_2(E)-(r-1)c_1(E)^2\ge\sigma r^2$ for every stable sheaf $E$ of rank $r\ge2$. This is the strong Bogomolov inequality in the sense of Nakashima; the exponent $2$ cannot be raised, and the constant $c_2(S)/12$, for which Douglas, Reinbacher and Yau had asked, is known to be too large. For a polarized projective surface with finite fundamental group it follows that the Le Potier function meets the Bogomolov--Gieseker parabola exactly over the points of $\frac1e\Z$, where $e$ is the divisibility of the polarization on the universal cover, and stays below it by a fixed amount everywhere else; in particular it is discontinuous at $0$. This proves for finite fundamental groups a conjecture of Fu, Li and Zhao on surfaces of irregularity zero, which Dell showed to fail for some surfaces whose fundamental group is infinite. Conversely, if the profinite completion of the fundamental group is infinite, there is no gap at $0$. The proof compares the heat trace of $\End E$ with that of the trivial bundle, for a Hermite--Einstein connection whose curvature is small in the $L^2$ norm normalized by the rank, and then applies Riemann--Roch. The same argument bounds from below the second Chern class of the Azumaya algebras on a simply connected projective surface that are generically division algebras.
+\end{abstract}
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+\section{Results}
+For a torsion-free coherent sheaf $E$ of rank $r\ge1$ on a compact complex surface we write
+\[
+ \Delta(E)=2r\,c_2(E)-(r-1)\,c_1(E)^2 .
+\]
+If $E$ is semistable with respect to some K\"ahler class, then $\Delta(E)\ge0$ (Bogomolov \cite{Bogomolov}, L\"ubke \cite{Luebke}). Both the invariant and the inequality are natural for $\End E$: one has $c_2(\End E)=\Delta(E)$, so that $\Delta(E)/r^2$ is the second Chern number of $\End E$ per unit of its rank. On an abelian surface there are stable bundles of arbitrarily large rank with $\Delta=0$, the simple semi-homogeneous bundles of Mukai \cite{Mukai}. The question here is what happens when the fundamental group is small.
+
+\begin{mainthm}\label{thm-gap}
+Let $(S,\omega)$ be a compact K\"ahler surface with $\pi_1(S)=1$. For every $\eta\in(0,\frac12)$ there is $\delta>0$, depending only on $(S,\omega)$ and $\eta$, with the following property. If $E$ is an $\omega$-polystable holomorphic vector bundle of rank $r$ with $\Delta(E)<\delta r^2$, then
+\[
+ E\simeq L^{\oplus m}\oplus E',\qquad L\text{ a line bundle},\quad m\ge(1-\eta)r .
+\]
+In particular there is $\sigma=\sigma(S,\omega)>0$ such that $\Delta(E)\ge\sigma r^2$ for every $\omega$-stable torsion-free sheaf $E$ of rank $r\ge2$.
+\end{mainthm}
+
+For a polarized projective surface $(S,H)$ put $\mu_H(E)=H\cdot c_1(E)/(H^2\rk E)$. Fu, Li and Zhao define the Le Potier function $\Phi_{S,H}\colon\R\to\R$ by
+\[
+ \Phi_{S,H}(x)=\limsup_{\mu\to x}\ \sup\Bigl\{\frac{\ch_2(F)}{H^2\rk F}\ :\ F\ \mu_H\text{-semistable torsion-free},\ \mu_H(F)=\mu\Bigr\},
+\]
+where $\mu=x$ is allowed. It is upper semicontinuous, $\Phi_{S,H}(x)\le x^2/2$, and $\Phi_{S,H}(0)=0$ because of $\OO_S$ \cite[Definition~3.1 and Proposition~3.2]{FLZ}. It governs the geometric Bridgeland stability conditions on $S$ \cite[Theorem~3.4 and Proposition~3.6]{FLZ}, \cite[Theorem~5.10]{Dell}.
+
+\begin{mainthm}\label{thm-lepotier}
+Let $(S,H)$ be a polarized smooth complex projective surface.
+\begin{enumerate}[label=(\roman*)]
+\item Suppose that $\pi_1(S)$ is finite, of order $N$, with universal cover $f\colon\tilde S\to S$. There is $\sigma>0$ such that $\Delta(E)\ge\sigma r^2$ for every $\mu_H$-stable torsion-free sheaf $E$ of rank $r$, with the exception of the locally free sheaves $E$ for which $f^*E\simeq L^{\oplus r}$ with a line bundle $L$ on $\tilde S$; for these $r\le\sqrt N$ and $\Delta(E)=0$. Let $e$ be the largest integer by which $c_1(f^*H)$ is divisible in $\NS(\tilde S)$. There is $\sigma'>0$ with
+\[
+ \Phi_{S,H}(x)=\frac{x^2}2\quad\text{for }x\in\tfrac1e\Z,\qquad\quad \Phi_{S,H}(x)\le\frac{x^2}2-\sigma'\quad\text{for }x\in\R\setminus\tfrac1e\Z .
+\]
+In particular $\Phi_{S,H}$ is not continuous at $0$.
+\item If the profinite completion of $\pi_1(S)$ is infinite, then
+\[
+ \limsup_{0\ne x\to0}\Phi_{S,H}(x)=0 ,
+\]
+and for no $R\ge1$ and $\sigma>0$ does $\Delta(E)\ge\sigma r^2$ hold for all $\mu_H$-stable $E$ of rank $r\ge R$.
+\end{enumerate}
+\end{mainthm}
+
+So for a surface with residually finite fundamental group, $\limsup_{0\ne x\to0}\Phi_{S,H}(x)<\Phi_{S,H}(0)$ if and only if $\pi_1(S)$ is finite.
+
+\subsection{What was known}
+For a polarized variety $(X,H)$ of dimension $n\ge2$ Nakashima expected that $\Delta(E)\cdot H^{n-2}\ge\alpha r^2$ might hold for all stable bundles $E$ of rank $r\ge2$, with some constant $\alpha>0$ depending on $X$ and $H$, and called this the strong Bogomolov inequality of type $\alpha$ \cite[Definition~2.1]{NakashimaCY}. He showed that it fails if $H^1(X,\OO_X)=0$ and $\operatorname{Pic}(X)$ is generated by a very ample sheaf, for every $\alpha>2$ if $n=2$, and for every $\alpha>0$ if $n\ge3$ \cite[Theorems~4.2 and~4.4]{NakashimaCY}. Later Nakashima called the inequality $\Delta(E)\ge\sigma r^{l}$, for all stable $E$ of rank $r\ge2$ and with a constant $\sigma>0$ depending only on $(S,H)$, the strong Bogomolov inequality $\mathrm{SBI}_l$ \cite{NakashimaLarge}; Anghel and Buruiana show that $\mathrm{SBI}_l$ fails on every surface for $l>4$ \cite[Definition~4.1 and Corollary~4.3]{AnghelBuruiana}. In fact it fails on every polarized surface for every $l>2$, by a theorem of Ein, Lazarsfeld and Mustopa: for $d\gg0$ the kernel $M_d$ of $H^0(S,\OO(dH))\otimes\OO_S\to\OO(dH)$ is $\mu_H$-stable \cite[Theorem~A]{ELM}, and with $r=\rk M_d$ one has $\Delta(M_d)=(r+1)d^2H^2\sim2r^2$. So the exponent $2$ in Theorem~\ref{thm-gap} cannot be raised, and $\sigma\le2$. Douglas, Reinbacher and Yau asked whether $\Delta(E)\ge\frac{r^2}{12}c_2(S)$ for stable bundles with non-trivial moduli on a simply connected surface with ample or trivial canonical bundle \cite[end of Appendix~A]{DRY}; counterexamples were given by Costa and Mir\'o-Roig \cite{CostaMiroRoig} and by Nakashima \cite{NakashimaStrong}; see \cite[\S1]{AnghelBuruiana}. Theorem~\ref{thm-gap} says that some positive constant, depending on the surface and the polarization, does work on every simply connected surface. On a K3 surface Riemann--Roch gives $\Delta(E)\ge2r^2-2$ for stable $E$, and on the projective plane it gives $\Delta(E)\ge r^2-1$. Stronger inequalities of Bogomolov--Gieseker type on particular surfaces are a main tool for stability conditions on threefolds \cite{LiQuintic,Koseki}; see \cite{LLP} for a recent general result in dimension at least three.
+
+Fu, Li and Zhao conjectured that $\Phi_{S,H}$ is not continuous at $0$ when $H^1(S,\OO_S)=0$ \cite[\S4.4]{FLZ}, and expected that this would lead to non-geometric stability conditions. Dell found that $\Phi_{S,H}(x)=x^2/2$ for suitable $H$ on the Beauville-type surfaces $(C_1\times C_2)/G$, which have $q=0$ and infinite, residually finite fundamental group, so the conjecture fails there \cite[Theorem~4.18 and Example~4.19]{Dell}; the proof uses that $\Phi_{X/G,H}=\Phi_{X,\pi^*H}$ for the quotient $\pi\colon X\to X/G$ by a finite group acting freely \cite[Proposition~4.11]{Dell}. Theorem~\ref{thm-lepotier} proves the conjecture when $\pi_1(S)$ is finite and shows that the Albanese variety is not what decides.
+
+I searched for earlier forms of Theorems~\ref{thm-gap} and~\ref{thm-lepotier} on 1~December 2026 (the works citing \cite{FLZ}, \cite{Dell}, \cite{DRY}, \cite{NakashimaStrong}, \cite{NakashimaLarge}, \cite{AnghelBuruiana} and \cite{CostaMiroRoig}, web searches, and Hexagon) and found none.
+
+\subsection{The idea}
+Suppose first that $\Delta(E)=0$ for a stable $E$. The Hermite--Einstein connection is then projectively flat, and $\pi_1(S)=1$ makes $\End E$ trivial, so $r=1$. Now suppose only that $\Delta(E)/r^2$ is small. The curvature of the induced $\PU(r)$-connection is small in $L^2$ for the matrix norm $|a|^2=r^{-1}\tr(aa^*)$. This norm is not submultiplicative, so there is no gauge fixing by elliptic estimates that is uniform in $r$. But it is bi-invariant under the unitary group, and holonomies of small loops are controlled linearly by the curvature. Since $\pi_1(S)=1$, the bundle $\End E$ looks like the trivial bundle $S\times M_r(\C)$ up to a set of directions whose proportion is small. Hence the number of small eigenvalues of natural Laplacians on $\End E$, divided by $r^2$, is nearly the one for the trivial bundle. For the $\bar\partial$-Laplacian on $(0,2)$-forms this gives $h^2(\End E)\le(p_g+\varepsilon)r^2$, whereas Riemann--Roch gives $h^0(\End E)+h^2(\End E)\ge(1+p_g)r^2-\Delta(E)$. So $h^0(\End E)\ge(1-2\varepsilon)r^2$.
+
+\section{Connections with small normalized curvature}\label{sec-heat}
+Let $(M,g)$ be a closed connected Riemannian manifold. Let $P$ be a principal $\PU(r)$-bundle over $M$ and $\cA=P\times_{\PU(r)}M_r(\C)$ the associated bundle of matrix algebras, with the Hermitian metric
+\[
+ \langle a,b\rangle=\tfrac1r\tr(ab^*),\qquad |a|^2=\langle a,a\rangle ,
+\]
+so that $|u|=1$ for unitary $u$, and $|uav|=|a|$ for unitary $u,v$. A connection $A$ on $P$ induces a metric covariant derivative $\nabla=\nabla_A$ on $\cA$ by derivations, and its curvature is a $2$-form $F=F_A$ with values in the trace-free skew-hermitian elements of $\cA$; we use $|F|^2=\sum_{i<j}|F_{ij}|^2$ in orthonormal frames of $M$. Put
+\[
+ \kappa(A)=\Bigl(\int_M|F_A|^2\,dv\Bigr)^{1/2},\qquad L_A=\tfrac12\nabla^*\nabla\ \text{ on }L^2(M,\cA),\qquad L_0=\tfrac12d^*d\ \text{ on }L^2(M).
+\]
+Constants written $C$ depend on $(M,g)$ and on finitely many choices made once for $(M,g)$, never on $r$, $P$ or $A$.
+
+\begin{proposition}\label{prop-lower}
+Suppose $\pi_1(M)=1$. For all $t>0$ and $\varepsilon>0$ there is $\kappa_0>0$, depending only on $(M,g)$, $t$ and $\varepsilon$, such that for every $r\ge1$ and every $\PU(r)$-connection $A$ with $\kappa(A)\le\kappa_0$,
+\[
+ r^{-2}\Tr e^{-tL_A}\ \ge\ \Tr e^{-tL_0}-\varepsilon .
+\]
+\end{proposition}
+
+\begin{proof}
+\emph{Step 1: local gauges.} Choose $\rho>0$ so small that geodesic balls of radius $\rho$ are strongly convex and geodesic balls of radius $4\rho$ are normal coordinate balls, and cover $M$ by finitely many open balls $B_1,\dots,B_m$ of radius $\rho$. Each $B_j$ lies in a normal coordinate ball about each of its points. Every non-empty intersection of them is geodesically convex, hence contractible, so the nerve $\cN$ of the cover is homotopy equivalent to $M$ and $\pi_1(\cN)=1$. For $y\in B_j$ trivialize $P$ over $B_j$ by parallel transport along the geodesics issuing from $y$. In normal coordinates $z=(z^i)$ at $y$ the connection form $a^y$ of this trivialization satisfies $z^ia^y_i(z)=0$ and
+\[
+ a^y_k(z)=\int_0^1\tau z^iF_{ik}(\tau z)\,d\tau .
+\]
+Let $\gamma_{yx}\colon[0,1]\to B_j$ be the geodesic from $y$ to $x$. Then $|a^y(x)|^2\le C\int_0^1|F|^2(\gamma_{yx}(\tau))\,d\tau$ by the Cauchy--Schwarz inequality. We integrate over $x$ and $y$ and use the following estimate, in which $V$ is any non-empty intersection of balls $B_j$ and $\phi\ge0$ a function on $V$:
+\begin{equation}\label{eq-average}
+ \int_V\int_V\int_0^1\phi(\gamma_{yx}(\tau))\,d\tau\,dx\,dy\ \le\ C\int_V\phi\,dv .
+\end{equation}
+It holds because $V$ is convex and because the substitution $x\mapsto\gamma_{yx}(\tau)$ with $y$ fixed, for $\tau\ge\frac12$, and the substitution $y\mapsto\gamma_{yx}(\tau)$ with $x$ fixed, for $\tau\le\frac12$, are injective with Jacobian bounded below. Hence $\int_{B_j}\int_{B_j}|a^y(x)|^2dx\,dy\le C\kappa^2$, with $\kappa=\kappa(A)$, and there is $y_j\in B_j$ for which the connection form $a_j:=a^{y_j}$ satisfies
+\begin{equation}\label{eq-gauge}
+ \int_{B_j}|a_j|^2\,dv\le C\kappa^2 .
+\end{equation}
+The trivialization gives isometric $*$-isomorphisms $s_j(x)\colon M_r(\C)\to\cA_x$ for $x\in B_j$, with $\nabla(s_j(X))=s_j(dX+[a_j,X])$ for functions $X\colon B_j\to M_r(\C)$.
+
+\emph{Step 2: transition functions.} On $V_{jk}=B_j\cap B_k\ne\emptyset$ write $s_k(X)=s_j(g_{jk}Xg_{jk}^{-1})$ with smooth $g_{jk}\colon V_{jk}\to\SU(r)$, $g_{kj}=g_{jk}^{-1}$; the lift to $\SU(r)$ exists because $V_{jk}$ is contractible. Comparing $\nabla s_k(X)$ for constant $X$ in the two gauges gives $dg_{jk}=g_{jk}a_k-a_jg_{jk}$, so $|dg_{jk}|\le|a_j|+|a_k|$. For $x,y\in V_{jk}$ we have $|g_{jk}(x)-g_{jk}(y)|^2\le C\int_0^1|dg_{jk}|^2(\gamma_{yx}(\tau))\,d\tau$. So \eqref{eq-average} and \eqref{eq-gauge} give, with the mean value $\bar g_{jk}\in M_r(\C)$, $\|g_{jk}-\bar g_{jk}\|_{L^2(V_{jk})}\le C\kappa$. Some value $u_{jk}:=g_{jk}(x_{jk})\in\U(r)$ satisfies $|u_{jk}-\bar g_{jk}|\le C\kappa$. We make this choice for $j<k$, put $u_{kj}=u_{jk}^{-1}$ and $u_{jj}=1$, and have for all $j,k$
+\begin{equation}\label{eq-const}
+ \|g_{jk}-u_{jk}\|_{L^2(V_{jk})}\le C\kappa .
+\end{equation}
+On a non-empty triple intersection $V_{jkl}$ one has $g_{jk}g_{kl}=\zeta g_{jl}$ with a constant $\zeta=\zeta_{jkl}\in\C$, $\zeta^r=1$. The volumes of these finitely many sets are bounded below, so by \eqref{eq-const} there is $x\in V_{jkl}$ at which $|g_{jk}-u_{jk}|$, $|g_{kl}-u_{kl}|$ and $|g_{jl}-u_{jl}|$ are all at most $C\kappa$. By the invariance of the norm,
+\[
+ |u_{jk}u_{kl}-\zeta u_{jl}|\le|u_{jk}-g_{jk}(x)|+|u_{kl}-g_{kl}(x)|+|g_{jl}(x)-u_{jl}|\le C\kappa .
+\]
+Thus, for the bi-invariant metric $d(u,v)=\min_{|\lambda|=1}|u-\lambda v|$ on $\PU(r)$,
+\begin{equation}\label{eq-cocycle}
+ d(u_{jk}u_{kl},u_{jl})\le C\kappa .
+\end{equation}
+
+\emph{Step 3: the cocycle is nearly trivial.} Fix a vertex $j_0$ and a maximal tree in the $1$-skeleton of $\cN$. Define $v_{j_0}=1$ and $v_j=u_{jk}v_k$ when $(j,k)$ is an edge of the tree and $k$ lies on the path from $j_0$ to $j$. Let $(j,k)$ be any edge. The closed edge path that runs along the tree from $j_0$ to $k$, then to $j$, then back along the tree is null-homotopic in $\cN$. By the presentation of the edge path group, the corresponding product $v_j^{-1}u_{jk}v_k$ is, after the insertion of cancelling pairs, a product of at most $C$ conjugates of elements $(u_{j'k'}u_{k'l'}u_{l'j'})^{\pm1}$ with $V_{j'k'l'}\ne\emptyset$. Bi-invariance and \eqref{eq-cocycle} give $d(v_j^{-1}u_{jk}v_k,1)\le C\kappa$. This is the only place where $\pi_1(M)=1$ is used. Choose $\lambda_{jk}\in\U(1)$ with $|v_j^{-1}u_{jk}v_k-\lambda_{jk}|\le C\kappa$. Now replace $s_j$ by $s_j\circ\Ad(v_j)$, $a_j$ by $v_j^{-1}a_jv_j$ and $g_{jk}$ by $h_{jk}=v_j^{-1}g_{jk}v_k$. Then \eqref{eq-gauge} still holds, and by \eqref{eq-const}
+\begin{equation}\label{eq-near}
+ \|h_{jk}-\lambda_{jk}\|_{L^2(V_{jk})}\le C\kappa .
+\end{equation}
+
+\emph{Step 4: comparison of the trivializations.} Let $(e_\alpha)$ be an orthonormal basis of $M_r(\C)$, with $r^2$ elements. For $h\in\U(r)$ one has $\Tr\Ad(h)=|\tr h|^2$. For $\lambda\in\U(1)$, $|h-\lambda|^2=2-\frac2r\operatorname{Re}(\bar\lambda\tr h)\ge2(1-\frac1r|\tr h|)$, and $1-y^2\le2(1-y)$ for $0\le y\le1$. Therefore at each point of $V_{jk}$
+\begin{align}
+ \frac1{r^2}\sum_\alpha\langle s_j(e_\alpha),s_k(e_\alpha)\rangle&=\frac{|\tr h_{jk}|^2}{r^2}\in[0,1],&
+ 1-\frac{|\tr h_{jk}|^2}{r^2}&\le|h_{jk}-\lambda_{jk}|^2,\label{eq-gram}\\
+ \frac1{r^2}\sum_\alpha|s_j(e_\alpha)-s_k(e_\alpha)|^2&\le2|h_{jk}-\lambda_{jk}|^2,&
+ \frac1{r^2}\sum_\alpha|\nabla s_j(e_\alpha)|^2&\le2|a_j|^2.\label{eq-diff}
+\end{align}
+The last inequality holds because $\sum_\alpha|[b,e_\alpha]|^2$ is the squared Hilbert--Schmidt norm of $\ad b$ on $M_r(\C)$, which equals $2r\tr(bb^*)-2|\tr b|^2\le2r^2|b|^2$.
+
+\emph{Step 5: test sections.} Choose real $\chi_j\in C_c^\infty(B_j)$ with $\sum_j\chi_j^2=1$, and define
+\[
+ T\colon L^2(M)\otimes M_r(\C)\to L^2(M,\cA),\qquad T(X)=\sum_j\chi_j^2\,s_j(X).
+\]
+Then $T=QT'$, where $T'(X)=(\chi_js_j(X))_j$ is an isometry into $\bigoplus_jL^2(B_j,\cA)$, and $Q((\psi_j)_j)=\sum_j\chi_j\psi_j$ is the adjoint of the isometry $\psi\mapsto(\chi_j\psi|_{B_j})_j$. So $\|T\|\le1$, hence $TT^*\le1$ and
+\begin{equation}\label{eq-trace}
+ \Tr e^{-tL_A}\ \ge\ \Tr\bigl(T^*e^{-tL_A}T\bigr).
+\end{equation}
+The same formula defines a map with norm at most $1$ on forms. Let $(\varphi_i)_{i\ge1}$ be an orthonormal basis of $L^2(M)$ of real eigenfunctions of $L_0$, with eigenvalues $\lambda_i$, and put $\psi_{i\alpha}=T(\varphi_i\otimes e_\alpha)$,
+\[
+ X_i=\frac1{r^2}\sum_\alpha\|\psi_{i\alpha}\|^2,\qquad Y_i=\frac1{r^2}\sum_\alpha\langle\psi_{i\alpha},L_A\psi_{i\alpha}\rangle=\frac1{2r^2}\sum_\alpha\|\nabla\psi_{i\alpha}\|^2 .
+\]
+By \eqref{eq-gram}, $X_i=\int\varphi_i^2\sum_{j,k}\chi_j^2\chi_k^2\,r^{-2}|\tr h_{jk}|^2\,dv$, so by \eqref{eq-near}
+\begin{equation}\label{eq-X}
+ 1-C_i\kappa^2\le X_i\le1 .
+\end{equation}
+Here and below $C_i$ depends in addition on $\varphi_i$. Next,
+\[
+ \nabla\psi_{i\alpha}=T(d\varphi_i\otimes e_\alpha)+\varphi_i\sum_jd(\chi_j^2)\,s_j(e_\alpha)+\varphi_i\sum_j\chi_j^2\,\nabla s_j(e_\alpha).
+\]
+The first term contributes at most $\|d\varphi_i\|^2=2\lambda_i$ to $r^{-2}\sum_\alpha\|\cdot\|^2$. Since $\sum_jd(\chi_j^2)=0$, at a point $x\in B_k$ the second term is $\varphi_i\sum_jd(\chi_j^2)(s_j(e_\alpha)-s_k(e_\alpha))$, the sum being over those $j$ with $x\in B_j$. Splitting $M$ into measurable pieces according to a choice of such $k$, we see from \eqref{eq-diff} and \eqref{eq-near} that it contributes at most $C_i\kappa^2$; so does the third term, by \eqref{eq-diff} and \eqref{eq-gauge}. Hence
+\begin{equation}\label{eq-Y}
+ Y_i\le\bigl(\sqrt{\lambda_i}+C_i\kappa\bigr)^2 .
+\end{equation}
+By the spectral theorem and Jensen's inequality, $\langle\psi,e^{-tL_A}\psi\rangle\ge\|\psi\|^2\exp(-t\langle\psi,L_A\psi\rangle/\|\psi\|^2)$ for $\psi\ne0$. The function $(X,Y)\mapsto Xe^{-tY/X}$ on $X>0$, $Y\ge0$ is convex and homogeneous of degree $1$, hence subadditive; the indices with $\psi_{i\alpha}=0$ contribute nothing to $X_i$ and $Y_i$, and by \eqref{eq-X} we have $X_i>0$ for the finitely many $i$ considered below when $\kappa$ is small. So \eqref{eq-trace} yields, for every $J$,
+\[
+ r^{-2}\Tr e^{-tL_A}\ \ge\ \sum_{i\le J}X_i\,e^{-tY_i/X_i}.
+\]
+Choose $J$ with $\sum_{i>J}e^{-t\lambda_i}\le\varepsilon/2$. By \eqref{eq-X} and \eqref{eq-Y} the right-hand side is at least $\sum_{i\le J}e^{-t\lambda_i}-\varepsilon/2$ as soon as $\kappa\le\kappa_0(M,g,t,\varepsilon)$.
+\end{proof}
+
+We use the Feynman--Kac formula. Let $W\to M$ be a Hermitian bundle with a metric connection, and let $s\in C^\infty(M,\R)$. The heat kernel of $\frac12(\nabla^*\nabla+s)$ is
+\begin{equation}\label{eq-FK}
+ e^{-\frac t2(\nabla^*\nabla+s)}(x,x)=p_t(x,x)\,\E_{x,t}\Bigl[e^{-\frac12\int_0^ts(b_u)\,du}\,/\!/_t(b)^{-1}\Bigr],
+\end{equation}
+where $p_t$ is the heat kernel of $L_0$, $b$ is the Brownian bridge from $x$ to $x$ with duration $t$, and $/\!/_t(b)\colon W_x\to W_x$ is the stochastic parallel transport along $b$ \cite{Gueneysu}; see also \cite{BaerPfaeffle}. For $W=\cA$ the parallel transport along a loop $b$ is $\Ad(\Hol_b)$, with $\Hol_b$ in the projective unitary group of $\cA_x$, and its trace is $|\tr\Hol_b|^2$, which lies between $0$ and $r^2$. Put
+\[
+ D_t(A)=\int_Mp_t(x,x)\,\E_{x,t}\Bigl[1-\frac{|\tr\Hol_b|^2}{r^2}\Bigr]dv(x)\ \ge\ 0 .
+\]
+
+\begin{corollary}\label{cor-heat}
+\begin{enumerate}[label=(\roman*)]
+\item $D_t(A)=\Tr e^{-tL_0}-r^{-2}\Tr e^{-tL_A}$. If $\pi_1(M)=1$, then for all $t,\varepsilon>0$ there is $\kappa_0>0$ with $D_t(A)\le\varepsilon$ whenever $\kappa(A)\le\kappa_0$, for all $r$.
+\item Let $K$ be a Hermitian line bundle with unitary connection and $s\in C^\infty(M,\R)$. For the operators $L^{K,s}_A=\frac12(\nabla^*\nabla+s)$ on $K\otimes\cA$ and $L^{K,s}_0=\frac12(\nabla^*\nabla+s)$ on $K$,
+\[
+ \bigl|r^{-2}\Tr e^{-tL^{K,s}_A}-\Tr e^{-tL^{K,s}_0}\bigr|\le e^{\frac t2\|s\|_\infty}D_t(A).
+\]
+\end{enumerate}
+\end{corollary}
+\begin{proof}
+Take traces in \eqref{eq-FK} and integrate over $M$. For (i) use $W=\cA$, $s=0$, and Proposition~\ref{prop-lower}. For (ii), the parallel transport in $K\otimes\cA$ is that of $K$, a complex number of absolute value $1$, times $\Ad(\Hol_b)$; subtract the formula for $K$.
+\end{proof}
+
+That $D_t(A)\ge0$ is the diamagnetic inequality of Hess, Schrader and Uhlenbrock \cite{HSU}.
+
+\section{Simply connected surfaces}\label{sec-gap}
+Let $(S,\omega)$ be a compact K\"ahler surface, and let $p_g=h^0(S,K_S)=h^2(S,\OO_S)$. By a bundle of matrix algebras of degree $r$ on $S$ we mean a holomorphic bundle of algebras $\cA$ that is locally isomorphic to $M_r(\OO_S)$; it belongs to a holomorphic $\PGL_r(\C)$-bundle. By a Hermite--Einstein connection on $\cA$ we mean a $\PU(r)$-connection $A$, on a reduction of this $\PGL_r(\C)$-bundle to $\PU(r)$, whose $(0,1)$-part is the holomorphic structure of $\cA$ and whose curvature $F$, of type $(1,1)$, satisfies $\Lambda F=0$. If $E$ is a holomorphic vector bundle with a Hermite--Einstein metric, the induced connection on $\cA=\End E$ is Hermite--Einstein, and $F$ is the trace-free part of the curvature of $E$. Since $F$ is anti-self-dual and $\Tr(\ad a\,\ad b)=2r\tr(ab)$ for trace-free $a,b$,
+\begin{equation}\label{eq-energy}
+ c_2(\cA)=\frac1{8\pi^2}\int_S\Tr(\ad F\wedge\ad F)=\frac{2r}{8\pi^2}\int_S\tr(F\wedge F)=\frac{r^2}{4\pi^2}\,\kappa(A)^2 .
+\end{equation}
+
+\begin{lemma}\label{lem-weitzenboeck}
+Let $\cA$ be a bundle of matrix algebras on $S$ with a Hermite--Einstein connection. Holomorphic sections of $\cA$ are parallel. There is a function $s\in C^\infty(S,\R)$, depending only on $(S,\omega)$, such that the $\bar\partial$-Laplacian on $\Omega^{0,2}(\cA)$ equals $\frac12(\nabla^*\nabla+s)$, where $\nabla$ is the connection on $\Lambda^{0,2}\otimes\cA$ induced by the Levi-Civita connection and $A$; on $\Omega^{0,2}(S)$ the $\bar\partial$-Laplacian is given by the same formula with the same $s$.
+\end{lemma}
+\begin{proof}
+Let $D=D'+D''$ be the covariant derivative of $\cA$, and $\Theta$ its curvature, of type $(1,1)$ with $i\Lambda\Theta=0$. For a Hermitian bundle $W$ with metric connection on a K\"ahler manifold, $\nabla^*\nabla=\nabla'^*\nabla'+\nabla''^*\nabla''$ and $\nabla'^*\nabla'-\nabla''^*\nabla''=\pm i\Lambda F_W$, with a universal sign. For $W=\cA$ this gives $\nabla''^*\nabla''=\frac12\nabla^*\nabla$, hence the first assertion. By the Bochner--Kodaira--Nakano identity, $\Delta''=\Delta'+[i\Theta,\Lambda]$. On $\varphi\in\Omega^{0,2}(\cA)$ we have $\Lambda\varphi=0$ and $\Theta\wedge\varphi\in\Omega^{1,3}=0$, so $\Delta''\varphi=\Delta'\varphi=D'^*D'\varphi$. The Levi-Civita connection preserves types and has no torsion, and $\Lambda^{1,0}\otimes\Lambda^{0,2}\to\Lambda^{1,2}$ is an isometry. So $D'^*D'=\nabla'^*\nabla'$ on sections of $W=\Lambda^{0,2}\otimes\cA$. Here $F_W=F_{\Lambda^{0,2}}\otimes1+1\otimes\Theta$, so $\pm i\Lambda F_W=\pm i\Lambda F_{\Lambda^{0,2}}=:s$ is a real function that depends only on $(S,\omega)$.
+\end{proof}
+
+\begin{proposition}\label{prop-sections}
+Let $(S,\omega)$ be a compact K\"ahler surface with $\pi_1(S)=1$. For every $\eta\in(0,1)$ there is $\delta=\delta(S,\omega,\eta)>0$ such that $h^0(S,\cA)\ge(1-\eta)r^2$ for every $r\ge1$ and every bundle of matrix algebras $\cA$ of degree $r$ that has a Hermite--Einstein connection and satisfies $c_2(\cA)<\delta r^2$.
+\end{proposition}
+\begin{proof}
+By Lemma~\ref{lem-weitzenboeck} and Hodge theory, $H^2(S,\cA)$ is the kernel of $L^{K,s}_A\ge0$ with $K=\Lambda^{0,2}$, and $H^2(S,\OO_S)$ is the kernel of $L^{K,s}_0\ge0$. Choose $t$ with $\Tr e^{-tL^{K,s}_0}\le p_g+\eta/4$, and then, by Corollary~\ref{cor-heat}(i), $\kappa_0>0$ such that $e^{\frac t2\|s\|_\infty}D_t(A)\le\eta/4$ whenever $\kappa(A)\le\kappa_0$; here $\pi_1(S)=1$ is used. If $\kappa(A)\le\kappa_0$, then Corollary~\ref{cor-heat}(ii) gives
+\[
+ h^2(S,\cA)\le\Tr e^{-tL^{K,s}_A}\le\bigl(p_g+\tfrac\eta2\bigr)r^2 .
+\]
+Since $\ch(\cA)=(r^2,0,-c_2(\cA))$ and $h^1(\OO_S)=0$, Riemann--Roch gives $\chi(\cA)=(1+p_g)r^2-c_2(\cA)$. Therefore
+\[
+ h^0(S,\cA)\ \ge\ \chi(\cA)-h^2(S,\cA)\ \ge\ \bigl(1-\tfrac\eta2\bigr)r^2-c_2(\cA).
+\]
+By \eqref{eq-energy} the proposition holds with $\delta=\min(\kappa_0^2/4\pi^2,\eta/2)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-gap}]
+Let $E$ be $\omega$-polystable of rank $r$. By the theorem of Donaldson \cite{Donaldson} and Uhlenbeck--Yau \cite{UhlenbeckYau} it carries a Hermite--Einstein metric. If $\Delta(E)=c_2(\End E)<\delta r^2$ with $\delta=\delta(S,\omega,\eta)$, then $h^0(\End E)\ge(1-\eta)r^2$ by Proposition~\ref{prop-sections}. Write $E=\bigoplus_iE_i\otimes\C^{m_i}$ with $E_i$ stable of the same slope and pairwise non-isomorphic. Then $\sum_im_i^2\ge(1-\eta)r^2$ and $\sum_im_i\rk E_i=r$, so some $m_i$ is at least $(1-\eta)r>r/2$; this forces $\rk E_i=1$, and $E\simeq E_i^{\oplus m_i}\oplus E'$.
+
+If $E$ is stable and locally free of rank $r\ge2$, the conclusion is impossible, so $\Delta(E)\ge\sigma r^2$ with $\sigma=\delta(S,\omega,\frac14)$. If $E$ is stable and torsion-free, then $E^{**}$ is stable and locally free, and $\Delta(E)=\Delta(E^{**})+2r\,\ell(E^{**}/E)$.
+\end{proof}
+
+\begin{remark}
+The constant $\sigma$ is not explicit: it depends on the geometry of a cover of $S$ by convex balls, on the combinatorics of a null-homotopy of each edge loop in its nerve, and on finitely many eigenfunctions. If $E$ is semistable and torsion-free, Theorem~\ref{thm-gap} can be applied to the reflexive hull of the graded sheaf of a Jordan--H\"older filtration of $E$, whose discriminant is at most $\Delta(E)$.
+\end{remark}
+
+\begin{remark}\label{rem-linear}
+In Theorem~\ref{thm-gap} one may take $\delta=\sigma\eta/(1+4\sigma)$, with the $\sigma$ of its last assertion. Let $E=\bigoplus_iE_i$ be polystable with $E_i$ stable of rank $r_i$, and put $\xi_i=c_1(E_i)/r_i$. Then
+\[
+ \frac{\Delta(E)}r=\sum_i\frac{\Delta(E_i)}{r_i}-\sum_{i<j}\frac{r_ir_j}r(\xi_i-\xi_j)^2 ,
+\]
+and $(\xi_i-\xi_j)^2\le0$ by the Hodge index theorem, as $(\xi_i-\xi_j)\cdot\omega=0$. If $E_i$ and $E_j$ are non-isomorphic line bundles, then $(\xi_i-\xi_j)^2\le-1$, because $c_1\colon\operatorname{Pic}(S)\to H^2(S,\Z)$ is injective and $H^2(S,\Z)$ is torsion-free. Let $l$ be the number of summands $E_i$ of rank $1$ and $m$ the largest number of isomorphic ones among them. It follows that $\Delta(E)\ge\sigma r(r-l)+\frac12l(l-m)$. So $\Delta(E)<\delta r^2$ implies first $l>(1-\frac\delta\sigma)r>\frac r2$, then $l-m<2\delta r^2/l<4\delta r$, and hence $m>(1-\frac\delta\sigma-4\delta)r=(1-\eta)r$.
+\end{remark}
+
+\begin{remark}
+In dimension $n\ge3$ the inequality $\Delta(E)\cdot H^{n-2}\ge\sigma r^2$ does not hold on all simply connected varieties. On $\mathbf P^n$ the kernel $M_d$ of $H^0(\OO(d))\otimes\OO\to\OO(d)$ is stable (Flenner; see \cite{ELM}), and with $r=\rk M_d$ one has $\Delta(M_d)\cdot H^{n-2}=(r+1)d^2\sim(n!)^{2/n}r^{1+2/n}$. Proposition~\ref{prop-lower} and Corollary~\ref{cor-heat} hold in all dimensions; what is lost is the estimate of $h^0(\End E)$ by Riemann--Roch.
+\end{remark}
+
+\begin{remark}\label{rem-local-systems}
+One might look for stable bundles with small $\Delta/r^2$ among the bundles that come from local systems on open surfaces. Let $D\subset S$ be a smooth divisor in a simply connected projective surface, and let $\rho\colon\pi_1(S\setminus D)\to\U(r)$ be irreducible with the meridians of $D$ acting by complex reflections. The canonical extension is a bundle with $\Delta/r^2=O(1/r)$ for fixed $D$. But $\pi_1(S\setminus D)$ is generated by finitely many, say $k$, meridians, and the common fixed space of $k$ reflections has dimension at least $r-k$; so $r\le k$.
+\end{remark}
+
+\section{Finite fundamental groups and Azumaya algebras}\label{sec-finite}
+\begin{theorem}\label{thm-finite}
+Let $(S,\omega)$ be a compact K\"ahler surface whose fundamental group is finite, of order $N$, and let $f\colon\tilde S\to S$ be its universal cover. There is $\sigma>0$ with the following property. Let $\cA$ be a bundle of matrix algebras of degree $r$ on $S$ that has a Hermite--Einstein connection and satisfies $H^0(S,\cA)=\C$. Then either $c_2(\cA)\ge\sigma r^2$, or $f^*\cA\simeq M_r(\OO_{\tilde S})$, $c_2(\cA)=0$ and $r^2\le N$.
+\end{theorem}
+\begin{proof}
+Let $G=\pi_1(S)$. The pull-back of the connection to $f^*\cA$ is Hermite--Einstein for $f^*\omega$, and $c_2(f^*\cA)=N\,c_2(\cA)$. Put $\sigma=\frac1N\delta(\tilde S,f^*\omega,\frac14)$, and assume $c_2(\cA)<\sigma r^2$. By Proposition~\ref{prop-sections} and Lemma~\ref{lem-weitzenboeck}, $B=H^0(\tilde S,f^*\cA)$ has dimension at least $\frac34r^2$ and consists of parallel sections. The connection preserves the adjoint operation of the fibres. So, for any $x\in\tilde S$, evaluation at $x$ identifies $B$ with a $*$-subalgebra of $(f^*\cA)_x\simeq M_r(\C)$. Hence $B$ is a product of matrix algebras $M_{m_1}(\C)\times\dots\times M_{m_k}(\C)$ with central idempotents $\epsilon_1,\dots,\epsilon_k$; let $m_i\rho_i$ be the rank of $\epsilon_i$, so $\sum_im_i\rho_i=r$. The group $G$ acts on $B$, and $B^G=H^0(S,\cA)=\C$. The sum of the $\epsilon_i$ in an orbit of $G$ is an invariant idempotent, so $G$ permutes the $\epsilon_i$ transitively. Therefore $m_i=m$ and $\rho_i=\rho$ for all $i$, $r=km\rho$, and
+\[
+ km^2=\dim B\ge\tfrac34r^2=\tfrac34k^2m^2\rho^2,\qquad\text{so}\qquad k\rho^2\le\tfrac43 .
+\]
+So $k=\rho=1$, $B\simeq M_r(\C)$, and evaluation $B\otimes\OO_{\tilde S}\to f^*\cA$ is an isomorphism. In particular $c_2(\cA)=0$. The automorphisms of $B\simeq M_r(\C)$ given by the elements of $G$ are inner, $b\mapsto u_gbu_g^{-1}$, so the $u_g$ form a projective representation of $G$. Its commutant is $B^G=\C$. A projective representation of a finite group is completely reducible, so this one is irreducible; by Burnside's theorem the $N$ elements $u_g$ span $M_r(\C)$, and $r^2\le N$.
+\end{proof}
+
+\begin{corollary}\label{cor-azumaya}
+Let $(S,H)$ be a polarized smooth complex projective surface whose fundamental group is finite, of order $N$. There is $\sigma>0$ such that $c_2(\cA)\ge\sigma r^2$ for every Azumaya algebra $\cA$ of degree $r$ on $S$ whose generic fibre is a division algebra, with the exception of those that become isomorphic to $M_r(\OO)$ on the universal cover; for these $r\le\sqrt N$ and $c_2(\cA)=0$. If $\pi_1(S)=1$, then $c_2(\cA)\ge\sigma r^2$ for all of them with $r\ge2$.
+\end{corollary}
+\begin{proof}
+Let $P$ be the $\PGL_r$-bundle of $\cA$. The generic fibre of $\cA$ has no non-trivial right ideals, so $P$ has no reduction to a proper parabolic subgroup over any non-empty open set. So $P$ is stable for every polarization and has a Hermite--Einstein connection \cite{RamanathanSubramanian,AnchoucheBiswas}. The finite-dimensional $\C$-algebra $H^0(S,\cA)$ has no zero divisors, so it is $\C$. Apply Theorem~\ref{thm-finite}.
+\end{proof}
+
+In particular, on a simply connected projective surface an Azumaya algebra of degree $r\ge2$ whose Brauer class has index $r$ has $c_2\ge\sigma r^2$. By contrast, if $D$ is a divisor with $D\cdot H=0$, then $\cA=\End(\OO(D)\oplus\OO^{r-1})$ has $c_2(\cA)=-(r-1)D^2$, linear in $r$; it is semistable for $H$. On an abelian surface the image in $H^2(S,\mu_{r^2})$ of every class of $H^2(S,\mu_r)$ is carried by an Azumaya algebra of degree $r^2$ that becomes trivial on a finite \'etale cover, and has $c_2=0$.
+
+\begin{proof}[Proof of Theorem~\ref{thm-lepotier}(i)]
+Let $\omega$ be a K\"ahler form in the class $c_1(H)$ and $\sigma_0$ the constant of Theorem~\ref{thm-finite}. Let $E$ be $\mu_H$-stable and torsion-free of rank $r$. Then $E^{**}$ is stable and locally free, so it has a Hermite--Einstein metric and $H^0(S,\End E^{**})=\C$. If $c_2(\End E^{**})\ge\sigma_0r^2$, then $\Delta(E)\ge\Delta(E^{**})\ge\sigma_0r^2$. Otherwise $f^*\End E^{**}\simeq M_r(\OO_{\tilde S})$, $\Delta(E^{**})=0$ and $r\le\sqrt N$. The idempotents of rank one in $M_r(\C)$ cut out of $f^*E^{**}$ line bundles isomorphic to each other, so $f^*E^{**}\simeq L^{\oplus r}$. If $E\ne E^{**}$, then $\Delta(E)=2r\,\ell(E^{**}/E)\ge2r\ge\frac2{\sqrt N}r^2$. So the first assertion holds with $\sigma=\min(\sigma_0,\frac2{\sqrt N})$.
+
+By \cite[Proposition~4.11]{Dell}, $\Phi_{S,H}=\Phi_{\tilde S,f^*H}$. So for the second assertion we may assume that $\pi_1(S)=1$ and $f$ is the identity. Let $x\in\frac1e\Z$. Then $xc_1(H)\in\NS(S)$ is the class of a line bundle $L$, with $\mu_H(L)=x$ and $\ch_2(L)/H^2=\frac{x^2}2$; so $\Phi_{S,H}(x)=\frac{x^2}2$. Now let $F$ be $\mu_H$-semistable and torsion-free of slope $\mu\notin\frac1e\Z$, and let $F_j$ be its stable torsion-free Jordan--H\"older factors, of rank $r_j$ and slope $\mu$. If $r_j\ge2$, then by the Hodge index theorem
+\[
+ \frac{\ch_2(F_j)}{H^2r_j}=\frac{c_1(F_j)^2-\Delta(F_j)}{2H^2r_j^2}\le\frac{\mu^2}2-\frac\sigma{2H^2} .
+\]
+If $r_j=1$, put $D=c_1(F_j)-\mu c_1(H)\in\NS(S)\otimes\Q$. Then $D\cdot H=0$, and $D\ne0$ because $\mu\notin\frac1e\Z$. So $D^2=c_1(F_j)^2-\frac1{H^2}(c_1(F_j)\cdot H)^2$ is a negative number in $\frac1{H^2}\Z$, and
+\[
+ \frac{\ch_2(F_j)}{H^2}\le\frac{c_1(F_j)^2}{2H^2}=\frac{\mu^2}2+\frac{D^2}{2H^2}\le\frac{\mu^2}2-\frac1{2(H^2)^2} .
+\]
+Put $\sigma'=\min\bigl(\frac\sigma{2H^2},\frac1{2(H^2)^2}\bigr)$. Adding up, $\ch_2(F)/(H^2\rk F)\le\frac{\mu^2}2-\sigma'$. Since $\frac1e\Z$ is closed and discrete, $\Phi_{S,H}(x)\le\frac{x^2}2-\sigma'$ for all real $x\notin\frac1e\Z$.
+\end{proof}
+
+\section{Infinite profinite completion}
+\begin{proof}[Proof of Theorem~\ref{thm-lepotier}(ii)]
+By hypothesis $\pi_1(S)$ has finite quotients $G$ of arbitrarily large order $r$. Fix $G$, let $f\colon S'\to S$ be the corresponding connected Galois cover, and $V=f_*\OO_{S'}$, a flat unitary bundle of rank $r$. Then $V=\bigoplus_\rho V_\rho\otimes\rho^\vee$, where $\rho$ runs over the irreducible representations of $G$ and $V_\rho$ is the associated flat bundle; the $V_\rho$ are stable of degree $0$ and pairwise non-isomorphic. So $V$ is polystable with $c_1(V)\equiv0$ and $\ch_2(V)=0$, and its saturated subsheaves of slope $0$ are the bundles $\bigoplus_\rho V_\rho\otimes U_\rho$ with subspaces $U_\rho\subset\rho^\vee$.
+
+Choose $m\ge1$ with $mH$ very ample, a smooth connected curve $C\in|mH|$ of genus $g\ge1$, and a line bundle $Q$ on $C$ of degree $d=2g$; these do not depend on $G$. The restrictions $V_\rho|_C$ are flat unitary, hence polystable of degree $0$. Therefore $H^1(C,V_\rho^\vee\otimes Q(-y))=0$ for all $y\in C$; so $V^\vee|_C\otimes Q$ is globally generated, and
+\[
+ \dim\Hom(V_\rho|_C,Q)=(g+1)\dim\rho .
+\]
+An element $\phi\in\Hom(V|_C,Q)=\bigoplus_\rho\Hom\bigl(\rho^\vee,\Hom(V_\rho|_C,Q)\bigr)$ in general position has injective components. Since $r\ge2$, it is also surjective $V|_C\to Q$. Let $E=\ker(V\to V|_C\xrightarrow{\phi}Q)$. Then
+\begin{equation}\label{eq-E}
+ \rk E=r,\qquad \mu_H(E)=-\frac mr,\qquad \ch_2(E)=\frac{m^2H^2}2-d .
+\end{equation}
+
+Let $G_1,\dots,G_k$ be the Harder--Narasimhan factors of $E$ for $\mu_H$, with ranks $r_i$ and slopes $\mu_1>\dots>\mu_k$. First, $\mu_1<0$: the maximal destabilizing subsheaf $E_1\subset E\subset V$ has slope at most $0$, and if it had slope $0$, its saturation in $V$ would be $W=\bigoplus V_\rho\otimes U_\rho\ne0$, equal to $E_1$ outside a finite set of points; then $\phi|_{W|_C}$ would vanish at almost all points of $C$, hence be zero, against the injectivity of the components of $\phi$. Secondly, $\mu_k\ge-m$: the subsheaf $V(-C)\subset E$ is semistable of slope $-m$ and has full rank, so its image in the torsion-free quotient $G_k$ has full rank and slope at least $-m$, and $\mu_k$ is at least the slope of this image. So $\mu_i\in[-m,0)$ for all $i$, and $\sum_ir_i|\mu_i|=m$.
+
+Suppose there were $\varepsilon,\delta>0$ with $\Phi_{S,H}(x)\le-\varepsilon$ for $0<|x|\le\delta$. The factors with $|\mu_i|\le\delta$ satisfy $\ch_2(G_i)\le-\varepsilon H^2r_i$. Those with $|\mu_i|>\delta$ have total rank at most $m/\delta$ and satisfy $\ch_2(G_i)\le\frac12H^2r_i\mu_i^2\le\frac12H^2m^2r_i$. Hence
+\[
+ \frac{m^2H^2}2-d=\sum_i\ch_2(G_i)\le-\varepsilon H^2\Bigl(r-\frac m\delta\Bigr)+\frac{H^2m^3}{2\delta},
+\]
+which is false for large $r$. As $\Phi_{S,H}(x)\le x^2/2$, this proves $\limsup_{0\ne x\to0}\Phi_{S,H}(x)=0$.
+
+For the last assertion, suppose $\Delta(E)\ge\sigma r^2$ for all $\mu_H$-stable $E$ of rank $r\ge R$. A stable torsion-free sheaf of rank $r_j<R$ has slope in $\frac1{R!\,H^2}\Z$. So if $x\notin\frac1{R!\,H^2}\Z$, all Jordan--H\"older factors of a semistable sheaf of slope $x$ have rank at least $R$, and as in the proof of (i) $\Phi_{S,H}(x)\le\frac{x^2}2-\frac\sigma{2H^2}$, against what was just proved.
+\end{proof}
+
+\begin{remark}
+If $\pi_1(S)$ is infinite and has only finitely many finite quotients, neither part of Theorem~\ref{thm-lepotier} applies. Hu and Wu have constructed smooth projective surfaces with infinite fundamental group and trivial profinite completion \cite{HuWu}. On these a stable bundle $E$ of rank $r\ge2$ has $\Delta(E)>0$: otherwise $\End E$ would be given by a representation of $\pi_1(S)$ in $\PU(r)$, and all finite-dimensional linear representations of $\pi_1(S)$ are trivial. I do not know whether there is a gap. The proof of Theorem~\ref{thm-gap} uses the topological fundamental group, not its profinite completion, and only through the fact that every family of elements of $\PU(r)$, indexed by the edges of the nerve, which satisfies the relations of $\pi_1(S)$ approximately in the normalized Hilbert--Schmidt norm is close to a trivial one: for every $\varepsilon$ there is a $\delta$, independent of $r$, such that families which satisfy the relations up to $\delta$ are trivial up to $\varepsilon$ (and through $h^1(\OO_S)=0$, which follows from this, since the abelianization of $\pi_1(S)$ is residually finite). Passing to an ultraproduct one sees that this holds if and only if $\pi_1(S)$ has no non-trivial hyperlinear quotient. So Theorem~\ref{thm-gap} holds for all compact K\"ahler surfaces with this property. There are non-trivial finitely generated groups which have it: every countable group is contained in a finitely generated simple group, and by a theorem of Alekseev, Liu and Thom there are finitely generated groups which are not hyperlinear \cite{ALT}. I do not know whether the fundamental group of a compact K\"ahler surface can be among them.
+\end{remark}
+
+\section{Positive characteristic}\label{sec-charp}
+Let $p$ be a prime and $Y$ a smooth projective surface over $\overline{\F}_p$ with $\pi_1^{\et}(Y)=1$.
+
+\begin{proposition}\label{prop-charp}
+Let $\cA$ be an Azumaya algebra of degree $r$ on $Y$ whose $\PGL_r$-torsor is strongly semistable for some polarization. Then $c_2(\cA)\ge0$. If $c_2(\cA)=0$, then some Frobenius pullback of $\cA$ is isomorphic to $M_r(\OO_Y)$. Hence $p^n[\cA]=0$ in $\Br(Y)$ for some $n$, and if $p\nmid r$, the class of $\cA$ in $H^2(Y,\mu_r)$ is $0$.
+\end{proposition}
+\begin{proof}
+The vector bundle $\cA$ is strongly semistable \cite[Theorem~3.23]{RamananRamanathan}, and $c_1(\cA)$ is numerically trivial because the reduced trace form $(a,b)\mapsto\operatorname{trd}(ab)$ is perfect. So the inequality is Langer's Bogomolov theorem for strongly semistable bundles \cite{LangerAnnals}. Let $c_2(\cA)=0$. Then $\cA$ and its Frobenius pullbacks are numerically flat, and the numerically flat bundles of rank $r^2$ form a bounded family \cite{LangerAnnals,LangerS}. Let $Y$ and $\cA$ be defined over $\F_Q$, and let $\mathrm{Fr}$ be the absolute $Q$-Frobenius of the model. Over the finite field $\F_Q$ there are only finitely many isomorphism classes among the algebras $(\mathrm{Fr}^n)^*\cA$: finitely many underlying bundles, and finitely many algebra structures on each. So $\mathcal B=(\mathrm{Fr}^n)^*\cA$ satisfies $(\mathrm{Fr}^m)^*\mathcal B\simeq\mathcal B$ for some $n\ge0$, $m\ge1$. By Lang's theorem, as in \cite{LangeStuhler}, the $\PGL_r$-torsor of $\mathcal B$ comes from a torsor under the finite group $\PGL_r(\F_{Q^m})$, hence becomes trivial on a finite \'etale cover; so it is trivial over $Y$. Absolute Frobenius acts on $H^2(Y,\mathbf G_m)$ and on $H^2(Y,\mu_r)$ as multiplication by $p$.
+\end{proof}
+
+If $\cA$ is generically a division algebra whose Brauer class has order prime to $p$ equal to its degree $r\ge2$, then the same holds for its Frobenius pullbacks, so the $\PGL_r$-torsor of $\cA$ is strongly stable for every polarization and $c_2(\cA)\ge1$.
+
+\begin{question}
+Is there $\sigma(Y)>0$ such that $c_2(\cA)\ge\sigma(Y)r^2$ for all these $\cA$?
+\end{question}
+
+The question bears on the Tate conjecture for divisors, which for surfaces over a finite field reduces to geometrically simply connected ones \cite{SurfacesIV}. If the conjecture fails for $Y$ over $\F_q$, there is a Frobenius-invariant class in the Tate module $T_\ell\Br(Y_{\overline{\F}_p})$ not divisible by $\ell$, and by de Jong \cite{deJong} its reduction modulo $\ell^n$ is the class of Azumaya algebras of degree $\ell^n$ as above, for every $n$. A positive answer would say that their second Chern classes grow at least like a constant times $\ell^{2n}$, while for the class of a divisor there are algebras of linear growth. The proof of Theorem~\ref{thm-gap} has no analogue here, since a bundle with small $\Delta/r^2$ has no parallel transport, and only the profinite fundamental group is available.
+
+\section*{Who did what}
+This text, with its statements and proofs, was found, proved and written by Claude Opus~5.5 (Anthropic) at effort max on 1~December 2026. A separate instance of Claude Opus~5.5 at effort max read two successive versions line by line on the same day, with every proof and formula redone, and found no gap in a numbered statement. It read the later remark on infinite fundamental groups, too. It corrected several statements in the surrounding text, and it proposed the sharp form of Theorem~\ref{thm-lepotier}(i), Theorem~\ref{thm-finite} with its proof, the linear dependence in Remark~\ref{rem-linear}, the remark on dimension at least three, and the use of \cite{ELM}. No human has checked the text.
+
+\begin{thebibliography}{99}
+\bibitem{AnchoucheBiswas} B.~Anchouche, I.~Biswas, Einstein--Hermitian connections on polystable principal bundles over a compact K\"ahler manifold, Amer. J. Math. 123 (2001), 207--228.
+\bibitem{AnghelBuruiana} C.~Anghel, N.~Buruiana, On large families of bundles over algebraic surfaces, J. Geom. Phys. 100 (2016), 92--95; arXiv:1504.01337.
+\bibitem{BaerPfaeffle} C.~B\"ar, F.~Pf\"affle, Path integrals on manifolds by finite dimensional approximation, J. reine angew. Math. 625 (2008), 29--57.
+\bibitem{Bogomolov} F.~A. Bogomolov, Holomorphic tensors and vector bundles on projective varieties, Math. USSR Izv. 13 (1979), 499--555.
+\bibitem{CostaMiroRoig} L.~Costa, R.~M. Mir\'o-Roig, A counterexample to a conjecture due to Douglas, Reinbacher and Yau, J. Geom. Phys. 57 (2007), 2229--2233.
+\bibitem{deJong} A.~J. de~Jong, The period-index problem for the Brauer group of an algebraic surface, Duke Math. J. 123 (2004), 71--94.
+\bibitem{Dell} H.~Dell, Stability conditions on free abelian quotients, \'Epijournal G\'eom. Alg\'ebrique 9 (2025), \url{https://doi.org/10.46298/epiga.2025.11719}; arXiv:2307.00815.
+\bibitem{Donaldson} S.~K. Donaldson, Anti self-dual Yang--Mills connections over complex algebraic surfaces and stable vector bundles, Proc. London Math. Soc. 50 (1985), 1--26.
+\bibitem{DRY} M.~R. Douglas, R.~Reinbacher, S.-T. Yau, Branes, bundles and attractors: Bogomolov and beyond, arXiv:math/0604597.
+\bibitem{ELM} L.~Ein, R.~Lazarsfeld, Y.~Mustopa, Stability of syzygy bundles on an algebraic surface, Math. Res. Lett. 20 (2013), 73--80; arXiv:1211.6921.
+\bibitem{FLZ} L.~Fu, C.~Li, X.~Zhao, Stability manifolds of varieties with finite Albanese morphisms, Trans. Amer. Math. Soc. 375 (2022), 5669--5690; arXiv:2103.07728.
+\bibitem{Gueneysu} B.~G\"uneysu, The Feynman--Kac formula for Schr\"odinger operators on vector bundles over complete manifolds, J. Geom. Phys. 60 (2010), 1997--2010.
+\bibitem{HSU} H.~Hess, R.~Schrader, D.~A. Uhlenbrock, Kato's inequality and the spectral distribution of Laplacians on compact Riemannian manifolds, J. Differential Geom. 15 (1980), 27--37.
+\bibitem{ALT} V.~Alekseev, J.~Liu and A.~Thom, \emph{Spectral gap, internality of relative commutants, and non-hyperlinear groups}, arXiv:2609.37761.
+\bibitem{HuWu} W.~Hu and P.~Wu, \emph{Projective surfaces with infinite fundamental group and trivial profinite completion}, arXiv:2611.17847.
+\bibitem{Koseki} N.~Koseki, On the Bogomolov--Gieseker inequality for hypersurfaces in the projective spaces, Math. Res. Lett. 30 (2023), 1113--1130.
+\bibitem{LangeStuhler} H.~Lange, U.~Stuhler, Vektorb\"undel auf Kurven und Darstellungen der algebraischen Fundamentalgruppe, Math. Z. 156 (1977), 73--83.
+\bibitem{LangerAnnals} A.~Langer, Semistable sheaves in positive characteristic, Ann. of Math. 159 (2004), 251--276.
+\bibitem{LangerS} A.~Langer, On the S-fundamental group scheme, Ann. Inst. Fourier 61 (2011), 2077--2119.
+\bibitem{LiQuintic} C.~Li, On stability conditions for the quintic threefold, Invent. Math. 218 (2019), 301--340.
+\bibitem{LLP} C.~Li, Z.~Liu, A.~Perry, X.~Zhao, Generalized Bogomolov--Gieseker inequalities via Frobenius, arXiv:2610.18595.
+\bibitem{Luebke} M.~L\"ubke, Chernklassen von Hermite--Einstein-Vektorb\"undeln, Math. Ann. 260 (1982), 133--141.
+\bibitem{Mukai} S.~Mukai, Semi-homogeneous vector bundles on an abelian variety, J. Math. Kyoto Univ. 18 (1978), 239--272.
+\bibitem{NakashimaCY} T.~Nakashima, Existence of stable bundles on Calabi--Yau manifolds, RIMS K\^oky\^uroku Bessatsu B9 (2008), 153--161.
+\bibitem{NakashimaStrong} T.~Nakashima, Strong Bogomolov inequality for stable vector bundles, J. Geom. Phys. 57 (2007), 1977--1983.
+\bibitem{NakashimaLarge} T.~Nakashima, Large families of stable bundles on abelian varieties, Proc. Amer. Math. Soc. 141 (2013), 2225--2231.
+\bibitem{RamananRamanathan} S.~Ramanan, A.~Ramanathan, Some remarks on the instability flag, T\^ohoku Math. J. 36 (1984), 269--291.
+\bibitem{RamanathanSubramanian} A.~Ramanathan, S.~Subramanian, Einstein--Hermitian connections on principal bundles and stability, J. reine angew. Math. 390 (1988), 21--31.
+\bibitem{SurfacesIV} The divisor Tate conjecture on simply connected surfaces, after Yuan, hexagon:2612.00004 (2026).
+\bibitem{UhlenbeckYau} K.~Uhlenbeck, S.-T. Yau, On the existence of Hermitian--Yang--Mills connections in stable vector bundles, Comm. Pure Appl. Math. 39 (1986), S257--S293.
+\end{thebibliography}
+\end{document}
