@@ -1,0 +1,814 @@
+% Original exposition and algebraic formulations, CC0-1.0.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=27mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array}
+\usepackage[authoryear,round]{natbib}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Cohomology and motives IV: schemes}
+\fancyhead[R]{\small XIII. Natural bundles}
+\fancyfoot[C]{\thepage}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{0.25em}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\Aff}{\mathbf A}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\GL}{\operatorname{GL}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Spf}{\operatorname{Spf}}
+\newcommand{\Aut}{\underline{\operatorname{Aut}}}
+\newcommand{\Isom}{\underline{\operatorname{Isom}}}
+\newcommand{\FF}{\mathcal F}
+\newcommand{\BB}{\mathcal B}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\title{Algebraic natural bundles and the finite-jet question\\
+in Grothendieck's archive\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}\\[0.6em]
+\large Cohomology and motives IV: schemes, XIII}
+\author{}
+\date{30 November 2026; version~2, 2 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Unsigned notes in the Grothendieck archive ask which natural constructions
+on smooth schemes arise from actions on truncated coordinate algebras.
+We answer a precise fixed-order version over an arbitrary base: equality
+of pointed jets, tested over every parameter scheme, characterizes the
+associated bundles for the augmented coordinate group. The same argument
+works in any fibred category with effective Zariski descent. For affine
+values of finite type, an additional extension to formal disks gives a
+finite order locally on the base, and one common order on a quasi-compact
+base. Explicit examples explain the roles of augmentation, effective
+descent, finite type and global boundedness. The classical smooth classification of Kol\'{a}\v{r}, Michor and
+Slov\'{a}k, the holomorphic classification of Navarro, Navarro and
+Tejero Prieto, and Frenkel's formal-coordinate construction are
+credited separately from this arbitrary-base formulation.
+\end{abstract}
+
+\section{The coordinate-frame question}
+
+This thirteenth paper of \emph{Cohomology and motives IV: schemes}
+follows the projective constructions of Paper XII with a local question:
+when does a geometric construction depend on only finitely many
+coefficients of a change of coordinates? Unsigned notes in the
+Grothendieck archive, cote 23, scans 040--041, propose twisting an object
+by the principal bundle of truncated coordinates and ask for the image
+of that construction \citep{ArchiveNaturalBundles}. The question concerns
+a specified order. The leaves make no assertion that every cartesian
+construction has some finite order.
+
+The fixed-order answer makes a classification problem concrete: a
+construction on all smooth schemes can be recovered from one fibre and
+one algebraic group action. Over a nonreduced parameter scheme, equality
+on geometric points is insufficient for this purpose. The locality
+condition below requires equality of morphisms over the entire parameter
+scheme. A second issue is whether a finite order exists at all. We give
+a sufficient algebraic hypothesis and examples separating it from the
+fixed-order classification.
+
+\subsection*{Conventions and locality}
+
+Fix a scheme $S$ and an integer $d\geq0$. All schemes and morphisms
+below are over $S$ when appropriate. For $n\geq0$, set
+\[
+ R_{d,n}=\OO_S[t_1,\ldots,t_d]/(t_1,\ldots,t_d)^{n+1},
+ \qquad G_n=\Aut_{\mathrm{aug},\OO_S}(R_{d,n}).
+\]
+The augmentation sends every $t_i$ to zero; multiplication in $G_n$ is
+composition of algebra automorphisms. Thus $G_n$ is trivial if $d=0$
+or $n=0$. For a smooth morphism $X\to T$ of pure relative dimension $d$,
+write $P^n_{X/T}$ for the augmented algebra of the $n$th infinitesimal
+neighborhood of the diagonal, over $X$ by the first projection. It is
+defined on affine charts by the diagonal ideal and glued under open
+restriction. This definition applies to nonseparated $X/T$, as in
+EGA IV, 16.3.1--16.3.2 and 16.3.7 \citep{EGAIVfour}.
+The coordinate-frame bundle is
+\begin{equation}\label{eq-frame-bundle}
+ \FF_n(X/T)=\Isom_{\mathrm{aug},\OO_X}
+       (R_{d,n}\otimes_{\OO_S}\OO_X,P^n_{X/T}).
+\end{equation}
+It has the right action $p\cdot g=p\circ g$.
+
+A \emph{natural bundle} $\BB$ assigns an $X$-scheme $\BB_{X/T}$ to
+every such $X/T$, with cartesian comparison isomorphisms for all
+\'{e}tale $T$-maps in $X$ and all changes of base $T'\to T$.
+They satisfy the identity, composition and interchange laws. A morphism
+of natural bundles is a family of $X$-morphisms compatible with these
+comparisons. Affineness and finiteness conditions will be stated
+explicitly. For an \'{e}tale map $f:X\to Y$, our comparison direction is
+\[
+ c_f:f^*\BB_{Y/T}\xrightarrow{\ \sim\ }\BB_{X/T}.
+\]
+
+Call $\BB$ \emph{$n$-local at pointed germs} if the following holds
+over every $T/S$. Let $x:T\to X$ and $y:T\to Y$ be sections. For two
+\'{e}tale maps $f,g$ from a common open neighborhood of $x$ to $Y$,
+with $fx=gx=y$, equality on the $n$th infinitesimal neighborhoods of
+the sections implies equality
+\[
+ x^*c_f=x^*c_g:y^*\BB_{Y/T}\longrightarrow x^*\BB_{X/T}.
+\]
+This is equality of $T$-morphisms. The requirement includes every base
+change, and restriction to a smaller common neighborhood is allowed.
+
+\begin{maintheorem}[Classification at a fixed order]
+\label{theorem-fixed-order-natural-bundles}
+For every scheme $S$ and $d,n\geq0$, the assignment
+\[
+ (\xi,\rho:G_n\times_S\xi\to\xi)
+ \longmapsto
+ \bigl\{\FF_n(X/T)\times^{G_n}\xi_T\bigr\}_{X/T}
+\]
+is an equivalence between affine finitely presented $S$-schemes with
+algebraic left $G_n$-action and $n$-local natural bundles with affine
+finitely presented values. Equivariant maps correspond to natural
+transformations. The associated bundle uses
+$(pg,v)\sim(p,gv)$, and the inverse recovers
+$\xi=0^*\BB_{\Aff^d_S/S}$.
+For $n=0$ these bundles are precisely pullbacks of $S$-schemes.
+For $d=0$ every natural bundle has order zero.
+\end{maintheorem}
+
+The categorical version identifies the exact descent requirement in
+the archive's more general target. A category fibred in categories
+$\Phi\to\mathrm{Sch}/S$ has \emph{effective Zariski descent} if objects
+with isomorphism-valued descent data glue, and morphisms between them
+glue uniquely. Coherent identifications of iterated pullbacks are
+understood.
+
+\begin{maintheorem}[The fibred-category formulation]
+\label{theorem-categorical-natural-bundles}
+Let $\Phi$ have effective Zariski descent for objects and morphisms.
+Replace scheme values by cartesian assignments
+$\BB_{X/T}\in\Phi(X)$ and interpret pointed $n$-locality as equality
+of comparison morphisms in $\Phi(T)$. Then the same construction is
+an equivalence between $G_n$-equivariant objects of $\Phi(S)$ and
+$n$-local assignments. An action is an automorphism of the pullback
+of an object over $G_n$, satisfying the identity and multiplication
+laws. No finiteness or affineness assumption on these objects is needed.
+\end{maintheorem}
+
+For the finite-order question, put $G_\infty=\varprojlim_nG_n$.
+A natural bundle is \emph{formally local} if it extends, compatibly
+with base change, to the groupoids of pointed formal $d$-disks over
+every $T/S$, with all continuous augmented isomorphisms. These disks
+are Zariski locally isomorphic to
+$\Spf\OO_T[[t_1,\ldots,t_d]]$. Its value on the formal completion of
+$X\times_T X$ along the diagonal, considered over $X$, must be
+$\BB_{X/T}$, with the specified naturality comparisons. This completion
+is encoded by the inverse system of augmented principal-parts algebras. This is
+additional data and a hypothesis, not a consequence of the definition
+of a natural bundle.
+
+\begin{maintheorem}[Finite order from algebraic formal locality]
+\label{theorem-formal-locality-finite-order}
+Let $\BB$ be formally local, with affine values of finite type over
+their parameter bases. There is an open cover of $S$ on each member
+of which $\BB$ is associated to a finite coordinate-frame bundle.
+If $S$ is quasi-compact, one integer $n$ works over all of $S$ and
+after every base change. The assertion also holds for finite locally
+free module values with linear actions.
+\end{maintheorem}
+
+Finite presentation is therefore more than is needed for Theorem C.
+The examples in \S6 show that arbitrary affine values may have
+infinite order, and that even finitely presented values on a
+non-quasi-compact base need not have a common order.
+
+\subsection*{Credit and context}
+
+The archive supplies the coordinate-frame construction and its
+fixed-order essential-image question. Scan 040 already gives principal
+parts as augmented algebras; the augmentation must also be specified
+in the automorphism group. The reconstruction on scan 041 is cancelled.
+The leaves allow a full fibred subcategory of smooth schemes, usually
+the whole category. Our theorems concern the whole category used in
+the definitions, which contains affine space, translations and all
+relative coordinate charts. The working hand of these unsigned
+leaves is not identified.
+
+\begin{remark}[The classical smooth comparison]
+\label{remark-smooth-natural-bundle-comparison}
+For smooth manifolds of fixed dimension, natural bundles with
+finite-dimensional smooth fibres satisfy locality on open sets and
+smooth regularity in parameter families. At a fixed finite order they
+correspond to smooth actions of the corresponding jet group, and
+natural transformations correspond to equivariant maps
+\citep[\S\S14.1--14.6 and Theorem 14.12, pp.~138--143]{KMS1993}.
+The vector-bundle case is \S14.8. The same source attributes the
+automatic finite-order theory to Palais--Terng and Epstein--Thurston
+\citep{PalaisTerng1977,EpsteinThurston1979}. An algebraic treatment over
+smooth real or complex manifolds is due to \citet[\S1]{KatsyloTimashev2008}:
+there a natural bundle is by definition associated to the coframe bundle of
+some finite order, whose group is the automorphism group of a truncated
+polynomial algebra, and the subject is the classification of the algebraic
+natural operations between such bundles, not the recognition of the bundles
+themselves.
+These smooth statements use a different category and do not assert
+formal locality or finite order for arbitrary scheme-valued
+assignments. Theorems A--B give the algebraic fixed-order formulation;
+Theorem C has the explicit additional formal-locality hypothesis.
+\end{remark}
+
+Navarro, Navarro and Tejero Prieto give the holomorphic fixed-order
+classification in Theorem 1.6 and its equivalence with the functorial
+formulation in Proposition 1.11 \citep{NavarroNavarroTejero2018}.
+Their holomorphic regularity condition controls parameter families.
+The corresponding role here is played by algebraic comparisons over
+every parameter scheme, including nonreduced ones. Their classification
+and the smooth one are known inputs for comparison, not statements
+reproved in this paper.
+
+Formal-coordinate torsors and associated vector bundles are classical
+in algebraic geometry as well. Frenkel constructs them on smooth
+complex curves in \S4.2 and discusses their higher-dimensional version
+in \S6.1 \citep{Frenkel2001}. That construction is the relevant
+formal-geometric context; it does not supply the arbitrary-base
+equivalence for the general targets of Theorem B. The proof below
+uses the known \'{e}tale-coordinate, principal-parts and affine-descent
+theorems at their exact scope \citep[Tags 054L, 0H8Z, 0H90, 0H93,
+023E and 0245]{Stacks}. It spells out the parameter-dependent
+comparison and the coefficient argument needed for these formulations.
+No priority claim is made.
+
+\section{Proof overview}
+
+The central difficulty in recovering the group action is to obtain an
+algebraic morphism, with its laws over every base, from a rule on smooth
+schemes. Translation by the universal point trivializes the value on
+affine space as a whole scheme. A universal truncated coordinate
+change is a polynomial map that is \'{e}tale near the zero section.
+Applying the natural bundle there gives the action. Pointed locality
+identifies different representatives and proves the group law over
+$G_n\times_SG_n$.
+
+An \'{e}tale chart need not have an inverse on a Zariski neighborhood.
+On overlaps we instead center both coordinate systems at their universal
+point and compare two maps on the same pointed neighborhood. Their jets
+agree, so locality gives the required equality. Effective descent then
+glues the fibre models. The same steps use only pullbacks and descent,
+which explains Theorem B and the necessity of its target hypothesis.
+
+Formal locality supplies an action of $G_\infty$. For an affine fibre
+of finite type, the images of finitely many algebra generators involve
+only finitely many coordinate coefficients. The coefficient-ring
+inclusions are faithfully flat, so every relation and every action
+identity already holds at that finite stage. Quasi-compactness is used
+only to choose one bound from a finite cover of the base.
+
+\section{Coordinate groups and principal parts}
+
+We first identify the group and its torsor, keeping the low-order cases
+separate from the invertible-linear-term construction.
+
+\begin{lemma}[The truncated coordinate group and its frames]
+\label{lemma-truncated-coordinate-frames}
+If $d,n\geq1$, the group scheme $G_n$ is affine and finitely presented;
+its underlying scheme is
+\[
+ \GL_{d,S}\times_S\Aff_S^{q_{d,n}},\qquad
+ q_{d,n}=d\left(\binom{d+n}{n}-1-d\right).
+\]
+For $m\geq n\geq1$, truncation $G_m\to G_n$ is faithfully flat,
+and as a morphism of schemes it is a projection with affine-space
+factor. The map $G_m\to G_0$ is faithfully flat too; when $d,m>0$
+its fibre is $\GL_d$ times an affine space.
+For smooth $X/T$ of pure relative dimension $d$, \eqref{eq-frame-bundle}
+is a Zariski locally trivial right $G_n$-torsor. It commutes with
+arbitrary base change in $T$ and with \'{e}tale maps in $X$.
+\end{lemma}
+\begin{proof}
+An augmented endomorphism of $R_{d,n}$ is specified by $d$ polynomials
+of degree at most $n$ with zero constant terms. It is invertible exactly
+when its linear coefficient matrix is invertible. Necessity follows
+on the augmentation ideal modulo its square. For sufficiency, invert
+the linear matrix and then solve successively for the homogeneous
+terms of the inverse in degrees $2,\ldots,n$; at each step the already
+known lower terms leave a linear equation with that invertible matrix.
+No integer is divided out. Substitution and truncation give the group
+law, and this recursion gives its inverse morphism. Counting monomials
+gives $q_{d,n}$.
+
+Truncation above level one forgets only higher coefficient variables.
+Its coordinate-ring map is a polynomial extension, hence faithfully
+flat. At level zero the target is $S$ and the source is the displayed
+product with $\GL_d$; it is flat and has the identity section, hence
+is faithfully flat. If $d=0$ or $n=0$, both the algebra and group have
+the stated trivial form.
+
+Smooth morphisms admit Zariski open charts with an \'{e}tale map
+$u:U\to\Aff^d_V$, where $V$ is open in $T$
+\citep[Tag 054L]{Stacks}. The principal-parts diagonal description,
+arbitrary base-change formula and formally \'{e}tale invariance
+\citep[Tags 0H90, 0H8Z and 0H93]{Stacks} identify $P^n_{U/V}$ with
+the truncated polynomial algebra on the differences
+$u_i(\text{second point})-u_i(\text{first point})$.
+Here the common coefficient ring in Tag 0H93 is $R$ throughout.
+These are augmented isomorphisms, hence local sections of the frame
+torsor. Two such frames differ uniquely by source composition with
+$G_n$, which proves the torsor assertion.
+
+The cited maps are functorial, so their base-change and \'{e}tale
+identifications respect overlaps. In particular, the same argument
+glues the affine-chart definitions of $P^n$ under open restriction.
+It does not require the diagonal to be closed in all of $X\times_T X$,
+nor $X/T$ to be separated. The universal isomorphism sheaf is
+represented by the locally trivial affine torsor obtained from these
+transition maps. This proves all the claimed compatibilities.
+\end{proof}
+
+\begin{lemma}[The normal-neighborhood transition]
+\label{lemma-normal-neighborhood-transition}
+For a sheaf of rings $C$ with ideal $I$ and $0\leq n\leq m$, the
+kernel of $C/I^{m+1}\to C/I^{n+1}$ is
+\[
+ I^{n+1}/I^{m+1}=\bigl(I/I^{m+1}\bigr)^{n+1}
+ \quad\hbox{in }C/I^{m+1}.
+\]
+This corrects the transition paragraph following EGA IV, 16.1.2,
+printed p.~6 \citep{EGAIVfour}. The corrected French edition on the EGA, FGA and SGA
+site already prints $\bigl(I/I^{m+1}\bigr)^{n+1}$ there, without a note.
+\end{lemma}
+\begin{proof}
+The inverse image of zero is $I^{n+1}$, modulo the source's quotient
+ideal $I^{m+1}$. Multiplication in the quotient identifies this ideal
+with the displayed power of the source augmentation ideal. The printed
+expression instead takes the $m$th power of $I/I^{n+1}$ and refers
+to the target ring. For $C=k[t]$, $I=(t)$ and $n=m=1$, the transition
+is the identity of $k[t]/(t^2)$, so its kernel is zero; the printed
+first power is nonzero. The corrected square is zero, as required.
+\end{proof}
+
+\section{Recovering the action and the bundle}
+
+We now prove the fixed-order equivalence, including its action
+convention and its statement about morphisms.
+
+\begin{proof}[Proof of Theorem A]
+Given a left $G_n$-scheme $\xi$, trivialize the right torsor $\FF_n$
+on coordinate charts. Its transition maps act on $\xi$, and the
+torsor cocycle gives descent data on the schemes $U\times_S\xi$.
+Affine descent is effective \citep[Tag 0245]{Stacks}; affineness and
+finite presentation are local on the target for these Zariski charts.
+The gluing produces the associated bundle. The compatibilities in
+Lemma~\ref{lemma-truncated-coordinate-frames} make it natural.
+On a fibre at a section its comparison depends only on the induced
+map on the truncated algebra, so it is $n$-local.
+
+Conversely, let $\BB$ be $n$-local and put
+$\xi=0^*\BB_{\Aff^d_S/S}$. Translation gives a canonical isomorphism
+\begin{equation}\label{eq-translation-trivialization}
+ \BB_{\Aff^d_S/S}\simeq\Aff^d_S\times_S\xi.
+\end{equation}
+To see that this is an isomorphism over the whole affine space, use
+the parameter scheme $T=\Aff^d_S$, with universal point $a$, and the
+automorphism $z\mapsto z+a$ of $\Aff^d_T$. Pulling its cartesian
+comparison back to the zero section identifies the fibre at $a$
+with the fibre at zero. Base-change compatibility identifies these
+with the two sides of \eqref{eq-translation-trivialization}; translation
+by $-a$ supplies the inverse. The construction is compatible with
+all further base changes.
+
+Assume first $d,n\geq1$. Over $G_n$, represent its universal element
+$g$ by polynomials $P_g$ of degrees at most $n$, with zero constant
+terms. The map $P_g:\Aff^d_{G_n}\to\Aff^d_{G_n}$ is \'{e}tale on
+the open set where its Jacobian determinant is invertible; that set
+contains the zero section. The restricted comparison $c_{P_g}$ at
+zero, and \eqref{eq-translation-trivialization}, give a morphism
+\[
+ \rho:G_n\times_S\xi\longrightarrow\xi.
+\]
+If another polynomial or \'{e}tale representative has the same
+$n$-jet, $n$-locality makes the two maps equal. This equality holds
+over the parameter scheme, not just at its geometric points.
+
+For clarity about multiplication, write $gh=g\circ h$ as algebra
+automorphisms. On geometric maps, $P_{gh}$ has the same $n$-jet as
+$P_h\circ P_g$. The cartesian composition law reads
+$c_{P_h\circ P_g}=c_{P_g}\circ P_g^*c_{P_h}$. Apply $n$-locality
+over $G_n\times_SG_n$ on the common open neighborhood of zero
+where the compositions are \'{e}tale. Pullback to zero gives
+\[
+ \rho(gh,-)=\rho(g,-)\circ\rho(h,-).
+\]
+The identity representative gives the identity map. Thus $\rho$ is
+an algebraic left action with precisely the convention in the theorem.
+
+For a relative coordinate chart $u:U\to\Aff^d_T$, the comparison
+$c_u$ and \eqref{eq-translation-trivialization} give
+\[
+ \theta_u:U\times_S\xi\xrightarrow{\ \sim\ }\BB_{U/T}.
+\]
+We check its transition as a morphism over an overlap $W$ of two
+charts $u,v$. Make $W$ the parameter base and center both coordinate
+maps at its universal point. They give frames $p_u,p_v$ of
+$P^n$ over $W$. Write $p_v=p_u g$ for their unique transition
+$g:W\to G_n$. The maps $v$ and $P_g\circ u$, after centering,
+have the same $n$-jet at the diagonal section. Both are \'{e}tale
+on a common open neighborhood of that section. Locality therefore
+gives the transition below. The comparison for each centered chart,
+pulled back to the diagonal section, is exactly $\theta_u$ or
+$\theta_v$: centering composes the chart with translation by the
+negative universal point, and the translation trivialization was
+defined by that same comparison. Thus
+\begin{equation}\label{eq-overlap-transition}
+ \theta_v=\theta_u\circ\rho(g,-)
+ \quad\hbox{over }W.
+\end{equation}
+There is no use of a Zariski inverse to an \'{e}tale chart.
+Equation~\eqref{eq-overlap-transition} is exactly the relation
+$(p_u g,v_0)\sim(p_u,g v_0)$ for the associated bundle. The local
+isomorphisms glue and respect all naturality comparisons, because
+the same argument applies after every base change and \'{e}tale map.
+
+For $n=0$, the translation trivialization still exists. Every pair
+of centered pointed maps has the same zeroth neighborhood, namely
+the parameter scheme itself. Zero-locality makes every centered
+overlap transition the identity. Hence the local pullbacks of
+$\xi$ glue to $X\times_S\xi$. No polynomial representative of
+a zero-jet is needed. For $d=0$, the smooth structure map $X\to T$
+is \'{e}tale. Naturality gives
+$\BB_{X/T}\simeq X\times_T\BB_{T/T}$, and base change from
+$S/S$ identifies the latter with $X\times_S\BB_{S/S}$.
+
+Finally, a natural transformation restricts at zero to a map between
+the fibres $\xi$. Naturality for the universal polynomial coordinate
+change makes it equivariant. Conversely, an equivariant map gives
+compatible maps on all associated bundles. Translations determine
+the transformation on affine space from its zero fibre, and coordinate
+charts then determine it everywhere. These operations are mutually
+inverse on morphisms. They also identify the recovered action of an
+associated bundle with its original action, proving the equivalence.
+\end{proof}
+
+\begin{proof}[Proof of Theorem B]
+Choose coordinate charts and use the action on $\xi\in\Phi(S)$
+to turn the frame transitions into isomorphisms of its pullbacks.
+Their cocycle law is the action law. Effective descent gives an
+object of $\Phi(X)$, and descent for morphisms makes the construction
+independent, up to a unique compatible isomorphism, of the chart
+cover. It is compatible with the required pullbacks.
+
+Conversely, the translation comparison, universal polynomial
+representative and centered-overlap comparison in the preceding
+proof use only pullbacks, cartesian isomorphisms and equalities of
+morphisms. They therefore give a universal automorphism over $G_n$
+with its action laws in $\Phi$. Pointed locality gives the same
+overlap equality \eqref{eq-overlap-transition}. Effective descent
+identifies the given object with the associated object. Restriction
+at zero and equivariant gluing are inverse on morphisms by the same
+translation and chart comparisons. The zero cases use only these
+comparisons as well. No finiteness property of $\xi$ enters the argument.
+\end{proof}
+
+\section{Why formal locality can force finite order}
+
+The remaining assertion is a coefficient calculation for a particular
+inverse system of affine groups.
+
+\begin{lemma}[Finite coefficient stage]
+\label{lemma-finite-coordinate-action-stage}
+Let $S$ be any scheme, and let $\xi$ be an affine $S$-scheme of finite
+type with an algebraic $G_\infty$-action. Zariski locally on $S$ the
+action factors through some $G_n$. If $S$ is quasi-compact, one $n$
+works globally. The same holds for linear actions on finite locally
+free modules.
+\end{lemma}
+\begin{proof}
+The case $d=0$ is immediate. Suppose $d>0$ and work over
+$V=\Spec A\subset S$, with $\xi_V=\Spec B$ and
+$G_{n,V}=\Spec H_n$. For $n\geq1$, Lemma~\ref{lemma-truncated-coordinate-frames}
+identifies the transitions with polynomial extensions in the higher
+coefficients. In particular,
+\[
+ H_\infty=\varinjlim_nH_n,
+ \qquad H_n\longrightarrow H_\infty
+\]
+is faithfully flat, as is the corresponding inclusion with two
+copies of the coefficient rings. The left action is a left coaction
+\[
+ \delta:B\longrightarrow H_\infty\otimes_AB.
+\]
+Choose finitely many $A$-algebra generators of $B$. Their images lie
+in $H_n\otimes_AB$ for some $n\geq1$. Because
+$H_n\otimes_AB\to H_\infty\otimes_AB$ is injective, every
+relation between those generators already vanishes at level $n$.
+Thus the chosen images define an $A$-algebra map
+$\delta_n:B\to H_n\otimes_AB$. This argument applies to all
+relations individually; finite presentation of $B$ is unnecessary.
+
+The counit identity follows by applying the counit at the finite
+stage. The two sides of coassociativity become equal in
+$H_\infty\otimes_AH_\infty\otimes_AB$; injectivity of
+\[
+ H_n\otimes_AH_n\otimes_AB
+ \longrightarrow H_\infty\otimes_AH_\infty\otimes_AB
+\]
+makes them equal already at level $n$. Since each $H_n$ is a Hopf
+subalgebra of $H_\infty$, these are exactly the action identities
+for $G_n$.
+
+For quasi-compact $S$, choose finitely many affine opens and take
+the maximum of their bounds. On any intersection the resulting
+$G_n$-actions become the given action after pullback along the
+faithfully flat affine morphism $G_\infty\to G_n$. Equality of
+morphisms is detected by this cover, so the local actions agree
+and glue. This argument does not require the intersections to be
+quasi-compact. For a finite locally free module, trivialize it on
+the affine cover and apply the same argument to the finitely many
+entries of its coaction matrix; the linear action identities descend
+by the same injections.
+\end{proof}
+
+\begin{proof}[Proof of Theorem C]
+Let $\xi$ be the value of the formal-disk functor on the standard
+disk over $S$. Base-change compatibility identifies its value on
+the standard disk over $T$ with $\xi_T$. Apply the functor to the
+universal formal coordinate change over $G_\infty$. It gives an
+algebraic action on $\xi$; compatibility with composition gives
+the action laws over $G_\infty\times_SG_\infty$.
+
+Trivialize any formal disk on a Zariski cover of its parameter base.
+On overlaps its coordinate changes are elements of $G_\infty$,
+so functoriality identifies its value with the object obtained by
+twisting $\xi$ with the formal-coordinate torsor. Affine descent
+is effective. In particular this applies to the completed diagonal
+disk of $X/T$, whose value is $\BB_{X/T}$ by formal locality.
+
+Lemma~\ref{lemma-finite-coordinate-action-stage} factors the action
+through $G_n$ locally on $S$, or globally for quasi-compact $S$.
+Transition functions for the formal-coordinate torsor then act
+only through their truncations. The same descent data therefore
+give $\FF_n(X/T)\times^{G_n}\xi_T$. This proves the assertion,
+including compatibility with every later base change. The module
+case uses the last clause of the lemma and descent for modules
+\citep[Tag 023E]{Stacks}.
+\end{proof}
+
+\section{The hypotheses in small examples}
+
+Four examples distinguish the marked point, descent, finite type and
+the existence of a single bound on the base.
+
+\begin{example}[Unaugmented dual-number automorphisms]
+\label{example-unaugmented-jet-actions}
+Over $k=\mathbf F_2$, let $H$ be the unaugmented automorphism group
+of $k[t]/(t^2)$. In geometric composition notation,
+\[
+ H(A)=\{v\mapsto av+b:a\in A^\times,\ b^2=0\}
+\]
+for every $k$-algebra $A$. Its marked-point subgroup is
+$G=\mathbf G_m$. The two $H$-actions on $\Aff^1_k$ given by
+$v\mapsto av+b$ and $v\mapsto av$ have equal restrictions to
+$G$, but are not equivariantly isomorphic. Thus replacing augmented
+frames and actions by unaugmented ones does not give the equivalence
+of Theorem A.
+\end{example}
+\begin{proof}
+An $A$-algebra endomorphism sends $t$ to $b+at$. The image $b+at$
+has square zero exactly when $b^2=0$, and the endomorphism is invertible
+exactly when $a$ is a unit.
+Both displayed actions satisfy the affine-group composition law.
+The subgroup $a=1$ is $\alpha_2$, the kernel of Frobenius on the
+additive group. It acts trivially in the second action and
+nontrivially in the first. For example, over
+$A=k[\epsilon]/(\epsilon^2)$, translation by $\epsilon$ takes zero
+to $\epsilon$. An equivariant isomorphism would conjugate a
+nontrivial action into a trivial one, which is impossible.
+
+To compare with algebra frames, give $H$ the algebra-composition
+law and use the left actions
+\[
+ v\longmapsto a^{-1}(v-b),\qquad v\longmapsto a^{-1}v.
+\]
+Their restrictions to the augmented algebra group are again equal,
+and their $\alpha_2$ actions still differ. In these conventions the
+unaugmented frame torsor is obtained from the augmented one by
+extension of structure group $G\to H$. Locally both are the
+corresponding groups, so the associated object for an $H$-action
+is the associated object for its restricted $G$-action. The two
+nonisomorphic actions therefore give isomorphic natural bundles.
+This detects nilpotent translations that geometric points alone
+would miss.
+\end{proof}
+
+\begin{example}[A fibred target without effective descent]
+\label{example-ineffective-natural-bundle-descent}
+Over $S=\Spec\mathbf Q$, let $\Phi(T)$ be the full category of
+$T$-schemes isomorphic to $\Aff^1_T$, with the usual pullbacks.
+This is a fibred category, but the coordinate-frame construction
+need not take values in it.
+\end{example}
+\begin{proof}
+Take $d=n=1$. A frame sends $t$ to a basis of the cotangent line;
+the left weight-one action of $G_1=\mathbf G_m$ therefore associates
+to it the total space of $\Omega^1_{X/S}$. On $X=\PP^1_{\mathbf Q}$
+this line is $\OO_X(-2)$, by the Euler sequence
+\citep[Tag 0FMH]{Stacks}. Its total space is not $X$-isomorphic
+to $\Aff^1_X$. Indeed, an isomorphism would send its zero section
+to a section of the trivial affine line. Every such section has
+trivial normal bundle, by translating it to zero. The normal bundle
+of the zero section of the total space of a line bundle is that
+line bundle, whereas $\OO_X(-2)$ is not trivial. The latter also
+follows from $H^0(X,\OO_X(-2))=0$ and
+$H^0(X,\OO_X)=\mathbf Q$ \citep[Tag 01XT]{Stacks}.
+Thus the local objects glue as schemes but leave the chosen target.
+\end{proof}
+
+\begin{example}[An affine natural bundle of infinite order]
+\label{example-infinite-formal-frame-bundle}
+For relative dimension one over $\mathbf Q$, the full formal-frame
+bundle $\FF_\infty(X/T)=\varprojlim_n\FF_n(X/T)$ is affine and
+formally local, but has no finite order. Its fibre is not of finite type.
+\end{example}
+\begin{proof}
+On an \'{e}tale coordinate chart, compatible frames at all orders
+are represented by
+\[
+ \Spec\OO_U[a_1,a_1^{-1},a_2,a_3,\ldots].
+\]
+The coordinate changes glue these affine schemes, and the finite
+principal-parts compatibilities give arbitrary base change and
+\'{e}tale naturality. A pointed formal disk has the same frame
+construction, so it defines the required formal extension. The
+polynomial algebra with all these independent coefficients is not
+finitely generated over the ground field.
+
+For each $n\geq1$, the map $t\mapsto t+t^{n+1}$ is \'{e}tale
+on an open neighborhood of zero and has the identity $n$-jet.
+It changes the $(n+1)$st coefficient of the standard formal frame,
+so it acts nontrivially on the fibre of $\FF_\infty$. Consequently
+the natural bundle is not $n$-local. For $n=0$, the map $t\mapsto2t$
+already changes the first coefficient while fixing the zeroth jet.
+This proves failure at every finite order without a rational-point
+enumeration or a claim about arbitrary unmarked formal automorphisms.
+\end{proof}
+
+\begin{example}[No common order on a non-quasi-compact base]
+\label{example-unbounded-jet-orders}
+Fix relative dimension one and let $S=\coprod_{m\geq1}\Spec\mathbf Q$. On component $m$, assign
+the order-$m$ frame bundle. These assignments form a formally local
+natural bundle with affine finitely presented values, but no single
+order works on all of $S$.
+\end{example}
+\begin{proof}
+Every $T/S$ and every $X/T$ split into their open-and-closed component
+pieces. Assign $\FF_m$ on the piece above component $m$ and take
+their disjoint union. This is an affine morphism locally of finite
+presentation, since both properties hold on the open cover by those
+pieces. An affine morphism is quasi-compact and quasi-separated,
+so it is finitely presented. Truncating the formal-coordinate
+torsor to order $m$ gives the compatible formal-disk extension.
+
+Given $n\geq1$, choose a component $m>n$. The same map
+$t\mapsto t+t^{n+1}$ has identity $n$-jet but acts nontrivially
+on its order-$m$ frames. For $n=0$, use $t\mapsto2t$ on any
+component. Thus no common bound exists, despite finite presentation
+of every assigned morphism.
+\end{proof}
+
+\section{Scope of the answer}
+
+Theorems A--B answer the fixed-order essential-image question for
+the full smooth category, with augmented coordinate groups,
+parameter-wise pointed locality and effective Zariski descent.
+They do not claim the same result for an arbitrary chosen
+subcategory that omits affine space or the coordinate comparisons.
+The descent counterexample explains why an unqualified fibred
+target is insufficient. The augmentation example states the
+consequence of removing the marked point; it does not resolve
+the cancelled notation on the archival leaf.
+
+Theorem C proves finite order under formal locality and finite type,
+with quasi-compactness supplying the global bound. Whether a proposed
+algebraic construction given only by \'{e}tale functoriality admits
+that formal extension is a separate problem. No implication removing
+the formal-locality hypothesis is established here. The infinite-frame
+example refutes unrestricted finite order without a finiteness
+hypothesis, and the disjoint-union example isolates the global bound.
+These limitations leave no unproved step in the stated theorems.
+
+\subsection*{Method and availability}
+
+The mathematics and exposition were produced by GPT-6 Astra (OpenAI),
+ChatGPT Pro mode, on 29 November 2026. A separate instance of the same model reconstructed the main
+statements from statement-only input, preserved its original argument,
+and audited it separately with standard supporting references.
+The original reconstruction preceded any external proof exposure.
+These are same-model checks, not human or formal verification.
+Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page; the citations of EGA were checked against the French edition of the EGA, FGA and SGA site
+\url{https://kokunoyumeto.github.io/ega-fga-sga/}.
+Version~2 (2 December 2026) adds three references and the sentence on the algebraic treatment in Remark~\ref{remark-smooth-natural-bundle-comparison},
+written by Claude Opus~5.5 at effort max after reading \citet{KatsyloTimashev2008}; the two papers of 1977 and 1979 are cited
+through the book of Kol\'{a}\v{r}, Michor and Slov\'{a}k. No statement or proof is changed.
+No human has checked this paper. Exact finite examples supplement
+the displayed proofs; they do not establish the general equivalence.
+The program \emph{Finite jet action checks}, with its inputs and
+outputs, is available through the
+\href{\workbenchurl}{schemes and moduli workbench}.
+The text is dedicated to the public domain under CC0 1.0.
+The \href{\recordurl}{permanent records address} records the
+statements, sources and precisely scoped checks.
+
+\begingroup
+\small
+\setlength{\bibsep}{3pt}
+\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{thebibliography}{6}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Epstein and Thurston(1979)]{EpsteinThurston1979}
+D.~B.~A. Epstein and W.~P. Thurston.
+\newblock Transformation groups and natural bundles.
+\newblock \emph{Proceedings of the London Mathematical Society (3)},
+  38\penalty0 (2):\penalty0 219--236, 1979.
+\newblock \doi{10.1112/plms/s3-38.2.219}.
+
+\bibitem[Frenkel(2001)]{Frenkel2001}
+Edward Frenkel.
+\newblock Vertex algebras and algebraic curves.
+\newblock arXiv:math/0007054v4; S{\'e}minaire Bourbaki, expos{\'e} 875, 2001.
+\newblock URL \url{https://arxiv.org/abs/math/0007054v4}.
+\newblock Version of 7 September; published in Ast{\'e}risque 276 (2002), pp.
+  299--339.
+
+\bibitem[Grothendieck and Dieudonn{\'e}(1967)]{EGAIVfour}
+Alexander Grothendieck and Jean Dieudonn{\'e}.
+\newblock {\'E}l{\'e}ments de g{\'e}om{\'e}trie alg{\'e}brique. {IV}: {\'E}tude
+  locale des sch{\'e}mas et des morphismes de sch{\'e}mas, quatri{\`e}me
+  partie.
+\newblock \emph{Publications Math{\'e}matiques de l'IH{\'E}S}, 32:\penalty0
+  5--361, 1967.
+\newblock \doi{10.1007/BF02732123}.
+\newblock URL \url{https://www.numdam.org/item/PMIHES_1967__32__5_0/}.
+
+\bibitem[Katsylo and Timashev(2008)]{KatsyloTimashev2008}
+P.~I. Katsylo and D.~A. Timashev.
+\newblock Natural differential operations on manifolds: an algebraic approach.
+\newblock \emph{Sbornik: Mathematics}, 199\penalty0 (10):\penalty0 1481--1503,
+  2008.
+\newblock \doi{10.1070/SM2008v199n10ABEH003969}.
+\newblock Read in the version arXiv:math/0607074 (2006).
+
+\bibitem[Kol{\'a}{\v r} et~al.(1993)Kol{\'a}{\v r}, Michor, and
+  Slov{\'a}k]{KMS1993}
+Ivan Kol{\'a}{\v r}, Peter~W. Michor, and Jan Slov{\'a}k.
+\newblock \emph{Natural Operations in Differential Geometry}.
+\newblock Springer, 1993.
+\newblock \doi{10.1007/978-3-662-02950-3}.
+\newblock URL \url{https://www.mat.univie.ac.at/~michor/kmsbookh.pdf}.
+\newblock Corrected electronic version hosted by the author.
+
+\bibitem[{Montpellier Grothendieck Archive}(n.d.)]{ArchiveNaturalBundles}
+{Montpellier Grothendieck Archive}.
+\newblock Notes on differential functors of finite order.
+\newblock Montpellier mathematical archive, cote 23, n.d.
+\newblock URL \url{https://grothendieck.umontpellier.fr/23.pdf}.
+\newblock Unsigned leaves, working hand unconfirmed; scans 040--041; manuscript
+  footer pages 39--40.
+
+\bibitem[Navarro et~al.(2018)Navarro, Navarro, and {Tejero
+  Prieto}]{NavarroNavarroTejero2018}
+Alberto Navarro, Jos{\'e} Navarro, and Carlos {Tejero Prieto}.
+\newblock Natural operations on holomorphic forms.
+\newblock \emph{Archivum Mathematicum}, 54\penalty0 (4):\penalty0 239--254,
+  2018.
+\newblock \doi{10.5817/AM2018-4-239}.
+\newblock URL \url{https://www.dml.cz/manakin/handle/10338.dmlcz/147500}.
+\newblock Original source: arXiv:1610.04559v1 (2016).
+
+\bibitem[Palais and Terng(1977)]{PalaisTerng1977}
+Richard~S. Palais and Chuu-Lian Terng.
+\newblock Natural bundles have finite order.
+\newblock \emph{Topology}, 16\penalty0 (3):\penalty0 271--277, 1977.
+\newblock \doi{10.1016/0040-9383(77)90008-8}.
+
+\bibitem[{The Stacks Project Authors}(2026)]{Stacks}
+{The Stacks Project Authors}.
+\newblock {The Stacks Project}, 2026.
+\newblock URL \url{https://stacks.math.columbia.edu}.
+
+\end{thebibliography}
+\endgroup
+\end{document}

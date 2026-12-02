@@ -1,0 +1,9 @@
+# Algebraic natural bundles and the finite-jet question in Grothendieck's archive
+
+WB-0034, version 2: [hexagon:2611.01483v2](https://hexagonmath.org/2611.01483v2), deposited 2 December 2026. Earlier versions are in [`../v1`](../v1/README.md).
+
+Unsigned notes in the Grothendieck archive ask which natural constructions on smooth schemes arise from actions on truncated coordinate algebras. We answer a precise fixed-order version over an arbitrary base: equality of pointed jets, tested over every parameter scheme, characterizes the associated bundles for the augmented coordinate group. The same argument works in any fibred category with effective Zariski descent. For affine values of finite type, an additional extension to formal disks gives a finite order locally on the base, and one common order on a quasi-compact base. Explicit examples explain the roles of augmentation, effective descent, finite type and global boundedness. The classical smooth classification of Kolář, Michor and Slovák, the holomorphic classification of Navarro, Navarro and Tejero Prieto, and Frenkel's formal-coordinate construction are credited separately from this arbitrary-base formulation.
+
+Version 2 adds three references: Palais and Terng (Topology 16, 1977), Epstein and Thurston (Proc. London Math. Soc. 38, 1979), and Katsylo and Timashev (Sbornik 199, 2008; arXiv:math/0607074) with a sentence comparing their algebraic treatment (Remark 1.1). No statement or proof is changed. The statements, their tags and the check events of version 1 stand; the events here are those of version 2.
+
+Files: the paper (`algebraic_natural_bundles_and_the_finite_jet_question.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); records of the writing run for the paper in `checks/`.
