@@ -1,0 +1,4 @@
+e <= p-1: failures of the inequality: 0 []
+e <= p-1: equality sets differing from the expected one: 0 []
+e > p-1: failures: 418 first: [(2, 1, 3, 3, 1, Fraction(4, 3)), (2, 1, 4, 3, 1, Fraction(3, 2)), (2, 1, 4, 7, 4, Fraction(9, 2))]
+the audit's witness p=2,h=2,e=2,i=7: [(2, 2, 2, 7, 4, Fraction(13, 3))]

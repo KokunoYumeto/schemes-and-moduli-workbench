@@ -1,0 +1,11 @@
+change	verdict	reason	proof_or_evidence
+diff-hunk-1/date	revise	The queued source is future-dated 4 December; use the actual 2 December revision date.	VERDICT_PROOFS.md §1; targeted_recursion/METADATA_CHECK.md
+diff-hunk-2/runtime-identity	revise	Restore the more precise earlier runtime identity in the supplied original; retain the editor-reported Claude check and add this run accurately.	VERDICT_PROOFS.md §2; targeted_recursion/METADATA_CHECK.md
+diff-hunk-3/workbook-version	accept	The 1 December commit resolves and contains the cited statement; the original update date was less precise.	source_audit/SOURCE_AUDIT.md; source_audit/SOURCES.tsv
+c01/height-two-recursion	accept	The exact recurrence solution and domination of the floor sum hold at every order, including n=0 and n=q.	targeted_recursion/PROOF_CHECK.md
+c01/BK-ramification	accept	The simplified all-orders factorial bound has the e≤p−1 restriction quoted in both supplied texts.	source_audit/SOURCE_AUDIT.md; source_audit/FACTORIAL_PROOF.md
+c01/BK-equality-attribution	revise	Keep the mathematically correct h=e=1 exception and explicitly identify it as a correction to the cited source.	source_audit/FACTORIAL_PROOF.md; source_audit/NEW_TEXT_CHECK.md; VERDICT_PROOFS.md §3
+c01/Boxall-odd-p	accept	Odd p is a standing hypothesis and Theorem B has e≤p−1.	source_audit/SOURCE_AUDIT.md
+c01/Katz-pages	accept	Hypotheses and Lemma 1 occur on p.62, Corollary2 on p.63.	source_audit/SOURCE_AUDIT.md
+c01/workbook-credit	accept	Theorem15.4.1 proves the quoted supersingular-lemniscate floor-sum estimate.	source_audit/SOURCE_AUDIT.md
+new/workbook-permalink	revise	Add the checked full-commit source permalink beside the live reader URL so the cited version remains identifiable.	source_audit/SOURCE_AUDIT.md; source_audit/NEW_TEXT_CHECK.md; VERDICT_PROOFS.md §4

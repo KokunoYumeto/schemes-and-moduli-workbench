@@ -1,0 +1,26 @@
+statement_id	date	who	type	outcome	evidence
+thmA	2026-12-02	GPT-6 Astra Pro; separate mode/effort not exposed; run /root/p01_math	targeted proof check	verified; no mathematical correction found	math_audit.md
+thmB	2026-12-02	GPT-6 Astra Pro; separate mode/effort not exposed; run /root/p01_math	targeted proof check	verified; no mathematical correction found	math_audit.md
+ex:two	2026-12-02	GPT-6 Astra Pro; separate mode/effort not exposed; run /root/p01_math	targeted proof check	verified; no mathematical correction found	math_audit.md
+thmC	2026-12-02	GPT-6 Astra Pro; separate mode/effort not exposed; run /root/p01_math	targeted proof check	verified; no mathematical correction found	math_audit.md
+lem:log	2026-12-02	GPT-6 Astra Pro; separate mode/effort not exposed; run /root/p01_math	targeted proof check	verified; no mathematical correction found	math_audit.md
+lem:katz	2026-12-02	GPT-6 Astra Pro; separate mode/effort not exposed; run /root/p01_math	targeted proof check	verified; no mathematical correction found	math_audit.md
+lem:coeff	2026-12-02	GPT-6 Astra Pro; separate mode/effort not exposed; run /root/p01_math	targeted proof check	verified; no mathematical correction found	math_audit.md
+lem:intlog	2026-12-02	GPT-6 Astra Pro; separate mode/effort not exposed; run /root/p01_math	targeted proof check	verified; no mathematical correction found	math_audit.md
+prop:affine	2026-12-02	GPT-6 Astra Pro; separate mode/effort not exposed; run /root/p01_math	targeted proof check	verified; no mathematical correction found	math_audit.md
+lem:rescale	2026-12-02	GPT-6 Astra Pro; separate mode/effort not exposed; run /root/p01_math	targeted proof check	verified; no mathematical correction found	math_audit.md
+prop:floor	2026-12-02	GPT-6 Astra Pro; separate mode/effort not exposed; run /root/p01_math	targeted proof check	verified; no mathematical correction found	math_audit.md
+remark-at-line-276	2026-12-02	GPT-6 Astra Pro; separate mode/effort not exposed; run /root/p01_math	targeted proof check	verified; no mathematical correction found	math_audit.md
+remark-at-line-280	2026-12-02	GPT-6 Astra Pro; separate mode/effort not exposed; run /root/p01_math	targeted proof check	verified; no mathematical correction found	math_audit.md
+prop:teich	2026-12-02	GPT-6 Astra Pro; separate mode/effort not exposed; run /root/p01_math	targeted proof check	verified; no mathematical correction found	math_audit.md
+prop:ramified	2026-12-02	GPT-6 Astra Pro; separate mode/effort not exposed; run /root/p01_math	targeted proof check	verified; no mathematical correction found	math_audit.md
+lem:dualscale	2026-12-02	GPT-6 Astra Pro; separate mode/effort not exposed; run /root/p01_math	targeted proof check	verified; no mathematical correction found	math_audit.md
+prop:affine/closed-form	2026-12-02	GPT-6 Astra Pro; settings not exposed; run /root/p01_recursion	targeted proof check	verified all orders	targeted_recursion/PROOF_CHECK.md
+prop:affine/finite-check	2026-12-02	GPT-6 Astra Pro; settings not exposed; run /root/p01_recursion	computation or formal certificate	2,500,025 exact comparisons passed; this was a computation, not a formal certificate	targeted_recursion/results.json
+ex:two/table	2026-12-02	GPT-6 Astra Pro; settings not exposed; run /root/p01_recursion	computation or formal certificate	all table entries reproduced	targeted_recursion/results.json
+scope:h3-n9	2026-12-02	GPT-6 Astra Pro; settings not exposed; run /root/p01_recursion	computation or formal certificate	first strict instance n=9, 7>6, reproduced	targeted_recursion/results.json
+credit:BK16-equality	2026-12-02	GPT-6 Astra Pro; settings not exposed; runs /root/p01_sources and /root	targeted proof check	complete corrected equality proof written by source reviewer and checked by root	source_audit/FACTORIAL_PROOF.md; VERDICT_PROOFS.md
+credit:BK16-finite-check	2026-12-02	GPT-6 Astra Pro; settings not exposed; run /root/p01_sources	computation or formal certificate	5,887,986 exact inequality/equality checks passed	source_audit/factorial_results.json
+thmC/finite-coefficients	2026-12-02	GPT-6 Astra Pro; settings not exposed; run /root/p01_math	computation or formal certificate	140 weight cases and 10 directional formal-series cases passed	math_checks/results.json
+context:RH	2026-12-02	GPT-6 Astra Pro; settings not exposed; run /root	carried as background without fault found	exact statement and published verification scope read; no local Lean certification claimed	../records/RH_SCOPE.md
+credit:Boxall-Katz-Workbook	2026-12-02	GPT-6 Astra Pro; settings not exposed; run /root/p01_sources	used and rechecked in this run	primary locators, hypotheses and workbook version verified	source_audit/SOURCE_AUDIT.md; source_audit/SOURCES.tsv
