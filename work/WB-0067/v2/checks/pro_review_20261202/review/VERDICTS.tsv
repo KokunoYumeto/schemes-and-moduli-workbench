@@ -1,0 +1,6 @@
+change	verdict	reason	proof_or_locator
+diff 1, original/posted 29; c01	accept	Title footnote correctly distinguishes the authorship and earlier review.	title and closing note
+diff 2, original 35 / posted 38	revise	Lead with the precise locally Noetherian, flat, locally finitely presented statement and distinguish the roles of derived descent and ordinary modules.	Theorems A and B, completed-descent and coefficient sections
+diff 3, original 564 / posted 567; c01	accept	Record the November checks as historical. Verify the newly named inputs and rerun the two finite calculations.	Jiang Thm 2.1, Rem. 2.4, Prop. 6.2, Thm 6.3, Thm B.5; checks/*.json
+diff 4, original 572 / posted 575; c01	revise	The scan opens at §4.2, pp.332–333. Restore it and follow the smoothness hypothesis in the printed assertion.	Earlier results; bibliography, Grothendieck (1968).
+additional: H. Liu (2025)	accept	The characteristic-zero comparison with completed de Rham concerns cohomology and ambient coefficients; the present comparison begins with an intrinsic stratification.	Earlier results; Liu Thms 1.1, 1.2, 11.2(b), 14.1.

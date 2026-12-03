@@ -1,0 +1,3 @@
+Hexagon version note. The historical comparison is now stated with Grothendieck's printed hypothesis of smoothness. The introduction distinguishes H. Liu's comparison for ambient coefficients in characteristic zero from the intrinsic stratification question. The two finite counterexample calculations have been repeated.
+
+The abstract states the main theorem first; the series identification, revision date, and closing provenance are updated. The title footnote, workbench and record links and public-domain dedication are preserved. The attached unified diff gives every change against the posted version.

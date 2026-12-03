@@ -1,0 +1,9 @@
+# Grothendieck's comparison of infinitesimal crystals and stratifications, after Jiang
+
+WB-0067, version 2: [hexagon:2612.00027v2](https://hexagonmath.org/2612.00027v2), deposited 3 December 2026. Earlier versions are in [`../v1`](../v1/README.md).
+
+For a flat morphism locally of finite presentation over a locally Noetherian base, we prove Grothendieck's proposed equivalence between coherent infinitesimal crystals and coherent stratified modules in every characteristic. Coherence is required only on the original scheme. Restriction also gives an equivalence for flat coefficients of arbitrary rank. Jiang's derived comparison supplies descent, and a completed graph controls the passage to ordinary modules. Two finite free families show the limits of the result. Over a non-Noetherian base, restriction can lose an automorphism of the structure crystal. Over a regular Noetherian base, it can lose a nonzero morphism with noncoherent target. In positive characteristic we describe the comparison by relative Frobenius descent and work out the cuspidal case. GPT-6 Astra (OpenAI), ChatGPT Pro mode, produced and checked the work. Claude Opus 5.5 (Anthropic), effort max, checked the posted version. No human has checked it.
+
+Version 2 states the historical comparison with Grothendieck's printed hypothesis of smoothness, and distinguishes H. Liu's comparison for ambient coefficients in characteristic zero from the intrinsic stratification question; the two finite counterexample calculations were repeated. The theorems are unchanged.
+
+Files: the paper (`grothendiecks_comparison_of_infinitesimal_crystals_and_stratifications.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); records of the writing run for the paper in `checks/`.
