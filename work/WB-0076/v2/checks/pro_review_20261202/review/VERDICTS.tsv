@@ -1,0 +1,9 @@
+change	verdict	reason	proof_or_locator
+diff 1, original/posted 10	accept	The common index is the intended permanent record until the paper receives its page.	workbench record definition
+diff 2, original/posted 35; c02, c03	accept	Keep the title footnote and distinguish the November proof, preposting check and December strengthening.	title footnote and closing note
+diff 3, original 41 / posted 44; c01	revise	State the exact threshold at once.	Theorem B and proposition Saturation in every degree from two
+diff 4, original 119 / posted 122; c01	revise	The improved sufficient bound is valid. The logarithmic complex gives every degree d≥2.	same proposition, all three vanishing ranges
+diff 5, original 563 / posted 566; c01, c04	revise	Keep the attribution of the negative powers. Vanishing of H¹(X,A^{-r}) for r≥2 and the high-order log model give the exact assertion.	same proposition, first paragraph and conormal/residue calculations
+diff 6, original 957 / posted 964; c01	revise	The low degrees in the product question have now been settled. The iterated threefold has a distinct question on saturation.	Theorems B, C and final questions
+diff 7, original 967 / posted 974; c02,c03	accept	The record reports who made the posted improvement. Credit to that worker remains, alongside the new argument.	closing note, preposting and revision dates
+diff 8, original 1002 / posted 1009; c04	accept	The earlier paper computes the cohomology group needed outside the first negative power. Its theorem and pairing are cited at their locators.	2611.00936v4 Theorem A, Prop. 6.2; next version bibliography
