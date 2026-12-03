@@ -1,0 +1,6 @@
+change	verdict	reason	proof_or_locator
+diff 1, original/posted 22	accept	Keep the authorship footnote and its distinction between production and preposting review.	title footnote
+diff 2, original 27 / posted 30	revise	State the rational coefficient theorem first, give the integral consequences and say explicitly the site uses flat tests.	Definition 1.1; statement of the rational theorem and integral injection
+diff 3, original 53 / posted 56; c01,c02	revise	The reduced-kernel condition does not entail Witt flatness. The second leaf does not name the morphism in its final request. State a choice and exhibit W/p²W.	paragraph following Definition 1.1; proof of injectivity uses p-torsion-freeness
+diff 4, original 4095 / posted 4098; c02,c03	accept	The posted account describes a dated check. The cited comparison specializes to constant coefficients in degree one. Independently repeat finite tests.	Caro–D’Addezio Def. 3.1.2 and Thm 3.2.1; checks/recheck.py.
+additional: H. Liu (2025)	accept	The ordinary characteristic-zero structural-sheaf comparison has a different base and coefficient object.	Earlier results; Liu Thms 1.1, 1.2, 14.1.

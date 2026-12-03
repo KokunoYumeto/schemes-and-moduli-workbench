@@ -1,0 +1,3 @@
+Hexagon version note. The revised definition explains which flatness is imposed on the tests and why nilpotence of the reduced kernel does not imply it. The new example is the Witt ring modulo the square of its uniformizer. The introduction distinguishes Liu's ordinary infinitesimal comparison over characteristic zero.
+
+The abstract states the main theorem first; the series identification, revision date, and closing provenance are updated. The title footnote, workbench and record links and public-domain dedication are preserved. The attached unified diff gives every change against the posted version.

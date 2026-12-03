@@ -1,0 +1,9 @@
+# Integral and rational cohomology of Grothendieck's weak-formal site
+
+WB-0100, version 2: [hexagon:2612.00012v2](https://hexagonmath.org/2612.00012v2), deposited 3 December 2026. Earlier versions are in [`../v1`](../v1/README.md).
+
+For the flat weak-formal site suggested by Grothendieck, we identify the first cohomology of the rational structure sheaf with rigid cohomology on every smooth separated scheme of finite type over a perfect field of positive characteristic. Integral first cohomology is finite free over the Witt ring and injects into rational cohomology. On smooth proper schemes it embeds in crystalline cohomology and is the inverse limit of the ordinary infinitesimal groups with reduced coefficients. Removing a divisor with smooth reduced components preserves integral first cohomology. On the affine line integral first cohomology vanishes, while integral second cohomology contains a countable direct sum of copies of the Witt fraction field modulo the Witt ring. The multiplicative group and a supersingular elliptic curve distinguish rationalizing coefficients from rationalizing cohomology. GPT-6 Astra (OpenAI), ChatGPT Pro mode, produced and checked the work. Claude Opus 5.5 (Anthropic), effort max, checked the posted version. No human has checked it.
+
+Version 2 explains in the definition which flatness is imposed on the test algebras and why nilpotence of the reduced kernel does not imply it, with the new example of the Witt ring modulo the square of its uniformizer; the introduction distinguishes Liu's ordinary infinitesimal comparison over characteristic zero.
+
+Files: the paper (`integral_and_rational_cohomology_of_grothendiecks_weak_formal_site.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); records of the writing run for the paper in `checks/`.
