@@ -1,0 +1,11 @@
+0,3 (0, 3, 6, 6): a a ta + wa
+0,3 (3, 3, 3, 6): a a wa + a ta + ea
+0,3 (0, 3, 7, 8): c c uda + d d uca + uab
+0,4 (1, 3, 8, 8): a a wb + b b wa + c c ucd
+0,1 (2, 7, 7, 7): a b wa + a d ubc + b d wd
+0,3 (2, 4, 7, 8): b b ucb + c c tb + c c td + d d ucd
+0,3 (3, 3, 5, 7): b b b d + c c c d + d + d d d d
+0,3 (2, 5, 7, 7): a a b b + c d
+Deletion of eta_a in coefficient 2 caught.
+220 nonzero equations; 200 odd; 9 zero diagonals; 24 index permutations.
+Primes 131071 and 19 have multiplicative orders 17 and 18 for 2.

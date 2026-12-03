@@ -1,0 +1,1919 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=28mm]{geometry}
+\usepackage{microtype,xurl,xcolor}
+\usepackage[authoryear,round]{natbib}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\F}{\mathbf F_2}
+\newcommand{\GL}{\operatorname{GL}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\ann}{\operatorname{ann}}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\title{Full Frobenius monodromy of theta curves,\newline after Grothendieck and Mumford\thanks{AI-produced.
+The results were found, proved and written by a run of GPT-6 Astra (OpenAI), ChatGPT Pro
+mode and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the
+closing paragraph for who proved, wrote and checked what. No human has checked this text.
+To the extent that any rights exist in it, they are dedicated to the public domain under
+CC0~1.0.}}
+\author{}
+\date{2 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+On every ordinary principally polarized abelian surface in characteristic two, the geometric monodromy on the relative mod-two cohomology of the smooth ordinary members of $|3d\Theta|$ is $\GL_{9d^2-1}(\F)$ for odd $d$. For even $d$ it is the full pointwise stabilizer of a three-dimensional space of covectors. Over a perfect ground field the arithmetic image is the inverse image of the actual Galois permutation group on the nonzero points of the dual Verschiebung kernel in the even case. On the full linear system, whose members may be singular, the coherent Hasse divisor is geometrically integral of degree $9d^2$. In degree one, Mumford's theta representation, Oda's simplicity theorem and eight polynomial coefficients determine the image. Nodal unions give a natural $\GL_8(\F)$ in every degree. A cubic slice and regroupings of algebraically twisted divisors prove integrality. The inertia of this divisor then makes the varying part absolutely irreducible, yielding the asserted groups.
+\end{abstract}
+
+\section{Monodromy in every degree}
+
+For an ordinary smooth curve of genus $g$ in characteristic two, its first
+\'etale cohomology with $\F$ coefficients has dimension $g$. On an ordinary
+abelian surface, the ambient cohomology has dimension two. Quotienting by
+this ambient part leaves a local system of rank $9d^2-1$ on the smooth
+ordinary locus of $|3d\Theta|$. The \emph{full coherent Hasse divisor} is
+the determinant-zero divisor of Frobenius on coherent $H^1$ of the universal
+curve over the entire linear system; its definition includes singular
+members.
+
+\begin{theorem}[Geometric and arithmetic monodromy of theta curves]
+\label{thm:geometric-conclusions}
+Let $(A,\Theta)$ be an ordinary principally polarized abelian surface over
+a perfect field $k$ of characteristic two, and let $d\ge1$. The open set
+$U_d$ of smooth ordinary members of $|3d\Theta|$ is nonempty. For the
+universal curve $p_d:\mathcal C_d\to U_d$, let $\mathcal V_d$ be the
+quotient of $R^1(p_d)_*\F$ by the ambient cohomology system pulled back
+from $H^1_{\mathrm{\acute et}}(A_{\bar k},\F)$ with its natural Galois
+action. Choose a geometric fibre $V$ of $\mathcal V_d$, and put
+\[
+ r=9d^2-1,\qquad I=(V^\vee)^{G_{\rm geom}},\qquad
+ W=\operatorname{ann}(I),\qquad Q=V/W.
+\]
+The full coherent Hasse divisor in $|3d\Theta|$ is geometrically integral
+of degree $9d^2$. The space $W$ is nonzero and absolutely irreducible
+under geometric monodromy.
+
+If $d$ is odd, then $I=0$ and
+\[
+                  G_{\rm geom}=G_{\rm arith}=\GL_r(\F).
+\]
+If $d$ is even, let $S_A$ be the set of four geometric points of the
+\'etale Verschiebung kernel on the dual abelian variety. There is a
+canonical Galois-equivariant identification
+\[
+ I\simeq\F^{S_A}/\F\cdot1\simeq\F^{S_A\setminus\{0\}},
+ \qquad \dim Q=3,\qquad\dim W=9d^2-4.
+\]
+Let $H\le S_3$ be the Galois permutation image on $S_A\setminus\{0\}$,
+acting on $Q=I^\vee$ by the dual permutation representation. In any
+vector-space splitting $V=W\oplus Q$, the two images are
+\[
+ \begin{aligned}
+ G_{\rm geom}&=\Hom_{\F}(Q,W)\rtimes\GL(W),\\
+ G_{\rm arith}&=\Hom_{\F}(Q,W)\rtimes\bigl(\GL(W)\times H\bigr).
+ \end{aligned}
+\]
+Thus the geometric image is the full pointwise stabilizer of the three-dimensional
+space of invariant covectors, and the arithmetic image is the full inverse image
+of the specified Galois action.
+
+For every $d$, the geometric image contains a subgroup acting naturally
+as $\GL_8(\F)$ on an eight-dimensional summand and fixing a complement
+pointwise. Every such subgroup normally generates the geometric image.
+\end{theorem}
+
+Theorem~\ref{thm:all-degree-hasse} proves the divisor assertion.
+Theorem~\ref{thm:all-degree-geometric-full} proves the image and
+irreducibility assertions, and Theorem~\ref{thm:all-degree-arithmetic-full}
+proves the arithmetic formula. The natural subgroup is the whole group
+in degree one and is constructed by nodal unions in
+Theorem~\ref{thm:all-degree-natural-block}; its normal generation is
+Corollary~\ref{cor:all-degree-block-normal-generation}.
+In words, geometry permits every linear transformation compatible with
+the ambient invariant covectors. Over the ground field the only further
+restriction is its Galois action on those covectors. The subgroup $H$
+may be smaller than $S_3$.
+
+The cubic case is proved first. The following intermediate result explains
+the role of theta symmetry.
+
+\begin{theorem}[Cubic-theta Hasse components]\label{cor:cubic-theta-hasse-orbit}
+Let $(A,\Theta)$ be an ordinary principally polarized abelian surface over an algebraically closed field of characteristic two. The full coherent Hasse divisor of the complete linear system $|3\Theta|$ is reduced of degree nine, and its irreducible components form one orbit under $A[3]$. It is either irreducible, an orbit of three cubic hypersurfaces, or an orbit of nine hyperplanes.
+\end{theorem}
+
+Here the full coherent Hasse divisor is the determinant-zero locus of Frobenius on $R^1p_*\mathcal O_{\mathcal C}$ for the universal divisor $p:\mathcal C\to|3\Theta|$, including singular divisors. The theorem proves the component-orbit condition needed by the monodromy argument in degree one, for both product and indecomposable surfaces. Its proof uses Mumford's theta representation and a determinant differential identity, not a general-position restriction on the surface. Theorem~\ref{thm:cubic-hasse-integral} strengthens it to geometric integrality by using simplicity of a Frobenius direct image. Neither statement alone identifies the finite monodromy group.
+
+The question belongs to the relative-system discussion of \citet[cote~4, \S8.5.9, archive sheets~7--8]{Grothendieck}. The accompanying study of ordinary surface monodromy proves a natural-block theorem from an incoming odd isogeny and states a conditional full-image criterion \citep[theorems ``An actual natural block'' and ``A full-image criterion'']{OrdinarySurface}. If that isogeny has polarization multiplier $n$, its natural-block statement applies for $d\geq n+1$, provided the source cubic-theta system has full image. Its full-image statement has the further hypothesis that the common kernel of invariant covectors is irreducible. The distinction between these two hypotheses is essential.
+
+For the moduli space of curves the corresponding monodromy is as large as possible: every component of the $p$-rank-$f$ stratum of $\mathcal M_g$, for $g\geq2$ and $1\leq f\leq g$, has monodromy $\GL_f(\mathbf Z/p)$ on the \'etale $p$-torsion of the Jacobian \citep[Proposition~4.8]{AchterPries}, the ordinary case $f=g$ following from \citet[Theorem~2.1]{Ekedahl}, as Achter and Pries record. For one complete linear system on a fixed ordinary abelian surface, restriction embeds the ambient $H^1_{\mathrm{\acute et}}(A_{\bar k},\F)$ in the curve cohomology. Theorem~\ref{thm:geometric-conclusions} determines the image on the quotient.
+
+We use column vectors. A transvection of a finite-dimensional $\F$-space $V$ is a nonidentity operator $1+u\lambda$, where $u\in V$, $\lambda\in V^\vee$, and $\lambda(u)=0$. Thus its difference from the identity has rank one and square zero. Define
+\[
+ I=(V^\vee)^G,\qquad
+ W=[G,V]=\sum_{g\in G}(g-1)V=\ann(I),\qquad Q=V/W.
+\]
+The last equality follows by taking annihilators: a covector kills every $(g-1)V$ exactly when it is fixed by $G$. The quotient $Q$ is trivial as a $G$-module.
+
+\begin{theorem}[Full pointwise stabilizer]\label{thm:criterion}
+Let $G\leq\GL(V)$ be generated by transvections and suppose $V^G=0$. Suppose that $V=U\oplus C$, with $\dim U\geq4$, and that $G$ contains all operators $\operatorname{diag}(A,1_C)$ for $A\in\GL(U)$. Then $W$ is irreducible as a $G$-module if and only if $G$ is the full pointwise stabilizer of $I$. In any vector-space splitting $V=W\oplus Q$, this group is
+\[
+                  \Hom_{\F}(Q,W)\rtimes\GL(W).
+\]
+\end{theorem}
+
+In words, irreducibility of the part on which monodromy varies determines the entire group, including its translations. The theorem is the full-image criterion of \citet{OrdinarySurface}; the proof below checks its cohomology and translation steps explicitly. Its classification input is McLaughlin's theorem, in the precise form of \citet[Theorem~3.6, p.~22]{KantorSeress}. It does not settle the geometric irreducibility condition by itself.
+
+A useful sufficient condition for that condition is the following. A \emph{shear group} with common axis $\ker\lambda$ is
+\[
+             J(U,\lambda)=\{1+u\lambda:u\in U\},
+             \qquad 0\ne\lambda\in V^\vee,\quad 0\ne U\subset\ker\lambda.
+\]
+
+\begin{theorem}[One orbit and coprime index]\label{thm:coprime}
+Let $G\triangleleft\widetilde G\leq\GL(V)$ be finite and let $V^G=0$. Suppose that $G$ is generated by a nonempty family of nontrivial shear groups, and that all groups in this family are conjugate under $\widetilde G$. Then $W=[G,V]$ is nonzero and absolutely irreducible for $\widetilde G$. If
+\[
+                   \gcd\bigl(|\widetilde G/G|,\dim W\bigr)=1,
+\]
+then $W$ is absolutely irreducible for $G$.
+\end{theorem}
+
+The coprimality condition strengthens the prime-index sufficient condition in the one-orbit shear lemma of \citet{OrdinarySurface}. For odd cubic-theta degrees it has no numerical obstruction: $(3d)^2-1$ is coprime to $(3d)^4$, the order of the theta translation group. The final all-degree argument proves the stronger condition that the Hasse divisor itself is integral, and applies the theorem with $\widetilde G=G$. We make no claim of priority for the elementary normal-subgroup argument.
+
+\section{Proof overview}
+
+For the component theorem, the key is a differential identity for the symmetric theta matrix: its entrywise square carries the gradient of its determinant to the determinant times the coordinate vector. A theta-stable collection of components then determines an endomorphism commuting with every clock and shift, hence a scalar. Logarithmic differentiation and reducedness force that collection to be the entire divisor. Relative Cartier trace identifies every ordinary cubic-theta system with this matrix.
+
+For the geometric tensor, a factor need not be theta-stable: its logarithmic gradient still defines a constant matrix, and symmetry of its Jacobian makes that matrix self-adjoint for the trace tensor. Generation on Frobenius fibres descends it to the simple bundle $F_*\mathcal O_A(3\Theta)$. Scalarity now excludes every proper factor.
+
+The inertia bound uses residue differentials of the generic Artin--Schreier equations. Each relation annihilating generic inertia makes a residue coefficient a square, hence makes its differential vanish. The derivative of the last Frobenius column has contraction rank $\rho$; restriction to the Hasse tangent space removes one normal dimension. Therefore inertia has rank at least $\rho-1$. On an ordinary product, a three-by-three block calculation forces $\rho\geq4$.
+
+The proof of Theorem~\ref{thm:criterion} has two parts. First, the natural general linear subgroup rules out every form-preserving alternative in McLaughlin's classification, so irreducibility forces the action on $W$ to be all of $\GL(W)$. Second, vanishing of the first cohomology of a natural general linear module forces any missing translations to produce a fixed vector. The hypothesis $V^G=0$ excludes this.
+
+For Theorem~\ref{thm:coprime}, any nonzero invariant subspace on which one shear acts nontrivially must contain the entire direction space of that shear. A single conjugacy orbit then makes it contain every generating direction. Descent to $G$ is a finite-dimensional normal-subgroup argument: the number of isotypic summands divides both the quotient-group order and the dimension, while a transvection forces the remaining multiplicity to be one.
+
+The integral cubic Hasse divisor has one generic inertia class. Regularity of Frobenius-fixed sections and covectors forces their global fixed spaces to vanish; that inertia class makes the relative representation absolutely irreducible. A proper irreducible transvection group in dimension eight would preserve an alternating form. Such a form extends to projective space and, by theta symmetry, lifts to a quadratic matrix with twenty coefficients. Eight explicit polynomial coefficients force every nonzero solution onto a parameter family whose theta determinant factors into three cubics, contradicting integrality. \par To pass to degree $d$, attach $d-1$ fixed ordinary cubics to a moving cubic. Label each intersection separately; the covering group lies in $(S_{18})^{d-1}$ and preserves the simple cubic image. The normalization kernel is an extension of constant systems. Killing its finite two-group image and using vanishing of first cohomology splits off a natural subgroup. Frobenius invertibility extends the local system over nodal curves, placing this subgroup inside smooth ordinary monodromy. \par The Hasse determinant on a fixed cubic slice factors into the cubic Hasse polynomial, pair-contact determinants, and residual-node hyperplanes. These factors are reduced and distinct. Allowing algebraically trivial twists of the cubic components puts each of the three types into one irreducible incidence family. Explicit regroupings realize two types at the same point where Frobenius has stable corank one, hence at a smooth point of the full Hasse divisor. Thus all types belong to one component. This proves integrality in every degree. Its generic inertia normally generates monodromy, and the one-orbit theorem makes $W$ absolutely irreducible. The natural block then gives the full image. The invariant quotient comes from the ordinary specialization of \citet[theorem ``Principal surfaces in every degree'']{InvariantQuotients}.
+
+\section{Cohomology and translations}
+
+This section proves the two elementary inputs that recover the unipotent part of the stabilizer.
+
+\begin{lemma}\label{lem:h1}
+For $n\geq4$, the natural module $S=\F^n$ and its dual satisfy
+\[
+             H^1(\GL(S),S)=H^1(\GL(S),S^\vee)=0.
+\]
+\end{lemma}
+\begin{proof}
+A $1$-cocycle is a function $c$ with $c(gh)=c(g)+gc(h)$. Put $t_{ij}=1+E_{ij}$ for distinct indices. The relation $t_{ij}^2=1$ implies that the $j$th coordinate of $c(t_{ij})$ is zero. If $l\notin\{i,j\}$, choose $k$ outside $\{i,j,l\}$; this is the step using $n\geq4$. The operators $t_{ij}$ and $t_{kl}$ commute, so
+\[
+                 E_{ij}c(t_{kl})=E_{kl}c(t_{ij}).
+\]
+Their images are the distinct coordinate lines $\F e_i$ and $\F e_k$. Both sides vanish, giving $c(t_{ij})_l=0$. Consequently $c(t_{ij})=a_{ij}e_i$.
+
+For distinct $i,j,k$, the elementary commutator relation is
+$[t_{ij},t_{jk}]=t_{ik}$. Expanding the cocycle on its four factors, using $c(t_{ij})=a_{ij}e_i$ and $c(t_{jk})=a_{jk}e_j$, gives $c(t_{ik})=a_{jk}e_i$. Thus $a_{ik}=a_{jk}$. For each fixed column index $k$ all $a_{ik}$ have one value $b_k$. Subtract the coboundary $g\mapsto(g-1)b$, where $b=(b_k)$. The resulting cocycle vanishes on all elementary transvections. These generate $\GL_n(\F)=\operatorname{SL}_n(\F)$ by row reduction, so the cocycle is zero. Twisting by the automorphism $g\mapsto g^{-t}$ exchanges the natural and dual modules, giving the second assertion.
+\end{proof}
+
+\begin{lemma}\label{lem:translations}
+Let $S=\F^n$ with $n\geq4$, and let $Q$ be a finite-dimensional trivial module. Suppose
+\[
+ H\leq\Hom(Q,S)\rtimes\GL(S)
+\]
+projects onto $\GL(S)$ and has no fixed vector outside $S$ in its action on $S\oplus Q$. Then $H$ is the full displayed group.
+\end{lemma}
+\begin{proof}
+Let $R=H\cap\Hom(Q,S)$. It is a $\GL(S)$-stable vector subspace. On matrices representing $\Hom(Q,S)$, the operator $t_{ij}-1$ isolates the $j$th row and places it in the $i$th row. Coordinate permutations move such a row to any position. Therefore
+\[
+                  R=S\otimes D
+\]
+for the subspace $D\subset Q^\vee$ spanned by all rows occurring in $R$. This conclusion does not use semisimplicity.
+
+If $D\ne Q^\vee$, choose $0\ne q\in\ann(D)$. On the preimage of $\F q$ in $S\oplus Q$, the subgroup $R$ acts trivially. The action factors through $H/R=\GL(S)$, giving an extension of a trivial line by $S$. Choose a lift of $q$; its deviations from being fixed form a $1$-cocycle with values in $S$. Lemma~\ref{lem:h1} makes it a coboundary, so changing the lift produces an $H$-fixed vector outside $S$, a contradiction. Thus $D=Q^\vee$, and $H$ contains all translations. Its surjection onto $\GL(S)$ gives equality.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:criterion}]
+For every basis vector $e_i\in U$, choose $j\ne i$. Since $(t_{ij}-1)e_j=e_i$, we have $U\subset W$. The decomposition $V=U\oplus C$ consequently induces $W=U\oplus(W\cap C)$.
+
+Assume $W$ is irreducible. Every generating transvection restricts to the identity or a transvection on $W$, because its image line is contained in $W$. Hence the image $G_W$ is irreducible, generated by transvections, and contains the natural $\GL(U)$ subgroup. McLaughlin's classification says that an irreducible group generated by full transvection groups in dimension at least three is the special linear group, a symplectic group, or, over $\F$, one of the orthogonal or symmetric alternatives \citep[Theorem~3.6]{KantorSeress}. Over $\F$, each transvection already generates its full transvection group.
+
+Every proper alternative in the classification preserves a nondegenerate alternating bilinear form. For an orthogonal group this is the polar form. For the symmetric groups it is the dot product on the sum-zero subspace in odd permutation degree, or on that subspace modulo its constant-vector radical in even permutation degree. The resulting representations have even dimension.
+
+Such a form $B$ cannot be invariant under the natural $\GL(U)$. For distinct $i,j$, choose $k$ different from both. Invariance under $1+E_{ik}$, evaluated on $(e_k,e_j)$, gives $B(e_i,e_j)=0$. Alternation gives the diagonal entries. For $c\in W\cap C$, the map $u\mapsto B(u,c)$ is an invariant covector of $\GL(U)$ and is zero. Thus $U$ lies in the radical of $B$, contrary to nondegeneracy. Therefore $G_W=\GL(W)$.
+
+Since $Q$ is trivial, a splitting embeds $G$ into $\Hom(Q,W)\rtimes\GL(W)$ with surjective projection. The hypothesis $V^G=0$ permits Lemma~\ref{lem:translations}, so this embedding is an equality. Conversely, the displayed group acts irreducibly on $W$ through its full general linear group. Finally, fixing all covectors in $I$ is equivalent to preserving $W=\ann(I)$ and inducing the identity on $V/W$. This is exactly the displayed stabilizer.
+\end{proof}
+
+\section{One orbit of local shear groups}
+
+We now prove the criterion that separates the geometric orbit question from the finite-group calculation.
+
+\begin{proof}[Proof of Theorem~\ref{thm:coprime}]
+Extend coefficients to $\overline{\F}$. Invariants remain zero because they are the common kernel of finitely many matrices. The space $W$ is nonzero: otherwise every element of $G$ would be the identity on $V$.
+
+Let $0\ne S\subset W\otimes\overline{\F}$ be $\widetilde G$-invariant. Some generating shear group $J(U,\lambda)$ acts nontrivially on $S$, for otherwise $G$ would fix $S$. Choose $x\in S$ with $\lambda(x)=1$, after rescaling. For every $u\in U$,
+\[
+                      (1+u\lambda)x-x=u\in S.
+\]
+Conjugating by $\widetilde G$ shows that $S$ contains the directions of every generating shear group. These directions span $W$: their span is preserved by each generator $1+u\lambda$, and
+$(gh-1)v=g(h-1)v+(g-1)v$ then compares it with $[G,V]$.
+Thus $S=W\otimes\overline{\F}$, proving absolute irreducibility for $\widetilde G$.
+
+Choose a simple $\overline{\F}[G]$-submodule $S_0$ of $W\otimes\overline{\F}$. Its $\widetilde G$-translates are again simple $G$-submodules because $G$ is normal. Their sum is all of $W\otimes\overline{\F}$ by the irreducibility just proved. A sum of simple submodules is semisimple: each new simple submodule either lies in the previous sum or has zero intersection with it. Hence restriction to $G$ is semisimple.
+
+The isotypic summands form one orbit under $\widetilde G/G$. If there are $b$ of them, then $b$ divides $|\widetilde G/G|$, by the orbit-stabilizer theorem. They have equal dimensions, so $b$ also divides $\dim W$. Coprimality gives $b=1$. Write the restriction as $S_0^{\oplus e}$. Some transvection of $G$ acts nontrivially on $W$, since otherwise $G$ would fix $W$. Its rank on $W$ is one; on the isotypic decomposition this rank is $e$ times its positive rank on $S_0$. Thus $e=1$, which proves absolute irreducibility for $G$.
+\end{proof}
+
+\begin{corollary}[Odd cubic-theta systems, with an orbit hypothesis]\label{cor:odd-theta}
+Let $(A,\Theta)$ be an ordinary principally polarized abelian surface over an algebraically closed field of characteristic two, and let $d\geq1$ be odd. Put $L=\mathcal O_A(3d\Theta)$ and let $V$ be its relative ordinary system of rank $N-1$, where $N=(3d)^2$. Assume the following geometric inputs: $V^G=(V^\vee)^G=0$; the Hasse-component inertia groups are nontrivial common-axis shear groups whose conjugates generate $G$; theta translations give an extension $G\triangleleft\widetilde G$ with quotient a quotient of $K(L)$; and $K(L)$ is transitive on the geometric Hasse components. Then $V$ is absolutely irreducible. If $G$ also contains a natural $\GL_8(\F)$ fixing a complement, then $G=\GL(V)$.
+\end{corollary}
+\begin{proof}
+The theta action makes the generating inertia groups a single $\widetilde G$-conjugacy family. Here $W=V$ because invariant covectors vanish. The polarization has type $(3d,3d)$, so $K(L)$ has order $(3d)^4$. Since $\gcd((3d)^4,(3d)^2-1)=1$, the same coprimality holds for its quotient $\widetilde G/G$. Apply Theorem~\ref{thm:coprime}, then Theorem~\ref{thm:criterion} for the last assertion.
+\end{proof}
+
+Theorem~\ref{cor:cubic-theta-hasse-orbit} supplies the orbit assertion in degree one. In higher degree the corollary makes no assertion that the Hasse components form one theta orbit. The prime-polarization orbit argument in \citet{OrdinarySurface} uses the primality of the Euler characteristic. For cubic-theta systems that characteristic is the composite square $(3d)^2$, and that argument does not establish the required orbit condition.
+
+\section{Parabolic obstructions to a spectral argument}\label{sec:obstruction}
+
+The following examples test precisely which hypotheses remain missing when one tries to pass from a natural subgroup to the whole monodromy group.
+
+\begin{proposition}\label{prop:parabolic}
+Let $m\geq8$, $t\geq2$, and $q\geq0$. On
+$V=U\oplus T\oplus Q$ with dimensions $m,t,q$, let $P$ consist of all matrices
+\[
+ \begin{pmatrix}
+ A&X&Y\\0&D&Z\\0&0&I_q
+ \end{pmatrix},\qquad
+ A\in\GL(U),\quad D\in\GL(T),
+\]
+with arbitrary compatible $X,Y,Z$. Then $P$ is generated by transvections, contains a natural $\GL_8(\F)$ fixing a complement, and satisfies
+\[
+ V^P=0,\quad (V^\vee)^P=Q^\vee,\quad [P,V]=U\oplus T,
+ \quad \End_P(V\otimes K)=K
+\]
+for every coefficient extension $K/\F$. Nevertheless $[P,V]$ is reducible and $P$ is strictly smaller than the full pointwise stabilizer of $Q^\vee$.
+
+For every $2\leq j\leq m$ and every odd prime $\ell$ with $\operatorname{ord}_{\ell}(2)=j$, the restriction to $[P,V]$ of some element of $P$ has order $\ell$ and characteristic polynomial
+\[
+                 (X-1)^{m+t-j} f_j(X),
+\]
+where $f_j$ is irreducible of degree $j$ over $\F$.
+\end{proposition}
+\begin{proof}
+Each diagonal general linear group is generated by its elementary transvections. Each off-diagonal elementary matrix is also a transvection. These matrices generate every block matrix displayed, by clearing its off-diagonal blocks. Acting on an eight-dimensional coordinate subspace of $U$ gives the stated natural subgroup.
+
+A fixed vector has zero $U$ and $T$ components by the diagonal actions, and zero $Q$ component by all maps $Y:Q\to U$. A fixed covector has zero components on $U$ and $T$; every covector on $Q$ is fixed. This proves the two invariant calculations and hence the formula for $[P,V]$.
+
+Consider a commuting endomorphism over $K$. Commuting with the two independent diagonal groups kills its off-diagonal blocks and makes its restrictions to $U$ and $T$ scalar. This follows directly from the matrix units obtained by subtracting the identity from elementary transvections; the fixed vectors and covectors of either natural module vanish. Write the endomorphism as $\operatorname{diag}(aI_U,bI_T,C)$. Commuting with every $X:T\to U$ gives $a=b$. Commuting with every $Y:Q\to U$ gives $C=aI_Q$ when $q>0$. Thus the entire commutant is $K$.
+
+The proper nonzero space $U$ is $P$-invariant, so $U\oplus T$ is reducible. The full stabilizer of $Q^\vee$ contains $\GL(U\oplus T)$ and therefore does not preserve $U$; hence $P$ is proper.
+
+Finally, let $\zeta$ have order $\ell$ in $\mathbf F_{2^j}^{\times}$. The order assumption says that its minimal polynomial $f_j$ over $\F$ has degree $j$. Multiplication by $\zeta$ on a $j$-dimensional coordinate block of $U$, with the identity on the remaining coordinates, is an element of $P$ of the stated order and characteristic polynomial.
+\end{proof}
+
+The special case $(m,t,q)=(8,2,0)$ is the parabolic example in \citet[paragraph following ``Conditional eventual geometric and arithmetic images'']{OrdinarySurface}. The displayed family records the same obstruction with any prescribed number of invariant covectors. It is an abstract representation, not a counterexample arising from a family on an abelian surface.
+
+For an explicit comparison with consecutive primitive-divisor arguments, take $(m,t,q)=(29,3,3)$. Then $\dim V=35$, $\dim [P,V]=32$, and the invariant-covector dimension is three. The primes $131071=2^{17}-1$ and $19$ have orders $17$ and $18$ for $2$ respectively. Thus $P$ has elements with irreducible blocks of dimensions $17$ and $18$, both greater than $32/2$, while $[P,V]$ is reducible. Primality and the two orders are checked by trial division and modular exponentiation in the \emph{Parabolic spectral certificate} at the workbench.
+
+The plane-curve induction in \citet[theorem ``All plane degrees in characteristic two'']{PlaneMonodromy} first obtains transitivity from its theta-orbit theorem. It then uses consecutive primitive-divisor elements to exclude alternatives in a classification of transitive linear groups. Proposition~\ref{prop:parabolic} shows why producing the same elements without an orbit or irreducibility theorem does not reproduce that argument.
+
+
+\section{One theta orbit in the cubic system}\label{sec:cubic-theta-orbit}
+
+This section proves the component-orbit assertion uniformly in the abelian surface. The determinant argument first applies to every normalized theta-equivariant tensor of dimension nine, including those that do not arise from a surface.
+
+Let $k$ be algebraically closed of characteristic two, choose a primitive cube root $\zeta\in k$, and put $\Lambda=\mathbf F_3^2$. On a vector space $T$ with basis $e_r$, $r\in\Lambda$, let
+\[
+ U_t e_r=e_{r+t},\qquad S_\eta e_r=\zeta^{\eta(r)}e_r
+ \quad(t\in\Lambda,\ \eta\in\Lambda^\vee).
+\]
+These operators and the scalar $\zeta$ generate the finite Heisenberg group $H$. Its projective quotient is $K=\Lambda\oplus\Lambda^\vee$, of order $81$. Write $x_r$ for the coordinate of $e_r$.
+
+Choose scalars $a_r$ with $a_0=1$ and $a_r=a_{-r}$. There are four free parameters, one for each direction in $\Lambda$. Define
+\begin{equation}\label{eq:theta-nine-matrix}
+ M(x)_{rj}=a_{r-j}x_{-r-j},\qquad D(x)=\det M(x).
+\end{equation}
+All indices are taken in $\Lambda$. The matrix is symmetric and its diagonal is $(x_r)$.
+
+\begin{theorem}[Degree-nine theta determinant]\label{thm:theta-nine-orbit}
+For every choice of the four parameters, $D$ is nonzero, squarefree and $H$-invariant, of degree nine. The group $K$ acts transitively on the irreducible components of its projective zero divisor.
+\end{theorem}
+
+The following identity supplies the additional constraint beyond degree and the theta-group action. For a matrix, $[2]$ denotes entrywise squaring, not matrix multiplication.
+
+\begin{lemma}[A determinant differential identity]\label{lem:theta-differential}
+If a symmetric matrix $M(x)$ has linear entries and diagonal $x_1,\ldots,x_n$ in characteristic two, then, with $D=\det M$ and $R=M^{[2]}$,
+\[
+                  R\nabla D=Dx.
+\]
+\end{lemma}
+\begin{proof}
+The adjugate of $M$ is symmetric. In the derivative of its determinant, the contributions of the entries $(i,j)$ and $(j,i)$ with $i\ne j$ cancel. Only the derivative of the diagonal entry $x_i$ remains, so
+\[
+                     \nabla D=\operatorname{diag}(\operatorname{adj}M).
+\]
+For any symmetric $B$ and any $A$ in characteristic two,
+\[
+             \operatorname{diag}(ABA^t)=A^{[2]}\operatorname{diag}(B),
+\]
+because unequal-index summands cancel in pairs. Apply this to $A=M$ and $B=\operatorname{adj}M$. The adjugate identity gives $M(\operatorname{adj}M)M=DM$. Taking diagonals proves the formula as a polynomial identity, also at singular matrices.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:theta-nine-orbit}]
+In a symmetric determinant in characteristic two, permutation terms with a cycle of length at least three cancel by reversing one such cycle, chosen by a fixed rule unchanged by reversal. The surviving permutations are involutions. Each transposition contributes the square of an off-diagonal entry, and each fixed point contributes its diagonal variable. Therefore
+\[
+                    D\equiv\prod_r x_r\pmod{(x_r^2:r\in\Lambda)}.
+\]
+This proves nonvanishing and degree nine. If a nonconstant homogeneous factor occurred twice, its square and hence $D$ would lie in the ideal $(x_r^2)$, contradicting this congruence. Thus $D$ is squarefree.
+
+The shift and clock definitions give
+\[
+ M(hx)=h^{[2]}M(x)(h^{[2]})^t\qquad(h\in H).
+\]
+For a shift, the equality uses $2t=-t$ in $\Lambda$; for a clock its $(r,j)$ entry is multiplied by $\zeta^{-\eta(r)-\eta(j)}$. These generator identities extend multiplicatively. All entries of $H$ lie in $\mathbf F_4$, so squaring once more gives
+\begin{equation}\label{eq:theta-R-covariance}
+                       R(hx)=hR(x)h^t.
+\end{equation}
+Every generator has determinant one: a shift is a permutation, the clock weights sum to zero, and $\zeta^9=1$. Taking determinants shows that $D(hx)=D(x)$.
+
+Suppose $D=FG$ is a partition of its irreducible factors, and that the divisor of $F$ is $K$-stable. Reducedness gives $\gcd(F,G)=1$. By Lemma~\ref{lem:theta-differential} and the product rule,
+\[
+                   GR\nabla F+FR\nabla G=FGx.
+\]
+Hence $F$ divides every entry of $R\nabla F$. The quotient has degree one, so for a constant matrix $A_F$,
+\begin{equation}\label{eq:theta-factor-matrix}
+                       R\nabla F=F A_Fx.
+\end{equation}
+
+Stability of the divisor means $F(hx)=\chi(h)F(x)$ for a nonzero scalar $\chi(h)$. The chain rule gives
+\[
+ \frac{\nabla F(hx)}{F(hx)}=h^{-t}\frac{\nabla F(x)}{F(x)}.
+\]
+Combining this with \eqref{eq:theta-R-covariance} and \eqref{eq:theta-factor-matrix} shows $A_Fh=hA_F$ for every $h\in H$. Commuting with all clocks makes $A_F$ diagonal, since their joint eigenspaces are the nine distinct coordinate lines. Commuting with all shifts then makes its diagonal entries equal. Thus $A_F=aI$ for some $a\in k$.
+
+If $F$ is nonconstant, $a\ne0$. Indeed $a=0$ and invertibility of $R$ over $k(x)$ would imply $\nabla F=0$. Since $k$ is perfect, $F$ would be a square, contrary to reducedness. The differential identity now gives
+\[
+ \frac{\nabla F}{F}=a\frac{\nabla D}{D},\qquad
+                    (1+a)G\nabla F=aF\nabla G.
+\]
+Coprimality and $a\ne0$ imply that $G$ divides every partial derivative of $G$. Each nonzero derivative has smaller degree, so all derivatives vanish. Perfectness makes $G$ a square, and reducedness forces it to be constant.
+
+Thus there is no proper nonempty $K$-stable collection of components. The product of the equations in any component orbit would give such a factor, proving the asserted transitivity. The orbit size is a power of three and divides the total degree nine, so the possibilities are one degree-nine component, three cubics, or nine hyperplanes.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{cor:cubic-theta-hasse-orbit}]
+Put $L=\mathcal O_A(3\Theta)$ and $T=H^0(A,L)$. Riemann--Roch and ample vanishing give $\dim T=9$, and the polarization has type $(3,3)$. Mumford's theta representation identifies its finite theta group and section representation with $H$ above \citep[Proposition~3 and Theorem~2, pp.~295--297]{MumfordThetaI}. This is applicable because the polarization degree is prime to the characteristic. Its projective translation group is $K(L)=A[3]$.
+
+Choose an invariant two-form $\omega$ and normalize it so that Cartier fixes it; ordinariness makes the Cartier scalar nonzero and permits this rescaling. Multiplication of sections followed by relative Cartier trace defines
+\[
+ \beta:T\times T\longrightarrow T^{(2)},\qquad
+ \beta(s,t)=C_{\rm rel}(st\omega)/\omega^{(2)}.
+\]
+It is symmetric and satisfies $\beta(s,s)=s^{[2]}$, by the projection formula for Cartier. It is equivariant for the theta action with Frobenius-twisted target: translation preserves $\omega$, trace commutes with translation, and the square of the line-bundle isomorphism of a theta element acts on the product $st$.
+
+These properties force exactly \eqref{eq:theta-nine-matrix}. Indeed clock weights make $\beta(e_i,e_j)$ a multiple of $e_{-i-j}^{(2)}$, because $2(-i-j)=i+j$ in $\Lambda$. Translation equivariance makes its coefficient depend only on $i-j$, symmetry identifies opposite differences, and $\beta(e_i,e_i)=e_i^{(2)}$ fixes the coefficient for zero difference to one. For the matrix with output index $r$ and input index $j$, the other input is $-r-j$, and its difference from $j$ is $-(r-j)$. Thus the coefficient is $a_{r-j}$ as required.
+
+We identify the coherent determinant explicitly. Let $\mathcal C\subset A\times\mathbf P(T)$ be the universal divisor, and let $p$ denote projection to $\mathbf P(T)$. Its divisor sequence is
+\[
+0\longrightarrow L^{-1}\boxtimes\mathcal O(-1)
+\xrightarrow{\ s\ }\mathcal O_{A\times\mathbf P(T)}
+\longrightarrow\mathcal O_{\mathcal C}\longrightarrow0.
+\]
+Ample vanishing and Serre duality give the two exact sequences
+\[
+\begin{gathered}
+0\longrightarrow H^1(A,\mathcal O_A)\otimes\mathcal O
+\longrightarrow R^1p_*\mathcal O_{\mathcal C}
+\longrightarrow\mathcal E\longrightarrow0,\\
+0\longrightarrow\mathcal E\longrightarrow
+ T^\vee\otimes\mathcal O(-1)
+\xrightarrow{\ s^t\ }\mathcal O\longrightarrow0.
+\end{gathered}
+\]
+On a coefficient chart, Frobenius on the middle term of the second sequence is the composite
+\[
+ H^2(A,L^{-1})\xrightarrow{\ F\ }
+ H^2(A,L^{-2})\xrightarrow{\ s\ }H^2(A,L^{-1}).
+\]
+Serre duality identifies its transpose with multiplication by $s$ followed by Cartier trace, so its semilinear matrix is $M(s)^t$. The identity $M(s)s=s^{[2]}$ makes the quotient line a unit Frobenius line. The ambient block in the first sequence is a unit as well, by ordinariness of $A$. Locally splitting the vector-bundle sequences makes their Frobenius matrices block triangular with these unit diagonal blocks. Their determinants therefore have exactly the same zero divisor, including multiplicities and singular members of the linear system. The full coherent Hasse divisor is consequently $D=\det M(s)=0$.
+
+Theorem~\ref{thm:theta-nine-orbit} proves the required orbit assertion and the three degree possibilities. Notice that this identification uses a fixed ordinary principally polarized surface, its complete cubic system, and the full coherent determinant; it requires no assertion about how its components meet the smooth-member locus.
+\end{proof}
+
+The orbit hypothesis in Corollary~\ref{cor:odd-theta} is now established when $d=1$. With its other stated geometric inputs, the relative rank-eight system is absolutely irreducible. The exponent-three theta representation is essential to the symmetry and covariance used above; the proof does not itself give the higher-degree orbit statement. Section~\ref{sec:all-degree-hasse} obtains the stronger all-degree integrality assertion by a separate boundary argument.
+
+
+\section{Simplicity and an integral cubic Hasse divisor}\label{sec:hasse-irreducible}
+
+The component-orbit theorem holds for every normalized theta tensor. The geometric tensors satisfy a further simplicity condition, which rules out the three-cubic and nine-hyperplane alternatives. We give the geometric generation input explicitly.
+
+\begin{lemma}[Cubic theta Frobenius fibres]\label{lem:cubic-frobenius-generation}
+Let $(A,\Theta)$ be a principally polarized abelian surface over an algebraically closed field of characteristic two, and let $F:A\to A^{(2)}$ be relative Frobenius. For every $d\geq1$, the vector bundle $F_*\mathcal O_A(3d\Theta)$ is globally generated, and $|3d\Theta|$ is very ample and has smooth members. Ordinariness is not required for this assertion.
+\end{lemma}
+\begin{proof}
+A principal theta divisor on a surface is either the product theta divisor on a product of elliptic curves or a smooth genus-two curve. Here is the surface argument. Its self-intersection is two. Every integral curve on an abelian surface has nonnegative even self-intersection and no rational normalization. In a reducible principal theta divisor, ampleness and the equality $\Theta^2=2$ therefore force two elliptic components, each with multiplicity one and self-intersection zero, meeting once. Their addition map identifies the polarized surface with their product. If $\Theta$ is integral, its arithmetic genus is two. A singular such curve would have genus-one normalization; the image of a genus-one curve in an abelian variety is an elliptic translate, whose self-intersection is zero. Thus the integral case is smooth.
+
+For the smooth genus-two curve $C=\Theta$, its induced map $\phi:J(C)\to A$ is surjective, because $C$ is not an elliptic translate, hence is an isogeny. The Abel image of $C$ is a principal theta divisor $\Theta_J$ on $J(C)$. Consequently
+\[
+ \phi^*\Theta\cdot\Theta_J=2,\qquad
+ (\phi^*\Theta)^2=2\deg\phi.
+\]
+The Hodge index inequality gives $4\geq4\deg\phi$, so $\phi$ is an isomorphism. These Jacobian statements hold in arbitrary characteristic; see \citet[Theorem~14.29, Conclusion~14.30 and Example~14.34, pp.~233, 236--237]{EGM}. In particular invariant one-forms on $A$ restrict to all canonical forms on $C$, and its Gauss map is its finite surjective canonical map $C\to\mathbf P^1$.
+
+For a product of elliptic curves, a degree-three line bundle on either factor evaluates onto every length-two Frobenius fibre: the residual line bundle has degree one and vanishing $H^1$. Tensoring the two surjections separates the length-four product fibre. Degree-three elliptic embeddings and their product also give very ampleness.
+
+In the genus-two case choose a symmetric theta translate. The divisors $\Theta_a+\Theta_{-a}$ show that $2\Theta$ is globally generated: for any given point, choose $a$ outside the two theta translates that would make one summand contain it. Every algebraic twist of $2\Theta$ is a translate, since its polarization homomorphism is an isogeny and is surjective on geometric points. Thus all these twists are globally generated.
+
+Fix $P\in A$. A theta factor through $P$, multiplied by a section of the complementary twist of $2\Theta$ nonzero at $P$, supplies the linear form prescribed by its Gauss direction. Surjectivity of the Gauss map makes these forms span the cotangent space. A section nonzero at $P$ supplies the value, so $3\Theta$ separates first jets.
+
+For second jets, choose $p,q\in\Theta$, put $a=P-p$, $b=P-q$, and multiply the sections with divisors $\Theta_a$, $\Theta_b$, and $\Theta_{-a-b}$. Their product belongs to $H^0(A,3\Theta)$ by the theorem of the square. The first two factors vanish at $P$, and the third does not vanish precisely when $3P-p-q\notin\Theta$. This is a dense open condition on $\Theta^2$: the addition map $\Theta^2\to A$ is surjective, because every translate of $\Theta$ meets $\Theta$ by their positive intersection number. Its intersection with the inverse image of any nonempty open under the product of Gauss maps is nonempty. Hence the available pairs of Gauss directions are dense in $\mathbf P^1\times\mathbf P^1$. Their products span all binary quadratic forms. The products just constructed vanish to order at least two, so, together with first-jet separation, they give every second jet at $P$.
+
+The length-four Frobenius-fibre algebra $k[u,v]/(u^2,v^2)$ is a quotient of the second-jet algebra $k[u,v]/(u,v)^3$. Thus the evaluation onto every Frobenius fibre is surjective. Very ampleness of $3\Theta$ also follows from the very-ampleness theorem for third powers of ample line bundles on abelian varieties \citep[Remark~7.3, p.~12]{MilneAV}. Geometric Bertini supplies smooth members. For $d>1$, multiplication by a section of $(3\Theta)^{d-1}$ nonzero at $P$ is multiplication by a unit on its Frobenius fibre, so it preserves the preceding surjectivity. Nakayama's lemma proves global generation of the direct image. Powers of a very ample bundle remain very ample.
+\end{proof}
+
+\begin{theorem}[A symmetric tensor criterion]\label{thm:symmetric-tensor-integral}
+Let $T=k^n$, $n\geq2$, over an algebraically closed field of characteristic two. Let $M(x)$ be a symmetric matrix of linear forms with diagonal $x_1,\ldots,x_n$, and suppose $\beta(s,t)=M(s)t$ is symmetric in $s,t$. Define
+\[
+ \mathcal C_\beta=\{D\in\operatorname{End}_k(T):
+           \beta(Ds,t)=\beta(s,Dt)\text{ for all }s,t\in T\}.
+\]
+If $\mathcal C_\beta=kI$, then $\det M(x)$ is a nonzero irreducible homogeneous polynomial of degree $n$.
+\end{theorem}
+\begin{proof}
+Write $\Delta=\det M$ and $R=M^{[2]}$. The involution argument in the proof of Theorem~\ref{thm:theta-nine-orbit} gives
+\[
+                   \Delta\equiv x_1\cdots x_n\pmod{(x_1^2,\ldots,x_n^2)},
+\]
+so $\Delta$ is nonzero and squarefree. Let $\Delta=FG$ be a factorization into coprime homogeneous polynomials with $F$ nonconstant. Lemma~\ref{lem:theta-differential} and the product rule imply, exactly as in \eqref{eq:theta-factor-matrix},
+\[
+                       R\nabla F=F A x
+\]
+for a constant matrix $A$. Over $k(x)$ this says $\nabla F/F=R^{-1}Ax$. Every entry of $R$ is a square and has derivative zero. Therefore the Jacobian of this logarithmic gradient is $R^{-1}A$. Equality of mixed partial derivatives, including the derivative of the denominator, makes that Jacobian symmetric. Thus
+\[
+                       AR=RA^t.
+\]
+Take entrywise square roots, which exist uniquely in $k$, and set $C=A^{[1/2]}$. We obtain $CM(s)=M(s)C^t$ for every $s$.
+
+The scalar trilinear form $\tau(u,s,t)=u^tM(s)t$ is symmetric in all three arguments: symmetry of $M(s)$ interchanges $u,t$, and symmetry of $\beta$ interchanges $s,t$. Put $D=C^t$. The last matrix identity says
+\[
+                 \tau(Du,s,t)=\tau(u,s,Dt).
+\]
+Using the full symmetry of $\tau$ also gives $\tau(u,Ds,t)=\tau(u,s,Dt)$, hence $D\in\mathcal C_\beta$. By hypothesis $D$ is scalar, and consequently $A=aI$.
+
+If $a=0$, invertibility of $R$ over $k(x)$ would give $\nabla F=0$, making $F$ a square and contradicting squarefreeness. Thus $a\ne0$. Lemma~\ref{lem:theta-differential} now gives
+\[
+             \frac{\nabla F}{F}=a\frac{\nabla\Delta}{\Delta},
+             \qquad (1+a)G\nabla F=aF\nabla G.
+\]
+Coprimality forces $G$ to divide each of its partial derivatives. All these derivatives vanish by degree. Since $k$ is perfect, $G$ is a square; squarefreeness makes it constant. This proves irreducibility.
+\end{proof}
+
+\begin{lemma}[Descent of trace self-adjoint endomorphisms]\label{lem:trace-self-adjoint-descent}
+Let $X$ be a scheme over $k$, let $\mathcal B$ be a globally generated vector bundle, and let $q:\mathcal B\otimes\mathcal B\to\mathcal Q$ be a perfect bilinear pairing with values in a line bundle. Put $T=H^0(X,\mathcal B)$. Every $k$-linear map $D:T\to T$ satisfying $q(Ds,t)=q(s,Dt)$ for all global sections descends uniquely to an $\mathcal O_X$-linear endomorphism of $\mathcal B$.
+\end{lemma}
+\begin{proof}
+Consider a local relation $\sum_i a_i s_i=0$ between global sections. For each global section $t$,
+\[
+ q\left(\sum_i a_iDs_i,t\right)
+       =\sum_i a_i q(s_i,Dt)=0.
+\]
+The global sections generate $\mathcal B$, and the pairing is perfect, so $\sum_i a_iDs_i=0$. Thus $D$ preserves the kernel of the surjective evaluation map $T\otimes\mathcal O_X\to\mathcal B$, and descends. Surjectivity also gives uniqueness.
+\end{proof}
+
+\begin{theorem}[Integral cubic-theta Hasse divisor]\label{thm:cubic-hasse-integral}
+Let $(A,\Theta)$ be an ordinary principally polarized abelian surface over an algebraically closed field of characteristic two. In the complete system $|3\Theta|$, the full coherent Hasse divisor, including singular members, is a nonempty geometrically integral hypersurface of degree nine.
+\end{theorem}
+\begin{proof}
+Put $L=\mathcal O_A(3\Theta)$, $F:A\to A^{(2)}$, and $\mathcal B=F_*L$. The Cartier trace construction used above gives a symmetric pairing
+\[
+             \mathcal B\otimes\mathcal B\longrightarrow L^{(2)}.
+\]
+It is perfect. This can be checked locally on each Frobenius fibre: after trivializing the line bundles and choosing smooth parameters $u,v$, the trace functional on $k[u,v]/(u^2,v^2)$ extracts the coefficient of $uv$, up to multiplication by a unit. Its multiplication pairing pairs $1$ with $uv$ and $u$ with $v$, and is nondegenerate. Global generation of $\mathcal B$ follows from Lemma~\ref{lem:cubic-frobenius-generation}.
+
+The bundle $\mathcal B$ is simple. Indeed, Oda's isogeny theorem states that for an isogeny $\phi:X\to Y$ and a line bundle $N$ whose polarization map restricts to an isomorphism of $\ker\phi$ onto its image, one has $\operatorname{End}_Y(\phi_*N)=k$ \citep[Theorem~1.2(i), p.~45]{Oda}. This part of the theorem allows inseparable isogenies. Here $\lambda_L=[3]\lambda_\Theta$, and multiplication by three is an automorphism on $\ker F\subset A[2]$. Thus the required scheme-theoretic restriction is injective and $\operatorname{End}_{A^{(2)}}(F_*L)=k$.
+
+For $T=H^0(A,L)$, the global pairing is exactly $\beta$. Lemma~\ref{lem:trace-self-adjoint-descent} therefore embeds $\mathcal C_\beta$ in the scalar algebra $\operatorname{End}(F_*L)$, so $\mathcal C_\beta=kI$. The theta basis constructed in Section~\ref{sec:cubic-theta-orbit} makes its tensor fully symmetric with prescribed diagonal. Theorem~\ref{thm:symmetric-tensor-integral} makes $\det M$ irreducible. The coherent determinant identification already proved shows that it is the actual Hasse divisor, with multiplicity one and degree nine. A positive-degree homogeneous polynomial on $\mathbf P^8$ has a nonempty zero locus. The ground field is algebraically closed, so this proves geometric integrality as stated.
+\end{proof}
+
+The proof separates three ingredients: the algebraic determinant criterion, generation on Frobenius fibres, and simplicity of a Frobenius direct image. The first criterion does not require a theta group. The last two are genuine geometric restrictions on the four-parameter tensor family; without them the universal determinant can split into several components.
+
+
+\section{Contraction rank and the size of inertia}\label{sec:inertia-rank}
+
+This section strengthens the first-order ramification test: the rank of a scalar Cartier contraction gives a lower bound for the whole inertia group. The proof uses Artin--Schreier relations at the actual generic divisor and their residue differentials at a closed point.
+
+Let $k$ be algebraically closed of characteristic two and let $T$ have dimension $b\geq2$. Suppose
+\[
+ \beta:T\times T\longrightarrow T^{(2)},\qquad
+ \beta(s,t)=\beta(t,s),\qquad \beta(s,s)=s^{[2]}.
+\]
+Write $M(s)t=\beta(s,t)$, so $M$ is linear in $s$. Its transpose gives the Frobenius $v\mapsto M(s)^tv^{[2]}$ on $\mathcal B=T^\vee\otimes\mathcal O_{\mathbf P(T)}(-1)$. The identity $M(s)s=s^{[2]}$ preserves the Euler kernel $\mathcal E=\Omega^1_{\mathbf P(T)}$ and makes $\mathcal B/\mathcal E$ a constant unit Frobenius line. For $\alpha\in(T^{(2)})^\vee$, write
+\[
+                  u^tB_\alpha v=\alpha^t\beta(u,v).
+\]
+The matrix $B_\alpha$ is symmetric and its diagonal is $\alpha$.
+
+\begin{theorem}[An inertia rank bound]\label{thm:inertia-rank}
+Suppose $D=\det M(s)$ is nonzero and squarefree, and that Frobenius on $\mathcal E$ has geometric generic stable corank one on each component $Z$ of $V(D)$. At a smooth closed point $[s]\in Z$ of stable corank one, take $0\ne\alpha$ in the left kernel of $M(s)$. Let $\rho_Z$ be the maximum of $\operatorname{rank}B_\alpha$ on this nonempty open locus. The geometric generic inertia group $I_Z$ of the fixed-vector local system of $\mathcal E$ is a common-axis elementary abelian shear group, and
+\[
+                         \dim_{\F}I_Z\geq\rho_Z-1.
+\]
+\end{theorem}
+\begin{proof}
+Put $m=b-1$ and $j=b-2$, the rank of $\mathcal E$ and the dimension of its special stable image. Choose any smooth closed point $p=[s]$ occurring in the statement, and shrink to an affine projective chart on which its component $Z$ is smooth and no other determinant component meets $p$. Put $n=\alpha^{[1/2]}$. The identity $M(s)s=s^{[2]}$ shows $s^tn=0$, so $n\in\mathcal E_p$, and the stable-corank assumption makes $kn$ complementary to the special stable image.
+
+A bijective Frobenius-semilinear map on a $j$-dimensional space over $k$ has $j$ independent fixed vectors spanning that space. Indeed its fixed equations, after multiplication by the inverse matrix, have leading terms $x_i^2$, whose squarefree monomials form a basis of length $2^j$; their invertible Jacobian makes the solutions distinct. An $\F$-independent set of fixed vectors is $k$-independent: in a shortest normalized relation, applying Frobenius and subtracting forces every coefficient to lie in $\F$, a contradiction.
+
+Lift such a fixed basis to an \emph{\'etale} neighborhood of $p$. The equations $v-A v^{[2]}=0$ have identity Jacobian in the vector variables, so the branches through the chosen fixed vectors give this lift. Complete the lifted sections $e_1,\ldots,e_j$ to a frame with $e_0(p)=n$. Then
+\begin{equation}\label{eq:rank-local-normal-form}
+ F(e_i)=e_i\ (i\geq1),\qquad
+ F(e_0)=t e_0+\sum_{i=1}^j f_i e_i,
+\end{equation}
+where $t$ is a local equation of $Z$ and $f_i(p)=0$. The determinant has a simple zero, so $dt_p\ne0$. Passing to an \emph{\'etale} neighborhood does not change the geometric generic inertia group of this component.
+
+Now use the fraction field $K$ of the strict henselization at its generic point. A generic fixed vector has $e_0$ coordinate zero or $1/t$. In the latter coset its other coordinates satisfy
+\begin{equation}\label{eq:rank-AS-equations}
+                         y_i^2+y_i=f_i/t^2.
+\end{equation}
+The resulting local Galois group is a subspace $L\subset\F^j$ acting by translations of these coordinates. On the full fixed space it is the common-axis shear group with axis the span of $e_1,\ldots,e_j$. Write $r=\dim_{\F}L$.
+
+Every $\F$-linear relation $a=(a_i)$ annihilating $L$ makes $y=\sum_i a_i y_i$ belong to $K$. Put $f_a=\sum_i a_i f_i$. Its equation $y^2+y=f_a/t^2$ implies $v(y)\geq-1$, since otherwise the left side has valuation less than $-2$. Thus $c=ty$ is integral and
+\[
+                          f_a=c^2+tc.
+\]
+On the residue field, $\overline f_a$ is a square. Differentials inject under a separable algebraic extension: a derivation of a field extends uniquely across such an extension by differentiating its separable minimal polynomials. Hence $d\overline f_a=0$ already over the function field of $Z$. Since $Z$ is smooth, a regular differential vanishing at its generic point vanishes near $p$. Therefore
+\[
+                \sum_i a_i\,d(\overline f_i)_p=0
+                  \quad\text{in }T_p^*Z.
+\]
+The $j-r$ independent binary relations remain independent over $k$, proving
+\begin{equation}\label{eq:rank-residue-bound}
+      \operatorname{rank}_k\bigl(d(\overline f_i)_p:1\leq i\leq j\bigr)\leq r.
+\end{equation}
+Only this necessary consequence of an Artin--Schreier relation is used; a square residue alone need not remove a lower-order pole.
+
+It remains to identify the rank on the left. Since $B_\alpha s=0$, the contraction gives a map $T/ks\to\mathcal E_p$ of rank $\operatorname{rank}B_\alpha$. The derivative of $F(e_0)$ at $p$ is exactly this map:
+\[
+ d(F(e_0))_p(\delta s)
+      =M(\delta s)^t\alpha=B_\alpha\delta s.
+\]
+The derivative of the squared input frame is zero, and the derivative of the output frame contributes zero because $F(e_0)(p)=0$. On the other hand, \eqref{eq:rank-local-normal-form} gives
+\[
+ d(F(e_0))_p=dt_p\,e_0(p)+\sum_i df_{i,p}\,e_i(p).
+\]
+Restriction to $T_pZ=\ker dt_p$ removes exactly one dimension from this image. Consequently
+\[
+ \operatorname{rank}_k\bigl(d(\overline f_i)_p:1\leq i\leq j\bigr)
+                       =\operatorname{rank}B_\alpha-1.
+\]
+Together with \eqref{eq:rank-residue-bound}, this proves the bound at every allowed $p$, and then its maximum. The calculation concerns the actual generic strict-henselian trait throughout; it does not assume that specialization to an arbitrary transverse curve preserves inertia. The endpoint $b=2$ has $j=0$ and gives the valid zero lower bound.
+\end{proof}
+
+\begin{proposition}[Product contractions]\label{prop:product-rank-four}
+For $h\ne0$ set
+\[
+ S_h(a,b,c)=\begin{pmatrix}a&0&b\\0&b&ha+c\\b&ha+c&c\end{pmatrix}.
+\]
+If $q,r\ne0$ and $(A,B,C)\in(k^3)^3$ is nonzero, then
+\[
+ \operatorname{rank}
+ \begin{pmatrix}
+ S_r(A)&0&S_r(B)\\
+ 0&S_r(B)&qS_r(A)+S_r(C)\\
+ S_r(B)&qS_r(A)+S_r(C)&S_r(C)
+ \end{pmatrix}\geq4.
+\]
+\end{proposition}
+\begin{proof}
+First, every nonzero $S_h(a,b,c)$ has rank at least two. If its rank were at most one, its three principal minors would give
+\[
+             ab=0,\quad ac+b^2=0,\quad bc+(ha+c)^2=0.
+\]
+Multiplying the middle equality by $b$ gives $b^3=0$, so $b=0$. The last equality then gives $c=ha$, and the middle one gives $ha^2=0$. Since $h\ne0$, all three coordinates vanish.
+
+For any symmetric $m\times m$ matrix $X$, a block matrix $\left(\begin{smallmatrix}0&X\\X&Y\end{smallmatrix}\right)$ has rank at least $2\operatorname{rank}X$. Indeed a kernel vector $(u,v)$ has $v\in\ker X$; for each such $v$, the possible $u$ form either an empty set or a coset of $\ker X$. Its kernel thus has dimension at most $2(m-\operatorname{rank}X)$.
+
+Suppose the displayed $9\times9$ matrix had rank at most three. Its first two diagonal blocks form the principal submatrix
+\[
+                    \operatorname{diag}(S_r(A),S_r(B)).
+\]
+Their ranks force $A=0$ or $B=0$. If $A=0$ and $B\ne0$, the principal block on the first and third coordinates is $\left(\begin{smallmatrix}0&S_r(B)\\S_r(B)&S_r(C)\end{smallmatrix}\right)$, whose rank is at least four. Therefore $B=0$. Put $X=qS_r(A)+S_r(C)=S_r(qA+C)$. The principal block on the second and third coordinates similarly forces $X=0$, hence $C=qA$, because the diagonal of $S_r$ recovers its argument. The whole matrix is now $\operatorname{diag}(S_r(A),0,qS_r(A))$. It has rank at least four unless $A=0$, in which case $B=C=0$ too. This is the required contradiction. The bound is sharp for every $q,r\ne0$: take $A=(1,0,r)$, $B=0$, and $C=qA$. Then $S_r(A)=\operatorname{diag}(1,0,r)$ and the full matrix is $\operatorname{diag}(S_r(A),0,qS_r(A))$, of rank exactly four.
+\end{proof}
+
+\begin{corollary}[Inertia on every ordinary product]\label{cor:product-inertia-rank}
+Let $E_q$ and $E_r$ be the ordinary elliptic curves $y^2+xy=x^3+q$ and $y^2+xy=x^3+r$, with $q,r\ne0$. On $A=E_q\times E_r$ put $L=\mathcal O_{E_q}(3O)\boxtimes\mathcal O_{E_r}(3O)$. If the full coherent Hasse divisor of $|L|$ is reduced with generic stable corank one on every component, then every component's inertia on the relative rank-eight system has $\F$-rank at least three.
+\end{corollary}
+\begin{proof}
+For $E_h:y^2+xy=x^3+h$, use the section basis $1,x,y$ of $\mathcal O(3O)$ and the invariant differential $dx/x$. This differential is Cartier-fixed. In relative Frobenius coordinates $x',y'$, the normalized relative Cartier trace has values
+\[
+\begin{array}{c|rrrrrr}
+ f&1&x&y&x^2&xy&y^2\\\hline
+ T_h(f)&1&0&x'&x'&y'+h&y'
+\end{array}.
+\]
+For example the curve equation gives $y=x^2+x(y^2+h)/x^2$ and $xy=y^2+x^3+h$. Relative Cartier kills $xF^*(g)\,dx/x$ and sends $F^*(g)\,dx/x$ to $g\,dx'/x'$, proving the two non-square entries and the table. Contracting with $(a,b,c)$ gives $S_h(a,b,c)$.
+
+Cartier on the product is the tensor product of these two pairings. Writing a functional on its nine-dimensional twisted section space in three rows $A,B,C$, its contraction is precisely the block matrix of Proposition~\ref{prop:product-rank-four}. That proposition gives $\rho_Z\geq4$ on every component, and Theorem~\ref{thm:inertia-rank} gives the asserted inertia rank. The determinant and stable-corank hypotheses are displayed explicitly; they are not consequences of the block-rank calculation alone.
+\end{proof}
+
+\begin{corollary}[An irreducible endgame without a block]\label{cor:large-shear-full}
+Let $V$ be a finite-dimensional $\F$-space with $\dim V\geq4$, and let $G\leq\GL(V)$ act irreducibly and be generated by transvections. If $G$ contains a common-axis shear group of rank at least two, then $G=\GL(V)$.
+\end{corollary}
+\begin{proof}
+By McLaughlin's classification in the form of \citet[Theorem~3.6, p.~22]{KantorSeress}, every proper alternative preserves a nondegenerate alternating form. If $1+u\lambda$ preserves such a form $B$, take $x\in\ker\lambda$ and $y$ with $\lambda(y)=1$. Preservation gives $B(x,u)=0$. Thus $u$ belongs to the one-dimensional space $(\ker\lambda)^\perp$. Over $\F$, this line has only one nonzero vector, so at most one nonidentity form-preserving transvection can have that axis. A common-axis shear group of rank at least two has at least three nonidentity elements, a contradiction.
+\end{proof}
+
+The next section establishes the remaining irreducibility and coherent-rank hypotheses for the ordinary product, giving its unconditional degree-one full image. Theorem~\ref{thm:theta-nine-orbit} provides the degree-one component orbit used in the irreducibility reduction. The corresponding contraction bound for every indecomposable principally polarized surface is not proved by Proposition~\ref{prop:product-rank-four}; its product tensor is essential to that argument.
+
+
+\section{Degree-one irreducibility and the product image}\label{sec:cubic-monodromy}
+
+We now supply the remaining degree-one irreducibility inputs. This also removes the conditional hypotheses from the product application of the preceding section.
+
+\begin{lemma}[Generic stable corank one]\label{lem:generic-stable-one}
+Let $\beta:T\times T\to T^{(2)}$ be a symmetric bilinear map over an algebraically closed field of characteristic two with $\beta(s,s)=s^{[2]}$, and put $M(s)t=\beta(s,t)$. If $\det M$ is nonzero and squarefree, then $v\mapsto M(s)^tv^{[2]}$ has stable corank one at the geometric generic point of each projective determinant component.
+\end{lemma}
+\begin{proof}
+We first prove a derivation fact. If $K/k$ is any field extension, $\delta$ a $k$-derivation, and $s\in K^{\dim T}$ satisfies $M(s)\delta s=0$, then $\delta s=0$. Otherwise set $v_i=\delta^{2^i}s$. In characteristic two each $\delta^{2^i}$ is again a derivation. Differentiating the initial identity gives $M(s)v_1=v_0^{[2]}$. Inductively, applying $\delta^{2^i}$ to $M(s)v_i=v_{i-1}^{[2]}$ gives
+\[
+              M(s)v_0=0,\qquad M(s)v_{i+1}=v_i^{[2]}.
+\]
+These vectors are linearly independent: if $v_0,\ldots,v_{m-1}$ are independent, apply $M(s)$ to a relation among $v_0,\ldots,v_m$. The vectors $v_0^{[2]},\ldots,v_{m-1}^{[2]}$ remain independent, since a nonzero maximal minor stays nonzero when squared. All coefficients except possibly the coefficient of $v_0$ vanish, and that one vanishes as well. This gives arbitrarily many independent vectors in a finite-dimensional space, a contradiction.
+
+At the generic point $s$ of an integral subvariety of the affine coefficient space, every tangent vector $z$ defines a derivation of its function field by $\delta s=z$. The preceding fact shows that $M(s)$ is injective on this tangent space. In particular an affine rank-$\leq r$ locus has all its components of dimension at most $r$.
+
+Let $h$ be an irreducible factor of $\Delta=\det M$, and take the generic point of its cone. Its first corank is one: otherwise every cofactor vanishes, all derivatives of $\Delta$ vanish modulo $h$, and squarefreeness would force every derivative of $h$ to vanish, impossible for an irreducible nonconstant polynomial over a perfect field. Choose right and left kernel vectors $z,\alpha$. The nonzero right kernel vector is not tangent to $h=0$ by the preceding injectivity. Thus $d\Delta_s(z)\ne0$. Since $\operatorname{adj}M(s)=c z\alpha^t$ for some $c\ne0$,
+\[
+ d\Delta_s(z)=c\alpha^tM(z)z=c\alpha^tz^{[2]}.
+\]
+Over a geometric coefficient field the semilinear kernel is $k\alpha^{[1/2]}$, while its image is $\ker z^t$. The displayed nonvanishing says these are complementary, so Frobenius is bijective on its image and its stable corank is one. The Euler unit quotient removes a bijective line and preserves the loss of rank on its kernel.
+\end{proof}
+
+\begin{lemma}[No invariant covectors from a scalar tensor centroid]\label{lem:scalar-centroid-covectors}
+In the normalized tensor setup on $P=\mathbf P(T)$, suppose $\det M\ne0$ and $\mathcal C_\beta=kI$. Let $V$ be the fixed-vector local system of the Euler kernel $\mathcal E$ on the Frobenius-invertibility open. Then $(V^\vee)^G=0$ for its geometric monodromy image $G$.
+\end{lemma}
+\begin{proof}
+An invariant covector is a Frobenius-compatible section of $\mathcal E^\vee$ on this open. Regard it as a rational section $\lambda$ on $P$. In a local regular frame its equation has the form $\lambda A=\lambda^{[2]}$, where the Frobenius matrix $A$ is regular. If the largest pole order of a coefficient at any divisor were $h>0$, the square side would have pole order $2h$ and the other side at most $h$, which is impossible. Normality extends $\lambda$ over all of $P$.
+
+The dual Euler sequence is
+\[
+0\longrightarrow\mathcal O_P\xrightarrow{\ s\ }
+T\otimes\mathcal O_P(1)\longrightarrow\mathcal E^\vee\longrightarrow0.
+\]
+Since $H^1(P,\mathcal O_P)=0$, the section lifts to a linear polynomial vector $Ds$, for a constant endomorphism $D$ of $T$. Frobenius compatibility on the quotient says that
+\[
+                    M(s)Ds-(Ds)^{[2]}=a s^{[2]}
+\]
+for a constant $a\in k$: the defect is a global section of the kernel line in the Frobenius pullback of this Euler sequence. Replacing $D$ by $D+bI$ changes $a$ to $a+b+b^2$. Choose $b$ to make the defect zero. Polarizing the resulting equation gives
+\[
+                 \beta(s,Dt)=\beta(Ds,t),
+\]
+so $D\in\mathcal C_\beta$ and is scalar. Its original equation then makes that scalar lie in $\F$. Such a scalar multiple of $s$ maps to zero in the dual Euler quotient. Hence the original relative invariant covector is zero.
+\end{proof}
+
+\begin{theorem}[Cubic-theta irreducibility and the ordinary product group]\label{thm:cubic-irreducible-product-full}
+Let $(A,\Theta)$ be an ordinary principally polarized abelian surface over an algebraically closed field of characteristic two. On the nonempty open of smooth ordinary curves $C\in|3\Theta|$, let
+\[
+ V_C=H^1_{\mathrm{\acute et}}(C,\F)/H^1_{\mathrm{\acute et}}(A,\F).
+\]
+Its rank-eight geometric monodromy representation is absolutely irreducible and generated by transvections. If $(A,\Theta)$ is the product of two ordinary elliptic curves with their product principal polarization, its image is $\GL_8(\F)$.
+\end{theorem}
+\begin{proof}
+Theorem~\ref{thm:cubic-hasse-integral} gives an integral determinant divisor $D$ of degree nine. Lemma~\ref{lem:generic-stable-one} gives generic stable corank one there. Every nonzero scalar contraction has rank at least two. Indeed a rank-one symmetric form would be $B_\alpha=\lambda\otimes\lambda$, with $\alpha=\lambda^{[2]}$ by the diagonal identity. Then
+\[
+                    \alpha^tM(s)=\lambda(s)\lambda^t,
+\]
+so $\det M$ vanishes on the hyperplane $\lambda(s)=0$. This contradicts its irreducibility and degree nine. Rank zero is excluded by the same diagonal identity. Theorem~\ref{thm:inertia-rank} consequently gives a nontrivial common-axis shear group at the generic point of $D$.
+
+Let $G$ be the finite image on $P\setminus D$, and let $H$ be the normal subgroup generated by this inertia group. Normalize $P$ in the connected quotient cover with group $G/H$. It is finite, and it is \emph{\'etale} at every codimension-one point: the strict-henselian local quotient cover has trivial inertia. Purity of the branch locus makes it \emph{\'etale} everywhere \citep[Lemma~58.21.4, Tag~0BMB]{StacksPurity}. Projective space over an algebraically closed field has no nontrivial connected finite \emph{\'etale} covers \citep[Expos\'e~XI, Proposition~1.1, p.~219]{SGA1}. Thus $H=G$. Every nonidentity element of the local shear group is a transvection, so these transvections generate $G$.
+
+There are no fixed vectors in $V$. A global fixed vector is a fixed section of $\mathcal E$ on $P\setminus D$. At the strict henselization of the generic point of $D$, the local normal form \eqref{eq:rank-local-normal-form} has a stable fixed hyperplane. Nontriviality of inertia makes this exactly the inertia-fixed subspace. The global fixed section therefore has binary coordinates in the integral fixed basis of that hyperplane and extends over the divisor. It is already regular at other divisors, so normality extends it over $P$. The Euler sequence gives $H^0(P,\Omega_P^1)=0$, proving $V^G=0$.
+
+The proof of Theorem~\ref{thm:cubic-hasse-integral} gave $\mathcal C_\beta=kI$. Lemma~\ref{lem:scalar-centroid-covectors} now gives $(V^\vee)^G=0$, hence $[G,V]=V$. There is only one geometric Hasse component, so all its inertia groups form one $G$-conjugacy family. Theorem~\ref{thm:coprime}, with $\widetilde G=G$, proves absolute irreducibility. Its nonempty-family hypothesis is supplied by the nontrivial inertia just proved.
+
+The smooth-member open is nonempty by Lemma~\ref{lem:cubic-frobenius-generation}, and the ordinary open is nonempty because $\det M\ne0$. Their intersection is nonempty. A connected finite \emph{\'etale} image cover of the integral ordinary open remains connected upon restriction to any nonempty open, so the finite image on the smooth ordinary locus is unchanged. The Artin--Schreier sequence identifies the fixed vectors in the coherent $H^1$ with $H^1_{\mathrm{\acute et}}(-,\F)$; the ambient ordinary block is constant and its $F-1$ map is surjective. Thus the Euler-kernel fixed system is precisely the quotient $V_C$ in the statement.
+
+For the polarized product, write each ordinary elliptic curve over $k$ in the form $y^2+xy=x^3+h$, $h\ne0$. This is possible from the ordinary Weierstrass form by solving the Artin--Schreier equation that removes its $x^2$ coefficient. Proposition~\ref{prop:product-rank-four} and the explicit Cartier table give contraction rank at least four. Theorem~\ref{thm:inertia-rank} gives a common-axis inertia group of binary rank at least three. Absolute irreducibility and Corollary~\ref{cor:large-shear-full} now force $G=\GL_8(\F)$.
+\end{proof}
+
+For an indecomposable principally polarized surface, absolute irreducibility is now established. The next section completes the full-image proof for every surface by excluding an invariant alternating form. The product contraction estimate supplies a second proof in its own case; a universal higher-rank contraction estimate is not needed.
+
+
+\section{Excluding invariant alternating forms}\label{sec:bivector-full}
+
+The product contraction estimate can be replaced, for an arbitrary surface, by an obstruction to a Frobenius-compatible alternating form. The obstruction below uses eight explicit coefficient calculations. It applies to every irreducible normalized theta determinant, without a generic-parameter restriction.
+
+Write the four directions in $\Lambda=\mathbf F_3^2$ as
+\[
+ d_a=(1,0),\quad d_b=(0,1),\quad d_c=(1,1),\quad d_d=(1,2),
+\]
+and use $a,b,c,d$ for the corresponding parameters of $M$. To avoid a conflict with these parameters, write the four defect coefficients as $\eta_i$, with $i\in\{a,b,c,d\}$. For $m\in\Lambda$ put
+\[
+ Q_0(m)=x_m^2,\qquad Q_i(m)=x_{m+d_i}x_{m-d_i}.
+\]
+An alternating quadratic matrix of the required form has, for $r\ne s$ and $i=\operatorname{dir}(r-s)$,
+\begin{equation}\label{eq:theta-bivector-basis}
+ B_{rr}=0,\qquad
+ B_{rs}=w_iQ_0(-r-s)+t_iQ_i(-r-s)
+                 +\sum_{j\ne i}u_{ij}Q_j(-r-s).
+\end{equation}
+These are twenty coefficients: four each of $w_i,t_i$, and twelve $u_{ij}$. Set
+\begin{equation}\label{eq:theta-bivector-defect}
+ C_r=\sum_i\eta_iQ_i(r),\qquad
+ \Psi=MBM+x^{[2]}C^t+C(x^{[2]})^t.
+\end{equation}
+
+\begin{theorem}[The odd-coefficient obstruction]\label{thm:theta-bivector-obstruction}
+If $\det M$ is irreducible and every entry of $\Psi$ lies in the subring $k[x_r^2:r\in\Lambda]$, then $B=0$ and $C=0$.
+\end{theorem}
+\begin{proof}
+We record the coefficient identities used in the proof. Number the coordinates by $x_{3i+j}=x_{(i,j)}$ for $i,j\in\{0,1,2\}$. The following six coefficients of $\Psi$ are obtained by multiplying the three displayed matrices:
+\[
+\begin{array}{ccl}
+\text{entry}&\text{monomial}&\text{coefficient}\\[2pt]
+(0,3)&x_0x_3x_6^2&w_a+a^2t_a\\
+(0,3)&x_3^3x_6&a^2w_a+at_a+\eta_a\\
+(0,3)&x_0x_3x_7x_8&u_{ab}+d^2u_{ca}+c^2u_{da}\\
+(0,4)&x_1x_3x_8^2&b^2w_a+a^2w_b+c^2u_{cd}\\
+(0,1)&x_2x_7^3&ab w_a+ad u_{bc}+bd w_d\\
+(0,3)&x_2x_4x_7x_8&c^2(t_b+t_d)+b^2u_{cb}+d^2u_{cd}.
+\end{array}
+\]
+All these monomials have an odd exponent, so their coefficients vanish. The action of $\GL_2(\mathbf F_3)$ on the four directions induces every permutation: its kernel on these directions is $\{\pm I\}$ and its quotient has order $24$. A linear change of indices permutes the parameters and all the displayed coefficient types. Consequently, for any four distinct direction labels $i,j,k,l$, with $a_i$ denoting the parameter of direction $i$, the six calculations give
+\begin{align}
+ w_i&=a_i^2t_i,&\eta_i&=(a_i^4+a_i)t_i,\label{eq:biv-weta}\\
+ u_{ij}&=a_l^2u_{ki}+a_k^2u_{li},\label{eq:biv-offdiag}\\
+ a_k^2u_{kl}=a_l^2u_{lk}&=a_i^2a_j^2(t_i+t_j),\label{eq:biv-pair}\\
+ a_i^3a_jt_i+a_i a_lu_{jk}+a_j a_l^3t_l&=0,\label{eq:biv-cubic}\\
+ a_k^2(t_j+t_l)+a_j^2u_{kj}+a_l^2u_{kl}&=0.\label{eq:biv-triple}
+\end{align}
+The equality with $a_l^2u_{lk}$ in \eqref{eq:biv-pair} is the same coefficient after interchanging $k,l$.
+
+Suppose first that exactly two or three parameters are nonzero. For every nonzero-parameter index $i$, \eqref{eq:biv-pair} forces all $u_{ij}$ to vanish. If $a_j=0$, compare $a_i^2u_{ij}$ with $a_j^2u_{ji}$; if $a_j\ne0$, the complementary product on the right contains a zero parameter. If there is one zero-parameter index, \eqref{eq:biv-offdiag} kills its outgoing $u_{ij}$ as well. If there are two such indices, first apply that identity to the two arrows between them, whose complementary indices have nonzero parameters, and then to the remaining arrows. Thus every $u_{ij}$ is zero in either case.
+
+Choose distinct nonzero-parameter indices $i,j$ and a zero-parameter index $l$. Equation~\eqref{eq:biv-cubic} gives $a_i^3a_jt_i=0$, so every $t_i$ at a nonzero parameter vanishes. Equation~\eqref{eq:biv-triple}, with $k$ a nonzero-parameter index and $j$ another such index, then kills every $t_l$ at a zero parameter. Equation~\eqref{eq:biv-weta} gives $w_i=\eta_i=0$. This proves the assertion in these two cases.
+
+If at most one parameter is nonzero, $M$ is block diagonal along the three cosets of that direction, with three blocks of size three; when all parameters vanish it is diagonal. Every block determinant is a nonzero positive-degree polynomial, as follows either from its coordinate-product coefficient or from the prescribed diagonal determinant argument. Hence $\det M$ is reducible. These cases are excluded by the hypothesis.
+
+We may therefore assume all four parameters nonzero. Put
+\[
+                    A_i=a_i^3,\qquad P=abcd.
+\]
+Equation~\eqref{eq:biv-pair} determines every $u_{ij}$ from the four $t_i$. Substituting it into \eqref{eq:biv-triple} and multiplying by $a_k^2$ gives
+\[
+ (a_k^4+a_i^2a_j^2a_l^2)(t_j+t_l)=0.
+\]
+Multiplication by the nonzero $a_k^2$ yields the symmetric relation
+\begin{equation}\label{eq:biv-torus-relation}
+                    (P+A_k)^2(t_j+t_l)=0
+                    \qquad(j,k,l\text{ distinct}).
+\end{equation}
+If all $t_i$ vanish, so do $u,w,\eta$, and we are done. Suppose a nonzero solution exists.
+
+If two $t_i,t_j$ differ, their complementary indices $k,l$ satisfy $A_k=A_l=P$. If $A_i\ne P$, applying \eqref{eq:biv-torus-relation} to the pairs $(j,k)$ and $(j,l)$, with coefficient index $i$, gives $t_j=t_k=t_l$. Applying it to $(i,k)$, with coefficient index $j$, now gives $A_j=P$. Therefore $A_j=A_k=A_l=P$, and
+\[
+                  P^3=\prod_h A_h=A_iP^3
+\]
+forces $A_i=1$. The case $A_j\ne P$ is the same. If neither differs from $P$, all four $A_h=P$ and the same product identity gives $P=1$. In every case, after permuting directions,
+\begin{equation}\label{eq:biv-degenerate-cubes}
+                    A_a=1,\qquad A_b=A_c=A_d=P.
+\end{equation}
+
+It remains to consider $t_a=t_b=t_c=t_d=t\ne0$. Equation~\eqref{eq:biv-pair} gives $u_{ij}=0$. Equation~\eqref{eq:biv-cubic} then makes all four cubes $A_i$ equal, say to $A$. The equations are linear in $w,t,u,\eta$, so divide these unknowns by $t$. We now have $t_i=1$, $u_{ij}=0$, $w_i=a_i^2$, and $\eta_i=a_i^4+a_i$. Two further coefficients of $\Psi_{0,3}$ are
+\[
+\begin{array}{cl}
+\text{monomial}&\text{coefficient}\\[2pt]
+x_3^2x_5x_7&b^3d+c^3d+d^4+d,\\
+x_2x_5x_7^2&a^2b^2+cd.
+\end{array}
+\]
+The first is $d(A+1)$, hence $A=1$. Multiplying the second by $ab$ gives $A^2+P=0$, hence $P=1$. Thus \eqref{eq:biv-degenerate-cubes} holds in this case too.
+
+We finish by showing that \eqref{eq:biv-degenerate-cubes} contradicts determinant irreducibility. Choose $h\ne0$ with $h^3=P$ and write
+\[
+       (a,b,c,d)=(\epsilon_a,\epsilon_bh,\epsilon_ch,\epsilon_dh),
+       \qquad \epsilon_i^3=1.
+\]
+The product identity says $\prod_i\epsilon_i=1$. For a quadratic form $Q$ on $\mathbf F_3^2$, the theta-basis change $e_r\mapsto\zeta^{Q(r)}e_r$ multiplies the direction parameter $a_i$ by $\zeta^{-Q(d_i)}$. Indeed
+\[
+               Q(r)+Q(s)+Q(-r-s)=-Q(r-s).
+\]
+The four values of $Q$ on the chosen directions range over precisely the triples of independent values with sum zero. Hence this basis change can remove all four $\epsilon_i$, reducing the parameters to $(1,h,h,h)$.
+
+For these parameters the tensor is the product of two three-dimensional tensors, with respective direction parameters $1$ and $h$. In the first factor, use the Fourier basis
+\[
+                   v_p=\sum_{r\in\mathbf F_3}\zeta^{pr}e_r.
+\]
+Its pairing satisfies $\beta_1(v_p,v_q)=0$ for $p\ne q$ and $\beta_1(v_p,v_p)=v_p^{(2)}$. This follows from $\sum_r\zeta^{(p-q)r}=0$ for $p\ne q$ and $3=1$ in characteristic two. The product tensor therefore splits into three mutually orthogonal three-dimensional summands with their corresponding twisted outputs. Its determinant is a product of three nonzero cubic polynomials. Basis changes preserve irreducibility, so the original determinant was reducible as well. This contradiction completes the proof.
+\end{proof}
+
+The eight displayed coefficients are independently expanded by the standard-library-only program \emph{Theta bivector eight coefficients} at the workbench. The program \emph{Theta bivector equations} provides a second arithmetic implementation. It expands all $220$ nonzero coefficient equations, including the $200$ linear equations at monomials with an odd exponent. The proof above uses the eight displayed coefficients and index symmetry; no finite-field sample or classification of geometric theta constants is used.
+
+\begin{theorem}[Every ordinary cubic-theta image]\label{thm:all-cubic-full}
+For every ordinary principally polarized abelian surface over an algebraically closed field of characteristic two, the geometric image of the relative rank-eight system on the smooth ordinary open of $|3\Theta|$ is $\GL_8(\F)$.
+\end{theorem}
+\begin{proof}
+Theorem~\ref{thm:cubic-irreducible-product-full} has already proved absolute irreducibility and transvection generation for every such surface. McLaughlin's classification therefore reduces the assertion to excluding a nonzero invariant alternating bilinear form.
+
+Suppose one exists. On the ordinary open it gives a Frobenius-compatible section of $\bigwedge^2\mathcal E^\vee=\bigwedge^2T_P$, where $P=\mathbf P^8$ and $\mathcal E=\Omega_P^1$. In any regular local frame its matrix $B$ satisfies $A^tBA=B^{[2]}$, with $A$ the regular Frobenius matrix. A pole of maximum order $h>0$ would have order at most $h$ on the left and exactly $2h$ on the right. Thus the form extends across every divisor, and normality extends it over $P$.
+
+Its invariant-form space is one-dimensional over $\F$. Indeed absolute irreducibility gives $\operatorname{End}_G(V)=\F$, and the ratio of two nondegenerate invariant forms belongs to that scalar algebra. Every nonzero invariant alternating form is nondegenerate, since its radical is invariant. Theta translations normalize the monodromy action and hence preserve this unique form. Equivalently, on a common finite \emph{\'etale} cover trivializing the local system, translations transport the same unique tensor; it descends to an invariant section for the finite Heisenberg group $H$.
+
+The wedge Euler sequence is
+\[
+ 0\longrightarrow T_P\longrightarrow
+ \bigwedge^2T\otimes\mathcal O_P(2)
+ \longrightarrow\bigwedge^2T_P\longrightarrow0.
+\]
+Here $H^1(T_P)=0$, and $H^0(T_P)=\operatorname{End}(T)/kI$ has no $H$-invariants. The latter assertion follows from the shift-clock irreducibility and exactness of taking invariants for the odd-order group $H$. Therefore every invariant section of $\bigwedge^2T_P$ has a unique invariant alternating quadratic matrix lift. Clock weights and shifts give exactly the twenty-parameter form \eqref{eq:theta-bivector-basis}.
+
+Frobenius compatibility on the Euler hyperplane says that
+\[
+                 MBM+B^{[2]}=x^{[2]}C^t+C(x^{[2]})^t
+\]
+for a quadratic polynomial vector $C$. To justify the polynomial lift globally, take the wedge of the Frobenius-pulled dual Euler sequence: its kernel is the wedge with $x^{[2]}$. Lifting this kernel section to $T^{(2)}\otimes\mathcal O(2)$ has obstruction in $H^1(\mathcal O_P)=0$. Averaging over $H$ makes $C$ equivariant; its ambiguity is a constant multiple of $x^{[2]}$. The clocks and shifts then give five quadratic covariants, namely $x^{[2]}$ and the four vectors $(Q_i(r))_r$. Omit the first, which contributes zero to the wedge. Thus $C$ has exactly the form \eqref{eq:theta-bivector-defect}.
+
+For completeness the covariance is compatible with the middle Frobenius matrix: each $h\in H$ has entries in $\mathbf F_4$ and satisfies $(h^{[2]})^th=I$. Combining $M(hx)=h^{[2]}M(x)(h^{[2]})^t$ with $B(hx)=hB(x)h^t$ gives the required Frobenius-twisted covariance of this equation.
+
+Since $B^{[2]}$ has only even exponents, the hypotheses of Theorem~\ref{thm:theta-bivector-obstruction} hold. The determinant is irreducible by Theorem~\ref{thm:cubic-hasse-integral}. Hence $B=0$, contrary to the nonzero form. All proper alternatives in the classification are excluded, proving $G=\GL_8(\F)$.
+\end{proof}
+
+
+\section{A natural block in every higher degree}\label{sec:all-degree-block}
+
+The cubic theorem supplies a general-linear subgroup in every system
+$|3d\Theta|$, $d\ge2$. We degenerate to a union of $d$ cubic-theta
+curves on the same surface. Each moving set of nodes has degree
+eighteen; retaining these sets separately controls the finite covers
+needed to obtain an actual subgroup fixing a complement.
+
+\begin{theorem}[A natural block in every degree]
+\label{thm:all-degree-natural-block}
+Let $(A,\Theta)$ be an ordinary principally polarized abelian surface
+over an algebraically closed field of characteristic two, and let
+$d\ge2$. The smooth ordinary open $U_d\subset|3d\Theta|$ is nonempty.
+Let $p:\mathcal C_d\to U_d$ be its universal curve. The relative local system
+\[
+ \mathcal V_d=R^1p_*\F/H^1_{\mathrm{\acute et}}(A,\F)
+\]
+has rank $9d^2-1$. Its geometric image contains a subgroup which acts
+as $\GL_8(\F)$ on an eight-dimensional summand and fixes a
+complementary summand pointwise. The same geometric assertion holds
+over every perfect field of characteristic two after algebraic
+closure.
+\end{theorem}
+
+\begin{lemma}[Retaining the cubic image under finite covers]
+\label{lem:block-cover-persistence}
+Put $Q=\GL_8(\F)$. Suppose a group $\Gamma$ maps onto $Q$, and
+$\Gamma\to P$ is a finite quotient whose order is prime to $127$.
+Then the image of its kernel in $Q$ is all of $Q$.
+\end{lemma}
+\begin{proof}
+We give the needed simplicity argument. For $n\ge3$, the natural
+action of $G=\GL_n(\F)$ on nonzero vectors is faithful and doubly
+transitive, hence primitive. For $v\ne0$, the subgroup
+$U_v=\{1+v\phi:\phi(v)=0\}$ is abelian and normal in the stabilizer
+$G_v$; its conjugates generate $G$. The elementary commutator
+$[1+E_{ik},1+E_{kj}]=1+E_{ij}$ for distinct $i,j,k$ proves that
+$G$ is perfect. A nontrivial normal subgroup $N$ is transitive,
+since its orbits are blocks and the action is faithful. Hence
+$G=NG_v$. All conjugates of $U_v$ have the same image in $G/N$,
+so this quotient is abelian and therefore trivial. Thus $G$ is simple.
+
+In particular $Q$ is nonabelian simple and $127=2^7-1$ divides
+$|Q|=2^{28}\prod_{i=1}^{8}(2^i-1)$. The image of
+$\ker(\Gamma\to P)$ is normal in $Q$. If trivial, $Q$ would be a
+quotient of $P$, contrary to the order condition. Its image is
+therefore $Q$.
+\end{proof}
+
+\begin{lemma}[Splitting off a natural subgroup]
+\label{lem:block-extraction}
+Let a finite group act on an exact sequence of $\F$-spaces
+$0\to T\to V\to S\to0$, with $\dim S=8$. If it fixes $T$
+pointwise and its image on $S$ is $\GL(S)$, its image on $V$
+contains a natural $\GL(S)$ fixing a complement pointwise.
+\end{lemma}
+\begin{proof}
+Choose a splitting and write the image as $H\subset U\rtimes G$,
+where $U=\Hom(S,T)$ and $G=\GL(S)$. The kernel $K=H\cap U$ is a
+$G$-submodule of $T\otimes S^\vee$. Elementary transvections minus
+the identity and their products give all matrix units on $S^\vee$.
+Applying them to $K$ gives $K=T_0\otimes S^\vee$ for a subspace
+$T_0\subset T$. Thus $U/K$ is a direct sum of natural dual modules.
+
+The subgroup $H/K$ in $(U/K)\rtimes G$ is the graph of a cocycle.
+Lemma~\ref{lem:h1} makes it a coboundary. Lift its conjugating
+vector to $U$. In the resulting splitting, $H$ lies in $K\rtimes G$,
+contains $K$, and surjects onto $G$. For any lift $(k,g)\in H$,
+multiplication by $(-k,1)$ produces $(0,g)\in H$. These elements
+give the required natural subgroup.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:all-degree-natural-block}]
+Put $L=\mathcal O_A(3\Theta)$ and $K_A=H^1_{\mathrm{\acute et}}(A,\F)$.
+We have $L^2=18$, $h^0(A,L^d)=9d^2$ and $\dim K_A=2$.
+Ample vanishing and Serre duality give $H^1(A,L^{-d})=0$;
+the intersection and ample-cohomology calculations follow from
+\citet[Theorem~13.3, p.~25]{MilneAV}. The divisor sequence therefore
+gives, for every $Y\in|L^d|$,
+\[
+ H^0(Y,\mathcal O_Y)=k,\qquad
+ H^1(A,\mathcal O_A)\hookrightarrow H^1(Y,\mathcal O_Y).
+\]
+The injection commutes with Frobenius. Artin--Schreier gives an
+injection of $K_A$ into $H^1_{\mathrm{\acute et}}(Y,\F)$.
+Adjunction gives arithmetic genus $g_d=1+9d^2$.
+
+Choose fixed smooth ordinary curves $D_2,\ldots,D_d\in|L|$ which
+meet pairwise transversely and have no triple intersections.
+Theorem~\ref{thm:all-cubic-full} gives a nonempty ordinary cubic
+open, and Lemma~\ref{lem:cubic-frobenius-generation} gives very
+ampleness. Inductively, Bertini transversality on the surface and
+the already chosen curves, together with avoidance of their finite
+intersection sets, gives the required nonempty open choices.
+Let $B\subset U_1$ be the nonempty open of moving curves $D_1$
+transverse to every fixed component and avoiding their intersection
+points. The cubic image over $B$ is still $Q=\GL_8(\F)$: a connected
+finite \emph{\'etale} cover of a normal integral scheme is integral
+and remains connected on a nonempty open.
+
+Multiplication by the fixed defining sections gives a family
+\[
+             Y=D_1\cup D_2\cup\cdots\cup D_d\quad\text{in }|L^d|.
+\]
+Its dual graph has $d$ labeled vertices and eighteen edges between
+every pair. Its number of edges and first Betti number are
+\[
+ e_d=18\binom d2,\qquad b_d=e_d-d+1=9d^2-10d+1.
+\]
+The coherent normalization sequence is Frobenius compatible:
+\[
+ 0\longrightarrow k^{b_d}\longrightarrow H^1(Y,\mathcal O_Y)
+ \longrightarrow\bigoplus_{i=1}^dH^1(D_i,\mathcal O_{D_i})
+ \longrightarrow0.
+\]
+Frobenius is bijective on the graph term and on the ordinary
+components, hence on the middle term, of dimension $b_d+10d=g_d$.
+
+For each $j\ge2$, the moving intersection $D_1\cap D_j$ is a finite
+\emph{\'etale} scheme of degree eighteen over $B$. Order these
+sets by passing to the connected Galois cover corresponding to
+the kernel of the joint permutation action on $(S_{18})^{d-1}$.
+Its group order is prime to $127$, so
+Lemma~\ref{lem:block-cover-persistence} preserves the full cubic
+image. Call this cover $B'$. All nodes and components are now
+labeled, including the fixed intersections. The graph system is
+constant, of rank $b_d$.
+
+Over $B'$ the normalization exact sequence for constant sheaves gives
+\[
+ 0\longrightarrow (\F^{b_d})_{B'}\longrightarrow\mathcal H_Y
+ \longrightarrow\mathcal H_1\oplus(F_{\rm fix})_{B'}
+ \longrightarrow0,
+\]
+where $\mathcal H_i=R^1(p_i)_*\F$ and
+$F_{\rm fix}=\bigoplus_{j=2}^dH^1_{\mathrm{\acute et}}(D_j,\F)$
+has rank $10(d-1)$. The graph term is the cokernel of the constant
+incidence map $\F^d\to\F^{e_d}$. Proper base change applies to
+these torsion sheaves, including characteristic-primary
+coefficients, and finite normalization has no higher direct images
+\citep[Theorem~59.91.11, Tag~095T]{StacksProper}. Alternatively,
+take fixed vectors in the coherent normalization sequence; exactness
+is local Artin--Schreier solvability on unit Frobenius bundles.
+
+Quotient by the diagonal ambient $K_A$. Projection to the moving
+component modulo its ambient space gives
+\[
+ 0\longrightarrow T_0\longrightarrow\mathcal V_Y
+ \longrightarrow\mathcal V_1|_{B'}\longrightarrow0,
+ \qquad
+ 0\longrightarrow (\F^{b_d})_{B'}\longrightarrow T_0
+ \longrightarrow(F_{\rm fix})_{B'}\longrightarrow0.
+\]
+Indeed a class in the first kernel has moving component equal to
+the restriction of a unique ambient class; subtract that diagonal
+class to set its moving component to zero. The remaining fixed
+components are arbitrary. Thus $\operatorname{rank}T_0=9d^2-9$.
+The last sequence is an extension of constant systems. Its finite
+image is a group of matrices $\left(\begin{smallmatrix}1&u\\0&1\end{smallmatrix}\right)$,
+hence a $2$-group. Pass to the connected Galois cover $B''\to B'$
+killing this image. The cubic image remains $Q$ by
+Lemma~\ref{lem:block-cover-persistence}. Now $T_0$ is fixed
+pointwise, and Lemma~\ref{lem:block-extraction} supplies an actual
+natural $\GL_8(\F)$ in the boundary-family image.
+
+We verify that this is a subgroup of the required smooth image.
+Let $P_d^{\rm nod}\subset|L^d|$ be the open of reduced at-worst-nodal
+divisors. Openness follows from the relative nodal locus and
+properness \citep[Lemma~53.20.5, Tag~0DSC]{StacksNodal}.
+The universal Cartier divisor is flat, and its curves are connected
+by the calculation of $H^0$ above. Consequently its coherent
+$R^1\mathcal O$ is locally free, of rank $g_d$, and commutes with
+base change \citep[Lemma~109.11.2, Tag~0E6L]{StacksReduced}.
+Its Frobenius-invertible open $W_d$ contains our nodal family.
+On $W_d$, fixed vectors form a finite \emph{\'etale} local system.
+Explicitly, if $F(v)=Av^{[2]}$ with $A$ invertible, its equations
+are $v_i^2-(A^{-1}v)_i=0$. Reduction by these monic equations gives
+the squarefree monomial basis of size $2^{g_d}$; the pairwise
+overlap reductions commute. The Jacobian is $-A^{-1}$, so the
+resulting group scheme is finite \emph{\'etale} of rank $2^{g_d}$.
+Artin--Schreier identifies it with $R^1p_*\F$. Its quotient by the
+injected constant $K_A$ is lisse of rank $g_d-2=9d^2-1$.
+
+Very ampleness gives a nonempty smooth open. It meets the nonempty
+ordinary open $W_d$ in the irreducible parameter space, proving
+$U_d\ne\varnothing$. Every connected finite \emph{\'etale} cover
+of the normal integral $W_d$ remains connected over $U_d$, so
+$\pi_1(U_d)\to\pi_1(W_d)$ is surjective. The image of
+$B''\to W_d$ is therefore a subgroup of the smooth ordinary image.
+This proves the theorem. Extension from a perfect ground field
+to its algebraic closure gives the last assertion.
+\end{proof}
+
+This theorem supplies the natural subgroup in every degree.
+Irreducibility of the common kernel of invariant covectors is the next
+geometric input required by Theorem~\ref{thm:criterion}.
+
+
+\section{From natural blocks to the full image}
+
+Theorem~\ref{thm:all-cubic-full} settles the cubic image, and Theorem~\ref{thm:all-degree-natural-block} supplies a natural $\GL_8(\F)$ block in every degree $d\ge2$. To determine the full higher-degree image, one must also prove irreducibility of $W$. The next sections supply this geometric input by proving that the full Hasse divisor is integral.
+
+Theorem~\ref{thm:criterion} is the resulting group-theoretic implication. Proposition~\ref{prop:parabolic} explains why its irreducibility hypothesis cannot be deleted from an abstract group argument. The reductions below record both a conditional contraction-rank approach and the boundary factorization used by the complete all-degree proof.
+
+
+\section{Further reductions in higher degree}\label{sec:higher-reductions}
+The statements in this section isolate additional algebraic and geometric
+conditions for the passage to full image. They do not alone establish
+irreducibility of $W$. The scalar-contraction determinant below must be
+distinguished from the Frobenius determinant.
+
+\begin{lemma}[Normal generation by a natural block]\label{lem:block-normal-generation}
+Let $G\leq\GL(V)$ over $\F$, with $V^G=0$, and suppose a subgroup $H$
+acts as $\GL(U)$ on a summand $U$ of dimension at least two and fixes a
+complement. If the conjugates of $H$ generate $G$, then $[G,V]$ is
+nonzero and absolutely irreducible.
+\end{lemma}
+\begin{proof}
+For a conjugate $H'$ put $U'=[H',V]$. Generation gives $[G,V]=\sum U'$.
+Over any coefficient extension $K$, a nonzero $G$-stable subspace $S$
+of $[G,V]_K$ is acted on nontrivially by some $H'$, because $V_K^G=0$.
+A nonzero difference $(h-1)s$ lies in $S\cap U'_K$. The natural module
+of $\GL(U')$ is absolutely irreducible, so $U'_K\subset S$. Conjugation
+then puts every $U'_K$ in $S$, giving equality. The sum contains $U$,
+so it is nonzero.
+\end{proof}
+
+Let $k$ be algebraically closed of characteristic two, let $T=k^N$, and
+let $\beta:T\times T\to T^{(2)}$ be symmetric bilinear with
+$\beta(s,s)=s^{[2]}$. Write $M(s)t=\beta(s,t)$, and let $B(\alpha)$
+be the symmetric matrix of $\alpha\circ\beta$, for
+$\alpha\in(T^{(2)})^\vee$. Its diagonal is $\alpha$. Put
+\[
+ C_\beta=\{D\in\operatorname{End}(T):\beta(Ds,t)=\beta(s,Dt)\}.
+\]
+\begin{proposition}[The scalar-contraction determinant]\label{prop:scalar-contraction}
+If $C_\beta=kI$, then $\det B(\alpha)$ is nonzero, squarefree and
+irreducible. In particular this conclusion holds for the Cartier-trace
+tensor of $\mathcal O_A(3d\Theta)$ on an ordinary principally polarized
+abelian surface whenever $d$ is odd; its degree is $9d^2$.
+\end{proposition}
+\begin{proof}
+Set $D=\det B$ and $J=\operatorname{adj}B$. Pairing determinant
+permutations with their inverses gives
+$D\equiv\alpha_1\cdots\alpha_N\pmod{(\alpha_i^2)}$.
+Thus $D\ne0$ and no nonconstant square divides it. Off-diagonal
+contributions to differentiation cancel, so $\partial_iD=J_{ii}$.
+Taking diagonals in $JBJ=DJ$ gives
+$J^{[2]}\alpha=D\nabla D$. Multiplication by $B^{[2]}$ and
+cancellation give
+\[
+ R\nabla D=D\alpha,\qquad R=B^{[2]}.
+\]
+If $D=FG$ with coprime homogeneous factors and $F$ nonconstant,
+reduction modulo $F$ shows $R\nabla F=FA\alpha$ for a constant
+matrix $A$. The Jacobian of $\nabla F/F=R^{-1}A\alpha$ is symmetric.
+Every entry of $R$ is a square, hence $AR=RA^t$. Taking square roots
+and putting $C=A^{[1/2]}$ gives $CB=BC^t$. Therefore $C^t\in C_\beta$,
+so $A=aI$. If $a=0$, $F$ is a square, which is impossible. Otherwise
+comparison with the identity for $D$ gives
+\[
+ (1+a)G\nabla F=aF\nabla G.
+\]
+Coprimality implies that $G$ divides every derivative of $G$.
+All derivatives vanish by degree; thus $G$ is a square and is constant.
+For the geometric application, Lemma~\ref{lem:cubic-frobenius-generation}
+gives global generation of $F_*\mathcal O_A(3d\Theta)$, and the
+Cartier trace pairing is perfect. Lemma~\ref{lem:trace-self-adjoint-descent}
+embeds $C_\beta$ in its endomorphism algebra. Oda's theorem applies
+because the odd polarization multiplier $3d$ is injective on $\ker F$
+\citep[Theorem~1.2(i), p.~45]{Oda}; that algebra is $k$.
+\end{proof}
+
+\begin{proposition}[An incidence condition]\label{prop:rank-stratum-reduction}
+Suppose $\det B$ is irreducible. If
+\[
+ \dim\{[\alpha]:\operatorname{rank}B(\alpha)=r\}\leq r-2
+ \quad(1\leq r\leq N-2),                                      \tag{S}
+\]
+and $\det M$ is nonzero and squarefree with generic corank one on
+every component, then $\det M$ is irreducible.
+Without (S), the normalization $\beta(s,s)=s^{[2]}$ gives only the
+bound $r-1$ for the displayed projective rank stratum.
+\end{proposition}
+\begin{proof}
+Consider $Z=\{([s],[\alpha]):B(\alpha)s=0\}$; its equations also
+read $M(s)^t\alpha=0$. Over the corank-one open of $\det B=0$ its
+fibres are single points, so it has one component of dimension $N-2$
+there. The fibres over a rank-$r$ stratum have dimension $N-r-1$.
+Under (S), all their total dimensions are at most $N-3$.
+Every component of $\det M=0$ gives a component of $Z$ of dimension
+$N-2$, since its generic cokernel is a line. Consequently there is
+only one such component, and squarefreeness proves the assertion.
+For the general bound, take an integral affine rank-$r$ stratum and
+its generic kernel $K$, of dimension $N-r$. For $v\in K$,
+$v^tBv=\alpha\cdot v^{[2]}=0$. Differentiating along its function field
+gives $\delta\alpha\cdot v^{[2]}=0$. Squares of a basis of $K$ remain
+independent, so the affine tangent space has dimension at most $r$.
+Projectivization gives $r-1$, one dimension weaker than (S).
+\end{proof}
+
+\begin{proposition}[The two determinants can differ]\label{prop:two-determinants}
+There is a normalized symmetric tensor with $C_\beta=kI$ for which
+$\det B$ is irreducible but $\det M$ is reducible.
+\end{proposition}
+\begin{proof}
+On $k^3$ take
+$\beta(s,t)=(s_1t_1+s_2t_3+s_3t_2,
+ s_2t_2+s_1t_3+s_3t_1,s_3t_3)$. Then
+\[
+ M(s)=\begin{pmatrix}s_1&s_3&s_2\\s_3&s_2&s_1\\0&0&s_3\end{pmatrix},
+ \qquad
+ B(\alpha)=\begin{pmatrix}\alpha_1&0&\alpha_2\\
+ 0&\alpha_2&\alpha_1\\\alpha_2&\alpha_1&\alpha_3\end{pmatrix}.
+\]
+Their determinants are $s_3(s_1s_2+s_3^2)$ and
+$\alpha_1^3+\alpha_2^3+\alpha_1\alpha_2\alpha_3$.
+A linear factor of the latter involving $\alpha_3$ cannot cancel its
+pure cubes. A linear factor independent of $\alpha_3$ would have to
+divide both $\alpha_1\alpha_2$ and $\alpha_1^3+\alpha_2^3$, which is
+impossible. Thus this cubic is irreducible.
+Self-adjointness for the third contraction $\operatorname{diag}(0,0,1)$
+makes the last row of a putative endomorphism $(0,0,g)$. Write it as
+$\left(\begin{smallmatrix}a&b&c\\d&e&f\\0&0&g\end{smallmatrix}\right)$.
+The first contraction gives $b=0,c=d,e=g$; the second gives
+$d=0,a=g,f=b=0$. Thus it is scalar. The contraction at
+$\alpha=(0,0,1)$ has rank one, so this is not a counterexample to the
+geometric question; it shows why an additional rank-stratum argument
+is required.
+\end{proof}
+
+\begin{proposition}[Exact restriction to a cubic slice]\label{prop:cubic-slice}
+Put $L=\mathcal O_A(3\Theta)$ and fix $d\ge2$. Choose smooth ordinary
+$D_2,\ldots,D_d\in|L|$, pairwise transverse and without triple
+intersections, and put $R=\sum_{j=2}^dD_j$. On $P=|L|=\mathbf P^8$,
+let $\delta_R$ be the Frobenius determinant of the finite intersection
+$C\cap R$, initially away from the finitely many points $[D_j]$.
+It extends to a polynomial of degree $9(d^2-1)$. If $H_i$ is the
+full coherent Hasse polynomial in $|L^i|$, then, up to nonzero scalars,
+\[
+ H_d(s_Rs)=H_1(s)\delta_R(s),\qquad
+ \delta_R(s)=\prod_{j=2}^d\delta_j(s)
+                   \prod_{p\in\operatorname{Sing}R}s(p),
+\]
+where $\delta_j$ is the degree-$27$ Frobenius determinant of
+$C\cap D_j$. Each residual-node factor occurs once. No reducedness
+or irreducibility of the polynomials $\delta_j$ is asserted.
+\end{proposition}
+\begin{proof}
+Work on $B=P\setminus\{[D_j]\}$. The intersection $Z=C\cap R$ is
+finite flat of length $e=18(d-1)$: it is a relative effective Cartier
+divisor on $R\times B$ with constant finite fibre length. Put
+$E=\pi_*\mathcal O_Z$. Connectedness, ample vanishing and Serre duality
+give $H^0(\mathcal O_R)=H^0(\mathcal O_C)=k$. The Frobenius-compatible
+union sequence gives
+\[
+ 0\longrightarrow E/\mathcal O_B\longrightarrow R^1p_*\mathcal O_{C\cup R}
+ \longrightarrow R^1q_*\mathcal O_C\oplus
+       (H^1(\mathcal O_R)\otimes\mathcal O_B)\longrightarrow0.
+\]
+These are vector bundles, as follows from the divisor sequences on
+$A$ and their constant cohomology dimensions. Frobenius on the unit
+in $E$ is the identity, and on $H^1(\mathcal O_R)$ it is bijective
+by the ordinary normalization and graph terms. Determinants give
+the first identity on $B$.
+The restriction sequence on $R\times B$ gives
+\[
+ 0\to\mathcal O_B\to E\to
+ H^1(\mathcal O_R(-L))\otimes\mathcal O_B(-1)
+ \to H^1(\mathcal O_R)\otimes\mathcal O_B\to0.
+\]
+Here $H^0(\mathcal O_R(-L))=0$. Riemann--Roch gives
+$h^1(\mathcal O_R(-L))=e+g_R-1=9(d^2-1)$, where
+$g_R=1+9(d-1)^2$. Thus $\det E=\mathcal O_B(-9(d^2-1))$.
+Its Frobenius determinant lies in the inverse line bundle and extends
+uniquely over $P$, since the omitted points have codimension eight.
+The same calculation for one cubic gives degree $27$. Nonvanishing
+follows from general transverse intersections. The first identity
+extends as a polynomial identity of degree $9d^2$.
+Away from the residual-node hyperplanes, normalization decomposes
+$Z$ into the disjoint intersections with the $D_j$. To compute the
+remaining multiplicity, write $R$ formally at a node as $xy=0$.
+At the generic point of its hyperplane, the coefficients of $x$ and
+$y$ in the cubic section are nonzero by very ampleness. Over the
+completed discrete valuation ring with uniformizer $t=s(p)$,
+implicit solution and Weierstrass preparation give the local algebra
+\[
+ \mathcal O[x]/(x^2+r(t)x),\qquad v(r)=1.
+\]
+Indeed the solved equation is $y=u(t,x)(x-r(t))$ with $u$ a unit.
+Its Frobenius determinant in the basis $1,x$ is $r(t)$, while each
+normalized branch has unit determinant. All contributions away
+from this node cancel, whether or not they are invertible.
+Thus the difference of divisors is precisely the sum of residual-node
+hyperplanes, each once. Distinct nodes have distinct hyperplanes.
+Finally $27(d-1)+18\binom{d-1}{2}=9(d^2-1)$, so the quotient of the
+two homogeneous expressions is a nonzero constant.
+\end{proof}
+
+\begin{lemma}[Hasse components meet smooth curves]\label{lem:hasse-meets-smooth}
+For $d\ge2$, every component of the full coherent Hasse divisor
+in $|3d\Theta|$ meets the smooth-curve locus in a dense open subset.
+\end{lemma}
+\begin{proof}
+Very ampleness makes the first-jet evaluation onto its rank-three
+bundle surjective. The singular-point incidence is therefore the
+projective bundle of its kernel over $A$, hence irreducible. Its
+proper image is exactly the singular-divisor locus $S$, so $S$ is
+irreducible, possibly of codimension greater than one. An ordinary
+nodal union of $d$ cubics lies in $S$ and avoids the Hasse divisor.
+If a Hasse hypersurface component were contained in $S$, dimension
+would force equality, contradicting that witness.
+\end{proof}
+The slice formula exhibits the finite-intersection and node-collision
+factors that a normal-generation argument must control. None of
+these reductions identifies their global inertia with the normal
+closure of the cubic block. The next section instead joins all
+Hasse components by algebraically twisted boundary regroupings.
+
+\section{An integral Hasse divisor in every degree}\label{sec:all-degree-hasse}
+The preceding cubic theorem and boundary calculations suffice to join all
+possible higher-degree components. The individual cubic divisors must be
+allowed algebraically trivial twists; their product line bundle stays fixed.
+This freedom makes the regroupings below possible.
+
+\begin{theorem}[All cubic-theta Hasse divisors]\label{thm:all-degree-hasse}
+Let $(A,\Theta)$ be an ordinary principally polarized abelian surface over
+an algebraically closed field of characteristic two. For every $d\ge1$,
+the full coherent Hasse divisor in $|3d\Theta|$, including singular
+members, is a geometrically integral hypersurface of degree $9d^2$.
+\end{theorem}
+
+\begin{lemma}[A simple intersection zero]\label{lem:all-degree-simple-contact}
+Let $E$ be a smooth connected ample curve of numerical class $3t\Theta$,
+$t\ge1$, and let $M$ be any line bundle algebraically equivalent to
+$\mathcal O_A(3\Theta)$. Some section of $M$ restricts to $E$ with exactly
+one zero of length two and every other zero simple. Its divisor on $A$
+can be chosen ordinary and nodal.
+\end{lemma}
+The existence of the simple intersection zero is the lemma ``A simple cubic-theta contact'' of \citet{OrdinarySurface}. We strengthen it by requiring the cubic divisor to be ordinary nodal; the proof includes the additional pair and triple avoidance.
+\begin{proof}
+First suppose a symmetric theta divisor is irreducible. It is a smooth
+genus-two curve by the classification proved in
+Lemma~\ref{lem:cubic-frobenius-generation}. The divisor sequence identifies
+$H^1(\mathcal O_A)$ with $H^1(\mathcal O_\Theta)$, so it is ordinary.
+Its invariant Gauss map is nonconstant: a constant tangent direction would
+restrict a nonzero invariant vector field to a nowhere-zero section of
+its negative-degree tangent bundle. General theta translates therefore
+meet $E$ transversely, since the difference map $E\times\Theta\to A$
+has surjective differential where the two tangent directions differ.
+The incidence of translates through a point of $E$ is the irreducible
+$E\times\Theta$. Thus for general $x\in E$, a general translate through
+$x$ meets $E$ transversely everywhere.
+
+Choose $a_1,a_2\in x-\Theta$ and put $a_3=s-a_1-a_2$, where $s$
+prescribes $M$ by the theorem of the square. The parameter surface is
+irreducible. Require all three translates to meet $E$ transversely,
+the third to miss $x$, and the first two to have different tangent
+directions at $x$. These are nonempty open conditions: the first two
+use the preceding incidence, the third parameter varies dominantly by
+addition of two theta curves, and the directions vary by the Gauss map.
+The first two translates meet at $x$ and $y=a_1+a_2-x$; symmetry
+interchanges these points, and the total intersection number is two.
+The point $y$ varies dominantly in $A$, so it can avoid $E$.
+
+We also require that the first and third, and the second and third,
+have no common point on $E$. Fix general $a_1$. For each of the finitely
+many $z\in E\cap\Theta_{a_1}$, the forbidden third-parameter curve is
+$z-\Theta=z+\Theta$. As $a_2$ varies, its actual curve is
+$s-a_1-x+\Theta$. They coincide only if $z=s-a_1-x$, because a principal
+theta has trivial translation stabilizer. For general $a_1$, this
+exceptional point is not on $E$: it moves along a translate of $\Theta$,
+which cannot equal the irreducible curve of class $3t\Theta$.
+Only finitely many $a_2$ are therefore excluded. Interchanging the first
+two parameters gives the other avoidance condition.
+
+The product can also be made nodal. The first pair is transverse at
+$x$ and hence at its other intersection. The difference of the first
+and third parameters is $s-2a_1-a_2$ and varies dominantly: the sum of
+$[2]\Theta$ and $\Theta$ is all of $A$. Indeed a one-dimensional sum
+would make all translates of $\Theta$ by points of $[2]\Theta$ equal,
+contradicting its finite stabilizer. Thus this pair is generically
+transverse, and so is the other pair. The only possible triple points
+are $x$ and $y$. The first is excluded; the condition on the second is
+$2(a_1+a_2)-x-s\in\Theta$, which is proper by dominance of
+$[2](a_1+a_2)$. The finitely many proper closed conditions can all be
+avoided on the irreducible parameter surface. The resulting product
+has the required zeros on $E$ and is an ordinary nodal union.
+
+For the product polarization write $A=E_0\times F_0$. The two projections
+of $E$ are nonconstant and separable. An identically zero differential
+would make its tangent direction the invariant kernel direction, again
+giving an impossible nowhere-zero vector field on a curve of genus
+$1+9t^2>1$. Choose $x$ whose two coordinates avoid all branch values.
+In each elliptic degree-three system choose a reduced divisor containing
+the coordinate of $x$, with the other two points general and their sum
+prescribed. Avoid all branch values and repetitions. This gives three
+vertical and three horizontal fibres, each transverse to $E$.
+They can have a common grid point on $E$ only at $x$. A condition
+involving one fixed coordinate excludes finitely many choices. For two
+varying coordinates the map of the two free elliptic parameters to $A$
+is dominant, so incidence with $E$ is proper. The prescribed sums do
+not change this: either varying coordinate is an automorphic function
+of its free parameter. All exclusions can be made simultaneously.
+The grid is ordinary nodal, and its section has exactly the claimed
+one double zero on $E$.
+\end{proof}
+
+\begin{lemma}[The intersection determinant]\label{lem:intersection-determinant}
+For a smooth cubic $E\in|L|$, $L=\mathcal O_A(3\Theta)$, the polynomial
+$\delta_E$ of Proposition~\ref{prop:cubic-slice} is irreducible and
+reduced of degree $27$. It vanishes at $[E]$. If two smooth cubics meet
+transversely, their polynomials are distinct.
+\end{lemma}
+\begin{proof}
+Its zero set away from $[E]$ consists of sections with a zero of order
+at least two at some point of $E$. First-jet evaluation on the embedded
+curve $E$ is surjective, so this incidence is a $\mathbf P^6$-bundle over
+$E$. Its proper image is irreducible and is the support of $\delta_E$.
+The omitted vertex cannot create an additional divisorial component.
+Lemma~\ref{lem:all-degree-simple-contact} supplies one intersection with
+only a single length-two point. Write the section locally as $z^2u(z)$,
+$u(0)\ne0$. Its degree-two factor in the universal intersection has
+Weierstrass form $z^2+az+b$, whose Frobenius determinant is $a$.
+A variation with zero value and nonzero first derivative at the point
+has $da\ne0$, by first-jet surjectivity. The other simple intersections
+contribute a unit. Thus the polynomial has a reduced zero, and its
+irreducible support forces it to be reduced everywhere as a divisor.
+
+Restriction to $E$ factors through $H^0(L)/ks_E$. Applying the same
+finite-intersection construction on this quotient gives a homogeneous
+degree-$27$ polynomial whose pullback is $\delta_E$. It is therefore
+a cone with vertex $[E]$, and vanishes there. For a transverse $E'$,
+$\delta_{E'}([E])\ne0$, which distinguishes the polynomials.
+The argument for support and reducedness also applies to any pair of
+cubic algebraic twists; only this cone description uses their equality.
+\end{proof}
+
+\begin{proposition}[Three types of components]\label{prop:three-hasse-types}
+For $d\ge2$, every component of the full coherent Hasse divisor in
+$|L^d|$ is one of the following at most three components:
+$A_d$, obtained by making one cubic component nonordinary;
+$B_d$, obtained by a contact between two cubic components;
+and, for $d\ge3$, $C_d$, obtained by a common point of three components.
+The components in this description are allowed algebraically trivial
+twists of $L$, with product line bundle $L^d$. The full Hasse divisor
+is nonzero and reduced.
+\end{proposition}
+\begin{proof}
+Choose ordinary smooth $D_2,\ldots,D_d\in|L|$ pairwise transverse and
+without triple points. The exact slice formula is
+\[
+ H_d(s_Rs)=cH_1(s)\prod_{j=2}^d\delta_{D_j}(s)
+                   \prod_{p\in\operatorname{Sing}R}s(p),\qquad c\ne0.
+\]
+The cubic factor is irreducible of degree nine. The intersection
+factors are distinct irreducible polynomials of degree $27$, by
+Lemma~\ref{lem:intersection-determinant}. The residual-node hyperplanes
+are distinct by very ampleness. Thus every factor in this restriction
+occurs once. A repeated global factor would restrict to a repeated
+nonconstant factor: the restriction is nonzero and preserves its
+positive homogeneous degree. This proves global nonvanishing and
+reducedness. Every global factor also contributes a factor on the
+slice. At a general point of each slice factor the restricted
+polynomial has nonzero derivative, so the global Hasse divisor is
+smooth there and has a unique component through that point.
+
+It remains to identify the possible components independently of the
+chosen residual curves. Put $Q=(\operatorname{Pic}^0A)^{d-1}$ and choose
+universal line bundles
+\[
+ M_i=L\otimes P_i\quad(i<d),\qquad
+ M_d=L\otimes\Bigl(\bigotimes_{i<d}P_i\Bigr)^{-1}.
+\]
+Their sections form rank-nine vector bundles over $Q$. The product of
+their projectivizations is irreducible and has a multiplication morphism
+$\mu$ to $|L^d|$. Universal-line-bundle choices introduce only factors
+from $Q$, which do not affect this projective morphism.
+
+For type $A$, impose the cubic Hasse equation on the first factor.
+This relative family is irreducible: the surjective translation
+isogeny $A\to\operatorname{Pic}^0A$, $a\mapsto t_a^*L\otimes L^{-1}$,
+trivializes it after pullback as the product with the integral cubic
+Hasse divisor. The other projective factors preserve irreducibility.
+Its image lies in the full Hasse divisor, by the union sequence on
+the dense finite-intersection open and then by closure. The general
+point of the cubic slice factor identifies a unique global component
+$A_d$ containing this image.
+
+For type $B$, work over $Q\times\mathbf P(T_A)$ and impose first-jet
+vanishing along the selected direction on each of two sections.
+Very ampleness gives two rank-seven kernels, hence two
+$\mathbf P^6$-bundles; the remaining factors are $\mathbf P^8$-bundles.
+This incidence is irreducible. On its dense finite-intersection open,
+the two components have a nonreduced intersection, whose Frobenius
+determinant vanishes. Its image is therefore in the Hasse divisor.
+The general point of an intersection factor on the slice identifies
+a unique component $B_d$ containing that image.
+
+For type $C$, work over $Q\times A$ and require three sections to
+vanish at the selected point. This is the product of three
+$\mathbf P^7$-bundles and the remaining $\mathbf P^8$-bundles, hence
+irreducible. Nonzero, pairwise distinct first-derivative directions
+form a nonempty open, by first-jet surjectivity. There the first
+component meets the nodal union of the other two in a nonreduced
+finite intersection, so the image lies in the Hasse divisor.
+The general point of a residual-node hyperplane on the slice
+identifies its unique global component $C_d$.
+
+Permuting the ordered factors leaves multiplication unchanged and
+permutes the Picard parameters. Thus these components do not depend
+on the selected indices. The smooth slice points establish uniqueness
+even though the full incidence families also contain singular cubic
+members. Every global component contributes a slice factor, so the
+list is exhaustive.
+\end{proof}
+
+\begin{lemma}[A single additive conductor direction]\label{lem:single-conductor-loss}
+Suppose a reduced connected divisor in $|L^d|$ has ordinary smooth
+normalization components and only ordinary nodes, except for exactly
+one contact of order two between smooth branches or one transverse
+triple point. Frobenius on its coherent $H^1$ has stable corank one,
+and the divisor is a smooth point of the full Hasse hypersurface.
+\end{lemma}
+\begin{proof}
+At a node the normalization quotient is $k$ with bijective Frobenius.
+At a contact of order two it is $k[z]/(z^2)$: the constants are
+bijective and the linear direction has zero Frobenius. At a transverse
+triple point straighten the branches to $x=0,y=0,x+y=0$. Constant
+values in the local ring agree on all branches, linear terms have
+form $(a,b,a+b)$, and terms of degree at least two span all three
+branches. The normalization quotient consequently has two constant
+difference directions with bijective Frobenius and one linear
+direction whose square is in the local ring.
+
+In the global normalization sequence, componentwise constants remove
+only bijective conductor directions. The normalization $H^1$ terms
+are bijective. The remaining kernel of Frobenius has dimension one
+and is disjoint from its image: any preimage of a kernel vector must
+have zero normalization image, hence belongs to the conductor term,
+where this assertion was explicit. Thus the stable corank is one.
+
+For clarity, smoothness uses the normalized Cartier tensor, not just
+an abstract $p$-rank count. The divisor and Euler sequences, as in
+Section~\ref{sec:cubic-theta-orbit}, identify the Hasse polynomial with
+$\det M(s)$ for a symmetric product $\beta$ satisfying
+$M(s)t=\beta(s,t)$ and $\beta(s,s)=s^{[2]}$. These identifications
+hold for every $L^d$ and for singular divisors. The middle Euler term
+has Frobenius $M(s)^t$ followed by squaring; both its quotient line
+and the ambient surface term are bijective. Choose right and left
+kernel vectors $v,\alpha$. Stable corank one says
+$\alpha^tv^{[2]}\ne0$, since the semilinear kernel is
+$k\alpha^{[1/2]}$ and its image is $\ker v^t$. With
+$\operatorname{adj}M=c v\alpha^t$, $c\ne0$, one obtains
+\[
+ d(\det M)_s(v)=c\alpha^tM(v)v=c\alpha^tv^{[2]}\ne0.
+\]
+This proves smoothness at the possibly singular curve.
+\end{proof}
+
+\begin{lemma}[A smooth ordinary product curve]\label{lem:product-two-theta}
+On an ordinary product $A=E\times F$, the system $|2\Theta|$ contains
+a smooth ordinary curve $Q$. Its projections to the elliptic factors
+are separable of degree two, and each has ramification.
+\end{lemma}
+\begin{proof}
+The maps of $E$ and $F$ given by $|2\cdot0|$ are separable degree-two
+maps to $\mathbf P^1$: their deck transformation is the nonidentity
+involution $[-1]$, also in characteristic two. Choose an automorphism
+of $\mathbf P^1$ carrying one finite branch set away from the other.
+The inverse image of its graph is smooth. At every point at least one
+cover is \'etale, so the fibre product is locally \'etale over the
+other smooth curve. It is a member of $|2\Theta|$, and ample vanishing
+makes it connected, hence irreducible. This same linear system
+contains an ordinary nodal grid of two vertical and two horizontal
+fibres, obtained from nonbranch values of the two elliptic maps.
+Frobenius-bijectivity on coherent $H^1$ is open, so the nonempty
+ordinary and smooth opens meet in $\mathbf P^3$.
+
+The projections of such a smooth $Q$ have degree two. An inseparable
+projection would make its tangent direction constant, giving a
+nowhere-zero vector field on this genus-five curve, which is
+impossible. Its differential to either elliptic factor is a nonzero
+section of $\Omega_Q$ of degree eight, so it has a zero and the
+projection has ramification. At a ramification point the corresponding
+fibre meets $Q$ with multiplicity exactly two.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:all-degree-hasse}]
+The cubic case was proved in Theorem~\ref{thm:cubic-hasse-integral}.
+For $d\ge2$, Proposition~\ref{prop:three-hasse-types} proves reducedness
+and leaves only $A_d,B_d,C_d$. We join these components at smooth
+Hasse points. All regrouped cubics may have algebraically trivial
+twists; only their total line bundle is prescribed.
+
+Suppose first that theta is irreducible and symmetric. Choose
+$q\in\Theta$ with $2q\ne0$. The translates $\Theta_a$ and
+$\Theta_{a+2q}$ meet at $a+q$ with equal tangent directions, since
+inversion preserves $\Theta$. Their intersection number is two,
+so this is their unique intersection, of multiplicity two.
+Choose four additional translates, with the sum of all six parameters
+prescribed for $L^2$, so that all other intersections are transverse
+and there are no triple points. Explicitly take $a_1=a$,
+$a_2=a+2q$, choose $a_3,a_4,a_5$ freely and determine $a_6$ by the sum.
+Every other pair difference is dominant in $A$. A triple containing
+the special pair is excluded by moving its third translate away from
+their unique intersection. Every other triple of parameters varies
+dominantly in $A^3$, using a remaining parameter to absorb the sum
+condition. Its common-point incidence has dimension at most five
+in dimension six. Thus all unwanted incidences are proper and their
+finite union can be avoided.
+
+Group the six components as $\{1,2,3\}$ and $\{4,5,6\}$. This is
+a type-$A$ decomposition. Group them instead as $\{1,3,4\}$ and
+$\{2,5,6\}$; both cubics are ordinary nodal, and the contact lies
+across them, giving type $B$. The whole curve is a smooth Hasse point
+by Lemma~\ref{lem:single-conductor-loss}. Hence $A_2=B_2$.
+Adding general ordinary cubics, transverse to everything and avoiding
+all special points, gives $A_d=B_d$ for every $d\ge2$.
+
+For the triple join, choose $q_1,q_2,q_3\in\Theta$ with pairwise
+distinct invariant tangent directions and put $a_i=p-q_i$.
+The three translates have one transverse triple point $p$ and no
+other common point. Indeed
+$\Theta\cap(q_1+q_2+\Theta)=\{q_1,q_2\}$, with transverse
+intersections and total degree two, so
+$q_3-q_1-q_2\notin\Theta$. Choose six additional translates with
+prescribed total sum, avoiding all other tangencies and triple
+points. There are at least five free $A$-parameters. Pair differences
+are dominant; new triple incidences are proper, and a triple involving
+two of the first three requires only avoidance of their finitely many
+intersection points. Grouping the first three together gives type $A$.
+Distributing them one into each of three cubic groups gives type $C$.
+The whole curve has one transverse triple point and otherwise nodes,
+so it is a smooth Hasse point. Thus $A_3=C_3$, and adding ordinary
+cubics gives $A_d=C_d$ for all $d\ge3$.
+
+Now let $A=E\times F$ have the product polarization. Choose a smooth
+ordinary $Q\in|2\Theta|$ by Lemma~\ref{lem:product-two-theta}.
+For the pair join take a ramification point $p$ of $Q\to E$ and its
+vertical fibre $V_1$. Add three further vertical fibres $V_2,V_3,V_4$
+and four horizontal fibres $H_1,\ldots,H_4$. Prescribe their coordinate
+sums so that the total divisor is in $|6\Theta|$. Choose all other
+coordinates away from branch values and repetitions, and make every
+grid point avoid $Q$; in particular no horizontal fibre passes through
+$p$. With $V_1$ fixed there remain two free elliptic parameters
+vertically and three horizontally. Every varying coordinate and every
+pair of varying coordinates is dominant in the relevant factor or
+product. Each forbidden condition is therefore proper, and all can
+be avoided simultaneously.
+
+Group the components as $Q+V_1+H_1$ and the remaining three vertical
+plus three horizontal fibres. This is type $A$. Regroup as
+$Q+V_2+H_1$ and the remaining fibres. This is type $B$.
+Every group has bidegree $(3,3)$ and the total line bundle is unchanged.
+The full curve has one order-two contact and otherwise nodes, so it
+is a smooth Hasse point. This gives $A_2=B_2$ and, by adding ordinary
+cubics, $A_d=B_d$ in every degree.
+
+For the triple join choose $p\in Q$ where both projections are
+unramified, and take its vertical and horizontal fibres $V_1,H_1$.
+Their tangent directions and that of $Q$ are pairwise distinct.
+Add six further fibres in each direction, with prescribed coordinate
+sums for $|9\Theta|$, avoiding all branch values, repetitions and grid
+points on $Q$ except the designated point $p$. The same dominance and
+finite-exclusion argument applies. First group the components as
+\[
+ \begin{gathered}
+ Q+V_1+H_1,\\
+ V_2+V_3+V_4+H_2+H_3+H_4,\\
+ V_5+V_6+V_7+H_5+H_6+H_7.
+ \end{gathered}
+\]
+This is type $A$. Regroup them as
+\[
+ \begin{gathered}
+ Q+V_2+H_2,\\
+ V_1+V_3+V_4+H_3+H_4+H_5,\\
+ V_5+V_6+V_7+H_1+H_6+H_7.
+ \end{gathered}
+\]
+Each group is ordinary nodal and the three branches at $p$ belong to
+different groups, giving type $C$. The total curve is a smooth Hasse
+point, so $A_3=C_3$. Again this persists after adding ordinary cubics.
+
+For $d=2$ the two possible components coincide; for $d\ge3$ all three
+coincide. Reducedness was already proved, so the divisor is integral.
+Its degree is $9d^2$ by the Euler sequence, and a positive-degree
+hypersurface in this projective space is nonempty. Over an algebraically
+closed field this is the asserted geometric integrality.
+\end{proof}
+
+\section{The full geometric and arithmetic images}\label{sec:all-degree-image}
+We now combine the integral Hasse divisor with the natural block. The
+invariant-covector calculation is included in the ordinary surface case,
+so the image statement does not leave that input implicit. Proposition~\ref{prop:all-degree-invariants} is the ordinary specialization of the theorem ``Principal surfaces in every degree'' in \citet{InvariantQuotients}; the calculation is inherited from that companion and is reproduced here with its Galois action.
+
+\begin{proposition}[The invariant covectors]\label{prop:all-degree-invariants}
+Let $V$ be the relative fixed-vector local system for $|3d\Theta|$ on
+an ordinary principally polarized abelian surface over a perfect field
+of characteristic two, and let $I=(V^\vee)^{G_{\rm geom}}$.
+For odd $d$, $I=0$. For even $d$, there is a canonical Galois-equivariant
+identification
+\[
+ I\simeq \F^{S_A}/\F\cdot1
+   \simeq\F^{S_A\setminus\{0\}},
+\]
+where $S_A$ is the set of four geometric points of the \'etale
+Verschiebung kernel on the dual abelian variety. The second map sends
+$[(a_s)]$ to $(a_s+a_0)_{s\ne0}$. In particular $\dim I=3$.
+\end{proposition}
+\begin{proof}
+We first work over an algebraic closure. Put $T=H^0(A,L_d)$,
+$L_d=\mathcal O_A(3d\Theta)$, and normalize the invariant volume form
+so that Cartier fixes it. The relative coherent bundle is the Euler
+kernel $\mathcal E=\Omega^1_{\mathbf P(T)}$ with Frobenius
+$M(s)^t$ followed by squaring, where $M(s)t=\beta(s,t)$ and
+$\beta(s,s)=s^{[2]}$.
+
+An invariant covector is a rational section $\lambda$ of
+$\mathcal E^\vee$ satisfying the local equation
+$A^t\lambda=\lambda^{[2]}$ for the regular Frobenius matrix $A$.
+A pole of maximum order $h>0$ would have order at most $h$ on the
+left and exactly $2h$ on the right. Thus it has no divisorial poles
+and extends over projective space. The dual Euler sequence and
+$H^1(\mathcal O)=0$ lift it to a linear polynomial vector $Ds$,
+with $D\in\operatorname{End}(T)$, determined modulo scalars.
+Frobenius compatibility says
+\[
+ M(s)Ds+(Ds)^{[2]}=a s^{[2]}
+\]
+for a constant $a$: the defect lies in the kernel line of the
+Frobenius-pulled dual Euler sequence. Replacing $D$ by $D+bI$ changes
+$a$ to $a+b+b^2$; over the algebraic closure choose $b$ to make it zero.
+Polarization then gives
+$\beta(s,Dt)=\beta(Ds,t)$.
+
+Lemma~\ref{lem:cubic-frobenius-generation} gives global generation of
+$F_*L_d$, and its Cartier trace pairing is perfect. By
+Lemma~\ref{lem:trace-self-adjoint-descent}, $D$ descends uniquely to an
+endomorphism of $F_*L_d$. For odd $d$, Oda's theorem makes that
+endomorphism scalar: the odd multiplier $3d$ is injective on $\ker F$
+\citep[Theorem~1.2(i), p.~45]{Oda}. Its fixed equation then says
+$b^2=b$, and its relative class is zero.
+
+For even $d=2e$, put
+$N=\mathcal O_{A^{(2)}}(3e\Theta^{(2)})$, so $F^*N=L_d$.
+The ordinary Frobenius kernel is diagonalizable, geometrically
+$\mu_2^2$. Its finite flat torsor algebra decomposes into character
+line bundles
+\[
+ F_*\mathcal O_A=\bigoplus_{s\in S_A}P_s,
+ \qquad P_s\otimes P_t\simeq P_{s+t}.
+\]
+This decomposition follows after a faithfully flat torsor
+trivialization from its character basis and descends. The $P_s$ are
+distinct two-torsion degree-zero line bundles; they comprise the
+kernel of Frobenius pullback on the dual, namely the \'etale
+Verschiebung kernel. Projection formula gives
+$F_*L_d=\bigoplus_s(N\otimes P_s)$.
+Distinct summands have no homomorphisms, since a nontrivial degree-zero
+line bundle on an abelian variety has no section. Hence every
+endomorphism is a tuple $(b_s)\in k^{S_A}$.
+The trace pairing is orthogonal on distinct summands: a cross pairing
+would be a section of the nontrivial degree-zero bundle $P_sP_t$.
+On each diagonal the normalized identity is still
+$\beta(u,u)=u^{[2]}$. The fixed equation for $D$ is consequently
+$b_s^2=b_s$ for every $s$. Each summand has nonzero sections, and the
+squares of a basis are independent, so these conditions are necessary
+as well as sufficient. Thus the full lifted invariant space is
+$\F^{S_A}$, and its scalar Euler line is the constant function.
+
+All maps, including the relative quotient, are defined over the
+perfect ground field. The Artin--Schreier adjustment is only a device
+for showing geometric surjectivity; its two choices differ by the
+Euler scalar and do not change the quotient. Galois permutes the
+character line bundles and fixes their identity label. This proves
+the stated canonical Galois action and the second displayed map.
+\end{proof}
+
+\begin{theorem}[Full geometric image in every degree]\label{thm:all-degree-geometric-full}
+Let $(A,\Theta)$ be an ordinary principally polarized abelian surface
+over a perfect field of characteristic two. For every $d\ge1$, let $V$
+be the relative rank-$r$ system on the smooth ordinary locus of
+$|3d\Theta|$, where $r=9d^2-1$. Put
+$I=(V^\vee)^{G_{\rm geom}}$ and $W=\operatorname{ann}(I)$.
+Then $W$ is nonzero and absolutely irreducible, and
+\[
+ G_{\rm geom}
+   =\operatorname{Hom}_{\F}(V/W,W)\rtimes\GL(W).
+\]
+For odd $d$ this is $\GL_{9d^2-1}(\F)$. For even $d$ it is
+\[
+ \operatorname{Hom}_{\F}(\F^3,\F^{9d^2-4})
+           \rtimes\GL_{9d^2-4}(\F),
+\]
+the full pointwise stabilizer of the three-dimensional space of invariant covectors.
+\end{theorem}
+\begin{proof}
+Work geometrically. Ordinary nodal unions from Theorem~\ref{thm:all-degree-natural-block} give a nonempty ordinary open; for $d=1$, use Theorem~\ref{thm:all-cubic-full}. Very ampleness and Bertini give a nonempty smooth open. Their intersection is nonempty.
+The full coherent Hasse divisor is integral by
+Theorem~\ref{thm:all-degree-hasse}.
+Lemma~\ref{lem:generic-stable-one} supplies generic stable corank one.
+We first verify that its inertia is nontrivial.
+
+Every nonzero scalar contraction $B_\alpha$ has rank at least two.
+Indeed a rank-one symmetric contraction is $\lambda\lambda^t$ after
+rescaling, and its diagonal is $\alpha=\lambda^{[2]}$.
+Then $\alpha^tM(s)=0$ whenever $\lambda(s)=0$. The irreducible
+polynomial $\det M$ would vanish on that hyperplane, impossible
+because its degree $9d^2$ exceeds one. Rank zero is excluded by its
+nonzero diagonal. Theorem~\ref{thm:inertia-rank} now gives a nontrivial
+common-axis shear group at the generic Hasse divisor. Every nonidentity
+element of this group is a transvection.
+
+Let $G$ be the finite image on the entire Frobenius-invertible open
+$P\setminus D$. It equals the smooth ordinary image: the inclusion
+of that nonempty open in the normal integral base induces a
+surjection of fundamental groups. The normal subgroup generated by
+all generic inertia groups is $G$. Indeed its quotient cover has
+trivial codimension-one inertia on projective space; normalizing
+projective space in it and applying purity makes it everywhere
+\'etale \citep[Lemma~58.21.4, Tag~0BMB]{StacksPurity}. Projective space
+has no nontrivial connected finite \'etale cover
+\citep[Expos\'e~XI, Proposition~1.1, p.~219]{SGA1}.
+Thus $G$ is generated by transvections. Since $D$ is integral,
+its generic inertia groups form one $G$-conjugacy family.
+
+There are no invariant vectors in $V$. Such a vector is a regular
+Frobenius-fixed section of $\mathcal E$ on $P\setminus D$.
+At the strict henselization of the generic point of $D$, nontrivial
+common-axis inertia has fixed space exactly the special stable
+hyperplane. Its fixed vectors lift integrally by the \'etale
+fixed-point equations. Thus the global fixed vector has no pole
+there. It has no pole along any other divisor because it is already
+regular on $P\setminus D$. Normality extends it to $P$, whereas
+$H^0(P,\Omega_P^1)=0$. Hence $V^G=0$.
+
+Apply Theorem~\ref{thm:coprime} with $\widetilde G=G$. Its index is
+one, and its generating family is nonempty by the inertia just proved.
+It follows that $W=[G,V]$ is nonzero and absolutely irreducible.
+For $d\ge2$, Theorem~\ref{thm:all-degree-natural-block} supplies the
+natural $\GL_8$ subgroup fixing a complement. For $d=1$,
+Theorem~\ref{thm:all-cubic-full} already gives the full group.
+The full-stabilizer criterion, Theorem~\ref{thm:criterion}, therefore
+proves the displayed geometric image. Proposition~\ref{prop:all-degree-invariants}
+gives the explicit dimensions in the two parity cases.
+\end{proof}
+
+\begin{theorem}[The arithmetic image]\label{thm:all-degree-arithmetic-full}
+In the setting of Theorem~\ref{thm:all-degree-geometric-full}, the
+arithmetic image for odd $d$ is also $\GL_{9d^2-1}(\F)$.
+For even $d$, let $H\le S_3$ be the actual Galois permutation image
+on $S_A\setminus\{0\}$. In any splitting $V=W\oplus Q$, the
+arithmetic image is the entire inverse image of $H$:
+\[
+ G_{\rm arith}
+   =\operatorname{Hom}_{\F}(Q,W)
+        \rtimes\bigl(\GL(W)\times H\bigr),\qquad\dim Q=3.
+\]
+No assertion that the actual group $H$ equals $S_3$ is required.
+\end{theorem}
+\begin{proof}
+Arithmetic monodromy normalizes geometric monodromy, hence preserves
+$I$ and $W$. Proposition~\ref{prop:all-degree-invariants} identifies its
+action on $I$ with the indicated permutation action; the dual action
+on $Q=I^\vee$ has the same permutation matrices in the delta-function
+basis. It surjects onto the actual Galois image $H$. By the geometric
+theorem it already contains the full kernel of this quotient action.
+A subgroup containing that kernel and surjecting onto $H$ is its entire
+inverse image. For odd $d$, the geometric image is already all of
+$\GL(V)$, proving the assertion immediately.
+\end{proof}
+
+
+\begin{corollary}[Normal generation by a natural block]\label{cor:all-degree-block-normal-generation}
+In Theorem~\ref{thm:all-degree-geometric-full}, every subgroup acting
+naturally as $\GL_8(\F)$ on an eight-dimensional subspace and fixing
+a complement pointwise normally generates $G_{\rm geom}$. In particular,
+the subgroups constructed in Theorem~\ref{thm:all-degree-natural-block}
+normally generate the geometric group for every $d\ge2$.
+\end{corollary}
+\begin{proof}
+Write $G=G_{\rm geom}$ and let $H$ be such a subgroup, with
+$V=U\oplus C$, where $H$ fixes $C$ pointwise. Since
+$[H,V]=U$ and $[G,V]=W$, we have $U\subset W$ and
+$W=U\oplus(W\cap C)$. Choose a complement $Q_0$ of $W\cap C$
+in $C$. In the resulting splitting $V=W\oplus Q_0$,
+Theorem~\ref{thm:all-degree-geometric-full} identifies
+\[
+ G=\Hom(Q_0,W)\rtimes\GL(W),
+\]
+and $H$ lies in the displayed general linear subgroup.
+
+Let $N$ be the normal closure of $H$ in $G$. It contains a
+transvection of $W$. Conjugation by $\GL(W)$ supplies every
+transvection of $W$, since all such operators are conjugate over
+$\F$. Elementary row operations show that they generate $\GL(W)$.
+Thus $N$ contains this entire subgroup.
+
+For $v\in W$ and $\varphi\in Q_0^\vee$, let $\tau_{v,\varphi}$
+be the translation $(w,q)\mapsto(w+\varphi(q)v,q)$. For $g\in\GL(W)$,
+\[
+ [g,\tau_{v,\varphi}]=\tau_{(g-1)v,\varphi}\in N,
+\]
+by normality. Given $0\ne w\in W$, choose a nonzero functional $\lambda$
+with $\lambda(w)=0$, a vector $v$ with $\lambda(v)=1$, and put
+$g=1+w\lambda$. This is possible because $\dim W\ge8$ and makes
+$(g-1)v=w$. Hence $N$ contains every rank-one translation.
+These span $\Hom(Q_0,W)$, so $N=G$.
+\end{proof}
+This settles the normal-generation question as a consequence of the
+full-image theorem. Lemma~\ref{lem:block-normal-generation} explains
+why normal generation was sufficient for irreducibility.
+
+For odd $d$, the strict rank-stratum bound (S) in
+Section~\ref{sec:higher-reductions} remains open: the proved estimate is
+$r-1$, whereas (S) asks for $r-2$. The full-image theorem does not
+depend on this stronger estimate.
+\paragraph{Method and records.}
+This paper is AI-produced. The mathematics and text were produced by a run of GPT-6 Astra (OpenAI), ChatGPT Pro mode on 26 and 27 November 2026. Separate same-model statement-first reconstructions cover the group criteria, cubic determinant and image, inertia and product-rank bounds, natural block, all-degree Hasse integrality, and geometric and arithmetic synthesis from its specified established inputs. Other results received targeted checks. No human has checked the work. Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page, recomputed the eight coefficients of Theorem~\ref{thm:theta-bivector-obstruction} independently, reran the paper's programs, and added the comparison with \citet{AchterPries} in Section~1. The ordinary-surface and invariant-quotient manuscripts are earlier records of the same model. The full-stabilizer criterion, the strengthened contact lemma and the ordinary invariant-covector calculation are proved here. The plane-curve result is cited for comparison. On 2 December 2026, GPT-6 Astra (OpenAI), ChatGPT Pro mode, reviewed the posting against the ten original inputs, corrected the description of ambient cohomology and invariant covectors, and recomputed the eight coefficients and the full equation counts. Editable sources and exact checking scopes are at \url{\workbenchurl}; permanent records are at \url{\recordurl}. Original text and programs are dedicated to the public domain under CC0~1.0.
+
+\begingroup\small\setlength{\bibsep}{3pt}\begin{thebibliography}{99}
+\bibitem[Achter and Pries(2008)]{AchterPries}
+Achter, J. D., \& Pries, R. (2008). Monodromy of the $p$-rank strata of the moduli space of curves. \emph{International Mathematics Research Notices, 2008}, rnn053. \url{https://doi.org/10.1093/imrn/rnn053}. arXiv:0707.2110. Proposition~4.8.
+
+\bibitem[Edixhoven et al.(n.d.)]{EGM}
+Edixhoven, B., van der Geer, G., \& Moonen, B. (n.d.). \emph{Abelian varieties} (preliminary version). Author manuscript. \url{https://van-der-geer.nl/AV.pdf}. Theorem~14.29, Conclusion~14.30 and Example~14.34, pp.~233, 236--237.
+
+\bibitem[Ekedahl(1991)]{Ekedahl}
+Ekedahl, T. (1991). The action of monodromy on torsion points of Jacobians. In \emph{Arithmetic algebraic geometry (Texel, 1989)} (pp.~41--49). Birkh\"auser. Theorem~2.1, as described in the author's introduction and used in the proof of Achter and Pries, Proposition~4.8. \url{https://doi.org/10.1007/978-1-4612-0457-2_4}.
+
+\bibitem[Plane-curve monodromy(2026)]{PlaneMonodromy}
+\emph{Exact characteristic-two plane monodromy in every degree}. (2026). Unpublished records of an earlier run of ours (GPT-6 Astra (OpenAI), ChatGPT Pro mode), theorem ``All plane degrees in characteristic two''.
+
+\bibitem[Grothendieck(n.d.)]{Grothendieck}
+Grothendieck, A. (n.d.). \emph{Notes on crystalline cohomology}, cote~4, \S8.5.9, archive sheets~7--8. Institut Montpelli\'erain Alexander Grothendieck. \url{https://grothendieck.umontpellier.fr/4.pdf}.
+
+\bibitem[Grothendieck et al.(2003)]{SGA1}
+Grothendieck, A., et al. (2003). \emph{Rev\^etements \'etales et groupe fondamental (SGA~1)}. Documents Math\'ematiques, 3. Soci\'et\'e Math\'ematique de France. \url{https://arxiv.org/abs/math/0206203}. Expos\'e~XI, Proposition~1.1, p.~219 (original p.~285).
+
+\bibitem[Invariant quotients(2026)]{InvariantQuotients}
+\emph{Invariant quotients in Grothendieck's hypersurface programme for abelian varieties}. (2026). Unpublished records of an earlier run of ours (GPT-6 Astra (OpenAI), ChatGPT Pro mode), theorem ``Principal surfaces in every degree''.
+
+\bibitem[Kantor and Seress(2001)]{KantorSeress}
+Kantor, W. M., \& Seress, \'A. (2001). \emph{Black box classical groups}. Memoirs of the American Mathematical Society, 149(708). \url{https://doi.org/10.1090/memo/0708}. Author manuscript: \url{https://pages.uoregon.edu/kantor/PAPERS/ksfinal.pdf}; Theorem~3.6, printed p.~22.
+
+\bibitem[Milne(1986)]{MilneAV}
+Milne, J. S. (1986). Abelian varieties. In G. Cornell and J. H. Silverman (Eds.), \emph{Arithmetic geometry} (pp.~103--150). Springer. Corrected author version, 2 January 2022: \url{https://www.jmilne.org/math/xnotes/AVs.pdf}. Theorem~13.3, printed p.~25; Remark~7.3, p.~12.
+
+\bibitem[Mumford(1966)]{MumfordThetaI}
+Mumford, D. (1966). On the equations defining abelian varieties. I. \emph{Inventiones mathematicae, 1}, 287--354. \url{https://doi.org/10.1007/BF01389737}. Proposition~3 and Theorem~2, pp.~295--297.
+
+\bibitem[Oda(1971)]{Oda}
+Oda, T. (1971). Vector bundles on an elliptic curve. \emph{Nagoya Mathematical Journal, 43}, 41--72. \url{https://doi.org/10.1017/S0027763000014367}. Theorem~1.2(i), p.~45, applies to isogenies of abelian varieties of arbitrary dimension, including inseparable isogenies.
+
+\bibitem[Ordinary surface monodromy(2026)]{OrdinarySurface}
+\emph{Ordinary surface monodromy, isogenies, and natural blocks in Grothendieck's hypersurface programme}. (2026). Unpublished records of an earlier run of ours (GPT-6 Astra (OpenAI), ChatGPT Pro mode).
+
+\bibitem[The Stacks Project Authors(2026a)]{StacksProper}
+The Stacks Project Authors. (2026a). Proper base change. \emph{The Stacks Project}, Theorem~59.91.11, Tag~095T. \url{https://stacks.math.columbia.edu/tag/095T}.
+
+\bibitem[The Stacks Project Authors(2026b)]{StacksNodal}
+The Stacks Project Authors. (2026b). Families of nodal curves. \emph{The Stacks Project}, Lemma~53.20.5, Tag~0DSC. \url{https://stacks.math.columbia.edu/tag/0DSC}.
+
+\bibitem[The Stacks Project Authors(2026c)]{StacksReduced}
+The Stacks Project Authors. (2026c). Geometrically reduced and connected curves. \emph{The Stacks Project}, Lemma~109.11.2, Tag~0E6L. \url{https://stacks.math.columbia.edu/tag/0E6L}.
+
+\bibitem[The Stacks Project Authors(2026d)]{StacksPurity}
+The Stacks Project Authors. (2026d). Purity of branch locus. \emph{The Stacks Project}, Lemma~58.21.4, Tag~0BMB. \url{https://stacks.math.columbia.edu/tag/0BMB}.
+\end{thebibliography}\endgroup
+\end{document}

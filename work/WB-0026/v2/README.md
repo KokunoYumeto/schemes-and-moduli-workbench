@@ -1,0 +1,9 @@
+# Full Frobenius monodromy of theta curves, after Grothendieck and Mumford
+
+WB-0026, version 2: [hexagon:2611.01461v2](https://hexagonmath.org/2611.01461v2), deposited 3 December 2026. Earlier versions are in [`../v1`](../v1/README.md).
+
+On every ordinary principally polarized abelian surface in characteristic two, the geometric monodromy on the relative mod-two cohomology of the smooth ordinary members of |3d Theta| is GL_(9d^2-1)(F_2) for odd d. For even d it is the full pointwise stabilizer of a three-dimensional space of covectors. Over a perfect ground field the arithmetic image is the inverse image of the actual Galois permutation group on the nonzero points of the dual Verschiebung kernel in the even case. On the full linear system, whose members may be singular, the coherent Hasse divisor is geometrically integral of degree 9d^2. In degree one, Mumford's theta representation, Oda's simplicity theorem and eight polynomial coefficients determine the image. Nodal unions give a natural GL_8(F_2) in every degree. A cubic slice and regroupings of algebraically twisted divisors prove integrality. The inertia of this divisor then makes the varying part absolutely irreducible, yielding the asserted groups.
+
+Version 2 corrects the description of ambient cohomology in the comparison with moduli of curves (a sub-local-system and its quotient, in place of a direct summand) and identifies the full three-dimensional space of fixed covectors in even degree; it cites Milne's Remark 7.3 for the known very-ampleness result and gives exact Stacks locators. The image theorems and their groups are unchanged.
+
+Files: the paper (`full_frobenius_monodromy_theta_curves.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); records of the writing run for the paper in `checks/`.

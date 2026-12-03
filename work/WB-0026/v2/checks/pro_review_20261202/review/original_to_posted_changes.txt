@@ -1,0 +1,64 @@
+replace flattened original words 31..31, posted 31..94
+- Mumford}
++ Mumford\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it, they are dedicated to the public domain under CC0~1.0.}}
+
+replace flattened original words 33..33, posted 96..96
+- \date{27
++ \date{30
+
+delete flattened original words 197..224, posted 260..259
+- The mathematics and text were produced by GPT-6 Astra Pro. Exact scopes of separate same-model re-proofs and targeted checks are recorded below; no human has checked the work.
++ 
+
+insert flattened original words 894..893, posted 929..1008
+- 
++ For the moduli space of curves the corresponding monodromy is as large as possible: every component of the $p$-rank-$f$ stratum of $\mathcal M_g$, for $g\geq2$ and $1\leq f\leq g$, has monodromy $\GL_f(\mathbf Z/p)$ on the \'etale $p$-torsion of the Jacobian \citep[Proposition~4.8]{AchterPries}, the ordinary case $f=g$ being \citet[Theorem~2.1]{Ekedahl}, as Achter and Pries record. Here the family is one complete linear system on a fixed ordinary abelian surface; its ambient cohomology splits off, and the theorem determines the image on the quotient.
+
+insert flattened original words 17431..17430, posted 17546..17549
+- 
++ This paper is AI-produced.
+
+insert flattened original words 17438..17437, posted 17557..17559
+- 
++ a run of
+
+replace flattened original words 17440..17440, posted 17562..17571
+- Pro.
++ (OpenAI, ChatGPT Pro mode) on 26 and 27 November 2026.
+
+replace flattened original words 17477..17482, posted 17608..17608
+- Configured effort was not exposed; no
++ No
+
+insert flattened original words 17488..17487, posted 17614..17673
+- 
++ Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page, recomputed the eight coefficients of Theorem~\ref{thm:theta-bivector-obstruction} independently, reran the paper's programs, and added the comparison with \citet{AchterPries} in Section~1. The three companion manuscripts cited are unpublished records of earlier runs of the same model; every result used from them is proved here.
+
+insert flattened original words 17515..17514, posted 17701..17732
+- 
++ \bibitem[Achter and Pries(2008)]{AchterPries} Achter, J. D., \& Pries, R. (2008). Monodromy of the $p$-rank strata of the moduli space of curves. \emph{International Mathematics Research Notices, 2008}, rnn053. \url{https://doi.org/10.1093/imrn/rnn053}. arXiv:0707.2110. Proposition~4.8 and Theorem~4.5.
+
+insert flattened original words 17541..17540, posted 17759..17786
+- 
++ \bibitem[Ekedahl(1991)]{Ekedahl} Ekedahl, T. (1991). The action of monodromy on torsion points of Jacobians. In \emph{Arithmetic algebraic geometry (Texel, 1989)} (pp.~41--49). Birkh\"auser. Theorem~2.1, as recorded by Achter and Pries.
+
+replace flattened original words 17551..17552, posted 17797..17809
+- Companion manuscript,
++ Unpublished records of an earlier run of ours (GPT-6 Astra, ChatGPT Pro mode),
+
+delete flattened original words 17560..17560, posted 17817..17816
+- \url{\workbenchurl}.
++ 
+
+replace flattened original words 17617..17618, posted 17873..17885
+- Companion manuscript,
++ Unpublished records of an earlier run of ours (GPT-6 Astra, ChatGPT Pro mode),
+
+delete flattened original words 17625..17625, posted 17892..17891
+- \url{\workbenchurl}.
++ 
+
+replace flattened original words 17750..17752, posted 18016..18028
+- Companion manuscript. \url{\workbenchurl}.
++ Unpublished records of an earlier run of ours (GPT-6 Astra, ChatGPT Pro mode).
+
