@@ -1,0 +1,14 @@
+change_id	verdict	reason	proof_location
+E_IIID_04_HENSEL_v2-c01	accept	All24 numbered statements and22 proof environments are unchanged; the assurance is accurate in its mathematical scope.	VERDICT_PROOFS.md §1; math/ORIGINAL_OURS_INVENTORY.json
+E_IIID_04_HENSEL_v2-diff	revise	All five actual hunks are mapped; chronology, historical reviewer identity, dates and the citation need the evidence-based refinements below.	VERDICT_PROOFS.md §§1–5; DIFF_COVERAGE.tsv
+P10-DIFF-01-plural-runs	accept	Actual19November antecedent statements and29November writing records support multiple runs without claiming exclusive priority.	VERDICT_PROOFS.md §2; source_audit/SOURCE_AUDIT.md
+P10-DIFF-02-date	revise	Make3December prospective and distinguish preparation, public deposit and current review dates.	VERDICT_PROOFS.md §3; root_checks/PROPOSED_METADATA.md
+P10-DIFF-03-antecedents	revise	Preserve19November credit at its documented scope: comparison assertion, two-way criterion and underlying counterexample.	VERDICT_PROOFS.md §2; source_audit/PROPOSED_SOURCE_EDITS.md
+P10-DIFF-03-adoption	revise	The specific24November adoption event is unauthenticated and is omitted without asserting it did not happen.	VERDICT_PROOFS.md §2; source_audit/SOURCE_AUDIT.md
+P10-DIFF-04-checker	hold	Restore the actual1December AstraPro identity and unexposed mode/effort recorded in the supplied original.	VERDICT_PROOFS.md §3; math/ROOT_METADATA_CHECK_RECEIPT.json
+P10-DIFF-04-added-check	revise	Do not recertify the added historical Claude check of1December additions; retain the authenticated30November posting review.	VERDICT_PROOFS.md §3; source_audit/SOURCE_AUDIT.md
+P10-DIFF-05-Devadas	revise	Retain the published DOI, pin arXivv4 and give publishedp1553 for all operative passages.	VERDICT_PROOFS.md §4; source_audit/SOURCES.tsv
+P10-connected-A	hold	The local-curve and horizontal-properness arguments prove TheoremA under precisely the printed hypotheses.	VERDICT_PROOFS.md §5; math/AUDIT.md; root_checks/FULL_SOURCE_CHECK.md
+P10-connected-B	hold	Nagata's corrected ring, nonfinite normalization, branch construction and strict-local double prove TheoremB as stated.	VERDICT_PROOFS.md §5; constructions/AUDIT.md; root_checks/FULL_SOURCE_CHECK.md
+P10-computations	accept	The actual83-line historical program was fully read and separately rerun; all13 exact checks agree after declared metadata exclusions.	constructions/COMPUTATION_RECEIPT.json; root_checks/COMPUTATION_REPLAY_RECEIPT.json; root_checks/COMPANION_CHECK.json
+P10-current-review	revise	Append the actual model, unexposed mode/effort, date and targeted review scope; all mathematical blocks remain unchanged.	VERDICT_PROOFS.md §3; root_checks/ASSEMBLY_RECEIPT.json

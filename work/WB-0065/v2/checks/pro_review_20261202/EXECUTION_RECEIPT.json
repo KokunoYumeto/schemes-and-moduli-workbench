@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "reviewer": "GPT-6 Astra Pro (OpenAI); separate mode and effort setting not exposed; /root/p08_computations",
+  "recorded_utc": "2026-12-02T20:10:09.895726+00:00",
+  "program_is_actual_recovered_historical_source": true,
+  "program_path": "programs/VOL_III_D_SCHEMES_henselian_identity_checks.py",
+  "source_url": "https://raw.githubusercontent.com/KokunoYumeto/schemes-and-moduli-workbench/e42d2bafbf71cc7e5e2691f63265d41d2d9ae1dd/work/WB-0065/v1/checks/code/VOL_III_D_SCHEMES_henselian_identity_checks.py",
+  "repository_commit": "e42d2bafbf71cc7e5e2691f63265d41d2d9ae1dd",
+  "program_sha256": "51485d55b77e0eb016f8e98f2c136f5a539edbc9170cbba02cd258d3fa7c4fe6",
+  "program_lines_read": 83,
+  "code_unmodified": true,
+  "full_code_read_before_execution": true,
+  "exit_code": 0,
+  "assertions_enabled": true,
+  "stderr_empty": true,
+  "check_count": 13,
+  "fresh_output": "expected/henselian_identity_checks_current.json",
+  "fresh_output_sha256": "26aeed8cc3ecd1b4723fb3d9495bb91922b739f5191d0f574aeae9a578bbd947",
+  "historical_report_sha256": "e461c5abfdf2b96b9d7c57538f52b5cb07920c5dbca53a19e3a6acf21000fdc5",
+  "historical_comparison": {
+    "identical_except": [
+      "checked_at_utc",
+      "python"
+    ],
+    "historical_run_metadata": {
+      "checked_at_utc": "2026-11-29T17:13:16.125832+00:00",
+      "python": "3.12.14"
+    },
+    "current_run_metadata": {
+      "checked_at_utc": "2026-12-02T20:02:58.020736+00:00",
+      "python": "3.12.16"
+    },
+    "all_other_fields_identical": true
+  },
+  "separate_full_read_and_replay": {
+    "reviewer": "/root",
+    "receipt_sha256": "21d992733bd097c79ad1f3a51964b1187e3eb566ccb8e1caa5e92fcfa3f1235b",
+    "root_output_sha256": "50af48d5f6d86b41fcfc67fac1774a5a1e3d70eb926bc0908f0f4c6785f68dc4",
+    "current_author_root_fields_ignored": [
+      "checked_at_utc"
+    ],
+    "all_other_fields_identical": true,
+    "receipt_in_full_review": "root_checks/COMPUTATION_REPLAY_RECEIPT.json"
+  },
+  "limits": [
+    "These are exact algebra checks; they do not establish connectedness, cohomological comparison or nonvanishing, or the cited existence results.",
+    "Current replay does not independently certify original execution date, reviewer identity or historical independence."
+  ],
+  "program_changes": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "GPT-6 Astra Pro (OpenAI); separate mode and effort setting not exposed",
+  "review_date": "2026-12-02",
+  "kind": "Actual recovered historical program; no mathematical code changes",
+  "repository_commit": "e42d2bafbf71cc7e5e2691f63265d41d2d9ae1dd",
+  "program_path": "programs/VOL_III_D_SCHEMES_henselian_identity_checks.py",
+  "source_url": "https://raw.githubusercontent.com/KokunoYumeto/schemes-and-moduli-workbench/e42d2bafbf71cc7e5e2691f63265d41d2d9ae1dd/work/WB-0065/v1/checks/code/VOL_III_D_SCHEMES_henselian_identity_checks.py",
+  "program_sha256": "51485d55b77e0eb016f8e98f2c136f5a539edbc9170cbba02cd258d3fa7c4fe6",
+  "expected_output": "expected/henselian_identity_checks_current.json",
+  "expected_output_sha256": "26aeed8cc3ecd1b4723fb3d9495bb91922b739f5191d0f574aeae9a578bbd947",
+  "original_report_sha256": "e461c5abfdf2b96b9d7c57538f52b5cb07920c5dbca53a19e3a6acf21000fdc5",
+  "expected_output_origin": "Fresh current-run output; not a copy of the original report",
+  "comparison_ignored_metadata": [
+    "checked_at_utc",
+    "python"
+  ],
+  "source_exclusion": "Original papers/scans/repository README files and unchanged historical reports are excluded."
+}
