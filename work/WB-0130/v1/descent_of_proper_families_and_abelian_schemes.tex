@@ -1,0 +1,726 @@
+% Descent of proper families, abelian schemes and p-divisible groups along proper morphisms. CC0 1.0. Version 2.
+% Review: GPT-6 Astra (OpenAI), ChatGPT Pro mode, 2 December 2026.
+% Mathematics: GPT-6 Astra (ChatGPT Pro mode), run OBJ_H037, 26 November 2026 (the example, special cases); Claude Opus 5.5 at effort max, 1 December 2026 (the theorems, the text).
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[margin=28mm]{geometry}
+\usepackage{xurl,xcolor}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Spf}{\operatorname{Spf}}
+\newcommand{\Eq}{\operatorname{Eq}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Ext}{\operatorname{Ext}}
+\newcommand{\Isom}{\operatorname{Isom}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\NL}{N\!L}
+\newcommand{\fm}{\mathfrak m}
+\newcommand{\fX}{\mathfrak X}
+\newcommand{\fx}{\mathfrak x}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cX}{\mathcal X}
+\newcommand{\pr}{\operatorname{pr}}
+\newcommand{\Ab}{\mathrm{Ab}}
+\newcommand{\Desc}{\mathrm{Desc}}
+\title{Descent of proper families, abelian schemes\\and $p$-divisible groups along proper morphisms\\(on a remark in SGA 7, Expos\'e IX)}
+\author{}
+\date{Version 2, 2 December 2026 \quad CC0 1.0}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $f\colon S'\to S$ be a proper surjective morphism of finite presentation, and let $S^\flat$ be the spectrum over $S$ of the algebra of the functions on $S'$ whose two inverse images on $S'\times_SS'$ are equal; $S^\flat\to S$ is a universal homeomorphism. We consider proper flat families of algebraic spaces, with marked flat closed subspaces, whose fibres have no infinitesimal automorphisms. We prove that such families over $S'$ with a descent datum relative to $f$ are the same as such families over $S^\flat$. So $f$ is a morphism of effective descent for them if it is an effective epimorphism. This answers a question in Grothendieck's manuscripts (Montpellier archive, cote 100). It applies to abelian schemes. In SGA~7, Expos\'e IX, 13.5.3~a), it is stated without proof that a proper morphism of noetherian schemes with $\OO_S\to f_*\OO_{S'}$ injective is a morphism of effective descent for abelian schemes; this is not so for the normalization of the plane curve singularity $k[[t^3,t^4]]$, and $f$ is a morphism of effective descent for abelian schemes if and only if it is an effective epimorphism. No flatness, normality or polarization is assumed. If $S$ is locally noetherian and $f_*\OO_{S'}=\OO_S$, then the families over $S'$ which are constant along the fibres of $f$ are those which come from $S$. Over noetherian schemes the theorem holds for $p$-divisible groups, too; $f$ is a morphism of effective descent for them if and only if functions descend at the points of residue characteristic $p$. Finally we prove the main theorem of the manuscript, for reduced schemes with finite normalization: an abelian scheme over an open subscheme extends if its $p$-divisible group does, when the points of the complement have residue characteristic $p$ and the \'etale depth is at least two there.
+We also record a projectivity refinement under additional Picard hypotheses and an exact nilpotent compatibility criterion for extension.
+\end{abstract}
+
+\section{Statements}
+
+Let $f\colon S'\to S$ be a morphism of schemes, $S''=S'\times_SS'$, $S'''=S'\times_SS'\times_SS'$, and $f''\colon S''\to S$. Let $f$ be quasi-compact and separated. The sheaf $\cB=\Eq(f_*\OO_{S'}\rightrightarrows f''_*\OO_{S''})$ is a quasi-coherent $\OO_S$-algebra, whose formation commutes with flat base change. Put $S^\flat=\Spec_S\cB$, and let $p\colon S'\to S^\flat$ be the canonical morphism. By the definition of $\cB$ the two morphisms $p\pr_1$, $p\pr_2$ from $S''$ to $S^\flat$ are equal. So
+\begin{equation}\label{same}
+S'\times_{S^\flat}S'=S'\times_SS',
+\end{equation}
+the triple products are equal, too, and descent data relative to $f$ are the same as descent data relative to $p$.
+
+\paragraph{Families.} Fix an integer $n\geq0$. A \emph{rigid family} over a scheme $T$ is an algebraic space $X$, proper, flat and of finite presentation over $T$, with closed subspaces $Z_1,\dots,Z_n$ which are flat and of finite presentation over $T$, such that for every geometric point $t$ of $T$ no vector field on $X_t$ (element of $\Hom(\Omega^1_{X_t},\OO_{X_t})$) except $0$ is tangent to the $Z_{i,t}$, that is, maps the ideals of all $Z_{i,t}$ into themselves. In other words, the group of automorphisms of $(X,Z_1,\dots,Z_n)$ is unramified over $T$. Examples are abelian schemes with their zero sections, K3 surfaces with $n=0$, since they have no vector fields (Rudakov and Shafarevich, \cite[Theorem~7, p.~1235]{RS}), and stable curves with marked points. The morphisms of rigid families are the isomorphisms which respect the marked subspaces. A descent datum relative to $f$ on a rigid family $X'$ over $S'$ is an isomorphism $\theta\colon\pr_1^*X'\simeq\pr_2^*X'$ over $S''$ which satisfies the cocycle condition over $S'''$.
+
+\begin{theorem}\label{main}
+Let $f\colon S'\to S$ be a proper surjective morphism of finite presentation. Then $S^\flat\to S$ is integral, radicial and surjective, hence a universal homeomorphism. The inverse image by $p$ is an equivalence from the category of rigid families over $S^\flat$ to the category of rigid families over $S'$ with a descent datum relative to $f$.
+\end{theorem}
+
+A descent datum on an abelian scheme $A'$ over $S'$ is a descent datum $\theta$ which is an isomorphism of abelian schemes; the pairs $(A',\theta)$ form a category $\Desc(S'/S)$, with the homomorphisms which respect $\theta$ as morphisms. Let $\Ab(S)$ be the category of abelian schemes over $S$.
+
+\begin{corollary}\label{abelian}
+Let $f$ be as in the theorem. The inverse image by $p$ is an equivalence of categories $\Ab(S^\flat)\to\Desc(S'/S)$.
+\end{corollary}
+
+We say that $f$ is a morphism of \emph{effective descent for abelian schemes} if the inverse image $\Ab(S)\to\Desc(S'/S)$ is an equivalence for $f$ and for its restrictions $f^{-1}(U)\to U$ to the open subschemes $U$ of $S$.
+
+\begin{corollary}\label{crit}
+Let $f\colon S'\to S$ be a proper surjective morphism of finite presentation. The following conditions are equivalent.
+\begin{itemize}
+\item[(i)] $f$ is a morphism of effective descent for abelian schemes.
+\item[(ii)] $f$ is a morphism of effective descent for elliptic curves.
+\item[(iii)] Functions descend: the sequence
+\begin{equation}\label{E}
+\OO_S\longrightarrow f_*\OO_{S'}\rightrightarrows f''_*\OO_{S''}\tag{E}
+\end{equation}
+is exact, that is, $S^\flat=S$.
+\item[(iv)] $f$ is an effective epimorphism in the category of schemes.
+\end{itemize}
+\end{corollary}
+
+Corollary~\ref{abelian} shows that (iii) implies (i); (ii) follows from (i), since $f$ is surjective; (ii) implies (iii) by Section~\ref{nec}; and (iii) and (iv) are equivalent for every quasi-compact, quasi-separated and submersive $f$ \cite[Proposition~2.0.2]{RRZ}. In SGA~7 the implication from the injectivity of $\OO_S\to f_*\OO_{S'}$ to (i) is stated without proof, as a delicate result \cite[IX, 13.5.3~a)]{SGA7}. That $f$ need not be an effective epimorphism then is an old observation of Grothendieck: a finite epimorphism of noetherian schemes is a composition of finitely many finite effective epimorphisms (\cite[A.2.b]{TDTE1}, \cite[XII, 2.6]{SGA6}, \cite[Proposition~2.3.2]{RRZ}); for finite $f$ the first of them, in the canonical factorization, is $S'\to S^\flat$.
+
+\begin{example}[the printed statement]\label{ex}
+Let $k$ be a field, $R=k[[t^3,t^4]]$ and $R'=k[[t]]$, a finite $R$-algebra generated by $1,t,t^2$ as a module. Put $x=t\otimes1$ and $y=1\otimes t$ in $R'\otimes_RR'$. Then $x^3=y^3$ and $x^4=y^4$, so $y^3(x-y)=x^4-y^4=0$ and
+\[
+x^5-y^5=y^3(x^2-y^2)=y^3(x-y)(x+y)=0 .
+\]
+Hence $t^5$ lies in the equalizer of $R'\rightrightarrows R'\otimes_RR'$, and $t^5\notin R$. Let $r\in k$ be different from $0$ and $1728$, and let
+\[
+E_j\colon\quad y^2+xy=x^3-\frac{36}{j-1728}\,x-\frac1{j-1728}
+\]
+be the elliptic curve with $j$-invariant $j$, over a ring in which $j$ and $j-1728$ are invertible. The elliptic curve $E_j$ over $R'$ with $j=r+t^5$ has the same equation in both inverse images over $R'\otimes_RR'$, and the identity is a descent datum relative to $\Spec R'\to\Spec R$. It is not effective: the $j$-invariant of an elliptic curve over $R$ which induces it would be an element of $R$ with image $r+t^5$ in $R'$. Here $S^\flat$ is the spectrum of $k[[t^3,t^4,t^5]]$: the ring $R'\otimes_RR'=k[[x,y]]/(x^3-y^3,x^4-y^4)$ has no relations in degrees one and two.
+\end{example}
+
+The cusp $k[[t^2,t^3]]$ and the node satisfy \eqref{E} with their normalizations, although modules do not descend there (Remark~\ref{pure}).
+
+\begin{corollary}\label{constant}
+Let $S$ be locally noetherian and $f\colon S'\to S$ proper with $f_*\OO_{S'}=\OO_S$. The inverse image is an equivalence from the category of rigid families over $S$ to the category of those rigid families $X'$ over $S'$ which are constant along the fibres of $f$: for every $s\in S$ the restriction of $X'$ to the fibre $S'_s$ comes from a rigid family over the residue field of $s$. The same holds for abelian schemes.
+\end{corollary}
+
+Let $p$ be a prime number.
+
+\begin{theorem}\label{bt}
+Let $f\colon S'\to S$ be a proper surjective morphism of noetherian schemes. The inverse image by the canonical morphism $S'\to S^\flat$ is an equivalence from the category of $p$-divisible groups over $S^\flat$ to the category of $p$-divisible groups over $S'$ with a descent datum relative to $f$.
+\end{theorem}
+
+\begin{corollary}\label{btcrit}
+Let $f\colon S'\to S$ be a proper surjective morphism of noetherian schemes. It is a morphism of effective descent for $p$-divisible groups (that is, the inverse image is an equivalence for $f$ and for its restrictions to the open subschemes of $S$) if and only if the sequence \eqref{E} is exact at the points of $S$ of residue characteristic $p$.
+\end{corollary}
+
+For instance, in Example~\ref{ex} let $k$ have characteristic $p$, and let $G_u$ be the $p$-divisible group over $R'$ of the $1$-motive $[\mathbf Z\to\mathbf G_m,\ 1\mapsto u]$ with $u=1+t^5$, an extension of $\mathbf Q_p/\mathbf Z_p$ by $\mu_{p^\infty}$. The identity is a descent datum on $G_u$, and $G_u$ does not come from $R$. For gluing along Milnor squares of rings see \cite[Section~3]{Zhang}.
+
+Let $S$ be a locally noetherian scheme, $U\subset S$ open and $T=S\smallsetminus U$. A \emph{triple} consists of an abelian scheme $A_U$ over $U$, a $p$-divisible group $M$ over $S$ and an isomorphism $\varphi\colon M|U\simeq A_U[p^\infty]$. An \emph{extension} of it is an abelian scheme $A$ over $S$ with isomorphisms $A|U\simeq A_U$ and $A[p^\infty]\simeq M$ which are compatible with $\varphi$.
+
+\begin{theorem}\label{extension}
+Let the points of $T$ have residue characteristic $p$, and suppose that for every geometric point $t$ of $T$ the inverse image of $U$ in the strict localization of $S$ in $t$ is connected and not empty (the \'etale depth of $S$ along $T$ is at least two, \cite[XIV, Remark~1.6~b)]{SGA2}; if $S$ is one-dimensional and $U$ is dense, this says that $S$ is geometrically unibranch at $t$). Let $f\colon S'\to S$ be proper, with $\OO_S\to f_*\OO_{S'}$ injective and $f^{-1}(U)$ dense in $S'$. A triple over $S$ has an extension if its inverse image over $S'$ has one.
+\end{theorem}
+
+\begin{corollary}\label{good}
+Let $S$ and $U$ be as in the theorem, and let $S$ be reduced, with a finite normalization. Then $A\mapsto(A|U,A[p^\infty],\mathrm{id})$ is an equivalence from the category of abelian schemes over $S$ to the category of triples.
+\end{corollary}
+
+For normal $S$ the corollary is a theorem of Krishnamoorthy and P\'al \cite[Corollary~6.12]{KP}, who answer a question of Grothendieck's paper of 1966 on homomorphisms of abelian schemes.
+
+\paragraph{The manuscript.} Cote 100 of the archive \cite{Archive}, PDF pages 23 to 45, has for a proper epimorphism (injectivity of $\OO_S\to f_*\OO_{S'}$) the descent of homomorphisms of abelian schemes, with proof, and then explicitly assumes that $f$ is an effective epimorphism (PDF page~27, upper margin) in order to descend abelian schemes: reduction to a complete local base by a criterion of Raynaud for flat descent, construction of a formal abelian scheme by formal moduli, algebraization. The printed remark has only ``\'epimorphisme (i.e.\ tel que $\OO_S\to f_*(\OO_{S'})$ soit injectif)''. On PDF page 25 (Corollaire 3) it is stated that a proper epimorphism of noetherian schemes is a morphism of descent for $p$-divisible groups, that is, that homomorphisms descend; the proof breaks off there. PDF page 43 asks, for a proper effective epimorphism $f$, whether a descent datum on a scheme which is proper and flat over $S'$ is effective, and obtains a formal scheme over $\widehat S$ if the fibres have no infinitesimal automorphisms and there are enough sections. According to the last remark of PDF page 45 the datum is effective for a pair $(X',L')$, with $L'$ an invertible sheaf, if the pairs $(X'_s,L'_s)$ have no infinitesimal automorphisms (``Argument par modules formels''). Without a condition on automorphisms the answer is no in the category of schemes (Remark~\ref{zero}). Theorem~\ref{main} says that the datum is effective in the category of algebraic spaces if there are no infinitesimal automorphisms, and Remark~\ref{pairs} says this for pairs with constant global functions on the fibres. The main theorem of the manuscript (PDF page 3) is Corollary~\ref{good}, without the hypothesis that $S$ is reduced, which cannot be omitted (Remark~\ref{reduced}), and with a finite surjective morphism $S'\to S$ from a geometrically unibranch scheme in the place of the normalization; on PDF pages 13 and 15 it is reduced to the descent of abelian schemes along $S'\to S$. The proof follows the plan of the manuscript. The first step is replaced by a reduction to schemes of finite type over $\mathbf Z$, where Popescu's theorem gives effectivity without a discussion of flat descent along a completion; in this reduction the general morphisms $S'\to S^\flat$ come up by themselves. The formal moduli are compared over bases which are not artinian (Lemma~\ref{class}), and the algebraization is an application of Artin's theorem on contractions.
+
+\paragraph{Origin.} Example~\ref{ex} (with a Legendre curve over $\mathbf C$), the equivalence of (iii) and (iv) for locally noetherian schemes, the case of abelian schemes over a complete local base with algebraically closed residue field, with the marked deformations over a base which is not artinian, and the algebraization of formal abelian schemes over a complete noetherian local ring from a proper surjective base, with the test on curves of PDF page 31, are due to GPT-6 Astra (ChatGPT Pro mode), in a study of cote~100 (run OBJ\_H037, 26 November 2026); the run left the general statements on abelian schemes, on families and on pairs open. They, the necessity of \eqref{E}, and the proofs given here are by Claude Opus~5.5 (Anthropic) at effort max, 1 December 2026. The first versions treated abelian schemes. The form of the theorem for all proper surjective morphisms came on reading \cite{RRZ}; Theorem~\ref{bt} on going through earlier studies of cotes 8 to 10 and 100 by GPT-6 Astra (ChatGPT Pro mode, 20 and 25 November 2026), which prove the descent of homomorphisms of $p$-divisible groups; Theorem~\ref{main} on going through the open statements of run OBJ\_H037. Theorem~\ref{extension} and Corollary~\ref{good} for reduced $S$ and finite $f$, with the argument on the graph of the branches, and Proposition~\ref{ff} are in run OBJ\_H037 (the last one after PDF page 5); the proof given here, by descent, and the form for proper $f$ are of this text. Corollary~\ref{btcrit} was found, independently, by the author and by a separate instance of Claude Opus~5.5 at effort max, acting as a referee, who gave the proof of the necessity for mixed characteristic. The referee read the first version and the twelfth one line by line, with the changes up to the fourteenth, and found no gap in the proofs; its remarks are taken in. The marked subspaces instead of sections are due to the referee. No human has checked the paper.
+
+\section{Sections of unramified schemes}
+
+\begin{lemma}\label{affine}
+Let $f\colon S'\to S=\Spec R$ be proper and surjective, and let $C=\Gamma(S',\OO_{S'})$. Every $R$-subalgebra $B$ of $C$ is integral over the image of $R$, and $S'\to\Spec B$ is surjective. If $B$ is contained in $\Eq(C\rightrightarrows\Gamma(S'',\OO_{S''}))$, then $\Spec B\to\Spec R$ is integral, surjective and radicial.
+\end{lemma}
+
+\begin{proof}
+The morphism $S'\to\Spec B$ is proper, because $\Spec B$ is separated over $R$, and it is dominant because $B\to C$ is injective and $S'$ is quasi-compact; so it is surjective, and $\Spec B\to\Spec R$ is universally closed. An affine universally closed morphism is integral \cite[Tag~01WM]{Stacks}. Two geometric points of $\Spec B$ over the same geometric point of $\Spec R$, with values in an algebraically closed field, lift to geometric points $y_1$, $y_2$ of $S'$ (with values in the same field, as $S'\to\Spec B$ is of finite type on the fibres: $S'$ is of finite type over $R$); the pair $(y_1,y_2)$ is a geometric point of $S''$. If the elements of $B$ have equal inverse images on $S''$, they take the same values in $y_1$ and $y_2$.
+\end{proof}
+
+\begin{proposition}\label{full}
+Let $f\colon S'\to S$ be proper, with $\OO_S\to f_*\OO_{S'}$ injective. Let $H$ be an $S$-scheme which is unramified and locally of finite presentation. Then the sequence $H(S)\to H(S')\rightrightarrows H(S'')$ is exact. In particular the functor $\Ab(S)\to\Desc(S'/S)$ is fully faithful.
+\end{proposition}
+
+\begin{proof}
+This is Lemme~1 and Corollaire~2 of PDF pages 23 and 25, without a noetherian hypothesis. The morphism $f$ is surjective: its image is closed, and by the injectivity it is schematically dense. Two sections of $H$ over $S$ which agree over $S'$ agree: if $H$ is affine over an affine $S$ this follows from the injectivity, and in general they agree on the underlying sets, and one localizes. Let $g\colon S'\to H$ be an $S$-morphism with $g\pr_1=g\pr_2$. On the fibre over a geometric point of $S$ it is constant. So for $s\in S$ the image of the fibre $S'_s$ is one point $h$ of $H_s$. Choose affine open sets $V$ of $S$ and $W$ of $H$, with $s\in V$, $h\in W$ and $W$ over $V$. The set $g^{-1}(W)$ is open and contains $S'_s$, so we may shrink $V$ and replace $S$ by $V=\Spec R$, $f$ being closed, and suppose that $g$ maps $S'$ to $W=\Spec D$. Let $B$ be the image of $D\to\Gamma(S',\OO_{S'})$; it contains $R$, and it is contained in the equalizer. By Lemma~\ref{affine} it is integral over $R$, hence finite, as $D$ is of finite type, and $\Spec B\to\Spec R$ is radicial and surjective. Being closed in $H$ over $V$, it is unramified. So its fibres are the spectra of the residue fields, and by Nakayama's lemma $R=B$. Hence $g$ comes from a section $\Spec R=\Spec B\to W$, and these local sections agree on intersections by uniqueness.
+
+The second assertion follows, since for abelian schemes $A$, $B$ over $S$ the functor $\Hom_S(A,B)$ is represented by a separated unramified $S$-scheme locally of finite presentation. (By descent to a noetherian base it is an algebraic space of this kind, and a separated locally quasi-finite algebraic space over a scheme is a scheme \cite[Tag~03XX]{Stacks}; see also \cite[Section~3~C), final variant, pp.~258--259]{Murre}.)
+\end{proof}
+
+\section{Necessity}\label{nec}
+
+We prove that (ii) implies (iii) in Corollary~\ref{crit}. Let $U=\Spec R$ be an affine open subscheme of $S$; we may suppose $S=U$. Put $C=\Gamma(S',\OO_{S'})$, $N=\ker(R\to C)$ and $B=\Eq(C\rightrightarrows\Gamma(S'',\OO_{S''}))$. These are compatible with localization of $R$. Let $E_j$ be as in Example~\ref{ex}.
+
+Suppose that $N$ contains $a\neq0$. Let $\fm$ be a maximal ideal which contains the annihilator of $a$. There is $r\in R$ such that $r$ and $r-1728$ are not in $\fm$: the residue field has more than two elements, or it is $\mathbf F_2$ and $1728=0$ in it. As $f$ is surjective, $N$ consists of nilpotent elements. So over $R_g$, with $g=r(r-1728)$, the elliptic curves $E_r$ and $E_{r+a}$ are defined. They have the same equation modulo $N_g$, hence the same inverse image over $S'_g$, with the same descent datum, whereas they are not isomorphic over $R_g$: their $j$-invariants differ by $a$, which is not zero in $R_{\fm}$. So the functor for the open set $\Spec R_g$ is not an equivalence. Therefore $N=0$.
+
+Suppose that $b\in B$ is not in $R$, and let $\fm$ be a maximal ideal of $R$ with $b\notin R_\fm$. By Lemma~\ref{affine}, $B_\fm$ is local, and its residue field $\kappa$ is purely inseparable over the residue field $k$ of $R_\fm$. If the class of $b$ in $\kappa$ is in $k$, we may change $b$ by an element of $R_{\fm}$ so that this class is an element of $k$ different from $0$ and $1728$. If it is not in $k$, it is different from $0$ and $1728$. In both cases $b$ and $b-1728$ are invertible in $B_{\fm}$, and $b\notin R_\fm$. So for a suitable $g\in R\smallsetminus\fm$ the elliptic curve $E_b$ is defined over $B_g$. Its inverse image over $S'_g$ has the identity as a descent datum, since $\pr_1^*b=\pr_2^*b$. If the datum came from an elliptic curve $E$ over $R_g$, then $j(E)\in R_g$ would have the image $b$ in $C_g$, and $b$ would lie in $R_{\fm}$, a contradiction. So $R=B$. \qed
+
+\section{The properties which are used}\label{stack}
+
+Let $\cX$ be a stack in groupoids for the fppf topology on the category of schemes. For a complete noetherian local ring $R$ with maximal ideal $\fm$ we write $R_n=R/\fm^{n+1}$, and $Y_n=Y\otimes_RR_n$ for schemes $Y$ over $R$. We consider the following properties.
+\begin{itemize}
+\item[(R1)] $\cX$ is limit preserving: $\varinjlim\cX(A_i)\to\cX(\varinjlim A_i)$ is an equivalence for filtered systems of rings.
+\item[(R2)] For $x,y\in\cX(T)$ the sheaf $\Isom_T(x,y)$ is a separated unramified $T$-scheme, locally of finite presentation.
+\item[(R3)] For ring homomorphisms $A\to A'\leftarrow B$, of which the first is surjective with a kernel of square zero, $\cX(A\times_{A'}B)\to\cX(A)\times_{\cX(A')}\cX(B)$ is an equivalence.
+\item[(R4)] For a field $k$ and $x_0\in\cX(k)$ the $k$-vector space of the deformations of $x_0$ to $k[\varepsilon]$, $\varepsilon^2=0$, has finite dimension.
+\item[(R5)] Let $R$ be a complete noetherian local ring, $(x_n)$, $x_n\in\cX(R_n)$, a compatible system, $Y\to\Spec R$ a proper surjective morphism and $y\in\cX(Y)$ with compatible isomorphisms $y|Y_n\simeq x_n|Y_n$. Then there is $x\in\cX(R)$ with compatible isomorphisms $x|R_n\simeq x_n$.
+\end{itemize}
+
+\begin{theorem}\label{general}
+Let $\cX$ be a stack with the properties \textup{(R1)} to \textup{(R5)} and $f\colon S'\to S$ a proper surjective morphism of finite presentation. The inverse image by $p$ is an equivalence from $\cX(S^\flat)$ to the category of objects of $\cX(S')$ with a descent datum relative to $f$.
+\end{theorem}
+
+This is proved in Sections~\ref{red} and~\ref{complete}.
+
+\begin{proposition}\label{rigid}
+The rigid families, for a given $n$, form a stack with the properties \textup{(R1)} to \textup{(R5)}.
+\end{proposition}
+
+\begin{proof}
+The algebraic spaces which are proper, flat and of finite presentation form a stack which has (R1), (R3) and (R4), and whose sheaves $\Isom_T(X,Y)$ are algebraic spaces, locally of finite presentation over $T$ \cite[Tags 0D1G, 0D1I, 0D1J, 0D1K, 0D1F]{Stacks}. The same is true with marked subspaces: the closed subspaces of $X$ which are flat and of finite presentation over $T$ are the sections of an algebraic space over $T$, locally of finite presentation \cite[Tag~0D01]{Stacks}, algebraic spaces have the property (R3) \cite[Tag~0CXP]{Stacks}, and the deformations of the subspaces in a deformation of $X_0$ form a vector space of finite dimension. The condition that an isomorphism $X\simeq Y$ respects the marked subspaces is represented by a closed subspace of $\Isom_T(X,Y)$, by the argument below. Let $X$, with its marked subspaces, be such a family over $T$ and $G$ the algebraic space of its automorphisms. The points where $G$ is unramified over $T$ form an open set, whose inverse image under the unit section is the set of the points of $T$ over which the condition on vector fields holds. So this set is open, and (R1) and (R3) hold for rigid families. For rigid families $X$, $Y$ the algebraic space $\Isom_T(X,Y)$ is unramified over $T$, since this may be seen on the geometric fibres, where it is empty or isomorphic to $G_t$. It is separated: for two isomorphisms $u,v\colon X\simeq Y$ the subspace of $X$ where they agree is closed, as $Y$ is separated; let $\mathcal J$ be its ideal. The condition that the homomorphism $\mathcal J\to\OO_X$ is zero is represented by a closed subscheme of $T$, since the functor $T_1\mapsto\Hom(\mathcal J_{T_1},\OO_{X_{T_1}})$ is represented by an affine $T$-scheme, $X$ being proper and flat \cite[Tag~08K6]{Stacks}. (In the same way, with $\OO_{Z_i}$ in the place of $\OO_X$, the condition that $u$ maps $Z_i$ into the $i$th marked subspace of $Y$ is represented by a closed subscheme, and so is the condition for $u^{-1}$.) So $\Isom_T(X,Y)$ is a scheme \cite[Tag~03XX]{Stacks}. The property (R5) is proved in Section~\ref{alg}.
+\end{proof}
+
+\paragraph{Proof of Theorem~\ref{main} and Corollary~\ref{abelian}.} The statement on $S^\flat\to S$ is Lemma~\ref{affine}, and the rest of Theorem~\ref{main} follows from Theorem~\ref{general} and Proposition~\ref{rigid}. For abelian schemes the functor is fully faithful by Proposition~\ref{full} for the morphism $p$, which is proper, with $\OO_{S^\flat}\to p_*\OO_{S'}$ injective. Let $(A',\theta)$ be an object of $\Desc(S'/S)$. With its zero section $A'$ is a rigid family, so it comes from a rigid family $X$ over $S^\flat$ with one marked subspace $Z$. As $p$ is surjective, $X$ is smooth, its geometric fibres are abelian varieties, and $Z\to S^\flat$, which is finite and locally free of rank one, is an isomorphism: $Z$ is a section $0$. For $r\geq0$ let $M_r$ be the sheaf of the morphisms $X^r\to X$ over $S^\flat$ which map the zero section to the zero section. It is an algebraic space, locally of finite presentation over $S^\flat$ \cite[Tag~0D1C]{Stacks}, and it is separated, as in the proof of Proposition~\ref{rigid}. It is unramified: if $A$ is an abelian variety over an algebraically closed field and $g\colon A^r\to A$ a morphism with $g(0)=0$, the sections of $g^*\mathcal T_A\simeq\operatorname{Lie}(A)\otimes\OO$ are constant, and $0$ if they are zero in the origin. So $M_r$ is a scheme. The group law and the inverse of $A'$ are sections of $M_2$ and $M_1$ over $S'$, with equal inverse images over $S''$. By Proposition~\ref{full} they come from sections over $S^\flat$, and these define a commutative group structure on $X$, since equalities between sections of $M_1$, $M_2$ and $M_3$ over $S^\flat$ may be verified over $S'$. So $X$ is an abelian scheme in the category of algebraic spaces, hence an abelian scheme by a theorem of Raynaud; a statement applying directly here is \cite[Proposition~2.14]{Brochard}, with trivial inertia and smooth geometrically connected fibres. \qed
+
+\section{Reduction to complete local rings}\label{red}
+
+Let $\cX$ and $f$ be as in Theorem~\ref{general}. The morphism $p\colon S'\to S^\flat$ is proper, since $S^\flat$ is separated over $S$, and $\OO_{S^\flat}\to p_*\OO_{S'}$ is injective, as $\cB\subset f_*\OO_{S'}$. So by (R2) and Proposition~\ref{full} the functor of the theorem is fully faithful, and the same holds after every flat base change $T\to S$. We say that an object of $\cX(S')$ with a descent datum is \emph{effective} if it comes from an object of $\cX(S^\flat)$. It remains to prove that every object $(x',\theta)$ is effective. If it becomes effective over $T_i$ for a family of \'etale morphisms $T_i\to S$ whose images cover $S$, then it is effective, since by the full faithfulness over $T_i$, $T_i\times_ST_j$ and $T_i\times_ST_j\times_ST_k$ the objects over the schemes $T_i\times_SS^\flat$ have a canonical descent datum for this \'etale covering of $S^\flat$, and $\cX$ is a stack.
+
+So we may suppose that $S=\Spec R$ is affine. There are a subring $R_0$ of $R$ of finite type over $\mathbf Z$, a proper surjective morphism $f_0\colon S'_0\to\Spec R_0$, an object $x'_0$ of $\cX(S'_0)$ and a descent datum $\theta_0$ on it relative to $f_0$ which give $f$, $x'$ and $\theta$ by base change (EGA~IV~8 and (R1)). Let $S_0^\flat=\Spec B_0$ be the scheme attached to $f_0$, that is, $B_0$ is the ring of the functions on $S'_0$ whose inverse images on $S'_0\times_{\Spec R_0}S'_0$ are equal. The inverse images on $S'$ of these functions have equal inverse images on $S''$. So there is a homomorphism $B_0\to\Gamma(S,\cB)$, and the diagram
+\[
+\begin{array}{ccc}
+S'&\longrightarrow&S'_0\\
+{\scriptstyle p}\big\downarrow&&\big\downarrow{\scriptstyle p_0}\\
+S^\flat&\longrightarrow&S_0^\flat
+\end{array}
+\]
+commutes. If $(x'_0,\theta_0)$ comes from an object of $\cX(S_0^\flat)$, then $(x',\theta)$ comes from its inverse image over $S^\flat$. Now $B_0$ is contained in the finite $R_0$-module $\Gamma(S'_0,\OO)$, so it is of finite type over $\mathbf Z$; the morphism $p_0$ is proper and surjective, and it satisfies \eqref{E} by \eqref{same}; and $\theta_0$ is a descent datum relative to $p_0$. Therefore we may replace $f$ by $p_0$ and \emph{suppose that $S$ is the spectrum of a ring $B$ of finite type over $\mathbf Z$ and that $f$ satisfies \eqref{E}, so that $S^\flat=S$.} Condition \eqref{E} is preserved by flat base change.
+
+Let $s\in S=\Spec B$, and let $R$ be the local ring of $S$ in $s$. Suppose that $(x',\theta)$ becomes effective over the completion $\widehat R$. The ring $B$ is excellent, so $R\to\widehat R$ is regular and $\widehat R$ is a filtered colimit of smooth $R$-algebras (Popescu \cite[Tag~07GC]{Stacks}). An object of $\cX(\widehat R)$ together with an isomorphism, compatible with the descent data, of its inverse image over $S'_{\widehat R}$ with that of $x'$, is defined over a smooth $R$-algebra, and then over a smooth $B_g$-algebra $D$ for some $g\in B$ which does not vanish in $s$; the image of $\Spec D$ in $S$ contains $s$, since it contains the image of the closed point of $\Spec\widehat R$. There is an \'etale morphism $T\to S$ whose image contains $s$ with an $S$-morphism $T\to\Spec D$ \cite[17.16.3]{EGAIV}. So $(x',\theta)$ is effective over $T$. Thus \emph{it suffices to prove effectivity over a complete noetherian local ring.}
+
+\section{Complete local rings}\label{complete}
+
+Let $R$ be a complete noetherian local ring with maximal ideal $\fm$ and residue field $k$, let $f\colon Y\to\Spec R$ be a proper surjective morphism which satisfies \eqref{E}, and let $(x',\theta)$ be an object of $\cX(Y)$ with a descent datum relative to $f$.
+
+\paragraph{The closed fibre.} $Y_0\to\Spec k$ is faithfully flat of finite presentation, and $\cX$ is a stack for the fppf topology. So the restriction of $(x',\theta)$ to $Y_0$ comes from an object $x_0$ of $\cX(k)$. We have an isomorphism $\varphi\colon x'|Y_0\simeq x_0|Y_0$ which transforms $\theta|Y_0\times_kY_0$ into the identity.
+
+\paragraph{Formal moduli.} If $k$ has characteristic different from $0$, let $\Lambda$ be a Cohen ring of $k$, and otherwise let $\Lambda=k$. There is a local homomorphism $\Lambda\to R$ which induces the identity of $k$ (EGA~$0_{\mathrm{IV}}$, 19.8.6), and we fix one. A deformation of $x_0$ to an artinian local $\Lambda$-algebra $A$ with residue field $k$ is an object $x$ of $\cX(A)$ with an isomorphism $x|k\simeq x_0$. By (R2) it has no automorphisms except the identity. So by (R3) the functor of the isomorphism classes of deformations transforms the fibre products $A\times_{A'}B$ with $A\to A'$ surjective into fibre products, and by (R4) and Schlessinger's criterion \cite[Theorem~2.11]{Schlessinger} it is prorepresented by a complete noetherian local $\Lambda$-algebra $D$ with residue field $k$. Let $\fm_D$ be its maximal ideal, $D_N=D/\fm_D^N$, and $\fx=(\fx_N)$, $\fx_N\in\cX(D_N)$, the universal deformation.
+
+\begin{lemma}\label{class}
+Let $V$ be a scheme over $R_n$ and $V_0=V\otimes_Rk$, let $x$ be an object of $\cX(V)$ and $\varphi\colon x|V_0\simeq x_0|V_0$ an isomorphism. There are a unique $\Lambda$-algebra homomorphism $h\colon D\to\Gamma(V,\OO_V)$ with $h(\fm_D)\subset\Gamma(V,\fm\OO_V)$, and a unique isomorphism $x\simeq h^*\fx$ which induces $\varphi$.
+\end{lemma}
+
+\begin{proof}
+Here $h^*\fx$ is the inverse image of $\fx_N$ for $N>n$, as $h(\fm_D)$ generates an ideal whose power $n+1$ is zero. By (R2) an isomorphism over $V$ is determined by its restriction to $V_0$, as $V_0\to V$ is a nilpotent immersion. Because of the uniqueness in the assertion we may suppose that $V=\Spec A$ is affine. The assertion holds for $n=0$. Let $n\geq1$, $I=\fm^nA$ and $A'=A/I$, and suppose that the assertion holds over $A'$, with $h'\colon D\to A'$, which factors through $D_N$ for some $N$. The ideal $I$ has square zero. Let
+\[
+E=A\times_{A'}D_N .
+\]
+The projection $E\to D_N$ is surjective with the kernel $I$. An element $(a,d)$ of $E$ acts on $I$ by the class of $a$ in $A/\fm A$, which is the class of $d$ in $k$. So $I$ is a $k$-vector space with $E$ acting through $E\to D_N\to k$, the ring $E$ is local with residue field $k$, and its maximal ideal $\fm_E$ is nilpotent, since $\fm_E^N\subset I$ and $\fm_EI=0$. Choose finitely many elements of $\fm_E$ which lift generators of the ideal $\fm_D$, and let $E_0$ be the $\Lambda$-subalgebra of $E$ which they generate. It is artinian, with residue field $k$, and $E_0\to D_N$ is surjective, so that $E=E_0+I$. For every $k$-subspace $I_\alpha$ of finite dimension of $I$ the ring $E_\alpha=E_0+I_\alpha$ is an artinian local $\Lambda$-algebra with residue field $k$, and $E$ is the filtered union of the $E_\alpha$.
+
+By (R3) the object $x$ over $A$ and the object $\fx_N$ over $D_N$, with the given isomorphism over $A'$, define an object $x_E$ over $E$. By (R1) it comes from an object $x_\alpha$ over some $E_\alpha$, which is a deformation of $x_0$. So there are a unique homomorphism $g\colon D\to E_\alpha$ and an isomorphism $x_\alpha\simeq g^*\fx$ of deformations. Over $D_N$ the object $x_\alpha$ gives $\fx_N$, so by uniqueness $g$ lifts the projection $D\to D_N$, and the isomorphism becomes the identity there. Hence $h\colon D\to E_\alpha\to A$ lifts $h'$, and the isomorphism $x\simeq h^*\fx$ induces the given one over $A'$, and $\varphi$ over $A/\fm A$. Conversely, let $h_1$ and $h_2$ be two homomorphisms with the properties of the lemma. By the assertion over $A'$ they lift $h'$. So they give homomorphisms $D\to E$, with values in one $E_\alpha$, and the isomorphisms over $A$ and over $D_N$ give an isomorphism of the two inverse images of $\fx$ over $E$, hence over some $E_\beta\supset E_\alpha$, which induces the identity of $x_0$. So the two homomorphisms are equal.
+\end{proof}
+
+\paragraph{Descent of the parameters.} By Lemma~\ref{class} the pairs $(x'|Y_n,\varphi)$ give a compatible system of homomorphisms $D\to\Gamma(Y_n,\OO)$, that is, a homomorphism $h'\colon D\to\varprojlim\Gamma(Y_n,\OO)=\Gamma(Y,\OO)$; the last equality holds by the theorem on formal functions, because $\Gamma(Y,\OO)$ is finite over the complete ring $R$. The isomorphism $\theta$ is compatible with the identity of $x_0$ over $Y_0\times_kY_0$. So by the uniqueness in Lemma~\ref{class} over $(Y\times_RY)_n$ the two inverse images of $h'$ in $\varprojlim\Gamma((Y\times_RY)_n,\OO)=\Gamma(Y\times_RY,\OO)$ are equal. By \eqref{E}, $h'$ has values in $R$. The elements of $h'(\fm_D)\subset R$ are zero in $\Gamma(Y_0,\OO)\neq0$, so they lie in $\fm$. We have a continuous homomorphism $h\colon D\to R$, the compatible system of the objects $x_n=h^*\fx$ of $\cX(R_n)$, and compatible isomorphisms $x'|Y_n\simeq x_n|Y_n$, by which $\theta$ corresponds to the identity.
+
+\paragraph{End of the proof.} Let $x\in\cX(R)$ be as in (R5), for $y=x'$. Let $Z$ be a scheme which is proper over $R$, and $z_1$, $z_2$ objects of $\cX(Z)$. A compatible system of isomorphisms over the $Z_n$ is a compatible system of sections of $\Isom_Z(z_1,z_2)$, a scheme which is separated and locally of finite type over $Z$. It comes from a unique section over $Z$ (EGA~III, 5.4.1). So the isomorphisms $x'|Y_n\simeq x|Y_n$ come from an isomorphism $x'\simeq x|Y$, and over $Z=Y\times_RY$ it transforms $\theta$ into the identity of $x$. So $(x',\theta)$ is effective. This completes the proof of Theorem~\ref{general}. \qed
+
+\section{Algebraization}\label{alg}
+
+\begin{proposition}\label{algprop}
+Let $R$ be a complete noetherian local ring and $(X_n)$ a compatible system of proper algebraic spaces over the rings $R_n$ (a proper formal algebraic space $\fX$ over $\Spf R$). Let $Y\to\Spec R$ be proper and surjective, and $X'$ an algebraic space which is proper over $Y$, with compatible isomorphisms $X'\otimes_RR_n\simeq X_n\times_{\Spec R_n}Y_n$. Then there is a proper algebraic space $X$ over $R$ with compatible isomorphisms $X\otimes_RR_n\simeq X_n$. It is unique up to a unique isomorphism, and flat over $R$ if the $X_n$ are flat over the $R_n$.
+\end{proposition}
+
+The nilpotent reduction is McQuillan's algebraization theorem \cite[Lemma~6.5, in Setup~6.1]{McQuillan}; its consistency hypothesis holds over the excellent ring $R$. His Lemma~6.7 is the related result for a proper modification. The argument below supplies the adaptation from an arbitrary proper surjective auxiliary base; it does not assume that its base change to $\fX$ is birational. EGA~III, Remark~5.4.6, posed the nilpotent-algebraization question.
+
+\begin{proof}
+We say that $\fX$ is algebraizable over a quotient $R/J$ if the system of the $X_n\otimes_RR/J$ comes from a proper algebraic space over $R/J$. This space is then unique up to a unique isomorphism, since a compatible system of morphisms modulo the powers of $\fm$ from a proper algebraic space to a separated one of finite type comes from a unique morphism \cite[Tag~0A4Z]{Stacks}. By noetherian induction we may suppose that $\fX$ is algebraizable over $R/J$ for every ideal $J\neq0$.
+
+(a) \emph{Suppose that $R$ is not reduced.} Let $J\ne0$ be a square-zero ideal contained in its nilradical. The induction hypothesis algebraizes $\fX\otimes_RR/J$. This formal space and $\fX$ have the same reduction. By \cite[Lemma~6.5]{McQuillan}, algebraizability is equivalent to algebraizability of that reduction, so $\fX$ is algebraizable. The hypothesis in Setup~6.1 of that source holds because $R$ is complete noetherian local, hence excellent.
+
+(b) \emph{Suppose that $R$ is reduced.} Put $S=\Spec R$. For every irreducible component of $S$ choose a closed point of the fibre of $Y$ over its generic point, and let $Z$ be the disjoint union of the closures of these points in $Y$, with their reduced structures. The morphism $Z\to S$ is proper and surjective, and finite and locally free over a dense open subscheme $U$ of $S$. So there is a $U$-admissible blowing up $S_1\to S$ such that the strict transform $Z_1$ of $Z$ is finite and locally free over $S_1$ \cite[Tag~0B49]{Stacks}; its rank is positive, since $U$ is dense in $S_1$. Let $P$ be the inverse image of $X'$ over $Z_1$. The two inverse images of $P$ over $Z_1\times_{S_1}Z_1$ are proper over $R$ and have the same completion, which comes from $\fX$. So they are isomorphic, and this is a descent datum on $P$ relative to $Z_1\to S_1$. It is effective \cite[Tag~0ADV]{Stacks}: there is a proper algebraic space $X_1$ over $S_1$ whose completion along the closed fibre over $R$ is the one of $\fX\times_{\Spf R}\widehat S_1$. Let $I$ be the ideal of the centre of the blowing up. If $I=R$, then $S_1=S$ and $X_1$ is the algebraization of $\fX$. Otherwise the open set $S\smallsetminus V(I)$, over which $S_1\to S$ is an isomorphism, is dense in $S$, so that $I^m\neq0$ for all $m$, and $\fX$ over $R/I^m$ is algebraizable by a proper algebraic space $X^{(m)}$. The $X^{(m)}$ form a formal algebraic space $W$ over $S$, which is adic over the formal completion $S_{/I}$ of $S$ along $V(I)$. The algebraic spaces $X_1\otimes_RR/I^m$ and $X^{(m)}\times_SS_1$ are proper over $R$, with the same completion along the closed fibre, so they are isomorphic; that is, the completion of $X_1$ along the fibre over $V(I)$ is the fibre product of $W$ and the completion $(S_1)_{/I}$ over $S_{/I}$. Now $(S_1)_{/I}\to S_{/I}$ is a formal modification, and so is its base change to $W$ \cite[Tags 0GDM, 0GDN]{Stacks}. The local rings of $S$ are excellent. By Artin's theorem on contractions in the precise form \cite[Tag~0GIB]{Stacks} there is a proper morphism $X_1\to X$ of algebraic spaces over $S$, an isomorphism over $S\smallsetminus V(I)$, which induces the formal modification just described, so that $W$ is the completion of $X$ along the fibre over $V(I)$. The algebraic space $X$ is separated over $S$ \cite[Tag~0GHF]{Stacks}, and the proper $S$-space $X_1$ maps onto it, since $S_1\to S$ is surjective; so $X$ is proper over $S$. As $X\otimes_RR/I^m=X^{(m)}$, we have $X\otimes_RR_n=X_n$ for all $n$.
+
+Finally, if the $X_n$ are flat over the $R_n$, then $X$ is flat over $R$ in the points of the closed fibre, by the local criterion of flatness, hence in a neighbourhood of the closed fibre, which is the whole of $X$.
+\end{proof}
+
+\paragraph{End of the proof of Proposition~\ref{rigid}.} We verify (R5) for rigid families. Let $(X_n)$ be a compatible system of rigid families over the $R_n$, and $X'$ a rigid family over $Y$ as in (R5). Let $X$ be the algebraic space of Proposition~\ref{algprop}. It is proper and flat over $R$, and the marked subspaces over the $R_n$ come from closed subspaces of $X$ \cite[Tag~08BG]{Stacks}, flat over $R$ by the local criterion. The points of $\Spec R$ over which the condition on vector fields holds form an open set, which contains the closed point. \qed
+
+\section{Families which are constant along the fibres; pairs}
+
+\paragraph{Proof of Corollary~\ref{constant}.} Let $f\colon S'\to S$ be proper, $S$ locally noetherian and $f_*\OO_{S'}=\OO_S$. Then $f$ is surjective and its fibres are geometrically connected. Let $\cX$ be a stack with the properties (R1) to (R5), and $x'$ an object of $\cX(S')$ such that $x'|S'_s$ comes from $\cX(\kappa(s))$ for all $s\in S$. Put $H=\Isom_{S''}(\pr_1^*x',\pr_2^*x')$, a separated unramified scheme over $S''$; its restriction to the diagonal has the identity as a section. We use that two sections of a separated unramified scheme over $S''$, or over a scheme obtained from $S''$ by base change $T\to S$, are equal if they are equal over the diagonal. Indeed the set where they agree is open and closed, it contains the diagonal, and the fibres of $S''\to S$ are geometrically connected; as the subscheme where they agree is open and contains all points, it is everything.
+
+Over $S''_s$ there is the canonical section $\theta_s$ of $H$ given by $x'|S'_s\simeq x_s|S'_s$. It is the only one which is the identity over the diagonal. Let $C\subset H$ be the union of the sets $\theta_s(S''_s)$. Let $s\in S$ and let $R$ be the completion of $\OO_{S,s}$. We put $Y=S'\times_S\Spec R$, so that $\Gamma(Y,\OO)=R$, and proceed as in Section~\ref{complete}: the isomorphism $x'|Y_0\simeq x_s|Y_0$ gives a homomorphism $D\to\Gamma(Y,\OO)=R$, hence objects $x_n$ of $\cX(R_n)$ with isomorphisms $x'|Y_n\simeq x_n|Y_n$, then an object $x$ of $\cX(R)$ by (R5) and an isomorphism $x'|Y\simeq x|Y$. So there is a section $\hat\theta$ of $H$ over $Y\times_RY$ which is the identity over the diagonal. By uniqueness on the fibres the inverse image of $C$ in $H\times_S\Spec R$ is the image of $\hat\theta$, which is open, and isomorphic to $Y\times_RY$ with the induced structure. As $\Spec R\to\Spec\OO_{S,s}$ is faithfully flat and quasi-compact, the inverse image of $C$ in $H\times_S\Spec\OO_{S,s}$ is open, and it is the image of a section. The section extends over a neighbourhood of $s$, with the same property on the diagonal. By uniqueness these sections agree and define a section $\theta$ of $H$ over $S''$, and the cocycle condition holds, by the same argument for the fibres of $S'''\to S$. So $x'$ has a descent datum relative to $f$, and by Theorem~\ref{general} it comes from $\cX(S)$, as \eqref{E} is satisfied. Let $x$, $y$ be objects of $\cX(S)$. The two inverse images over $S''$ of an isomorphism $x|S'\simeq y|S'$ are sections of $\Isom(x,y)$ over $S''$ which agree over the diagonal; so they are equal, and the isomorphism comes from an isomorphism over $S$.
+
+For abelian schemes $A'$ over $S'$, with $A'|S'_s$ coming from an abelian variety over $\kappa(s)$, we have a descent datum on the rigid family $(A',0)$; it is an isomorphism of abelian schemes, because it respects the zero sections. Corollary~\ref{abelian} gives the assertion; homomorphisms descend by the argument just given, for $\Hom_S(A,B)$. \qed
+
+\begin{remark}\label{pairs}
+\emph{Pairs.} Let $\cX(T)$ be the groupoid of the pairs $(X,\lambda)$, where $X$ is an algebraic space, proper, flat and of finite presentation over $T$, and $\lambda$ is a section over $T$ of the Picard functor $\Pic_{X/T}$, such that for every geometric point $t$ of $T$ the only global functions on $X_t$ are the constants and the group of automorphisms of $(X_t,\lambda_t)$ is unramified. Theorem~\ref{main} and Corollary~\ref{constant} hold for these pairs. The fibrewise hypothesis on global functions gives $\OO_V\simeq(f_V)_*\OO_{X_V}$ after every base change $V\to T$ \cite[Tag~0E6B]{Stacks}, where $f\colon X\to T$. Hence $\Pic_{X/T}$ is an algebraic space \cite[Tag~0D2C]{Stacks}, locally of finite presentation over $T$, since it is compatible with filtered limits of rings. So (R1), (R3) and (R4) follow from the same properties of the stack of the spaces $X$, since algebraic spaces have the property (R3) \cite[Tag~0CXP]{Stacks} and the vector space $H^1(X_0,\OO)$ has finite dimension. The sheaf $\Isom_T((X,\lambda),(Y,\mu))$ is the kernel of two sections of a Picard functor over the separated algebraic space $\Isom_T(X,Y)$; so it is locally of finite presentation, separated and unramified over $T$, and a scheme, as above. In (R5) the algebraic space $X$ exists by Proposition~\ref{algprop}, and the $\lambda_n\in\Pic_{X/R}(R_n)$ come from an element of $\Pic_{X/R}(R)$, since a compatible system of points of an algebraic space, locally of finite type over $R$, with values in the $R_n$ comes from a point with values in $R$ \cite[Tag~07X8]{Stacks}. This is the statement of the last remark of PDF page 45 for fibres on which the global functions are constant, with the invertible sheaf taken up to isomorphisms and up to the base; scalars act on invertible sheaves, so some convention is needed there. The additional hypotheses needed for the componentwise projectivity in part d) of PDF page 45 are retained in Corollary~\ref{projectivity} below.
+\end{remark}
+
+
+\begin{corollary}[Projectivity over the components]\label{projectivity}
+Let $R$ be a complete noetherian local ring with residue field $k$, and let $X/R$ be a rigid family obtained by Theorem~\ref{main}. Put $X_n=X\otimes_RR_n$. Suppose that $H^0(X_0,\OO_{X_0})=k$ and that the identity components $\Pic^0_{X_n/R_n}$ are flat and compatible under reduction. Suppose also that there are a proper surjective morphism $Y\to\Spec R$ and a projective $Y$-scheme $Q$ with compatible isomorphisms
+\[
+Q\otimes_RR_n\simeq X_n\times_{\Spec R_n}Y_n.
+\]
+Then there is a finite \'etale surjective morphism $\Spec R^{\dagger}\to\Spec R$ such that $X_{R^{\dagger}}$ is a scheme and its restriction to every reduced irreducible component of $\Spec R^{\dagger}$ is projective. Projectivity of the whole $X_{R^{\dagger}}$ is not asserted.
+\end{corollary}
+
+\begin{proof}
+Choose a closed point of $Y_0$ with finite residue extension $k'/k$. The space $X_0\times_k k'$ is projective. The norm of an ample invertible sheaf along the finite locally free morphism $X_0\times_k k'\to X_0$ is ample, so $X_0$ is a projective scheme. Each $X_n$ is a nilpotent thickening of a scheme, hence is a scheme \cite[Tag~05ZR]{Stacks}; thus the completion $\fX$ is a proper flat formal scheme. Apply the projectivity criterion of \cite[H037.39, with the ample-class construction H037.114]{H037}, whose hypotheses are exactly the flat compatible Picard identity components and the constant global functions imposed here. Its proper-cover implication gives a finite \'etale $R^{\dagger}/R$ over whose reduced base components $\fX$ is projectively algebraizable. The scheme-algebraization conclusion of that criterion uses \cite[H037.35]{H037} and includes the nilpotent thickenings. The resulting proper $R^{\dagger}$-scheme and $X_{R^{\dagger}}$ have isomorphic completions, so formal full faithfulness \cite[Tag~0A4Z]{Stacks} identifies them. This proves both conclusions.
+\end{proof}
+
+\section{$p$-divisible groups}\label{sec:bt}
+
+We prove Theorem~\ref{bt}. The algebra $\cB$ is contained in the coherent algebra $f_*\OO_{S'}$, so $S^\flat$ is noetherian. The morphism $S'\to S^\flat$ is proper and surjective, it satisfies \eqref{E}, and it has the same descent data, by \eqref{same}. So we may suppose that $f$ satisfies \eqref{E}, and $S^\flat=S$. Condition \eqref{E} is preserved by flat base change.
+
+\paragraph{Finite locally free schemes.} For locally free $\OO_S$-modules $M$, $N$ of finite rank the sequence
+\[
+\Hom(M,N)\longrightarrow\Hom(M_{S'},N_{S'})\rightrightarrows\Hom(M_{S''},N_{S''})
+\]
+is exact: tensor \eqref{E} with $\mathcal Hom(M,N)$. Identities between homomorphisms over $S$ may be verified over $S'$. So homomorphisms of finite locally free group schemes, and of $p$-divisible groups, descend, over $S$ and over every flat $S$-scheme. If a homomorphism $M\to N$ becomes surjective, or bijective, over $S'$, it is so, since $f$ is surjective.
+
+Let $(G',\theta)$ be a $p$-divisible group over $S'$ with a descent datum, and $G'_n=G'[p^n]$. Suppose that for every $n$ the finite locally free group scheme $G'_n$ with its datum comes from a finite locally free group scheme $G_n$ over $S$. Then the homomorphisms $G'_n\to G'_{n+1}$ and $p\colon G'_{n+1}\to G'_n$ descend, and the $G_n$ form a $p$-divisible group over $S$, which induces $(G',\theta)$. Indeed $p\colon G_{n+1}\to G_n$ is flat and surjective by the criterion by fibres, and $p^n\colon G_{n+1}\to G_{n+1}$ is composed of the flat surjection $G_{n+1}\to G_1$ and the closed immersion $G_1\to G_{n+1}$. So the kernel of $p\colon G_{n+1}\to G_n$ and the kernel of $p^n$ in $G_{n+1}$ are finite and locally free, and the homomorphisms of $G_1$ and $G_n$ to these kernels are isomorphisms, as they are so over $S'$. So the question is whether every $G'_n$ is effective in this sense, and this is local for the Zariski topology on $S$.
+
+Let $s\in S$, $R=\OO_{S,s}$, and suppose that $G'_n$ is effective over $\widehat R$. By what was said on homomorphisms over $\widehat R\otimes_R\widehat R$, the group scheme over $\widehat R$ has a descent datum relative to $R\to\widehat R$, compatible with $\theta$. As it is affine, it descends, and $G'_n$ is effective over $R$, hence over an open neighbourhood of $s$. So \emph{it suffices to prove Theorem~\ref{bt} for a complete noetherian local ring $R$} with residue field $k$ and maximal ideal $\fm$ and a proper surjective morphism $f\colon Y\to\Spec R$ with \eqref{E}. If $k$ has a characteristic different from $p$, then $p$ is invertible in $R$, the $G'_n$ are finite and \'etale, and $f$ is a morphism of effective descent for such schemes \cite[IX, 4.12]{SGA1}. Let $k$ have characteristic $p$, and let $\Lambda$ be a Cohen ring of $k$ with a homomorphism $\Lambda\to R$ as in Section~\ref{complete}.
+
+\paragraph{Formal moduli.} Over the closed fibre, $(G',\theta)$ comes from a $p$-divisible group $G_0$ over $k$, with $\varphi\colon G'|Y_0\simeq G_0\times_kY_0$, as $Y_0\to\Spec k$ is faithfully flat and quasi-compact. Let $T\to T'$ be a closed immersion of affine schemes with the ideal $J$, $K\supset J$ an ideal on $T'$ with $JK=0$ and $p\in K$, which is nilpotent, and $T_0\subset T$ its closed subscheme. By Grothendieck (\cite[Th\'eor\`eme~4.4, Corollaire~4.7]{Illusie}) every $p$-divisible group $H$ over $T$ can be lifted to $T'$, the liftings form a principal homogeneous space under $t_{H_0}\otimes t_{H_0^*}\otimes J$, where $H_0=H|T_0$ and $t$ is the tangent space, and they have no automorphisms which induce the identity. So the deformations of $G_0$ over artinian local $\Lambda$-algebras with residue field $k$ are prorepresented by $D=\Lambda[[z_1,\dots,z_N]]$, $N=\dim t_{G_0}\otimes t_{G_0^*}$ (\cite[Corollaire~4.8]{Illusie} for perfect $k$; in general by Schlessinger's criterion \cite[Theorem~2.11]{Schlessinger}), with a universal formal $p$-divisible group $\fx$ and a bijective Kodaira--Spencer map $\kappa\colon\bigoplus k\,\partial/\partial z_i\to t_{G_0}\otimes t_{G_0^*}$.
+
+Lemma~\ref{class} holds for $p$-divisible groups $x$ over schemes $V$ over $R_n$ with $\varphi\colon x|V_0\simeq G_0\times_kV_0$. The proof is different, since $p$-divisible groups are not of finite presentation. Isomorphisms are determined by their restrictions to $V_0$, and we may suppose that $V=\Spec A$ is affine and that the assertion holds over $A'=A/I$, $I=\fm^nA$, with $h'\colon D\to A'$. Let $h\colon D\to A$ be a homomorphism which lifts $h'$. Then $h^*\fx$ and $x$ are liftings of $x|A'$, and they differ by an element of $t_{G_0}\otimes t_{G_0^*}\otimes_kI$ (with $J=I$ and $K=\fm A$). If the $h(z_i)$ are changed by $\varepsilon_i\in I$, this element changes by $\sum\kappa(\partial/\partial z_i)\otimes\varepsilon_i$. So there is exactly one choice of $h$ for which $h^*\fx$ and $x$ are isomorphic liftings.
+
+As in Section~\ref{complete} we obtain a continuous homomorphism $D\to R$, hence $p$-divisible groups over the rings $R_n$, compatible with each other, and isomorphisms of their inverse images over $Y_n$ with $G'|Y_n$, by which $\theta$ corresponds to the identity. As $R$ is complete, the finite locally free $R_n$-algebras of the groups of points of order $p^i$ are the reductions of finite locally free $R$-algebras, and we have a $p$-divisible group $G$ over $R$. For every $i$ the isomorphisms $G[p^i]\times Y_n\simeq G'_i|Y_n$ come from an isomorphism $G[p^i]\times_{\Spec R}Y\simeq G'_i$, since $Y$ is proper over $R$ (EGA~III, 5.1.4), and it transforms the canonical descent datum into $\theta$, as $Y\times_RY$ is proper over $R$, too. So $(G',\theta)$ is effective. This proves Theorem~\ref{bt}.
+
+\paragraph{Proof of Corollary~\ref{btcrit}.} Suppose that \eqref{E} is exact at the points of residue characteristic $p$. Then $S^\flat\to S$ is an isomorphism over an open neighbourhood $V$ of these points, and $S=V\cup S[1/p]$. Over $V$ we apply the theorem. Over $S[1/p]$ the $p$-divisible groups are systems of finite \'etale schemes, and these are the same over $S[1/p]$ and $S^\flat[1/p]$.
+
+Conversely, let $f$ be a morphism of effective descent for $p$-divisible groups, $s\in S$ a point of residue characteristic $p$, $R=\OO_{S,s}$ with maximal ideal $\fm$, and $B=\cB_s$, a local ring which is finite over $R$, with radicial spectrum over $\Spec R$. For a unit $u$ of a ring let $G_u$ be the $p$-divisible group of $[\mathbf Z\to\mathbf G_m,\ 1\mapsto u]$. Over a local ring $T$, an extension of $\mathbf Q_p/\mathbf Z_p$ by $\mu_{p^\infty}$ has a class in $\varprojlim_nT^*/(T^*)^{p^n}$, by the extensions of $\mathbf Z/p^n$ by $\mu_{p^n}$ which it contains; that of $G_u$ is $u$. We use that $(1+\mathfrak n)^{p^n}\subset1+\mathfrak n^{n+1}$ for the maximal ideal $\mathfrak n$ of a local ring of residue characteristic $p$.
+
+Suppose that $R\to B$ is not injective, and let $a\ne0$ be in the kernel; it is nilpotent. The groups $G_{1+a}$ and $G_1$ have the same inverse image over a neighbourhood of the fibre of $S'$, with the same descent datum. If the identity came from an isomorphism over $R$, it would be one of extensions: there is no homomorphism $\mu_{p^\infty}\to\mathbf Q_p/\mathbf Z_p$ except $0$, since the algebra of $\mu_{p^n}$ over $R$ is local, and the induced automorphisms of $\mu_{p^\infty}$ and $\mathbf Q_p/\mathbf Z_p$ lie in $\mathbf Z_p^*$ and are $1$ over $S'$, so they are $1$. Thus $1+a\in(R^*)^{p^n}$, hence $1+a\in(1+\fm)^{p^n}$ for all $n$, and $a\in\bigcap_n\fm^{n+1}=0$, a contradiction.
+
+So $R\subset B$. Suppose that $B\ne R$, and let $k\subset\kappa$ be the residue fields. Let $b\in B$ be an element whose class $\bar b$ in $\kappa$ is not in $k$, if there is one, and put $u=b$; otherwise let $b\in B\smallsetminus R$ be in the maximal ideal of $B$, and put $u=1+b$. The identity is a descent datum on the inverse image of $G_u$ over $S'$, locally around $s$. If it comes from a $p$-divisible group $G$ over $R$, then $G\otimes_RB\simeq G_u$ by Theorem~\ref{bt}, and $G$ over $\widehat R$ is an extension of $\mathbf Q_p/\mathbf Z_p$ by $\mu_{p^\infty}$: its \'etale part and the dual of its connected part are constant, as they are so over the local ring $\widehat B=B\otimes_R\widehat R$, whose spectrum is radicial over $\Spec\widehat R$. So there are $\alpha\in\mathbf Z_p^*$ and, for every $n$, an integer $a_n$ with $a_n\equiv\alpha$ modulo $p^n$ such that $u^{a_n}=r_nw_n^{p^n}$ with $r_n\in\widehat R^*$ and $w_n\in\widehat B^*$. In the first case we consider this in $\kappa$ for an $n$ with $\kappa^{p^n}\subset k$, and find $\bar b^{\,a_n}\in k$ and $\bar b^{\,p^n}\in k$, so $\bar b\in k$, a contradiction. In the second case $\kappa=k$ and we may suppose that $w_n$, and then also $r_n$, has the class $1$ in $k$. As $w_n^{p^n}$ tends to $1$ and $u^{a_n}$ to $u^\alpha$, the limit $u^\alpha$ of the $r_n$ lies in $1+\fm\widehat R$, since $\widehat R$ is closed in $\widehat B$, and so does $u$. Thus $b\in\widehat R\cap B=R$, a contradiction. \qed
+
+\paragraph{Homomorphisms: Corollaire 3.} Let $f$ be a proper morphism of noetherian schemes with $\OO_S\to f_*\OO_{S'}$ injective. Then homomorphisms of $p$-divisible groups descend. Indeed, a homomorphism over $S'$ with equal inverse images on $S''$ comes from $S^\flat$, where \eqref{E} holds. The finite epimorphism $S^\flat\to S$ is a composition of finitely many finite effective epimorphisms \cite[Proposition~2.3.2]{RRZ}, all of them radicial. For such a $T\to S$ the diagonal of $T\times_ST$ is defined by a nilpotent ideal, and a homomorphism $h$ over $T$ has two inverse images over $T\times_ST$ which agree on the diagonal. They are equal: it is enough to see this over the rings $A/\fm_A^n$ for the local rings $A$ of $T\times_ST$ with maximal ideals $\fm_A$, where it is clear if $p$ is invertible, and a lemma of Katz otherwise \cite[Lemma~1.1.3]{Katz}. So $h$ descends, by \eqref{E} for $T\to S$.
+
+\section{Extension of abelian schemes}\label{sec:ext}
+
+\begin{proposition}\label{ff}
+Let $S$ be locally noetherian, and let $U\subset S$ be an open subscheme which meets every connected component of $S$, such that the points of $S\smallsetminus U$ have residue characteristic $p$. Let $A$, $B$ be abelian schemes over $S$ and $u\colon A[p^\infty]\to B[p^\infty]$ a homomorphism which comes from a homomorphism $A\to B$ over $U$. Then it comes from a unique homomorphism $A\to B$.
+\end{proposition}
+
+\begin{proof}
+(a) Over any base a homomorphism $v\colon A\to B$ is determined by $v[p^\infty]$. Over a field this holds because $\Hom(A,B)$ is a finitely generated torsion-free group and $v$ is divisible by all $p^n$ if $v[p^\infty]=0$. In general the set where two sections of the separated unramified scheme $\Hom_S(A,B)$ agree is open and closed.
+
+(b) Let $s\in S$ be a point of residue characteristic $p$ such that $u$ comes from a homomorphism over the residue field of $s$. Then it does so over a neighbourhood of $s$. Indeed, let $R=\OO_{S,s}$. By Serre and Tate the homomorphism lifts to compatible homomorphisms over the $R_n$ which induce $u$, and these come from a homomorphism $\hat v$ over $\widehat R$, with $\hat v[p^i]=u$ for all $i$. The two inverse images of $\hat v$ over $\widehat R\otimes_R\widehat R$ are equal by (a), and $\hat v$ comes from a homomorphism over $R$, which extends to an affine neighbourhood $V$ of $s$. We may suppose that the associated points of $V$ are generizations of $s$. Then $\Gamma(V,\OO)\to R$ is injective, and $v[p^i]=u$ holds over $V$ for all $i$, because it holds over $R$.
+
+(c) Let $Z$ be the set of the points $s$ such that $u$ comes from a homomorphism over the residue field of $s$; by (a) and flat descent this may be verified over an extension of the residue field. It contains $U$, and it is open by (b). It is stable under specialization: let $x\in Z$ and $s\in\overline{\{x\}}$, $s\notin U$. There are a discrete valuation ring $V$ and a morphism $\Spec V\to S$ which maps the generic point to $x$ and the closed point to $s$ \cite[Tag~054F]{Stacks}. The homomorphism over the field of fractions of $V$ extends to $V$ by the N\'eron property \cite[IX, Corollary~2.2.9, last assertion]{SGA7}, and induces $u$ there, since the groups of points of order $p^i$ are flat. So $s\in Z$. Hence $Z$ is open and closed, and it is equal to $S$. By (b) and (a) the assertion follows.
+\end{proof}
+
+\paragraph{Proof of Theorem~\ref{extension}.} Let $(A_U,M,\varphi)$ be a triple and $A'$ an extension of its inverse image over $S'$. Let $c\colon\pr_1^*A'[p^\infty]\simeq\pr_2^*A'[p^\infty]$ be the isomorphism over $S''$ given by $M$. Over the inverse image of $U$ it comes from an isomorphism of abelian schemes. We show that it does so on all geometric fibres. Let $t$ be a geometric point of $T$, $R$ the strict localization of $S$ in $t$, $k$ its residue field, $Y=S'\times_S\Spec R$ and $Y_1,\dots,Y_r$ the connected components of $Y$. They are proper over the henselian ring $R$, so their fibres over $k$ are connected (EGA~IV, 18.5.19). As $k$ is separably closed, the fibres of the $Y_i\times_RY_j$ over $k$ are connected, and so are the $Y_i\times_RY_j$, since they are proper over $R$. As $f^{-1}(U)$ is dense in $S'$ and $R$ is flat over $S$, every $Y_i$ meets the inverse image of $U$. The images $F_i$ of the $Y_i\times_SU$ in $U_R=\Spec R\times_SU$ are closed and not empty. They cover $U_R$, since $f$ is surjective. As $U_R$ is connected, for any two indices $i$, $j$ there is a sequence $i=i_0,i_1,\dots,i_m=j$, $m\geq1$, such that $F_{i_{l-1}}\cap F_{i_l}\neq\emptyset$ for all $l$, that is, such that $U$ meets $Y_{i_{l-1}}\times_RY_{i_l}$. By Proposition~\ref{ff}, $c$ comes from an isomorphism of abelian schemes over these products. Now let $(y,y')$ be a point of $Y_i\times_RY_j$ over the closed point of $\Spec R$, with values in an algebraically closed field $K$. Choose $K$-valued points $y_l$ of the fibres of the $Y_{i_l}$ over $k$, with $y_0=y$ and $y_m=y'$. The isomorphism $c$ in $(y,y')$ is composed of the isomorphisms $c$ in the points $(y_{l-1},y_l)$, so it comes from an isomorphism of abelian varieties.
+
+By (b) and (a) of the proof of Proposition~\ref{ff}, applied over $S''$, the isomorphism $c$ comes from a unique isomorphism $\theta\colon\pr_1^*A'\simeq\pr_2^*A'$, and $\theta$ is a descent datum. The morphism $f$ is of finite presentation and surjective. By Corollary~\ref{abelian}, $(A',\theta)$ comes from an abelian scheme $A^\flat$ over $S^\flat$. The isomorphisms of $A'$ with $A_U$ over $f^{-1}(U)$ and of $A'[p^\infty]$ with $M$ over $S'$ respect the descent data, so they come from isomorphisms over $S^\flat\times_SU$ and over $S^\flat$: homomorphisms of abelian schemes, and of $p$-divisible groups, descend along $p\colon S'\to S^\flat$ (Proposition~\ref{full} and Section~\ref{sec:bt}). Thus $A^\flat$ is an extension of the inverse image of the triple over $S^\flat$.
+
+Extensions of a triple over $S$ are unique up to a unique isomorphism by Proposition~\ref{ff}, since $U$ is dense in $S$. So we may suppose that $S$ is affine and noetherian. Then $S^\flat\to S$ is finite, radicial and surjective, and $\OO_S\to\cB$ is injective. It is composed of finitely many finite effective epimorphisms $S^\flat=S_0\to S_1\to\dots\to S_m=S$ \cite[Proposition~2.3.2]{RRZ}, all of them radicial and surjective. Suppose that $A_i$ is an extension of the inverse image of the triple over $S_i$. The projections of $\Sigma=S_i\times_{S_{i+1}}S_i$ to $S_i$ are universal homeomorphisms, so $U$ meets every connected component of $\Sigma$. The two inverse images of $A_i$ over $\Sigma$ are extensions of the same triple. By Proposition~\ref{ff} they are isomorphic by a unique isomorphism, and this is a descent datum relative to $S_i\to S_{i+1}$. By Corollary~\ref{crit} it is effective, and the abelian scheme $A_{i+1}$ obtained is an extension of the inverse image of the triple over $S_{i+1}$, as before. \qed
+
+\paragraph{Proof of Corollary~\ref{good}.} The functor is fully faithful by Proposition~\ref{ff}, as $U$ is dense. Let a triple be given, and let $\widetilde S\to S$ be the normalization; it is finite, $\OO_S\to\OO_{\widetilde S}$ is injective, and the inverse image of $U$ is dense in $\widetilde S$. The inverse image of $A_U$ extends to an abelian scheme $\widetilde A$ over $\widetilde S$ by \cite[Corollary~6.12]{KP}, and the isomorphism of $\widetilde A[p^\infty]$ with the inverse image of $M$ extends by the theorem of de Jong and Tate \cite[Theorem~6.3]{KP}. So the theorem applies. \qed
+
+\begin{remark}\label{reduced}
+In Corollary~\ref{good} the scheme $S$ has to be reduced. Let $S$ be the spectrum of $\mathbf Z_5[\varepsilon]$, $\varepsilon^2=0$, $U$ the complement of the closed point, $E$ the elliptic curve $y^2=x^3+x+1$ over $\mathbf Z_5$, of discriminant $-496$, $M=E[5^\infty]\times S$ and $A_U$ the elliptic curve $y^2=x^3+x+1+\varepsilon$. As $5$ is invertible on $U$, there is an isomorphism $M|U\simeq A_U[5^\infty]$ which is the identity for $\varepsilon=0$. If $A$ were an extension, it would be $E$ for $\varepsilon=0$, hence $E$ over the rings $\mathbf Z/5^n[\varepsilon]$ by the theorem of Serre and Tate, hence $E$ over $\mathbf Z_5[\varepsilon]$. But the $j$-invariant of $A_U$ is $6912/(31+54\varepsilon)$. (Run RESEARCH\_SA15, by GPT-6 Astra.)
+\end{remark}
+
+\begin{lemma}[A smooth nilpotent algebraization]\label{smooth-nilpotent-algebraization}
+Let $B$ be a noetherian ring complete for an ideal $I$, let
+$J\subset B$ be nilpotent, and let $X_0$ be a proper smooth
+$B/J$-scheme. A proper smooth adic formal scheme $\mathfrak X$
+over $\operatorname{Spf}B$, together with an identification
+$\mathfrak X\bmod J\simeq\widehat X_0$, is the completion of a
+proper smooth $B$-scheme $X$ with the specified reduction $X_0$.
+The algebraization, together with its formal identification, is
+unique up to unique isomorphism.
+\end{lemma}
+
+\begin{proof}
+Induction on the powers of $J$ reduces existence to $J^2=0$.
+Put $B_0=B/J$ and
+\[
+ \mathcal F=
+ \mathcal Hom_{\mathcal O_{X_0}}
+   (\Omega^1_{X_0/B_0},\mathcal O_{X_0})
+   \otimes_{B_0}J.
+\]
+The obstruction to a smooth lifting of $X_0$ to $B$ lies in
+$H^2(X_0,\mathcal F)$; if it vanishes, lifting classes form a
+torsor under $H^1(X_0,\mathcal F)$, with automorphisms inducing
+the identity on $X_0$ given by $H^0(X_0,\mathcal F)$
+\cite[Tags~08V5 and 08R5]{Stacks}. These descriptions may also
+be obtained by choosing smooth lifts of a finite affine cover
+and comparing them on its affine intersections. The same
+construction on the completed cover gives the corresponding
+formal obstruction, torsor and automorphism groups with
+$\widehat{\mathcal F}$ in place of $\mathcal F$.
+
+Proper formal functions gives
+\[
+ H^q(X_0,\mathcal F)\simeq
+ H^q(\widehat X_0,\widehat{\mathcal F}),\qquad q=0,1,2.
+\]
+Indeed, the groups on the left are finite modules over the
+complete ring $B_0$, and the systems
+$H^q(X_0,\mathcal F/I^n\mathcal F)$ are Mittag--Leffler
+\cite[Tags~08AY and 08AZ]{Stacks}. Computing with the finite
+affine cover therefore identifies the cohomology on the right
+with the inverse limits in formal functions. The kernel at
+level $B/I^n$ involves $J/(J\cap I^n)$; Artin--Rees makes the
+filtrations $J\cap I^n$ and $I^nJ$ cofinal, so they give the
+same completed coefficient sheaf used above.
+This argument does not require $B/I$ to be artinian.
+
+The given formal lift kills the image of the obstruction,
+so the obstruction is zero. Choose an algebraic smooth lift.
+Its completion differs from $\mathfrak X$ by a formal
+$H^1$-class; the displayed comparison lifts that class
+algebraically and hence adjusts the lift to have the specified
+completion. Properness is invariant under the nilpotent base
+thickening. Repeating this argument for successive powers of
+$J$ proves existence. Uniqueness with the formal identification
+follows from formal full faithfulness
+\cite[Tag~0A4Z]{Stacks}.
+\end{proof}
+
+
+\begin{proposition}[The nilpotent compatibility criterion]\label{nilpotent-criterion}
+Let $S$ be locally noetherian, let $T\subset V(p)$ be closed,
+put $U=S\setminus T$, and let $S_0\hookrightarrow S$ be a
+nilpotent closed immersion. Fix a triple $(A_U,M,\varphi)$
+and a specified extension $A_0/S_0$ of its reduction.
+For an affine open $V=\Spec R\subset S$, choose an ideal
+$I\supset(p)$ with $V(I)=T\cap V$, and put
+\[
+ \widehat V=\Spec\widehat R_I,\qquad
+ \widehat U=\widehat V\times_SU.
+\]
+There is a unique abelian scheme $\widehat A/\widehat V$,
+up to unique isomorphism respecting the identifications,
+whose reduction on $S_0\times_S\widehat V$ is the specified
+$A_0$ and whose $p$-divisible group is the given $M_{\widehat V}$,
+with these identifications compatible over $S_0\times_S\widehat V$.
+An extension of the triple to $S$ inducing the specified
+$A_0$ exists if and only if, on an affine covering of $S$,
+there are isomorphisms
+\[
+ \widehat A|_{\widehat U}\simeq A_U|_{\widehat U}
+\]
+which respect both the specified reduction and $\varphi$.
+Such an extension is unique up to a unique isomorphism
+respecting all the data.
+\end{proposition}
+
+\begin{proof}
+For uniqueness, the canonical isomorphism of the BT groups
+of two extensions is algebraic over $U$. At every point of
+$T$ it is algebraic on the residue field, since both extensions
+induce the specified $A_0$ and $S_0\hookrightarrow S$ is
+nilpotent. Parts (a) and (b) of the proof of
+Proposition~\ref{ff} therefore give a unique isomorphism,
+locally and then globally. In particular existence is local
+for the Zariski topology, and we may suppose that $S=\Spec R$.
+
+Let $N\subset R$ define $S_0$, put $B=\widehat R_I$ and
+$J=NB$. For every $n\geq1$, the prime $p$ is nilpotent in
+$B/I^nB$, and the image of $J$ is a nilpotent ideal.
+Serre--Tate theory
+\cite[Theorem~1.2.1, p.~143]{Katz}, applied to the specified
+$A_0$ over $B/(J+I^nB)$ and the given BT group over $B/I^nB$,
+gives compatible abelian schemes over these quotients.
+Their reduction modulo $J$ is the completion of
+$A_0\times_{S_0}\Spec(B/J)$.
+Lemma~\ref{smooth-nilpotent-algebraization} algebraizes the
+resulting formal smooth proper scheme over $B$.
+Its multiplication, inverse and zero section algebraize by
+formal full faithfulness \cite[Tag~0A4Z]{Stacks}; the group
+identities hold by uniqueness. Its geometric fibres are
+the abelian varieties of the specified reduction, so it is
+an abelian scheme $\widehat A$.
+For each $r$, the formal comparison of its $p^r$-torsion with
+$M[p^r]$ algebraizes by the same formal full faithfulness.
+These comparisons respect the group laws and are compatible
+as $r$ varies, again by uniqueness. Serre--Tate uniqueness
+on all the quotients, followed by formal full faithfulness,
+also proves the stated uniqueness of $\widehat A$.
+This construction uses completeness for $I$; it does not
+assume that $R$ or $B$ is local or excellent.
+
+Necessity of the overlap condition follows by completing an
+extension. To prove sufficiency, suppose the required overlap
+isomorphism is given. The map $R\to B$ is flat and
+$B/IB=R/I$, so the affine gluing theorem of
+Moret--Bailly applies
+\cite[0.3 and Theorem~1.1, case \textup{(AFF)}]{MoretBailly}.
+We explain why affine gluing suffices here.
+
+Choose a finite affine open covering $(W_{0j})$ of the
+separated scheme $A_0$. Each $W_{0j}\to S_0$ is affine.
+The corresponding open subschemes $W_{Uj}$ of $A_U$ and
+$\widehat W_j$ of $\widehat A$ are affine over $U$ and
+$\widehat V$, respectively: their reductions are the
+corresponding base changes of $W_{0j}$, and affineness is
+invariant under nilpotent thickenings
+\cite[Tag~06AD]{Stacks}.
+The overlap isomorphism identifies these opens, because
+its reduction is the specified comparison with $A_0$.
+Affine gluing therefore gives an affine $S$-scheme $W_j$
+from each pair $(W_{Uj},\widehat W_j)$.
+
+Since $A_0$ is separated, the pairwise and higher intersections
+of its affine opens are affine. Apply the same construction
+to these intersections. Full faithfulness in the gluing
+theorem gives their inclusion maps and all the gluing
+identities. The maps are open immersions, as this can be
+checked after the faithfully flat quasi-compact covering
+\[
+ U\amalg\Spec B\longrightarrow\Spec R.
+\]
+This is a covering because $\Spec B$ contains the full closed
+fibre $V(I)$ and $U$ contains its complement.
+The schemes $W_j$ consequently glue to a scheme $A/S$
+whose inverse images are $A_U$ and $\widehat A$ with the
+given comparison. This construction also identifies its
+reduction with the specified $A_0$.
+
+Full faithfulness for schemes in the same gluing theorem
+\cite[Theorem~1.2]{MoretBailly} glues the compatible group
+operations; their equations can be checked on the flat
+covering. Properness,
+smoothness, finite presentation and geometrically connected
+fibres descend as well, so $A$ is an abelian scheme.
+At each finite level the isomorphisms of its torsion group
+with $M[p^r]$ agree on the overlap by the hypothesis on
+$\varphi$. Full faithfulness in affine gluing gives a global
+map and its inverse. Uniqueness makes these isomorphisms
+compatible as $r$ varies, giving the prescribed BT
+isomorphism. Thus $A$ realizes the
+triple and the fixed reduction.
+\end{proof}
+
+This restores the nilpotent criterion recorded in the supplied
+run OBJ\_H037, item H037.60 \cite[H037.60]{H037}.
+The completed algebraization and the affine-chart gluing
+above give its proof in the stated generality.
+
+\begin{lemma}\label{infinite-nodes}
+Let $k$ be a field. There is a one-dimensional noetherian domain $R$
+over $k$ with a regular maximal ideal $t_0$ and maximal ideals
+$t_i$, $i\geq1$, whose local rings are nodes with two rational branches.
+Its normalization $R'$ is a noetherian domain and is the union of
+finite partial normalizations $R_m$, where $R_m$ normalizes precisely
+the first $m$ nodes. In particular $R_m\otimes_RR_{t_i}=R_{t_i}$
+when $i>m$.
+\end{lemma}
+
+\begin{proof}
+Put $u_i=x_i(x_i-1)$, $v_i=x_iu_i$, and
+\[
+ A_i=\{a\in k[x_i]\mid a(0)=a(1)\}
+     =k+u_i k[x_i]
+     =k[u_i,v_i]
+     \simeq k[u,v]/(v^2-uv-u^3).
+\]
+The normalization is $k[x_i]$, with conductor
+$(u_i,v_i)=u_i k[x_i]$ and two points $x_i=0,1$ above the node.
+The tangent cone is $v(v-u)$, with distinct factors in every
+characteristic. Let
+\[
+ B=k[x_0]\otimes_k A_1\otimes_k A_2\otimes_k\cdots,\qquad
+ P_0=x_0B,\quad P_i=(u_i,v_i)B\quad(i\geq1).
+\]
+These are prime ideals. The ring $B$ embeds in the polynomial ring
+in the variables $x_i$, and a nonzero element of $B$ belongs to only
+finitely many $P_i$. Set
+$\mathcal S=B\setminus\bigcup_{i\geq0}P_i$ and $R=\mathcal S^{-1}B$.
+
+We verify that $R$ is noetherian. If $P$ is a nonzero prime of $B$
+disjoint from $\mathcal S$, choose $0\ne a\in P$ and let $I$ be the
+finite set of indices for which $a\in P_i$. Unless $P\subset P_i$
+for some $i\in I$, finite prime avoidance gives $b\in P$ outside all
+the $P_i$, $i\in I$. Choose $j\geq1$ outside the variables occurring
+in $a$ and $b$. Then $a+u_jb$ lies in no $P_i$: modulo $P_j$ it is
+the nonzero element $a$, and modulo $P_i$ with $i\ne j$ it is a
+nonzero polynomial in the transcendental element $u_j$, because
+$a$ and $b$ do not both vanish there. This contradicts
+$P\cap\mathcal S=\varnothing$.
+
+Thus $P\subset P_i$ for some $i$. But $B_{P_0}$ is a discrete
+valuation ring over the fraction field of the other factors, and
+$B_{P_i}$, $i\geq1$, is the local ring of the displayed node over
+that fraction field. Both have dimension one, so $P=P_i$.
+Consequently the nonzero prime ideals of $R$ are exactly
+$t_i=P_iR$, and their local rings are the stated noetherian
+one-dimensional local domains. For $0\ne a\in R$, the spectrum of
+$R/(a)$ is finite and zero-dimensional; its local rings are
+artinian. Its points are open and closed, so $R/(a)$ is their
+finite product and is artinian. Every nonzero ideal of $R$
+contains such an $a$, and is finitely generated since its quotient
+by $(a)$ is. Hence $R$ is noetherian.
+
+The ring
+\[
+ R'=\mathcal S^{-1}k[x_0,x_1,x_2,\ldots]
+    =\bigcup_m R[x_1,\ldots,x_m]
+\]
+is the normalization: it is integral over $R$, has the same
+fraction field, and is integrally closed, the last assertion
+reducing to a polynomial ring in finitely many variables.
+Write $R_m=R[x_1,\ldots,x_m]$; it is finite over $R$.
+For $j\ne i$, $u_j$ is a unit in $R_{t_i}$ and
+$x_j=v_j/u_j$ already belongs to that ring. Thus the normalization
+over $t_i$, $i\geq1$, is obtained by adjoining $x_i$ alone and has
+two discrete valuation rings as its local rings; over $t_0$
+nothing changes. Every nonzero element of $R'$ belongs to only
+finitely many maximal ideals, by the same finite-variable
+argument. The preceding argument with quotients by a nonzero
+principal ideal therefore also proves that $R'$ is noetherian.
+The assertion about $R_m\otimes_RR_{t_i}$ follows as well.
+\end{proof}
+
+\begin{remark}\label{local15}
+The lemma in the margin of PDF page 15 of cote 100 asserts,
+independently of the hypotheses of the second part of the theorem
+on PDF page 3, that a triple has an extension if it has one over
+the local rings at all points of $T$. This assertion is false.
+The related statement about systems of local abelian schemes on
+PDF page 17 is separately marked \emph{Douteux, sans doute faux}.
+Here the page numbers include the PDF cover.
+
+Take the ring of Lemma~\ref{infinite-nodes} over a field $k$ of
+characteristic $p$, and put $\kappa_0=\kappa(t_0)$,
+\[
+ C=R\times_{\kappa_0}\kappa_0[z]\simeq R[z]/(t_0z),\qquad
+ S=\Spec C,\quad T=\Spec R,\quad
+ U=\Spec\kappa_0[z,z^{-1}].
+\]
+Thus $S$ is noetherian and is the union of the $R$-component and
+the affine line, with its origin identified with $t_0$.
+Let $E/k$ be an elliptic curve and put $A_U=E^2\times U$.
+We construct a $p$-divisible group $M$ which is constant on the
+normalization of the $R$-component and on the line. At the two
+branches over $t_i$, $i\geq1$, prescribe the identification
+\[
+ \sigma_i=\begin{pmatrix}1&p^i\\0&1\end{pmatrix}
+\]
+of $E^2[p^\infty]$, and use the identity at the attachment $t_0$.
+
+For completeness, this infinite prescription is effective at
+every finite level. For $M_n=M[p^n]$, only $i<n$ require a
+nonidentity identification. Use the finite partial normalization
+$R_{n-1}$, with conductor $J$, and the Milnor square
+\[
+ R=R_{n-1}\times_{R_{n-1}/J}R/J.
+\]
+Here $R/J$ is the product of the residue fields of the first
+$n-1$ nodes, and $R_{n-1}/J$ has two copies of each.
+Patch the finite locally free Hopf algebras of the constant
+$E^2[p^n]$ using the specified branch isomorphisms. Finite
+projective modules and their morphisms patch in a Milnor square
+\cite[Lemma~3.14 and the proof of Proposition~3.16]{Zhang};
+the multiplication, unit, comultiplication, counit and antipode
+therefore patch as well. The same applies to the square defining
+$C$ and the identity at $t_0$.
+Since $\sigma_n$ acts identically on $E^2[p^n]$, these constructions
+are compatible as $n$ varies. The inclusions and multiplication
+maps patch, and their exactness follows on geometric fibres,
+or from the fibre criterion for flatness for the finite flat
+groups. They give the required $p$-divisible group $M$ with its
+specified comparison over $U$.
+
+Every local ring of $S$ admits an extension. At a node $t_i$,
+glue the constant abelian scheme on its finite normalization by
+the actual abelian-scheme automorphism $\sigma_i$; this descent
+is effective by Corollary~\ref{crit}, since the node is the
+equalizer of its normalization's two branch evaluations.
+Equivalently, on the normalization's self-product the datum is
+the identity on the diagonal and $\sigma_i,\sigma_i^{-1}$ on
+the two off-diagonal branch points. At $t_0$ and on the line
+the model is the constant $E^2$, and the generic local model
+on the $R$-component is also constant. These models realize
+the prescribed BT comparisons, not only the unmarked schemes.
+
+Suppose that an extension $A/S$ exists. On the line, the
+isomorphism of its BT group with the constant one is algebraic
+by Proposition~\ref{ff}, applied to the punctured line.
+Over the domain $R'$, let
+$\tau:A[p^\infty]_{R'}\simeq E^2[p^\infty]_{R'}$
+be the prescribed trivialization. It is algebraic at the point
+above $t_0$. Part (b) of the proof of Proposition~\ref{ff}
+makes it algebraic on a neighbourhood, and the proposition,
+since $\Spec R'$ is connected and locally noetherian, gives
+an isomorphism
+$\psi:A_{R'}\simeq E^2_{R'}$ with
+$\psi[p^\infty]=\tau$.
+
+The isomorphism $\psi$ and its inverse are finite-presentation
+data, so they descend to an isomorphism over one $R_m$.
+Fix $i>m$. Since $R_m\otimes_RR_{t_i}=R_{t_i}$, this gives an
+isomorphism $\psi_i$ over $R_{t_i}$. Its inverse image on the
+normalization of $R_{t_i}$ is exactly $\psi$, so at every finite
+torsion level its BT map is the prescribed $\tau$. The
+normalization descent datum transported by a map defined over
+$R_{t_i}$ is the identity. The same datum transported by
+$\tau$, however, is $\sigma_i$ on the two branches. Thus
+$\sigma_i$ would act identically on every $E^2[p^n]$.
+It does not act identically on $E^2[p^{i+1}]$, because
+$[p^i]:E[p^{i+1}]\to E[p]$ is surjective and $E[p]$ is nonzero.
+This is the contradiction.
+Only the abelian-scheme isomorphism was spread to $R_m$;
+no finite-presentation assertion for an infinite BT comparison
+was used. This example has $U$ nondense; the assertion for dense
+$U$ is not decided by it.
+\end{remark}
+
+
+\section{Remarks}
+
+\begin{remark}\label{SGA7-use}
+\emph{The use in SGA~7.} The remark 13.5.3~a), and 7.1.6, use descent along the normalization $S'\to S$ of a reduced scheme in a situation where the descent datum over $S'$ is the one of a formal (or analytic) abelian scheme given over $S$. There \eqref{E} is not needed: Proposition~\ref{algprop} has no such hypothesis, so a formal abelian scheme over $\Spf R$, $R$ a complete noetherian local ring, is algebraizable if it is so over the completion of one scheme which is proper and surjective over $\Spec R$. (PDF page 31 of cote 100 states this, together with the test on the one-dimensional integral quotients of $R$.) So the conclusions of 7.1.6 and 13.5.3~a) about algebraizability are not affected.
+\end{remark}
+
+\begin{remark}\label{pure}
+\emph{Modules.} Condition \eqref{E} is weaker than descent for modules. The morphisms of affine schemes which are universally effective epimorphisms of affine schemes, or equivalently of effective descent for modules, are those given by universally injective (pure) homomorphisms of rings; for a finite extension $R\subset R'$ of noetherian rings this means that $R$ is a direct factor of the $R$-module $R'$ (see Andr\'e and Fiorot \cite[Propositions~2.2, 2.5 and~3.3]{AF}, also for the history). This is never so for the normalization $\widetilde R$ of a reduced excellent ring $R$ which is not normal \cite[Example~4.3]{AF}. So the cusp and its normalization satisfy \eqref{E}, not universally, and abelian schemes descend, whereas the descent of modules fails.
+\end{remark}
+
+\begin{remark}\label{DM}
+\emph{Polarizations and Deligne--Mumford stacks.} If $X'$ has a polarization which is compatible with $\theta$ (of an abelian scheme, or a relatively ample $\lambda$ as in Remark~\ref{pairs}), the effectivity follows from known results, as it does for the objects of any Deligne--Mumford stack: let $f\colon S'\to S$ be proper and surjective, and let $\mathcal Y$ be a stack for the \'etale topology with an \'etale surjective morphism $V\to\mathcal Y$ from a scheme, with representable diagonal. Then $\mathcal Y(S^\flat)$ is equivalent to the category of objects of $\mathcal Y(S')$ with a descent datum. Indeed, $p\colon S'\to S^\flat$ is an effective epimorphism of algebraic spaces, and remains so after every flat base change \cite[Corollary~2.2.6]{RRZ}; this gives the full faithfulness. Moreover \'etale algebraic spaces descend along $p$ (\cite[Tag~0GG0]{Stacks}, \cite{Rydh}). So for an object $(y',\theta)$ the \'etale covering $S'\times_{\mathcal Y}V\to S'$ with its datum comes from an \'etale covering $P\to S^\flat$, the morphism $S'\times_{S^\flat}P\to V$ comes from $P\to V$, and $\mathcal Y$ is a stack. The content of Theorem~\ref{main} beyond this is that no polarization is given: the stacks of proper flat families, of K3 surfaces and of abelian schemes without polarization are not algebraic, since formal objects need not be algebraizable.
+\end{remark}
+
+\begin{remark}\label{one-motives}
+\emph{$1$-motives.} Let $f$ be as in Theorem~\ref{main}. The inverse image by $p\colon S'\to S^\flat$ is an equivalence from the category of Deligne's $1$-motives $[X\to G]$ over $S^\flat$ ($X$ is locally constant for the \'etale topology with fibres $\mathbf Z^r$, $G$ is an extension of an abelian scheme $A$ by a torus $T$, and the morphisms are those of complexes) to the category of $1$-motives over $S'$ with a descent datum relative to $f$. Indeed, sheaves for the \'etale topology descend along $p$ (\cite[Tag~0GG0]{Stacks}, \cite{Rydh}), and morphisms from a flat $S^\flat$-scheme to an $S^\flat$-scheme descend uniquely, as $p$ is an effective epimorphism, also after flat base change. This gives the full faithfulness. Let a $1$-motive over $S'$ be given, with a descent datum. Its torus and its abelian scheme are determined by the extension, with functoriality, so they have descent data, too. A sheaf over $S^\flat$ is locally constant with fibres $\mathbf Z^r$ if its inverse image is so: a homomorphism of $\mathbf Z^r$ into it, given by a basis of a geometric fibre, is bijective on an open set, since $p$ is closed. So the lattice and the torus (by its characters) come from $X$ and $T$ over $S^\flat$, and the abelian scheme comes from $A$ by Corollary~\ref{abelian}. The extensions of $A$ by $T$ have no automorphisms inducing the identity on $A$ and $T$, and they are given by the homomorphisms of the character group of $T$ to the dual abelian scheme \cite[VIII, 1.6.2]{SGA7}; these are given by sections of the dual abelian scheme, \'etale locally, and $X\to G$ by sections of $G$. So these data descend.
+\end{remark}
+
+\begin{remark}\label{zero}
+\emph{Zero sections.} For proper smooth schemes with infinitesimal automorphisms the descent in the category of schemes fails, even for curves of genus one. Let $P$ be a torsor under an elliptic curve over an excellent normal local ring of dimension two which is not a scheme \cite[Theorem~2.1 and Section~3]{Zomervrucht}, and let $S'\to P$ be proper birational with $S'$ a normal scheme, $f\colon S'\to S$. Then $f_*\OO_{S'}=\OO_S$, so \eqref{E} holds. The scheme $P\times_SS'$ has a section over $S'$ and is smooth and proper, and it has its canonical descent datum. If a flat $S$-scheme $X$ induced it, then over an \'etale covering $V\to S$ which trivializes $P$ the isomorphism of $X_V$ and $P_V$ over $S'_V$ would descend to $V$, because $S'\times_SX_V\to X_V$ and $S'\times_SP_V\to P_V$ satisfy \eqref{E} (flat base change) and are effective epimorphisms; these isomorphisms would glue to $X\simeq P$. (Run OBJ\_H037, item H037.42.)
+\end{remark}
+
+\paragraph{Review record.} The review by GPT-6 Astra (OpenAI), ChatGPT Pro mode, of 2 December 2026 checked the statements and proofs, restored the qualified projectivity refinement and the nilpotent compatibility criterion with a new algebraization proof, expanded the infinite-node counterexample, and corrected the cited locators and several proof qualifications.
+
+\begin{thebibliography}{99}
+\bibitem{AF} Y.~Andr\'e, L.~Fiorot, On the canonical, fpqc, and finite topologies on affine schemes. The state of the art, \emph{Ann.\ Sc.\ Norm.\ Super.\ Pisa Cl.\ Sci.} (5) 23 (2022), 81--114; arXiv:1912.04957v3 (the proposition numbers refer to this version).
+\bibitem{Archive} A.~Grothendieck, manuscripts, Universit\'e de Montpellier, cote 100, \url{https://grothendieck.umontpellier.fr/100.pdf}. Locators in this paper are PDF page numbers, including the catalogue cover; they exceed the manuscript footer numbers by one.
+\bibitem{EGAIV} A.~Grothendieck, J.~Dieudonn\'e, \emph{\'El\'ements de g\'eom\'etrie alg\'ebrique}, III$_1$, \emph{Publ.\ Math.\ IH\'ES} 11 (1961), 5--167; IV$_1$, ibid.\ 20 (1964), 5--259; IV$_3$, ibid.\ 28 (1966), 5--255; IV$_4$, ibid.\ 32 (1967), 5--361.
+\bibitem{Illusie} L.~Illusie, D\'eformations de groupes de Barsotti--Tate (d'apr\`es A.~Grothendieck), \emph{Ast\'erisque} 127 (1985), 151--198.
+\bibitem{Katz} N.~Katz, Serre--Tate local moduli, in: Surfaces alg\'ebriques, Lecture Notes in Math.\ 868, Springer, 1981, 138--202.
+\bibitem{KP} R.~Krishnamoorthy, A.~P\'al, Rank 2 local systems and abelian varieties, \emph{Selecta Math.}\ 27 (2021), article 51; arXiv:1809.02106.
+\bibitem{McQuillan} M.~McQuillan, Flattening and algebrisation, arXiv:2412.00998v3, 2025.
+\bibitem{MoretBailly} L.~Moret--Bailly, Un probl\`eme de descente, \emph{Bull.\ Soc.\ Math.\ France} 124 (4) (1996), 559--585, \url{https://www.numdam.org/item/BSMF_1996__124_4_559_0/}, Theorems~1.1 and~1.2.
+\bibitem{Murre} J. P. Murre, Representation of unramified functors. Applications, S\'eminaire Bourbaki 294 (1965).
+\bibitem{RRZ} M.~Romagny, D.~Rydh, G.~Zalamansky, The complexity of a flat groupoid, \emph{Doc.\ Math.} 23 (2018), 1157--1196; arXiv:1609.00516v4 (the numbers are those of the preprint).
+\bibitem{Rydh} D.~Rydh, Submersions and effective descent of \'etale morphisms, \emph{Bull.\ Soc.\ Math.\ France} 138 (2010), 181--230; arXiv:0710.2488v3.
+\bibitem{SGA1} A.~Grothendieck et al., \emph{Rev\^etements \'etales et groupe fondamental (SGA~1)}.
+\bibitem{SGA6} P.~Berthelot, A.~Grothendieck, L.~Illusie et al., Th\'eorie des intersections et th\'eor\`eme de Riemann--Roch (SGA~6), Lecture Notes in Math.\ 225, Springer, 1971.
+\bibitem{SGA7} A.~Grothendieck, Compl\'ements sur les biextensions, and Mod\`eles de N\'eron et monodromie, SGA~7~I, Expos\'es VIII and IX, Lecture Notes in Math.\ 288, Springer, 1972.
+\bibitem{Brochard} S.~Brochard, Duality for commutative group stacks, \emph{Int.\ Math.\ Res.\ Not.} 2021 (3), 2321--2388, \url{https://doi.org/10.1093/imrn/rnz161}; arXiv:1404.0285v3, Proposition~2.14.
+\bibitem{H037} GPT-6 Astra (ChatGPT Pro mode), \emph{Study of Grothendieck's manuscript, cote 100}, run OBJ\_H037, 26 November 2026, accompanying research record \texttt{PROOFS.tex}, items H037.35, H037.37--39, H037.60 and H037.114.
+\bibitem{RS} A.~N.~Rudakov, I.~R.~Shafarevich, Inseparable morphisms of algebraic surfaces, \emph{Math.\ USSR-Izv.} 10 (6) (1976), 1205--1237, Theorem~7; the English translation incorporates the correction noted on p.~1236.
+\bibitem{Schlessinger} M.~Schlessinger, Functors of Artin rings, \emph{Trans.\ Amer.\ Math.\ Soc.} 130 (2) (1968), 208--222, Theorem~2.11.
+\bibitem{SGA2} A.~Grothendieck et al., \emph{Cohomologie locale des faisceaux coh\'erents et th\'eor\`emes de Lefschetz locaux et globaux (SGA~2)}, Expos\'e XIV, Remark~1.6~b); reedited by Y.~Laszlo, 2005, arXiv:math/0511279v1, p.~164 (original p.~212).
+\bibitem{Stacks} The Stacks project, \url{https://stacks.math.columbia.edu}.
+\bibitem{TDTE1} A.~Grothendieck, Technique de descente et th\'eor\`emes d'existence en g\'eom\'etrie alg\'ebrique I, S\'eminaire Bourbaki 190 (1959).
+\bibitem{Zhang} M.~Zhang, A PEL-type Igusa stack and the $p$-adic geometry of Shimura varieties, arXiv:2309.05152v2.
+\bibitem{Zomervrucht} W.~Zomervrucht, Ineffective descent of genus one curves, arXiv:1501.04304v1, 2015.
+\end{thebibliography}
+\end{document}

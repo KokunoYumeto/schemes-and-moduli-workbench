@@ -39,6 +39,7 @@ Grothendieck and his school.
 | [WB-0132](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0132.md) | [Grothendieck's conjectures on the cohomological dimension of affine schemes](https://hexagonmath.org/2612.00160) | deposited, version 1 | [`work/WB-0132/v1`](work/WB-0132/v1/README.md) |
 | [WB-0133](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0133.md) | [The algebraic reduction and the automorphisms of a complex six-sphere](https://hexagonmath.org/2612.00161) | deposited, version 1 | [`work/WB-0133/v1`](work/WB-0133/v1/README.md) |
 | [WB-0128](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0128.md) | [Stable bundles of small discriminant and the fundamental group of a surface](https://hexagonmath.org/2612.00162) | deposited, version 1 | [`work/WB-0128/v1`](work/WB-0128/v1/README.md) |
+| [WB-0130](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0130.md) | [Descent of proper families, abelian schemes and p-divisible groups along proper morphisms (on a remark in SGA 7, Exposé IX)](https://hexagonmath.org/2612.00257) | deposited, version 1 | [`work/WB-0130/v1`](work/WB-0130/v1/README.md) |
 
 ## How this repository works
 
