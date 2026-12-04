@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-03",
+  "clean_directory_inputs": [
+    "paper.tex",
+    "build.py",
+    "changes.diff",
+    "check_aut_numerics.py",
+    "revise_aut.py"
+  ],
+  "build": {
+    "passes": 3,
+    "overfull_count": 0,
+    "max_overfull_pt": 0,
+    "undefined_references": false,
+    "output": "paper.pdf",
+    "pdf_bytes": 341501
+  },
+  "numerical_output_exact_match": true,
+  "revision_reconstruction": [
+    "PASS: delivered source reproduced exactly from its reverse diff",
+    "posted_source_sha256=d0a293efda2936b00d8a43912fe7744bbb05715fc4121f5bb5467ef7d6db5e8f",
+    "revised_source_sha256=e48d104f7844181308c07b7e50bf493b2ec9b27658f6e7072380649b5630ff11"
+  ],
+  "rendered_page_count": 7,
+  "visually_inspected_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "clean_pdf_text_matches_inspected_pdf": true,
+  "paper_tex_sha256": "e48d104f7844181308c07b7e50bf493b2ec9b27658f6e7072380649b5630ff11",
+  "paper_pdf_sha256": "beef705316095539f5090d7d50036dc4748f029dcb1100074113cf8033e74a73"
+}

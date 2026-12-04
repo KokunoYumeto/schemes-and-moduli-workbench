@@ -1,0 +1,209 @@
+% The algebraic reduction and the automorphisms of a complex six-sphere. CC0 1.0. Version 2.
+% Mathematics and text: Claude Opus 5.5 at effort max, 1 December 2026, on the results of the series "The (3,4,infinity) family of complex six-spheres" (GPT-6 Astra (OpenAI), ChatGPT Pro mode).
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[a4paper,margin=28mm]{geometry}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2.5em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\DeclareMathOperator{\Pic}{Pic}
+\DeclareMathOperator{\Aut}{Aut}
+\DeclareMathOperator{\Lie}{Lie}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\R}{\mathbf R}
+\newcommand{\C}{\mathbf C}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\kk}{\mathfrak k}
+\newcommand{\g}{\mathfrak g}
+\title{The algebraic reduction and the automorphisms\\ of a complex six-sphere}
+\author{}
+\date{Version 2, 3 December 2026 \quad CC0 1.0}
+\begin{document}
+\maketitle
+\begin{abstract}
+\noindent
+Every compact connected complex threefold with vanishing second Betti number,
+positive Euler characteristic and a nonconstant meromorphic function has
+holomorphic algebraic reduction to the projective line, with complex two-tori
+as general fibres and no horizontal hypersurfaces. We prove this by excluding
+Hopf fibres from the alternative following Campana, Demailly and Peternell.
+The identity component of the automorphism group is abelian: it acts fibrewise
+by translations, or has dimension one and the algebraic reduction has exactly
+two critical values. For complex structures on the six-sphere, this extends
+Huckleberry, Kebekus and Peternell's nonhomogeneity conclusion to algebraic
+dimension one and gives uncountably many pairwise nonisomorphic point
+blow-ups on the smooth manifold underlying complex projective three-space.
+The proof uses rational cohomology and imposes no torsion restriction on
+integral cohomology. The paper was produced by Claude Opus 5.5 (Anthropic),
+at effort max, on 1 December 2026, and revised and checked by GPT-6 Astra
+(OpenAI), ChatGPT Pro mode, on 3 December 2026; no human has checked it.
+\end{abstract}
+
+\section{Results}
+
+For a connected compact complex manifold $X$ let $a(X)$ be the algebraic dimension, $e(X)$ the topological Euler number, and $\Aut^\circ(X)$ the identity component of the group of biholomorphic maps. The manifold is \emph{almost homogeneous} if $\Aut^\circ(X)$ has an open orbit. Fibres are considered with their multiplicities; a hypersurface is \emph{horizontal} for a map to a curve if the map is not constant on it.
+
+Campana, Demailly and Peternell \cite{CDP98,CDP20} studied compact complex threefolds with $b_2=0$. One of their theorems says that a meromorphic map to $\PP^1$ that is not holomorphic forces the third Chern number to vanish \cite[Theorem 2.1]{CDP20}; see also \cite[Theorem 3.1]{LRS}. So a complex structure on $S^6$, where this number is $e(S^6)=2$, has algebraic dimension zero, or one with a holomorphic algebraic reduction $f\colon X\to\PP^1$. That the second case does not occur was their Corollary 2.3. The six-spheres of \cite{AC26,Engel,ViaTwo,LR,ViaCombs} show that it does occur, with complex tori as general fibres; for the step that fails see \cite[Section~10]{AC26} and \cite[Theorem~A]{S6II}. By surface classification the general fibre could a priori be one of a short list of surfaces with Euler number zero, and all but tori and Hopf surfaces have been excluded \cite[Section~5]{CDP20}, \cite[Proposition 6.18]{S6II}.
+
+\begin{theorem}\label{theorem-s6aut-torus}
+Let $X$ be a compact connected complex threefold with $b_2(X)=0$, $e(X)>0$ and $a(X)>0$; for instance a complex structure on $S^6$ with a nonconstant meromorphic function. Then $a(X)=1$, the algebraic reduction is a holomorphic map $f\colon X\to\PP^1$ with connected fibres, the general fibre is a complex torus of dimension two, and every irreducible hypersurface of $X$ is a component of a fibre of $f$.
+\end{theorem}
+
+The integral cohomology groups may have torsion. Indeed $b_2(X)=0$ and $e(X)>0$ force $b_1(X)=b_3(X)=0$ and $e(X)=2$, and the proof uses only this rational vanishing.
+
+Without the condition on the Euler number Hopf surfaces do occur as general fibres \cite[Proposition 6.18]{S6II}.
+
+\begin{theorem}\label{theorem-s6aut-automorphisms}
+Let $X$ and $f$ be as in Theorem~\textup{\ref{theorem-s6aut-torus}}. The group $G=\Aut^\circ(X)$ is abelian, and one of the following holds.
+\begin{enumerate}
+\item[\textup{(a)}] $G$ acts trivially on $\PP^1$, and by translations on the smooth fibres of $f$.
+\item[\textup{(b)}] $\dim G=1$, the map $f$ has exactly two critical values, and $G$ acts transitively on the complement of these two points in $\PP^1$.
+\end{enumerate}
+\end{theorem}
+
+In all examples that we know $f$ has at least three critical values, so that \textup{(a)} holds. We do not know whether \textup{(b)} occurs, nor whether $f$ can have only two critical values. With one critical value there is no such $X$, by \cite[Proposition 21.3]{S6II}, which is used in Section~\ref{section-s6aut-actions}.
+
+\begin{corollary}\label{corollary-s6aut-not-almost-homogeneous}
+No complex structure on $S^6$ is almost homogeneous.
+\end{corollary}
+
+\begin{proof}
+If $a(X)=0$, this is \cite[Theorem 1.1]{HKP}, \cite[Theorem 5.2]{LRS}. If $a(X)>0$, the orbits of $\Aut^\circ(X)$ are contained in fibres of $f$ or have dimension at most one, by Theorem~\ref{theorem-s6aut-automorphisms}.
+\end{proof}
+
+This is Theorem 1.1 of Huckleberry, Kebekus and Peternell \cite{HKP}. Their proof uses in several places that there are no nonconstant meromorphic functions, for which they cite \cite{CDP98}; so it proves the theorem for $a(X)=0$, and in this form it is stated by Lehn, Rollenske and Schinko \cite[Theorem 5.2]{LRS}. Corollary 1.3 of \cite{HKP}, that a complex structure on $S^6$ has at most two independent holomorphic vector fields, does not hold for $a(X)=1$: Viaclovsky's combs $X_m$, $m\ge12$, have $2m+1$ of them \cite[Propositions 23.4 and 31.5]{S6II}. Corollary 1.2 does hold:
+
+\begin{corollary}\label{corollary-s6aut-blowups}
+Let $X$ be a complex structure on $S^6$. The blow-ups of $X$ in its points are complex structures on the smooth manifold underlying $\PP^3$, and among them there are uncountably many that are pairwise not isomorphic.
+\end{corollary}
+
+\begin{proof}
+The blow-ups $X_p$ and $X_q$ are isomorphic if and only if an automorphism of $X$ takes $p$ to $q$ \cite[Section~1]{HKP}. By Corollary~\ref{corollary-s6aut-not-almost-homogeneous} the orbits of $\Aut^\circ(X)$ are immersed submanifolds of dimension at most two, hence sets of measure zero. The group $\Aut(X)$ has at most countably many components, so its orbits have measure zero as well, and there are uncountably many of them.
+\end{proof}
+
+\section{Proof overview}
+
+The theorem on nonholomorphic meromorphic maps reduces positive algebraic
+dimension to a holomorphic fibration over the projective line. Its general
+fibre is a torus or a Hopf surface. In the Hopf case, the component count
+from rational cohomology forces every fibre to have irreducible support.
+Anticanonical sections then produce a horizontal divisor. Twisting by this
+divisor kills the second and third tangent-cohomology groups; a negative
+twist kills the zeroth. Generic vanishing on the Picard component and
+Riemann--Roch contradict positive Euler characteristic.
+
+For automorphisms, a nontrivial action on the base leaves exactly two
+critical values and makes the smooth torus family isotrivial. The integral
+monodromy has a fixed elliptic subtorus. Its invariant translation field
+cannot extend with a zero at either end: such an extension would give a
+nontrivial compact complex torus action with a fixed point. It also cannot
+extend across both ends without poles, since positive Euler characteristic
+forces a fixed point on the compact total space. These observations make
+the corresponding eigenline of the relative tangent direct image negative.
+The other eigenline is treated by a finite root base change, or by the
+nilpotent monodromy map. Thus no global vertical vector field survives
+when the base action is nontrivial.
+
+\section{The general fibre}\label{section-s6aut-torus}
+
+\begin{lemma}\label{lemma-s6aut-divisor-vanishing}
+Let $S$ be an irreducible reduced compact complex surface, $D$ a nonzero effective Cartier divisor on $S$, and $V$ a vector bundle on $S$. Then $H^0(S,V(-nD))=0$ for all large $n$. The same holds for a smooth connected compact threefold in place of $S$.
+\end{lemma}
+
+\begin{proof}
+The subspaces $H^0(S,V(-nD))\subset H^0(S,V)$ decrease and so are constant for $n\ge n_0$. A section in all of them lies at a point of $D$ in the intersection of the powers of a proper ideal of the local ring times the stalk, which is zero. So it vanishes on an open set, hence everywhere.
+\end{proof}
+
+\begin{proposition}\label{proposition-s6aut-horizontal}
+Let $X$ be a compact complex threefold with $b_2(X)=0$, and let $f\colon X\to\PP^1$ be a surjective holomorphic map with connected fibres, all of them with irreducible support. If there is a horizontal irreducible hypersurface, then $e(X)\le0$.
+\end{proposition}
+
+For threefolds diffeomorphic to $S^6$ this is \cite[Proposition 25.5]{S6II}; we give the proof, which is short.
+
+\begin{proof}
+Let $H$ be the hypersurface. Let $F_t=f^{-1}(t)=m_tS_t$ with $S_t$ reduced and irreducible. Since $f(H)=\PP^1$ and $H$ is irreducible, $H$ meets $S_t$ and does not contain it, so that $H|_{S_t}$ is a nonzero effective Cartier divisor. Let $V$ be a vector bundle on $X$. The structure sheaf of $F_t$ has a filtration with the quotients $\OO_X(-jS_t)|_{S_t}$, $0\le j<m_t$. By Lemma~\ref{lemma-s6aut-divisor-vanishing}, $H^0(F_t,V(-nH)|_{F_t})=0$ for $n$ large, depending on $t$. Multiplication by the section of $\OO(H)$ is injective on these spaces, since $F_t$ is Cohen--Macaulay and $H$ contains no component of it. So the closed analytic subsets $\{t:H^0(F_t,V(-nH)|_{F_t})\ne0\}$ of $\PP^1$ decrease with $n$, and their intersection is empty; hence they are empty for all $n\ge n_1$.
+
+Apply this to $V=\Omega^1_X\otimes K_X$. The fibre $F_t$ is Gorenstein with dualizing sheaf $K_X|_{F_t}$, so Serre duality gives $H^2(F_t,T_X(nH)|_{F_t})=0$ for all $t$ and some $n$. Therefore $R^2f_*(T_X(nH))=0$, and by the Leray spectral sequence $H^2(X,M_+\otimes T_X)=H^3(X,M_+\otimes T_X)=0$ for $M_+=\OO(nH)\otimes f^*\OO(a)$ with $a$ large. By Lemma~\ref{lemma-s6aut-divisor-vanishing} for $X$ also $H^0(X,M_-\otimes T_X)=0$ for $M_-=\OO(-n'H)$ with $n'$ large.
+
+The Chern classes of $\OO(H)$ and $f^*\OO(1)$ are torsion. Choose $n$ sufficiently large and divisible by the order of $c_1(\OO(H))$; the fibrewise vanishing persists when $n$ increases. Then choose $a$ sufficiently large and divisible by the order of $c_1(f^*\OO(1))$. Likewise choose $n'$ sufficiently large with $n'c_1(\OO(H))=0$. Thus $c_1(M_+)=c_1(M_-)=0$, so both bundles lie in the connected complex Lie group $\Pic^0(X)$. The bundles $L\in\Pic^0(X)$ with $H^i(X,T_X\otimes L)\ne0$ form a closed analytic subset, which is proper for $i=0,2,3$. So there is an $L$ with $H^i(X,T_X\otimes L)=0$ for $i=0,2,3$, and $\chi(X,T_X\otimes L)=-h^1(X,T_X\otimes L)\le0$. Since $H^2(X,\Q)=H^4(X,\Q)=0$, the theorem of Riemann--Roch gives $\chi(X,T_X\otimes L)=\frac12\int_Xc_3(X)=\frac12e(X)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\textup{\ref{theorem-s6aut-torus}}]
+Poincar\'e duality and $b_2(X)=0$ give $e(X)=2-2b_1(X)-b_3(X)$. The nondegenerate alternating pairing on $H^3(X,\Q)$ makes $b_3(X)$ even. Since $e(X)>0$, one has $b_1(X)=b_3(X)=0$ and $e(X)=2$. Thus $X$ is a rational homology sphere. If $a(X)=3$, then $X$ is Moishezon and $b_2(X)>0$. If $a(X)=2$, or if $a(X)=1$ and the algebraic reduction is not holomorphic, there is a meromorphic map to $\PP^1$ that is not holomorphic, and $e(X)=0$ by \cite[Theorem 2.1]{CDP20}. So $a(X)=1$ and $f\colon X\to C$ is holomorphic with connected fibres, and $C=\PP^1$ because $b_1(X)=0$. By \cite[Proposition 6.18]{S6II} the general fibre $F$ is a complex torus or a primary or secondary Hopf surface.
+
+Suppose that $F$ is a Hopf surface. Let $\Delta$ be a finite nonempty set with $s$ elements that contains the critical values, $Y=f^{-1}(\Delta)$, and $r$ the number of irreducible components of $Y$. By Alexander duality $r=b_4(Y)=b_1(X\smallsetminus Y)$. The Leray spectral sequence of the bundle $X\smallsetminus Y\to\PP^1\smallsetminus\Delta$ gives
+\begin{equation}\label{equation-s6aut-component-count}
+ b_1(X\smallsetminus Y)=s-1+\dim H^1(F,\Q)^{\pi_1(\PP^1\smallsetminus\Delta)}.
+\end{equation}
+As $b_1(F)=1$, we get $r\le s$. Every one of the $s$ fibres has at least one component, so all fibres have irreducible support. Next, some power $K_F^{-k}$, $k\ge1$, has a nonzero section for every Hopf fibre, hence for uncountably many smooth fibres. For a primary Hopf surface $(\C^2\smallsetminus0)/\langle\gamma\rangle$ one can take $\gamma(x,y)=(\alpha x+\lambda y^m,\beta y)$ with $\lambda=0$ or $\alpha=\beta^m$, and $xy\,\partial_x\wedge\partial_y$ or $y^{m+1}\partial_x\wedge\partial_y$ is an invariant section of $K^{-1}$; for a quotient of a primary Hopf surface $F'$ by a finite group one takes the product of the translates of such a section. There are countably many possible positive integers $k$, so one fixed $k$ works on an uncountable set of fibres. The locus of nonvanishing is a closed analytic subset of the connected smooth base locus by proper semicontinuity. A proper analytic subset of a Riemann surface is discrete and countable; consequently this locus is the whole smooth base. So $f_*(K_X^{-k})$ is a torsion-free sheaf of positive rank on $\PP^1$, and $K_X^{-k}\otimes f^*\OO(n)$ has a nonzero section for $n$ large. Its divisor is not empty on the general fibre, because $K_F^{k}$ is not trivial ($F$ has Kodaira dimension $-\infty$). So it has a horizontal component, and $e(X)\le0$ by Proposition~\ref{proposition-s6aut-horizontal}. This is a contradiction, and $F$ is a torus.
+
+If $H$ were a horizontal irreducible hypersurface, then $H|_F$ would be a nonzero effective divisor on the torus $F$ whose Chern class is zero in rational cohomology, because $H^2(X,\Q)=0$. This is impossible on the K\"ahler surface $F$: its integral against a K\"ahler class would be both zero and strictly positive.
+\end{proof}
+
+\begin{remark}\label{remark-s6aut-hopf-sign}
+The proof gives more: in a compact connected complex threefold with $b_2(X)=0$ and a holomorphic algebraic reduction to $\PP^1$ with Hopf surfaces as general fibres, $e(X)\le0$.
+\end{remark}
+
+\section{Group actions}\label{section-s6aut-actions}
+
+\begin{lemma}\label{lemma-s6aut-compact-fixed-point}
+Let a compact connected complex torus $E$ act holomorphically on a connected reduced complex space $U$. If $E$ fixes one point, the action is trivial.
+\end{lemma}
+
+\begin{proof}
+The fixed-point locus is closed. Let $p$ be any fixed point, and choose a neighbourhood $W$ of $p$ with a closed local holomorphic embedding into an open subset of $\C^n$. Compactness of $E$ and continuity of the action give a neighbourhood $U_p$ of $p$ with $E\cdot U_p\subset W$. For $x\in U_p$, compose its holomorphic orbit map $E\to W$ with each coordinate of the embedding. These holomorphic functions on the compact connected complex manifold $E$ are constant. The orbit map is therefore constant, and $x$ is fixed. The fixed-point locus is open as well as closed, so it is all of connected $U$. Reducedness identifies the resulting pointwise identity with the identity holomorphic map.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\textup{\ref{theorem-s6aut-automorphisms}}]
+An automorphism of $X$ acts on the field of meromorphic functions, hence on $\PP^1$ in such a way that $f$ is equivariant, and the connected group $G$ fixes the critical values. If $G$ acts trivially on $\PP^1$, it acts on every smooth fibre, a complex torus, through a connected group of automorphisms, that is, by translations; so commutators act trivially on a dense open set, and $G$ is abelian. This is \textup{(a)}.
+
+Suppose that $G$ acts nontrivially on $\PP^1$. There are at most two critical values. If there were none, $e(X)=e(\PP^1)e(F)=0$. For a fibration of this kind with trivial monodromy on $H_1(F,\Q)$ one has $e(X)\le0$ \cite[Proposition 21.3]{S6II}, which excludes that there is one. So there are two, $0$ and $\infty$ for a coordinate $t$, and the image of $G$ in $\Aut(\PP^1)$ is $\C^*$. Put $X^\circ=f^{-1}(\C^*)$, and choose $V\in H^0(X,T_X)=\Lie G$ that maps to $t\,\partial_t$; its flow satisfies $f\circ\exp(sV)=e^sf$. Let $F=f^{-1}(1)=\C^2/\Lambda$, where $\C^2=H^0(F,T_F)$ and $\Lambda=H_1(F,\Z)$, and let $A\in\mathrm{GL}_2(\C)$ be the action of $\varphi=\exp(2\pi iV)\in\Aut(X)$, which preserves $f$, on $\C^2$. It preserves $\Lambda$, and its restriction $T=A|_\Lambda$ is the monodromy. Formula \eqref{equation-s6aut-component-count} with $\Delta=\{0,\infty\}$ shows that the number of components of $f^{-1}(0)\cup f^{-1}(\infty)$ is $1+\dim H^1(F,\Q)^T$. As it is at least two, there is a nonzero $\lambda\in\Lambda$ with $A\lambda=\lambda$. If $A=1$, the monodromy is trivial and $e(X)\le0$. So $A\ne1$, and $\ker(A-1)=\C\lambda$. The integral matrix $T-1$ has the real kernel $\C\lambda$ of dimension two, so $\Lambda\cap\C\lambda$ has rank two, and
+\[
+ E=\C\lambda/(\Lambda\cap\C\lambda)
+\]
+is an elliptic curve in $F$. Because $A\lambda=\lambda$, the vector field that is equal to $\exp(sV)_*\lambda$ on $f^{-1}(e^s)$ is well defined and holomorphic on $X^\circ$; we write $w$ for it. It is tangent to the fibres, and $E$ acts by its flow on $X^\circ$, by translations on every fibre.
+
+Let $T_{X/\PP^1}$ be the kernel of $df\colon T_X\to f^*T_{\PP^1}$. The sheaf $\mathcal E=f_*T_{X/\PP^1}$ is torsion-free, hence locally free, of rank two; its fibre at $e^s\in\C^*$ is the space of vector fields on the torus $f^{-1}(e^s)$, which we identify with $\C^2$ by $\exp(sV)_*$. The space $H^0(\PP^1,\mathcal E)$ is the Lie algebra of the kernel of $G\to\C^*$. We shall show that it is zero; then $\dim G=1$, and \textup{(b)} holds.
+
+Two operators act on $\mathcal E$: the $\OO$-linear automorphism $\varphi_*$, which is $A$ on the fibres over $\C^*$, and the bracket $\nabla=[V,\,\cdot\,]$, which maps $\mathcal E$ to itself, since $V$ projects to $t\,\partial_t$, and satisfies $\nabla(hW)=t\frac{dh}{dt}W+h\nabla W$. They commute. The kernel $\mathcal E_1$ of $\varphi_*-1$ is a line bundle, and $w$ is a section of $\mathcal E_1$ over $\C^*$ without zeros, with $\nabla w=0$. Near $0$ let $\epsilon$ be a generator of $\mathcal E_1$, and write $\nabla\epsilon=g\epsilon$, $w=h\epsilon$. Then $t\frac{dh}{dt}=-gh$. Since $h$ is a function without zeros on a punctured disc, $g(0)$ is an integer and $h$ is the product of $t^{-g(0)}$ and a holomorphic function without zeros on the disc. So there is an integer $m_0$ such that $t^{m_0}w$ is a generator of $\mathcal E_1$ near $0$, and in the same way $t^{-m_\infty}w$ is one near $\infty$. The degree of $\mathcal E_1$ is $-m_0-m_\infty$.
+
+We claim that $m_0\ge0$, $m_\infty\ge0$ and $m_0+m_\infty>0$. Let $U$ be the inverse image of a disc around $0$, and suppose that $m_0<0$. Then $w=t^{-m_0}\cdot t^{m_0}w$ extends to a holomorphic vector field on $U$ that vanishes on $f^{-1}(0)$. It is complete, because it is tangent to the compact fibres. The elements of $\Lambda\cap\C\lambda$ give the identity on $U\cap X^\circ$, hence on $U$; so $E$ acts on $U$ and fixes the points of $f^{-1}(0)$. By Lemma~\ref{lemma-s6aut-compact-fixed-point} it acts trivially, which contradicts that it acts on the smooth fibres by nontrivial translations. The argument for $m_\infty$ is the same. If $m_0=m_\infty=0$, then $w$ is a vector field on $X$ and $E$ acts on $X$. As $e(X)=2$, this action has a fixed point. Indeed choose a real one-parameter subgroup dense in $E$. If the action had no fixed point, its generating real vector field would have no zero, contrary to the Poincar\'e--Hopf theorem. This is a contradiction as before.
+
+So $\deg\mathcal E_1<0$. If $1$ is the only eigenvalue of $A$, then $(\varphi_*-1)^2=0$, and $\varphi_*-1$ embeds $\mathcal E/\mathcal E_1$ into $\mathcal E_1$. So $\mathcal E/\mathcal E_1$ is a line bundle of degree at most $\deg\mathcal E_1<0$, and $H^0(\PP^1,\mathcal E)=0$.
+
+It remains the case that $A$ has an eigenvalue $b\ne1$, with eigenvector $u$. The eigenvalues of $T$ are $1,1,b,\bar b$, so $(x-b)(x-\bar b)$ has integral coefficients, and $b\bar b=\det T=1$. Thus $b+\bar b$ is an integer in $[-2,2]$, and $|b|=1$. Since $b\ne1$, it is a root of unity of order $N\in\{2,3,4,6\}$. We have $\mathcal E=\mathcal E_1\oplus\mathcal E_b$, where $\mathcal E_b=\ker(\varphi_*-b)$ is a line bundle. For $p\in\Q$ with $e^{2\pi ip}=b^{-1}$ let $u_p$ be the section of $\mathcal E_b$ over $\C^*$ that is equal to $e^{ps}\exp(sV)_*u$ at $e^s$. It is well defined, it has no zeros, and $\nabla u_p=pu_p$. As before, there are such numbers $p_0$ and $-p_\infty$ for which $u_{p_0}$ is a generator of $\mathcal E_b$ near $0$ and $u_{-p_\infty}$ is one near $\infty$, and the degree of $\mathcal E_b$ is $-p_0-p_\infty$.
+
+We claim that $p_0>0$ and $p_\infty>0$. They are not integers, because $b\ne1$. Suppose that $p_0<0$, and let $U$ be as above, so that $W=u_{p_0}$ is a holomorphic vector field on $U$, tangent to the fibres. Let $U'$ be the normalization of the hypersurface $f(x)=\zeta^N$ in $U\times\{|\zeta|<r\}$ for suitable $r$. The hypersurface has no component in $\zeta=0$, and its part over $\zeta\ne0$ is a torus bundle over a punctured disc; so $U'$ is connected. The flow of $W$ preserves $f$ and gives a holomorphic action $\Phi\colon\C\times U'\to U'$ that preserves $\zeta$. The integer $q=-Np_0$ is positive, and $(\tau,x)\mapsto\Phi(\tau\zeta(x)^q,x)$ is again a holomorphic action of $\C$ on $U'$. It is trivial on $\zeta=0$. On the fibre over $\zeta=e^{s/N}$ it is the flow of $\zeta^qe^{p_0s}\exp(sV)_*u=\exp(sV)_*u$. The subspace $\C u$ is the kernel of the integral endomorphism $T^2-(b+\bar b)T+1$, so $\Lambda\cap\C u$ has rank two, and our action is an action of the elliptic curve $\C u/(\Lambda\cap\C u)$, which is not trivial. It fixes every point of the nonempty central fibre $\zeta=0$. This contradicts Lemma~\ref{lemma-s6aut-compact-fixed-point}. The argument for $p_\infty$ is the same. So $\deg\mathcal E_b<0$, and $H^0(\PP^1,\mathcal E)=0$.
+\end{proof}
+
+\begin{remark}\label{remark-s6aut-two-fibre-components}
+In case \textup{(b)} the two critical fibres have three irreducible components together, by \eqref{equation-s6aut-component-count}, because $\dim H^1(F,\Q)^T=2$. The smooth fibres are isomorphic to one torus, with an automorphism whose linear part has the eigenvalue $1$ and is not the identity.
+\end{remark}
+
+\section{Sources, and what was checked}
+
+Besides the theorems on almost homogeneous manifolds and on meromorphic maps that are cited above, two results of \cite{S6II} are used: the classification of the general fibre up to the alternative ``torus or Hopf surface'' (Proposition 6.18, after \cite{CDP98,CDP20}), and $e(X)\le0$ for torus fibrations with trivial monodromy (Proposition 21.3). They were found and proved by GPT-6 Astra (OpenAI), ChatGPT Pro mode and read by Claude Opus 5.5 (Anthropic) at effort max; no human has checked them. Proposition~\ref{proposition-s6aut-horizontal} is, for $S^6$, Proposition 25.5 of the same paper, and the step from $b_1(F)=1$ to irreducible fibres is in Proposition 25.4 there. The component count \eqref{equation-s6aut-component-count} is in \cite[Section~10.5]{AC26}, \cite[Proposition 5.1]{S6II}. Theorem~\ref{theorem-s6aut-torus} and Theorem~\ref{theorem-s6aut-automorphisms} were found and written by Claude Opus 5.5 at effort max on 1 December 2026, while comparing the statements of \cite{HKP} and \cite{CDP20} with the examples of 2026; on the same day another session of the same model read the whole paper, redoing every step, and found no gap. Searches of arXiv (777,000 records by title and abstract), the web and Hexagon on that day showed neither statement. The records of the checks are kept at \url{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}. No human has checked this paper, and nothing is formalized. This review by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 3 December 2026 checked every proof in this paper, weakened the cohomological hypothesis to $b_2(X)=0$, proved the fixed-point lemma for connected reduced complex spaces, and made the torsion-twist and semicontinuity steps explicit. A separate instance of the same model independently reconstructed the Betti-number and component-count arguments and then made a targeted check of the eigenbundle proof; this is not represented as a complete independent re-proof of that proof. The text is dedicated to the public domain (CC0 1.0).
+
+\begin{thebibliography}{99}
+\bibitem{AC26} Claude and L.~Alp\"oge, \emph{The $(3,4,\infty)$ modular family of $2$-tori, completed at its three special points, is a complex structure on $S^6$}, 2026. \url{https://alpo.ge/s6.pdf}.
+\bibitem{CDP98} F.~Campana, J.-P.~Demailly and T.~Peternell, \emph{The algebraic dimension of compact complex threefolds with vanishing second Betti number}, Compositio Math.\ \textbf{112} (1998), 77--91.
+\bibitem{CDP20} F.~Campana, J.-P.~Demailly and T.~Peternell, \emph{The algebraic dimension of compact complex threefolds with vanishing second Betti number}, Compositio Math.\ \textbf{156} (2020), 679--696; arXiv:1904.11179v2.
+\bibitem{Engel} P.~Engel, \emph{Complex structures on $S^6$}, arXiv:2609.38442v1.
+\bibitem{HKP} A.~T.~Huckleberry, S.~Kebekus and T.~Peternell, \emph{Group actions on $S^6$ and complex structures on $\mathbf P_3$}, Duke Math.\ J.\ \textbf{102} (2000), 101--124; arXiv:math/9812076v1.
+\bibitem{LRS} C.~Lehn, S.~Rollenske and C.~Schinko, \emph{The complex geometry of a hypothetical complex structure on $S^6$}, Differential Geom.\ Appl.\ \textbf{57} (2018), 121--137; revised version arXiv:1912.09719v1.
+\bibitem{LR} W.~Liu and S.~Rollenske, \emph{Yet another family of complex structures on $S^6$}, arXiv:2609.33826v2.
+\bibitem{S6II} \emph{The $(3,4,\infty)$ family of complex six-spheres. II. Torus-fibred threefolds and the sign theorem} (2026; AI-produced), hexagon:2612.00159, posted together with this paper; text and records at \url{https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/main/RECORDS.md\#paper-ii}.
+\bibitem{ViaCombs} J.~Viaclovsky, \emph{Combs and complex structures on the six-sphere}, arXiv:2610.10451v1.
+\bibitem{ViaTwo} J.~Viaclovsky, \emph{A two-parameter family of complex structures on $S^6$}, arXiv:2609.33785v1.
+\end{thebibliography}
+\end{document}

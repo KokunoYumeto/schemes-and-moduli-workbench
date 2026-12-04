@@ -1,0 +1,15 @@
+# Decisive steps and adverse tests
+
+3 December 2026; GPT-6 Astra (OpenAI), ChatGPT Pro mode.
+
+| Statement | Decisive step | Positive check | Control that rejects a false extension |
+|---|---|---|---|
+| Theorem 1 | Hopf fibres force irreducible-support fibres and then a horizontal anticanonical divisor; Proposition 6 contradicts e>0. | The component exact sequence was reconstructed; primary and finite-quotient Hopf sections were checked; the uniform power and twist arguments are written in full. | On CP³, dropping b₂=0 makes the claimed reduction χ(T)=e/2 false: 15≠2. The program derives χ(T) from Chern roots. |
+| Strengthened Theorem 1 | Every use of H² is rational or can be made topologically trivial by a torsion-killing multiple. | Poincaré duality plus the alternating H³ pairing gives b₁=b₃=0,e=2. Separate worker inspected the surface-classification and sign-theorem assumptions. | The code enumerates Betti vectors from the definition of Euler characteristic; b₂=1 admits the CP³ control and does not satisfy the conclusion. Enumeration is not the proof of the unbounded statement. |
+| Theorem 2 | Both eigenlines of the relative tangent direct image have negative degree in the moving-base case. | Local regular-singular equations were checked; each forbidden endpoint sign produces a compact elliptic action with a fixed point. The normalized root-cover construction was separately targeted-checked. | The determinant-one hyperbolic matrix has trace 3; lattice preservation alone does not force a root of unity. The complex-line determinant and conjugate eigenvalue calculation supply the missing restriction. |
+| Lemma 8 | Compactness puts all nearby orbits inside one embedded coordinate chart; compact holomorphic orbits there are constant. | Complete elementary proof and separate targeted check. | C* scaling C fixes 0 nontrivially (compactness deleted); {±1} scaling C fixes 0 nontrivially (group connectedness deleted); translating E⊔{point} has a fixed point but is nontrivial (space connectedness deleted). |
+| HKP bound comparison | Meromorphic dependence coefficients are constant only when a=0. | HKP Corollary 1.3 read at that exact step; S6 II Proposition 23.4 supplies the comb bundle and its section count. | m=12 gives h⁰(T)=25, rejecting the universal h⁰(T)≤2. The finite check verifies the bundle arithmetic, not the construction of the comb. |
+
+`code/check_aut_numerics.py` has no data inputs. It was executed normally and again from an empty directory containing only delivered files. Both outputs matched `NUMERICAL_CHECK_OUTPUT.json`. The analytic arguments, the surface classification, and the cited geometric constructions are not formalized by that program.
+
+The separate worker's statement-first attempt reconstructed the Betti, component-count and initial group-action arguments. Its later check of the negative-degree proof is recorded as targeted, not as a completed independent re-proof. The review supplement permits a separately targeted check of revised proofs; that is the check supplied here.

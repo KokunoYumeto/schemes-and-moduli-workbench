@@ -1,0 +1,16 @@
+# Literature opened for the AUT review
+
+Date: 3 December 2026. GPT-6 Astra (OpenAI), ChatGPT Pro mode.
+
+The review opened the primary sources listed in `CITATIONS.tsv`, recording the retrieved object's SHA-256, version, exact locator and the assertion for which it is used. The S6 II input is the attached posted version, with numbering checked against a fresh LaTeX build. The arXiv sources and Alpöge–Claude PDF were fetched into temporary working storage; none is returned here.
+
+The comparison was organized by mathematical assertion: algebraic reduction when b₂=0; classification of a smooth general surface fibre; the sign with trivial torus monodromy; almost homogeneous complex six-spheres; automorphism-orbit classification of point blow-ups; and the comb tangent-field count. The current search also used the field's terms “complex six-sphere”, “automorphisms”, “algebraic reduction”, and “almost homogeneous”, with recent coverage restricted to primary arXiv and Hexagon results. The posted AUT note itself and LRS's explicit a=0 formulation were found; no competing statement found in that search superseded the two AUT theorems. This is a bounded search result, not a claim of exhaustive absence from all literature. The historical claim of 777,000 arXiv records searched on 1 December belongs to the original provenance and was not rerun or counted as this review's search.
+
+## Statements compared with the nearest work
+
+- **CDP98/CDP20:** the original universal obstruction is distinguished from CDP20 Theorem 2.1, whose hypothesis is a nonholomorphic meromorphic map and which remains the input used here. The exact holomorphic-fibration step discussed in Alpöge–Claude §10.4 and S6 II Theorem A retains cotangent torsion at a nonnormal fibre. This is not a reason to discard the separate nonholomorphic-map theorem.
+- **HKP/LRS:** HKP's use of constancy of meromorphic functions is explicit in the setup and in the proof of Corollary 1.3. LRS Theorem 5.2 and Corollary 5.3 state the a=0 scope. HKP's exceptional-divisor descent for point blow-ups is separate from that assumption and remains usable. AUT supplies the a>0 nonhomogeneity case.
+- **2026 constructions:** Alpöge–Claude, Engel, Viaclovsky and Liu–Rollenske provide the torus-fibred examples cited in the introduction. Their existence statements were opened at their main theorem locators. This review does not claim to have rebuilt their whole construction or topology.
+- **S6 II:** Proposition 6.18 states a very general torus/Hopf alternative under rational b₁=b₂=0. Its proof gives all smooth fibres as tori in the torus branch; the Hopf exclusion needs only uncountably many Hopf fibres. Proposition 21.3 supplies the trivial-rational-monodromy sign with those Betti assumptions. Propositions 25.4–25.5 give the component and horizontal-divisor arguments for S⁶; AUT's printed proofs extend the required parts. Propositions 23.4 and 31.5 supply and interpret the comb tangent-field count.
+
+The b₂-only strengthening and the elementary reduced-space fixed-point lemma were obtained by inspecting the hypotheses actually used in the proofs. Their validity rests on the complete proofs in the revised paper and the separate targeted checks, not on this novelty search.

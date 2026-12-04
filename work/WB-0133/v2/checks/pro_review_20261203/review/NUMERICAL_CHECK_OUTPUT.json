@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "scope": "finite algebraic checks, not a proof certificate",
+  "results": {
+    "positive_euler_b2_zero": [
+      [
+        0,
+        0,
+        2
+      ]
+    ],
+    "tangent_riemann_roch": "c1^3/2 - 19*c1*c2/24 + c3/2",
+    "rationally_trivial_c1_c2": "c3/2",
+    "negative_control_omit_b2_zero": {
+      "euler": 4,
+      "tangent_chi": 15,
+      "false_e_over_2_claim_rejected": true
+    },
+    "nontrivial_unit_eigenvalue_orders": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "negative_control_lattice_without_complex_line": "determinant-one matrix [[2,1],[1,1]] has trace 3, rejected by unit-modulus condition",
+    "positive_endpoint_weight_pairs": 175,
+    "negative_control_drop_compactness": "C* scaling C fixes 0 and is nontrivial",
+    "negative_control_drop_group_connectedness": "{+1,-1} scaling C fixes 0 and is nontrivial",
+    "comb_first_example_h0": 25,
+    "negative_control_universal_h0_le_2": "rejected by m=12 comb input"
+  }
+}
