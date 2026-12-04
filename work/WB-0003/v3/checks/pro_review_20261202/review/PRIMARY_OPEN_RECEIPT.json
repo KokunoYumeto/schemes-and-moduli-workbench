@@ -1,0 +1,97 @@
+{
+  "created_utc": "2026-12-02T19:44:56.303551+00:00",
+  "sources": [
+    {
+      "id": "0FD6",
+      "url": "https://stacks.math.columbia.edu/tag/0FD6",
+      "path": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/primary/0FD6.html",
+      "bytes": 18321,
+      "sha256": "6a7d6020483013cddc85cc35de1d1053dc1a309081c65842e341e24950ffa2fe",
+      "pdf": false,
+      "raw_source_copied_to_deliverable": false,
+      "reader": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+      "read_date": "2026-12-02",
+      "actual_read_scope": "Lemma33.47.3, full statement and proof, webpage lines23\u201354",
+      "use": "Bertini smoothness for a globally generated system defining an immersion."
+    },
+    {
+      "id": "0BS2",
+      "url": "https://stacks.math.columbia.edu/tag/0BS2",
+      "path": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/primary/0BS2.html",
+      "bytes": 16968,
+      "sha256": "144b6ab552563e46106ccfa06463c3c60a58126401133ae348d68eefe700d58d",
+      "pdf": false,
+      "raw_source_copied_to_deliverable": false,
+      "reader": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+      "read_date": "2026-12-02",
+      "actual_read_scope": "Lemma53.4.1, full statement and proof, lines22\u201346",
+      "use": "Curve duality for line-bundle/filtration cohomology."
+    },
+    {
+      "id": "0E8T",
+      "url": "https://stacks.math.columbia.edu/tag/0E8T",
+      "path": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/primary/0E8T.html",
+      "bytes": 14437,
+      "sha256": "9ffba193df6a9f5dc6520edce569d7d71cbd8ec9ab286ad1a05a96780408f08a",
+      "pdf": false,
+      "raw_source_copied_to_deliverable": false,
+      "reader": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+      "read_date": "2026-12-02",
+      "actual_read_scope": "Lemma33.23.2, full statement and proof, lines22\u201327",
+      "use": "Length-two surjectivity implies very ampleness for a proper scheme over an algebraically closed field."
+    },
+    {
+      "id": "01XX",
+      "url": "https://stacks.math.columbia.edu/tag/01XX",
+      "path": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/primary/01XX.html",
+      "bytes": 20672,
+      "sha256": "3e0a5acb55b7db37e807384f5d6fb7c757be2cade1a43d465f047b0f4679fc28",
+      "pdf": false,
+      "raw_source_copied_to_deliverable": false,
+      "reader": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+      "read_date": "2026-12-02",
+      "actual_read_scope": "Lemma30.8.4, full statement and proof, lines22\u201358",
+      "use": "Projective-bundle direct images; retains the dual of the symmetric power and determinant twist."
+    },
+    {
+      "id": "01XT",
+      "url": "https://stacks.math.columbia.edu/tag/01XT",
+      "path": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/primary/01XT.html",
+      "bytes": 29661,
+      "sha256": "5de00d1c2631c43c32f5995529fe5e3a6b1156cc21c65a7497c8ca667c07938f",
+      "pdf": false,
+      "raw_source_copied_to_deliverable": false,
+      "reader": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+      "read_date": "2026-12-02",
+      "actual_read_scope": "Lemma30.8.1, complete statement and Cech proof including homotopy calculation, lines24\u201393",
+      "use": "Projective-space cohomology, used to exclude the low embedding-dimensional surface cases."
+    },
+    {
+      "id": "Mukai",
+      "url": "https://www.kurims.kyoto-u.ac.jp/preprint/file/RIMS1736.pdf",
+      "path": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/primary/Mukai.pdf",
+      "bytes": 169254,
+      "sha256": "eced1e8f3c08bc31ab59cad86d1dc532d1ff44752733f3f5591776adfc20e67a",
+      "pdf": true,
+      "raw_source_copied_to_deliverable": false,
+      "reader": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+      "read_date": "2026-12-02",
+      "actual_read_scope": "Primary PDF text printed1\u20132 and4\u20136, display lines19\u201387 and160\u2013334: Theorem1 statement, prime-to-p direct summand, full \u00a71.2 proof and branch smoothness Proposition1.7 proof.",
+      "use": "Exact Tango, trace and branch inputs; no whole-paper claim."
+    },
+    {
+      "id": "Kweon",
+      "url": "https://arxiv.org/pdf/2008.01908v2",
+      "path": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/primary/Kweon.pdf",
+      "bytes": 630258,
+      "sha256": "6b51c49d120ff37682ddacc8e40e3ae1a64bf129b2d886476be8122b7970d9f9",
+      "pdf": true,
+      "raw_source_copied_to_deliverable": false,
+      "reader": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+      "read_date": "2026-12-02",
+      "actual_read_scope": "Actual PDF text pp18\u201319, including full Theorem7.6 proof and Question7.7",
+      "use": "Contextual question and mismatch check; direct manuscript proof replaces shortcut."
+    }
+  ],
+  "additional_inherited_receipts": "All other touched citations are individually mapped in SOURCES.tsv, preserving original reader/date/scope and partial-proof limitations."
+}

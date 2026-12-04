@@ -1,0 +1,230 @@
+{
+  "render": "PyMuPDF scale1.35 RGB no alpha",
+  "before_pages": 26,
+  "final_pages": 26,
+  "before_sha256": "a9900c14ddc124739727f1c217b23f9e6920e0b73e59f032fa8a95b3f850d2e6",
+  "final_sha256": "0d6f1ccb3164236bb899b043c4666112d42022cdc2c2baa362760f49815b0349",
+  "pages": [
+    {
+      "page": 1,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_01.png",
+      "sha256": "7749b634793f3e86eecab3cfc1388277b3ac9989087de38fbdbda9d5e019fb70",
+      "pixel_identical_to_before": false,
+      "inspection": "Actually displayed individually and visually inspected in this review: PASS, legible text/equations/bibliography, no clipping, overlap or missing glyphs."
+    },
+    {
+      "page": 2,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_02.png",
+      "sha256": "40642f8b927ea80ac51d0fcfb7d7e3cbe557fa84a19ec2284cf2a37fa4195f50",
+      "pixel_identical_to_before": true,
+      "inspection": "Exact raster reuse of previously inspected current PDF; evidence records/continuation_paper_02_editorial_delta_20261202.json and predecessor visual chain."
+    },
+    {
+      "page": 3,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_03.png",
+      "sha256": "95f3098eae3b5d0fe54bd4bc8ea2fc211a39f06f53abaa05376352780c16a3a7",
+      "pixel_identical_to_before": true,
+      "inspection": "Exact raster reuse of previously inspected current PDF; evidence records/continuation_paper_02_editorial_delta_20261202.json and predecessor visual chain."
+    },
+    {
+      "page": 4,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_04.png",
+      "sha256": "f35db50f7a20f3a6002452312f45ffea9a8090abddee543c27529148893c9e35",
+      "pixel_identical_to_before": true,
+      "inspection": "Exact raster reuse of previously inspected current PDF; evidence records/continuation_paper_02_editorial_delta_20261202.json and predecessor visual chain."
+    },
+    {
+      "page": 5,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_05.png",
+      "sha256": "fe06095e6e69f53e8346bf7961c1253cf05b673bb89133bd011158b48d3abd01",
+      "pixel_identical_to_before": true,
+      "inspection": "Exact raster reuse of previously inspected current PDF; evidence records/continuation_paper_02_editorial_delta_20261202.json and predecessor visual chain."
+    },
+    {
+      "page": 6,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_06.png",
+      "sha256": "3f8a14a62f4bed4ed073000dbf54cb9e17851fa69e53bf746fc71fea61020f57",
+      "pixel_identical_to_before": true,
+      "inspection": "Exact raster reuse of previously inspected current PDF; evidence records/continuation_paper_02_editorial_delta_20261202.json and predecessor visual chain."
+    },
+    {
+      "page": 7,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_07.png",
+      "sha256": "f36d6dd1ef1ce1247e89ed4acbe6fd7e2e78dbe80c1ffc0d4631abd344a1d12a",
+      "pixel_identical_to_before": true,
+      "inspection": "Exact raster reuse of previously inspected current PDF; evidence records/continuation_paper_02_editorial_delta_20261202.json and predecessor visual chain."
+    },
+    {
+      "page": 8,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_08.png",
+      "sha256": "1d2a3496a26ea3c9e87974ee23ce69c74689c0a096b2f56ee9b71b9c2e0a370c",
+      "pixel_identical_to_before": true,
+      "inspection": "Exact raster reuse of previously inspected current PDF; evidence records/continuation_paper_02_editorial_delta_20261202.json and predecessor visual chain."
+    },
+    {
+      "page": 9,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_09.png",
+      "sha256": "f70a6d51c86b9b15ca4f1a6e5d81e783a5e4cd09b7926095b245e74f3ec10ea8",
+      "pixel_identical_to_before": true,
+      "inspection": "Exact raster reuse of previously inspected current PDF; evidence records/continuation_paper_02_editorial_delta_20261202.json and predecessor visual chain."
+    },
+    {
+      "page": 10,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_10.png",
+      "sha256": "50233f5ba76505660b966e04615d0f1585d384628acd551a5e4f419a014d3ac7",
+      "pixel_identical_to_before": true,
+      "inspection": "Exact raster reuse of previously inspected current PDF; evidence records/continuation_paper_02_editorial_delta_20261202.json and predecessor visual chain."
+    },
+    {
+      "page": 11,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_11.png",
+      "sha256": "a04700cbb85a1590860aeec661c51e6d7ac00b817a4633243e6cd41b5646ce02",
+      "pixel_identical_to_before": true,
+      "inspection": "Exact raster reuse of previously inspected current PDF; evidence records/continuation_paper_02_editorial_delta_20261202.json and predecessor visual chain."
+    },
+    {
+      "page": 12,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_12.png",
+      "sha256": "bbb3cd8badd5481f20b56cd5347f7ca37ec8eb933d63b516d54426c2c5f85ae9",
+      "pixel_identical_to_before": true,
+      "inspection": "Exact raster reuse of previously inspected current PDF; evidence records/continuation_paper_02_editorial_delta_20261202.json and predecessor visual chain."
+    },
+    {
+      "page": 13,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_13.png",
+      "sha256": "b506737f88361464ee68ef42f75571b7e00a83563204a876e468e8efd25e1e64",
+      "pixel_identical_to_before": true,
+      "inspection": "Exact raster reuse of previously inspected current PDF; evidence records/continuation_paper_02_editorial_delta_20261202.json and predecessor visual chain."
+    },
+    {
+      "page": 14,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_14.png",
+      "sha256": "3f4b2218d2168fb4bcf0b3e8e5fbbb417b2cece031675f0eac1d208dc5a3df6a",
+      "pixel_identical_to_before": true,
+      "inspection": "Exact raster reuse of previously inspected current PDF; evidence records/continuation_paper_02_editorial_delta_20261202.json and predecessor visual chain."
+    },
+    {
+      "page": 15,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_15.png",
+      "sha256": "b670dd41b6ba75cbba646079dff0d8fd7280ac65aad9a0bd4cd1122647bcf4aa",
+      "pixel_identical_to_before": true,
+      "inspection": "Exact raster reuse of previously inspected current PDF; evidence records/continuation_paper_02_editorial_delta_20261202.json and predecessor visual chain."
+    },
+    {
+      "page": 16,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_16.png",
+      "sha256": "ecdcf9b134f6aea56a6e96145890cd23ccfc8f8f956eef0ad61bbda6a89fb505",
+      "pixel_identical_to_before": true,
+      "inspection": "Exact raster reuse of previously inspected current PDF; evidence records/continuation_paper_02_editorial_delta_20261202.json and predecessor visual chain."
+    },
+    {
+      "page": 17,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_17.png",
+      "sha256": "46b0b2ab43a69204a3d24b5ccf1c6bdabbd73ee9f4dedc500c2924a455672ffe",
+      "pixel_identical_to_before": true,
+      "inspection": "Exact raster reuse of previously inspected current PDF; evidence records/continuation_paper_02_editorial_delta_20261202.json and predecessor visual chain."
+    },
+    {
+      "page": 18,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_18.png",
+      "sha256": "eb91c23f06d4dbc92d6206c7597fff1b70c30e3a62f28acf8f612d82a225e4c8",
+      "pixel_identical_to_before": true,
+      "inspection": "Exact raster reuse of previously inspected current PDF; evidence records/continuation_paper_02_editorial_delta_20261202.json and predecessor visual chain."
+    },
+    {
+      "page": 19,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_19.png",
+      "sha256": "6f79d8a4ae14c5c0220ee1c94ad3b9d9df54b005e80ec8207511c756c003f36e",
+      "pixel_identical_to_before": true,
+      "inspection": "Exact raster reuse of previously inspected current PDF; evidence records/continuation_paper_02_editorial_delta_20261202.json and predecessor visual chain."
+    },
+    {
+      "page": 20,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_20.png",
+      "sha256": "06821b7428305b4d166e484b792941a7ff77bf2372f1701e66bacc7f256aa005",
+      "pixel_identical_to_before": true,
+      "inspection": "Exact raster reuse of previously inspected current PDF; evidence records/continuation_paper_02_editorial_delta_20261202.json and predecessor visual chain."
+    },
+    {
+      "page": 21,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_21.png",
+      "sha256": "32441449e52a8b49703508893cd41e125c07a08eb1eb45932d6dfb5389e184d3",
+      "pixel_identical_to_before": true,
+      "inspection": "Exact raster reuse of previously inspected current PDF; evidence records/continuation_paper_02_editorial_delta_20261202.json and predecessor visual chain."
+    },
+    {
+      "page": 22,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_22.png",
+      "sha256": "148b637bf068e139817d631bdb78ab7757b722efc566c5e022dcb29d91c1ec80",
+      "pixel_identical_to_before": true,
+      "inspection": "Exact raster reuse of previously inspected current PDF; evidence records/continuation_paper_02_editorial_delta_20261202.json and predecessor visual chain."
+    },
+    {
+      "page": 23,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_23.png",
+      "sha256": "b06de06ec2cab1e94a54af1699c6929a4cedd31cc99e25a7db1eb9e157b0a96d",
+      "pixel_identical_to_before": true,
+      "inspection": "Exact raster reuse of previously inspected current PDF; evidence records/continuation_paper_02_editorial_delta_20261202.json and predecessor visual chain."
+    },
+    {
+      "page": 24,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_24.png",
+      "sha256": "6f03eb62cac05a41b6d29242be70bbb58b6a1920e75b48e00dd71815e21842cf",
+      "pixel_identical_to_before": false,
+      "inspection": "Actually displayed individually and visually inspected in this review: PASS, legible text/equations/bibliography, no clipping, overlap or missing glyphs."
+    },
+    {
+      "page": 25,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_25.png",
+      "sha256": "5a39496bd90c47c165fd8dab68c7e84b827374b42d57a6298b69146e69c6db52",
+      "pixel_identical_to_before": false,
+      "inspection": "Actually displayed individually and visually inspected in this review: PASS, legible text/equations/bibliography, no clipping, overlap or missing glyphs."
+    },
+    {
+      "page": 26,
+      "png": "/workspace/scratch/774da572238d/tmp/kodaira_v4_review/pages/page_26.png",
+      "sha256": "9dace606e4485695b6addcc4b1e1ee773759ffbbeea962d7e43e52913f7c3c5a",
+      "pixel_identical_to_before": false,
+      "inspection": "Actually displayed individually and visually inspected in this review: PASS, legible text/equations/bibliography, no clipping, overlap or missing glyphs."
+    }
+  ],
+  "changed_pages": [
+    1,
+    24,
+    25,
+    26
+  ],
+  "unchanged_pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "directly_inspected_pages": [
+    1,
+    24,
+    25,
+    26
+  ],
+  "inspected_utc": "2026-12-02T19:41:42.578359+00:00",
+  "reader": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "all_26_pages_covered": true
+}

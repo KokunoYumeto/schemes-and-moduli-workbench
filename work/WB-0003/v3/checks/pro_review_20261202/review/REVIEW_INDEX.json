@@ -1,0 +1,217 @@
+{
+  "created_utc": "2026-12-02T18:56:05.185234+00:00",
+  "status": "COMPLETE at recorded scope; next_version provided",
+  "review_id": "E_IIIC_02_KODAIRA_v4",
+  "public_version": "2611.00936v4",
+  "reader": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "effort": "inherited; not separately exposed",
+  "supplement_readme_sha256": "d5b014e56bdff06901a261c71c1b42b2ed2d9a1fd63de48580df22951f22983a",
+  "intake_base": "/workspace/scratch/774da572238d/new_intake_20261202_1644/REVIEW_LETTERS/E_IIIC_02_KODAIRA_v4",
+  "inputs": [
+    {
+      "relative_path": "CHANGES.tsv",
+      "bytes": 1160,
+      "sha256": "f2dab35bc540f8d3ab7a04fae1beb5363fbcd78d410bc9261ab5df887a1f1255",
+      "lines": 3
+    },
+    {
+      "relative_path": "ITEM.md",
+      "bytes": 438,
+      "sha256": "4044d67e387aa543e767bfeea1708279537555f52b83a37a99153710a324cc28",
+      "lines": 9
+    },
+    {
+      "relative_path": "changes.diff",
+      "bytes": 70929,
+      "sha256": "b2b90f1fc3814f2ecb8921a9ea559335fbda98d8276a85be0568080815daa8e6",
+      "lines": 961
+    },
+    {
+      "relative_path": "ours/paper.tex",
+      "bytes": 81046,
+      "sha256": "b91656d725607a1b6ecf5360cc6b91882ec689ab2218c18d07483cf5b6cd79a2",
+      "lines": 1119
+    },
+    {
+      "relative_path": "pro_original/VOL_III_C_PICARD_checkpoint_12_20261130T0027Z__VOL_III_C_PICARD_02.tex",
+      "bytes": 14245,
+      "sha256": "f41ad2fefab3ace2917ae96b79dc347eda62bd82c511bac528c71746ffab7568",
+      "lines": 141
+    },
+    {
+      "relative_path": "pro_original/VOL_III_C_PICARD_checkpoint_12_20261130T0027Z__VOL_III_C_PICARD_02_allp.tex",
+      "bytes": 8114,
+      "sha256": "4cc6949263c560ae6dd6782be4fcb7001e7e110727ac7a86f048c2617043f600",
+      "lines": 109
+    },
+    {
+      "relative_path": "pro_original/VOL_III_C_PICARD_checkpoint_12_20261130T0027Z__VOL_III_C_PICARD_02_embedding.tex",
+      "bytes": 2997,
+      "sha256": "310b8666e1c05697e8abdbfddcfcab6207e9ef375644061b17657f768716f33d",
+      "lines": 25
+    },
+    {
+      "relative_path": "pro_original/VOL_III_C_PICARD_checkpoint_12_20261130T0027Z__VOL_III_C_PICARD_02_family.tex",
+      "bytes": 11751,
+      "sha256": "1caf13b96833fbf6aed744e7d5f2a818381dca71a41c7d19f8b6992f13f26830",
+      "lines": 154
+    },
+    {
+      "relative_path": "pro_original/VOL_III_C_PICARD_checkpoint_12_20261130T0027Z__VOL_III_C_PICARD_02_restrictions.tex",
+      "bytes": 7890,
+      "sha256": "bffdfa70ae4688c15fd247b1709b10a83166120944aab5b01bb2de889f92c93c",
+      "lines": 102
+    },
+    {
+      "relative_path": "pro_original/VOL_III_C_PICARD_checkpoint_12_20261130T0027Z__VOL_III_C_PICARD_02_roots.tex",
+      "bytes": 4497,
+      "sha256": "5e32444d9a5312b170fa469428b4678523606cfd4288467762049e92ad249786",
+      "lines": 64
+    },
+    {
+      "relative_path": "pro_original/VOL_III_C_PICARD_checkpoint_12_20261130T0027Z__VOL_III_C_PICARD_02_source_corrections.tex",
+      "bytes": 8837,
+      "sha256": "08c4289ec9d83c00a36f7ad028f28b40d9c753d67a27558bf5aef0d3168c6795",
+      "lines": 127
+    },
+    {
+      "relative_path": "pro_original/VOL_III_C_PICARD_checkpoint_12_20261130T0027Z__VOL_III_C_PICARD_02_two.tex",
+      "bytes": 11660,
+      "sha256": "e7bdfcdb91e3cfdc978370264845f82e23cb21a947239f231ad7ab384f042cc9",
+      "lines": 166
+    }
+  ],
+  "current_next_version_base": {
+    "path": "papers/paper_02/VOL_III_C_PICARD_papers_02.tex",
+    "bytes": 86373,
+    "sha256": "5df9b940f1aa6f051a46b0f43971eab6d6f1cee3ad320b03e086e98e77b2e752"
+  },
+  "complete_diff_reading_blocks_planned": [
+    [
+      1,
+      127
+    ],
+    [
+      128,
+      275
+    ],
+    [
+      276,
+      436
+    ],
+    [
+      437,
+      614
+    ],
+    [
+      615,
+      785
+    ],
+    [
+      786,
+      961
+    ]
+  ],
+  "completed_diff_blocks": [
+    [
+      1,
+      127
+    ],
+    [
+      128,
+      275
+    ],
+    [
+      276,
+      436
+    ],
+    [
+      437,
+      614
+    ],
+    [
+      615,
+      785
+    ],
+    [
+      786,
+      961
+    ]
+  ],
+  "no_raw_inputs_copied": true,
+  "requirements": [
+    "Exhaustive substantive changed-line verdicts from full diff, not CHANGES pointers alone",
+    "Current Paper02 is the next-version base",
+    "Communicate mathematical edits for separate targeted checking before insert",
+    "Open touched citation locators; distinguish actual historical/session reuse from new reading",
+    "Theorem-first abstract of usual field length and exact required model naming",
+    "Build and inspect resulting full next-version PDF",
+    "Complete REVIEW/VERDICTS/CHANGES/source-vs-posted diff and explicit final disposition"
+  ],
+  "updated_utc": "2026-12-02T19:20:07.499585+00:00",
+  "last_updated_utc": "2026-12-02T19:48:00.194255+00:00",
+  "completed_read_scopes": {
+    "changes.diff": [
+      [
+        1,
+        127
+      ],
+      [
+        128,
+        275
+      ],
+      [
+        276,
+        436
+      ],
+      [
+        437,
+        614
+      ],
+      [
+        615,
+        785
+      ],
+      [
+        786,
+        961
+      ]
+    ],
+    "pro_original_main": [
+      [
+        1,
+        141
+      ]
+    ],
+    "pro_original_two": [
+      [
+        1,
+        90
+      ],
+      [
+        91,
+        166
+      ]
+    ],
+    "current_vs_posted_normalized_diff": [
+      [
+        1,
+        180
+      ],
+      [
+        181,
+        255
+      ],
+      [
+        256,
+        331
+      ]
+    ]
+  },
+  "verdict_count": 71,
+  "added_diff_lines_covered": 954,
+  "source_scope_rows": 26,
+  "bibliographic_keys": 22,
+  "check_events": 28,
+  "final_receipt": "FINAL_RECEIPT.json"
+}

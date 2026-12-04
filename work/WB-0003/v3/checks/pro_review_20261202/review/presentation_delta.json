@@ -1,0 +1,9 @@
+{
+  "created_utc": "2026-12-02T19:35:20.224714+00:00",
+  "before_tex_sha256": "5df9b940f1aa6f051a46b0f43971eab6d6f1cee3ad320b03e086e98e77b2e752",
+  "after_tex_sha256": "cd91a8e82498dbc10b34b20efbed16e771b65024ec443cbfbcccbaf476c56d6c",
+  "proof_environment_count": 24,
+  "proof_environments_byte_identical": true,
+  "abstract_words_whitespace": 161,
+  "edits": "Abstract; series sentence; date and exact model nomenclature; final review sentence. No mathematical body change."
+}

@@ -1,0 +1,1055 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools}
+\usepackage[a4paper,margin=29mm]{geometry}
+\usepackage{microtype,booktabs,longtable,array,enumitem}
+\usepackage[round,authoryear]{natbib}
+\usepackage[hidelinks,breaklinks]{hyperref}
+\usepackage{xurl}
+\setlength{\emergencystretch}{1.5em}
+\setlist{topsep=4pt,itemsep=3pt}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\PicTau}{\operatorname{Pic}^{\tau}}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\Alb}{\operatorname{Alb}}
+\newcommand{\kkbar}{\overline{k}}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+
+\newcommand{\PP}{\mathbb P}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\title{Very ample counterexamples to Kodaira vanishing on surfaces,\protect\\ after Raynaud\thanks{AI-produced. Mathematics and text by GPT-6 Astra (OpenAI), ChatGPT Pro mode; revised on 2 December 2026. Earlier checks and this version's checks are distinguished in the closing note. No human has checked this text. Our text is dedicated to the public domain under CC0~1.0.}}
+\author{}
+\date{2 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For every algebraically closed field of positive characteristic, there is a smooth projective surface $Y$ with a very ample line bundle $L$ such that $h^1(Y,L^{-1})=1$. Restriction to every smooth connected divisor in $|L|$ has a one-dimensional Picard tangent kernel and kills a nonzero homomorphism from $\alpha_p$. The construction answers Raynaud's question about very ample nonvanishing. A tame cyclic cover of a Tango ruled surface carries an ample generated bundle whose only nonzero negative first cohomology occurs at the first power. Adjoining independent roots of a general basis of a sufficiently positive complete linear system makes its pullback very ample and preserves that cohomology group. In characteristic two, the resulting bundle has 562 sections and the surface has irregularity 565. We also determine the exact nonvanishing range in the original positive two-parameter family and prove that its nonvanishing polarizations are never very ample. The constructions are credited to the earlier public treatment, with precise comparisons and local corrections to the cited literature.
+\end{abstract}
+
+\section{Raynaud's question and the theorems}
+This is the second paper of \emph{Cohomology and motives, III: Picard schemes, fundamental groups, abelian varieties and curves}. The question concerns a fixed very ample linear system whose smooth members fail to detect tangent vectors of the Picard scheme. It is complementary to birational Picard comparison and to sufficiently positive geometric generic curves detecting the torsion Picard scheme \citep[Theorems~A--B]{V_PaperOne2026}. The result is a statement about the full Picard scheme. An infinitesimal tangent direction does not, by itself, give a nontrivial geometric point.
+
+Throughout, a variety is integral and of finite type over its indicated field, and $h^i$ denotes the dimension of coherent cohomology. Projective bundles parametrize rank-one quotients: for $\pi:\PP_C(V)\to C$ one has $\pi_*\OO(1)=V$. All the varieties constructed below are projective over an algebraically closed field. A line bundle is generated if its global sections generate every fiber. It is very ample if its complete linear system is a closed immersion.
+
+For a smooth projective surface $X$ in characteristic zero, Kodaira vanishing gives $H^1(X,L^{-1})=0$ when $L$ is ample. Raynaud's construction disproves this in positive characteristic \citep[pp.~273--278]{V_Raynaud1978}. His Remarque~3, p.~278, asks whether one can require generation by global sections, or very ampleness. On a curve the relevant negative cohomology is $H^0(L^{-1})$, which vanishes by degree in every characteristic. Thus surfaces are the first possible dimension.
+
+\begin{mainthm}[Very ample nonvanishing in every characteristic]\label{theorem-p02-main-allp}
+Let $p$ be a prime and let $k$ be any algebraically closed field of characteristic $p$. There is a smooth projective connected surface $Y/k$ with a very ample line bundle $L$ such that
+\[
+ h^1(Y,L^{-1})=1.
+\]
+For every smooth connected $H\in|L|$, the kernel of $\Pic_{Y/k}\to\Pic_{H/k}$ has one-dimensional tangent space at its identity. In particular this restriction is not a closed immersion. It kills a nonzero homomorphism $\alpha_p\to\Pic_{Y/k}$.
+
+The construction begins with a smooth cyclic cover $S$ of degree $p+1$ of a ruled surface over an Artin--Schreier curve. It carries an ample generated bundle $Q$ for which
+\[
+ h^1(S,Q^{-1})=1,\qquad H^1(S,Q^{-r})=0\quad(r\ge2),
+ \qquad Q^{(p+1)^2}\text{ is very ample}.
+\]
+\end{mainthm}
+
+The tangent assertion answers the closed-immersion part of Kweon's Question~7.7 \citep[pp.~18--19]{V_Kweon2022}. His Theorem~7.6 concerns injectivity on $\alpha_p$-valued points of the torsion Picard scheme. The proof below constructs a nonzero group homomorphism from $\alpha_p$ in the restriction kernel, using the usual associated-line-bundle construction directly. The theorem here leaves the geometric-point injectivity question separate. A nonreduced kernel can have only one geometric point.
+
+The general operation used to obtain the very ample bundle preserves the dimension of the variety and the cohomology as an explicit direct sum.
+
+\begin{mainthm}[Roots of a basis]\label{theorem-p02-main-roots}
+Let $X$ be a smooth projective connected variety of positive dimension over an algebraically closed field $k$. Let $Q$ be generated by global sections and let $m\ge2$ be invertible in $k$, with $Q^m$ very ample. For a general basis $s_1,\ldots,s_r$ of $H^0(X,Q^m)$, adjoin one independent $m$th root of each $s_i$. The resulting map $\rho:Y\to X$ is finite flat of degree $m^r$, $Y$ is smooth, projective and connected, and $L=\rho^*Q$ is very ample. For every $j\ge0$,
+\[
+ H^j(Y,L^{-1})\cong
+ \bigoplus_{0\le a_1,\ldots,a_r<m}H^j(X,Q^{-1-a_1-\cdots-a_r}).
+\]
+In particular the original negative cohomology is a direct summand.
+\end{mainthm}
+
+The independent roots give a cover of degree $m^r$, not the degree-$m^{r-1}$ cover obtained by taking the projective Kummer map. The pulled-back sections of $Q$ separate its diagonal root-of-unity orbits. Positive dimension is also necessary for the connectedness statement.
+
+\begin{mainthm}[The explicit characteristic-two example]\label{theorem-p02-main-two}
+Let $k$ be algebraically closed of characteristic two. On the Raynaud surface $S$ associated with $C:y^2+y=x^{15}$ and $N=\OO_C(2\infty)$, let $E$ be the positive ramification section and $f:S\to C$ the fibration. The bundle $Q=\OO_S(2E)\otimes f^*N$ is ample and generated, and
+\[
+ h^0(S,Q)=6,\quad h^1(S,Q^{-1})=1,\quad H^1(S,Q^{-r})=0\ (r\ge2),
+ \quad h^1(S,\OO_S)=9.
+\]
+Its ninth power is very ample, with $h^0(S,Q^9)=556$. The cover of Theorem~\ref{theorem-p02-main-roots} for $m=9$ has degree $9^{556}$ and satisfies
+\[
+ h^0(Y,L)=562,\qquad h^1(Y,L^{-1})=1,\qquad h^1(Y,\OO_Y)=565.
+\]
+It can be chosen over an algebraic closure of a finite field and then extended to $k$.
+\end{mainthm}
+
+\subsection{Credit, comparison and scope}
+The characteristic-two curve, ruled surface and cubic cover are Raynaud's, with the data of his Remarque~3. The generated bundle uses twice the ramification section in place of the original single section. In characteristic $p$ we use $p$ times that section and a cyclic cover of degree $p+1$; for odd $p$ this is not Raynaud's double cover. Tango's Frobenius-killed extension, in the form stated by \citet[Theorem~1]{V_Mukai2013}, provides the smooth inseparable branch curve.
+
+Taking roots of a basis is a familiar finite-cover construction. \citet[proof of Proposition~7.2]{V_Bhatt2012} uses roots of sections to obtain global generation. The affine-chart argument below proves the additional very-ampleness conclusion under the hypotheses of Theorem~\ref{theorem-p02-main-roots}. The prime-to-characteristic degree preserves nonvanishing by a direct-summand argument, also used by \citet[p.~2]{V_Mukai2013}.
+
+Lauritzen constructs very ample counterexamples on homogeneous spaces \citep[Introduction and \S4.2]{V_Lauritzen1996}; Lauritzen and Rao give elementary examples in dimensions $3n-3$, for $n\ge3$ and $p\ge n-1$, with nonvanishing in degree $3n-4$ \citep[Introduction and \S2]{V_LauritzenRao1997}. Their results do not give the surface first-cohomology statement here.
+
+Zhang's $n$-Tango and $n$-Raynaud constructions give a different strengthening of Raynaud's nonvanishing: for every prescribed $m>0$ there is an ample bundle $H$ with $H^1(H^{-p^m})\ne0$ \citep[Theorem~4.2, arXiv:2210.00967v4]{V_ZhangNRaynaud2025}. That theorem concerns an arbitrarily high negative power and asserts neither generation nor very ampleness of $H$. Our bundle has its unique negative first-cohomology exception at the first power, which is exactly what permits the dimension-one cohomology calculation after taking roots. The two conclusions address different features of the same constructions. Remark~\ref{remark-p02-zhang-local-corrections} gives two local corrections to the inspected proof without changing Zhang's existence theorem.
+
+Bernasconi and Valloni study the arithmetic consequences of Kodaira nonvanishing over global function fields. Their criterion uses generation of a Frobenius power of the nonvanishing bundle, descent to the $p$th-power subfield, and an additional point-separation hypothesis for its stronger conclusion \citep[Theorem~2.18]{V_BernasconiValloni2026}. Their Raynaud examples in odd characteristic have a globally generated $p$th power separating points \citep[Theorem~1.2; Propositions~3.13--3.14]{V_BernasconiValloni2026}. Generation and point separation of that power permit purely inseparable behaviour on fibres and do not assert that the original nonvanishing bundle embeds the surface. We assert no arithmetic corollary from their theorem here.
+
+The same very ample surface construction is used in \emph{Counterexamples to integral weak Lefschetz in Grothendieck's Cristaux, after Raynaud and Mukai}, where products and further Tango iterations give integral crystalline restriction maps with nonsaturated image or nonzero kernel \citep[Theorems~A--C]{V_IntegralWL2026}. Those crystalline conclusions are cited as separate results. The surface construction and its coherent cohomology, on which the present paper relies, are proved here in full.
+
+This paper revises the fourth public version \citep{V_EarlierNote2026}. The surface and covering constructions, the all-characteristic seed, the exact nonvanishing range and the characteristic-two invariants were already proved there. All their proofs are given below. This revision adds the comparisons with Zhang and Bernasconi--Valloni, the Takayama--Zheng attribution, the proved local corrections in Remark~\ref{remark-p02-zhang-local-corrections}, and a direct $\alpha_p$-torsor argument for the Picard kernel. The boundary correction to the inspected first arXiv version of \citet{V_Zheng2017} is also proved below, with that version specified. We make no claim of priority for the constructions.
+
+\begin{center}\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.34\linewidth}>{\raggedright\arraybackslash}p{0.35\linewidth}@{}}
+\toprule
+\textbf{Question} & \textbf{Earlier input} & \textbf{Conclusion developed here}\\
+\midrule
+Ample nonvanishing & Raynaud's cyclic surfaces; Tango's extension & A generated twist with one-dimensional negative $H^1$ in every characteristic.\\\addlinespace
+Generation and embedding & Bhatt's roots of sections; tame covering algebras & A smooth finite cover on which the generated bundle becomes very ample.\\\addlinespace
+Exact surface invariants & Raynaud's curve and cubic cover & The numbers $6,9,556,562,565$ and the complete higher-negative vanishing.\\\addlinespace
+Picard restriction & The Picard tangent-space formula and the $\alpha_p$-torsor sequence & A one-dimensional tangent kernel and a killed $\alpha_p$ homomorphism.\\\addlinespace
+The original two-parameter family & Frobenius descent and cyclic eigensheaves & An exact nonvanishing range and exclusion of very ample nonvanishing within that family.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Proof overview}
+There are two geometric obstacles. The original nonvanishing polarization is not generated along the ramification section, and merely replacing it by a large power can destroy its negative cohomology. The twist by $p$ times the section corrects the first obstacle. The cyclic eigensheaf formula identifies the sections that generate precisely there. A Frobenius connection on the underlying extension controls the dual symmetric powers in its negative direct images. It leaves exactly one global section for $Q^{-1}$ and none for higher negative powers.
+
+To obtain an embedding, choose a general basis of a very ample power and take an independent tame root of each basis element. Bertini makes the branch divisors meet transversely, and the local root equations then give a smooth cover. On a chart where a section $u$ of $Q$ does not vanish, the ratios of the roots to $u$ generate the whole affine coordinate ring. This proves a closed immersion, including tangent directions at ramification points. The direct-sum covering algebra computes the cohomology without enumerating the enormous cover.
+
+The characteristic-two model makes every geometric ingredient explicit. Its curve has pole semigroup generated by $2$ and $15$. Three eigensheaves of the ninth power contribute $210$, $186$ and $160$ sections. Taking roots of all $556$ sections then adds $556$ to the original six sections and to the original irregularity nine. The negative first cohomology remains one-dimensional because every higher negative summand vanishes. The final divisor exact sequence turns that coherent calculation into the Picard tangent-kernel statement.
+
+\section{Roots of a complete linear system}\label{section-p02-roots}
+This section proves that global generation can be upgraded to very ampleness while retaining negative cohomology.
+
+\begin{proof}[Proof of Theorem~\ref{theorem-p02-main-roots}]
+Write $Q^{-a}$ for $(Q^{\otimes a})^{-1}$. Since $m$ is invertible in $k$, adjoining an $m$-th root of a section $s$ of
+$Q^{\otimes m}$ means taking $\Spec_X\bigoplus_{a=0}^{m-1}Q^{-a}$, with multiplication
+$Q^{-a}\otimes Q^{-a'}\to Q^{-a-a'}$ when $a+a'<m$. When $a+a'\ge m$ the product is followed by multiplication by $s$,
+from $Q^{-a-a'}$ to $Q^{-a-a'+m}$. Adjoining roots of $s_1,\dots,s_r$ simultaneously gives
+\begin{equation}\label{equation-p02-rootalgebra}
+ \rho:Y=\Spec_X\Bigl(\bigotimes_{i=1}^r\bigoplus_{a=0}^{m-1}Q^{-a}\Bigr)\longrightarrow X,\qquad
+ \rho_*\OO_Y=\bigoplus_{0\le a_i\le m-1}Q^{-(a_1+\cdots+a_r)} .
+\end{equation}
+This is finite and locally free of degree $m^r$, so $Y$ is projective.
+
+\emph{Choice of the basis.} The tuples $(s_1,\dots,s_r)$ form an affine space over $k$. By Bertini's theorem for the
+very ample bundle $Q^{\otimes m}$ over the algebraically closed field $k$ \citep[Tag~0FD6]{V_Stacks}, applied
+successively to $X$ and to the intersections already formed, the following conditions are nonempty and open:
+\begin{itemize}
+\item the $s_i$ form a basis;
+\item each divisor $D_i=\{s_i=0\}$ is smooth;
+\item the divisors meet transversally;
+\item no $\dim X+1$ of them have a common point.
+\end{itemize}
+A finite intersection of nonempty open subsets of an irreducible variety is nonempty, and over the infinite field $k$
+it has rational points. We take $(s_i)$ to be such a point.
+
+\emph{Smoothness and connectedness.} At a point $x\in X$ the divisors $D_i$ through $x$ have local equations forming
+part of a regular system of parameters. Adjoining $m$-th roots of these parameters gives again a regular local ring.
+Adjoining $m$-th roots of the remaining $s_i$, which are units at $x$, is étale because $m$ is invertible. Hence $Y$ is
+smooth. Since $Q^{\otimes m}$ is very ample, $Q$ is ample, and since $X$ has positive dimension,
+$H^0(X,Q^{-a})=0$ for $a>0$. (Positive dimension is needed here: for $X=\Spec k$, $Q=\OO_X$ and $m=3$, a basis
+$(c)$ gives three points $t^3=c$.) By
+\eqref{equation-p02-rootalgebra}, $H^0(Y,\OO_Y)=H^0(X,\OO_X)=k$. A smooth proper scheme with $H^0(\OO)=k$ is connected, and
+being smooth it is integral.
+
+\emph{Cohomology.} By the projection formula, $\rho_*L^{-1}=Q^{-1}\otimes\rho_*\OO_Y$, and $\rho$ is finite. So
+\eqref{equation-p02-rootalgebra} gives the displayed decomposition of $H^i(Y,L^{-1})$, whose summand with all $a_i=0$ is
+$H^i(X,Q^{-1})$.
+
+\emph{Very ampleness.} On $Y$ let $t_i$ be the tautological section of $L$ with $t_i^m=\rho^*s_i$. It is the unit
+section $1$ of the summand $\OO_X=Q\otimes Q^{-1}$ of $\rho_*L$, in the $i$-th factor with $a_i=1$. Let
+$u_1,\dots,u_M$ be a basis of $H^0(X,Q)$. Consider the morphism $\phi:Y\to\PP^{r+M-1}$ given by the sections
+$t_1,\dots,t_r,\rho^*u_1,\dots,\rho^*u_M$ of $L$; these have no common zero because the $u_j$ generate $Q$. Fix $j$,
+put $u=u_j$, and let $X_u\subset X$ be the open set where $u\ne0$. Since $u^m$ is a section of the very ample bundle
+$Q^{\otimes m}$ and the $s_i$ form a basis of its sections, $X_u$ is the standard affine chart of the embedding by
+$|Q^{\otimes m}|$ given by $u^m\ne0$. Its coordinate ring is therefore generated over $k$ by the functions $s_i/u^m$. On
+$\rho^{-1}(X_u)$ the bundle $L$ is trivialized by $u$. By \eqref{equation-p02-rootalgebra},
+\[
+ \OO\bigl(\rho^{-1}(X_u)\bigr)=\OO(X_u)[z_1,\dots,z_r]/(z_i^m-s_i/u^m),\qquad z_i=t_i/u .
+\]
+Since $s_i/u^m=z_i^m$, this ring is generated over $k$ by the $z_i$ alone. Now $\rho^{-1}(X_u)$ is the inverse image under
+$\phi$ of the standard chart $\{\rho^*u\ne0\}$ of the projective space, and the coordinate functions of that chart map
+onto generators of its coordinate ring. So $\phi$ is a closed immersion over each such chart. The charts cover the image
+because $Q$ is generated by the $u_j$. Thus $\phi$ is an immersion, and as $Y$ is proper it is a closed immersion. So
+$L$ is very ample. 
+
+\end{proof}
+
+\begin{remark}\label{remark-p02-root-diagonal}
+The sections $\rho^*u_j$ cannot be omitted. The roots $t_i$ alone define the map to the fibre product of $X$ with the
+Kummer map $[x_i]\mapsto[x_i^m]$ of $\PP^{r-1}$. That map identifies the points $(t_i)$ and $(\zeta t_i)$ for
+$\zeta\in\mu_m$, so it is not injective.
+\end{remark}
+\section{Two embedding criteria}
+The following elementary criteria give a uniform bound for the very ample power of each seed.
+
+\begin{lemma}\label{lemma-p02-ruled-embedding}
+Let $C$ be a smooth projective connected curve of genus $g$, let $N$ have degree $\nu>0$, and let
+$0\to\OO_C\to V\to N^\ell\to0$ be an extension, where $\ell>0$. On $\pi:P=\PP_C(V)\to C$ the bundle
+$\OO_P(a)\otimes\pi^*N^b$ is generated if $a\ge0$ and $b\nu\ge2g$, and very ample if $a\ge1$ and $b\nu\ge2g+1$.
+\end{lemma}
+\begin{proof}
+The bundle $\Sym^aV\otimes N^b$ has a filtration with line quotients $N^{b+\ell j}$ for $0\le j\le a$. If $W\subset C$ has length one in the first case, or length at most two in the second, each quotient after tensoring with $\OO_C(-W)$ has degree greater than $2g-2$. Curve Serre duality \citep[Tag~0BS2]{V_Stacks} gives vanishing of its $H^1$. Induction through the filtration therefore makes
+\[
+ H^0(P,\OO_P(a)\otimes\pi^*N^b)\longrightarrow
+ H^0(P_W,\OO_P(a)\otimes\pi^*N^b|_{P_W})
+\]
+surjective. For length one this and generation of $\OO_{\PP^1}(a)$ prove generation.
+
+For very ampleness, let $Z\subset P$ have length two and let $W$ be its scheme-theoretic image in $C$. Then $W$ has length at most two. If it has length one, $Z$ lies in a single fiber and $\OO_{\PP^1}(a)$ separates it because $a\ge1$. If $W$ has length two, the surjection $Z\to W$ is an isomorphism: the corresponding injection of finite algebras has equal lengths. Thus $Z$ is a section of $P_W\to W$. Both bundles defining $P_W$ and the twist are trivial on each local component of the Artinian scheme $W$; generation of $\OO_{P_W}(a)$ gives the required restriction onto that section. The displayed surjection now shows that global sections separate every length-two subscheme of $P$, which is the very-ampleness criterion \citep[Tag~0E8T]{V_Stacks}.
+\end{proof}
+
+\begin{lemma}\label{lemma-p02-finite-embedding}
+Let $\psi:S\to P$ be a finite morphism of projective schemes over a field. Suppose $\psi_*\OO_S$ is generated as an $\OO_P$-algebra by an invertible subsheaf $\mathcal M$. If $B$ is very ample on $P$ and $B\otimes\mathcal M$ is generated by global sections, then $\psi^*B$ is very ample on $S$.
+\end{lemma}
+\begin{proof}
+For $b\in H^0(P,B)$, the open $P_b$ is affine and its coordinate ring is generated by ratios $s/b$ of global sections of $B$. Over $P_b$ the sheaf $\mathcal M$ is generated by the ratios $\sigma/b$ with $\sigma\in H^0(P,B\otimes\mathcal M)$. Since $P_b$ is affine, these ratios also generate its module of sections. They therefore generate the algebra $H^0(P_b,\psi_*\OO_S)$ together with the functions $s/b$. By the projection formula all of these are ratios of sections of $\psi^*B$. The complete-linear-system morphism consequently restricts to a closed immersion over every chart on which the pulled-back $b$ is nonzero. These charts cover $S$, because $B$ is generated. They prove that the morphism is an immersion, and properness makes it a closed immersion.
+\end{proof}
+\section{Frobenius-split extensions and the exact cyclic-cover range}
+This section controls the negative cohomology of the seed polarizations. It explains both why their generated twist works and why none of the positive twists on the original cyclic surface is itself a very ample counterexample.
+
+The two-parameter family $Z_{a,b}$ was introduced by \citet[\S5, Theorem~21, arXiv:0805.0524v4]{V_Takayama2010}. Its asserted nonvanishing for every $a\ge1$ relies on the direct-image formula corrected by \citet[\S\S2--3, especially Theorem~3.7, arXiv:1509.04993v1]{V_Zheng2017}. Proposition~\ref{proposition-p02-family-range} below determines the exact range, including the remaining $d=1$, $a=1$ boundary. We credit the family to Takayama and the direct-image correction to Zheng; the valuation formula and the exact range used here are proved in full.
+
+\begin{lemma}\label{lemma-p02-family-hom}
+Let $C$ be a smooth projective connected curve over an algebraically closed field of characteristic $p>0$. Let $T$ have positive degree, and let
+\[
+0\longrightarrow\OO_C\longrightarrow V\longrightarrow T\longrightarrow0
+\]
+be a nonsplit extension whose pullback by absolute Frobenius $F_C$ splits. If $0\le n<p$ and $A$ is a line bundle with $\deg A<n\deg T$, then
+\[
+ \Hom_C(\Sym^nV,A)=0.
+\]
+Moreover the canonical quotient spans
+\[
+ \Hom_C(\Sym^nV,T^n)=k.
+\]
+\end{lemma}
+\begin{proof}
+The assertion for $n=0$ is the degree criterion for a line bundle, together with $H^0(C,\OO_C)=k$. Suppose $n>0$. The splitting
+$F_C^*V=\OO_C\oplus T^p$ is unique: two splittings differ by a homomorphism $T^p\to\OO_C$, which is zero by degree. The canonical Frobenius connection preserves the first summand. Its second fundamental map is
+\[
+ \beta:T^p\longrightarrow\Omega_C^1.
+\]
+This map is nonzero. Otherwise the splitting would be horizontal and would descend to a splitting of the original extension by Cartier descent \citep[Theorem~5.1, pp.~190--191]{V_Katz1970}. The hypotheses of that theorem hold because $C$ is smooth over a perfect field. Here one can also see the descent of the splitting directly: coefficients of a horizontal homomorphism in Frobenius frames have differential zero, hence are $p$th powers in the function field; their roots remain regular by the valuation criterion on the smooth curve and glue uniquely.
+
+For $\varphi:\Sym^nV\to A$, its Frobenius pullback is horizontal. Write its components with respect to the splitting as
+\[
+ \varphi_j:T^{pj}\longrightarrow A^p,\qquad 0\le j\le n.
+\]
+Under the strict degree inequality the component $\varphi_n$ is zero. In the symmetric power the connection maps the summand of exponent $j$ to that of exponent $j-1$, with coefficient $j\beta$, in addition to terms within exponent $j$. If $\varphi_j$ is zero and all higher components have already vanished, horizontality gives
+$j\beta\varphi_{j-1}=0$. Since $1\le j\le n<p$ and $\beta\ne0$, the component $\varphi_{j-1}$ is zero. Induction gives $F_C^*\varphi=0$. Frobenius is faithfully flat on the smooth curve, so $\varphi=0$.
+
+For $A=T^n$, the highest component is multiplication by a scalar $c\in k$. Subtract from $\varphi$ the unique scalar multiple of the canonical quotient whose Frobenius pullback has highest component $c$; the scalar has a $p$th root because $k$ is algebraically closed. The difference now has highest component zero, and the same descending argument kills every component. This proves the one-dimensional assertion. No identification of $\Sym^n(V^\vee)$ with $(\Sym^nV)^\vee$ is used.
+\end{proof}
+
+We specify the geometric family before giving its range. Let $\ell\ge2$ divide $p+1$, put $d=(p+1)/\ell$, and let $N$ be a line bundle of positive degree $\nu$ on $C$. Set $T=N^\ell$ and take an extension as in Lemma~\ref{lemma-p02-family-hom}. On $P=\PP_C(V)$ let $D$ be the section defined by $V\twoheadrightarrow T$, so $\OO_P(D)=\OO_P(1)$. Suppose the associated inseparable multisection $G$ is smooth and disjoint from $D$, and
+\[
+ \OO_P(G)=\OO_P(p)\otimes\pi^*T^{-p}.
+\]
+The Tango construction below supplies precisely these hypotheses. Put
+\[
+ \mathcal M=\OO_P(-d)\otimes\pi^*N^p.
+\]
+Then $\mathcal M^{-\ell}=\OO_P(D+G)$. The branch section defines a cyclic cover
+\[
+ \psi:S=\operatorname{Spec}_P\left(\bigoplus_{i=0}^{\ell-1}\mathcal M^i\right)\longrightarrow P.
+\]
+It is smooth because $\ell$ is invertible and the branch divisor is smooth. It is connected because every $\mathcal M^i$ for $i>0$ has negative degree on the fibers of $\pi$, so $H^0(S,\OO_S)=k$. Let $f=\pi\psi$ and let $E$ be the reduced inverse image of $D$. Thus $E\simeq C$, $\psi^*D=\ell E$, and $E^2=\nu$.
+
+\begin{lemma}[The eigensheaves at the ramification section]\label{lemma-p02-family-eigen}
+For every integer $a$,
+\[
+ \psi_*\OO_S(aE)=
+ \bigoplus_{i=0}^{\ell-1}\mathcal M^i
+ \left(\left\lfloor\frac{a+i}{\ell}\right\rfloor D\right).
+\]
+\end{lemma}
+\begin{proof}
+Near the generic point of $D$, let $u$ be its equation and let $z$ generate $\mathcal M$ in the cyclic algebra. Then $z^\ell=u$ times a unit, so $v_E(z)=1$ and $v_E(u)=\ell$. For the $i$th character summand a rational coefficient $b$ is allowed exactly when
+$\ell v_D(b)+i\ge-a$, which gives the displayed floor. Distinct characters have valuations in distinct residue classes modulo $\ell$, so cancellation does not enlarge the allowed poles. Away from $D$ the assertion is the original finite algebra. These divisorial conditions characterize the invertible sheaf on the normal surface, proving the global formula, including negative $a$.
+\end{proof}
+
+\begin{lemma}[Ampleness of the positive twists]\label{lemma-p02-family-ample}
+For positive integers $a,b$, the bundle $\OO_S(aE)\otimes f^*N^b$ is ample.
+\end{lemma}
+\begin{proof}
+Its self-intersection is $(a^2+2ab)\nu>0$, and its intersection with $E$ is $(a+b)\nu>0$. On any other horizontal integral curve, the intersection with the effective divisor $E$ is nonnegative and that with $f^*N$ is positive. For a vertical integral curve $B$, finiteness of $\psi$ makes $\psi_*B$ a positive multiple of a fiber of $P\to C$. Since $D$ meets that fiber once, the projection formula gives
+\[
+ E\cdot B=\frac1\ell D\cdot\psi_*B>0.
+\]
+Thus the bundle has positive intersection with every integral curve. The Nakai--Moishezon--Kleiman criterion applies over the present field \citep[Theorem~1.2.23, pp.~33--36; Remark~1.2.38, p.~39]{V_Lazarsfeld2004} and proves ampleness.
+\end{proof}
+
+\begin{proposition}[Exact nonvanishing range]\label{proposition-p02-family-range}
+For positive integers $a,b$, write
+\[
+ Z_{a,b}=\OO_S(aE)\otimes f^*N^b.
+\]
+Then
+\[
+ H^1(S,Z_{a,b}^{-1})\ne0
+ \quad\Longleftrightarrow\quad
+ a<\ell\quad\hbox{and}\quad
+ b\le\ell-\max\left(a,\left\lceil\frac2d\right\rceil\right).
+\]
+In particular the usual inequalities $a<\ell$ and $b\le\ell-a$ suffice except when $d=1$, $a=1$ and $b=\ell-1$. For $a\ge\ell$ the group vanishes for every $b>0$.
+\end{proposition}
+\begin{proof}
+We first prove vanishing at $a=\ell$. Lemma~\ref{lemma-p02-family-eigen} gives the summands
+\[
+ \OO_P(-id-1)\otimes\pi^*N^{ip-b},\qquad 0\le i<\ell.
+\]
+Their ordinary direct images on $C$ vanish. The index $i=0$ has no first direct image either. For $i\ge1$, the projective-bundle cohomology formula \citep[Tag~01XX]{V_Stacks} gives
+\[
+ H^1(S,Z_{\ell,b}^{-1})=
+ \bigoplus_{i=1}^{\ell-1}
+ \Hom_C\bigl(\Sym^{id-1}V,N^{ip-b-\ell}\bigr).
+\]
+The exponent $n=id-1$ lies between zero and $p-d<p$. Its target degree differs from $n\deg T$ by $-(i+b)\nu<0$. Lemma~\ref{lemma-p02-family-hom} kills every summand.
+
+For arbitrary $a>0$ the restriction of $Z_{a,b}^{-1}$ to $E$ has degree $-(a+b)\nu<0$. The divisor exact sequence therefore gives an injection
+\[
+ H^1(S,Z_{a+1,b}^{-1})\hookrightarrow H^1(S,Z_{a,b}^{-1}).
+\]
+Starting at $a=\ell$ proves the asserted vanishing for all $a\ge\ell$ without using symmetric powers of arbitrarily large degree.
+
+Now assume $0<a<\ell$. Put $\epsilon_i=1$ if $i<a$ and $\epsilon_i=0$ otherwise. The $i$th summand of the negative direct image is
+\[
+ \OO_P(-id-\epsilon_i)\otimes\pi^*N^{ip-b}.
+\]
+All ordinary direct images vanish. A first direct image contributes only when
+$n_i=id+\epsilon_i-2\ge0$, in which case its global sections are
+\[
+ \Hom_C\bigl(\Sym^{n_i}V,N^{ip-b-\ell}\bigr).
+\]
+Every such $n_i$ is smaller than $p$. For $i<a$ the difference between target degree and $n_i\deg T$ is $-(i+b)\nu$, so these summands vanish. For $i\ge a$ the difference is $(\ell-i-b)\nu$. Thus a nonzero summand requires
+\[
+ i\ge a,\qquad id\ge2,\qquad i\le\ell-b.
+\]
+Such an index exists exactly under the stated inequalities. If they hold, choose $i=\ell-b$. The target line is then exactly $T^{id-2}$, so the equality clause of Lemma~\ref{lemma-p02-family-hom} gives a nonzero section. If they fail, every possible summand vanishes by the strict clause. Leray proves both directions.
+\end{proof}
+
+\begin{lemma}[The small linear systems on a cuspidal fiber]\label{lemma-p02-cuspidal-fibre}
+Let $k$ be an algebraically closed field of characteristic $p>0$, and let $\ell\ge2$ be prime to $p$. Let $F$ be the projective integral curve obtained from $\operatorname{Spec}k[t^p,t^\ell]$ by adding its smooth point $\infty$, with normalization $\PP^1_t$. If $0\le a<\ell$, the complete linear system of $\OO_F(a\infty)$ does not give an immersion on a dense open subset. A line bundle on a projective scheme whose restriction to a closed curve is this bundle cannot be very ample.
+\end{lemma}
+\begin{proof}
+A section is a rational function regular on $F\setminus\{\infty\}$ with pole order at infinity at most $a$. It is therefore a polynomial in the monomials $t^j$ with
+\[
+ j\in\langle p,\ell\rangle,\qquad 0\le j\le a.
+\]
+These monomials form a basis: they form a basis of the affine coordinate ring, and distinct powers of $t$ have distinct pole orders at infinity, so no cancellation changes the bound. Because $a<\ell$, every allowed $j$ is a multiple of $p$. On the affine open, where the constant section trivializes the bundle, every coordinate function of the induced map is consequently a polynomial in $t^p$. On the dense smooth open where normalization is an isomorphism its differential is zero. The tangent space there has dimension one, so the map is not an immersion. This also covers the case of the constant linear system. Any subsystem has the same property; in particular, sections obtained by restricting an ambient very ample bundle could not give a closed immersion of $F$. This proves the last assertion.
+\end{proof}
+
+\begin{proposition}[The positive family has no very ample counterexample]\label{proposition-p02-family-no-embedding}
+No $Z_{a,b}$ with $a,b>0$ is both very ample and has nonzero $H^1(S,Z_{a,b}^{-1})$.
+\end{proposition}
+\begin{proof}
+For $a\ge\ell$ the cohomology vanishes by Proposition~\ref{proposition-p02-family-range}. For $0<a<\ell$, restrict to a geometric fiber $F$ of $f$. The fiber is the integral cuspidal curve with affine coordinate ring $k[t^p,t^\ell]$ and one smooth point at infinity. The ramification section meets it in that point, so
+$Z_{a,b}|_F=\OO_F(a\infty)$. Lemma~\ref{lemma-p02-cuspidal-fibre} excludes very ampleness on $S$.
+\end{proof}
+
+The smallest instructive boundary is $p=3$, $\ell=4$, $a=1$, $b=3$. Take the smooth model of $y^3-y=x^8$, whose unique point at infinity satisfies $\operatorname{div}(dx)=12\infty$. With $N=\OO_C(\infty)$ and $T=N^4$, the nonzero differential gives the required nonsplit Frobenius-killed extension and smooth branch curve. The four summands for $Z_{1,3}^{-1}$ are
+\[
+ \OO_P(-1)N^{-3},\quad \OO_P(-1),\quad
+ \OO_P(-2)N^3,\quad\OO_P(-3)N^6,
+\]
+where pullbacks of $N$ are suppressed. Thus
+\[
+ H^1(S,Z_{1,3}^{-1})=
+ H^0(C,N^{-1})\oplus\Hom_C(V,N^2)=0.
+\]
+The first term vanishes by degree and the second by Lemma~\ref{lemma-p02-family-hom}. This is the omitted boundary in the range stated in \citet[Theorem~3.7, pp.~7--8, arXiv v1]{V_Zheng2017}. The calculation concerns that inspected version; it does not infer the wording of an uninspected later version. Proposition~\ref{proposition-p02-family-range} gives the complete corrected range under the geometric hypotheses explicitly stated here.
+
+The exclusion applies to the indicated family on the seed $S$. Theorem~\ref{theorem-p02-main-roots} changes the surface by a further finite cover, which is why it can give a very ample counterexample despite this exclusion.
+\section{A generated counterexample in every characteristic}\label{section-p02-allp}
+
+This section constructs the seed for Theorem~\ref{theorem-p02-main-allp}. The Frobenius-split family calculation also determines its entire negative first cohomology. Fix a prime $p$ and an algebraically closed field $k$ of characteristic $p$, and put
+\[
+ \ell=p+1,\qquad h=\begin{cases}8,&p=2,\\ p^2-2,&p\text{ odd},\end{cases}\qquad m_0=hp-1,\qquad d_0=(p-1)h-2 .
+\]
+For $p=2$ these are $\ell=3$, $m_0=15$ and $d_0=6$, the data made explicit in Section~\ref{section-p02-two}.
+
+\begin{lemma}\label{lemma-p02-allp-curve}
+Let $C$ be the smooth projective model of $y^p-y=x^{m_0}$. It has one point $\infty$ over $x=\infty$, with
+$v_\infty(x)=-p$, and $\operatorname{div}(dx)=pd_0\,\infty$; thus $2g(C)-2=pd_0$. The integer $n=d_0/\ell$ equals $2$ for
+$p=2$ and $p(p-2)$ for odd $p$. The line bundle $N=\OO_C(n\infty)$ is generated by $1$ and $x^{n/p}$, and
+$T=N^{\ell}=\OO_C(d_0\infty)$ satisfies $T^{p}\simeq\Omega^1_C$, by the section $dx$.
+\end{lemma}
+
+\begin{proof}
+Since $p\nmid m_0$, the polynomial $Y^p-Y-x^{m_0}$ has no root in $k(x)$: a root would have no finite pole, and at
+infinity $a^p-a$ has pole order divisible by $p$. An Artin--Schreier polynomial without a root is irreducible, so $C$ is
+geometrically integral. The affine curve is smooth because the derivative in $y$ is $-1$, and $x$ is a local
+coordinate at each affine point, so $dx$ has no affine zero. At a point over infinity, $p\,v(y)=m_0v(x)$ with
+$p\nmid m_0$, so the ramification index is $p$, there is one point, and $v(x)=-p$, $v(y)=-m_0$. Put $w=y/x^h$,
+$v=1/x$ and $c=h(p-1)$. Dividing the equation by $x^{hp}$ gives
+\[
+ v+wv^c=w^p .
+\]
+Its derivative in $v$ is $1+cwv^{c-1}$, a unit at the origin, so $w$ is a uniformizer and $v$ has order $p$.
+Differentiating, $(1+cwv^{c-1})\,dv=-v^c\,dw$, and hence
+\[
+ dx=-\frac{dv}{v^2}=\frac{v^{c-2}}{1+cwv^{c-1}}\,dw
+\]
+has order $p(c-2)=pd_0$ at infinity. This proves the formula for $\operatorname{div}(dx)$ and the genus. For odd $p$,
+$d_0=(p-1)(p^2-2)-2=p(p-2)(p+1)$, so $n=p(p-2)$; for $p=2$, $d_0=6$ and $n=2$. In both cases $n/p$ is an integer, and
+$x^{n/p}$ has pole order exactly $n$ at infinity and no other pole, so $1$ and $x^{n/p}$ generate $N$. Finally
+$T^p=\OO_C(pd_0\infty)=\OO_C(\operatorname{div}dx)\simeq\Omega^1_C$.
+\end{proof}
+
+\paragraph{The ruled surface and the branch curve.} By Tango's theorem in Mukai's form \citep[Theorem~1, p.~1]{V_Mukai2013},
+the kernel of Frobenius on $H^1(C,T^{-1})$ is $\{df : (df)\geq pd_0\infty\}$, which contains $dx$. Let
+$0\to\OO_C\to V\to T\to0$ be the extension with the corresponding nonzero class $\alpha$, so that $F_C^*\alpha=0$. Let
+$\pi:P=\PP_C(V)\to C$ be the bundle of rank-one quotients, and $D$ the section given by $V\to T$. It is the zero locus
+of the section of $\OO_P(1)$ defined by $\OO_C\subset V$, so $\OO_P(D)=\OO_P(1)$ and $D^2=\deg T=d_0$.
+
+Concretely, choose an open cover $(U_i)$ of $C$ and frames $(e_0,\tilde e_i)$ of $V$, where $e_0$ spans $\OO_C$ and
+$\tilde e_i$ maps to a frame $t_i$ of $T$. On overlaps $t_i=g_{ij}t_j$ and $\tilde e_i=g_{ij}\tilde e_j+c_{ij}e_0$, and
+$(c_{ij})$ represents $\alpha$. Since $\alpha$ is the image of $dx$ under the connecting map of
+$0\to T^{-1}\to F_{C*}T^{-p}\to B^1_C\otimes T^{-1}\to0$, there are local functions $f_i$ with
+$f_i-g_{ij}^{\,p}f_j=c_{ij}^{\,p}$, and $df_i$ is $dx$ divided by the $p$th power of a local equation of $d_0\infty$.
+By Lemma~\ref{lemma-p02-allp-curve} the forms $df_i$ have no zero. In the affine fibre coordinate $w_i=\tilde e_i/e_0$ one has
+$w_i=g_{ij}w_j+c_{ij}$, so the equations
+\[
+ w_i^{\,p}=f_i
+\]
+agree on overlaps: $w_i^p-f_i=g_{ij}^{\,p}(w_j^p-f_j)$. They define a curve $G\subset P$ with
+$\OO_P(G)=\OO_P(p)\otimes\pi^*T^{-p}$, disjoint from $D$, where the equation is $\tilde e_i^{\,p}\ne0$. It is smooth:
+the differential of $w_i^p-f_i$ is $-df_i$, which has no zero. For $p=2$ this is the curve $C''$ of Section~\ref{section-p02-two}.
+
+\paragraph{The cyclic cover.} Put $\mathcal M=\OO_P(-1)\otimes\pi^*N^{p}$. Then
+$\mathcal M^{-\ell}=\OO_P(\ell)\otimes\pi^*N^{-p\ell}=\OO_P(1)\otimes\OO_P(p)\otimes\pi^*T^{-p}=\OO_P(D+G)$. Let
+$\psi:S=\Spec_P(\bigoplus_{i=0}^{p}\mathcal M^i)\to P$ be the cyclic cover of degree $\ell$ branched along $D+G$. Since $\ell$
+is prime to $p$ and the branch divisor is smooth, $S$ is smooth. It is connected because $\mathcal M^i$ has negative degree on
+the fibres of $\pi$ for $0<i\leq p$, so that $H^0(S,\OO_S)=k$. Write $f=\pi\psi$ and let $E$ be the reduced inverse
+image of $D$, so that $\psi^*D=\ell E$, $E\simeq C$ and $E^2=d_0/\ell=n$. The proof of Lemma~\ref{lemma-p02-family-eigen} gives,
+for every integer $a$,
+\begin{equation}\label{equation-p02-allp-eigen}
+ \psi_*\OO_S(aE)=\bigoplus_{i=0}^{p}\mathcal M^i\bigl(\lfloor(a+i)/\ell\rfloor D\bigr)
+ =\bigoplus_{i=0}^{p}\OO_P\bigl(\lfloor(a-pi)/\ell\rfloor\bigr)\otimes\pi^*N^{pi}.
+\end{equation}
+
+\begin{proposition}\label{proposition-p02-allp-Q}
+The line bundle $Q=\OO_S(pE)\otimes f^*N$ is ample and generated by its global sections, $h^1(S,Q^{-1})=1$, $H^1(S,Q^{-r})=0$ for every $r\ge2$, and
+$Q^{\otimes\ell^2}$ is very ample.
+\end{proposition}
+
+\begin{proof}
+\emph{Ampleness.} This is Lemma~\ref{lemma-p02-family-ample} with $a=p$ and $b=1$.
+
+\emph{Generation.} By \eqref{equation-p02-allp-eigen} with $a=p$, the summand of index $i$ of $\psi_*Q$ is
+$\OO_P(\lfloor p(1-i)/\ell\rfloor)\otimes\pi^*N^{pi+1}$, which has no direct image for $i\geq2$. Hence
+$f_*Q=N\oplus N^{p+1}$. Sections from the first summand are regular functions times sections of $N$; they generate $Q$
+away from $E$, where $\OO_S(pE)$ is trivialized by $1$. Sections from the second summand have the form $\varphi u$,
+with $u$ a local generator of $\mathcal M$ and $\varphi$ having a simple pole along $D$; their valuation along $E$ is
+$1-\ell=-p$, so they generate $Q$ along $E$, since $N^{p+1}$ is generated.
+
+\emph{Exact negative cohomology.} The ordinary direct image of $Q^{-1}$ on $C$ vanishes. For $1\le i<p$, its possible first-direct-image summand is
+\[
+ (\Sym^{i-1}V)^\vee\otimes N^{pi-p-2}.
+\]
+The target line in the corresponding Hom space has degree smaller than $(i-1)\deg T$, by $(i+1)\deg N$. Lemma~\ref{lemma-p02-family-hom} therefore gives no sections. At $i=p$ the summand is
+\[
+ (\Sym^{p-2}V)^\vee\otimes T^{p-2},
+\]
+whose space of sections has dimension one by the equality clause of that lemma. The index $i=0$ has relative degree $-1$ and no first direct image. Leray now gives $h^1(S,Q^{-1})=1$.
+
+For $r\ge2$, the line bundle $Q^r$ is $Z_{pr,r}$ in Proposition~\ref{proposition-p02-family-range}. Since $pr\ge p+1=\ell$, that proposition gives $H^1(S,Q^{-r})=0$. Its proof uses divisor exact sequences after the initial case $a=\ell$; it does not apply the symmetric-power lemma outside the range $n<p$.
+
+\emph{Very ampleness.} Put $q=\ell^2$. Since $\psi^*D=\ell E$, we have $Q^{\otimes q}=\psi^*B$ with
+$B=\OO_P(p\ell)\otimes\pi^*N^{q}$. Here $2g-2=p\ell n$, so $qn-(2g+1)=\ell n(\ell-p)-3=d_0-3>0$. Lemma~\ref{lemma-p02-ruled-embedding} therefore makes $B$ very ample and
+$B\otimes\mathcal M=\OO_P(p\ell-1)\otimes\pi^*N^{q+p}$ generated. The cyclic algebra is generated by $\mathcal M$, so Lemma~\ref{lemma-p02-finite-embedding} makes $\psi^*B$ very ample.
+\end{proof}
+
+\subsection{A second cohomology calculation from the inseparable branch}
+For the seeds just constructed, the smooth branch curve gives another proof of the exact negative cohomology. It also supplies a vanishing test for symmetric powers of arbitrarily large degree.
+
+\begin{lemma}\label{lemma-p02-branch-hom}
+Keep the data of Section~\ref{section-p02-allp}, with $\ell=p+1$. For every integer $a\ge0$ and every integer $c$,
+\[
+ c<(p-1)\ell\quad\text{and}\quad c-\ell a<0
+ \quad\Longrightarrow\quad
+ \Hom_C(\Sym^aV,N^c)=0.
+\]
+For $0\le a<p$ one also has $h^0(C,\Sym^aV)=1$.
+\end{lemma}
+\begin{proof}
+Write $F:G\to C$ for the finite purely inseparable map given by the smooth branch curve. The section defining $D$ trivializes $\OO_P(1)$ along $G$. Restricting homogeneous polynomials to $G$ therefore gives multiplication maps
+\[
+ \Sym^aV\longrightarrow F_*\OO_G.
+\]
+Locally they send the monomial basis to $1,w_i,\ldots,w_i^a$, where $w_i^p=f_i$. For $0\le a<p$ these monomials are linearly independent over the base, so the maps are injective, and for $a=p-1$ they are isomorphisms. Their global sections inject into $H^0(G,\OO_G)=k$ and contain the section $1$, proving the asserted dimension.
+
+For $a\ge p-1$, the divisor sequence of $G$, tensorized by $\OO_P(a)$ and pushed to $C$, gives
+\[
+ 0\longrightarrow T^p\otimes\Sym^{a-p}V
+ \longrightarrow\Sym^aV\longrightarrow F_*\OO_G\longrightarrow0,
+\]
+where $\Sym^{-1}V=0$. Indeed, the first sheaf before pushing down is $\OO_P(a-p)\otimes\pi^*T^p$, whose first direct image vanishes when $a-p\ge-1$.
+
+Applying curve Serre duality on $C$ and then on $G$, with projection formula between them, gives
+\[
+ \Hom_C(F_*\OO_G,N^c)
+ \simeq H^0\bigl(G,\omega_G\otimes F^*(\omega_C^{-1}\otimes N^c)\bigr).
+\]
+Here the duality theorem is valid for locally free sheaves on smooth proper curves \citep[Tag~0BS2]{V_Stacks}. Adjunction and $\OO_P(1)|_G\simeq\OO_G$ identify
+\[
+ \omega_G=F^*(\omega_C\otimes T^{1-p}).
+\]
+The line in the preceding cohomology group is thus $F^*N^{c-(p-1)\ell}$, of degree $p\nu(c-(p-1)\ell)$. Consequently the Hom group vanishes when $c<(p-1)\ell$.
+
+If $a<p$, the perfect symmetric-power pairing, valid because $a!$ is invertible, gives
+\[
+ (\Sym^aV)^\vee\simeq\Sym^aV\otimes T^{-a}.
+\]
+The resulting sections of $\Sym^aV\otimes N^{c-\ell a}$ inject into those of $F_*F^*N^{c-\ell a}$, which vanish when $c-\ell a<0$. This proves the lemma in these degrees. For $a\ge p$, apply $\Hom_C(-,N^c)$ to the exact sequence above. The Hom from its last term is zero. The Hom from its first term is
+\[
+ \Hom_C(\Sym^{a-p}V,N^{c-p\ell}).
+\]
+Both required inequalities persist, since
+$(c-p\ell)-\ell(a-p)=c-\ell a$. Induction proves the assertion in every degree. The symmetric-dual identification has been used only below $p$.
+\end{proof}
+
+\begin{proof}[Second proof of the negative cohomology in Proposition~\ref{proposition-p02-allp-Q}]
+For $r\ge1$ and $0\le i\le p$, put
+\[
+ q_i=\left\lceil\frac{pr-i}{\ell}\right\rceil,\qquad
+ n_i=i+q_i,\qquad c_i=pi-r-\ell.
+\]
+The eigensheaf formula and projective-bundle cohomology give
+\[
+ H^1(S,Q^{-r})=
+ \bigoplus_{\substack{0\le i\le p\\n_i\ge2}}
+ \Hom_C(\Sym^{n_i-2}V,N^{c_i}).
+\]
+All ordinary direct images vanish because $n_i\ge1$. For $r\ge2$, each $q_i\ge1$, and
+\[
+ c_i\le p^2-r-p-1<(p-1)\ell,
+\]
+\[
+ c_i-\ell(n_i-2)=\ell-r-i-\ell q_i\le-r-i<0.
+\]
+Lemma~\ref{lemma-p02-branch-hom} kills every summand. For $r=1$, the index zero has $n_0=1$ and contributes nothing. For $1\le i<p$ the strict difference is $-i-1$, so the same lemma gives zero. At $i=p$ one has $n_p=p$ and $c_p=\ell(p-2)$. The valid pairing in degree $p-2$ identifies its Hom space with $H^0(C,\Sym^{p-2}V)=k$. Thus the group has dimension one for $r=1$ and is zero for every $r\ge2$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{theorem-p02-main-allp}]
+Apply Theorem~\ref{theorem-p02-main-roots} to $S$ and $Q$ with $m=\ell^2=(p+1)^2$, which is prime to $p$. It gives $Y$, finite and
+flat over $S$, with $L=\rho^*Q$ very ample and $H^1(Y,L^{-1})=H^1(S,Q^{-1})$, because every other summand is the cohomology of a higher negative power. For a smooth
+connected $H\in|L|$ the kernel of $H^1(Y,\OO_Y)\to H^1(H,\OO_H)$ is $H^1(Y,L^{-1})\neq0$, by the divisor exact sequence and equality of the spaces of constants; the Picard tangent space is $H^1(\OO)$ functorially \citep[Proposition~2.10(iii), proof, p.~236]{V_FGA236}; a closed immersion is injective on tangent spaces.
+
+We give the group-scheme assertion directly. The same root-algebra decomposition gives $H^1(Y,L^{-p})=0$, since every summand is a power $Q^{-j}$ with $j\ge p\ge2$. Frobenius takes the divisor exact sequence for $H$ to that for $pH$. Consequently the nonzero class $c$ in the restriction kernel is killed by Frobenius on $H^1(Y,\OO_Y)$. From
+\[
+0\longrightarrow\alpha_p\longrightarrow\mathbb G_a
+ \xrightarrow{F}\mathbb G_a\longrightarrow0
+\]
+and the surjectivity of $F:k\to k$, the class $c$ comes from a nonzero $\alpha_p$-torsor $T\to Y$. Its restriction to $H$ is trivial, because the corresponding map $H^1(H,\alpha_p)\to H^1(H,\OO_H)$ is injective as well.
+
+For completeness, write
+\[
+ e(t,u)=\sum_{j=0}^{p-1}\frac{(tu)^j}{j!},\qquad t^p=u^p=0.
+\]
+The binomial identity, with terms of degree at least $p$ killed by $t^p$ or $u^p$, shows that $e$ is a character in each variable. Applying this universal character to the torsor gives an invertible sheaf on $Y\times\alpha_p$, trivial at $t=0$, and hence a morphism $\alpha_p\to\Pic_{Y/k}$. Multiplicativity in $t$ makes this a group homomorphism. Its tangent class is $c$: on a flat cover trivializing $T$, the transition functions at $t^2=0$ are $1+t u_{ij}$, where $(u_{ij})$ is the additive torsor cocycle representing $c$. The homomorphism is therefore nonzero. Its restriction to $\Pic_{H/k}$ is zero since $T|_H$ is trivial. This proves the asserted group-scheme kernel without a smoothness assumption on $\Pic^0_{Y/k}$.
+\end{proof}
+\section{The characteristic-two surface and its exact invariants}\label{section-p02-two}
+
+We now make the characteristic-two seed completely explicit and prove Theorem~\ref{theorem-p02-main-two}. All objects are defined over $\F_2$,
+and cohomology is computed after base change to $k$; dimensions do not change under field extension.
+
+\subsection{The curve}
+Let $C$ be the smooth projective model of $y^2+y=x^{15}$. The affine curve is smooth, since the partial derivative in
+$y$ is $1$. The function $x$ is a coordinate at every affine point, so $dx$ has no affine zero, and differentiating gives
+$dy=x^{14}dx$. A pole of $g^2+g$ has even order while $x^{15}$ has a pole of odd order at infinity. Hence $C$ is
+geometrically integral, and the cover $C\to\PP^1$ has one point $\infty$ over $x=\infty$, with $v_\infty(x)=-2$ and
+$v_\infty(y)=-15$.
+
+Put $P_0=(0,0)$, $P_1=(0,1)$ and $t=y/x^8$. Then $v_\infty(t)=1$; at $P_0$ one has $v(y)=15$ and $v(x)=1$, so $v(t)=7$;
+and at $P_1$, $v(t)=-8$. Dividing $y^2=y+x^{15}$ by $x^{16}$ gives $t^2=t x^{-8}+x^{-1}$. Multiplying by $x/t^2$, one
+gets
+\begin{equation}\label{equation-p02-curve}
+ \operatorname{div}(t)=7P_0+\infty-8P_1,\qquad x+t^{-2}=t^{-1}x^{-7},\qquad dt=x^{-8}dy=x^6dx .
+\end{equation}
+Since $t$ is a uniformizer at $\infty$, $v_\infty(dx)=v_\infty(dt)-6v_\infty(x)=12$. So $\operatorname{div}(dx)=12\infty$ and
+$C$ has genus $7$. Its Weierstrass semigroup at $\infty$ contains the pole orders $2$ of $x$ and $15$ of $y$. Hence
+$h^0(\OO_C(2\infty))=2$, with basis $1,x$, and $h^0(\OO_C(6\infty))=4$, with basis $1,x,x^2,x^3$. Indeed, a function with
+a pole of order at most $6$ at $\infty$ and regular elsewhere is a polynomial in $x$ and $y$; since $y$ has pole order
+$15$, it is a polynomial in $x$. Put $N=\OO_C(2\infty)$, a line bundle of degree $2$ generated by $1$ and $x$.
+
+\subsection{The ruled surface and the branch curve}
+On $U=C\setminus\{\infty\}$ and $U_\infty=C\setminus\{P_0,P_1\}$ define a rank-two bundle $V$ by frames $(e_0,e_1)$ and
+$(v_0,v_1)$, related on $U\cap U_\infty$ by
+\[
+ v_0=e_0,\qquad v_1=t^{-6}(e_1-t^{-1}e_0).
+\]
+The section $e_0=v_0$ spans a trivial subbundle. The quotient is generated by $e_1$ on $U$ and by $t^{-6}e_1$ on $U_\infty$. Its
+sections are the functions regular on $U$ with a pole of order at most $6$ at $\infty$, so the quotient is
+$\OO_C(6\infty)=N^3$. This gives
+\[
+ 0\to\OO_C\to V\to N^3\to0,\qquad\det V=N^3 .
+\]
+Consequently $\Sym^aV$ has a filtration whose successive quotients are $N^{3h}$, $0\le h\le a$.
+
+Let $\pi:P=\PP_C(V)\to C$ be the bundle of rank-one quotients, so that $\pi_*\OO_P(j)=\Sym^jV$ for $j\ge0$. The global
+section $e_0$ of $V$ defines a section $D=\{e_0=0\}$ of $\pi$, with $\OO_P(D)=\OO_P(1)$.
+
+The quadratic expression $e_1^2+xe_0^2$ is a section of $\OO_P(2)$ over $U$. In characteristic $2$ one has
+$e_1^2=t^{12}v_1^2+t^{-2}v_0^2$. By \eqref{equation-p02-curve},
+\[
+ e_1^2+xe_0^2=t^{12}\bigl(v_1^2+c\,v_0^2\bigr),\qquad c=t^{-12}(x+t^{-2})=t^{-13}x^{-7}.
+\]
+The function $c$ is regular on $U_\infty$ and has valuation $-13+14=1$ at $\infty$. So the two local expressions define a curve
+$C''\subset P$, with $\OO_P(C'')=\OO_P(2)\otimes\pi^*N^{-6}$ (the factor $t^{12}$ matches $N^{-6}=\OO_C(-12\infty)$).
+On $D$ one has $e_0=0$, where the expression is $e_1^2\ne0$; so $C''$ and $D$ are disjoint. Away from
+$\infty$, in the coordinate $w=e_1/e_0$, the curve $C''$ is $w^2+x=0$, whose differential $dx$ does not vanish. Near
+$\infty$ its equation $v^2+c$ has differential $dc\ne0$, since $c$ is a uniformizer there. Thus $C''$ is smooth. The quadratic branch expression lies in $F_C^*V\subset\Sym^2V$ and projects isomorphically to the quotient $N^6$, so it splits the Frobenius pullback of the extension. Restriction to $C''$ identifies $V$ with $(C''\to C)_*\OO_{C''}$, since locally both have basis $1,w$. Hence $h^0(C,V)=1$, whereas a split extension would have $1+h^0(N^3)=5$ sections. The extension is therefore nonsplit, as required by the family construction.
+
+\subsection{The triple cover}
+Set $\mathcal M=\OO_P(-1)\otimes\pi^*N^2$. Then $\mathcal M^{-3}=\OO_P(3)\otimes\pi^*N^{-6}=\OO_P(D+C'')$. The section $e_0\cdot(e_1^2+xe_0^2)$ of
+$\mathcal M^{-3}$ vanishes on $D+C''$ and defines a cyclic triple cover
+\[
+ \psi:S=\Spec_P(\OO_P\oplus \mathcal M\oplus \mathcal M^2)\longrightarrow P,
+\]
+with multiplication $\mathcal M\otimes \mathcal M^2\to\OO_P$ given by that section. The branch divisor is smooth, and $3$ is invertible.
+Locally the cover is $z^3=u$ along a branch equation $u$, and étale elsewhere. So $S$ is smooth and projective. On the
+chart $e_0\ne0$ it is
+\[
+ y^2+y=x^{15},\qquad z^3=w^2+x .
+\]
+This is the surface of Raynaud's \S2 with the data of his Remarque~3 \citep[pp.~275--278]{V_Raynaud1978}. Since $\mathcal M$ and $\mathcal M^2$ have negative degree on the
+fibres of $\pi$, $H^0(S,\OO_S)=k$; so $S$ is connected, hence integral. Write $f=\pi\psi$, and let $E$ be the reduced
+inverse image of $D$. Then $\psi^*D=3E$ and $E\simeq C$.
+
+The formula of Lemma~\ref{lemma-p02-family-eigen} specializes to
+\[
+ \psi_*\OO_S(aE)=\bigoplus_{j=0}^2\mathcal M^j
+ \bigl(\lfloor(a+j)/3\rfloor D\bigr),\qquad a\in\mathbb Z.
+\]
+
+\begin{proposition}\label{proposition-p02-Q}
+The line bundle $Q=\OO_S(2E)\otimes f^*N$ is ample and globally generated, and
+\[
+ h^0(S,Q)=6,\quad h^1(S,Q^{-1})=1,\quad H^1(S,Q^{-n})=0\ (n\ge2),\quad h^1(S,\OO_S)=9 .
+\]
+\end{proposition}
+\begin{proof}
+\emph{Sections and generation.} By Lemma~\ref{lemma-p02-family-eigen} with $a=2$, and $\OO_P(D)=\OO_P(1)$, the three summands of
+$\psi_*Q$ are $N$, $\mathcal M(D)\otimes N=\pi^*N^3$, and $\mathcal M^2(D)\otimes N=\OO_P(-1)\otimes\pi^*N^5$. The last has no
+direct images. Hence $f_*Q=N\oplus N^3$, and $h^0(S,Q)=2+4=6$. On the chart above the sections are
+$1,x,z,zx,zx^2,zx^3$.
+
+The sections from the summand $N$ are regular functions, generated by $1$ and $x$. They generate $Q$ away from $E$,
+where $\OO_S(2E)$ is trivialized by $1$. The sections from the second summand have the form $\varphi z$, with $\varphi$
+having a simple pole along $D$, so they have valuation $1-3=-2$ along $E$. Since $N^3$ is generated by its
+sections, they generate $\OO_S(2E)\otimes f^*N$ along $E$. So $Q$ is globally generated. It is ample, because its ninth
+power is very ample (Proposition~\ref{proposition-p02-Q9}).
+
+\emph{Negative powers.} For $n\ge1$, Lemma~\ref{lemma-p02-family-eigen} gives the $j$-th summand of $\psi_*Q^{-n}$ as
+\[
+ \OO_P(a_j)\otimes\pi^*N^{2j-n},\qquad a_j=\lfloor(-2n+j)/3\rfloor-j\le-1 .
+\]
+So $\pi_*$ of every summand vanishes, and the Leray spectral sequence gives $H^1(S,Q^{-n})=H^0(C,R^1\pi_*\psi_*Q^{-n})$.
+Relative duality for $\pi$, with $\omega_{P/C}=\OO_P(-2)\otimes\pi^*\det V$, gives
+\[
+ R^1\pi_*\OO_P(a)\cong(\Sym^{-a-2}V)^\vee\otimes N^{-3}\quad(a\le-2),\qquad R^1\pi_*\OO_P(-1)=0 .
+\]
+For $n=1$ one has $(a_0,a_1,a_2)=(-1,-2,-2)$, and the nonzero direct images are $N^{-3}\otimes N=N^{-2}$ (for $j=1$) and
+$N^{-3}\otimes N^3=\OO_C$ (for $j=2$). Hence $h^1(S,Q^{-1})=h^0(N^{-2})+h^0(\OO_C)=0+1=1$.
+
+For $n\ge2$, dualizing the filtration of $\Sym^{-a_j-2}V$ shows that every nonzero summand of $R^1\pi_*\psi_*Q^{-n}$ is
+a successive extension of the line bundles $N^{2j-n-3-3h}$, $h\ge0$. Their exponents are at most $2\cdot2-n-3=1-n<0$,
+so these bundles have negative degree. A successive extension of bundles without sections has none, so
+$H^1(S,Q^{-n})=0$.
+
+\emph{Irregularity.} The summands of $\psi_*\OO_S$ are $\OO_P$, $\OO_P(-1)\otimes\pi^*N^2$ and $\OO_P(-2)\otimes\pi^*N^4$,
+with $\pi_*$ equal to $\OO_C,0,0$ and $R^1\pi_*$ equal to $0,0,N$. As $C$ is a curve, Leray gives
+$h^1(S,\OO_S)=h^1(\OO_C)+h^0(N)=7+2=9$.
+\end{proof}
+
+\subsection{The ninth power and its sections}
+
+This section proves that $Q^{\otimes9}$ is very ample and counts its sections, the input of Theorem~\ref{theorem-p02-main-roots}.
+Put $B=\OO_P(6)\otimes\pi^*N^9$. Since $18E=\psi^*(6D)$, one has $Q^{\otimes9}=\psi^*B$. Its pushforward is
+$B\oplus B\mathcal M\oplus B\mathcal M^2$, whose three summands are $\OO_P(6-i)\otimes\pi^*N^{9+2i}$ for $0\le i\le2$.
+
+\begin{proposition}\label{proposition-p02-Q9}
+The bundle $Q^{\otimes9}$ is very ample on $S$ and $h^0(S,Q^{\otimes9})=210+186+160=556$.
+\end{proposition}
+\begin{proof}
+For $(a,b)\in\{(6,9),(5,11),(4,13)\}$, the bundle $\Sym^aV\otimes N^b=\pi_*(\OO_P(a)\otimes\pi^*N^b)$ is filtered with
+quotients $N^{b+3h}$, $0\le h\le a$, of degree $2b+6h\ge18$. After twisting down by any effective divisor of degree
+two on $C$ the degrees are still at least $16>2g-2=12$. By Serre duality these line bundles, and hence (by the
+filtration) the vector bundles, have vanishing $H^1$ after such a twist. Their sections therefore surject onto every
+fibre over a subscheme of $C$ of length at most two. By Riemann--Roch each quotient of degree $d$ contributes $d-6$
+sections, so
+\[
+ h^0(B)=\sum_{h=0}^6(12+6h)=210,\qquad h^0(B\mathcal M)=\sum_{h=0}^5(16+6h)=186,
+\]
+\[
+ h^0(B\mathcal M^2)=\sum_{h=0}^4(20+6h)=160 .
+\]
+
+Lemma~\ref{lemma-p02-ruled-embedding} makes $B$ very ample, since $18\ge2g+1=15$, and makes $B\mathcal M$ generated, since $22\ge2g=14$. The algebra $\psi_*\OO_S=\OO_P\oplus\mathcal M\oplus\mathcal M^2$ is generated by $\mathcal M$. Lemma~\ref{lemma-p02-finite-embedding} therefore makes $\psi^*B=Q^9$ very ample.
+\end{proof}
+
+\subsection{The final surface and Picard restriction}
+
+The seed assertions of Theorem~\ref{theorem-p02-main-two} are now proved. We compute the invariants after the roots of a basis are adjoined.
+
+Apply Theorem~\ref{theorem-p02-main-roots} to $X=S$ and $Q$ with $m=9$, which is prime to $2$. Here $Q$ is generated
+by Proposition~\ref{proposition-p02-Q} and $Q^{\otimes9}$ is very ample with $r=556$ sections by Proposition~\ref{proposition-p02-Q9}. We
+obtain a smooth projective connected surface $Y$, finite and flat of degree $9^{556}$ over $S$, with $L=\rho^*Q$ very
+ample. By \eqref{equation-p02-rootalgebra} the invariants are sums over the multi-indices $a=(a_i)$, with $|a|=\sum a_i$:
+\begin{itemize}
+\item $H^0(Y,L)=\bigoplus_aH^0(S,Q^{1-|a|})$. The index $|a|=0$ contributes $h^0(Q)=6$. Each of the $556$ indices with
+$|a|=1$ contributes $h^0(\OO_S)=1$. Larger $|a|$ give negative powers of the ample $Q$, which have no sections. So
+$h^0(L)=562$.
+\item $H^1(Y,L^{-1})=\bigoplus_aH^1(S,Q^{-1-|a|})$. Only $|a|=0$ contributes, by Proposition~\ref{proposition-p02-Q}. So
+$h^1(L^{-1})=1$.
+\item $H^1(Y,\OO_Y)=\bigoplus_aH^1(S,Q^{-|a|})$. This is $9$ from $|a|=0$ plus $556\cdot1$ from $|a|=1$, the others
+vanishing. So $h^1(\OO_Y)=565$.
+\end{itemize}
+The sections $t_i$ (the $556$ indices with $|a|=1$) and the six pullbacks of sections of $Q$ form a basis of $H^0(Y,L)$.
+So the embedding of Theorem~\ref{theorem-p02-main-roots} is by the complete linear system $|L|$.
+
+All the curve, bundle and cyclic-cover equations are defined over $\F_2$. Cohomology commutes with field extension, so the space of $556$ sections and the open set of ordered bases satisfying the transverse Bertini conditions are defined over $\F_2$. That open set is nonempty over $\overline{\F}_2$. A point in it has finitely many algebraic coordinates, which lie in a single finite extension of $\F_2$. The chosen roots cover and its very ample bundle are consequently defined over that finite field, and extending through $\overline{\F}_2\subset k$ gives the asserted example over $k$.
+
+Finally let $H\in|L|$ be smooth and connected. The sequence $0\to L^{-1}\to\OO_Y\to\OO_H\to0$ and the isomorphism
+$H^0(\OO_Y)=k=H^0(\OO_H)$ identify $H^1(Y,L^{-1})$ with the kernel of $H^1(Y,\OO_Y)\to H^1(H,\OO_H)$. This is the map
+induced by restriction on the tangent spaces at the identity of the Picard schemes. 
+\section{Restrictions and symmetric duals}
+This section places the examples among the known restrictions on surface nonvanishing and makes explicit a characteristic-dependent duality issue used in the calculations.
+
+\begin{proposition}[Reduction of the existence question to surfaces]\label{proposition-p02-surface-reduction}
+If a smooth projective connected variety of dimension at least two over an algebraically closed field has a very ample $L$ with $H^1(X,L^{-1})\ne0$, then a smooth projective surface has a very ample bundle with nonzero negative first cohomology.
+\end{proposition}
+\begin{proof}
+Suppose $\dim X>2$. Serre duality and Serre vanishing give $H^1(X,L^{-a})=0$ for all sufficiently large positive integers $a$. Choose the largest $a$ for which it is nonzero, and choose a smooth integral $D\in|L|$ by Bertini for the given embedding. The sequence
+\[
+0\longrightarrow L^{-a-1}\longrightarrow L^{-a}\longrightarrow L^{-a}|_D\longrightarrow0
+\]
+then gives an injection
+\[
+0\ne H^1(X,L^{-a})\hookrightarrow H^1(D,L^{-a}|_D).
+\]
+The bundle $L^a|_D$ is very ample. Repeat with this pair until its dimension is two. This is a reduction of existence questions; Theorem~\ref{theorem-p02-main-allp} supplies the actual surface examples.
+\end{proof}
+
+\begin{proposition}[Frobenius nilpotence and embedding dimension]\label{proposition-p02-nilpotence-bound}
+Let $X$ be smooth projective and connected of dimension at least two over an algebraically closed field of characteristic $p>0$. Let
+\[
+q_{\mathrm{nil}}(X)=\dim_k\{v\in H^1(X,\OO_X):F^rv=0\text{ for some }r\ge1\}.
+\]
+If $L$ is very ample and $H^1(X,L^{-1})\ne0$, then
+\[
+q_{\mathrm{nil}}(X)\ge h^0(X,L).
+\]
+For a surface one also has $h^0(X,L)\ge5$.
+\end{proposition}
+\begin{proof}
+Apply \citet[Theorem~4.20, pp.~91--92]{V_Enokizono2021} to a smooth integral divisor $D$ in the very ample system, with the theorem's $M=D$ and $E=0$. The variety is normal and geometrically connected over an infinite perfect field. A general complete-intersection surface is smooth and $M$ restricts to an ample, hence nef and big, divisor. That theorem gives $H^1(X,L^{-1})=0$ if $h^0(X,L)-1\ge q_{\mathrm{nil}}(X)$. Its contrapositive gives the first inequality.
+
+For a surface with $h^0(X,L)\le4$, the complete very ample system realizes $X$ as $\PP^2$ or a hypersurface in $\PP^3$. In either case $H^1(X,\OO_X)=0$, by the projective-space cohomology formula and the hypersurface exact sequence \citep[Tag~01XT]{V_Stacks}. This contradicts the first inequality.
+\end{proof}
+
+The Frobenius-nilpotent dimension in this proposition is a dimension of coherent cohomology. It is not the dimension of an infinitesimal group scheme. In particular a variety on which Frobenius acts injectively on $H^1(\OO_X)$ cannot provide these examples.
+
+\begin{proposition}[General type, numerical size and lifting]\label{proposition-p02-general-type}
+Let $X$ be a smooth projective connected surface over an algebraically closed field of characteristic $p>0$, and let $L$ be very ample with $H^1(X,L^{-1})\ne0$. Then $X$ is of general type. If $X_0$ is its smooth minimal model, then
+\[
+L^2\le
+\begin{cases}
+K_{X_0}^2,&p\ge3,\\
+\max\{K_{X_0}^2,K_{X_0}^2-3\chi(\OO_X)+2\},&p=2.
+\end{cases}
+\]
+The surface has no smooth lifting over the ring $W_2(k)$ of Witt vectors of length two.
+\end{proposition}
+\begin{proof}
+The vanishing theorem of \citet[Theorem~1.6(1), pp.~191--192]{V_Terakawa1999} excludes every surface which is neither of general type nor quasi-elliptic of Kodaira dimension one. In the quasi-elliptic case a general fiber $F$ is an integral Gorenstein curve of arithmetic genus one with trivial dualizing sheaf. For a positive-degree invertible sheaf $A$ on $F$, duality and Riemann--Roch give $h^0(F,A)=\deg A$. A line bundle of degree one or two therefore cannot embed $F$: its complete system maps to a point or to $\PP^1$. Hence very ampleness forces $L\cdot F\ge3$.
+
+The corrected quasi-elliptic vanishing theorem of \citet[Theorem~3.1, pp.~4--5]{V_Zhang2022} now applies. Its bounds are $L\cdot F>2$ in characteristic two and $L\cdot F>1$ in characteristic three. Thus this case also gives vanishing. The remaining surface is of general type, and the displayed numerical inequalities are the contrapositives of \citet[Theorem~1.6(2)--(3)]{V_Terakawa1999}.
+
+Finally, if a smooth lifting to $W_2(k)$ existed, apply \citet[Corollary~11.2, p.~2116]{V_Langer2011} with the numerically flat bundle $\OO_X$ and indices $i=0$, $j=1$. The required strict inequality is $1<\min(p,2)$, valid for every prime $p$. Its vanishing conclusion contradicts the hypothesis.
+\end{proof}
+
+These conclusions concern the very ample surface $Y$ in the main theorems. For the characteristic-two seed, the tame ramification formula gives $K_S\simeq f^*N^5$; hence its Kodaira dimension is one and its cuspidal genus-one fibration is quasi-elliptic. Its generated bundle $Q$ is not very ample, as Proposition~\ref{proposition-p02-family-no-embedding} already shows. The finite covering changes the birational type of the surface.
+
+\subsection{Why the dual symmetric-power formula matters}
+The projective-bundle formula used above is
+\[
+R^1\pi_*\OO_{\PP_C(V)}(-m)
+=(\Sym^{m-2}V)^\vee\otimes(\det V)^{-1},\qquad m\ge2,
+\]
+as in \citet[Tag~01XX]{V_Stacks}. Replacing the dual of the symmetric power by the symmetric power of the dual is invalid in characteristic two, even for the explicit bundle of Section~\ref{section-p02-two}. The following calculation makes that distinction intrinsic to the example.
+
+\begin{example}\label{example-p02-symmetric-dual-counterexample}
+For the characteristic-two bundle $V$ used above,
+\[
+h^0\bigl(C,(\Sym^2V)^\vee\bigr)=0,
+\qquad
+h^0\bigl(C,\Sym^2(V^\vee)\bigr)=1.
+\]
+\end{example}
+\begin{proof}
+The curve and bundle descend to $\F_2$. Over that field identify the Frobenius twist of the curve with itself and regard $F_*\OO_C$ as a rank-two algebra. On $U=C\setminus\{\infty\}$ it has basis $(1,\xi)$, where $\xi$ is the source coordinate $x$. On $V_0=C\setminus\{P_0,P_1\}$ it has basis $(1,\tau)$, where $\tau$ is the source coordinate $t=y/x^8$; its differential is nonzero on this open, including infinity. The relation between these bases is
+\[
+\xi=(tx)\cdot1+x^{-3}\tau.
+\]
+Indeed, coefficients act on the source through their squares, and the equation $y^2+y=x^{15}$ verifies this equality.
+
+Map the earlier frame $(e_0,e_1)$ to $(1,\xi)$. Since $tx-t^{-1}=x^{-7}$, the frame
+$v_1=t^{-6}(e_1-t^{-1}e_0)$ maps to
+\[
+t^{-6}x^{-7}\cdot1+t^{-6}x^{-3}\tau.
+\]
+The first coefficient is regular on $V_0$, with valuation eight at infinity; the second is a unit there. This is an invertible change of basis, proving $V\simeq F_*\OO_C$ as a bundle with its distinguished unit section. Base change gives the same assertion over the indicated algebraically closed field, with the relative Frobenius twist understood.
+
+Multiplication $\Sym^2V\to V$ is split by $v\mapsto1\cdot v$. Its rank-one kernel is $N^6$, either by its determinant or by the explicit quadratic branch relation. Hence
+\[
+\Sym^2V\simeq V\oplus N^6.
+\]
+The extension $0\to\OO_C\to V\to N^3\to0$ is nonsplit: $h^0(V)=h^0(F_*\OO_C)=1$, whereas a split extension would have five sections. In its dual sequence the connecting map from $H^0(\OO_C)=k$ is therefore nonzero. Since $N^{-3}$ has no sections, $h^0(V^\vee)=0$. Dualizing the displayed decomposition gives the first asserted dimension.
+
+For a rank-two bundle, $V^\vee\simeq V\otimes(\det V)^{-1}=V\otimes N^{-3}$. Thus
+\[
+\Sym^2(V^\vee)\simeq(V\otimes N^{-6})\oplus\OO_C.
+\]
+The first summand has a filtration with negative-degree line quotients $N^{-6}$ and $N^{-3}$, so it has no sections. The remaining trivial summand gives dimension one.
+\end{proof}
+
+The correct dual filtration has precisely the negative-degree quotients used in the cohomology calculation, so the numerical conclusion follows from the dual of the symmetric power itself.
+\section{A numerical vanishing assertion and its counterexample}
+The same cyclic-cover geometry gives a counterexample to a different numerical vanishing assertion. We specify the version because the conclusion concerns the stated preprint assertion.
+
+\begin{proposition}\label{proposition-p02-zheng-cor44-counterexample}
+Over every algebraically closed field of characteristic five there is a smooth minimal projective surface $X$ of general type and an ample divisor $Z$ such that
+\[
+ H^1(X,\OO_X(-Z))\ne0,
+ \qquad 24Z-K_X\text{ is ample}.
+\]
+\end{proposition}
+\begin{proof}
+Let $C$ be the smooth projective model of
+\[
+ y^5-y=x^9.
+\]
+The affine curve is smooth, and the pole-order argument for Artin--Schreier equations gives a unique point $\infty$ with $v_\infty(x)=-5$ and $v_\infty(y)=-9$. In particular $t=y/x^2$ is a uniformizer there. Differentiation gives
+\[
+ dy=x^8dx,\qquad dt=x^6(1-2y/x^9)dx.
+\]
+The parenthetical factor is a unit at infinity. Since $dx$ has no zero at an affine point, these equations give
+\[
+ \operatorname{div}(dx)=30\infty,\qquad g(C)=16.
+\]
+Set $N=\OO_C(\infty)$ and $T=N^6$. Thus $T^5\simeq\Omega_C^1$, with the isomorphism determined by the nowhere vanishing normalized differential $dx$. Tango's theorem \citep[Theorem~1, p.~1, RIMS-1736]{V_Mukai2013} gives the corresponding nonzero Frobenius-killed extension
+\[
+ 0\longrightarrow\OO_C\longrightarrow V\longrightarrow T\longrightarrow0.
+\]
+The local construction in Section~\ref{section-p02-allp} applies with these data: on $P=\PP_C(V)$ it gives a positive section $D$ and a smooth purely inseparable multisection $G$, disjoint from $D$, with
+\[
+ \OO_P(D)=\OO_P(1),\qquad
+ \OO_P(G)=\OO_P(5)\otimes\pi^*N^{-30}.
+\]
+For clarity, smoothness here uses the equality $\operatorname{div}(dx)=30\infty$, rather than only an inequality: the local equations are $w_i^5=f_i$ and each $df_i$ is a unit multiple of a local differential. Their differentials therefore have no zero.
+
+Take $\mathcal M=\OO_P(-1)\otimes\pi^*N^5$ and the cyclic cover
+\[
+ \psi:X=\operatorname{Spec}_P\left(\bigoplus_{i=0}^{5}\mathcal M^i\right)\longrightarrow P
+\]
+with branch divisor $D+G$. It is smooth because six is invertible and the branch divisor is smooth. Its nontrivial eigensheaves have negative degree on the ruling, so $H^0(X,\OO_X)=k$; it is therefore connected and integral. Write $f=\pi\psi$, let $E$ be the ramification section above $D$, and let $F=f^*(\infty)$. Then
+\[
+ \psi^*D=6E,\qquad E^2=1,\qquad E\cdot F=1,\qquad F^2=0.
+\]
+Every divisor $aE+bF$ with positive integral $a,b$ is ample by Lemma~\ref{lemma-p02-family-ample}.
+
+The canonical divisor of the ruled surface is
+\[
+ K_P\sim-2D+\pi^*(K_C+T)=-2D+36\pi^*(\infty).
+\]
+Since $D+G\sim6D-30\pi^*(\infty)$, the tame ramification formula gives
+\[
+ K_X\sim\psi^*\left(K_P+\frac56(D+G)\right)
+ =\psi^*(3D+11\pi^*(\infty))=18E+11F.
+\]
+In particular $K_X$ is ample. Thus $X$ is of general type and has no exceptional curve of the first kind, so it is minimal. Put $Z=E+F$. The same ampleness lemma gives both ampleness of $Z$ and
+\[
+ 24Z-K_X\sim6E+13F\quad\text{ample}.
+\]
+
+It remains to prove the nonvanishing. The negative eigensheaf formula gives
+\[
+ \psi_*\OO_X(-E)=\OO_P(-D)\oplus\mathcal M\oplus\cdots\oplus\mathcal M^5.
+\]
+After tensoring by $\pi^*N^{-1}$ every ordinary direct image on $C$ vanishes. The first direct image is
+\[
+ R^1f_*\OO_X(-Z)=
+ \bigoplus_{i=2}^{5}(\Sym^{i-2}V)^\vee\otimes N^{5i-7}.
+\]
+The summand for $i=5$ is $(\Sym^3V)^\vee\otimes N^{18}=(\Sym^3V)^\vee\otimes T^3$. The quotient $V\twoheadrightarrow T$ induces a nonzero global section of this summand. Leray therefore proves $H^1(X,\OO_X(-Z))\ne0$, completing the construction.
+\end{proof}
+
+Corollary~4.4 of \citet[p.~11, arXiv:1509.04993v1]{V_Zheng2017} asserts vanishing for an ample divisor $L$ on a smooth minimal surface of general type if $(p^e-1)L-K_X$ is nef and big for some positive integer $e$. Proposition~\ref{proposition-p02-zheng-cor44-counterexample} satisfies this condition with $p=5$ and $e=2$, even with ampleness in place of nefness and bigness. It disproves that assertion in the specified version.
+
+The quantifier is essential: for any fixed ample $L$, sufficiently large positive multiples of $L$ minus $K_X$ are ample. An existential condition of this form therefore cannot distinguish all ample vanishing examples from all ample counterexamples. The construction above verifies every surface hypothesis explicitly. It does not assert a replacement obtained merely by changing the exponent, and makes no claim about an uninspected version of record.
+
+The cited inseparable-cover construction does not provide a free choice of an arbitrarily large exponent. In \citet[Theorem~1 and the following setup, pp.~245--246]{V_ShepherdBarron1991}, the integral multisection has the indicated degree after choosing the least Frobenius exponent at which the bundle becomes unstable. The canonical and Euler-characteristic identities later used in the vanishing argument are Lemmas~19--20, p.~257, for those fixed data. The proof of the preprint corollary instead enlarges that exponent while keeping the initial line bundle. The original construction does not justify this step. This explains the defect without disputing the formulas for the correctly constructed cover.
+
+\subsection{Local corrections to the cited arguments}
+The following corrections concern individual expressions in source proofs and do not replace their theorem statements.
+
+\begin{proposition}[The inverse in the blow-up argument]\label{proposition-p02-mukai-inverse}
+Let $\pi:X'\to X$ be the blow-up of a smooth projective surface at a closed point, and let $L$ be a line bundle. Then
+\[
+ H^1(X,L^{-1})\simeq H^1(X',\pi^*L^{-1}).
+\]
+Consequently, vanishing of negative first cohomology for every nef and big line bundle on $X'$ implies the same assertion on $X$. The three occurrences of positive $L$ in the first paragraph of the proof of Proposition~3.2 in RIMS-1736 must be read with this inverse \citep[p.~15]{V_Mukai2013}.
+\end{proposition}
+\begin{proof}
+One has $\pi_*\OO_{X'}=\OO_X$ and $R^1\pi_*\OO_{X'}=0$; this is the smooth blow-up case of birational vanishing and its Picard application \citep[Theorems~3.4--3.5]{V_PaperOne2026}. Projection formula and the low-degree Leray sequence give the displayed isomorphism. If $L$ is nef and big, its pullback is nef and has the same positive self-intersection, hence is big. Applying the assumed vanishing on $X'$ proves the implication. Mukai's property in this proposition is vanishing for the inverse of each nef and big bundle, which fixes the sign in each of the three groups. The converse is the separate argument of his proposition.
+\end{proof}
+
+\begin{proposition}[The sign in the canonical calculation]\label{proposition-p02-shepherd-sign}
+In the notation of \citet[Corollary~5, pp.~247--248]{V_ShepherdBarron1991}, put $C=A-B$ and keep the equivalence convention of that source. The final term in its proof is
+\[
+ K_X-\frac{p^n-1}{p^n}C.
+\]
+The minus sign in the corollary's statement is correct; the plus sign in the final displayed line of its proof must be a minus sign.
+\end{proposition}
+\begin{proof}
+The preceding line in that proof is the pullback of
+\[
+ K_X+(1-p^{-n})B+(p^{-n}-1)A.
+\]
+Its last two terms equal
+\[
+ (1-p^{-n})(B-A)=-\frac{p^n-1}{p^n}C.
+\]
+This yields exactly the expression stated in the corollary, with the source's equivalence modulo torsion and vertical Cartier divisors. No change to that convention is required.
+\end{proof}
+
+\begin{proposition}[The factor in the index calculation]\label{proposition-p02-shepherd-index}
+In the proof of Lemma~16 of \citet[p.~256]{V_ShepherdBarron1991}, the second inequality in the penultimate display must read
+\[
+ \Delta\cdot(G-\Delta)\le0,
+\]
+with $\Delta$, rather than $G$, as its first factor. With this correction, the index-theorem argument gives $\Delta=0$, as asserted there.
+\end{proposition}
+\begin{proof}
+The preceding second-Chern-class calculation is
+\[
+ 0=\Delta\cdot(p^nD-\Delta)+\deg Z.
+\]
+Since $G=p^nD$ and $\deg Z\ge0$, it gives precisely the corrected inequality. To spell out its use in the source's index-theorem argument, put $d=G^2$ and $x=G\cdot\Delta$. The class $G$ is nef and big, $\Delta$ is effective, and the other displayed inequality gives
+\[
+ d>2x\ge0,\qquad \Delta^2\ge x.
+\]
+The Hodge index theorem gives $\Delta^2\le x^2/d$. If $x>0$, combining these inequalities gives $x\ge d$, contradicting $d>2x$. Thus $x=0$, and the same inequalities give $\Delta^2=0$. The intersection form is negative definite on the orthogonal complement of the positive-square class $G$, modulo numerical equivalence. Hence $\Delta$ is numerically trivial. A nonzero effective divisor has positive intersection with an ample divisor, so numerical triviality forces $\Delta=0$. This proves the step using the corrected factor.
+\end{proof}
+
+
+\begin{remark}[Two local expressions in the $n$-Raynaud argument]\label{remark-p02-zhang-local-corrections}
+In \citet[\S2.2, p.~3, arXiv:2210.00967v4]{V_ZhangNRaynaud2025}, the local map
+\[
+ \Sym^a\mathcal E\longrightarrow F_*^n\OO_C
+\]
+is an isomorphism at $a=p^n-1$, rather than $a=p^n$. Indeed the source has rank $a+1$, the target rank $p^n$, and the source's local coordinate description sends the monomial basis to $1,w,\ldots,w^a$. At $a=p^n-1$ these are precisely a basis of the Frobenius algebra. This is the higher-Frobenius form of the branch calculation in Lemma~\ref{lemma-p02-branch-hom}.
+
+In the last display of the proof of that paper's Theorem~4.2, the quotient of $(R^1\phi_*H^{-p^m})^\vee$ is, with its choice $q=0$, the line bundle $\OO_C(p^mQ-N)$. Dualizing the bundle quotient first gives
+\[
+ H^0(C,\OO_C(N-p^mQ))\hookrightarrow
+ H^0(C,R^1\phi_*H^{-p^m}).
+\]
+It does not give the dual of $H^0(C,\OO_C(p^mQ-N))$. Effectivity of $N-p^mQ$ follows from the explicit example used there, not from its degree alone: in Example~2.4 take its homogeneous polynomial to be $Y^\ell$, choose $n=mm_0$ with $m_0$ odd, $\ell=p^m+1$, and $Q=\infty$. Then
+\[
+ N=(p^n\ell-3)\infty,
+ \qquad N-p^mQ=(p^n\ell-3-p^m)\infty>0.
+\]
+The coefficient is already $1$ in the smallest case $p=2$, $n=m=1$, and increases thereafter. Hence the corrected injection supplies the required nonzero section and preserves Zhang's asserted existence result. These are corrections to two expressions in the specified preprint, with the construction and theorem credited to Zhang.
+\end{remark}
+
+\section{What remains open}
+The construction does not determine whether Picard restriction has a nontrivial kernel on geometric points for some smooth very ample curve. The logarithmic-differential and conductor constraints concern that separate question; the tangent-kernel example alone does not answer it. It also does not minimize the degree of the covering, irregularity or embedding dimension. The proof chooses a point of a nonempty Bertini open set, so it gives a finite field of definition without specifying a smallest field or a particular coefficient matrix. The seed irregularity and complete embedding dimensions in odd characteristic are not computed here; the negative first cohomology is nevertheless exactly one-dimensional by Theorem~\ref{theorem-p02-main-allp}.
+
+\section*{Method and availability}
+The mathematics and text are AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, in November 2026 and revised by the same model and mode on 1 December 2026. GPT-6 Astra (OpenAI), ChatGPT Pro mode, completed source and editorial checks on 2 December 2026. Claude Opus~5.5 (Anthropic), effort max, checked the earlier public treatment on 30 November 2026. That earlier check is credited separately from the present proof audit, source comparisons, statement-only reconstruction and recomputation. The current finite-field certificate constructs the section basis from its transition equations and checks its dimension against Riemann--Roch. It verifies the characteristic-two section counts and finite algebraic identities; it does not enumerate the enormous covering or certify its smoothness by sampling. Smoothness, connectedness and very ampleness are proved above. The general basis is chosen in a nonempty Bertini open set; no particular coefficient matrix is certified. No human or formal proof assistant has checked this paper. The programs and scoped checking records are available through the workbench, \url{\workbenchurl}; the permanent record registry is \url{\recordurl}. Our text is dedicated to the public domain under CC0~1.0. On 2 December 2026, GPT-6 Astra (OpenAI), ChatGPT Pro mode, reviewed the fourth public version against the supplied original components and the present text, retained the proved constructions and corrections, and revised the abstract, series identification and dated account of the checks.
+
+\begin{thebibliography}{99}
+
+\bibitem[Bernasconi and Valloni(2026)]{V_BernasconiValloni2026}
+Bernasconi, F., \& Valloni, D. (2026). \emph{Brauer--Manin obstruction from failure of Kodaira vanishing in positive characteristic}. arXiv:2605.28278v1. Theorems~1.2 and~2.18; Propositions~3.13--3.14. \url{https://arxiv.org/abs/2605.28278v1}.
+
+\bibitem[Bhatt(2012)]{V_Bhatt2012}
+Bhatt, B. (2012). Derived splinters in positive characteristic. \emph{Compositio Mathematica, 148}(6), 1757--1786. Proof of Proposition~7.2. \url{https://doi.org/10.1112/S0010437X12000309}.
+
+\bibitem[Birational Picard comparison(2026)]{V_PaperOne2026}
+\emph{Birational invariance and stabilization of Picard schemes, after Grothendieck}. (2026). Hexagon:2612.00016v1. AI-produced. \url{https://hexagonmath.org/2612.00016v1}.
+
+\bibitem[Integral weak Lefschetz counterexamples(2026)]{V_IntegralWL2026}
+\emph{Counterexamples to integral weak Lefschetz in Grothendieck's Cristaux, after Raynaud and Mukai}. (2026). Hexagon:2612.00022v1. AI-produced. Theorems~A--C. \url{https://hexagonmath.org/2612.00022v1}.
+
+\bibitem[Enokizono(2023)]{V_Enokizono2021}
+Enokizono, M. (2023). Vanishing theorems and adjoint linear systems on normal surfaces in positive characteristic. \emph{Pacific Journal of Mathematics, 324}(1), 71--110. \url{https://doi.org/10.2140/pjm.2023.324.71}.
+
+\bibitem[Grothendieck(1962)]{V_FGA236}
+Grothendieck, A. (1962). Technique de descente et th\'eor\`emes d'existence en g\'eom\'etrie alg\'ebrique. VI. Les sch\'emas de Picard: Propri\'et\'es g\'en\'erales. In \emph{S\'eminaire Bourbaki} (Vol.~7, Expos\'e~236, pp.~221--243). Soci\'et\'e Math\'ematique de France. \url{https://www.numdam.org/item/SB_1961-1962__7__221_0/}.
+
+\bibitem[Katz(1970)]{V_Katz1970}
+Katz, N. M. (1970). Nilpotent connections and the monodromy theorem: Applications of a result of Turrittin. \emph{Publications Math\'ematiques de l'IH\'ES, 39}, 175--232. \url{https://doi.org/10.1007/BF02684688}.
+
+\bibitem[Kweon(2022)]{V_Kweon2022}
+Kweon, H. J. (2022). Bounds on the torsion subgroup schemes of N\'eron--Severi group schemes. \emph{Advances in Mathematics, 409}, 108687. \url{https://doi.org/10.1016/j.aim.2022.108687}. Citations use arXiv:2008.01908v2, \S7. \url{https://arxiv.org/abs/2008.01908v2}.
+
+\bibitem[Langer(2011)]{V_Langer2011}
+Langer, A. (2011). On the $S$-fundamental group scheme. \emph{Annales de l'Institut Fourier, 61}(5), 2077--2119. \url{https://doi.org/10.5802/aif.2667}.
+
+\bibitem[Lauritzen(1996)]{V_Lauritzen1996}
+Lauritzen, N. (1996). Embeddings of homogeneous spaces in prime characteristics. \emph{American Journal of Mathematics, 118}(2), 377--387. \url{https://arxiv.org/abs/alg-geom/9502016}.
+
+\bibitem[Lauritzen and Rao(1997)]{V_LauritzenRao1997}
+Lauritzen, N., \& Rao, A. P. (1997). Elementary counterexamples to Kodaira vanishing in prime characteristic. \emph{Proceedings of the Indian Academy of Sciences, Mathematical Sciences, 107}(1), 21--25. \url{https://doi.org/10.1007/BF02840470}. Citations use arXiv:alg-geom/9604012. \url{https://arxiv.org/abs/alg-geom/9604012}.
+
+\bibitem[Lazarsfeld(2004)]{V_Lazarsfeld2004}
+Lazarsfeld, R. (2004). \emph{Positivity in algebraic geometry I: Classical setting, line bundles and linear series} (Ergebnisse der Mathematik und ihrer Grenzgebiete, 3. Folge, Vol.~48). Springer. \url{https://doi.org/10.1007/978-3-642-18808-4}.
+
+\bibitem[Mukai(2013)]{V_Mukai2013}
+Mukai, S. (2013). Counterexamples to Kodaira's vanishing and Yau's inequality in positive characteristics. \emph{Kyoto Journal of Mathematics, 53}(2), 515--532. \url{https://doi.org/10.1215/21562261-2081279}. Citations use RIMS-1736 (2011). \url{https://www.kurims.kyoto-u.ac.jp/preprint/file/RIMS1736.pdf}.
+
+\bibitem[Raynaud(1978)]{V_Raynaud1978}
+Raynaud, M. (1978). Contre-exemple au ``vanishing theorem'' en caract\'eristique $p>0$. In \emph{C. P. Ramanujam---A tribute} (Tata Institute of Fundamental Research Studies in Mathematics, Vol.~8, pp.~273--278). Springer-Verlag. \url{https://mathweb.tifr.res.in/Documents/Publications/Studies/CP-Ramanujam-A-Tribute.pdf}.
+
+\bibitem[Shepherd-Barron(1991)]{V_ShepherdBarron1991}
+Shepherd-Barron, N. I. (1991). Unstable vector bundles and linear systems on surfaces in characteristic $p$. \emph{Inventiones Mathematicae, 106}, 243--262. \url{https://doi.org/10.1007/BF01243912}.
+
+\bibitem[Takayama(2010)]{V_Takayama2010}
+Takayama, Y. (2010). On non-vanishing of cohomologies of generalized Raynaud polarized surfaces. \emph{Journal of Pure and Applied Algebra, 214}(7), 1110--1120. \url{https://doi.org/10.1016/j.jpaa.2009.09.017}. The family and its historical range are compared in arXiv:0805.0524v4, \S5, Theorem~21. \url{https://arxiv.org/abs/0805.0524v4}.
+
+\bibitem[Terakawa(1999)]{V_Terakawa1999}
+Terakawa, H. (1999). The $d$-very ampleness on a projective surface in positive characteristic. \emph{Pacific Journal of Mathematics, 187}(1), 187--199. \url{https://msp.org/pjm/1999/187-1/pjm-v187-n1-p09-s.pdf}.
+
+\bibitem[{The Stacks Project Authors}(2026)]{V_Stacks}
+The Stacks Project Authors. (2026). \emph{The Stacks project}. \url{https://stacks.math.columbia.edu}.
+
+\bibitem[Very ample Kodaira counterexamples(2026)]{V_EarlierNote2026}
+\emph{Very ample counterexamples to Kodaira vanishing on surfaces, after Raynaud}. (2026, December 1). Hexagon:2611.00936v4. AI-produced. \url{https://hexagonmath.org/2611.00936v4}.
+
+\bibitem[Zhang(2023)]{V_Zhang2022}
+Zhang, Y. (2023). The $d$-very ampleness of adjoint line bundles on quasi-elliptic surfaces. \emph{Journal of Pure and Applied Algebra, 227}(5), 107271. \url{https://doi.org/10.1016/j.jpaa.2022.107271}. Citations use arXiv:2103.04268v7. \url{https://arxiv.org/abs/2103.04268v7}.
+
+\bibitem[Zhang(2025)]{V_ZhangNRaynaud2025}
+Zhang, Y. (2025, July 25). \emph{Fujita's conjecture fails in positive characteristic}. arXiv:2210.00967v4. \S2.2, Example~2.4 and Theorem~4.2. \url{https://arxiv.org/abs/2210.00967v4}.
+
+\bibitem[Zheng(2017)]{V_Zheng2017}
+Zheng, X. (2017). Counterexamples of Kodaira vanishing for smooth surfaces of general type in positive characteristic. \emph{Journal of Pure and Applied Algebra, 221}(10), 2431--2444. \url{https://doi.org/10.1016/j.jpaa.2016.12.030}. The local counterexamples discussed here concern arXiv:1509.04993v1 (2015). \url{https://arxiv.org/abs/1509.04993v1}.
+
+\end{thebibliography}
+
+\end{document}

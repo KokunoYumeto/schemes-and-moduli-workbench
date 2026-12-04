@@ -1,0 +1,25 @@
+{
+  "executed_utc": "2026-12-02T19:41:42.578359+00:00",
+  "reader": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "effort": "inherited and not exposed; no effort level inferred",
+  "programs": [
+    {
+      "path": "code/check_paper02_alpha_p.py",
+      "sha256": "d280f5bef615f2a84def19b7dd8f97d3e05549b200de66b6dac110fc9943cc77",
+      "exit_code": 0
+    },
+    {
+      "path": "code/check_paper02_referee.py",
+      "sha256": "bd45213489d66849a3d0bbaf50a892abf306deb72467eea4375d08b8fc21a5f2",
+      "exit_code": 0
+    },
+    {
+      "path": "code/check_paper02_sections.py",
+      "sha256": "f41f32b7554464f35888799dbc1068200ca4c3f8ad9df6a5eae6dec02ce5616e",
+      "exit_code": 0
+    }
+  ],
+  "scope": "Exact replay of unchanged finite controls in a separate directory. The historical 1 December production strings in program outputs are retained as program provenance; this receipt records the 2 December replay.",
+  "result": "PASS: five prime-characteristic universal-character checks and negative control; 11,939 range cases and false controls; section dimensions210,186,160 and total556, with invariants562/565.",
+  "geometry_claim": "No finite enumeration or computational proof of global smoothness, connectedness or very ampleness."
+}

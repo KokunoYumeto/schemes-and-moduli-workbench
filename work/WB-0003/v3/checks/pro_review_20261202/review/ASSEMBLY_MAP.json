@@ -1,0 +1,142 @@
+{
+  "created_utc": "2026-12-02T19:36:04.022782+00:00",
+  "input_diff_shape": "Two hunks compare assembled posted paper to original characteristic-two component only; additional original components are separate supplied files.",
+  "full_posted_coverage": "Full 961-line diff plus omitted unchanged 166-line characteristic-two component read; normalised current-versus-posted comparison all331lines read.",
+  "posted_sha256": "b91656d725607a1b6ecf5360cc6b91882ec689ab2218c18d07483cf5b6cd79a2",
+  "original_components": [
+    {
+      "file": "VOL_III_C_PICARD_checkpoint_12_20261130T0027Z__VOL_III_C_PICARD_02.tex",
+      "sha256": "f41ad2fefab3ace2917ae96b79dc347eda62bd82c511bac528c71746ffab7568",
+      "lines": 141,
+      "read_method": "All 141 lines displayed and read directly; comparison with posted front/end matter",
+      "read_intervals": [
+        [
+          1,
+          141
+        ]
+      ]
+    },
+    {
+      "file": "VOL_III_C_PICARD_checkpoint_12_20261130T0027Z__VOL_III_C_PICARD_02_allp.tex",
+      "sha256": "4cc6949263c560ae6dd6782be4fcb7001e7e110727ac7a86f048c2617043f600",
+      "lines": 109,
+      "exact_passage_maps": [
+        {
+          "chunk": 1,
+          "exact_contiguous_match": true,
+          "posted_start_line": 369,
+          "posted_end_line": 467,
+          "sha256_utf8": "ff09b7cbc8fd82f07c851ae8b0f42797c7b45ef071f72ddd01d710166e26957b"
+        },
+        {
+          "chunk": 2,
+          "exact_contiguous_match": true,
+          "posted_start_line": 540,
+          "posted_end_line": 545,
+          "sha256_utf8": "9e14336b3cf87937ab2fa063e8e60a3754f268aa5bd669cb3ff83cadd34efacb"
+        }
+      ],
+      "read_method": "Exact text reused from complete posted-text proof reading; characteristic-two component additionally displayed and read directly in lines 1\u201390 and 91\u2013166",
+      "missing_component_inputs": [
+        "VOL_III_C_PICARD_02_branch_duality.tex"
+      ]
+    },
+    {
+      "file": "VOL_III_C_PICARD_checkpoint_12_20261130T0027Z__VOL_III_C_PICARD_02_embedding.tex",
+      "sha256": "310b8666e1c05697e8abdbfddcfcab6207e9ef375644061b17657f768716f33d",
+      "lines": 25,
+      "exact_passage_maps": [
+        {
+          "chunk": 1,
+          "exact_contiguous_match": true,
+          "posted_start_line": 190,
+          "posted_end_line": 214,
+          "sha256_utf8": "112b7500907c63dc1dc7b747736dae006b3bd9927f535714a4272fa9888a01f3"
+        }
+      ],
+      "read_method": "Exact text reused from complete posted-text proof reading; characteristic-two component additionally displayed and read directly in lines 1\u201390 and 91\u2013166",
+      "missing_component_inputs": []
+    },
+    {
+      "file": "VOL_III_C_PICARD_checkpoint_12_20261130T0027Z__VOL_III_C_PICARD_02_family.tex",
+      "sha256": "1caf13b96833fbf6aed744e7d5f2a818381dca71a41c7d19f8b6992f13f26830",
+      "lines": 154,
+      "exact_passage_maps": [
+        {
+          "chunk": 1,
+          "exact_contiguous_match": true,
+          "posted_start_line": 215,
+          "posted_end_line": 368,
+          "sha256_utf8": "033b47d76362a7a2219ef156c04bf3174fd9701464b50634a10fbcd2eb5c147a"
+        }
+      ],
+      "read_method": "Exact text reused from complete posted-text proof reading; characteristic-two component additionally displayed and read directly in lines 1\u201390 and 91\u2013166",
+      "missing_component_inputs": []
+    },
+    {
+      "file": "VOL_III_C_PICARD_checkpoint_12_20261130T0027Z__VOL_III_C_PICARD_02_restrictions.tex",
+      "sha256": "bffdfa70ae4688c15fd247b1709b10a83166120944aab5b01bb2de889f92c93c",
+      "lines": 102,
+      "exact_passage_maps": [
+        {
+          "chunk": 1,
+          "exact_contiguous_match": true,
+          "posted_start_line": 711,
+          "posted_end_line": 812,
+          "sha256_utf8": "196010e4b005abc9084e9e80780f73c3a73d7eedb764cb9c096f818998d25636"
+        }
+      ],
+      "read_method": "Exact text reused from complete posted-text proof reading; characteristic-two component additionally displayed and read directly in lines 1\u201390 and 91\u2013166",
+      "missing_component_inputs": []
+    },
+    {
+      "file": "VOL_III_C_PICARD_checkpoint_12_20261130T0027Z__VOL_III_C_PICARD_02_roots.tex",
+      "sha256": "5e32444d9a5312b170fa469428b4678523606cfd4288467762049e92ad249786",
+      "lines": 64,
+      "exact_passage_maps": [
+        {
+          "chunk": 1,
+          "exact_contiguous_match": true,
+          "posted_start_line": 127,
+          "posted_end_line": 189,
+          "sha256_utf8": "5a7e1ab6ee08864ad005c2e67a88e1fe2e667fd7a8bdbc7202c2207fc43f7cac"
+        }
+      ],
+      "read_method": "Exact text reused from complete posted-text proof reading; characteristic-two component additionally displayed and read directly in lines 1\u201390 and 91\u2013166",
+      "missing_component_inputs": []
+    },
+    {
+      "file": "VOL_III_C_PICARD_checkpoint_12_20261130T0027Z__VOL_III_C_PICARD_02_source_corrections.tex",
+      "sha256": "08c4289ec9d83c00a36f7ad028f28b40d9c753d67a27558bf5aef0d3168c6795",
+      "lines": 127,
+      "exact_passage_maps": [
+        {
+          "chunk": 1,
+          "exact_contiguous_match": true,
+          "posted_start_line": 813,
+          "posted_end_line": 939,
+          "sha256_utf8": "8c5c89c05fd2cc79032c069a667f6584de35b79553a88c69e2ff56c9e3dfb314"
+        }
+      ],
+      "read_method": "Exact text reused from complete posted-text proof reading; characteristic-two component additionally displayed and read directly in lines 1\u201390 and 91\u2013166",
+      "missing_component_inputs": []
+    },
+    {
+      "file": "VOL_III_C_PICARD_checkpoint_12_20261130T0027Z__VOL_III_C_PICARD_02_two.tex",
+      "sha256": "e7bdfcdb91e3cfdc978370264845f82e23cb21a947239f231ad7ab384f042cc9",
+      "lines": 166,
+      "exact_passage_maps": [
+        {
+          "chunk": 1,
+          "exact_contiguous_match": true,
+          "posted_start_line": 546,
+          "posted_end_line": 710,
+          "sha256_utf8": "28b026c1742e0646f00ab398d5487d3667d9f5533a7820fdbc75db42463612f0"
+        }
+      ],
+      "read_method": "Exact text reused from complete posted-text proof reading; characteristic-two component additionally displayed and read directly in lines 1\u201390 and 91\u2013166",
+      "missing_component_inputs": []
+    }
+  ],
+  "limits": "Original branch_duality input named by allp is not in the supplied pro_original set. Its full assembled proof is in the posted text and was read there. No claim to have opened that absent original file."
+}
