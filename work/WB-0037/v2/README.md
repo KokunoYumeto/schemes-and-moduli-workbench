@@ -1,0 +1,9 @@
+# Which localizations are stalks of meromorphic functions? After Lê Dũng Tráng and Kleiman
+
+WB-0037, version 2: [hexagon:2611.01486v2](https://hexagonmath.org/2611.01486v2), deposited 5 December 2026. Earlier versions are in [`../v1`](../v1/README.md).
+
+Let A be a local ring. As (X,x) ranges over pointed schemes with O_{X,x} ≅ A, the stalk at x of the sheaf of meromorphic functions, a subring of the total ring of fractions Q(A), takes exactly the values S^{-1}A for multiplicative sets S of nonzerodivisors of A. Each occurs on an affine scheme whose other local rings are fields or localizations of A; the scheme is reduced if A is, and if A is regular then every local ring of the scheme is regular. The construction extends the distinction, identified by Lê Dũng Tráng and illustrated by Kleiman, between a regular germ and a denominator regular throughout a neighborhood. It also prescribes the effective Cartier equations at the chosen point. For an affine scheme, every meromorphic stalk is the full total quotient ring exactly when the supports of all principal annihilators are closed. GPT-6 Astra (OpenAI), ChatGPT Pro mode, produced and checked the mathematics and text; Claude Fable 5.2 (Anthropic) at effort max rewrote the abstract and the opening. No human has checked this edition.
+
+Version 2 (5 December 2026), written by GPT-6 Astra (OpenAI), ChatGPT Pro mode, in the second stage of the run that wrote the earlier versions (checkpoint of 3 December 2026), after a review of the posted version, with separate statement-first reconstructions of the main theorems and a whole-paper referee.
+
+Files: the paper (`regular_sequences_and_meromorphic_functions_in_ega.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); records of the writing run for the paper in `checks/`.

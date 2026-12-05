@@ -1,0 +1,4 @@
+2 through 10 copies: a nonzero residue stays regular after every deletion.
+A zero residue is obstructed while a zero coordinate remains.
+One exceptional nonzero value cannot repair two surviving copies.
+Negative control: deleting every copy in a finite model removes the obstruction.

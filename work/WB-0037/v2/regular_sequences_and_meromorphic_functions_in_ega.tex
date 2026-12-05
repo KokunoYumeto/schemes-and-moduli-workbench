@@ -1,0 +1,152 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm}
+\usepackage[margin=28mm,headheight=14pt]{geometry}
+\usepackage{fancyhdr}
+\usepackage[hyphens]{url}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Cohomology and motives IV}\fancyhead[R]{\small Stalks of meromorphic functions}\fancyfoot[C]{\thepage}
+\setlength{\emergencystretch}{2em}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{corollary}[proposition]{Corollary}
+\theoremstyle{definition}\newtheorem{example}[proposition]{Example}
+\DeclareMathOperator{\Spec}{Spec}\DeclareMathOperator{\Supp}{Supp}
+\DeclareMathOperator{\Ann}{Ann}\DeclareMathOperator{\Reg}{Reg}
+\DeclareMathOperator{\Frac}{Frac}\DeclareMathOperator{\Cart}{Cart}
+\newcommand{\OO}{\mathcal O}\newcommand{\KK}{\mathcal K}\newcommand{\SSS}{\mathcal S}
+\newcommand{\m}{\mathfrak m}\newcommand{\p}{\mathfrak p}\newcommand{\q}{\mathfrak q}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\title{Which localizations are stalks of meromorphic functions?\\[.25em]\large After L\^e D\~ung Tr\'ang and Kleiman\thanks{AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 1--2 December 2026; abstract, opening and method note rewritten by Claude Fable~5.2 (Anthropic) at effort max on 5 December 2026. The method note records the separate checks. No human has checked this text. Our original text is dedicated to the public domain under CC0~1.0.}}
+\author{}\date{5 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $A$ be a local ring. As $(X,x)$ ranges over pointed schemes with $\OO_{X,x}\simeq A$, the stalk at $x$ of the sheaf of meromorphic functions, a subring of the total ring of fractions $Q(A)$, takes exactly the values $S^{-1}A$ for multiplicative sets $S$ of nonzerodivisors of $A$. Each occurs on an affine scheme whose other local rings are fields or localizations of $A$; the scheme is reduced if $A$ is, and if $A$ is regular then every local ring of the scheme is regular. The construction extends the distinction, identified by L\^e D\~ung Tr\'ang and illustrated by Kleiman, between a regular germ and a denominator regular throughout a neighborhood. It also prescribes the effective Cartier equations at the chosen point. For an affine scheme, every meromorphic stalk is the full total quotient ring exactly when the supports of all principal annihilators are closed. GPT-6 Astra (OpenAI), ChatGPT Pro mode, produced and checked the mathematics and text; Claude Fable~5.2 (Anthropic) at effort max rewrote the abstract and the opening. No human has checked this edition.
+\end{abstract}
+
+\section{The stalk that the denominator sheaf sees}
+
+The stalk at a point $x$ of the sheaf of meromorphic functions of a scheme $X$ can be smaller than the total ring of fractions of the local ring $\OO_{X,x}$; this is L\^e's correction of EGA~IV, 20.1.3--4, recalled below. We determine which rings between $\OO_{X,x}$ and its total ring of fractions occur as this stalk when the local ring is prescribed (Theorem~\ref{thm-meromorphic-realization}), and for which affine schemes the stalk is the whole total ring of fractions at every point (Theorem~\ref{thm-meromorphic-support}).
+
+For a ringed space $(X,\OO_X)$ let $\SSS_X(U)$ consist of the sections whose germ at every point of $U$ is a nonzerodivisor. Equivalently multiplication by the section is injective as a map of sheaves on $U$. These sets form a multiplicative subsheaf, and the sheaf of meromorphic functions is $\KK_X=\SSS_X^{-1}\OO_X$. Write $Q(A)$ for the total ring of fractions of a ring $A$. The natural map $\KK_{X,x}\to Q(\OO_{X,x})$ is injective because every allowed denominator acts injectively on the local ring. We regard the stalk as an algebra containing that ring.
+
+In his letter of 11 January 1968, L\^e corrected EGA IV, 20.1.3--4, distinguishing the stalk $(\SSS_X)_x$ from the nonzerodivisors of $\OO_{X,x}$ \cite[scans 044--045]{le}. Kleiman's example on p.~204 of \cite{kleiman} has $\OO_{X,x}$ a local domain of positive dimension but $\KK_{X,x}=\OO_{X,x}$. Its ambient affine ring is a square-zero extension by a sum of residue fields at closed points. The corrected definition and the locally Noetherian total-quotient theorem are now standard \cite[Tags 01WZ, 01X2, 02OV]{stacks}. This article replaces the meromorphic-function section of Hexagon 2611.01486v1. We determine which intermediate rings can occur for a fixed local ring.
+
+\begin{mainthm}[Realization of meromorphic stalks]\label{thm-meromorphic-realization}
+Fix a nonzero local ring $(A,\m)$. As $(X,x)$ ranges over pointed schemes equipped with $\OO_{X,x}\simeq A$, the possible subrings $\KK_{X,x}$ of $Q(A)$ are exactly $S^{-1}A$ for multiplicative subsets $S$ of the nonzerodivisors of $A$. Each occurs on an affine scheme $X$, with $x$ a closed point. The scheme contains a closed copy of $\Spec A$ on which all local rings agree with those of $\Spec A$. Every point outside it is open and closed and has a field as local ring. If $A$ is reduced, $X$ is reduced.
+\end{mainthm}
+
+The assertion specifies the inclusion of $A$ and the embedding in $Q(A)$, so, for example, inverting one parameter can be distinguished from inverting another. Any domain gives a reduced example. If it is a regular local ring, every local ring of this example is regular, although a neighborhood of the distinguished point need not be Noetherian. On an integral scheme the meromorphic stalk is always the function field. More generally, on a reduced scheme where every quasi-compact open has finitely many irreducible components, all nonzerodivisor germs are allowed \cite[Lemmas 31.26.1, 31.26.3]{stacks}. The infinite family of irreducible components in the construction is essential to these examples.
+
+We also give a criterion for the opposite situation on a fixed affine scheme. For an $R$-module $N$, write $\Supp_R N=\{\p:N_{\p}\ne0\}$, without a finite-generation convention.
+\begin{mainthm}[Extension of all regular germs]\label{thm-meromorphic-support}
+Let $X=\Spec R$. The equality $\KK_{X,x}=Q(\OO_{X,x})$ for every $x$ is equivalent to the following condition: for each $a\in R$, the support of the principal annihilator $(0:_R a)$ is closed in $\Spec R$. In particular, the equality holds if every principal annihilator is finitely generated, as on an affine coherent scheme.
+\end{mainthm}
+
+The annihilator argument for a Noetherian ring is the proof of the Stacks Project, Tag 02OV(1). The criterion states exactly what part of that argument is necessary for all stalks to have the asserted equality. It is affine local and applies to all open affine charts. A stalk by itself does not detect whether the surrounding chart has this property.
+
+\section{Proof overview}
+
+On an affine open, a section can be used as a denominator exactly when multiplication by it is injective on the coordinate ring. At a point this means that its annihilator vanishes on some neighborhood. Vanishing merely at the point is weaker for an infinitely generated module. The support criterion follows once one observes that an inverse fraction for a regular germ gives a locally regular multiple, so its factors are themselves locally regular.
+
+For the realization, the primes disjoint from $S$ detect precisely which elements become units in $S^{-1}A$. Represent each prime of a suitable testing family by isolated points carrying its residue field. The coordinate functions at those points agree, with finitely many exceptions, with the residues of one element of $A$. The exceptional values leave the distinguished local ring intact. Every neighborhood of its closed point still contains all but finitely many of the isolated points. Infinitely many copies of a testing prime therefore prevent a germ vanishing there from becoming a denominator. This use of reduced isolated components works even if $A$ itself is a regular ring.
+
+\section{Extending denominators}
+
+The following proof identifies the subset of the local ring being inverted. Sheaf localization commutes with taking stalks, so if $T_x=(\SSS_X)_x$ then $\KK_{X,x}=T_x^{-1}\OO_{X,x}$. If a product of two germs belongs to $T_x$, both germs belong to $T_x$: after shrinking, their product is a locally regular section and the multiplication maps of its factors are injective at every stalk. In particular $T_x$ is saturated, in the sense that an element of $\OO_{X,x}$ which becomes a unit in $\KK_{X,x}$ already belongs to $T_x$. Indeed, writing its inverse as $b/t$ gives $ab=t$ in the local ring, since $t$ and all denominators are nonzerodivisors.
+
+\begin{proof}[Proof of Theorem~\ref{thm-meromorphic-support}]
+For $a\in R$ put $E=(0:_R a)$. By exactness of localization, the set of primes at which $a$ acts injectively on the local ring is $U_a=\Spec R\setminus\Supp_R E$. An element belongs to $T_x$ exactly when it has a representative acting injectively throughout a neighborhood of $x$. Consequently $a_x\in T_x$ is equivalent to $x$ belonging to the interior of $U_a$. If $T_x^{-1}R_x=Q(R_x)$ for all $x$, each regular germ becomes a unit and hence belongs to $T_x$ by saturation. Thus $U_a$ equals its interior. Conversely, suppose the indicated supports are closed, so every $U_a$ is open. Write any regular germ at $x$ as $a/b$ with $b\notin x$. On $D(b)\cap U_a$, the representative is locally regular. This proves $T_x=\Reg(R_x)$ and the desired equality. Finally the support of a finite module $E$ is $V(\Ann E)$, giving the last assertion.
+\end{proof}
+
+For example, one can calculate the obstruction in Kleiman's construction without passing to total quotient rings. Take an infinite field $k$, $D=k[u,v]$ and
+\[
+ R=D\ltimes \bigoplus_{c\in k}D/(u,v-c).
+\]
+The second summand has square zero. The annihilator of $u$ is this summand, so its support is the set of displayed closed points on $V(u)$. The point $(u)$ is in the closure and outside the support. Every summand vanishes at $(u)$ because $v-c$ is invertible there. Thus the local ring is $D_{(u)}$, a discrete valuation ring, but its uniformizer cannot extend as a denominator. Its meromorphic stalk is $D_{(u)}$: saturation excludes every positive power of the uniformizer and units are always allowed. This is Kleiman's construction for algebraically closed $k$ \cite[p.~204]{kleiman}; the same computation works with the indicated rational closed points over any infinite field.
+
+\section{An affine realization with prescribed local rings}
+
+Let $A,S$ be as in Theorem~\ref{thm-meromorphic-realization}. For a prime $\p$ of $A$, let $\kappa(\p)=\Frac(A/\p)$. Let $\Sigma$ be the contractions to $A$ of all maximal ideals of $S^{-1}A$, and set $I=\Sigma\times\mathbb N$. For $i=(\p,n)$ write $k_i=\kappa(\p)$ and $a_i$ for the image of $a\in A$ in $k_i$. Inside $A\times\prod_{i\in I}k_i$ form the ring
+\[
+ B=\{(a,(b_i)):\ b_i=a_i\text{ for all but finitely many }i\}.
+\]
+It is a ring under coordinatewise operations. Write $\delta:A\to B$ for the diagonal section of the projection $B\to A$. The kernel $J=\bigoplus_i k_i$ is an ideal. For $i\in I$, its coordinate idempotent $e_i$ determines an open and closed point $D(e_i)$ whose local ring is $k_i$.
+
+\begin{proof}[Proof of Theorem~\ref{thm-meromorphic-realization}]
+The stalk formula in the preceding section proves the necessity of a localization at nonzerodivisors for any scheme. For the converse take $X=\Spec B$. A prime $P$ containing $J$ is the inverse image of a unique prime $\q$ of $A$. Every element of $J$ has finite support $F$, and $1-\sum_{i\in F}e_i\notin P$ kills it. Thus $J_P=0$ and $B_P=A_{\q}$. A prime not containing $J$ omits some $e_i$, and belongs to the single point $D(e_i)$. This proves the assertions about local rings and points away from the closed copy $V(J)=\Spec A$. Reducedness follows from the inclusion in the product of reduced rings if $A$ is reduced.
+
+Let $x$ be the inverse image of $\m$. For $b=(a,(b_i))$ with $x\in D(b)$, the element $a$ is a unit of $A$. All its residues are nonzero. Hence $D(b)$ contains all of $V(J)$ and every isolated point except possibly finitely many. Conversely the opens $D(1-\sum_{i\in F}e_i)$ remove exactly the finite set $F$ and form a basis at $x$.
+
+For $a\in A$ with $a/1$ a unit in $S^{-1}A$, write $ab=s$ with $b\in A$, $s\in S$. Such an equality follows from the definition of localization because every element of $S$ acts injectively. Then $a$ acts injectively on $A$ and lies in no member of $\Sigma$. All residues of $a$ in $k_i$ are nonzero, so $\delta(a)$ acts injectively on $B$ by coordinatewise multiplication. Its germ is a denominator at $x$. Conversely, if $a/1$ is not a unit in $S^{-1}A$, then $a\in\p$ for some $\p\in\Sigma$. The section $\delta(a)$ vanishes on all the isolated points indexed by that prime. Any section with the same germ as $\delta(a)$ agrees with it on a neighborhood of $x$, and that neighborhood contains infinitely many of those points. The section cannot be locally regular there. We have proved that $T_x$ is precisely the inverse image of $(S^{-1}A)^\times$ in $A$. Localizing at this saturation gives $S^{-1}A$, compatibly with both embeddings into $Q(A)$.
+\end{proof}
+
+Taking only finitely many copies of a testing prime can change the answer. If all the testing points together are finite then $1-\sum e_i$ isolates $\Spec A$ as an open neighborhood. For a local ring $A$, every neighborhood of its closed point inside $\Spec A$ is the whole space; a regular element of $A$ is therefore already a denominator there. The meromorphic stalk is $Q(A)$ in this finite construction. Finite tests detect the surviving obstruction when the number of copies exceeds a prescribed bound on deletions. They do not prove the infinitely repeated case.
+
+\section{Cartier equations and explicit models}
+
+Write $\Cart_X=\KK_X^\times/\OO_X^\times$ for the sheaf of Cartier divisors, and $\Cart_X^+$ for its submonoid of effective Cartier divisors. The positive local equations are the sections of $\SSS_X$ up to multiplication by units \cite[scans 045--046]{le}.
+\begin{corollary}\label{cor-meromorphic-cartier}
+For the point in Theorem~\ref{thm-meromorphic-realization} the Cartier group and effective Cartier monoid at $x$ are
+\[
+  (S^{-1}A)^\times/A^\times,
+  \qquad \{a\in A: a/1\in (S^{-1}A)^\times\}/A^\times,
+\]
+respectively. In particular the locally principal ideal $(a)\subset A$ for a nonzerodivisor $a$ extends to an effective Cartier divisor on a neighborhood of $x$ precisely when $a/1$ is a unit in $S^{-1}A$.
+\end{corollary}
+\begin{proof}
+A germ is a unit precisely when it and its inverse exist on some common neighborhood. Taking stalks commutes with the quotient sheaf of abelian groups. An effective Cartier equation is a locally regular section and therefore defines an element of $T_x$, and every element of $T_x$ extends on a neighborhood by definition. Two nonzerodivisor generators of the same principal ideal in the local ring differ by multiplication by a unit, by cancelling a generator. The calculation of $T_x$ in the proof gives all three assertions.
+\end{proof}
+
+For the smallest example take $A=k[t]_{(t)}$, $S=A^\times$ and $\Sigma=\{(t)\}$. A function in $B$ is a pair consisting of a member $a$ of this discrete valuation ring and a sequence of elements of $k$ eventually equal to $a(0)$. All local rings are $A$, $k(t)$ or $k$. The germ $t$ is regular at $x$, yet it vanishes at infinitely many isolated points in every neighborhood. Here $\KK_{X,x}=A$ and $\Cart_{X,x}=0$. Meanwhile the integral scheme $\Spec A$ has exactly the same local ring at its closed point, meromorphic stalk $k(t)$ and Cartier group $\mathbb Z$ there.
+
+For a strict intermediate ring, take $A=k[u,v]_{(u,v)}$ and $S=A\setminus(v)$. There is one testing prime $(v)$, with residue field $k(u)$. The germ $u$ is a denominator and $v$ is not: their residues at the isolated points are $u$ and $0$. Thus
+\[
+    A\subsetneq\KK_{X,x}=A_{(v)}\subsetneq k(u,v).
+\]
+For a different choice in the same ring, $S=\{1,u,u^2,\ldots\}$ yields $A[1/u]$. Unique factorization in $A$ gives $\Cart_{X,x}\simeq\mathbb Z$, generated by $u$, with effective submonoid $\mathbb N$. Choosing any subset of the irreducible elements up to associates in a local unique factorization domain similarly gives the free Cartier group on that subset, with its free effective monoid.
+
+L\^e's correction to EGA IV, 21.2.9 also fixes the coefficient convention in these computations. If $D$ has local equation $g\in\KK_X^\times$, then $\OO_X(D)=g^{-1}\OO_X$ locally. Multiplication $\OO_X(D)\otimes\KK_X\to\KK_X$ in the basis $g^{-1}$ sends the coefficient $a$ to $g^{-1}a$. Thus the inverse image of $1$ has coefficient $g$, and its divisor is $D$, as in the final formula of EGA IV, 21.2.9 \cite[p.~261]{ega}. The germ $g$ must be a unit of the meromorphic stalk with this convention.
+
+\section{Scope and verification}
+
+A nonzerodivisor of a meromorphic stalk can itself fail to be a unit, as $t$ does in the discrete valuation example. This is compatible with L\^e's assertion that a \emph{locally regular section} of $\KK_X$ is a unit: locally write such a section as $a/s$ with $s$ a locally regular denominator. Injectivity of $\OO_X\to\KK_X$ and regularity of $a/s$ on that neighborhood show that $a$ acts injectively on every local ring there. Hence $s/a$ is its inverse. In particular a second sheaf localization at locally regular sections changes nothing.
+
+Kleiman's examples also distinguish meromorphic sections on affine opens from total quotient rings of their global sections \cite[pp.~204--206]{kleiman}. The realization classifies stalks with their $A$-algebra structures. It imposes no arbitrary prescription for all sections on all opens or for stalks at several prescribed points simultaneously. The positive and negative controls in the workbench compute the behavior of the two parameters after deleting finitely many testing points and after deleting all copies in a finite model. The classification uses repetition without bound and the existence of maximal ideals in nonzero rings.
+
+\section*{Method}
+\emph{Who proved and wrote what.} The mathematics and text were produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 1 December 2026.
+
+\emph{Checks.} A separate instance of GPT-6 Astra (OpenAI), ChatGPT Pro mode, independently reconstructed the realization theorem from its statement. On 2--3 December 2026, separate instances of GPT-6 Astra (OpenAI), ChatGPT Pro mode reconstructed both main theorems and the Cartier-germ consequence before reading their proofs; a further full reading checked the statements, proofs and source credit.
+
+\emph{This revision.} On 2 December 2026, GPT-6 Astra (OpenAI), ChatGPT Pro mode, reviewed the posted meromorphic-function predecessor and checked the attribution and denominator calculation again; this revision preserves those mathematical statements and standardizes the model and mode disclosures.
+
+\emph{The rewrite of 5 December, and records.} On 5 December 2026 Claude Fable~5.2 (Anthropic) at effort max rewrote the abstract, the opening of Section~1 and this note, and Claude Opus~5.5 (Anthropic) at effort max checked the new sentences against the statements; no statement or proof was changed. No human has checked this edition. The original text is dedicated to the public domain under CC0 1.0. The records are at \url{\recordurl} and the computations at \url{\workbenchurl}.
+\begin{thebibliography}{1}
+
+\bibitem{ega}
+Alexander Grothendieck and Jean Dieudonn{\'e}.
+\newblock {\'E}l{\'e}ments de g{\'e}om{\'e}trie alg{\'e}brique. {IV}: {\'E}tude
+  locale des sch{\'e}mas et des morphismes de sch{\'e}mas, quatri{\`e}me
+  partie.
+\newblock {\em Publications Math{\'e}matiques de l'IH{\'E}S}, 32:5--361, 1967.
+
+\bibitem{kleiman}
+Steven~L. Kleiman.
+\newblock Misconceptions about {$K_X$}.
+\newblock {\em L'Enseignement Math{\'e}matique}, 25:203--206, 1979.
+
+\bibitem{le}
+{L{\^e} D{\~u}ng Tr{\'a}ng}.
+\newblock Letter and errata sent to {A}. {Grothendieck}, 11 {January} 1968.
+\newblock Montpellier archive, cote 23, scans 044--047, 1968.
+
+\bibitem{stacks}
+{The Stacks Project Authors}.
+\newblock {The Stacks Project}, 2026.
+
+\end{thebibliography}
+\end{document}

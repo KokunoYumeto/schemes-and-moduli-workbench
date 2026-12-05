@@ -1,0 +1,4 @@
+paper	paper_label	ledger_ids	check	stacks	credit
+papers/meromorphic/VOL_III_D_SCHEMES_papers_meromorphic.tex	thm-meromorphic-realization	E:VOL_III_D_SCHEMES:example-kleiman-stalk-obstruction	ME-01-R ; ME-01-I ; ME-01-C	none	After Lê, scans 044–046, and Kleiman 1979 p. 204; exact universal realization new in this edition.
+papers/meromorphic/VOL_III_D_SCHEMES_papers_meromorphic.tex	thm-meromorphic-support	E:VOL_III_D_SCHEMES:proposition-locally-regular-sheaf ; E:RESEARCH_SA23:SA23-D-12	ME-02-R ; ME-02-I	generalizes 02OV	Exact closed-support criterion from proof of Stacks 02OV(1); necessity via saturation.
+papers/meromorphic/VOL_III_D_SCHEMES_papers_meromorphic.tex	cor-meromorphic-cartier	E:VOL_III_D_SCHEMES:proposition-canonical-cartier-coefficient ; E:RESEARCH_SA23:SA23-D-15	ME-03-R	none	Lê scan 046 and EGA IV 21.2.9; realization applied to Cartier equations.
