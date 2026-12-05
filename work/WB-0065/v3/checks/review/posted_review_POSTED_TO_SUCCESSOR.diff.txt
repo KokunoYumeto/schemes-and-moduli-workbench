@@ -1,0 +1,720 @@
+--- 2612.00026-posted
++++ papers/henselian/VOL_III_D_SCHEMES_papers_henselian.tex
+@@ -11,7 +11,7 @@
+ \usepackage{fancyhdr}
+ \pagestyle{fancy}\fancyhf{}
+ \fancyhead[L]{\small Cohomology and motives IV: schemes}
+-\fancyhead[R]{\small IV. Henselian comparison}
++\fancyhead[R]{\small Henselian comparison}
+ \fancyfoot[C]{\thepage}
+ \setlength{\emergencystretch}{2em}
+ \setlength{\parskip}{0.25em}
+@@ -34,50 +34,44 @@
+ \newcommand{\OO}{\mathcal O}
+ \newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+ \newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+-\title{Grothendieck's henselian comparison question:\\
+-closed points, proper components and a torsion counterexample\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+-mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+-who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+-they are dedicated to the public domain under CC0~1.0.}\\[0.6em]
+-\large Cohomology and motives IV: schemes, IV}
++\title{Grothendieck's henselian comparison question\thanks{AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode. The closing note identifies the dated mathematical and editorial checks. No human has checked this text. To the extent that any rights exist in our text, they are dedicated to the public domain under CC0~1.0.}\\
++\large Proper horizontal components and finite covers of a doubled scheme}
+ \author{}
+-\date{30 November 2026}
++\date{2 December 2026; version 3 of hexagon:2612.00026}
+ \begin{document}
+ \maketitle
+ \begin{abstract}
+-Grothendieck asked whether comparison of sections with a closed
+-subscheme forces comparison in higher \'etale cohomology.
+-The precise torsion version appears in SGA~4, Expos\'e~XII, 6.13.
+-Gabber's theorem answers the affine question, and proper comparison
+-gives another positive class. We prove comparison for separated schemes
+-of finite type over a Noetherian henselian ring pair whenever every
+-closed point lies in the prescribed closed fibre. A local curve
+-argument makes the horizontal components proper and reduces the
+-cohomology to the known proper theorem. For arbitrary scheme pairs the
+-torsion assertion is false: Nagata's corrected nonvaluation example
+-leads to a quasi-compact quasi-separated double with comparison for
+-every sheaf of sets in degree zero but failure in degree one for every
+-constant cyclic group of order greater than one. The counterexample
+-is nonseparated and non-Noetherian.
++For a separated scheme of
++finite type over a Noetherian ring and a closed fibre defined by a base
++ideal, we prove comparison for all torsion sheaves of spaces whenever the
++scheme pair is henselian. Over a henselian base the criterion is that all
++closed points lie in the fibre. The horizontal components are then proper.
++For general pairs a double constructed from Nagata's corrected example
++has trivial \'etale fundamental group, while that of its closed divisor
++maps split-surjectively onto the profinite integers. We determine its
++finite covers by the clopen partitions of the overlap. These conclusions
++answer Grothendieck's closed-immersion comparison question under the
++Noetherian finite-type hypotheses and disprove the unrestricted torsion
++comparison proposed in SGA~4.
++The mathematics and text are AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, with dated separate checks identified below; no human has checked the paper.
+ \end{abstract}
+ 
+ \section{The question and the two conclusions}
+ 
+-This fourth paper turns from the local algebra of the preceding papers
+-to the SGA theme of \'etale comparison. Its positive result isolates the
+-geometric properness that carries the cohomology theorem, while its
+-counterexample explains why a general henselian scheme pair is a
+-strictly larger class than the affine pairs in Gabber's theorem.
+-
+-In subject~21 of his Montpellier notes, cote~66, scan~004,
+-\citet{Grothendieck66} asks when restriction from a scheme to a closed
+-subscheme is an isomorphism on \'etale cohomology and whether degree
+-zero suffices. He singles out an adically complete affine ring and
+-\'etale localization along a closed subset of an affine scheme.
+-That brief question does not specify a torsion restriction or write an
+-all-sheaves quantifier. We use the following precise degree-zero
+-condition, which is also the hypothesis of the torsion conjecture
+-in SGA~4 \citep[Expos\'e~XII, 6.13, pp.~123--125]{SGA4}.
++Grothendieck's Montpellier list of problems of 1964 asks when a
++closed immersion preserves cohomology and whether comparison in degree
++zero suffices \citep[cote~66, scan~004, subject~21]{Grothendieck66}.
++The precise torsion conjecture appears in Artin's Expos\'e~XII of
++SGA~4. The editorial footnote to 6.7 attributes the insertion of
++6.13 to an unnamed collaborator. Remark 6.13 asks whether equality of
++sections for every \'etale sheaf on a scheme and on a closed subscheme
++forces equality of torsion cohomology in every degree
++\citep[pp.~123--125]{SGA4}. The corresponding question for extension
++of finite \'etale covers occurs already in EGA~IV, 18.5.16(i)
++\citep{EGAIV}; K.~\v{C}esnavi\v{c}ius raised it again in
++\citep{Cesnavicius2013}. Both questions concern a closed immersion.
++The schemes in the counterexample below are connected,
++and even cyclic covers fail to extend.
+ 
+ For a closed immersion $i:Z\hookrightarrow X$, write $(H_0)$ for
+ \[
+@@ -99,23 +93,33 @@
+ A strictly local scheme is the spectrum of a henselian local ring
+ with separably closed residue field.
+ 
+-\begin{maintheorem}[Comparison over a Noetherian henselian base]
++A torsion sheaf of spaces means a truncated \'etale sheaf which is a
++filtered colimit of constructible sheaves with $\pi$-finite stalks
++\citep[Definition~1.9]{HHW2024}. A $\pi$-finite space has finitely many
++components and finite homotopy groups, vanishing in sufficiently high degrees.
++
++\begin{maintheorem}[Comparison for finite-type schemes]
+ \label{theorem-noetherian-henselian-comparison}
+-Let $(A,I)$ be a henselian ring pair with $A$ Noetherian. Let
+-$X$ be separated and of finite type over $A$, and put
+-$Z=X\times_A A/I$. Suppose every closed point of $X$ lies in $Z$.
+-Then for every torsion abelian \'etale sheaf $\mathcal F$ on $X$
+-and every $q\geq0$, restriction is an isomorphism
+-\[
+- H^q(X,\mathcal F)\xrightarrow{\sim}H^q(Z,i^{-1}\mathcal F).
+-\]
++Let $A$ be a Noetherian ring, $I$ an ideal, and $X$ a separated scheme
++of finite type over $A$. Write $i:Z=X\times_A A/I\hookrightarrow X$.
++Suppose $(X,Z)$ satisfies $(H_0)$. Equivalently when $(A,I)$ is
++henselian, suppose that every closed point of $X$ belongs to $Z$.
++For every torsion sheaf of spaces $E$ on $X$, restriction is an equivalence
++\[
++ \Gamma_{\et}(X,E)\simeq\Gamma_{\et}(Z,i^{-1}E).
++\]
++In particular the profinite \'etale homotopy types agree, and
++$H^q(X,\mathcal F)\to H^q(Z,i^{-1}\mathcal F)$ is an isomorphism
++for every torsion abelian sheaf $\mathcal F$ and every $q\ge0$.
++The reduced closure of $X\setminus Z$ is proper over the henselization
++of $(A,I)$ via the canonical factorization of the structure map.
+ \end{maintheorem}
+ 
+ The hypothesis does not require $X$ to be flat or proper. It also does
+ not require $A$ to be local, excellent, catenary or of bounded
+ dimension. The geometric statement proved below is stronger than the
+ cohomological reduction needs: every integral horizontal component
+-is proper over $A$. Here horizontal means that its generic point is
++is proper over the henselized base. Here horizontal means that its generic point is
+ outside the closed fibre defined by $I$.
+ 
+ \begin{corollary}[The closed-point criterion]
+@@ -139,7 +143,7 @@
+  H^1(Z,\underline{\ZZ/n\ZZ})\ne0.
+ \]
+ In fact $\ZZ/n\ZZ$ is a direct summand of the second group.
+-The scheme $X$ can be chosen to be the union of two strictly henselian
++Moreover $\pi_1^{\et}(X)=1$, and $\pi_1^{\et}(Z)$ admits a split surjection onto $\widehat{\ZZ}$. The scheme $X$ can be chosen to be the union of two strictly henselian
+ affine schemes along a principal affine open. It is nonseparated
+ and non-Noetherian.
+ \end{maintheorem}
+@@ -151,42 +155,24 @@
+ from the role of the geometry: failure already occurs for the smallest
+ nonzero constant cyclic coefficient group.
+ 
+-\subsection{What is known and what is proved here}
+-
+-\begin{center}\small
+-\begin{tabular}{@{}p{0.30\textwidth}p{0.65\textwidth}@{}}
+-\toprule
+-Source & Mathematical role\\
+-\midrule
+-Grothendieck; SGA~4 & The archive question and its precise torsion
+-formulation; the finite-cover and low-degree reduction criteria.\\
+-Gabber & All-degree torsion comparison for affine henselian pairs.\\
+-Hall and Rydh & The equivalence of $(H_0)$ with the finite-clopen
+-criterion on quasi-compact quasi-separated schemes.\\
+-Pippi & The global-section henselian ring and comparison for the
+-specified proper pairs.\\
+-Haine, Holzschuh and Wolf & Nonabelian proper henselian and
+-punctured-completion comparison; the corresponding profinite shapes.\\
+-Bhatt and Mathew & Descent for torsion \'etale cohomology and
+-the general Fujiwara--Gabber completion theorem.\\
+-Alper, Hall, Halpern-Leistner and Rydh & Affine \'etale neighborhoods
+-of affine closed subschemes; \v{C}esnavi\v{c}ius's nodal
+-integer-coefficient example.\\
+-Gongyo, Kato and Uchiba & The nonzero structure-sheaf class
+-on the henselian affine line.\\
+-Nagata & The corrected one-dimensional local normal nonvaluation
+-ring used as the starting input.\\
+-This paper & Horizontal properness and the resulting finite-type
+-comparison; the two-branch local construction and the doubled
+-torsion counterexample, with their complete proofs.\\
+-\bottomrule
+-\end{tabular}
+-\end{center}
+-
+-The precise known results are stated or cited where they enter.
+-The normalization in the proof of Theorem~B may be infinite;
+-finite birational approximations supply the connectedness needed
+-there. We make no claim of priority.
++Gabber and Huber proved torsion comparison for affine henselian pairs
++\citep[Section~59.82, Theorem~09ZI]{Stacks}. Pippi's proper case over a Noetherian ring
++factors the structure map through the henselization of the base
++\citep[Lemmas~7--8, Corollary~1 and Theorem~3]{Pippi2017}.
++Haine, Holzschuh and Wolf establish the comparison of section spaces
++for a proper scheme over a henselian pair
++\citep[Corollary~2.34]{HHW2024}. We use their proper results twice:
++on the horizontal part of $X$, and in their geometric-point form to
++glue the closed pieces of $X$.
++
++The abelian result over a henselian base and the two-branch construction
++are Theorems A and B of \citep{Previous}; their proofs are included here.
++This is version~3 of hexagon:2612.00026, following its separately prepared version~2. It extends comparison to the nonhenselian base under
++$(H_0)$, and to torsion spaces on a possibly nonproper scheme.
++Proposition~\ref{proposition-henselian-double-finite-covers} identifies the whole
++fundamental group of the closed double and gives the obstruction to
++extending finite covers. The computation uses the usual descent of
++finite \'etale covers on an open covering.
+ 
+ \section{Proof overview}
+ 
+@@ -203,6 +189,26 @@
+ closed-cover sequence reduces comparison to the proper theorem.
+ No dimension formula or finite normalization enters this argument.
+ 
++For a general base the degree-zero hypothesis first lifts the structure
++map to its henselization. For sheaves of spaces the closed-cover
++sequence becomes a homotopy pullback. Its validity can be checked at
++geometric points because the sheaves are truncated.
++
++For example, let $R$ be a henselian discrete valuation ring with residue
++field $k$, and let $p$ be a $k$-point of $\mathbf P^1_k$. Inside
++$\mathbf P^1_R\times_R\mathbf A^1_R$ take the closed union
++\[
++ X=(\mathbf P^1_R\times\{0\})\ \cup\ (\{p\}\times\mathbf A^1_k).
++\]
++Its horizontal component is proper. Every point of it over the generic
++point of $R$ has a specialization in the special fibre, since the
++closure of the point is proper and its image in $\Spec R$ is closed.
++The other component is vertical. The closed-point criterion therefore
++applies, although $X$ contains the closed nonproper curve
++$\mathbf A^1_k$ and the closed nonaffine scheme $\mathbf P^1_R$.
++Here $Z$ is a projective line and an affine line meeting at a single
++point, and the theorem recovers its profinite homotopy type from $X$.
++
+ For Theorem~B, start with Nagata's corrected local normal
+ nonvaluation ring. Two fractions, each incomparable with its inverse
+ in that ring, have product in the maximal ideal. Their graph closure
+@@ -233,7 +239,7 @@
+ torsion abelian \'etale cohomology groups. This applies in particular
+ to an $I$-adically complete separated ring and to the henselization
+ of a ring along an ideal.
+-In the affine equivalence, $(H_0)$ may be replaced by bijectivity
++For every quasi-compact quasi-separated closed pair, $(H_0)$ may be replaced by bijectivity
+ on sections for every torsion abelian sheaf; it even suffices to
+ test every sheaf of $\mathbf F_2$-vector spaces.
+ 
+@@ -257,14 +263,18 @@
+ \'etale sheaves gives the \'etale-section lifting criterion for
+ a henselian pair, \citet[Tag~09XI]{Stacks}.
+ The complete and henselized cases are the known
+-\citet[Tags~0ALJ and~0AGU]{Stacks} constructions.
++\citet[Tags~0ALJ, 0A02 and~0AGU]{Stacks} constructions.
+ The geometric equivalence is \citet[Proposition~5.4 and
+ Definition~5.5]{HallRydh2023}, and the assertion about global sections
+ is \citet[Lemma~8]{Pippi2017}. These are applications with exactly
+ the hypotheses in the cited statements.
+-For the torsion test in the affine case, apply it to
++In SGA~4, XII, 6.5(i) b$'$, p.~103, the two schemes in the printed
++description of the clopen map are interchanged: it is inverse image
++from $Y$ to $Y\times_X Z$. The component map goes in the opposite
++direction in b$''$, p.~104. This follows from the maps themselves.
++For the torsion test on a quasi-compact quasi-separated pair, apply it to
+ $f_*\underline{\mathbf F_2}$ for each finite map
+-$f:Y\to\Spec A$. Finite pushforward commutes with base change
++$f:Y\to X$. Finite pushforward commutes with base change
+ \citep[Tag~0959]{Stacks}, and sections of the constant two-element
+ sheaf correspond to clopen subsets. The test therefore gives
+ the finite-clopen criterion, hence $(H_0)$. The reverse implication
+@@ -286,7 +296,10 @@
+ that theorem to the Eilenberg--MacLane sheaf $K(\mathcal F,q)$.
+ Every torsion abelian sheaf on a quasi-compact quasi-separated
+ scheme is a filtered colimit of constructible abelian sheaves
+-\citep[Tag~03SA]{Stacks}; consequently $K(\mathcal F,q)$ is
++\citep[Tag~03SA]{Stacks}; their stalks are finite torsion groups.
++The functor $K(-,q)$ commutes with filtered colimits: its standard
++simplicial abelian group uses finite products in each simplicial degree,
++and sheafification preserves colimits. Thus $K(\mathcal F,q)$ is
+ a torsion sheaf of spaces in the sense of their Definition~1.9.
+ Taking connected components of the equivalence of section
+ spaces gives the stated cohomology isomorphism. This includes
+@@ -304,10 +317,15 @@
+ \begin{proof}
+ By Proposition~\ref{proposition-known-henselian-criteria},
+ $(X,Z)$ is a henselian couple in Pippi's terminology.
+-The assertion is \citet[Theorem~3]{Pippi2017}.
+-Its geometric content is his Corollary~1: the map $X\to\Spec A$
+-factors as a proper map to the henselization of $(A,I)$, with
+-$Z$ as its closed fibre.
++By \citet[Corollary~1]{Pippi2017}, the map $X\to\Spec A$
++factors as a proper map to the henselization $(A^h,I^h)$ of $(A,I)$,
++with $Z$ as its closed fibre. Apply the proper henselian-pair comparison
++of \citet[Corollary~2.34(1), p.~24, published version]{HHW2024}
++to the torsion Eilenberg--Mac Lane sheaves of the coefficient sheaf.
++This gives the asserted isomorphism in every degree. The classical
++input is Gabber's \S5, Corollary~1 \citep{Gabber1994}, as identified
++by Pippi's Remark~3 together with his Theorem~1 and by the proof of
++the cited Haine--Holzschuh--Wolf corollary.
+ \end{proof}
+ 
+ \begin{corollary}[Proper or affine closed fibre]
+@@ -425,44 +443,60 @@
+ contradicting the hypothesis. The boundary is empty.
+ \end{proof}
+ 
+-\begin{proof}[Proof of Theorem~A]
++\begin{proof}[Proof of Theorem~\ref{theorem-noetherian-henselian-comparison}]
++First allow an arbitrary Noetherian base and assume $(H_0)$.
++Write $A^h$ for the henselization of $(A,I)$. We give the
++factorization argument underlying Pippi's proper case
++\citep[proof of Lemma~7]{Pippi2017}. An affine \'etale neighbourhood
++$V\to\Spec A$ of $\Spec(A/I)$ comes with a section there. Its pullback
++to $Z$ extends uniquely to a section of $V\times_A X\to X$ by $(H_0)$
++applied to the represented \'etale sheaf. Uniqueness makes these sections
++compatible under maps of neighbourhoods. Their limit gives
++$X\to\Spec A^h$ by the construction of henselization
++\citep[Tag~0A02]{Stacks}. The ring $A^h$ is Noetherian and
++$A^h/IA^h=A/I$ \citep[Tags~0AGU, 0AGV]{Stacks}. The composite $A\to A^h\to\Gamma(X,\OO_X)$ is the original structure map, so $IA^h$ generates $I\OO_X$ and the new closed fibre is canonically $Z$. An affine open of $X$ of finite type over $A$ has the
++same finite set of algebra generators over $A^h$. The relative diagonal
++over $A^h$ is a base change of the one over $A$. Thus $X$ remains
++separated and of finite type. Every closed point $x$ is in $Z$:
++otherwise the open immersion $X\setminus\{x\}\to X$ has a section over
++$Z$ and none over $X$. We may now work over a henselian pair and assume
++only the closed-point condition.
++
+ Let $W\subset X$ be the reduced closure of $X\setminus Z$.
+-Its finitely many irreducible components, with their reduced
+-structures, are integral and horizontal. Each is closed in
+-$X$, so its closed points are closed in $X$ and belong to $Z$.
+-Proposition~\ref{proposition-horizontal-properness} makes each
+-component proper over $A$. Hence $W$ is proper over $A$:
+-after any base change the image of a closed set is the finite
+-union of its closed images from the proper components.
+-The scheme $W$ is separated and of finite type, so universal
+-closedness is the remaining properness condition.
+-
+-Put $T=W\times_X Z$, and write $a:W\hookrightarrow X$,
+-$i:Z\hookrightarrow X$, and $c:T\hookrightarrow X$.
+-The closed subsets $W$ and $Z$ cover $X$. For every abelian
+-\'etale sheaf $\mathcal F$ there is a short exact sequence
+-\[
+- 0\longrightarrow\mathcal F
+- \longrightarrow a_*a^{-1}\mathcal F\oplus i_*i^{-1}\mathcal F
+- \longrightarrow c_*c^{-1}\mathcal F\longrightarrow0,
+- \tag{4.1}
+-\]
+-where the last arrow is the difference of restrictions.
+-At a geometric point belonging to just one closed piece the
+-sequence is an identity sequence; at a point of $T$ it is
+-$0\to F\to F\oplus F\to F\to0$.
+-The closed-immersion stalk formula
+-\citep[Tag~04FX]{Stacks} proves exactness.
+-Closed direct image is exact and preserves injectives
+-\citep[Tags~03QP and~04CA]{Stacks}, so the cohomology sequence uses
+-the ordinary cohomology groups of $W$, $Z$ and $T$.
+-Proposition~\ref{proposition-proper-henselian-comparison}
+-identifies $H^r(W,\mathcal F|_W)$ with
+-$H^r(T,\mathcal F|_T)$ for every $r$.
+-The difference maps in the long exact sequence are therefore
+-surjective, and their kernels project isomorphically onto
+-$H^q(Z,\mathcal F|_Z)$. This gives the asserted restriction
+-isomorphism for every $q$, including zero.
++Its finitely many irreducible components are integral and horizontal,
++and their closed points are closed in $X$. Each is proper over the
++henselian base by Proposition~\ref{proposition-horizontal-properness}.
++After any base change, the image of a closed subset of $W$ is the finite
++union of its images from the proper components and is closed. Hence $W$
++is proper. Set $T=W\times_X Z$. The scheme $X$ is covered by the
++two closed subsets $W$ and $Z$.
++
++For the inclusions $a:W\to X$, $i:Z\to X$, $c:T\to X$, consider
++the canonical map of sheaves of spaces
++\[
++ E\longrightarrow
++ a_*a^{-1}E\mathbin{\times^{h}_{c_*c^{-1}E}}i_*i^{-1}E .
++\]
++It is an equivalence. Indeed, inverse images preserve truncation, as
++do direct images and finite limits. Thus it suffices to evaluate on
++geometric stalks \citep[\S2.2, Corollary~2.14]{HHW2024}. For each
++closed immersion displayed here the stalk of its direct image is the
++stalk on the piece if the geometric point belongs to it, and the
++terminal space otherwise, by nonabelian proper base change
++\citep[Corollary~2.31]{HHW2024}. Its hypotheses apply since our
++schemes are Noetherian, the closed immersions are proper and inverse
++images of torsion sheaves are torsion. At a point of $T$ the displayed
++map identifies a space with its pullback along two identities; at any
++other point exactly one of the two pieces contributes its stalk.
++
++Global sections preserve homotopy pullbacks. Proper henselian comparison
++for $W$ identifies $\Gamma(W,E|_W)$ with $\Gamma(T,E|_T)$
++\citep[Corollary~2.34]{HHW2024}. The projection of the pullback to
++$\Gamma(Z,E|_Z)$ is consequently an equivalence. Taking $E$ constant
++with any $\pi$-finite value identifies the functors represented by the
++profinite shapes. Taking $E=K(\mathcal F,q)$ gives the abelian assertion,
++by the filtered-colimit argument in
++Proposition~\ref{proposition-proper-henselian-comparison}.
+ \end{proof}
+ 
+ \begin{proof}[Proof of Corollary~\ref{corollary-closed-point-criterion}]
+@@ -478,7 +512,7 @@
+ 
+ It remains to deduce $(H_0)$ from the closed-point condition.
+ Use $W,T$ from the proof of Theorem~A. For sheaves of sets
+-the same stalk computation identifies $\mathcal F$ with
++the closed-immersion stalk formula \citep[Tag~04FX]{Stacks} identifies $\mathcal F$ with
+ \[
+  a_*\mathcal F|_W
+  \mathbin{\times}_{c_*\mathcal F|_T} i_*\mathcal F|_Z.
+@@ -530,11 +564,11 @@
+ 
+ \begin{lemma}[An input from Nagata's corrected example]
+ \label{lemma-nagata-fractions}
+-There exist a henselian normal local domain $(R,\mathfrak m)$,
++There exist a normal local domain $(R,\mathfrak m)$,
+ a nonzero $d\in\mathfrak m$, and $a,b\in\Frac(R)$ such that
+ \[
+  R[1/d]=\Frac(R),\qquad ab=d,\qquad
+- a,a^{-1},b,b^{-1}\notin R.
++ a,b\notin R.
+ \]
+ \end{lemma}
+ \begin{proof}
+@@ -576,22 +610,12 @@
+  b&\sqrt2-7/4<0&2\sqrt2-7/4>0 .
+  \end{array}
+ \]
+-Each fraction and its inverse therefore has a negative value
+-at an endpoint and does not belong to $N$.
++Each of $a,b$ has a negative value at an endpoint and lies outside $N$.
+ Also $x\in N$, and for every $c\in K$ some $d^qc$ belongs to
+ $N$. Thus $\Frac(N)=K(x)$. Since the only primes of $N$
+ are zero and its maximal ideal, $N[1/d]=K(x)$.
+ 
+-Put $R=N^h$. The henselization is a normal local domain and
+-$N\to R$ is faithfully flat
+-\citep[Tags~06DI and~07QM]{Stacks}. A domain that is ind-\'etale
+-over a field is a field: each element comes from a finite
+-\'etale algebra over that field, whose image in the domain
+-factors through one field factor. Applying this after inverting
+-$d$ gives $R[1/d]=\Frac(R)$.
+-Finally $R\cap\Frac(N)=N$: if $u/v\in R$ with $u,v\in N$,
+-then $u\in vR\cap N=vN$ by faithful flatness.
+-The four exclusions persist, proving the assertion.
++We can therefore take $R=N$.
+ \end{proof}
+ 
+ \begin{lemma}[Two branches in a normal local overring]
+@@ -840,8 +864,11 @@
+ nonempty clopen pieces.
+ 
+ Set $A=B^{\mathrm{sh}}$. It remains a normal local domain
+-\citep[Tag~06DI]{Stacks}. The ind-\'etale argument used in
+-Lemma~\ref{lemma-nagata-fractions} gives
++\citep[Tag~06DI]{Stacks}. The ring $A[1/d]$ is ind-\'etale over the field $B[1/d]$
++and is a domain. Each element comes from an \'etale algebra of finite
++presentation over that field, hence from a product of finite separable
++field extensions. Its image in a domain factors through one field.
++Every nonzero element of $A[1/d]$ is thus invertible, proving
+ $A[1/d]=\Frac(A)$. Faithful flatness preserves nonemptiness
+ of each of the two clopen pieces after base change.
+ Proposition~\ref{proposition-goldman-double} now constructs
+@@ -854,6 +881,10 @@
+ $U$, but differ at the closed point. If $X$ were separated,
+ their equalizer would be closed, forcing equality on all
+ of $S$. Hence $X$ is nonseparated.
++
++Proposition~\ref{proposition-henselian-double-finite-covers} below
++also computes $\pi_1^{\et}(X)$ and supplies the asserted split
++surjection for $Z$, using the two clopen pieces just constructed.
+ 
+ The ring $A$ is not Noetherian. Its two lifted branch
+ primes give a nonzero prime strictly below its maximal
+@@ -867,6 +898,61 @@
+ contains some $P_i$. The heights force equality,
+ contradicting the choice of $x$.
+ \end{proof}
++
++\begin{proposition}[Finite covers of the double]
++\label{proposition-henselian-double-finite-covers}
++In the situation of Proposition~\ref{proposition-jacobson-overlap-double}
++or Proposition~\ref{proposition-goldman-double}, choose a geometric point
++of the nonempty closed overlap $T$ as base point for $X$ and $Z$.
++Then $\pi_1^{\et}(X)=1$. For a finite partition $P$ of $T$ into
++nonempty clopen sets, mark the unique part containing the base point.
++Let $F_P$ be the free profinite group on the unmarked parts. Then
++\[
++ \pi_1^{\et}(Z)\simeq \varprojlim_{P} F_P .
++\]
++Refinement sends a generator to the generator of its containing part,
++or to the identity when that part is marked. Every projection is a
++split epimorphism.
++\end{proposition}
++
++\begin{proof}
++Each chart of $Z$ is strictly local, so each finite \'etale cover on
++it is a disjoint union of copies of the chart
++\citep[Tags~04GK, 03QO]{Stacks}. Gluing two such covers amounts to
++giving two finite sets $L_1,L_2$ and a locally constant bijection
++$g:T\to\operatorname{Bij}(L_1,L_2)$: a map between trivial finite
++covers over $T$ is precisely a locally constant map to the finite set
++of maps between the fibres. The usual gluing of schemes on an open
++cover is effective; finiteness and \'etaleness are local on the target.
++Evaluation at the chosen point identifies $L_2$ with $L_1=:L$.
++The datum becomes a locally constant function $T\to\operatorname{Sym}(L)$
++whose value at the point is the identity. Morphisms are the maps of
++finite sets intertwining these permutations pointwise.
++
++Every such function factors through its finite clopen partition by
++values. For a fixed partition $P$ the resulting category, with
++underlying finite set as fibre functor, is the category of finite
++continuous $F_P$-sets. Two actions and any comparison between them
++can be evaluated at a common refinement. The transition maps
++$F_Q\to F_P$ for $Q$ refining $P$ are surjective: every unmarked
++part of $P$ has at least one subpart in $Q$. All projections from
++the inverse limit are therefore surjective by compactness. A finite
++continuous action of the limit factors through a stage, because its
++open kernel contains the kernel of a projection to a common stage.
++This identifies the category and fibre functor of all finite covers
++with those of the displayed limit, and hence identifies the groups
++\citep[Theorem~58.6.2]{Stacks}. Choosing lifts in the limit of the
++finitely many generators of $F_P$ provides a continuous section by
++freeness. For $X$ the same argument applies to the connected overlap
++$U$: its only clopen partition has one part, giving the trivial group.
++\end{proof}
++
++For two clopen parts a cover of degree two is particularly simple:
++glue two labelled sheets by the identity over one part and by the
++transposition over the other. It is connected, since both labels lie
++in the same orbit. The computation for $X$ shows directly why this
++cover of $Z$ cannot extend. More generally a partition into two
++parts gives $F_P=\widehat{\ZZ}$.
+ 
+ \begin{corollary}[A dimension-two sufficient input]
+ \label{corollary-dimension-two-goldman-input}
+@@ -1116,6 +1202,11 @@
+ the asserted comparison with the totalization of the \v Cech diagram.
+ \end{proof}
+ 
++Failure of henselianity for tensor products already occurs in
++Moret-Bailly's example \citep[Tag~0FWU]{Stacks}. The following
++proposition realizes such a failure in a \v Cech intersection of
++the preceding cover and identifies a component lost under henselization.
++
+ \begin{proposition}[A \v Cech intersection that loses $(H_0)$]
+ \label{proposition-henselized-cech-obstruction}
+ Let $k$ be a field of characteristic zero and set
+@@ -1289,6 +1380,14 @@
+ 
+ \subsection{The inverse image of an additive structure sheaf}
+ 
++An earlier characteristic-zero example of structure-sheaf
++nonvanishing on an affine henselian scheme is due to
++\citet{deJong2018}; its interpretation on the small \'etale site
++is explained by \citet[Lemma~2.5, Remark~2.6 and the paragraph after
++Theorem~2.7]{Devadas2025}.
++The relation of the small \'etale site of the closed fibre to the
++henselian \'etale site is established in
++\citet[Proposition~5.3.3]{Devadas2026}.
+ The next example uses the nonvanishing class of
+ \citet[Definition~1.3 and Theorem~3.2]{GongyoKatoUchiba2026}.
+ Its translation to the small \'etale sites requires keeping inverse
+@@ -1296,9 +1395,9 @@
+ 
+ \begin{proposition}[An additive coefficient obstruction]
+ \label{proposition-additive-inverse-image-counterexample}
+-Let $R=\mathbb C[[t]]$, $B=(R[x])^h_{(t)}$, $X=\Spec B$, and
++Let $R$ be a henselian discrete valuation ring of characteristic zero with uniformizer $t$ and residue field $k$. Let $B=(R[x])^h_{(t)}$, $X=\Spec B$, and
+ $i:Z=\Spec(B/tB)\hookrightarrow X$. Then
+-$Z\cong\mathbb A^1_{\mathbb C}$ and $(X,Z)$ satisfies $(H_0)$.
++$Z\cong\mathbb A^1_k$ and $(X,Z)$ satisfies $(H_0)$.
+ For the additive \'etale sheaf $\OO_X$ one has
+ \[
+  H^1(X,\OO_X)=0,
+@@ -1404,7 +1503,7 @@
+ restriction to each quasi-compact open satisfies this definition.
+ 
+ The two comparison theorems have the following established
+-nonabelian forms \citep[Corollaries~2.34 and~2.36]{HHW2024}.
++nonabelian forms \citep[Corollaries~2.34 and~2.36, p.~24 of the published version]{HHW2024}.
+ Write $\widehat\Pi^{\et}_\infty(T)$ for the profinite \'etale
+ homotopy type of $T$.
+ 
+@@ -1459,7 +1558,7 @@
+ 
+ The unrestricted torsion implication asked in SGA~4 is false by
+ Theorem~B. Theorem~A establishes it for the stated separated
+-finite-type schemes over Noetherian henselian bases, and identifies
++finite-type schemes over Noetherian bases with $(H_0)$, and identifies
+ the proper horizontal part responsible for that conclusion.
+ The affine, proper and completion comparisons used along the way
+ are the credited theorems stated above.
+@@ -1473,34 +1572,63 @@
+ step by finite cyclic torsors. These reductions alone do not prove
+ the vanishing. The double shows that it can fail.
+ 
+-The counterexample is explicitly nonseparated and non-Noetherian;
+-it does not decide every intermediate class obtained by imposing
+-one of those two properties. The nonabelian comparisons in
+-Theorem~\ref{theorem-known-nonabelian-henselian-comparisons}
+-are statements for its affine, proper and completion situations.
+-No nonabelian extension of the nonproper case of Theorem~A is
+-asserted here.
++The counterexample uses a nonseparated gluing and a
++non-Noetherian local ring. The finite-type result requires the closed
++subscheme to be cut out by an ideal of the affine base. It
++leaves open whether every separated henselian scheme pair, or every
++Noetherian one, gives torsion comparison. Removing the closed-point
++condition alone even over a henselian discrete valuation ring permits
++a nonempty open generic fibre with empty special fibre. Conversely
++the local ring $A=\mathbf Q[t]_{(t)}$ with $I=(t)$ satisfies the
++closed-point condition for $X=\Spec A$. The finite \'etale algebra
++$A[v]/(v^2-v-t)$ has two sections over $A/I$ and none over $A$:
++$1+4t$ is a unit of $A$ and has odd order at $t=-1/4$ in
++$\mathbf Q(t)$. This tests exactly where $(H_0)$ is used.
+ 
+ \section*{Method and records}
+-This paper is AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro
+-mode, on 29 November 2026. Each main theorem was re-proved from its
+-statement alone by a separate instance of the same model
+-before its earlier argument was consulted.
+-These are same-model checks, not formal verification.
+-Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at
+-effort max read every proof and every page, followed both main proofs line by
+-line, read SGA~4, XII, 6.13 and the cited Stacks tags, and compared the question
+-with the manuscript leaf.
+-No human has checked the paper. The program \emph{Henselian
+-comparison identity checks} verifies the rational identities,
+-endpoint signs and nodal substitutions by exact arithmetic;
+-the geometric and cohomological arguments are proved above.
+-It and the supporting records are in the workbench at
+-\url{\workbenchurl}; their index is
+-at \url{\recordurl}. Our text is dedicated to the public
+-domain under CC0~1.0. The cited works retain their authorship
+-and rights.
++The mathematics and text are AI-produced. GPT-6 Astra (OpenAI),
++ChatGPT Pro mode, first proved the henselian-base comparison and the
++constant-torsion counterexample on 19 November 2026. Another run of
++GPT-6 Astra (OpenAI), ChatGPT Pro mode, wrote those arguments again on
++24 November 2026; the public paper was written on 29 November 2026.
++Claude Opus~5.5 (Anthropic), at effort max, checked that public version
++on 30 November 2026. GPT-6 Astra (OpenAI), ChatGPT Pro mode,
++checked and extended the argument on 1 December 2026, with a separate
++same-model reading of the strengthened statements and Nagata construction.
++The review by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 2 December 2026
++corrected the Pippi locator, specified the published Haine--Holzschuh--Wolf
++numbering, and restored the order of the earlier contributions.
++The finite permutation and endpoint tests check specific gluing data
++and identities. The properness and normalization arguments are
++mathematical proofs. No human has checked this paper.
++Our text is dedicated to the public domain under CC0~1.0.
++The supporting records are at \url{\workbenchurl} and their
++permanent index at \url{\recordurl}.
++
+ \begin{thebibliography}{}
++\bibitem[Grothendieck, 1964]{Grothendieck66}
++A.~Grothendieck, Montpellier manuscripts, problems, cote~66,
++scan~004 (numbered page~3), subject~21 (1964).
++\url{https://grothendieck.umontpellier.fr/66.pdf}.
++
++\bibitem[Grothendieck and Dieudonn\'e, 1967]{EGAIV}
++A.~Grothendieck with J.~Dieudonn\'e.
++\emph{Éléments de géométrie algébrique IV}, quatrième partie,
++Publ. Math. IHÉS 32 (1967), 5--361, 18.5.4--18.5.16.
++
++\bibitem[\v{C}esnavi\v{c}ius, 2013]{Cesnavicius2013}
++K.~\v{C}esnavi\v{c}ius, Henselian couples and finite etale morphisms,
++MathOverflow question 149231 (18 November 2013),
++\url{https://mathoverflow.net/q/149231}.
++
++\bibitem[Devadas, 2026]{Devadas2026}
++S.~Devadas, Henselian schemes in positive characteristic,
++\emph{J. Algebra} (2026), arXiv:2212.08644, Proposition 5.3.3.
++
++\bibitem[Henselian comparison, 2026]{Previous}
++\emph{Grothendieck's henselian comparison question: closed points,
++proper components and a torsion counterexample}, Theorems A and B,
++\href{https://hexagonmath.org/2612.00026v1}{hexagon:2612.00026v1}, 2026.
+ 
+ \bibitem[Alper et~al., 2024]{AHHR2024}
+ Alper, J., Hall, J., Halpern-Leistner, D., and Rydh, D. (2024).
+@@ -1519,21 +1647,40 @@
+ \newblock The arc-topology.
+ \newblock {\em Duke Mathematical Journal}, 170(9):1899--1988.
+ 
++\bibitem[de Jong, 2018]{deJong2018}
++de Jong, A.~J. (2018).
++\newblock No theorem {B} for henselian affine schemes.
++\newblock {\em Stacks Project Blog}, 2 November 2018.
++\newblock \url{https://www.math.columbia.edu/~dejong/wordpress/?p=4262}.
++
++\bibitem[Devadas, 2025]{Devadas2025}
++Devadas, S. (2025).
++\newblock {GAGA} for henselian schemes.
++\newblock {\em Journal of the Institute of Mathematics of Jussieu},
++  24(4):1547--1589.
++\newblock doi:10.1017/S147474802500009X.
++
+ \bibitem[Gongyo et~al., 2026]{GongyoKatoUchiba2026}
+ Gongyo, Y., Kato, F., and Uchiba, T. (2026).
+ \newblock Non-vanishing of the structure-sheaf cohomology of affine henselian
+   schemes and henselian affinoids.
+ \newblock arXiv:2609.30851v2.
+ 
+-\bibitem[Grothendieck, nd]{Grothendieck66}
+-Grothendieck, A. (n.d.).
+-\newblock Montpellier manuscripts, cote 66.
+-\newblock Subject 21, scan 004, printed page 3.
++\bibitem[Gabber, 1994]{Gabber1994}
++Gabber, O. (1994).
++\newblock Affine analog of the proper base change theorem.
++\newblock {\em Israel Journal of Mathematics}, 87:325--335.
++\newblock Historical locator: \S5, Corollary~1, as cited in Pippi's
++Remark~3 and Haine--Holzschuh--Wolf, proof of Corollary~2.34.
++\newblock \url{https://doi.org/10.1007/BF02773001}.
+ 
+ \bibitem[Haine et~al., 2024]{HHW2024}
+ Haine, P.~J., Holzschuh, T., and Wolf, S. (2024).
+ \newblock Nonabelian basechange theorems and {\'e}tale homotopy theory.
+ \newblock {\em Journal of Topology}, 17(4):e70009.
++\newblock Locators refer to the published 2024 version; Corollaries~2.34
++and~2.36 are on p.~24.
++\newblock \url{https://doi.org/10.1112/topo.70009}.
+ 
+ \bibitem[Hall and Rydh, 2023]{HallRydh2023}
+ Hall, J. and Rydh, D. (2023).

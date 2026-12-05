@@ -1,0 +1,93 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-12-01T16:04:25.209416+00:00",
+  "python": "3.12.14",
+  "sympy": "1.14.0",
+  "program_sha256": "51485d55b77e0eb016f8e98f2c136f5a539edbc9170cbba02cd258d3fa7c4fe6",
+  "checks": [
+    {
+      "name": "Nagata fractions, with t=z^4",
+      "kind": "exact rational identity",
+      "result": "PASS"
+    },
+    {
+      "name": "four endpoint valuation signs",
+      "kind": "exact algebraic real signs",
+      "values": [
+        "2 - sqrt(2)",
+        "2 - 2*sqrt(2)",
+        "-7/4 + sqrt(2)",
+        "-7/4 + 2*sqrt(2)"
+      ],
+      "signs": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "result": "PASS"
+    },
+    {
+      "name": "Goldman overlap idempotent numerator",
+      "kind": "exact rational identity",
+      "result": "PASS"
+    },
+    {
+      "name": "Goldman overlap value at b=0",
+      "kind": "exact rational identity",
+      "result": "PASS"
+    },
+    {
+      "name": "Goldman overlap value at a=0",
+      "kind": "exact rational identity",
+      "result": "PASS"
+    },
+    {
+      "name": "Cech idempotent cleared denominator",
+      "kind": "Groebner reduction over Q",
+      "remainder": "0",
+      "result": "PASS"
+    },
+    {
+      "name": "Cech idempotent under multiplication",
+      "kind": "exact rational identity",
+      "result": "PASS"
+    },
+    {
+      "name": "Cech idempotent under conjugation",
+      "kind": "exact rational identity",
+      "result": "PASS"
+    },
+    {
+      "name": "quadratic discriminant",
+      "kind": "exact rational identity",
+      "result": "PASS"
+    },
+    {
+      "name": "nodal normalization lies on the cubic",
+      "kind": "exact rational identity",
+      "result": "PASS"
+    },
+    {
+      "name": "two distinct normalization points above the node",
+      "kind": "exact substitution",
+      "points": [
+        -1,
+        1
+      ],
+      "result": "PASS"
+    },
+    {
+      "name": "nodal normalization inverse off x=0",
+      "kind": "exact rational identity",
+      "result": "PASS"
+    },
+    {
+      "name": "GKU square-root representative",
+      "kind": "exact rational identity",
+      "result": "PASS"
+    }
+  ],
+  "check_count": 13,
+  "scope": "Exact algebra only; geometric and cohomological claims have separate proofs and readings."
+}

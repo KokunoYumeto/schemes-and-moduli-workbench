@@ -1,0 +1,47 @@
+{
+  "closed_cover": {
+    "automorphisms_at_identity": 2,
+    "components": 1,
+    "false_model_components": 2
+  },
+  "finite_covers": {
+    "covers_checked": 275,
+    "one_part_swap": 2,
+    "two_parts_identity_identity": 2,
+    "two_parts_identity_swap": 1
+  },
+  "nagata": {
+    "endpoint_signs": [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "failure_control_t_cubed_over_x": [
+      1,
+      1
+    ],
+    "idempotent_branch_values": [
+      1,
+      0
+    ]
+  },
+  "nonhenselian_base": {
+    "discriminant_order_at_minus_one_quarter": 1,
+    "formal_root_zero_branch_through_degree_8": [
+      0,
+      -1,
+      1,
+      -2,
+      5,
+      -14,
+      42,
+      -132,
+      429
+    ],
+    "simple_roots_mod_t": [
+      0,
+      1
+    ]
+  }
+}

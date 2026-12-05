@@ -1,0 +1,26 @@
+paper_label	antecedent_ledger_eid	earlier_consolidated_ids	increment_or_credit	previous_stacks_relation	nearby_stacks_tags	check_event
+theorem-noetherian-henselian-comparison	E:VOL_III_D_SCHEMES:theorem-noetherian-henselian-comparison	E:RESEARCH_SA22_run2:C:henselian-noetherian-pair-comparison	Broader base and torsion spaces	none	09ZI	HC-01
+corollary-closed-point-criterion	E:VOL_III_D_SCHEMES:corollary-closed-point-criterion	E:RESEARCH_SA22_run2:C:henselian-noetherian-closedpoint-criterion	Retained or credited result	none	09ZI	HC-02
+theorem-torsion-comparison-counterexample	E:VOL_III_D_SCHEMES:theorem-torsion-comparison-counterexample	E:RESEARCH_SA22_run2:C:subject21-torsion-counterexample	Étale fundamental groups of both schemes	none	09ZI	HC-03
+proposition-known-henselian-criteria	E:VOL_III_D_SCHEMES:proposition-known-henselian-criteria		Adds F2 test on qcqs pairs	none	0959;09XI;09ZH;09ZI;0A02;0AGU;0ALJ	HC-04
+proposition-proper-henselian-comparison	E:VOL_III_D_SCHEMES:proposition-proper-henselian-comparison		Retained or credited result	none	03SA;0A0C	HC-05
+proposition-pippi-proper-pair	E:VOL_III_D_SCHEMES:proposition-pippi-proper-pair		Retained or credited result	none		HC-06
+corollary-proper-or-affine-closed-fibre	E:VOL_III_D_SCHEMES:corollary-proper-or-affine-closed-fibre		Retained or credited result	none	0CT9	HC-07
+lemma-local-curve-avoidance	E:VOL_III_D_SCHEMES:lemma-local-curve-avoidance	E:RESEARCH_SA22_run2:C:local-curve-avoidance	Retained or credited result	none	00KQ;00KV;0BBZ	HC-08
+proposition-horizontal-properness	E:VOL_III_D_SCHEMES:proposition-horizontal-properness	E:RESEARCH_SA22_run2:C:henselian-horizontal-proper	Retained or credited result	none	0A0B;0F41	HC-09
+corollary-flat-local-properness	E:VOL_III_D_SCHEMES:corollary-flat-local-properness	E:RESEARCH_SA22_run2:B:henselian-local-flat-proper	Retained or credited result	none		HC-10
+lemma-nagata-fractions	E:VOL_III_D_SCHEMES:lemma-nagata-fractions	E:RESEARCH_SA22_run2:C:Nagata-input	Uses Nagata domain directly	none		HC-11
+lemma-normal-overring-two-branches	E:VOL_III_D_SCHEMES:lemma-normal-overring-two-branches	E:RESEARCH_SA22_run2:C:Goldman-branches	Needs normality, no henselian assumption	none	01Z0;035Q;04MG;0817;0AY8	HC-12
+proposition-goldman-double	E:VOL_III_D_SCHEMES:proposition-goldman-double	E:RESEARCH_SA22_run2:C:Goldman-double-conditional	Retained or credited result	none	03QO;0A50	HC-13
+proposition-jacobson-overlap-double	E:VOL_III_D_SCHEMES:proposition-jacobson-overlap-double	E:RESEARCH_SA22_run2:C:Jacobson-localization-double-conditional	Retained or credited result	none	09XI;0DYD	HC-14
+proposition-henselian-double-finite-covers	new; precursor below	E:RESEARCH_SA22_run2:C:Goldman-double-conditional	New calculation via finite étale descent	application	03QO;04GK	HC-15
+corollary-dimension-two-goldman-input	E:VOL_III_D_SCHEMES:corollary-dimension-two-goldman-input	E:RESEARCH_SA22_run2:C:Goldman-dimension-two-conditional	Retained or credited result	none	04MG	HC-16
+proposition-supported-cohomology-obstruction	E:VOL_III_D_SCHEMES:proposition-supported-cohomology-obstruction		Retained or credited result	none	03QP;04CA;095L	HC-17
+proposition-cyclic-torsor-test	E:VOL_III_D_SCHEMES:proposition-cyclic-torsor-test	E:RESEARCH_SA22_run2:C:torsion-degree-two-reduction	Retained or credited result	none	03Q5;03QP;03SA;0959;09Z7	HC-18
+proposition-henselized-affine-cover	E:VOL_III_D_SCHEMES:proposition-henselized-affine-cover	E:RESEARCH_SA22_run2:B:henselized-affine-cover	Retained or credited result	none	00IA;03HV;0AGU	HC-19
+proposition-henselized-cech-obstruction	E:VOL_III_D_SCHEMES:proposition-henselized-cech-obstruction	E:RESEARCH_SA22_run2:B:henselized-Cech-obstruction	Retained or credited result	none		HC-20
+example-one-sheaf-kummer	E:VOL_III_D_SCHEMES:example-one-sheaf-kummer	E:RESEARCH_SA22_run2:B:H0-counterexample	Retained or credited result	none	03QO;0A44	HC-21
+proposition-nodal-integer-counterexample	E:VOL_III_D_SCHEMES:proposition-nodal-integer-counterexample	E:RESEARCH_SA22_run2:B:constant-integer-rigidity	Retained or credited result	none	031E;03QP;0AH2;0ALJ	HC-22
+proposition-additive-inverse-image-counterexample	E:VOL_III_D_SCHEMES:proposition-additive-inverse-image-counterexample	E:RESEARCH_SA22_run2:B:nontorsion-rigidity	Any characteristic-zero henselian DVR	none	03P2	HC-23
+theorem-punctured-henselian-completion	E:VOL_III_D_SCHEMES:theorem-punctured-henselian-completion	E:RESEARCH_SA22_run2:B:Fujiwara	Retained or credited result	none		HC-24
+theorem-known-nonabelian-henselian-comparisons	E:VOL_III_D_SCHEMES:theorem-known-nonabelian-henselian-comparisons		Retained or credited result	none		HC-25

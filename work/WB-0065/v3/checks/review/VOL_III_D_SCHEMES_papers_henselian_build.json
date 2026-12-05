@@ -1,0 +1,34 @@
+{
+  "paper": "henselian",
+  "source": "VOL_III_D_SCHEMES_papers_henselian.tex",
+  "source_sha256": "259cfa517313a21afcd2641a4b646e2d5b2ef020e789a73bd0db57c0f8d7881f",
+  "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+  "command": [
+    "pdflatex",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "VOL_III_D_SCHEMES_papers_henselian.tex"
+  ],
+  "passes": [
+    {
+      "pass": 1,
+      "returncode": 0
+    },
+    {
+      "pass": 2,
+      "returncode": 0
+    },
+    {
+      "pass": 3,
+      "returncode": 0
+    }
+  ],
+  "build_directory": "/tmp/vol_iiid_stage2_builds/henselian-pbpcunbe",
+  "overfull_max_pt": 0,
+  "overfull_over_2pt": 0,
+  "unresolved": [],
+  "success": true,
+  "visually_inspected": false,
+  "pdf_sha256": "456f3a4d4bc21ae6c4b58751bb03920bf0ec8117cc9bbf1d97e95a18c4bf3c92",
+  "pages": 28
+}

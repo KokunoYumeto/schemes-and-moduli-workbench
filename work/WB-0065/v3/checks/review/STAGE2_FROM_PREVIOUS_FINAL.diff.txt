@@ -1,0 +1,128 @@
+--- previous_final
++++ 2612.00026v3
+@@ -34,15 +34,14 @@
+ \newcommand{\OO}{\mathcal O}
+ \newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+ \newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+-\title{Grothendieck's henselian comparison question\\
++\title{Grothendieck's henselian comparison question\thanks{AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode. The closing note identifies the dated mathematical and editorial checks. No human has checked this text. To the extent that any rights exist in our text, they are dedicated to the public domain under CC0~1.0.}\\
+ \large Proper horizontal components and finite covers of a doubled scheme}
+ \author{}
+-\date{1 December 2026}
++\date{2 December 2026; version 3 of hexagon:2612.00026}
+ \begin{document}
+ \maketitle
+ \begin{abstract}
+-Grothendieck asked when a closed immersion preserves \'etale cohomology; SGA~4 conjectured that a henselian pair of schemes has the same
+-torsion \'etale cohomology as its closed member. For a separated scheme of
++For a separated scheme of
+ finite type over a Noetherian ring and a closed fibre defined by a base
+ ideal, we prove comparison for all torsion sheaves of spaces whenever the
+ scheme pair is henselian. Over a henselian base the criterion is that all
+@@ -50,11 +49,11 @@
+ For general pairs a double constructed from Nagata's corrected example
+ has trivial \'etale fundamental group, while that of its closed divisor
+ maps split-surjectively onto the profinite integers. We determine its
+-finite covers by the clopen partitions of the overlap.
+-GPT-6 Astra (OpenAI, ChatGPT Pro mode, 29 November 2026) produced the
+-earlier results, and GPT-6 Astra Pro (OpenAI, 1 December 2026) checked
+-and extended them; separate effort settings were undisclosed, and no
+-human has checked the paper.
++finite covers by the clopen partitions of the overlap. These conclusions
++answer Grothendieck's closed-immersion comparison question under the
++Noetherian finite-type hypotheses and disprove the unrestricted torsion
++comparison proposed in SGA~4.
++The mathematics and text are AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, with dated separate checks identified below; no human has checked the paper.
+ \end{abstract}
+ 
+ \section{The question and the two conclusions}
+@@ -168,7 +167,7 @@
+ 
+ The abelian result over a henselian base and the two-branch construction
+ are Theorems A and B of \citep{Previous}; their proofs are included here.
+-The present version extends comparison to the nonhenselian base under
++This is version~3 of hexagon:2612.00026, following its separately prepared version~2. It extends comparison to the nonhenselian base under
+ $(H_0)$, and to torsion spaces on a possibly nonproper scheme.
+ Proposition~\ref{proposition-henselian-double-finite-covers} identifies the whole
+ fundamental group of the closed double and gives the obstruction to
+@@ -318,10 +317,15 @@
+ \begin{proof}
+ By Proposition~\ref{proposition-known-henselian-criteria},
+ $(X,Z)$ is a henselian couple in Pippi's terminology.
+-The assertion is \citet[Theorem~3]{Pippi2017}.
+-Its geometric content is his Corollary~1: the map $X\to\Spec A$
+-factors as a proper map to the henselization of $(A,I)$, with
+-$Z$ as its closed fibre.
++By \citet[Corollary~1]{Pippi2017}, the map $X\to\Spec A$
++factors as a proper map to the henselization $(A^h,I^h)$ of $(A,I)$,
++with $Z$ as its closed fibre. Apply the proper henselian-pair comparison
++of \citet[Corollary~2.34(1), p.~24, published version]{HHW2024}
++to the torsion Eilenberg--Mac Lane sheaves of the coefficient sheaf.
++This gives the asserted isomorphism in every degree. The classical
++input is Gabber's \S5, Corollary~1 \citep{Gabber1994}, as identified
++by Pippi's Remark~3 together with his Theorem~1 and by the proof of
++the cited Haine--Holzschuh--Wolf corollary.
+ \end{proof}
+ 
+ \begin{corollary}[Proper or affine closed fibre]
+@@ -1499,7 +1503,7 @@
+ restriction to each quasi-compact open satisfies this definition.
+ 
+ The two comparison theorems have the following established
+-nonabelian forms \citep[Corollaries~2.34 and~2.36]{HHW2024}.
++nonabelian forms \citep[Corollaries~2.34 and~2.36, p.~24 of the published version]{HHW2024}.
+ Write $\widehat\Pi^{\et}_\infty(T)$ for the profinite \'etale
+ homotopy type of $T$.
+ 
+@@ -1582,14 +1586,21 @@
+ $\mathbf Q(t)$. This tests exactly where $(H_0)$ is used.
+ 
+ \section*{Method and records}
+-The mathematics and text are AI-produced. GPT-6 Astra (OpenAI,
+-ChatGPT Pro mode, effort undisclosed) produced the antecedent on
+-29 November 2026. Claude Opus~5.5 (Anthropic, effort max) checked
+-that version on 30 November 2026. GPT-6 Astra Pro (OpenAI, separate
+-effort setting undisclosed) checked and extended the argument on
+-1 December 2026. An additional same-model reading on 1 December checked the strengthened statements and simplified the Nagata construction. The finite permutation and endpoint tests check
+-specific gluing data and identities. The properness and normalization
+-arguments are mathematical proofs. No human has checked this paper.
++The mathematics and text are AI-produced. GPT-6 Astra (OpenAI),
++ChatGPT Pro mode, first proved the henselian-base comparison and the
++constant-torsion counterexample on 19 November 2026. Another run of
++GPT-6 Astra (OpenAI), ChatGPT Pro mode, wrote those arguments again on
++24 November 2026; the public paper was written on 29 November 2026.
++Claude Opus~5.5 (Anthropic), at effort max, checked that public version
++on 30 November 2026. GPT-6 Astra (OpenAI), ChatGPT Pro mode,
++checked and extended the argument on 1 December 2026, with a separate
++same-model reading of the strengthened statements and Nagata construction.
++The review by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 2 December 2026
++corrected the Pippi locator, specified the published Haine--Holzschuh--Wolf
++numbering, and restored the order of the earlier contributions.
++The finite permutation and endpoint tests check specific gluing data
++and identities. The properness and normalization arguments are
++mathematical proofs. No human has checked this paper.
+ Our text is dedicated to the public domain under CC0~1.0.
+ The supporting records are at \url{\workbenchurl} and their
+ permanent index at \url{\recordurl}.
+@@ -1655,10 +1666,21 @@
+   schemes and henselian affinoids.
+ \newblock arXiv:2609.30851v2.
+ 
++\bibitem[Gabber, 1994]{Gabber1994}
++Gabber, O. (1994).
++\newblock Affine analog of the proper base change theorem.
++\newblock {\em Israel Journal of Mathematics}, 87:325--335.
++\newblock Historical locator: \S5, Corollary~1, as cited in Pippi's
++Remark~3 and Haine--Holzschuh--Wolf, proof of Corollary~2.34.
++\newblock \url{https://doi.org/10.1007/BF02773001}.
++
+ \bibitem[Haine et~al., 2024]{HHW2024}
+ Haine, P.~J., Holzschuh, T., and Wolf, S. (2024).
+ \newblock Nonabelian basechange theorems and {\'e}tale homotopy theory.
+ \newblock {\em Journal of Topology}, 17(4):e70009.
++\newblock Locators refer to the published 2024 version; Corollaries~2.34
++and~2.36 are on p.~24.
++\newblock \url{https://doi.org/10.1112/topo.70009}.
+ 
+ \bibitem[Hall and Rydh, 2023]{HallRydh2023}
+ Hall, J. and Rydh, D. (2023).
