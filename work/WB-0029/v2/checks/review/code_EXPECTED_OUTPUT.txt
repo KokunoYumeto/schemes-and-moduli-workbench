@@ -1,0 +1,8 @@
+F3[t]/t^2: 9 midpoint tests; 0 fail multiplicativity on X^2.
+F3[t]/t^3: 81 midpoint tests; 54 fail multiplicativity on X^2.
+Tor: bounded cyclic coefficients give zero transitions after their exponent;
+  coefficient F2[t]/t^s gives a surviving image at every tested s -> r, s <= 8.
+Squarefree truncations: every initial product survives through 14 factors;
+  repeating an index kills each tested product.
+Two equations over F5 at t=1: s=0 has an isolated point and an entire line;
+  s=1 has exactly the isolated point.

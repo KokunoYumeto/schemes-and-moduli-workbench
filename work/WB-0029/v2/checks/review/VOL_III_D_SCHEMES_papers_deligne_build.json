@@ -1,0 +1,38 @@
+{
+  "paper": "ega",
+  "source": "VOL_III_D_SCHEMES_papers_deligne.tex",
+  "source_sha256": "ed5dcc1f78469da2f8fe19c1ce42a08cbda7c0cb7448c2d727f7cff2c79bb0a1",
+  "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+  "command": [
+    "pdflatex",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "VOL_III_D_SCHEMES_papers_deligne.tex"
+  ],
+  "passes": [
+    {
+      "pass": 1,
+      "returncode": 0
+    },
+    {
+      "pass": "bibtex",
+      "returncode": 0
+    },
+    {
+      "pass": 2,
+      "returncode": 0
+    },
+    {
+      "pass": 3,
+      "returncode": 0
+    }
+  ],
+  "build_directory": "/tmp/vol_iiid_stage2_builds/ega-nxqc3ar0",
+  "overfull_max_pt": 0,
+  "overfull_over_2pt": 0,
+  "unresolved": [],
+  "success": true,
+  "visually_inspected": false,
+  "pdf_sha256": "3ef4a1f713b2bd5b1d2f3dad54c0c6f23ba6a58958405ae0efec79b459a29169",
+  "pages": 13
+}
