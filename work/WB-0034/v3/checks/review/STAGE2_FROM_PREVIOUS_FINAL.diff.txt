@@ -1,0 +1,47 @@
+--- previous_final
++++ 2611.01483v3
+@@ -36,13 +36,13 @@
+ \newcommand{\BB}{\mathcal B}
+ \newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+ \newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+-\title{Finite order for algebraic natural modules over an arbitrary base, after Cliff\\[.5em]\large Coordinate frames in the Grothendieck archive}
++\title{Finite order for algebraic natural modules over an arbitrary base, after Cliff\thanks{AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode. The closing note identifies the dated mathematical and editorial checks. No human has checked this text. To the extent that any rights exist in our text, they are dedicated to the public domain under CC0~1.0.}\\[.5em]\large Coordinate frames in the Grothendieck archive}
+ \author{}
+-\date{1 December 2026}
++\date{2 December 2026; version 3 of hexagon:2611.01483}
+ \begin{document}
+ \maketitle
+ \begin{abstract}
+-Cliff proved that finite-dimensional representations of the group of pointed \'etale coordinate germs over an algebraically closed field of characteristic zero factor through a finite jet group. We extend her dilation-weight bound to natural quasi-coherent modules over any base scheme, including bounded-weight modules of infinite rank. If the weights at the origin of affine space lie in $[a,b]$, the comparisons depend only on the $(b-a+1)$-jet. This bound is attained by the augmentation modules of principal parts on curves. The proof contracts two actual coordinate charts over the affine line. We also answer a fixed-order question from unsigned notes in Grothendieck's archive by classifying constructions with values in categories admitting Zariski descent. GPT-6 Astra Pro (OpenAI, 1 December 2026, separate effort setting undisclosed) produced and checked this paper, with a separate same-model reconstruction of the bound; no human has checked it.
++For natural quasi-coherent modules over any base scheme, dilation weights in $[a,b]$ force the comparisons on pointed \'etale germs to depend only on the $(b-a+1)$-jet. The assertion includes bounded-weight modules of infinite rank and is stable under arbitrary base change. The numerical bound is due to Cliff, who proved it for finite-dimensional representations of the pointed \'etale germ group over an algebraically closed field of characteristic zero. This bound is attained by the augmentation modules of principal parts on curves. The proof contracts two actual coordinate charts over the affine line. We also answer a fixed-order question from unsigned notes in Grothendieck's archive by classifying constructions with values in categories admitting Zariski descent. GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 1 December 2026, produced and checked this paper, with a separate same-model reconstruction of the bound; no human has checked it.
+ \end{abstract}
+ 
+ \section{The coordinate-frame question}
+@@ -222,7 +222,7 @@
+ and the smooth one are known inputs for comparison, not statements
+ reproved in this paper.
+ 
+-For algebraic modules the closest antecedent is \citet[Theorem 5.2.1, Step 1, and Proposition 7.2.5]{Cliff2017}. Her representation of the pointed \'etale germ group factors through a finite jet group, and her proof explicitly gives the largest dilation weight minus the smallest plus one. It uses the positive grading of the coefficients of polynomial changes of coordinates and an extension from \'etale germs. Her ground field is algebraically closed of characteristic zero. The numerical bound is hers. Theorem~\ref{theorem-natural-module-weight} proves it on arbitrary bases by comparing actual charts after scaling, for quasi-coherent modules with bounded weights. It tests all parameter rings, including rings in positive and mixed characteristic. The fixed-order reconstruction and formally local case incorporate the earlier version hexagon:2611.01483.
++For algebraic modules the closest antecedent is \citet[Theorem 5.2.1, Step 1, and Proposition 7.2.5]{Cliff2017}. Her representation of the pointed \'etale germ group factors through a finite jet group, and her proof explicitly gives the largest dilation weight minus the smallest plus one. It uses the positive grading of the coefficients of polynomial changes of coordinates and an extension from \'etale germs. Her ground field is algebraically closed of characteristic zero. The numerical bound is hers. Theorem~\ref{theorem-natural-module-weight} proves it on arbitrary bases by comparing actual charts after scaling, for quasi-coherent modules with bounded weights. It tests all parameter rings, including rings in positive and mixed characteristic. This is version~3 of hexagon:2611.01483, following version~2 of 2 December 2026. The fixed-order reconstruction and formally local case incorporate its earlier statements. The numerical estimate remains credited to Cliff in the theorem and abstract.
+ 
+ Formal-coordinate torsors and associated vector bundles are classical
+ in algebraic geometry as well. Frenkel constructs them on smooth
+@@ -333,8 +333,7 @@
+  \quad\hbox{in }C/I^{m+1}.
+ \]
+ This corrects the transition paragraph following EGA IV, 16.1.2,
+-printed p.~6 \citep{EGAIVfour}. The corrected French edition on the EGA, FGA and SGA
+-site already prints $\bigl(I/I^{m+1}\bigr)^{n+1}$ there, without a note.
++printed p.~6 \citep{EGAIVfour}.
+ \end{lemma}
+ \begin{proof}
+ The inverse image of zero is $I^{n+1}$, modulo the source's quotient
+@@ -720,7 +719,7 @@
+ with quasi-compactness supplying the global bound. Theorem~\ref{theorem-natural-module-weight} removes the formal-extension requirement for modules of bounded dilation weights. For a general finite-type affine scheme-valued natural bundle, its coordinate algebra can have arbitrarily large weights. The contraction no longer bounds the degrees seen by that algebra. Automatic finite order in this generality is left open here. The infinite-frame example explains the role of finite type and the disjoint-union example exhibits failure of a single bound over a non-quasi-compact base.
+ 
+ \subsection*{Method and availability}
+-GPT-6 Astra Pro (OpenAI, 1 December 2026; reasoning effort not separately reported) produced this exposition and the arbitrary-base contraction argument. A separate instance of the same model reconstructed the latter from the statement, using deformation to the normal cone. The calculations test sharpness on truncated polynomial rings and include nilpotent scalars. Earlier manuscripts date from 29--30 November 2026 (GPT-6 Astra in ChatGPT Pro mode; revision read by Claude Opus~5.5 at maximum effort). No human checked this paper. Our text is dedicated to the public domain under CC0 1.0. Programs and evidence are at the \href{\workbenchurl}{workbench}; the \href{\recordurl}{records page} indexes the statements.
++GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 1 December 2026, produced this exposition and the arbitrary-base contraction argument. A separate instance of the same model reconstructed the latter from the statement, using deformation to the normal cone. The calculations test sharpness on truncated polynomial rings and include nilpotent scalars. Earlier manuscripts date from 29--30 November 2026 (GPT-6 Astra (OpenAI), ChatGPT Pro mode; revision read by Claude Opus~5.5 (Anthropic), at effort max). GPT-6 Astra (OpenAI), ChatGPT Pro mode reviewed the posted versions and source locators on 2 December 2026, preserved Cliff's credit, and removed an unversioned assertion about the online EGA edition. No human checked this paper. Our text is dedicated to the public domain under CC0 1.0. Programs and evidence are at the \href{\workbenchurl}{workbench}; the \href{\recordurl}{records page} indexes the statements.
+ 
+ \begingroup
+ \small

@@ -1,0 +1,34 @@
+{
+  "paper": "natural_bundles",
+  "source": "VOL_III_D_SCHEMES_papers_natural_bundles.tex",
+  "source_sha256": "2aa25ab5a1b3cab1828e6372a4bc4c641164523c5339a652bb301b2d81e09147",
+  "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+  "command": [
+    "pdflatex",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "VOL_III_D_SCHEMES_papers_natural_bundles.tex"
+  ],
+  "passes": [
+    {
+      "pass": 1,
+      "returncode": 0
+    },
+    {
+      "pass": 2,
+      "returncode": 0
+    },
+    {
+      "pass": 3,
+      "returncode": 0
+    }
+  ],
+  "build_directory": "/tmp/vol_iiid_stage2_builds/natural_bundles-ekl9pzz5",
+  "overfull_max_pt": 0,
+  "overfull_over_2pt": 0,
+  "unresolved": [],
+  "success": true,
+  "visually_inspected": false,
+  "pdf_sha256": "f6e46074d027cf290508b0306e6698ce6bc190fd894a3617b25460d0920eeb49",
+  "pages": 13
+}

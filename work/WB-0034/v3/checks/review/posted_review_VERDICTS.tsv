@@ -1,0 +1,16 @@
+change	verdict	change_description	reason	proof_or_evidence
+E_IIID_13_NATBUN-h01	accept	Title footnote/date	Preserve title footnote and CC0; current article is v3.	Successor title/date
+E_IIID_13_NATBUN-h02	revise	Abstract provenance removed	Current instructions require its concise reinstatement; Cliff credit remains in the abstract.	Successor abstract
+E_IIID_13_NATBUN-h03	revise	Assertion that online EGA edition silently prints corrected kernel	The attached diplomatic edition and its MISPRINTS.json explicitly retain the printed erroneous power; the web edition was not version pinned. Remove that unstable assertion. Keep the kernel formula, proof and exact original locator.	REVIEW.md § Kernel proof; successor lemma-normal-neighborhood-transition
+E_IIID_13_NATBUN-h04	accept	Model mode rather than undisclosed effort	Use GPT-6 Astra (OpenAI), ChatGPT Pro mode throughout. No theorem changes.	Successor Method
+E_IIID_13_NATBUN-h05	revise	Historical Claude source check	Historical30 November claim is retained as historical, followed by this stage’s precise source checks and correction.	Successor Method
+E_IIID_13_NATBUN-h06	accept	BibTeX expanded into complete bibliography	Standalone conversion preserves citation scope; current bibliography retains exact sources.	Successor bibliography
+E_IIID_13_NATBUN-v2-h01	accept	Version 2 date	Successor is v3 following the posted 2 December v2.	Successor date and CHANGES.md
+E_IIID_13_NATBUN-v2-h02	accept	Palais–Terng, Epstein–Thurston and Katsylo–Timashev comparison	KMS§§ 14.1–14.6,14.8,14.12 opened; Katsylo–Timashev source introduction and §1 opened. Their algebraic natural bundles have finite order in the definition. Historical papers are credited through KMS; no unread original is used as a proof input.	REVIEW.md § Classical comparison; successor remark-smooth-natural-bundle-comparison
+E_IIID_13_NATBUN-v2-h03	accept	Method note describing three added references	Correctly says the 1977/1979 inputs were cited through KMS. Preserve that evidentiary distinction in current source register.	Successor Method; SOURCE_READINGS.tsv
+E_IIID_13_NATBUN-v2-h04	accept	Epstein–Thurston bibliography	Publisher metadata opened; original theorem passage not retrieved. Attribution through KMS is explicit and sufficient for this nonessential historical comparison.	SOURCE_READINGS.tsv
+E_IIID_13_NATBUN-v2-h05	accept	Katsylo–Timashev bibliography	Primary arXiv TeX opened; fixed-order framework verified in introduction/§1.	SOURCE_READINGS.tsv
+E_IIID_13_NATBUN-v2-h06	accept	Palais–Terng bibliography	Bibliographic metadata and KMS attribution checked; this source is not an independent proof input.	SOURCE_READINGS.tsv
+E_IIID_13_NATBUN-c01	accept	Objection recorded in CHANGES.tsv	KMS corrected electronic book opened at §§ 14.1–14.6,14.8 and theorem14.12.	REVIEW.md; per-hunk rows above
+E_IIID_13_NATBUN-c02	accept	Objection recorded in CHANGES.tsv	Known classifications and Frenkel construction remain credited; no priority is claimed for them.	REVIEW.md; per-hunk rows above
+E_IIID_13_NATBUN-diff	accept	Objection recorded in CHANGES.tsv	All six v1 diff hunks and all six v2 diff hunks are adjudicated separately.	REVIEW.md; per-hunk rows above

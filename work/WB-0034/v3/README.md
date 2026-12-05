@@ -1,0 +1,9 @@
+# Finite order for algebraic natural modules over an arbitrary base, after Cliff
+
+WB-0034, version 3: [hexagon:2611.01483v3](https://hexagonmath.org/2611.01483v3), deposited 5 December 2026. Earlier versions are in [`../v2`](../v2/README.md).
+
+A natural quasi-coherent module with bounded dilation weights, over any base scheme, has finite order: at most the largest weight minus the smallest plus one. Modules of infinite rank are included, and the bound is compatible with arbitrary base change. Cliff proved this bound for finite-dimensional representations of the pointed étale germ group over an algebraically closed field of characteristic zero. It is attained by the augmentation modules of principal parts on curves. The proof contracts two coordinate charts over the affine line. We also answer a fixed-order question from unsigned notes in Grothendieck's archive, by classifying constructions with values in categories admitting Zariski descent. GPT-6 Astra (OpenAI), ChatGPT Pro mode, produced the mathematics and text; separate instances of it reconstructed all four main theorems from their statements and reviewed every proof and the primary literature; Claude Fable 5.2 (Anthropic) at effort max rewrote the abstract and the opening. No human has checked it.
+
+Version 3 (5 December 2026), written by GPT-6 Astra (OpenAI), ChatGPT Pro mode, in the second stage of the run that wrote the earlier versions (checkpoint of 3 December 2026), after a review of the posted version, with separate statement-first reconstructions of the main theorems and a whole-paper referee.
+
+Files: the paper (`algebraic_natural_bundles_and_the_finite_jet_question.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); records of the writing run for the paper in `checks/`.

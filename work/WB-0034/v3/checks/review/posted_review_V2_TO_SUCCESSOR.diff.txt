@@ -1,0 +1,187 @@
+--- 2611.01483v2
++++ papers/natural_bundles/VOL_III_D_SCHEMES_papers_natural_bundles.tex
+@@ -36,38 +36,18 @@
+ \newcommand{\BB}{\mathcal B}
+ \newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+ \newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+-\title{Algebraic natural bundles and the finite-jet question\\
+-in Grothendieck's archive\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+-mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+-who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+-they are dedicated to the public domain under CC0~1.0.}\\[0.6em]
+-\large Cohomology and motives IV: schemes, XIII}
++\title{Finite order for algebraic natural modules over an arbitrary base, after Cliff\thanks{AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode. The closing note identifies the dated mathematical and editorial checks. No human has checked this text. To the extent that any rights exist in our text, they are dedicated to the public domain under CC0~1.0.}\\[.5em]\large Coordinate frames in the Grothendieck archive}
+ \author{}
+-\date{30 November 2026; version~2, 2 December 2026}
++\date{2 December 2026; version 3 of hexagon:2611.01483}
+ \begin{document}
+ \maketitle
+ \begin{abstract}
+-Unsigned notes in the Grothendieck archive ask which natural constructions
+-on smooth schemes arise from actions on truncated coordinate algebras.
+-We answer a precise fixed-order version over an arbitrary base: equality
+-of pointed jets, tested over every parameter scheme, characterizes the
+-associated bundles for the augmented coordinate group. The same argument
+-works in any fibred category with effective Zariski descent. For affine
+-values of finite type, an additional extension to formal disks gives a
+-finite order locally on the base, and one common order on a quasi-compact
+-base. Explicit examples explain the roles of augmentation, effective
+-descent, finite type and global boundedness. The classical smooth classification of Kol\'{a}\v{r}, Michor and
+-Slov\'{a}k, the holomorphic classification of Navarro, Navarro and
+-Tejero Prieto, and Frenkel's formal-coordinate construction are
+-credited separately from this arbitrary-base formulation.
++For natural quasi-coherent modules over any base scheme, dilation weights in $[a,b]$ force the comparisons on pointed \'etale germs to depend only on the $(b-a+1)$-jet. The assertion includes bounded-weight modules of infinite rank and is stable under arbitrary base change. The numerical bound is due to Cliff, who proved it for finite-dimensional representations of the pointed \'etale germ group over an algebraically closed field of characteristic zero. This bound is attained by the augmentation modules of principal parts on curves. The proof contracts two actual coordinate charts over the affine line. We also answer a fixed-order question from unsigned notes in Grothendieck's archive by classifying constructions with values in categories admitting Zariski descent. GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 1 December 2026, produced and checked this paper, with a separate same-model reconstruction of the bound; no human has checked it.
+ \end{abstract}
+ 
+ \section{The coordinate-frame question}
+ 
+-This thirteenth paper of \emph{Cohomology and motives IV: schemes}
+-follows the projective constructions of Paper XII with a local question:
+-when does a geometric construction depend on only finitely many
+-coefficients of a change of coordinates? Unsigned notes in the
++How many coefficients of a local change of coordinates are visible to a functor on smooth schemes? Unsigned notes in the
+ Grothendieck archive, cote 23, scans 040--041, propose twisting an object
+ by the principal bundle of truncated coordinates and ask for the image
+ of that construction \citep{ArchiveNaturalBundles}. The question concerns
+@@ -79,9 +59,7 @@
+ one algebraic group action. Over a nonreduced parameter scheme, equality
+ on geometric points is insufficient for this purpose. The locality
+ condition below requires equality of morphisms over the entire parameter
+-scheme. A second issue is whether a finite order exists at all. We give
+-a sufficient algebraic hypothesis and examples separating it from the
+-fixed-order classification.
++scheme. A second issue is whether a finite order exists at all. For linear constructions we give a sharp weight bound; for more general affine values we establish a sufficient formal-extension criterion.
+ 
+ \subsection*{Conventions and locality}
+ 
+@@ -188,9 +166,17 @@
+ \end{maintheorem}
+ 
+ Finite presentation is therefore more than is needed for Theorem C.
+-The examples in \S6 show that arbitrary affine values may have
++The examples below show that arbitrary affine values may have
+ infinite order, and that even finitely presented values on a
+ non-quasi-compact base need not have a common order.
++
++A natural quasi-coherent module assigns to each $X/T$ a quasi-coherent $\OO_X$-module, with linear comparison isomorphisms in the same directions and with the same compatibilities as above. Write $E=0^*\BB_{\Aff^d_S/S}$. Applying the comparison to the universal dilation $z\mapsto uz$ over $\mathbb G_{m,S}$ gives an algebraic action on $E$. Over each affine of $S$ its Laurent coaction is a grading $E=\bigoplus_i E_i$. Indeed the Laurent coefficient maps are mutually orthogonal projections by coassociativity, and the counit recovers each section as the finite sum of its components.
++
++\begin{maintheorem}[Cliff's weight bound over a scheme]\label{theorem-natural-module-weight}
++Let $S$ be any scheme and $d\ge1$. Suppose a natural quasi-coherent module has $E_i=0$ for $i\notin[a,b]$. Its order on pointed germs is at most $b-a+1$. It is the module associated to a representation of $G_{b-a+1}$ on $E$. Both assertions hold after arbitrary change of base. If $E$ is of finite type, such a bound exists locally on $S$, and one order works globally if $S$ is quasi-compact. For each $m\ge1$ there is a natural vector bundle on relative curves of exact order $m$ with weights $1,\ldots,m$.
++\end{maintheorem}
++
++The vanishing assumption concerns the graded module on the base scheme, including its nilpotents. It requires neither flatness nor finite generation. For example one can take arbitrary direct sums of finite-order representations whose dilation weights stay in a common finite interval. The order concerns scheme-valued families of germs and thus also controls their infinitesimal variation.
+ 
+ \subsection*{Credit and context}
+ 
+@@ -236,6 +222,8 @@
+ and the smooth one are known inputs for comparison, not statements
+ reproved in this paper.
+ 
++For algebraic modules the closest antecedent is \citet[Theorem 5.2.1, Step 1, and Proposition 7.2.5]{Cliff2017}. Her representation of the pointed \'etale germ group factors through a finite jet group, and her proof explicitly gives the largest dilation weight minus the smallest plus one. It uses the positive grading of the coefficients of polynomial changes of coordinates and an extension from \'etale germs. Her ground field is algebraically closed of characteristic zero. The numerical bound is hers. Theorem~\ref{theorem-natural-module-weight} proves it on arbitrary bases by comparing actual charts after scaling, for quasi-coherent modules with bounded weights. It tests all parameter rings, including rings in positive and mixed characteristic. This is version~3 of hexagon:2611.01483, following version~2 of 2 December 2026. The fixed-order reconstruction and formally local case incorporate its earlier statements. The numerical estimate remains credited to Cliff in the theorem and abstract.
++
+ Formal-coordinate torsors and associated vector bundles are classical
+ in algebraic geometry as well. Frenkel constructs them on smooth
+ complex curves in \S4.2 and discusses their higher-dimensional version
+@@ -272,6 +260,8 @@
+ inclusions are faithfully flat, so every relation and every action
+ identity already holds at that finite stage. Quasi-compactness is used
+ only to choose one bound from a finite cover of the base.
++
++For a natural module, shrinking the two charts toward the origin produces a family over the affine line. Equality of their $n$-jets makes their difference divisible by $t^n$ after contraction, where $t$ is the parameter. On the punctured line the difference of their actions has Laurent exponents at most the weight spread. Taking $n$ larger than that spread forces the two actions to agree. This calculation tests nilpotent parameters directly.
+ 
+ \section{Coordinate groups and principal parts}
+ 
+@@ -343,8 +333,7 @@
+  \quad\hbox{in }C/I^{m+1}.
+ \]
+ This corrects the transition paragraph following EGA IV, 16.1.2,
+-printed p.~6 \citep{EGAIVfour}. The corrected French edition on the EGA, FGA and SGA
+-site already prints $\bigl(I/I^{m+1}\bigr)^{n+1}$ there, without a note.
++printed p.~6 \citep{EGAIVfour}.
+ \end{lemma}
+ \begin{proof}
+ The inverse image of zero is $I^{n+1}$, modulo the source's quotient
+@@ -562,6 +551,36 @@
+ \citep[Tag 023E]{Stacks}.
+ \end{proof}
+ 
++\section{Contracting two charts}
++
++We prove Theorem~\ref{theorem-natural-module-weight} by retaining the parameter of the contraction even over its infinitesimal thickenings. The proof is Zariski local on a parameter scheme $T$; take it affine. Let two \'etale maps from a neighborhood of a section $x:T\to U$ to a smooth $Y/T$ have the same $n$-jet and common value $y$. Composing them with one \'etale chart of $Y/T$ centered at $y$ reduces equality of the comparisons to the case $Y=\Aff^d_T$ and $y=0$, by invertibility and composition of comparisons. Write the resulting two charts as $f,g$.
++
++Choose a further centered \'etale chart $p:U\to\Aff^d_T$ near $x$; one may use $f$. After shrinking around the section, its ideal $I$ is generated by the coordinates of $p$. Indeed $p^{-1}(0)\to T$ is \'etale and its section is open; on affine neighborhoods the section is closed, so the other part of this fibre can be removed. Everything in the argument can be done locally on $T$. Denote by $D$ the pullback of this chart by
++\[
++   \Aff^d_{T[t]}\longrightarrow\Aff^d_T,\qquad (t,z)\longmapsto tz ,
++\]
++where $T[t]=T\times\Aff^1$. Write $p':D\to\Aff^d_{T[t]}$ for its \'etale projection and $h:D\to U$ for the other map. There is a section $x'$ over $T[t]$ given by $x$ and $z=0$. In these coordinates $h^*I\subseteq(t)$ and multiplication by $t$ is injective on $\OO_D$ by flatness over the polynomial chart. Consequently the coordinate functions $f\circ h$ and $g\circ h$ are divisible by $t$, defining two maps
++\[
++    f'=(f\circ h)/t,\qquad g'=(g\circ h)/t
++         :D\longrightarrow\Aff^d_{T[t]} .
++\]
++They are \'etale near $x'$: away from $t=0$ they are the original charts in scaled coordinates, and at $t=0$ their relative linear parts are $df\,(dp)^{-1}$ and $dg\,(dp)^{-1}$. For the latter assertion, write the coordinates of $f$ and $g$ as linear combinations of the coordinates of $p$ and restrict the coefficients to $x$. The Jacobian criterion for a map between smooth schemes of equal relative dimension applies at each point of the section. Restrict to the common \'etale locus. Equality of $n$-jets means $f-g\in I^{n+1}$ coordinate by coordinate on a neighborhood of $x$; hence $f'-g'\in(t^n)$ there.
++
++For any of these charts let $C_f$ be the origin-fibre map of $c_f$, from $E_T$ to $x^*\BB_{U/T}$. Put $A_f=C_p^{-1}C_f$, an endomorphism of $E_T$. Use $p',f',g'$ in the same definition to obtain $A_{f'}(t),A_{g'}(t)$ over $T[t]$. Modulo $t^n$ the two maps of schemes $f',g'$ coincide. Compatibility of comparisons with base change implies that the two endomorphisms agree over $T[t]/(t^n)$. On inverting $t$, $p'=\delta_{1/t}\circ p\circ h$ and $f'=\delta_{1/t}\circ f\circ h$, where $h$ identifies the generic family with the pullback of $U$. The composition law gives
++\[
++   A_{f'}(t)=C_{\delta_{1/t}}^{-1} A_f C_{\delta_{1/t}} ,
++\]
++and the identical formula for $g$. Thus the component of their difference from weight $i$ to weight $j$, applied to any section $v\in E_i(T)$, is $t^{j-i}$ times the corresponding component of $(A_f-A_g)v$. On the other hand it belongs to $t^n E_j(T)[t]$. In the Laurent polynomial module each coefficient is unique even if $E_j(T)$ has torsion or infinite rank. Since $j-i\le b-a<n$ for $n=b-a+1$, the component vanishes. All weight components vanish, hence $C_f=C_g$. This proves pointed locality. Apply Theorem~\ref{theorem-categorical-natural-bundles} to the category of quasi-coherent modules, using Zariski descent, to obtain the representation assertion. A finite generating set on an affine open has only finitely many homogeneous components, which also generate. The weights are thus bounded on each such open and on any finite union of them.
++
++For sharpness on relative curves take the augmentation ideal of the algebra of principal parts of order $m$. In a coordinate its basis is $z,\ldots,z^m$ and dilation acts on $z^i$ with weight $i$. For $m\ge2$ the pointed map $z\mapsto z+z^m$ is \'etale at zero and has the same $(m-1)$-jet as the identity, but takes $z$ to $z+z^m$ on this module. For $m=1$ the universal dilation already distinguishes two identical zero-jets. The construction works over any nonempty base. This finishes the proof.
++ 
++\begin{corollary}[Affine values with an upper weight bound]\label{corollary-natural-affine-weights}
++Let $\BB$ have affine values and give its quasi-coherent coordinate algebras the linear comparison obtained by taking the inverse of the comorphism of each cartesian isomorphism. Suppose that over the base, the origin coordinate algebra has no dilation weights above $b$, where $a\le b$, and is generated as an algebra by homogeneous sections of weights at least $a$, locally on $S$. Then the scheme-valued assignment has order at most $b-a+1$ (for a zero algebra take order zero).
++\end{corollary}
++\begin{proof}
++Apply the scaled-chart comparison in the proof of Theorem~\ref{theorem-natural-module-weight} to one homogeneous algebra generator of weight $i\ge a$. Every component of the image has weight $j\le b$, hence $j-i\le b-a$. Its difference is also divisible by $t^{b-a+1}$, so it vanishes. The comparison maps are algebra maps and agree on a generating family; hence they agree on the whole algebra. Taking relative spectra gives the assertion. Lower weights of arbitrary products need not have any uniform bound.
++\end{proof}
++
+ \section{The hypotheses in small examples}
+ 
+ Four examples distinguish the marked point, descent, finite type and
+@@ -697,35 +716,10 @@
+ the cancelled notation on the archival leaf.
+ 
+ Theorem C proves finite order under formal locality and finite type,
+-with quasi-compactness supplying the global bound. Whether a proposed
+-algebraic construction given only by \'{e}tale functoriality admits
+-that formal extension is a separate problem. No implication removing
+-the formal-locality hypothesis is established here. The infinite-frame
+-example refutes unrestricted finite order without a finiteness
+-hypothesis, and the disjoint-union example isolates the global bound.
+-These limitations leave no unproved step in the stated theorems.
++with quasi-compactness supplying the global bound. Theorem~\ref{theorem-natural-module-weight} removes the formal-extension requirement for modules of bounded dilation weights. For a general finite-type affine scheme-valued natural bundle, its coordinate algebra can have arbitrarily large weights. The contraction no longer bounds the degrees seen by that algebra. Automatic finite order in this generality is left open here. The infinite-frame example explains the role of finite type and the disjoint-union example exhibits failure of a single bound over a non-quasi-compact base.
+ 
+ \subsection*{Method and availability}
+-
+-The mathematics and exposition were produced by GPT-6 Astra (OpenAI),
+-ChatGPT Pro mode, on 29 November 2026. A separate instance of the same model reconstructed the main
+-statements from statement-only input, preserved its original argument,
+-and audited it separately with standard supporting references.
+-The original reconstruction preceded any external proof exposure.
+-These are same-model checks, not human or formal verification.
+-Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page; the citations of EGA were checked against the French edition of the EGA, FGA and SGA site
+-\url{https://kokunoyumeto.github.io/ega-fga-sga/}.
+-Version~2 (2 December 2026) adds three references and the sentence on the algebraic treatment in Remark~\ref{remark-smooth-natural-bundle-comparison},
+-written by Claude Opus~5.5 at effort max after reading \citet{KatsyloTimashev2008}; the two papers of 1977 and 1979 are cited
+-through the book of Kol\'{a}\v{r}, Michor and Slov\'{a}k. No statement or proof is changed.
+-No human has checked this paper. Exact finite examples supplement
+-the displayed proofs; they do not establish the general equivalence.
+-The program \emph{Finite jet action checks}, with its inputs and
+-outputs, is available through the
+-\href{\workbenchurl}{schemes and moduli workbench}.
+-The text is dedicated to the public domain under CC0 1.0.
+-The \href{\recordurl}{permanent records address} records the
+-statements, sources and precisely scoped checks.
++GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 1 December 2026, produced this exposition and the arbitrary-base contraction argument. A separate instance of the same model reconstructed the latter from the statement, using deformation to the normal cone. The calculations test sharpness on truncated polynomial rings and include nilpotent scalars. Earlier manuscripts date from 29--30 November 2026 (GPT-6 Astra (OpenAI), ChatGPT Pro mode; revision read by Claude Opus~5.5 (Anthropic), at effort max). GPT-6 Astra (OpenAI), ChatGPT Pro mode reviewed the posted versions and source locators on 2 December 2026, preserved Cliff's credit, and removed an unversioned assertion about the online EGA edition. No human checked this paper. Our text is dedicated to the public domain under CC0 1.0. Programs and evidence are at the \href{\workbenchurl}{workbench}; the \href{\recordurl}{records page} indexes the statements.
+ 
+ \begingroup
+ \small
+@@ -738,6 +732,8 @@
+   \providecommand{\doi}[1]{doi: #1}\else
+   \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+ 
++\bibitem[Cliff(2017)]{Cliff2017}
++Emily Cliff, Universal D-modules and stacks of \'etale germs of $n$-dimensional varieties, arXiv:1410.8457v3 (2017), especially Theorem 5.2.1 and Proposition 7.2.5. \url{https://arxiv.org/abs/1410.8457}.
+ \bibitem[Epstein and Thurston(1979)]{EpsteinThurston1979}
+ D.~B.~A. Epstein and W.~P. Thurston.
+ \newblock Transformation groups and natural bundles.
