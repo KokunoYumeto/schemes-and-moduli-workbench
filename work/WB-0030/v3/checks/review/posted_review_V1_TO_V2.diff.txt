@@ -1,0 +1,103 @@
+--- 2611.01476v1
++++ 2611.01476v2
+@@ -46,7 +46,7 @@
+ they are dedicated to the public domain under CC0~1.0.}\\[0.6em]
+ \large Cohomology and motives IV: schemes, V}
+ \author{}
+-\date{30 November 2026}
++\date{30 November 2026; version~2, 2 December 2026}
+ \begin{document}
+ \maketitle
+ \begin{abstract}
+@@ -161,7 +161,7 @@
+ 
+ \subsection{Credit and scope}
+ 
+-Hamm and L\^e previously refuted the original conjecture.
++Hamm and L\^e previously refuted the original conjecture \citep{HammLe1990}.
+ The editorial note attached to Conjecture~A in \citet{SGA2}
+ credits their Example~3.1.3 and identifies their corrected
+ Theorem~3.1.4. The finite construction and the criterion
+@@ -290,7 +290,9 @@
+ \section{The finite torsion example}
+ 
+ Here the obstruction is calculated from a list of triangles, without
+-using a classification of compact surfaces.
++using a classification of compact surfaces. The complex is the classical
++six-vertex triangulation of $\mathbf{RP}^2$; the identical facet list
++appears in \citet[slides~3 and~6]{Balagopalan2018}.
+ 
+ \begin{lemma}[The six-vertex complex]
+ \label{lemma-six-vertex-torsion-complex}
+@@ -476,9 +478,12 @@
+ $\Hom_A(A/I,H^q_I(M))$. Grothendieck also allows the proposed restriction that $A$ be a
+ quotient of a regular ring. The example below already has a regular
+ base ring. Hartshorne's original counterexample uses
+-a power-series coefficient ring \citep[\S3, pp.~149--151]{Hartshorne1970}.
++$A_0=k[x,y][[u,v]]$, $J=(u,v)$ and $M=A_0/(xu+yv)$
++\citep[\S3, pp.~149--151]{Hartshorne1970}.
+ The following variant has polynomial coefficients, and its monomial
+-calculation proves the required form directly.
++calculation proves the required form directly. A related monomial and
++\v{C}ech socle calculation for the complete local version appears in
++\citet[Example~5.1, pp.~8--9 of the author version]{HochsterYao2013}.
+ 
+ \begin{proposition}[A polynomial form of Hartshorne's example]
+ \label{proposition-polynomial-hartshorne-obstruction}
+@@ -618,13 +623,26 @@
+ was consulted. These are
+ same-model checks, not formal verification. Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page and checked the statement of Eyral's theorem against its printed text; the citations of SGA~2 were checked against the annotated French edition
+ (arXiv:math/0511279), and the account of the hypotheses of Conjecture~A was made exact.
+-No human has checked
++Version~2 (2 December 2026) adds the entry for Hamm and L\^e, whom version~1 named without
++a reference; their paper was not opened, and the numbers of their example and theorem
++are those of the editorial note in SGA~2. Claude Opus~5.5 at effort max searched the web, the arXiv listings of
++November 2026 and all works on Hexagon for this version on 1~December 2026 and found
++nothing newer on these questions. It also adds the credits to Balagopalan and to Hochster
++and Yao and the exact form of Hartshorne's original example, found by GPT-6 Astra
++(ChatGPT Pro mode), which checked the paper on 1~December 2026 and found no error in its
++statements and proofs; it opened these three sources. No statement or proof is changed. No human has checked
+ the paper. The supporting programs and check records are available
+ through \url{\workbenchurl}; the permanent records are at
+ \url{\recordurl}. Our text is dedicated to the public domain under
+ CC0~1.0. The cited authors retain their own rights.
+ 
+ \begin{thebibliography}{}
++
++\bibitem[Balagopalan, 2018]{Balagopalan2018}
++Balagopalan, S. (2018).
++\newblock {\em Small Triangulations of Projective Spaces}.
++\newblock Lecture slides, 18 June 2018, slides~3 and~6.
++\newblock \url{https://www.maths.tcd.ie/~hmigca-18/slides/SoniaCGA.pdf}.
+ 
+ \bibitem[Eyral, 2000]{Eyral2000}
+ Eyral, C. (2000).
+@@ -647,6 +665,13 @@
+ \newblock Scan 004, printed page 3: reminder concerning the questions in SGA
+   1962.
+ 
++\bibitem[Hamm and L{\^e}, 1990]{HammLe1990}
++Hamm, H.~A. and L{\^e}, D.~T. (1990).
++\newblock Rectified homotopical depth and {Grothendieck} conjectures.
++\newblock In {\em The {Grothendieck} Festschrift, Volume {II}}, volume~87 of {\em
++  Progress in Mathematics}, pages 311--351. Birkh{\"a}user.
++\newblock \url{https://doi.org/10.1007/978-0-8176-4575-5_7}.
++
+ \bibitem[Hartshorne, 1970]{Hartshorne1970}
+ Hartshorne, R. (1970).
+ \newblock Affine duality and cofiniteness.
+@@ -657,6 +682,14 @@
+ \newblock {\em Algebraic Topology}.
+ \newblock Cambridge University Press.
+ 
++\bibitem[Hochster and Yao, 2013]{HochsterYao2013}
++Hochster, M. and Yao, Y. (2013).
++\newblock Local cohomology with support in a parameter ideal.
++\newblock {\em Journal of Pure and Applied Algebra}, 217(4):664--671.
++\newblock \url{https://doi.org/10.1016/j.jpaa.2012.08.008}.
++\newblock Author version dated 15 July 2011:
++\url{https://math.gsu.edu/yyao/eprint/cohomology.pdf}.
++
+ \bibitem[Petersen, 2022]{Petersen2022}
+ Petersen, D. (2022).
+ \newblock A remark on singular cohomology and sheaf cohomology.

@@ -1,0 +1,184 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=27mm,headheight=14pt]{geometry}
+\usepackage{fancyhdr,xcolor}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[colorlinks=true,linkcolor=blue!40!black,citecolor=blue!40!black,urlcolor=blue!40!black]{hyperref}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Cohomology and motives IV: schemes}
+\fancyhead[R]{\small Local homotopical depth}\fancyfoot[C]{\thepage}
+\setlength{\emergencystretch}{2em}
+\newtheorem{main}{Theorem}\renewcommand{\themain}{\Alph{main}}
+\newtheorem{lemma}{Lemma}[section]\newtheorem{corollary}[lemma]{Corollary}
+\theoremstyle{definition}\newtheorem{example}[lemma]{Example}\newtheorem{remark}[lemma]{Remark}
+\newcommand{\Z}{\mathbf Z}\newcommand{\Q}{\mathbf Q}
+\newcommand{\Tor}{\operatorname{tors}}\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Ext}{\operatorname{Ext}}\newcommand{\hd}{\operatorname{hd}}\newcommand{\HH}{\mathcal H}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\title{The torsion obstruction in Grothendieck's local Hurewicz question, after Hamm and L\^e\thanks{AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode; abstract, opening and closing note rewritten by Claude Fable~5.2 (Anthropic) at effort max. The closing note identifies the dated mathematical and editorial checks. No human has checked this text. To the extent that any rights exist in our text, they are dedicated to the public domain under CC0~1.0.}}
+\author{}\date{5 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a combinatorially locally finite polyhedral pair $(X,Y)$ and $n\ge3$, the homotopical depth of $X$ along $Y$ is at least $n$ if and only if, at every point of $Y$, the local complements are simply connected, the integral local cohomology stalks vanish below degree $n$, and the stalk in degree $n$ is torsion-free. For $n\ge4$ the first two conditions leave one local homotopy group, which is finite and whose character dual is the torsion of that stalk. This is the obstruction in Grothendieck's integral local Hurewicz criterion of SGA~2, which Hamm and L\^e D\~ung Tr\'ang refuted and corrected. The test depends only on the open simplex of the support and gives, by Eyral's theorem, a global connectivity bound. For the Brieskorn family $z_1^2+z_2^3+\cdots+z_N^3=0$, $N\ge4$, of the annotated SGA~2 the group is $(\Z/2)^{a_N}$, $a_N=(2^{N-1}+2(-1)^{N-1})/3$; a nine-vertex cone also exhibits it. A final algebraic remark gives a fractional-module realization of Grothendieck's example concerning cofiniteness. GPT-6 Astra (OpenAI), ChatGPT Pro mode, produced the mathematics and text and checked them in separate instances; Claude Opus~5.5 (Anthropic) at effort max checked an earlier version; Claude Fable~5.2 (Anthropic) at effort max rewrote the abstract and opening. No human has checked the paper.
+\end{abstract}
+
+\section{Depth along a subpolyhedron}
+In SGA~2, XIII, \S6, Conjecture~A, Grothendieck asked whether homotopical depth along a closed subset is detected by two conditions: simple connectivity of the local complements, and vanishing of the integral local cohomology stalks below the given degree. Hamm and L\^e refuted this and corrected it \cite{HL}. For polyhedral pairs, Theorem~\ref{thm-vsd-pair} says exactly what the two conditions miss: the torsion of the local cohomology stalk in the first remaining degree, which, for $n\ge4$, is the character dual of the one local homotopy group that is left. Theorem~\ref{thm-vsd-brieskorn} computes this group for a family of Brieskorn singularities.
+
+Let $K$ be a combinatorially locally finite simplicial complex, $J$ a subcomplex, $X=|K|$, and $Y=|J|$. The question is how much of a map of a disk into $X$ can be moved off $Y$ while its boundary stays in the complement. For an integer $n\ge3$, write $\hd_Y(X)\ge n$ if each $x\in Y$ has a neighbourhood basis of sets $U$ for which $(U,U\setminus Y)$ is $(n-1)$-connected. This means that every component meets the complement and that the relative homotopy sets or groups through degree $n-1$ vanish at every basepoint in the complement. In this setting Eyral's Definition~2.1 and Proposition~2.2 identify this condition with Grothendieck's definition by local homotopy groups \cite{Eyral,SGA}.
+
+Write $A^i_x=\HH^i_Y(\Z_X)_x$ for the stalk of integral local cohomology with support in $Y$. For $i\ge2$ write $P^i_x=\pi_i^Y(X,x)$ for the inverse limit of $\pi_{i-1}(U\setminus Y)$ over shrinking neighbourhoods, with a basepoint moving along a radial path. Lemma~\ref{lem-vsd-transverse} identifies this system with a constant system up to homotopy. Vanishing of $P^2_x$ is required for all choices of local component and basepoint. For an abelian group $G$ write $G^\vee=\Hom(G,\Q/\Z)$ and $\Tor G$ for its torsion subgroup.
+
+\begin{main}\label{thm-vsd-pair}
+Let $(X,Y)$ be as above and $n\ge3$. Then $\hd_Y(X)\ge n$ if and only if, for every $x\in Y$,
+\[
+ P_x^2=0,\qquad A_x^i=0\ \ (0\le i<n),\qquad \Tor A_x^n=0 .
+\]
+If $n\ge4$ and the first two conditions hold at $x$, then $P^i_x=0$ for $2\le i<n-1$. The remaining group $P_x^{n-1}$ is finite abelian, and there is a natural identification
+\[
+                      (P_x^{n-1})^\vee \simeq \Tor A_x^n .
+\]
+Each test depends only on the open simplex containing $x$. The three conditions also imply that $(X,X\setminus Y)$ is $(n-1)$-connected.
+\end{main}
+
+Grothendieck asked for the equivalence with the first two conditions in SGA~2, XIII, \S6, Conjecture~A. The earlier refutation and correction are due to Hamm and L\^e \cite{HL}; the annotated SGA~2 identifies their Example~3.1.3 and Theorem~3.1.4 \cite[XIII, \S6, p.~155, note~23]{SGA}. Theorem~\ref{thm-vsd-pair} gives the obstruction in integral stalks for arbitrary locally finite polyhedral pairs. No priority claim is made for correcting the local Hurewicz criterion. Its global conclusion is Eyral's theorem applied to the computed depth.
+
+\begin{main}\label{thm-vsd-brieskorn}
+For $N\ge4$ let $X_N\subset\mathbf C^N$ have equation
+\[
+             z_1^2+z_2^3+\cdots+z_N^3=0
+\]
+and take support at $0$. Put $a_N=(2^{N-1}+2(-1)^{N-1})/3$. Then $A^i_0=0$ for $i<N$, and
+\[
+            A^N_0\simeq (\Z/2)^{a_N},\qquad
+            P^{N-1}_0\simeq (\Z/2)^{a_N}.
+\]
+The local complement is simply connected and the homotopical depth is exactly $N-1$.
+\end{main}
+
+Theorem~\ref{thm-vsd-brieskorn} computes the obstruction for the family in SGA~2's editorial note from the classical Brieskorn--Pham calculation of monodromy. General Brieskorn--Pham link homology is computable by Randell's algorithm, as described by Boyer and Galicki \cite[Example~71 and the passage following Proposition~72]{BG}. Their example treats the order for equal exponents when their number equals their common value, including three cubes and a fourth coprime exponent. Here one quadratic exponent is fixed and the number of cubic exponents varies. We specialize the monodromy to obtain a closed group formula and relate it to depth. The smallest member has a group of order four. Example~\ref{ex-vsd-six} realizes a group of order two on a finite four-dimensional polyhedron. This paper is version~3 of hexagon:2611.01476, following version~2 of 2 December 2026. It takes in the finite-cone criterion and polyhedral example of \cite[Theorems A and B]{Earlier}. It extends the test to subcomplexes, identifies its obstruction group, and gives the calculation for the analytic example. Section~\ref{sec-vsd-algebra} takes in both the regular-pair construction and the coefficient models from the prepared paper \emph{Failure of quotient stability for Hom-cofinite modules, after Grothendieck} by realizing Grothendieck's construction in one localization.
+
+\section{Proof overview}
+In the interior of a simplex of $Y$, a small complement is the product of an open ball, an interval, and the complement of one link in another. That last space need not itself be compact. Deleting the barycentric coordinates belonging to the smaller link retracts it onto a finite complex. Finite generation allows universal coefficients to recover both the free and torsion parts of its homology. Ordinary integral cohomology misses the first finite homology group by one degree. In the next degree it pairs with the first possible homotopy group by Hurewicz.
+
+For the analytic example, homogeneous scaling with positive weights cuts the punctured hypersurface into a link times a radius. On the middle homology of its Milnor fibre the third power of monodromy is minus the identity. This forces the group in question to have exponent two. The determinant of identity minus monodromy gives its order.
+
+\section{The local complement}
+\begin{lemma}\label{lem-vsd-transverse}
+Let $x$ lie in the interior of a simplex $\sigma$ of $J$. Form the finite poset of nonempty simplices of $\operatorname{lk}_K\sigma$ that do not belong to $\operatorname{lk}_J\sigma$. Let $L_\sigma$ be its order complex, whose simplices are strictly increasing chains. The local complements at $x$ have stable homotopy type $|L_\sigma|$. If this space is empty, $A_x^0=\Z$. Otherwise $A_x^0=0$ and
+\[
+ A_x^i\simeq\widetilde H^{i-1}(|L_\sigma|;\Z)\quad(i\ge1),
+ \qquad P_x^i\simeq\pi_{i-1}(|L_\sigma|)\quad(i\ge2).
+\]
+\end{lemma}
+\begin{proof}
+In the open star of $\sigma$, the barycentric coordinates on $\sigma$ have positive sum $1-r$. Normalize these coordinates to sum to one. The resulting point lies in the interior of $\sigma$. For $r>0$, normalize the remaining coordinates by $r$. Their support lies in a simplex of $K'=\operatorname{lk}_K\sigma$. These operations give product coordinates with a cone on $|K'|$, with all directions identified at $r=0$. They identify $Y$ with the product using the subcone for $J'=\operatorname{lk}_J\sigma$. The cone includes its vertex even when the link is empty. A small open ball in the simplex times $0\le r<\epsilon$ gives a cofinal family of contractible neighbourhoods. This follows from the finitely many incident simplices. Their complements of $Y$ have constant homotopy type $|K'|\setminus|J'|$, with identity transition maps on this factor.
+
+In the barycentric subdivision of $K'$, the vertices with positive coordinates at a point form a chain of faces. For a point outside $|J'|$ the sum $s$ of coordinates at faces outside $J'$ is positive. Set the other coordinates to zero and divide the remaining ones by $s$. Straight-line homotopy within the original simplex gives a strong deformation retraction onto $|L_\sigma|$. In particular its homology is finitely generated in every degree.
+
+On these locally contractible spaces constant-sheaf cohomology agrees naturally with singular cohomology \cite[Theorem~1.2]{Petersen}. The long exact cohomology sequence with supports computes the asserted stalks on taking the direct limit. When the complement is empty, all constants on the contractible neighbourhood are supported on $Y$. When it is nonempty, restriction of constants is injective and its cokernel is the reduced degree-zero cohomology. Higher degrees follow by the same exact sequence. The inverse system of based homotopy groups identifies with the group of the fixed link complement by the product coordinates.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-vsd-pair}]
+Fix $x$ and set $L=|L_\sigma|$. Local depth at least $n$ means precisely that $L$ is nonempty and $(n-2)$-connected. Indeed the neighbourhoods in Lemma~\ref{lem-vsd-transverse} are contractible with homotopy-equivalent inclusions on complements. Their relative homotopy is the shifted homotopy of $L$, with connectedness tested by the low degrees of the relative sequence. If a different basis of $(n-1)$-connected pairs exists, an inclusion between standard neighbourhoods which factors through such a pair induces zero in relative homotopy through degree $n-1$. As every standard neighbourhood contains such an intermediate pair and it contains a smaller standard neighbourhood, the stable relative groups vanish. The same factorization tests components. This agrees with \cite[Proposition~2.2]{Eyral}.
+
+Now $A_x^0=A_x^1=0$ detects that $L$ is nonempty and connected. Put $H_j=H_j(L;\Z)$. For $j>0$ the universal coefficient sequence is
+\[
+ 0\longrightarrow\Ext^1(H_{j-1},\Z)\longrightarrow H^j(L;\Z)
+ \longrightarrow\Hom(H_j,\Z)\longrightarrow0
+\]
+\cite[Theorem~3.2]{Hatcher}. If depth is at least $n$, Hurewicz gives $\widetilde H_j=0$ through degree $n-2$, and then $H^{n-1}(L;\Z)=\Hom(H_{n-1},\Z)$ is torsion-free. Lemma~\ref{lem-vsd-transverse} gives the required local assertions.
+
+Conversely assume $P^2_x=0$ and $A^i_x=0$ for $i<n$. The space $L$ is simply connected. When $n=3$ this suffices, and $H^2(L;\Z)$ is torsion-free since $H_1=0$. Suppose $n\ge4$. For $1\le j\le n-3$ the vanishings of $H^j$ and $H^{j+1}$ kill, respectively, the dual of $H_j$ and $\Ext^1(H_j,\Z)$. The structure theorem for finitely generated abelian groups gives $H_j=0$. The vanishing of $H^{n-2}$ leaves $H_{n-2}$ finite. Starting in degree two, apply Hurewicz successively until degree $n-2$ \cite[Theorem~4.32]{Hatcher}. The first possible homotopy group is $\pi_{n-2}(L)=H_{n-2}$.
+
+In degree $n-1$ the right term of universal coefficients is torsion-free, and the left term is finite. The left term therefore equals $\Tor H^{n-1}(L;\Z)$. Since $H_{n-2}$ is finite, the exact sequence $0\to\Z\to\Q\to\Q/\Z\to0$ identifies this left term naturally with $H_{n-2}^\vee$. This proves the displayed identification and the criterion since the character dual of a nonzero finite group is nonzero. Lemma~\ref{lem-vsd-transverse} also proves constancy on open simplices. Each component of $X$ is an open subcomplex with countably many vertices. Indeed the vertices reachable from one vertex by at most $k$ edges form a finite set for every $k$, by local finiteness, and every path component is generated by edge paths. Such a component is second countable, since open stars in all its iterated barycentric subdivisions give a countable basis. Eyral's Theorem~2.4 \cite[p.~828]{Eyral} applies on each component and yields the global bound.
+\end{proof}
+
+\begin{remark}\label{rem-vsd-epi}
+The endpoint in SGA~2, XIII, \S6, immediately after Definition~1 \cite[p.~155]{SGA}, needs a correction. For a pair of connectivity $n-1$ the map from the homotopy of the complement to the homotopy of the ambient space is surjective in degree $n-1$ and an isomorphism in lower degrees. This follows from the relative homotopy sequence. The injectivity printed there fails already for $X=\mathbf R^n$, $Y=\{0\}$, $n\ge3$. The sphere link gives depth $n$ and the endpoint map is $\Z\to0$.
+\end{remark}
+
+\section{Two computations of the obstruction}
+We compute first the analytic example in the note on Conjecture~A and then a smaller simplicial model.
+
+\begin{proof}[Proof of Theorem~\ref{thm-vsd-brieskorn}]
+Write $m=N-1$ and let $L$ be the link of the origin. The singularity is isolated since its partial derivatives have only the origin as a common zero. Scaling the coordinates by $(r^3,r^2,\ldots,r^2)$ for $r>0$ multiplies the defining polynomial by $r^6$. Every orbit in the punctured hypersurface meets a fixed sphere exactly once, since its norm increases strictly from zero to infinity. The intersection point varies continuously by strict monotonicity, or the implicit function theorem. This identifies the local pair with the cone pair on $L$. Milnor's Theorem~5.2 \cite[p.~45]{Milnor} gives $(m-2)$-connectivity of $L$.
+
+Let $h$ be monodromy acting on the integral middle homology of the Milnor fibre. The Wang sequence, Alexander duality in the ambient sphere and Poincar\'e duality on the oriented link identify
+\[
+ H_{m-1}(L;\Z)\simeq H^m(L;\Z)\simeq\operatorname{coker}(1-h)
+\]
+as in \cite[Lemma~8.4 and proof of Theorem~8.5, pp.~67--68]{Milnor}. By the Brieskorn--Pham description \cite[Theorem~9.1, Lemma~9.2 and its sequel, pp.~72--75]{Milnor}, the lattice of $h$ is the tensor product of reduced degree-zero homology of one two-point set and $m$ three-point sets. The action rotates each of the sets. Thus $h^3=-1$, because the two-point rotation acts as $-1$ and every three-point rotation has cube one. The cokernel of $1-h$ is consequently killed by two.
+
+Let $\zeta$ be a primitive complex cube root of unity. On the complexified lattice the eigenvalues are $-\zeta^{\epsilon_1+\cdots+\epsilon_m}$ for $\epsilon_j\in\{1,2\}$. The number of tuples of sum zero modulo three is
+\[
+ \frac13\sum_{j=0}^2(\zeta^j+\zeta^{2j})^m
+      =\frac{2^m+2(-1)^m}{3}=a_N .
+\]
+Each such tuple contributes a factor two to $\det(1-h)$. The other tuples occur in conjugate pairs, each contributing $(1+\zeta)(1+\zeta^2)=1$. The determinant is $2^{a_N}$, so the finite cokernel is $(\Z/2)^{a_N}$. Hurewicz identifies $\pi_{m-1}(L)$ with $H_{m-1}(L;\Z)$, and universal coefficients give $\widetilde H^j(L;\Z)=0$ for $j\le m-1$, including degree $m-1$ because its homology is finite. Contractibility of the cone and the deformation retraction of the puncture onto $L$ shift cohomology and homotopy as in Lemma~\ref{lem-vsd-transverse}. In particular $a_N>0$ since $m\ge3$.
+\end{proof}
+
+\begin{example}\label{ex-vsd-six}
+There is a nine-vertex four-dimensional cone $X$ with vertex $v$ such that $A_v^i=0$ for $i<4$, $A_v^4=\Z/2$, $P_v^2=0$, and $P_v^3=\Z/2$.
+\end{example}
+\begin{proof}
+Use the six-vertex triangulation $P$ of $\mathbf{RP}^2$ with triangles
+\[
+ 123,124,135,146,156,236,245,256,345,346
+\]
+\cite[slides 3 and 6]{Balagopalan}. Take its suspension $L$ and cone off $L$ with $v$. The cellular computation for $\mathbf{RP}^2$ gives $\widetilde H_1(P;\Z)=\Z/2$ and all its other reduced homology vanishes \cite[Example~2.42]{Hatcher}. The suspension is covered by two contractible open sets with path-connected intersection homotopy equivalent to $P$. Van Kampen gives simple connectivity, and Mayer--Vietoris shifts the homology up one degree \cite[Theorem~1.20 and \S2.2]{Hatcher}. Hurewicz in degree two and universal coefficients in degrees two and three give the assertion by Lemma~\ref{lem-vsd-transverse}.
+\end{proof}
+
+\section{The finiteness question in the same expos\'e}\label{sec-vsd-algebra}
+The coherent cohomology question in SGA~2, XIII, Conjecture~1.1 concerns $\Hom_A(A/I,H^j_I(M))$ for a finite module over a Noetherian ring. Hartshorne disproved finite generation with $A=k[x,y][[u,v]]$, $I=(u,v)$ and $M=A/(xu+yv)$ \cite[\S3, pp.~149--151]{Hartshorne}. For $R=k[u,v,x,y]/(ux-vy)$, Singh explicitly gives the corresponding polynomial example, including generators for the infinite-dimensional socle \cite[\S1, p.~2 of the author version]{Singh}. In $R_{uv}/(R_u+R_v)$ his classes are represented by $x^n/(uv^{n+1})$, $n\ge0$, after changing variable names and using $ux=vy$. These are precisely the classes of \cite[Proposition~7.1]{Earlier}. Hochster and Yao give the related completed-ring monomial proof \cite[Example~5.1]{HY}. Grothendieck's positive parafactoriality theorem for local complete intersections of dimension at least four is SGA~2, XI, Theorem~3.13(ii) \cite{SGA}.
+
+\begin{remark}[Grothendieck's quotient example]\label{rem-vsd-regularpair}
+Grothendieck distinguishes the finiteness of the annihilator by $I$ from stability under quotients \cite[XIII, following Conjecture~1.1]{SGA}. For one generator his Montpellier manuscript gives the construction with a regular pair \cite[cote~31, scans~011, 013, 015, 017]{Groth31}. Michel Hua's project describes his pushout and its successive quotients, and records the order of the manuscript leaves as $10,14,12,16$ (finding \texttt{31-torsion-module-leaves-out-of-order}) \cite[folios~10--16]{Hua}. The following realization gives all the annihilator layers in a single module.
+
+Let $A$ be a commutative ring, let $f$ be regular on $A$, and let $g$ be regular modulo $f$. Put $B=A/(f)$ and assume $C=A/(f,g)\ne0$. In $A_f/A$ let $M$ be generated by
+\[
+        e_j=g^{j-1}f^{-j}\bmod A\qquad(j\ge1),
+        \quad E_j=Ae_1+\cdots+Ae_j,\quad E_0=0.
+\]
+A presentation of $M$ has generators $e_j$ and relations $fe_1=0$, $fe_{j+1}=ge_j$. Indeed, if a sum with highest index $j$ is zero in $A_f/A$, multiply by $f^j$ and reduce modulo $f$. Its last coefficient $b$ satisfies $bg^{j-1}\in fA$, hence $b\in fA$. Use the displayed relation to lower the index, and finish by induction. The same argument shows $E_j/E_{j-1}\simeq B$. If $j>r$ and a vector in $E_j$ has highest coefficient nonzero modulo $f$, multiplication by $f^r$ sends this coefficient to its product with $g^r$ in $E_{j-r}/E_{j-r-1}$, which is nonzero. Therefore $(0:_M f^r)=E_r$. Reducing the presentation modulo $f$ gives
+\[
+                M/fM\simeq\bigoplus_{j\ge1}C .
+\]
+Thus $\Hom_A(B,M)=E_1\simeq B$, but $\Hom_A(B,M/fM)=M/fM$ is infinitely generated. In fact $\Ext_A^1(B,M)=M/fM$ by the two-term free resolution of $B$. So this module tests the original Hom condition and already fails the stronger Ext condition of Hartshorne. At a finite stage the same presentation gives $E_j/fE_j=B\oplus C^{j-1}$. Number the summands in decreasing order of index. Passage from $E_j$ to $E_{j+1}$ then inserts a zero first coordinate and reduces the old $B$-coordinate modulo $g$. Further reduction of $E_j/fE_j$ modulo $g$ is $C^j$, correcting the index on scan~017. Each $E_j$ is finitely presented by the first $j$ relations, and $\operatorname{Supp}(M)\subset V(f)$ as every element is killed by some power of $f$.
+
+For $A=k[x,y]$ or $k[[x,y]]$, take $f=x$, $g=y$. Then $B=k[y]$ or $k[[y]]$ respectively. The $e_j$ give a $B$-basis of $M$. Indeed, a coefficient $a$ equals its reduction in $B$ plus a multiple of $x$, and each factor $x$ lowers the index. A relation over $B$ would have last coefficient in $B\cap xA=0$ by the presentation proof. On replacing $e_j$ by $(-1)^{j-1}e_j$, multiplication by $x$ is the backward shift with coefficient $-y$. A power series in $x$ acts by a finite sum on each vector since this shift is locally nilpotent.
+\end{remark}
+
+\section*{Scope and checks}
+The local obstruction is completely determined for the polyhedral pairs of Theorem~\ref{thm-vsd-pair}. Outside this class a shrinking system of complements need not stabilize, and the homology groups of a link need not be finitely generated. The argument makes no inference in that setting. The finite checks rebuilt the boundary matrices of the triangulated example and the cyclic permutation actions on the vanishing homology for several small values of $N$. A disk in place of the projective plane and a change of the two-point rotation test the prediction of torsion on controls.
+
+\section*{Method}
+\emph{Who proved and wrote what.} GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 29 November 2026, produced the earlier mathematics and text. Claude Opus~5.5 (Anthropic, effort max, 30 November 2026) checked that version. GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 1 December 2026, produced the antecedent revision, with a separate reconstruction and referee reading.
+
+\emph{Checks.} On 2 December 2026, separate instances of GPT-6 Astra (OpenAI), ChatGPT Pro mode reconstructed both main theorems from their statements, checked every proof and its primary dependencies, and reran the finite boundary and monodromy calculations with false controls.
+
+\emph{Sources.} The source review restores Singh's credit and distinguishes the published version sequence. Hamm and L\^e's exact example and theorem locators were checked through the annotated SGA~2; their full chapter was not accessible.
+
+\emph{Computations, and the later example.} The finite computations check the indicated examples and signs, while the arguments in the paper prove the unrestricted statements. On 3 December 2026, a further instance of GPT-6 Astra (OpenAI), ChatGPT Pro mode reconstructed the fractional-module example from its statement and checked its annihilators, quotient and Ext calculation.
+
+\emph{The rewrite of 5 December, and records.} On 5 December 2026 Claude Fable~5.2 (Anthropic) at effort max rewrote the abstract, the opening of Section~1 and this note, and Claude Opus~5.5 (Anthropic) at effort max checked the new sentences against the statements; no statement or proof was changed. No human has checked this text. Our text is dedicated to the public domain under CC0~1.0. Calculations and check records accompany the \href{\workbenchurl}{workbench} and its \href{\recordurl}{permanent records}.
+
+\begin{thebibliography}{99}
+\bibitem{Balagopalan} S.~Balagopalan, \emph{Small triangulations of projective spaces}, lecture slides, 18 June 2018, \href{https://www.maths.tcd.ie/~hmigca-18/slides/SoniaCGA.pdf}{slides 3 and 6}.
+\bibitem{BG} C.~P.~Boyer and K.~Galicki, Sasakian geometry, hypersurface singularities, and Einstein metrics, \emph{Rend. Circ. Mat. Palermo} (2), Suppl.~75 (2005), 57--87. \href{https://dml.cz/dmlcz/701743}{Example~71}.
+\bibitem{Eyral} C.~Eyral, Profondeur homotopique et conjecture de Grothendieck, \emph{Ann. Sci. \'Ecole Norm. Sup.} (4) \textbf{33} (2000), 823--836. \href{https://doi.org/10.1016/S0012-9593(00)01054-5}{doi:10.1016/S0012-9593(00)01054-5}.
+\bibitem{SGA} A.~Grothendieck, \emph{Cohomologie locale des faisceaux cohérents et théorèmes de Lefschetz locaux et globaux}, SGA~2, annotated edition, Documents Mathématiques~4, SMF, 2005. \href{https://arxiv.org/abs/math/0511279}{arXiv:math/0511279}.
+\bibitem{Groth31} A.~Grothendieck, \emph{Montpellier manuscripts}, undated, \href{https://grothendieck.umontpellier.fr/31.pdf}{cote~31}, folios 10, 12, 14, 16.
+\bibitem{HL} H.~A.~Hamm and L\^e D\~ung Tr\'ang, Rectified homotopical depth and Grothendieck conjectures, \emph{The Grothendieck Festschrift}, II, Progr. Math.~87, Birkhäuser, 1990, 311--351. \href{https://doi.org/10.1007/978-0-8176-4575-5_7}{doi:10.1007/978-0-8176-4575-5\_7}.
+\bibitem{Hartshorne} R.~Hartshorne, Affine duality and cofiniteness, \emph{Invent. Math.} \textbf{9} (1970), 145--164.
+\bibitem{Hatcher} A.~Hatcher, \emph{Algebraic Topology}, Cambridge University Press, 2002. \href{https://pi.math.cornell.edu/~hatcher/AT/AT.pdf}{Author's edition}.
+\bibitem{HY} M.~Hochster and Y.~Yao, Local cohomology with support in a parameter ideal, \emph{J. Pure Appl. Algebra} \textbf{217} (2013), 664--671, Example~5.1.
+\bibitem{Hua} M.~Hua's project, Modernized reading of Montpellier cote~31 (2026), \href{https://github.com/Commutator-IO/grothendieck-project/blob/8ec8a2dcf4e140e9dca596a14f1f900bcc697d23/transcripts/31/31.modern.tex}{folios~10--16}.
+\bibitem{Milnor} J.~Milnor, \emph{Singular Points of Complex Hypersurfaces}, Annals of Mathematics Studies~61, Princeton University Press, 1968.
+\bibitem{Petersen} D.~Petersen, A remark on singular cohomology and sheaf cohomology, \emph{Math. Scand.} \textbf{128} (2022), 229--238, Theorem~1.2. \href{https://arxiv.org/abs/2102.06927}{arXiv:2102.06927}.
+\bibitem{Singh} A.~K.~Singh, Associated primes of local cohomology modules, \emph{Proceedings of the 48th Algebra Symposium}, Nagoya University, 2003, 133--145. Expanded \href{https://arxiv.org/abs/math/0406356}{author's version, arXiv:math/0406356}.
+\bibitem{Earlier} \emph{Grothendieck's SGA~2 questions on local cohomology and homotopical depth}, \href{https://hexagonmath.org/2611.01476}{hexagon:2611.01476}, versions~1--2 (2026), Theorems A and B, Proposition~7.1.
+\end{thebibliography}
+\end{document}
