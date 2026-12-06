@@ -1,0 +1,1417 @@
+% Original exposition and mathematical formulations, CC0-1.0.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=27mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,array,enumitem}
+\usepackage[authoryear,round]{natbib}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Riemann's xi function as a Fredholm determinant}
+\fancyhead[R]{\small Version 2}
+\fancyfoot[C]{\thepage}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{0.25em}
+\setlist{nosep}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Sone}{\mathcal S_1}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\HS}{\mathrm{HS}}
+\newcommand{\qdet}{\operatorname{qdet}}
+\newcommand{\rconv}{\operatorname{rconv}}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\newcommand{\originalsourceurl}{https://github.com/homeowmorphism/riemann-hypothesis-original/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src}
+\title{Riemann's xi function as a Fredholm determinant:\\
+positive operators, arithmetic kernels and Alp\"oge's period identities\thanks{AI-produced. The results were found,
+proved and first written by runs of GPT-6 Astra (OpenAI), ChatGPT Pro mode; this version, which joins two earlier
+papers, was rewritten in full by Claude Opus~5.5 (Anthropic) at effort max. The closing section says who proved,
+wrote and checked what. No human has checked this text. To the extent that any rights exist in it, they are
+dedicated to the public domain under CC0~1.0.}}
+\author{}
+\date{Version 2, 6 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Alp\"oge's theorem of November 2026, announced with Claude, puts every nontrivial zero of $\zeta$, and every zero in
+the critical strip of every Dirichlet $L$-function, on the critical line. We determine what this gives for positive
+trace-class operators with Riemann's xi function as Fredholm determinant, and what the operators furnished by
+Alp\"oge's period identities can and cannot do. The zeros give diagonal operators $B$ and $C$ with
+$\det(I-wB)=\Xi(\sqrt w)/\Xi(0)$ and $\det(I-s(1-s)C)=2\xi(s)$, now positive, and Li's coefficients are traces of
+explicit polynomials in $C$. A kernel built from the primes is positive definite, and its Fourier atoms recover the
+zeros with their integer multiplicities, which its cyclic representation loses. For finite weighted families of
+completed $L$-functions we give the integrality criterion for an ordinary determinant, with a halving at the centre.
+The period identities give positive finite frame operators, a positive Berezin kernel and Bessel convolution
+projections that realize any summable spectrum; but a positive prime-weighted operator with the correct trace has
+the wrong zeros, the signed Gram scalar is not a positive kernel, and the natural boost action is mixing. Produced
+by GPT-6 Astra (OpenAI, ChatGPT Pro mode) and rewritten by Claude Opus~5.5 (Anthropic) at effort max; no human has
+checked it.
+\end{abstract}
+
+\section{Introduction}
+
+\subsection{The question}
+
+The idea associated with Hilbert and P\'olya, that the zeros of $\zeta$ might be the eigenvalues of a self-adjoint
+operator, changes character once the location of the zeros is a theorem. One can then ask which positive
+trace-class operators have the normalized xi function as their Fredholm determinant, which natural constructions
+produce such operators, and what an operator of this kind carries beyond its spectrum. This paper answers these
+questions for two families of constructions. The first is built directly from the zeros and from the primes
+(Part~I). The second comes from the identities in Alp\"oge's formal proof that produce positive operators: signed
+Gram determinants, Bessel factorizations and convolution projections (Part~II). Throughout, three objects must be
+kept apart: a determinant, a positive operator and a cyclic representation. None of them determines the other two
+without further information, and several of our results are precise instances of that.
+
+The setting is Grothendieck's theory of Fredholm determinants of trace-class operators, which relates such
+determinants to entire functions of small order; his undated notes on it (Montpellier archive, cote~1) also contain
+the statements clarified in Section~\ref{sec-notes}. The determinant theory and the trace formula we use are those of
+\citet{Groth1956Fredholm} and \citet{Simon1977}, as assembled in the companion paper hexagon:2611.01497 on Lidskii's
+trace formula. Determinants are written $\det(I-wT)$ and eigenvalues are counted with algebraic multiplicity.
+
+\subsection{The xi operators and the arithmetic kernel}
+
+Put
+\[
+ \xi(s)=\tfrac12s(s-1)\pi^{-s/2}\Gamma(s/2)\zeta(s),\qquad\Xi(t)=\xi(\tfrac12+it),\qquad G(w)=\frac{\Xi(\sqrt w)}{\Xi(0)}.
+\]
+Since $\Xi$ is even, $G$ is entire. We use Alp\"oge's theorem as a known input, in the form stated in
+Section~\ref{sec-inputs}; no simplicity of zeros is assumed anywhere.
+
+\begin{maintheorem}[The two xi determinants]\label{thm-xi}
+Enumerate the positive zeros $\gamma_j>0$ of $\Xi$, each repeated according to its multiplicity. On $\ell^2(J)$ let
+$Be_j=\gamma_j^{-2}e_j$ and $C=B(I+B/4)^{-1}$. Both operators are positive, injective and trace class, and
+\begin{equation}\label{eq-two-determinants}
+ \det(I-wB)=G(w),\qquad\det(I-s(1-s)C)=2\xi(s).
+\end{equation}
+The inverse defining $C$ exists, every eigenvalue of $C$ lies in $(0,4)$, and $C$ and $4I-C$ have strictly positive
+quadratic forms on nonzero vectors. The point $0$ lies in the spectrum of $B$ and of $C$; neither is bounded below by
+a positive multiple of the identity. Historically $B\geq0$ and $0\leq C\leq4I$ were each equivalent to the Riemann
+hypothesis; the zero-location theorem now establishes both. Away from the zeros of $\xi$,
+\begin{equation}\label{eq-xi-resolvent}
+ \frac{\xi'(s)}{\xi(s)}=(2s-1)\Tr\bigl(C(I-s(1-s)C)^{-1}\bigr).
+\end{equation}
+Every trace-class operator with determinant $G$ has the power traces of $B$, but it need not be positive. There is
+also a realization of $B$ on $L^2(0,1)$ with the continuous kernel $2\sum_{j\geq1}\gamma_j^{-2}\sin(\pi jx)\sin(\pi jy)$.
+\end{maintheorem}
+
+The product behind the second determinant is classical: \citet[equations~(2)--(4)]{Voros2006} writes exactly the
+normalized product in the variable $s(1-s)$. What Theorem~\ref{thm-xi} adds is the operator realization and the
+scope of its positivity: a diagonal operator built from the zeros is not an independent arithmetic proof that its
+spectrum is positive. In the same terms, Li's coefficients $\lambda_n$ are traces of explicit polynomials in $C$,
+$\lambda_n=\Tr\bigl(2I-2T_n(I-C/2)\bigr)$ with $T_n$ the Chebyshev polynomial (Proposition~\ref{prop-li}).
+
+The primes enter through a kernel. Let $\Lambda$ be the von Mangoldt function and $\gamma_E$ Euler's constant, and for
+$X\geq1$ put
+\begin{align}
+ G_\zeta(X)&=\sum_{n\leq X}\Lambda(n)(X/n-1)-X\log X+(1+\gamma_E)X,\label{eq-prime-ramp}\\
+ b(X)&=\log(2\pi)-\sum_{n\geq1}\frac{X^{-2n}}{2n(2n+1)},\label{eq-b}\\
+ k(t)&=e^{-|t|/2}\bigl\{G_\zeta(e^{|t|})-b(e^{|t|})\bigr\}.\label{eq-kernel}
+\end{align}
+A function $k$ is positive definite if $\sum_{i,j}\overline{c_i}c_jk(t_j-t_i)\geq0$ for all finite choices of
+complex $c_i$ and real $t_i$.
+
+\begin{maintheorem}[The arithmetic kernel and full multiplicities]\label{thm-kernel}
+The function $k$ is continuous, real, even, bounded and positive definite. Its unique finite positive Fourier measure
+is
+\[
+ \mu_K=\sum_{\gamma>0}\frac{m_\gamma}{\gamma^2+1/4}(\delta_\gamma+\delta_{-\gamma}),
+\]
+where $\gamma$ runs through the distinct positive ordinates and $m_\gamma$ is the multiplicity of $1/2+i\gamma$. For
+every real $\lambda$ the limit
+$a_K(\lambda)=\lim_{T\to\infty}\frac1{2T}\int_{-T}^Tk(t)e^{-i\lambda t}\,dt$ exists and equals $\mu_K(\{\lambda\})$.
+So $\Gamma_K=\{\lambda>0:a_K(\lambda)>0\}$ and $m_K(\lambda)=(\lambda^2+1/4)a_K(\lambda)$ recover the ordinates and
+their positive integer multiplicities from the primes. On $H_K=\bigoplus_{\lambda\in\Gamma_K}\mathbb C^{m_K(\lambda)}$
+let $A_K$ be maximal multiplication by $\lambda$, $B_K=A_K^{-2}$ and $C_K=(A_K^2+1/4)^{-1}$. Then
+\[
+ \Tr C_K=\tfrac12k(0)=1+\tfrac12\gamma_E-\tfrac12\log(4\pi),\qquad k(t)=2\Tr(C_K\cos(tA_K)),
+\]
+and $B_K,C_K$ have the determinants~\eqref{eq-two-determinants}. By contrast, the cyclic representation of $k$ has one
+dimension per distinct signed atom, and the determinant of the inverse square of its positive-frequency generator is
+$G$ if and only if all zeros are simple, which is not asserted. Finally $k$ does not tend to zero at infinity.
+Boundedness and positive definiteness of $k$ were each classical criteria for the Riemann hypothesis and are now
+established properties.
+\end{maintheorem}
+
+The explicit formula behind this theorem is Ramar\'e's corrected Lemma~2.1 \citep{Ramare2013,RamareCorr}. Positivity
+criteria for arithmetic kernels have a substantial literature: Suzuki's screw function uses the increment kernel of
+an integrated function with weights $\gamma^{-2}$, and his Theorems~1.2, 1.6 and~1.7 give positivity, boundedness and
+sign criteria \citep{Suzuki2023}; his Weil-form Hilbert space gives a further comparison
+\citep[Theorem~1.1]{SuzukiWeil}. Our kernel is stationary and has weights $(\gamma^2+1/4)^{-1}$. We claim no priority
+for expressing the Riemann hypothesis as positivity. The step that needs care, and the reason for the theorem, is
+the passage from the mass of an atom to the integer multiplicity that an ordinary determinant requires.
+
+For finite families of completed $L$-functions with positive rational weights, Theorem~\ref{thm-families}
+(Section~\ref{sec-families}) gives the exact condition under which the weighted logarithmic derivative is that of an
+ordinary trace-class determinant in the variable $s(1-s)$: integrality of the weighted orders, with the order at the
+central point halved by the ramification of $s\mapsto s(1-s)$. Two obstructions (Theorem~\ref{thm-obstructions},
+Section~\ref{sec-obstructions}) show what positivity and a correct trace cannot do: $\Xi(t)$ is not a determinant in
+the linear variable $t$, and the positive operators $A(s)=\sum_n\Lambda(n)n^{-s}P_n$ built from the primes, whose trace
+is $-\zeta'(s)/\zeta(s)$, have determinants with the wrong zeros. The first obstruction is the divergence of
+$\sum|\gamma|^{-1}$ in the linear variable. The second is more pointed:
+positive prime weights and the correct first trace do not give the right spectral multiplicities, because the zeros
+of the prime determinant grow like $\sqrt{R\log R}$ while those of $G$ grow like $\sqrt R\log R$. Both follow from the
+Riemann--von Mangoldt count alone.
+
+\subsection{Alp\"oge's period identities}
+
+Alp\"oge's formal development contains several identities that produce positive operators or positive scalars. Part~II
+determines what each of them gives, in Theorems~\ref{thm-paths}--\ref{thm-boost}:
+\begin{itemize}
+\item weighted quadratic path sums over finite fields are moments $a^*A^{k-1}a$ of a weighted Fourier matrix, with a
+sharp error bound, a corrected bound over cyclic rings, and a small example in which the matrix is not even normal
+(Theorem~\ref{thm-paths});
+\item the signed Gram scalar of the source is nonnegative and is the squared norm of an explicit projection, but as a
+kernel it is neither positive definite nor conditionally negative definite (Theorem~\ref{thm-gram});
+\item after normalization it becomes the Berezin kernel, which is positive definite, and every finite measure on the
+ball gives a positive trace-class operator with an explicit Fredholm series (Theorem~\ref{thm-berezin});
+\item finite sums of period operators converge in trace norm exactly when their traces are bounded
+(Theorem~\ref{thm-frames});
+\item granted the source's Bessel identities, one fixed convolution space realizes every summable diagonal spectrum,
+in particular the xi spectrum of Theorem~\ref{thm-xi} (Theorem~\ref{thm-convolution});
+\item the natural boost action on that space is mixing, so no compact operator realizing the xi determinant there
+commutes with it, and the arithmetic flow of Theorem~\ref{thm-kernel} cannot be a coefficient of it
+(Theorem~\ref{thm-boost}).
+\end{itemize}
+None of these identifies a positive operator with determinant $G$ without further arithmetic input, and
+Section~\ref{sec-open} states exactly what would be needed.
+
+\subsection{How the proofs go}
+
+Squaring the variable halves the order of $\Xi$; the zero count makes $\sum\gamma_j^{-2}$ finite, and the genus-zero
+theorem gives the product, hence $\det(I-wB)=G(w)$. Passing from $t^2$ to $s(1-s)$ fixes the normalization at $s=0$,
+replaces $\gamma^{-2}$ by $(\gamma^2+1/4)^{-1}$ and produces the factor $2s-1$ in~\eqref{eq-xi-resolvent}. On the
+arithmetic side, the corrected explicit formula writes $k$ as a sum over zeros, which on the critical line is the
+Fourier transform of a finite positive atomic measure; conversely, boundedness of $k$ gives a square-root bound for
+the prime ramp, and Landau's theorem on Laplace transforms of nonnegative functions turns a one-sided bound into a
+zero-free half-plane. Fourier averaging reads off each atom's mass, and the mass times $\gamma^2+1/4$ is a multiplicity;
+the dimension of the cyclic frequency space would lose it. For weighted families, a common denominator gives a
+reflection-invariant product, which descends through $s(1-s)$; away from the centre the quotient identifies two zeros
+without changing their order, while at the centre the quadratic local parameter halves it.
+
+In Part~II the recurring mechanism is a Gram matrix: a finite sum of rank-one operators $a_ja_j^*$ has the
+determinant of the Gram matrix $[\langle a_i,a_j\rangle]$, whose minors are squared norms of wedges. Convergence of
+infinite sums then needs exactly summable traces in one Hilbert space, which the Bessel identities provide for one
+representation. The boost obstruction is the decay of matrix coefficients in the source's representation hypotheses,
+set against the fact (Theorem~\ref{thm-kernel}) that the arithmetic kernel does not decay.
+
+\section{Conventions and inputs}\label{sec-inputs}
+
+Hilbert spaces are complex, with inner products conjugate-linear in the first variable. A positive operator is
+bounded, self-adjoint and nonnegative; $\Sone$ is the trace-class ideal with $\|T\|_1=\Tr|T|$; and $aa^*$ denotes the
+rank-one operator $v\mapsto\langle a,v\rangle a$. A kernel $K$ is positive definite if every finite matrix
+$[K(x_i,x_j)]$ is positive semidefinite, and a real symmetric kernel is conditionally negative semidefinite if
+$\sum_{i,j}c_ic_jK(x_i,x_j)\leq0$ whenever the real $c_i$ sum to zero.
+
+We use the classical facts that $\xi$ is entire of order one, $\xi(s)=\xi(1-s)$, $\xi(0)=\xi(1)=1/2$, its zeros lie in
+$0<\Re s<1$, it has no real zero, and
+\begin{equation}\label{eq-zero-count}
+ N(T):=\sum_{\substack{\xi(\rho)=0\\0<\Im\rho\leq T}}\ord_\rho\xi=\frac T{2\pi}\log\frac T{2\pi}-\frac T{2\pi}+O(\log T).
+\end{equation}
+The entire-function and product facts are \citet[\S\S2.11--2.12, pp.~28--31]{Titchmarsh1986}, the count is Theorem~9.4,
+equations (9.4.2)--(9.4.4), pp.~214--215, and the nonvanishing on the boundary of the strip also follows from
+\citet[Theorems~3.8, 3.10 and~3.11]{KedlayaANT}. None of these assumes the Riemann hypothesis or simple zeros.
+
+\emph{The zero-location theorem.} Alp\"oge's theorem, announced with Claude on 20 November 2026, states that every
+nontrivial zero of $\zeta$ lies on the critical line and that every zero in $0<\Re s<1$ of every Dirichlet $L$-function
+does too. The public statements are \texttt{riemannHypothesis}, \texttt{LFunction\_ne\_zero\_of\_half\_lt\_re} and
+\texttt{LFunction\_eq\_zero\_re}, the last two for every positive modulus and every character, imprimitive ones
+included \citep{Alpoge2026Announcement,Sutherland2026OriginalRH,Rubinstein2026OriginalGRH}. The Lean FRO and the Mathlib
+Initiative report a check of the exported proof with independent kernels \citep{LeanCertification2026}. We use the
+theorem as a known input and rerun no formal verification. It gives nothing about simplicity of zeros, or about zero
+location for general Hecke, Artin or automorphic $L$-functions. Where we record the historical equivalences with the
+Riemann hypothesis, it is to show where the theorem is used.
+
+\part*{Part I. The zeros and the primes}
+
+\section{The xi operators and Li's coefficients}\label{sec-xi}
+
+\begin{proof}[Proof of Theorem~\ref{thm-xi}]
+Write a zero of $\xi$ as $\rho=\beta+i\tau$ and put $\gamma=(\rho-1/2)/i=\tau+i(1/2-\beta)$, so $|\Im\gamma|<1/2$ and
+$\rho\mapsto1-\rho$ corresponds to $\gamma\mapsto-\gamma$. There is no zero at $\gamma=0$, since $\zeta(1/2)=\eta(1/2)/
+(1-\sqrt2)<0$, the alternating series $\eta(1/2)$ being positive. The zero-location theorem makes every $\gamma$ real,
+and we take the positive member of each pair. On dyadic height ranges~\eqref{eq-zero-count} gives $O(2^k(k+1))$ zeros
+with $|\gamma|\gg2^k$, so $\sum_j\gamma_j^{-2}<\infty$, and $B$ is normal and trace class.
+
+Evenness of $\Xi$ makes $G$ entire of order at most $1/2$ with $G(0)=1$; its zeros are the $\gamma_j^2$ with the listed
+multiplicities, because $t\mapsto t^2$ is unramified at each nonzero $\gamma_j$. So $G$ has minimal exponential type and
+summable reciprocal zeros, and the genus-zero theorem \citep[Theorem~4.1, pp.~257--258]{Simon1977} gives
+$G(w)=\prod_j(1-w/\gamma_j^2)$, which is $\det(I-wB)$ by the Fredholm product theorem (Lidskii's theorem; see
+hexagon:2611.01497). In the sine basis $\phi_j(x)=\sqrt2\sin(\pi jx)$ of $L^2(0,1)$, the series
+$K(x,y)=\sum_j\gamma_j^{-2}\phi_j(x)\phi_j(y)$ converges absolutely and uniformly because $|\phi_j|\leq\sqrt2$, so it can
+be integrated termwise against $f\in L^2(0,1)$, and the integral operator is the unitary image of $B$.
+
+No entry of $I+B/4$ vanishes, since that would need $\gamma=\pm i/2$, a zero of $\xi$ at $0$ or $1$; the entries tend to
+$1$, so the inverse is bounded and $Ce_j=(\gamma_j^2+1/4)^{-1}e_j=[\rho_j(1-\rho_j)]^{-1}e_j$ is normal and trace
+class. With $v=s(1-s)$, multiplicativity of Fredholm determinants gives
+\[
+ \det(I-vC)=\frac{\det(I+(s-1/2)^2B)}{\det(I+B/4)}=\frac{\xi(s)}{\xi(0)}=2\xi(s),
+\]
+and the logarithmic derivative of the locally normally convergent product is~\eqref{eq-xi-resolvent}.
+
+For the equivalences: $B\geq0$ means each $\gamma_j^{-2}$ is positive real, that is, each $\gamma_j$ is real. If
+$0\leq C\leq4I$, each eigenvalue $c=[\rho(1-\rho)]^{-1}$ is real with $c^{-1}\geq1/4$; since $\Im\rho(1-\rho)=\tau(1-2\beta)$
+and $\tau\neq0$ for a nonreal zero, this forces $\beta=1/2$; conversely the critical line gives
+$c=(\tau^2+1/4)^{-1}\in(0,4)$. The eigenvalues of $B$ and $C$ are nonzero, positive by the theorem, and tend to zero by
+\eqref{eq-zero-count}; so both operators are injective, not bounded below, and have $0$ in their spectrum, and all
+eigenvalues of $C$ being below $4$ makes both quadratic forms strictly positive.
+
+For $|w|$ small every $T\in\Sone$ has $\log\det(I-wT)=-\sum_nw^n\Tr(T^n)/n$, so operators with determinant $G$ share
+the power traces $\sum_j\gamma_j^{-2n}$ of $B$. Positivity does not follow: with $N=\left(\begin{smallmatrix}0&1\\0&0
+\end{smallmatrix}\right)$, the operator $B\oplus N$ has the same determinant and traces and is not self-adjoint.
+\end{proof}
+
+\begin{proposition}[Li's coefficients as traces]\label{prop-li}
+For $n\geq1$ let $\lambda_n=\frac1{(n-1)!}\frac{d^n}{ds^n}\bigl(s^{n-1}\log\xi(s)\bigr)\big|_{s=1}$ and
+$P_n(x)=2-2T_n(1-x/2)$, with $T_n$ the Chebyshev polynomial of the first kind. Then
+$\lambda_n=\Tr P_n(C)=\Tr\bigl(2I-2T_n(I-C/2)\bigr)$, the trace of one trace-class operator (the two terms are not
+traced separately), and $P_n(C)\geq0$ and $\lambda_n>0$.
+\end{proposition}
+
+\begin{proof}
+We use the paired-zero formula for $\lambda_n$ of \citet[equations~(1), (7)--(9)]{Voros2006}. For a pair $\rho,1-\rho$
+put $q=1-1/\rho$ and $c=[\rho(1-\rho)]^{-1}$; the second zero contributes $q^{-1}$, $q+q^{-1}=2-c$, and
+$q^n+q^{-n}=2T_n((q+q^{-1})/2)$, so the pair contributes $P_n(c)$. Since $P_n(0)=0$, $P_n(C)$ is trace class and the
+sum converges absolutely; simplicity is not used. By Theorem~\ref{thm-xi}, $0<c<4$, so $1-c/2\in[-1,1]$ where
+$|T_n|\leq1$, and every $P_n(c)\geq0$. Since $P_n'(0)=n^2>0$, $P_n(c)>0$ for small positive $c$, and infinitely many
+eigenvalues $c$ tend to zero; so the trace is positive.
+\end{proof}
+
+For example $\lambda_1=\Tr C$ and $\lambda_2=4\Tr C-\Tr C^2$, which shows why the vanishing constant term of $P_n$
+matters in infinite dimension. Positive power traces alone do not give positivity, even with real spectrum:
+
+\begin{example}\label{example-power-traces}
+$T=\operatorname{diag}(1,-1/2)$ on $\mathbb C^2$ is self-adjoint and not positive, yet $\Tr(T^n)=1+(-1/2)^n\geq1-2^{-n}>0$
+for all $n\geq1$. Its determinant $(1-w)(1+w/2)$ has the negative zero $w=-2$ besides $w=1$, while for $|w|<1$ its
+negative logarithm $\sum_n(1+(-1/2)^n)w^n/n$ has only positive coefficients. So a positive first singularity does not
+locate every zero, and coefficient signs supply none of the degree, weight and factorization hypotheses of a
+cohomological no-cancellation argument.
+\end{example}
+
+\section{The arithmetic cosine kernel}\label{sec-kernel}
+
+\begin{proposition}[The normalized explicit formula]\label{prop-explicit}
+With distinct zeros $\rho$ and multiplicities $N_\rho=\ord_\rho\xi$,
+\begin{align}
+ G_\zeta(X)&=b(X)+\sum_\rho\frac{N_\rho X^\rho}{\rho(1-\rho)}\quad(X\geq1),\label{eq-explicit-ramp}\\
+ k(t)&=\sum_\rho\frac{N_\rho e^{(\rho-1/2)t}}{\rho(1-\rho)}\quad(t\in\mathbb R),\label{eq-k-spectral}
+\end{align}
+both sums converging absolutely and locally uniformly. So $k$ is continuous, real and even, and
+\begin{equation}\label{eq-k0}
+ k(0)=2+\gamma_E-\log(4\pi)=2\Tr C=2\lambda_1.
+\end{equation}
+If $A$ is maximal diagonal multiplication by the possibly complex $\gamma_j$ of the proof of Theorem~\ref{thm-xi}, on
+$\{v:\sum_j|\gamma_j|^2|v_j|^2<\infty\}$, then $A$ is normal, $\cos(tA)$ is bounded for real $t$, and
+$k(t)=2\Tr(C\cos(tA))$, without using the zero-location theorem; equivalently
+$G_\zeta(X)=b(X)+2\sqrt X\Tr(C\cos(A\log X))$. Moreover $\log(4\pi)-1\leq b(X)<\log(2\pi)$, and by the zero-location
+theorem $|G_\zeta(X)-b(X)|\leq2\lambda_1\sqrt X$.
+\end{proposition}
+
+\begin{proof}
+With $\psi(X)=\sum_{n\leq X}\Lambda(n)$ and $\widetilde\psi(X)=\sum_{n\leq X}\Lambda(n)/n$ as in \citet[p.~113]{Ramare2013},
+the corrected Lemma~2.1 states, for $X>1$,
+\[
+ \widetilde\psi(X)=\log X-\gamma_E+\frac{\psi(X)-X}X-\sum_\rho\frac{N_\rho X^{\rho-1}}{\rho(\rho-1)}+\frac{B(X)}X,
+\]
+with $B(X)=\log(2\pi)+\tfrac12\log(1-X^{-2})+\tfrac12\bigl(X\log\frac{X+1}{X-1}-2\bigr)$. Expanding the logarithms in
+powers of $X^{-1}$ gives $B=b$. Multiplying by $X$ and subtracting $\psi(X)$ gives~\eqref{eq-explicit-ramp} with the
+signs of~\eqref{eq-prime-ramp}. The zero count gives $\sum_\rho N_\rho/|\rho(1-\rho)|<\infty$, and $0<\Re\rho<1$ gives
+absolute local uniform convergence on $X\geq1$; each ramp term is continuous at $X=n$ because its new term vanishes
+there, so the identity extends to $X=1$. Formula~\eqref{eq-k-spectral} follows for $t\geq0$, and reflection of the
+zeros gives it, and evenness, for $t<0$; conjugation symmetry makes $k$ real. Since
+$\sum_{n\geq1}\frac1{2n(2n+1)}=1-\log2$ (pair the terms of the alternating harmonic series), $b(1)=\log(4\pi)-1$, and
+$G_\zeta(1)=1+\gamma_E$ gives the first equality in~\eqref{eq-k0}; pairing the zeros at $t=0$ gives $2\Tr C$, and
+Proposition~\ref{prop-li} with $n=1$ gives the last.
+
+The same pairing gives $k(t)=2\Tr(C\cos(tA))$: since $|\Im\gamma_j|<1/2$, $|\cos(t\gamma_j)|\leq e^{|t|/2}$, so the
+diagonal cosine is bounded and its product with $C$ is trace class, with no self-adjointness needed. Testing the
+adjoint on coordinate vectors shows that $A^*$ is the diagonal $\overline\gamma_j$ on the same domain, so $A$ is closed
+and normal. The terms subtracted in~\eqref{eq-b} are positive and decrease in $X$, which gives the bounds on $b$. By
+the zero-location theorem $A$ is self-adjoint and $\|\cos(tA)\|\leq1$, so $|k(t)|\leq2\Tr C=2\lambda_1$, which is the
+square-root bound.
+\end{proof}
+
+\begin{proposition}[A one-sided criterion]\label{prop-one-sided}
+Let $0<\theta<1$. Either eventual inequality $G_\zeta(X)\geq-KX^\theta$ or $G_\zeta(X)\leq KX^\theta$, with a finite
+$K\geq0$, excludes every zero $\rho$ with $\Re\rho>\theta$.
+\end{proposition}
+
+\begin{proof}
+Termwise integration for $\Re s>1$, using that the $n$-th ramp has transform $n^{-s}/[s(s-1)]$, gives
+\begin{equation}\label{eq-ramp-mellin}
+ H(s):=\int_1^\infty G_\zeta(X)X^{-s-1}\,dX=-\frac{\zeta'(s)/\zeta(s)}{s(s-1)}-\frac1{(s-1)^2}+\frac{1+\gamma_E}{s-1};
+\end{equation}
+the bound $\Lambda(n)\leq\log n$ justifies the exchanges and gives $G_\zeta(X)=O(X\log^2(2X))$. The right side continues
+meromorphically to $\Re s>0$. At $s=1$, $-\zeta'/\zeta=(s-1)^{-1}-\gamma_E+O(s-1)$, so the double and simple poles cancel;
+there are no other real poles in $s>0$, since $\zeta$ has no zero on $(0,1)$ or $(1,\infty)$; and at a nonreal zero the
+residue is $N_\rho/[\rho(1-\rho)]\neq0$. Choose the sign so that $KX^\theta\pm G_\zeta(X)$ is eventually nonnegative,
+and add a bounded function of compact support to make it nonnegative on $[1,\infty)$. With $X=e^u$ its Mellin
+transform is the Laplace transform of a nonnegative locally bounded function, with continuation
+$K/(s-\theta)\pm H(s)+E(s)$, $E$ entire, and abscissa of convergence $\sigma_c\leq1$. A zero with real part
+$\beta>\theta$ would give a pole that the transform cannot be holomorphic at, so $\sigma_c\geq\beta>\theta$; but the
+continuation is holomorphic near the real point $\sigma_c$, contradicting the Pringsheim--Landau theorem that a finite
+real abscissa of convergence of a nonnegative Laplace transform is a singularity \citep[Lemma~2.5, p.~5]{PitukLandau}.
+The same principle for unsmoothed prime counts is explained by \citet[\S1, Lemma~1.1]{Rubinstein2026}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-kernel}]
+By the zero-location theorem, pairing the signed ordinates in~\eqref{eq-k-spectral} gives
+\begin{equation}\label{eq-cosine-measure}
+ k(t)=2\sum_{\gamma>0}\frac{m_\gamma\cos(\gamma t)}{\gamma^2+1/4}=\int_{\mathbb R}e^{ixt}\,d\mu_K(x),
+\end{equation}
+with $\mu_K$ finite and positive; its Fourier transform is bounded and positive definite, every Gram sum being the
+integral of $|\sum_jc_je^{ixt_j}|^2$. For the historical equivalences: positive definiteness gives $|k(t)|\leq k(0)$ from
+the $2\times2$ Gram matrix, hence boundedness; boundedness of $k$ and of $b$ gives $G_\zeta(X)=O(X^{1/2})$; and
+Proposition~\ref{prop-one-sided} with $\theta=1/2$ excludes zeros right of the critical line, reflection those to the
+left.
+
+Averaging~\eqref{eq-cosine-measure},
+$\frac1{2T}\int_{-T}^Tk(t)e^{-i\lambda t}\,dt=\int\frac{\sin(T(x-\lambda))}{T(x-\lambda)}\,d\mu_K(x)$, the quotient being
+$1$ at $x=\lambda$; the integrand is bounded by $1$ and tends to $\mathbf1_{\{\lambda\}}$, so dominated convergence gives
+$a_K(\lambda)=\mu_K(\{\lambda\})$. This also gives uniqueness among finite positive Fourier measures, with no assumption
+on continuous spectrum: another such measure has the same mass at every atom, and these masses already add up to its
+total mass $k(0)$. With $X=e^t$,
+\begin{equation}\label{eq-arithmetic-mass}
+ a_K(\lambda)=\lim_{Y\to\infty}\frac1{\log Y}\int_1^Y(G_\zeta(X)-b(X))X^{-3/2}\cos(\lambda\log X)\,dX,
+\end{equation}
+and for $\lambda\in\Gamma_K$ the explicit measure, not abstract positive definiteness, gives
+$(\lambda^2+1/4)a_K(\lambda)=m_\lambda\in\mathbb Z_{>0}$.
+
+The cyclic space of $k$ is obtained from formal vectors $e_t$ with $\langle e_u,e_v\rangle=k(v-u)$, by dividing out null
+vectors and completing; $e_t\mapsto(x\mapsto e^{ixt})$ is an isometry into $L^2(\mu_K)$ with dense range, because a
+function orthogonal to all exponentials gives a finite atomic measure $\overline f\,d\mu_K$ with vanishing Fourier
+transform, whose atoms the same averaging shows to be zero. Translations become multiplication by $e^{ixt}$, whose
+generator is multiplication by $x$ on $\{f:xf\in L^2(\mu_K)\}$ (dominated convergence for the difference quotient, and
+Fatou's lemma for the converse). So there is exactly one dimension per distinct signed atom, whatever its mass; the
+positive-frequency generator has one eigenvector for each $\lambda\in\Gamma_K$, and its inverse square has determinant
+$G_{\mathrm{red}}(w)=\prod_{\lambda\in\Gamma_K}(1-w/\lambda^2)$, which is $G$ exactly when every $m_\lambda=1$, while the
+full signed space gives $G_{\mathrm{red}}^2$.
+
+On $H_K$, the blocks of dimension $m_K(\lambda)$ restore the multiplicities. $B_K$ and $C_K$ are positive and trace
+class, $B_K=C_K(I-C_K/4)^{-1}$, and the inverse is bounded because $\Gamma_K$ is bounded away from zero (the zeros are
+discrete and $\xi(1/2)\neq0$). The trace formulas follow from~\eqref{eq-cosine-measure} and~\eqref{eq-k0}, and the
+determinants by comparison with Theorem~\ref{thm-xi}; the construction is unique up to unitary identification of the
+fibres. Finally, if $k(t)\to0$ at infinity it would be bounded, hence give the Riemann hypothesis, and then have zero
+Fourier--Ces\`aro coefficient at every frequency, contradicting $a_K(\gamma)=m_\gamma/(\gamma^2+1/4)>0$ at any zero, of
+which there are infinitely many. So $k$ does not tend to zero, unconditionally.
+\end{proof}
+
+\begin{proposition}[Cyclic traces and the signed realization]\label{prop-cyclic}
+Let $A_{\mathrm{cyc}}$ and $U_t$ be the generator and translations on $L^2(\mu_K)$. Multiplication by $a_K(\lambda)$
+is a positive trace-class operator $D_K$ with $k(t)=\langle1,U_t1\rangle=\Tr(D_KU_t)$; the ordinary trace of a
+trace-class $f(A_{\mathrm{cyc}})$ is the sum of $f(\lambda)$ over distinct signed atoms; and the reflection-even
+restriction of $A_{\mathrm{cyc}}^{-2}$ has determinant $G_{\mathrm{red}}$. Alternatively, put $\mathbb C^{m_K(|\lambda|)}$
+at every signed atom and let $\widetilde A$ multiply that fibre by $\lambda$. The vector with all coordinates
+$(\lambda^2+1/4)^{-1/2}$ has matrix coefficient $k(t)$ for $e^{it\widetilde A}$, and its cyclic space has one line in
+each fibre. The determinant of $\widetilde A^{-2}$ is $G^2$; restricting to one sign, or to the reflection-even
+subspace, gives a copy of $B_K$ with determinant $G$.
+\end{proposition}
+
+\begin{proof}
+The normalized atom indicators are an orthonormal basis of $L^2(\mu_K)$, on which $D_K$ has eigenvalues
+$a_K(\lambda)>0$ summing to $k(0)$ and $U_t$ has eigenvalues $e^{i\lambda t}$; this gives the trace formulas.
+Reflection pairs the atoms at $\pm\lambda$, and their even line gives one eigenvalue $\lambda^{-2}$ of the inverse
+square. In the enlarged space the vector has squared norm $\sum_\lambda m_K(|\lambda|)/(\lambda^2+1/4)=k(0)$ and matrix
+coefficient the absolutely convergent zero sum; Fourier averaging isolates its constant-vector direction in each
+fibre, and no translate has a component orthogonal to it, so these directions span its cyclic space. The inverse
+square has each $\lambda^{-2}$ with multiplicity $2m_K(\lambda)$, and one-sign or even restriction has multiplicity
+$m_K(\lambda)$. The signed generator exchanges even and odd subspaces; it is its inverse square that restricts.
+\end{proof}
+
+\begin{proposition}[The two-indicator Weil form]\label{prop-weil}
+For $t\in\mathbb R$ let $q_t(x)=e^{-t/2}\mathbf1_{(0,e^t]}(x)$, $x>0$. On their finite span define
+$\mathcal Mf(s)=\int_0^\infty f(x)x^s\,dx/x$ for $\Re s>0$ and
+$W(f,h)=\sum_\rho N_\rho\,\overline{\mathcal Mf(1-\overline\rho)}\,\mathcal Mh(\rho)$. The sum converges absolutely and
+$W(q_u,q_v)=k(v-u)$. For real $\eta$, $X=e^t\geq1$ and $a=X^{\eta-1/2}$,
+\[
+ W(q_0\pm aq_{-t},q_0\pm aq_{-t})=2\lambda_1(1+X^{2\eta-1})\pm2X^{\eta-1}(G_\zeta(X)-b(X)),
+\]
+so $W(q_0+aq_{-t},\cdot)\geq0$ if and only if $G_\zeta(X)\geq b(X)-\lambda_1(X^{1-\eta}+X^\eta)$, and
+$W(q_0-aq_{-t},\cdot)\geq0$ if and only if $G_\zeta(X)\leq b(X)+\lambda_1(X^{1-\eta}+X^\eta)$; at $X=1$ the two values
+are $8\lambda_1$ and $0$. Positivity of this form is equivalent to positive definiteness of $k$ on the finite span. By
+the zero-location theorem $A$ is self-adjoint and, for $F_\pm=I\pm ae^{itA}$, the same value is
+$2\Tr(CF_\pm^*F_\pm)=2\|F_\pm C^{1/2}\|_2^2$.
+\end{proposition}
+
+\begin{proof}
+$\mathcal Mq_t(s)=e^{(s-1/2)t}/s$, so the summand of $W(q_u,q_v)$ is $N_\rho e^{(\rho-1/2)(v-u)}/[\rho(1-\rho)]$, and
+absolute convergence follows from Proposition~\ref{prop-explicit}. Expanding gives $k(0)(1+a^2)\pm2ak(t)$ (for complex
+$a$ it would be $k(0)(1+|a|^2)\pm2\Re(a)k(t)$), and~\eqref{eq-kernel}--\eqref{eq-k0} give the formula, also at $X=1$,
+where the two vectors are $2q_0$ and $0$; dividing by $2X^{\eta-1}>0$ gives the inequalities. By the zero-location
+theorem $1-\overline\rho=\rho$, so $W(f,f)=\sum_\rho N_\rho|\mathcal Mf(\rho)|^2$; and $F_\pm^*F_\pm=(1+a^2)I\pm2a\cos(tA)$,
+so Proposition~\ref{prop-explicit} gives the Hilbert--Schmidt expression.
+\end{proof}
+
+This form is fully specified by its Mellin normalization; it is not identified with an unspecified historical symbol
+$W$ merely because that symbol also stands beside a positivity statement.
+
+\section{Finite weighted families of completed $L$-functions}\label{sec-families}
+
+Let $I$ be finite and let $F_i,F_i^\vee$ ($i\in I$) be nonzero entire functions of order at most one, nonvanishing at
+$0$ and $1$, with all zeros in the open strip, such that
+$F_i(s)=\epsilon_iF_i^\vee(1-s)$, $F_i^\vee(s)=\epsilon_i^\vee F_i(1-s)$ and $\epsilon_i\epsilon_i^\vee=1$; individual
+functions need not be invariant under $s\mapsto1-s$. Set $F_0=2\xi$, choose weights $\alpha_i\in\mathbb Q_{>0}$, and put
+\begin{align}
+ L(s)&=\frac{F_0'}{F_0}(s)+\sum_{i\in I}\frac{\alpha_i}2\Bigl(\frac{F_i'}{F_i}(s)+\frac{(F_i^\vee)'}{F_i^\vee}(s)\Bigr),
+ \label{eq-family-L}\\
+ S_\rho&=\ord_\rho F_0+\sum_{i\in I}\frac{\alpha_i}2(\ord_\rho F_i+\ord_\rho F_i^\vee).\label{eq-family-S}
+\end{align}
+
+\begin{maintheorem}[Weighted families and the central multiplicity]\label{thm-families}
+For a positive integer $M$ with all $b_i=M\alpha_i/2$ integral, put
+$P_M(s)=F_0(s)^M\prod_{i\in I}\bigl(F_i(s)F_i^\vee(s)/F_i(0)F_i^\vee(0)\bigr)^{b_i}$. There is a diagonal normal
+trace-class operator $C_M$ with
+\begin{equation}\label{eq-family-det}
+ \det(I-s(1-s)C_M)=P_M(s),\qquad L(s)=\frac{2s-1}M\Tr\bigl(C_M(I-s(1-s)C_M)^{-1}\bigr).
+\end{equation}
+For each pair $\{\rho,1-\rho\}$ with $\rho\neq1/2$ the eigenvalue $[\rho(1-\rho)]^{-1}$ occurs $MS_\rho$ times, and the
+eigenvalue $4$ occurs $MS_{1/2}/2$ times, an integer. The condition $0\leq C_M\leq4I$ is equivalent to all zeros of
+$F_0$ and of all $F_i,F_i^\vee$ lying on the critical line. An ordinary trace-class determinant $D(v)=\det(I-vT)$ with
+$L(s)=\frac d{ds}\log D(s(1-s))$ exists exactly when
+\[
+ S_\rho\in\mathbb Z_{\geq0}\quad(\rho\neq1/2),\qquad S_{1/2}/2\in\mathbb Z_{\geq0}.
+\]
+The least positive integer multiplier of $L$ for which this holds is the least common multiple of the denominators of
+these numbers; if every $\alpha_i$ is $1$ or $1/d$ for an integer $d\geq1$, then $M=2d$ suffices. When $M>1$ and $C_M$ is
+positive and nonzero, the factor $1/M$ in~\eqref{eq-family-det} cannot be absorbed by replacing $C_M$ by $C_M/M$.
+\end{maintheorem}
+
+The theorem is a divisor-integrality statement; the halving at the centre comes from the ramification of
+$s\mapsto s(1-s)$ at $1/2$. The upper bound $4$ matters: positivity alone would allow a real zero off the line, which
+gives an eigenvalue above $4$.
+
+\begin{proof}
+The product $F_iF_i^\vee$ is reflection-invariant by the functional equations and $\epsilon_i\epsilon_i^\vee=1$, so
+$P_M(1-s)=P_M(s)$, $P_M(0)=1$, and $P_M$ is entire of order at most one. It is even in $u=s-1/2$, so there is an entire
+$f_M$ with $f_M(v)=P_M(s)$ for $v=s(1-s)=1/4-u^2$: even Taylor series give holomorphy at $v=1/4$, and elsewhere the two
+branches agree by reflection. Choosing for each $v$ a root with $|s|\leq1/2+\sqrt{|v|+1/4}$ shows that $f_M$ has order
+at most $1/2$. We do not assume a Riemann--von Mangoldt count for the other functions: for $1/2<p<1$, Jensen's formula
+at radii $r$ and $2r$ gives $n(r)=O(r^p)$ for the zeros of $f_M$, and summing over dyadic annuli gives
+$\sum_v\ord_v(f_M)/|v|<\infty$. The genus-zero theorem \citep[Theorem~4.1]{Simon1977} gives
+$f_M(v)=\prod_j(1-v/v_j)$, and $C_M=\operatorname{diag}(v_j^{-1})$ is normal, trace class and has determinant $f_M$.
+
+At a noncentral zero $\rho$ the derivative $1-2\rho$ of $s(1-s)$ is nonzero, so the order of $f_M$ there is $MS_\rho$,
+the order of $P_M$ at either member of the pair. At the centre, evenness makes the order of $P_M$ even, and
+$v-1/4=-u^2$ makes the order of $f_M$ equal to $MS_{1/2}/2$. Differentiating the product gives~\eqref{eq-family-det};
+at the centre the factor $2s-1$ must be kept, a block of dimension $r$ with eigenvalue $4$ contributing
+$\frac{2s-1}M\frac{4r}{1-4s(1-s)}=\frac{2r/M}{s-1/2}$, with residue $S_{1/2}$ as required.
+
+Positive weights mean that a zero of any member is a zero of the product, without cancellation. On the critical line
+$[\rho(1-\rho)]^{-1}=(1/4+(\Im\rho)^2)^{-1}\in(0,4]$. Conversely, $\Im\rho(1-\rho)=\tau(1-2\beta)$ for $\rho=\beta+i\tau$,
+so a positive reciprocal forces $\beta=1/2$ or $\tau=0$, and a real $\beta\in(0,1)$ off the centre has
+$\beta(1-\beta)<1/4$, giving an eigenvalue above $4$.
+
+If an ordinary determinant $D$ has the stated logarithmic derivative, the residues of $\frac d{ds}\log D(s(1-s))$ at
+zeros are nonnegative integers, preserved off the centre and doubled at it; they must equal $S_\rho$, which gives
+necessity, and $D$ has no extra zeros, since every $v$ has a preimage and an extra zero would give an extra pole with
+positive integer residue. The central condition is genuinely needed: for the single pair $F_1(s)=s-1/2$,
+$F_1^\vee(s)=1/2-s$ with $\alpha_1=1$, the normalized pair product is $1-4s(1-s)$ but $S_{1/2}=1$, since $F_0(1/2)\neq0$;
+so no ordinary determinant represents $L$ with multiplier one although the central residue is an integer, while $M=2$
+gives one central eigenvalue $4$. Conversely, if the conditions hold, take $[\rho(1-\rho)]^{-1}$ with multiplicity
+$S_\rho$ for each noncentral pair and $4$ with multiplicity $S_{1/2}/2$; this diagonal $T$ is trace class, its reciprocal
+mass being $1/M$ times that of $C_M$, and $\det(I-vT)^M=f_M(v)$; logarithmic differentiation gives the identity for $L$.
+
+Only finitely many rational weights occur, so the denominators of the $S_\rho$, and of $S_{1/2}/2$, divide one common
+integer even though the zero set is infinite; an integer multiplier is admissible exactly when it clears all of them,
+and the least one is their least common multiple. Weights $1$ and $1/d$ make $M=2d$ admissible. Finally, near $v=0$,
+$\frac1M\Tr(C_M(I-vC_M)^{-1})=\frac{\Tr C_M}M+v\frac{\Tr C_M^2}M+\cdots$, whereas $C_M/M$ gives $\Tr C_M^2/M^2$ at $v$;
+these differ for $M>1$ because $\Tr C_M^2>0$.
+\end{proof}
+
+\begin{corollary}[Inverse-closed families]\label{cor-inverse}
+If $I$ has an involution $i\mapsto i^\vee$ with $F_i^\vee$ a nonzero multiple of $F_{i^\vee}$ and
+$\alpha_{i^\vee}=\alpha_i$, then $S_\rho=\ord_\rho F_0+\sum_i\alpha_i\ord_\rho F_i$ and
+$L=F_0'/F_0+\sum_i\alpha_iF_i'/F_i$.
+\end{corollary}
+
+\begin{proof}
+Reindex the terms with $i^\vee$; constant factors drop out of orders and logarithmic derivatives, and the invariant
+weights make the two half-sums equal.
+\end{proof}
+
+\subsection{Primitive Dirichlet families}\label{sec-dirichlet}
+
+For a primitive nonprincipal character $\chi$ of conductor $q$, with $\chi(-1)=(-1)^\kappa$, $\kappa\in\{0,1\}$, use
+the completion $F_\chi(s)=(q/\pi)^{(s+\kappa)/2}\Gamma((s+\kappa)/2)L(s,\chi)$, with dual $F_{\overline\chi}$; the
+functional equation gives reciprocal root numbers \citep[\S25.15(i), (25.15.5)--(25.15.6)]{DLMF}. These functions are
+entire, nonzero at $0$ and $1$, with zeros only in the open strip \citep[Theorems~3.8, 3.10 and~3.11]{KedlayaANT},
+reflection giving the other boundary. Their order is at most one by the theta-integral argument of
+\citet[\S\S6.1--6.2]{KedlayaANT}: with $\vartheta_\chi(t)=\sum_nn^\kappa\chi(n)e^{-\pi n^2t/q}$,
+\[
+ F_\chi(s)=\tfrac12\int_1^\infty\vartheta_\chi(t)t^{(s+\kappa)/2}\,\frac{dt}t
+ +\tfrac{\epsilon_\chi}2\int_1^\infty\vartheta_{\overline\chi}(t)t^{(1-s+\kappa)/2}\,\frac{dt}t,
+\]
+both theta series are $O(e^{-ct})$ on $t\geq1$, and on $|s|\leq r$ the integrals are bounded by gamma integrals of index
+$O(r)$, hence by $\exp(O(r\log(r+2)))$.
+
+For a finite family $I$ of such characters with positive rational weights $\alpha_\chi$, put
+\begin{align*}
+ G_\chi(X)&=\sum_{n\leq X}\Lambda(n)\chi(n)(X/n-1)+\frac{L'}L(1,\chi)X,\qquad
+ G_I(X)=G_\zeta(X)+\sum_{\chi\in I}\alpha_\chi\Re G_\chi(X),\\
+ A_\zeta(s)&=\frac1s+\frac1{s-1}-\tfrac12\log\pi+\tfrac12\psi_\Gamma(s/2),\qquad
+ A_\chi(s)=\tfrac12\log(q/\pi)+\tfrac12\psi_\Gamma((s+\kappa)/2),\\
+ A_I&=A_\zeta+\sum_{\chi\in I}\frac{\alpha_\chi}2(A_\chi+A_{\overline\chi}),\qquad
+ b_I=1+\gamma_E+\sum_{\chi\in I}\frac{\alpha_\chi}2\Bigl(\frac{L'}L(1,\chi)+\frac{L'}L(1,\overline\chi)\Bigr),
+\end{align*}
+with $\psi_\Gamma=\Gamma'/\Gamma$, and let $L_I$ be~\eqref{eq-family-L} for these completions.
+
+\begin{proposition}[The weighted scalar transform]\label{prop-character-transform}
+For $\Re s>1$,
+\[
+ \Phi_I(s):=\int_1^\infty G_I(X)X^{-s-1}\,dX=\frac{A_I(s)-L_I(s)}{s(s-1)}-\frac1{(s-1)^2}+\frac{b_I}{s-1},
+\]
+and $L_I(s)=\frac{2s-1}M\Tr(C_M(I-s(1-s)C_M)^{-1})$ by Theorem~\ref{thm-families}. At a zero $\rho$ in the open strip
+the continued transform has residue $S_\rho/[\rho(1-\rho)]\neq0$, positive real when $\rho$ is real; no sign is
+asserted at nonreal poles.
+\end{proposition}
+
+\begin{proof}
+Absolute convergence gives $\int_1^\infty G_\chi(X)X^{-s-1}dX=-\frac{L'/L(s,\chi)}{s(s-1)}+\frac{L'/L(1,\chi)}{s-1}$. For
+real $X$, conjugating the character conjugates $G_\chi(X)$, constant term included, so its real part is half the sum of
+the two dual ramps. Adding these to~\eqref{eq-ramp-mellin} and using $F_\chi'/F_\chi=A_\chi+L'/L(\cdot,\chi)$ and
+$F_0'/F_0=A_\zeta+\zeta'/\zeta$ gives the formula. In the open strip the gamma terms and $s(s-1)$ cause no poles, and
+the residue of $L_I$ is $S_\rho>0$ because all weights are positive.
+\end{proof}
+
+The finite family in Alp\"oge's original development is a specialization of this, not an extra hypothesis on
+operators. Its structure \texttt{KSet} is a finite set of primitive characters containing the unit and closed under
+inverses, with an optional distinguished character that is odd and real; for a level $o\geq0$ the weights are $1$ on
+the unit and on the distinguished character and $1/(3o+1)$ on the others (\texttt{Level.Nt}, \texttt{Level.wt},
+\texttt{Level.Gm} and the construction \texttt{level\_family} in the pinned source, \citealp{Alpoge2026OriginalLean};
+the precise locators are \texttt{PrimePairSizeCondition}, with \texttt{PChar} and \texttt{KSet};
+\texttt{ExplicitFormulaErrorOfHostConditions}; and \texttt{PrimitiveCosets/LevelFamily}). A real character is its own
+inverse, so the weights are inverse-invariant, Corollary~\ref{cor-inverse} applies, and $M=2(3o+1)$ suffices. The
+general \texttt{CharFamily} does not itself require primitivity or inverse closure. The declarations
+\texttt{mellin\_Gchi\_of\_ne\_one} and \texttt{mellin\_Gchi\_modOne} state exactly the Mellin normalizations above for
+$\Re s>1$. The source's endpoint uses a scalar one-sided window bound and a scalar meromorphic transform; positive
+weights prevent cancellation of the poles but do not identify that scalar function with a positive operator, which is
+the separate translation of Proposition~\ref{prop-character-transform}. The declarations \texttt{allChi} and
+\texttt{critAll} give the Dirichlet zero theorem, externally verified as reported by \citet{Sutherland2026OriginalRH}
+and \citet{Rubinstein2026OriginalGRH}; as a known input they give $0\leq C_M\leq4I$ for these primitive families. The
+construction proves nothing for general Hecke or automorphic $L$-functions.
+
+\section{Positive approximations and the two obstructions}\label{sec-obstructions}
+
+\begin{maintheorem}[Two obstructions]\label{thm-obstructions}
+There are no $T\in\Sone$, $a\in\mathbb C$ and $c\neq0$ with $\Xi(t)=c\det(I+(t-a)T)$ for all $t$. On any Hilbert space
+with mutually orthogonal rank-one projections $P_n$, $n\geq2$, the operators
+$A(s)=\sum_{n\geq2}\Lambda(n)n^{-s}P_n$, $\Re s>1$, are normal and trace class, with $\Tr A(s)=-\zeta'(s)/\zeta(s)$
+and $\det(I-wA(s))=\prod_{n\geq2}(1-w\Lambda(n)n^{-s})$; for real $s>1$ they are positive and their finite sums
+converge in trace norm. Nevertheless $\det(I-awA(2))$, for any $a\neq0$, is not $G(w)$ times a zero-free entire
+function.
+\end{maintheorem}
+
+\begin{proposition}[Finite and positive approximations]\label{prop-approx}
+For an endomorphism $A$ of a complex space of finite dimension $d$, $\det(I-wA)=\sum_{j=0}^d(-w)^j\Tr(\Lambda^jA)$; so a
+fixed finite matrix with polynomial entries has a polynomial determinant, and neither it nor any polynomial equals $G$.
+If positive finite-rank operators $A_N$ on one Hilbert space converge in trace norm to $T$, then $T\geq0$ and, for
+$|w|\leq R$,
+\[
+ |\det(I-wA_N)-\det(I-wT)|\leq R\|A_N-T\|_1\exp\bigl(R\max(\|A_N\|_1,\|T\|_1)\bigr),
+\]
+so the determinants converge locally uniformly. If the limit is separately shown to be $G$, the Riemann hypothesis
+follows; trace-norm convergence alone does not make that identification.
+\end{proposition}
+
+\begin{proof}
+After triangularization the diagonal entries of $\Lambda^jA$ are the products of $j$ distinct diagonal entries of $A$,
+which is the exterior formula; it is the finite form of the exterior-power operations of SGA~6, Expos\'e~V, 2.1--2.2.1,
+with the power-sum relation~(7.1.1) \citep{BerthelotSGA6V}. A finite Leibniz expansion gives the polynomial assertion,
+and $G$, with infinitely many zeros and $G(0)=1$, is no polynomial. Trace-norm convergence implies norm convergence, so
+$\langle f,Tf\rangle=\lim\langle f,A_Nf\rangle\geq0$ and $T$ is self-adjoint. For the bound, interpolate between $A_N$
+and $T$: Grothendieck's mixed Hilbert-space coefficient estimate \citep[Chapter~I, \S2, (1)--(4), p.~328; Chapter~II,
+\S2, Proposition~1, pp.~346--348]{Groth1956Fredholm} bounds the derivative of the degree-$n$ coefficient by
+$\|A_N-T\|_1K^{n-1}/(n-1)!$ with $K=\max(\|A_N\|_1,\|T\|_1)$, every interpolated operator having trace norm at most $K$;
+integrating over the unit interval, multiplying by $|w|^n$ and summing gives the bound. If $\det(I-wT)=G(w)$, every
+$\gamma_j^2$ is the reciprocal of a positive eigenvalue, so every $\gamma_j$ is real.
+\end{proof}
+
+The polynomial obstruction concerns a fixed size; it does not rule out limits of increasing rank or matrices whose
+entries already contain the function under study.
+
+\begin{proof}[Proof of Theorem~\ref{thm-obstructions}]
+Suppose $\Xi(t)=c\det(I+(t-a)T)$. A zero $\gamma$ is not $a$, where the determinant is $1$, and contributes the
+eigenvalue $1/(a-\gamma)$ of $T$ with the same algebraic multiplicity; the eigenvalues of a trace-class operator are
+absolutely summable (hexagon:2611.01497). But~\eqref{eq-zero-count} gives, for large $k$, at least $c_12^kk$ zeros with
+$2^k<\Re\gamma\leq2^{k+1}$, each contributing at least $1/(|a|+2^{k+1}+1)$ because $|\Im\gamma|<1/2$; so the shells
+contribute at least $c_2k$ and the sum diverges.
+
+For the second assertion, the orthogonal ranges of the $P_n$ make $A(s)$ diagonal, zero on the complement. Since
+$\Lambda(n)\leq\log n$, $\sum_n\Lambda(n)n^{-\sigma}<\infty$ for $\sigma>1$, so $A(s)$ is normal and trace class with
+$\|A(s)-A_N(s)\|_1=\sum_{n>N}\Lambda(n)n^{-\Re s}$ for the truncations $A_N(s)$. Its trace is the classical series for
+$-\zeta'(s)/\zeta(s)$ and its determinant the displayed product; real $s>1$ makes all coefficients nonnegative. The zeros
+of $\det(I-wA(2))$ are the $n^2/\Lambda(n)$ with $\Lambda(n)>0$; $n^2/\Lambda(n)\leq R$ forces $n^2\leq R\log n$, hence
+$n<R$ and $n\leq\sqrt{R\log R}$ for large $R$, so their number in $|w|\leq R$ is $O(\sqrt{R\log R})$. The zeros of $G$ are
+the $\gamma_j^2$, one from each reflection pair, and since $|\Im\gamma_j|<1/2$ their count in $|w|\leq R$ lies between
+$N(\sqrt{R-1/4})$ and $N(\sqrt R)$, which is $\frac{\sqrt R}{4\pi}\log R+O(\sqrt R)$ by~\eqref{eq-zero-count}. Rescaling the
+variable by a nonzero constant keeps the smaller growth, and a zero-free factor changes no zeros, so the counts are
+incompatible.
+\end{proof}
+
+The argument uses only orthogonal rank-one projections, so no other Hilbert-space realization of the same diagonal
+operator, such as the convolution realization of Theorem~\ref{thm-convolution}, can remove it. The arithmetic kernel
+supplies the multiplicities with its established positivity; the prime weights $\Lambda(n)n^{-2}$ do not.
+
+\part*{Part II. Alp\"oge's period identities}
+
+\section{Weighted paths and Fourier matrices}\label{sec-paths}
+
+Path sums of quadratic forms over finite fields occur in the source as moments; the point of the first result is that
+they are moments of a matrix with the two endpoints held outside, which is what makes the sharp bound and the
+distinction between paths and cycles visible.
+
+\begin{maintheorem}[Weighted quadratic paths]\label{thm-paths}
+Let $q$ be a prime power, $\psi$ a nontrivial additive character of $\mathbb F_q$, $h\in\mathbb F_q^\times$ and
+$t:\mathbb F_q\to[0,\infty)$. For $k\geq1$ let $Q_k(x)=\sum_{i=1}^{k-1}x_ix_{i+1}$,
+$S_k(h)=\sum_{x\in\mathbb F_q^k}\prod_it(x_i)\psi(hQ_k(x))$, $N_k=\sum_{Q_k(x)=0}\prod_it(x_i)$ and $M=\sum_xt(x)$. With
+$D=\operatorname{diag}(t)$, $a_x=\sqrt{t(x)}$, $K_h(x,y)=\psi(hxy)$, $A=D^{1/2}K_hD^{1/2}$ and $P=aa^*$,
+\begin{align}
+ S_k(h)&=a^*A^{k-1}a=\Tr(A^{k-1}P),\label{eq-path-moment}\\
+ \Tr A^k&=\sum_{x_1,\ldots,x_k}\prod_it(x_i)\,\psi\Bigl(h\Bigl(\sum_{i<k}x_ix_{i+1}+x_kx_1\Bigr)\Bigr),\label{eq-cycle-moment}\\
+ \sum_{k\geq1}S_k(h)z^{k-1}&=-\partial_u\log\det(I-zA-uP)\big|_{u=0}\quad\text{for small }z.\label{eq-inserted}
+\end{align}
+For $k\geq2$, with counting-measure norms,
+\begin{equation}\label{eq-path-bound}
+ qN_k=M^k+R_k,\qquad|R_k|\leq(q-1)q^{(k-1)/2}\|t\|_2^2\|t\|_\infty^{k-2},
+\end{equation}
+with equality for $t=1$ and every odd $k\geq3$ (at $k=2$ the zero exponent is read as one, also for $t=0$). Over the
+ring $\mathbb Z/q\mathbb Z$, $q\geq2$, with $\psi_h(x)=e^{2\pi ihx/q}$, the valid bound is
+\begin{equation}\label{eq-composite-bound}
+ |R_k|\leq q^{(k-1)/2}\|t\|_2^2\|t\|_\infty^{k-2}\sum_{h=1}^{q-1}\gcd(h,q)^{(k-1)/2},\qquad k\geq2;
+\end{equation}
+the field bound fails for $q=4$, $t=1$, $k=3$, and the form of~\eqref{eq-path-bound} also fails at $k=1$ for some weights
+over a prime field. For $q=3$, $h=1$, $t=1$ and $\psi(x)=e^{2\pi ix/3}$, $K_h$ has eigenvalues $\sqrt3,-\sqrt3,i\sqrt3$,
+while $S_3=9$, $\Tr K_h^2=3$ and $\Tr K_h^3=-3i\sqrt3$; it is not self-adjoint and no nonzero multiple of it is positive
+(the conjugate character conjugates the last two values).
+\end{maintheorem}
+
+The insertion $P$ in~\eqref{eq-path-moment} is essential: an open path does not acquire its closing edge by writing a
+trace. This is a precise finite obstruction to identifying the path sums with traces of powers of a positive
+operator; it does not exclude other positive models.
+
+\begin{proof}
+Along an open path the product of the entries of $A$ leaves one square root of each endpoint weight, which the two
+factors $a$ supply; so $S_k=a^*A^{k-1}a$, including $S_1=a^*a=M$, and $\Tr(Qaa^*)=a^*Qa$ gives the second form. In
+$\Tr A^k$ the last entry runs from $x_k$ to $x_1$, which is~\eqref{eq-cycle-moment}. For small $z$, with
+$R_z=(I-zA)^{-1}$, the rank-one determinant identity $\det(I-zA-uP)=\det(I-zA)(1-u\,a^*R_za)$ and the Neumann series
+give~\eqref{eq-inserted}.
+
+Character orthogonality gives $K_hK_h^*=qI$, so $\|K_h\|=\sqrt q$. For $k\geq2$,
+$S_k(h)=t^{\mathsf T}K_hDK_hD\cdots DK_ht$ with $k-1$ factors $K_h$ and $k-2$ factors $D$, so
+$|S_k(h)|\leq\|t\|_2^2q^{(k-1)/2}\|t\|_\infty^{k-2}$, and $q\mathbf1_{\{Q_k=0\}}=\sum_h\psi(hQ_k)$ gives
+$qN_k=M^k+\sum_{h\neq0}S_k(h)$, hence~\eqref{eq-path-bound}. For $t=1$, $K_h^2=qJ$ with $Jv(x)=v(-x)$, and for
+$k=2m+1\geq3$, $J\mathbf1=\mathbf1$ gives $S_k(h)=q^{m+1}$ and $R_k=(q-1)q^{m+1}$, the bound, in every characteristic.
+
+Over $\mathbb Z/q\mathbb Z$, $(K_hK_h^*)_{x,x'}=q\mathbf1_{\{h(x-x')\equiv0\}}$; with $g_h=\gcd(h,q)$ the coordinates
+fall into classes of size $g_h$, the matrix is a direct sum of $q$ times all-ones $g_h\times g_h$ blocks, and
+$\|K_h\|=\sqrt{qg_h}$, which gives~\eqref{eq-composite-bound}. For $q=4$, $k=3$, $t=1$: $Q_3=x_2(x_1+x_3)$, each $x_2$
+admits $4\gcd(x_2,4)$ pairs, so $N_3=32$ and $R_3=64$, against $48$ from the field form and $64$ from the corrected
+one. For $k=1$, $q=3$ and weights $(1,\tfrac12,0)$, $R_1=2M=3$ exceeds $2\|t\|_2^2/\|t\|_\infty=5/2$. Finally, for
+$\omega=e^{2\pi i/3}$ the matrix $K$ has the eigenvector $(0,1,-1)$ with eigenvalue $\omega-\omega^2=i\sqrt3$, and on
+vectors $(a,b,b)$ it acts by $(a,b)\mapsto(a+2b,a-b)$, with characteristic polynomial $X^2-3$; so the eigenvalues are
+$\sqrt3,-\sqrt3,i\sqrt3$, giving the traces. The entry $\omega$ on the diagonal rules out self-adjointness, and a
+nonzero multiple has two opposite nonzero eigenvalues, which cannot both be nonnegative.
+\end{proof}
+
+\section{The signed Gram scalar and the Berezin kernel}\label{sec-gram}
+
+Let $r,k\geq0$, $q=r+1$, and let $h(u,v)=u^*Hv$ be a nondegenerate Hermitian form of signature $(r+k,r+1)$ on
+$\mathbb C^{2r+k+1}$. Let $E,F$ have $r$ linearly independent columns, and assume
+\begin{equation}\label{eq-gram-hypotheses}
+ E^*HE=F^*HF=0,\quad E^*Hz=0,\quad F^*Hy=0,\quad h(z,z)=-T<0,\quad h(y,y)=-T'<0.
+\end{equation}
+Put $C=E^*HF$, $b=E^*Hy$, $c=z^*HF$, $d=z^*Hy$, $Z=\left(\begin{smallmatrix}C&b\\c&d\end{smallmatrix}\right)$ and
+$S=|\det Z|^2-TT'|\det C|^2$, the empty matrix having determinant one. This is the scalar of Alp\"oge's \texttt{GGram}
+and \texttt{GNonneg} \citep{Alpoge2026OriginalLean}; the proof of \texttt{gNonneg\_of}, lines 302--397 of the public
+\texttt{GNonneg} module, already obtains balanced inertia and the product of absolute eigenvalues, and that mechanism is
+the source's. The next theorem gives its linear-algebra form and an explicit projection norm, and decides which
+stronger interpretations hold.
+
+\begin{maintheorem}[The signed Gram scalar]\label{thm-gram}
+Under~\eqref{eq-gram-hypotheses}, with $X=[E,z,F,y]$ and $M_X=X^*HX$, $S=(-1)^q\det M_X\geq0$. If $M_X$ is nonsingular
+its signature is $(q,q)$ and $S=\prod_j|\lambda_j(M_X)|>0$; otherwise $S=0$. If $\det C\neq0$, put
+$U=\operatorname{im}E+\operatorname{im}F$, $x=z-E(C^*)^{-1}c^*$, $y_0=y-FC^{-1}b$, $s=d-cC^{-1}b$,
+$V_+=U^\perp\cap x^\perp$ and $p=y_0+(s/T)x$. Then $V_+$ is positive definite of dimension $k$, $p\in V_+$, and
+\begin{equation}\label{eq-projection-norm}
+ S=|\det C|^2T\,h(p,p)=\|\sqrt T(\det C)p\|_{V_+}^2;
+\end{equation}
+if $\det C=0$, then $S=|\det Z|^2$. This includes $r=0$, and for $k=0$ the scalar is zero. The signed exterior form
+$(-1)^qh^{[2q]}$ is positive on each nonsingular line $\Lambda^{2q}(\operatorname{im}X)$; on all of
+$\Lambda^{2q}\mathbb C^{2r+k+1}$ it is indefinite for $k\geq2$, a positive line for $k=1$ and zero for $k=0$, and a
+nonzero wedge with singular Gram matrix is null. Nevertheless, for $r=0$, $k=2$ and $H=\operatorname{diag}(1,1,-1)$, the
+kernel $K(z,z')=|h(z,z')|^2-1$ on vectors with $h(z,z)=h(z',z')=-1$ is neither positive definite nor conditionally
+negative semidefinite, and the same holds for $(|h(z,z')|^2-T(z)T(z'))/(T(z)T(z'))$ on negative vectors; neither is a
+squared Hilbert distance or a pointwise limit of positive definite kernels. On $U(2,1)$, with $z_0=(0,0,1)^T$, the
+function $F(g)=|h(z_0,gz_0)|^2-1$ is not of positive type, so it is not $\Tr(A\pi(g))$ for a unitary representation
+$\pi$ and a positive $A\in\Sone$, nor a pointwise limit of such functions.
+\end{maintheorem}
+
+\begin{proof}
+In the column order $[E,z,F,y]$,
+\[
+ M_X=\begin{pmatrix}0&0&C&b\\0&-T&c&d\\C^*&c^*&0&0\\b^*&\overline d&0&-T'\end{pmatrix}.
+\]
+A nonzero term of the determinant expansion uses both entries $-T,-T'$ or neither: if one row of the first block of $q$
+rows uses its own block, the column counts force a row of the other block to do the same. The terms without them give
+$(-1)^q|\det Z|^2$, those with both give $TT'(-1)^r|\det C|^2$, and since $q=r+1$ the sum is $(-1)^qS$, also for
+singular $C$. If $M_X$ is nonsingular, $X$ is injective, and $\operatorname{im}[E,z]$ has dimension $q$ ($z$ is not in
+the isotropic $\operatorname{im}E$, having negative norm) and is negative semidefinite. Projection of a negative
+semidefinite subspace to the negative eigenspace of a nondegenerate form is injective, so the restriction of $h$ to
+$\operatorname{im}X$ has negative index at least $q$, and at most the ambient $q$; with dimension $2q$ its signature is
+$(q,q)$, and $(-1)^q\det M_X=\prod_j|\lambda_j|>0$. This is the balanced-inertia argument of the source.
+
+If $\det C\neq0$, the Gram matrix of $U$ is $\left(\begin{smallmatrix}0&C\\C^*&0\end{smallmatrix}\right)$, so $U$ is
+nondegenerate of signature $(r,r)$ and $U^\perp$ has signature $(k,1)$. The formulas give $x,y_0\in U^\perp$ (for
+example $F^*Hx=c^*-C^*(C^*)^{-1}c^*=0$ and $E^*Hx=0$), and isotropy with~\eqref{eq-gram-hypotheses} gives $h(x,x)=-T$,
+$h(y_0,y_0)=-T'$ and $h(x,y_0)=s$. The negative line of $x$ exhausts the negative index of $U^\perp$, so $V_+$ is
+positive definite of dimension $k$; $h(x,p)=0$ and $h(p,p)=-T'+|s|^2/T$; and $\det Z=(\det C)s$
+gives~\eqref{eq-projection-norm}. For $k=0$ the $2q$ columns lie in a space of dimension $2q-1$, so $M_X$ is singular.
+
+On a decomposable wedge the exterior form is the Gram determinant, which gives positivity on a nonsingular balanced
+line. In an orthogonal basis with $q$ negative and $q+k-1$ positive vectors, a wedge of length $2q$ with $m$ negative
+members has signed form of sign $(-1)^{q+m}$; for $k\geq2$ both $m=q$ and $m=q-1$ occur, with opposite signs; for $k=1$
+only the top wedge exists; for $k=0$ the exterior power is zero. For the kernels take $z(t)=(\sinh t,0,\cosh t)$; then
+$h(z(s),z(t))=-\cosh(t-s)$ and $K(z(s),z(t))=\sinh^2(t-s)$. At $s=0$, $t=a\neq0$ the matrix
+$\left(\begin{smallmatrix}0&c\\c&0\end{smallmatrix}\right)$, $c=\sinh^2a$, has eigenvalues $\pm c$, and positive
+semidefiniteness passes to pointwise limits, so no limit representation exists. For the points $-a,0,a$ with
+coefficients $1,-2,1$ the conditional form is $2\{\sinh^2(2a)-4\sinh^2a\}=8\sinh^4a>0$, whereas squared Hilbert
+distances would give $-2\|\sum c_iv_i\|^2\leq0$. The scale-invariant kernel restricts to the same example. The boosts
+carrying $z_0$ to $z(t)$ lie in $U(2,1)$, so $F$ is not of positive type; but for positive trace-class
+$A=\sum_na_ne_ne_n^*$, $\sum_{i,j}\overline{c_i}c_j\Tr(A\pi(g_i^{-1}g_j))=\sum_na_n\|\sum_jc_j\pi(g_j)e_n\|^2\geq0$, and
+this persists under pointwise limits.
+\end{proof}
+
+Normalizing and inverting the scalar changes the kernel, and the result is positive:
+
+\begin{maintheorem}[The Berezin kernel and finite measures]\label{thm-berezin}
+Let $k\geq1$, $h=\operatorname{diag}(I_k,-1)$ and $T(z)=-h(z,z)>0$. For every $a>0$,
+\begin{equation}\label{eq-berezin}
+ F_a([z],[z'])=\Bigl(\frac{T(z)T(z')}{|h(z,z')|^2}\Bigr)^a=\frac{(1-\|x\|^2)^a(1-\|y\|^2)^a}{|1-\langle x,y\rangle|^{2a}}
+\end{equation}
+is a continuous $U(k,1)$-invariant positive definite kernel on negative lines, identified with the ball
+$\mathbb B^k$ by $[z]=[(x,1)]$, with diagonal one, and with an explicit continuous unit-vector feature map
+$x\mapsto v_x$ into a separable Hilbert space $\mathcal H_a$. For every finite positive Radon measure $\nu$ on
+$\mathbb B^k$, $T_{a,\nu}=\int v_xv_x^*\,d\nu(x)$ is a Bochner integral in $\Sone$, positive, of trace
+$\nu(\mathbb B^k)$, a trace-norm limit of finite positive rank-one sums in $\mathcal H_a$, and
+\begin{equation}\label{eq-measure-fredholm}
+ \det(I-wT_{a,\nu})=\sum_{n\geq0}\frac{(-w)^n}{n!}\int_{(\mathbb B^k)^n}\det[F_a(x_i,x_j)]\,d\nu^n,
+\end{equation}
+converging absolutely and locally uniformly. For $\nu=\sum_{j\leq N}b_j\delta_{x_j}$, $b_j\geq0$, this is
+$\det[\delta_{ij}-w\sqrt{b_ib_j}F_a(x_i,x_j)]$; zero weights, repeated points and rank deficiency are allowed.
+\end{maintheorem}
+
+The positivity of~\eqref{eq-berezin} is known: it is Neretin's normalized Berezin kernel $M_\theta$ with $\theta=2a$
+\citep[\S\S3.2--3.3]{Neretin2001}, and his monomial expansion (\S3.4, (3.4)--(3.5)) gives the feature coordinates below.
+What is added is the operator, its trace norm and its determinant in that one space. The construction contains no data
+from the zeros, and positivity alone does not identify the determinant with $G$.
+
+\begin{proof}
+Every negative line has a unique representative $(x,1)$ with $\|x\|<1$, and $h((x,1),(y,1))=\langle x,y\rangle-1\neq0$;
+scaling cancels from the ratio and $h$-unitary maps preserve it. For $\alpha\in\mathbf N^k$ put
+$\phi_a(x)_\alpha=(1-\|x\|^2)^{a/2}\sqrt{(a)_{|\alpha|}/\alpha!}\,x^\alpha$, with $(a)_m=a(a+1)\cdots(a+m-1)$. The
+binomial and multinomial expansions of Neretin's formula give
+$\langle\phi_a(x),\phi_a(y)\rangle=(1-\|x\|^2)^{a/2}(1-\|y\|^2)^{a/2}(1-\langle x,y\rangle)^{-a}$, with the binomial branch on
+the disc, and $\|\phi_a(x)\|=1$; so $v_x=\phi_a(x)\otimes\overline{\phi_a(x)}$ in
+$\ell^2(\mathbf N^k)\otimes\overline{\ell^2(\mathbf N^k)}$ has $\langle v_x,v_y\rangle=F_a(x,y)$, which also shows norm
+continuity; one may pass to the closed span. Since $\|vv^*-ww^*\|_1\leq2\|v-w\|$ for unit vectors, $x\mapsto v_xv_x^*$ is
+trace-norm continuous with trace one, so the integral is a Bochner integral in $\Sone$, positive, with trace
+$\nu(\mathbb B^k)$. Finite approximations come from a compact set of small complementary mass, partitioned into pieces
+of small oscillation of the rank-one map, with one point and its mass from each piece.
+
+For the series, compress by increasing finite-rank projections $P_m\to I$; $T_m=P_mT_{a,\nu}P_m\to T_{a,\nu}$ in trace
+norm by the rank-one estimate and dominated convergence. Finite-dimensional Cauchy--Binet under the integrals gives
+$\Tr(\Lambda^nT_m)=\frac1{n!}\int\|P_mv_{x_1}\wedge\cdots\wedge P_mv_{x_n}\|^2\,d\nu^n$ (expanding the squared
+coordinate determinants over two permutations, Fubini turns the entries into those of $T_m$, and the $n!$ orderings of
+the variables contribute equally). The Gram determinants lie in $[0,1]$ and converge to $\det[F_a(x_i,x_j)]$; dominated
+convergence and the trace-norm continuity of the Fredholm coefficients give~\eqref{eq-measure-fredholm}, each coefficient
+being at most $\nu(\mathbb B^k)^n/n!$. For an atomic measure, $Ae_j=\sqrt{b_j}v_{x_j}$ gives $T_{a,\nu}=AA^*$,
+$A^*A=[\sqrt{b_ib_j}F_a(x_i,x_j)]$ and $\det(I-wAA^*)=\det(I-wA^*A)$.
+\end{proof}
+
+\section{Period frames and the limit they require}\label{sec-frames}
+
+In Alp\"oge's development each diagonal period operator is the rank-one operator
+$\eta\mapsto\langle l(v),\eta\rangle\,l(v)$ of a Bessel functional $l$ and a vector $v$, and the period identities of a
+family are weighted sums of such pieces. The question of this section is what these sums can converge to: when a
+weighted sum of rank-one pieces is a positive trace-class operator, and which determinants such limits can have. (In
+the source the factorization is the premise \texttt{IsBeL}; it takes the first vector in the smooth domain and the
+second in a distinguished domain, so setting them equal needs both memberships. The family statements
+\texttt{exists\_family\_functionals} and \texttt{bessel\_functional\_l2\_bound\_and\_isometry} keep finite targets,
+a numerical cutoff and representation hypotheses; the latter gives an integrated inequality, with equality under a
+nonvanishing condition \citep{Alpoge2026OriginalLean}.)
+
+\begin{maintheorem}[Period frames and continuation]\label{thm-frames}
+Let $W$ be a Hilbert space. For each $j$ let $l_j$ be a map into $W$ and $d_j>0$, and suppose an operator-valued
+expression satisfies $\operatorname{be}_j(x,v)\eta=\langle l_j(v),\eta\rangle l_j(x)$ on two specified vector domains.
+Choose $v_j$ in their intersection, $t_j\geq0$, and put $a_j=\sqrt{t_jd_j}\,l_j(v_j)$. For finite $I$,
+\begin{align}
+ A_I&=\sum_{j\in I}t_jd_j\operatorname{be}_j(v_j,v_j)=\sum_{j\in I}a_ja_j^*\geq0,\qquad\Tr A_I=\sum_{j\in I}\|a_j\|^2,
+ \label{eq-period-frame}\\
+ \det_W(I-wA_I)&=\det_{\mathbb C^I}\bigl(I-w[\langle a_i,a_j\rangle]\bigr)
+ =\sum_{J\subset I}(-w)^{|J|}\Bigl\|\bigwedge_{j\in J}a_j\Bigr\|^2.\label{eq-frame-minors}
+\end{align}
+For a countable family in one Hilbert space, including one obtained by specified compatible isometric embeddings, the
+partial sums converge in trace norm if and only if
+\begin{equation}\label{eq-frame-gate}
+ \sup_N\Tr A_{\{1,\ldots,N\}}<\infty\iff\sum_jt_jd_j\|l_j(v_j)\|^2<\infty;
+\end{equation}
+the limit $A\geq0$ has $\Tr A=\sum_j\|a_j\|^2$ and $\|A-A_{\{1,\ldots,N\}}\|_1=\sum_{j>N}\|a_j\|^2$, and its
+determinant is the locally uniform limit of the finite ones. If $W$ has fixed finite dimension $d$, every such
+determinant, and every locally uniform limit of them, has degree at most $d$. An identity $d_j\int\|l_j(\sigma_j(g)v)\|^2\,d\nu(g)=\|v\|^2$ bounds neither
+individual point values nor their weighted sum, and positive $d_I$ do not make coefficients
+$\epsilon_I\kappa_{1,I}\overline{\kappa_{0,I}}d_I$, $\epsilon_I=\pm1$, into positive Gram minors, even when the two
+$\kappa$ factors coincide.
+\end{maintheorem}
+
+\begin{proof}
+At $x=v=v_j$ the factorization gives $t_jd_j\operatorname{be}_j(v_j,v_j)=a_ja_j^*$, positive with trace $\|a_j\|^2$. With
+$Le_j=a_j$ from $\mathbb C^I$ to $W$, $A_I=LL^*$ and $L^*L$ is the Gram matrix; $\det(I-wLL^*)=\det(I-wL^*L)$ and the
+expansion in principal minors, each the squared norm of a wedge, give~\eqref{eq-frame-minors}. For $M>N$ the difference
+of partial sums is positive of finite rank with trace norm $\sum_{N<j\leq M}\|a_j\|^2$, so bounded traces make the
+partial sums Cauchy in $\Sone$; norm convergence passes positivity to the limit, continuity of the trace gives its
+trace and tail, and conversely trace-norm convergence bounds the traces. The determinants converge by the
+trace-norm continuity of Fredholm determinants (hexagon:2611.01497); compatible isometric embeddings, not mere equality
+of dimensions, are what identify the partial sums. In dimension $d$ the characteristic determinants have degree at
+most $d$, and Cauchy's formula passes this to locally uniform limits, so no such limit is $G$. For the point values, take $\varphi\in C_c(\mathbb R)$ with
+$\|\varphi\|_2=1$ and $\varphi(0)\neq0$; then $f_n(x)=\sqrt n\varphi(nx)$ has $\|f_n\|_2=1$ and $|f_n(0)|\to\infty$, and with
+$t_j=2^{-j}$ the terms $t_j|f_{2^j}(0)|^2=|\varphi(0)|^2$ do not sum. (This shows what the integrated identity does not
+imply; it is not a claim that these functions are Bessel coefficients.) Finally, with
+$\kappa_{1,I}=\kappa_{0,I}$ the coefficient is $\epsilon_I|\kappa_{0,I}|^2d_I$, negative when $\epsilon_I=-1$.
+\end{proof}
+
+In the source's family statements (the existence and integrated-growth statements linked in
+Section~\ref{sec-convolution}) the integer shifts $\nu\in\mathbb Z^n$ of a family satisfy $\sum_i|\nu_i|\leq Q$
+together with $100(Q+1)\leq\min(ga,h)$, where $ga$ and $h$ are fixed finite parameters of those statements ($Q$ is
+written $q_0$ there). With those parameters fixed, $Q$ is bounded, so these families do not by themselves give the
+infinite families to which~\eqref{eq-frame-gate} applies; enlarging the parameters changes the hypotheses.
+
+The source's \texttt{TensH} allows both signs, and its exterior-pairing and leading-minor formulas keep the
+coefficient $\epsilon_I\kappa_{1,I}\overline{\kappa_{0,I}}d_I$. For a signed period expansion to be the characteristic
+determinant of a frame, one would need for every degree $n$
+\begin{equation}\label{eq-needed-minors}
+ c_n=\sum_{J\subset I,\ |J|=n}\Bigl\|\bigwedge_{j\in J}a_j\Bigr\|^2=\Tr(\Lambda^nA_I),
+\end{equation}
+where $c_n$ is the complete signed coefficient after all period factors and summations are combined. Signed terms
+can combine to a nonnegative total, so one negative sign does not refute~\eqref{eq-needed-minors}; but positivity of
+the $d_I$ cannot prove it, and an infinite determinant also needs the common space and the summability
+of~\eqref{eq-frame-gate}.
+
+\section{The Bessel convolution model}\label{sec-convolution}
+
+We make the analytic input explicit. Let $\mathsf G=U(H)$ for a Hermitian matrix of signature $(r+k,r+1)$, $k\geq1$, with an
+orthogonal coordinate decomposition
+\begin{equation}\label{eq-boost-block}
+ H=\operatorname{diag}(1,-1)\oplus H_{\mathrm{rest}}.
+\end{equation}
+Let $\sigma$ be a strongly continuous irreducible unitary representation on $H_\sigma$, $\|w_0\|=1$,
+$D=\Span\{\sigma(g)w_0\}$, $\mu_{\mathsf G}$ a nonzero sigma-finite left-invariant Borel measure on $\mathsf G$ and $d>0$, with Schur
+orthogonality, integrability included:
+\begin{equation}\label{eq-schur}
+ \int_{\mathsf G}\langle v,\sigma(g)u\rangle\overline{\langle v',\sigma(g)u'\rangle}\,d\mu_{\mathsf G}(g)=d^{-1}\langle u',u\rangle\langle v,v'\rangle
+ \qquad(u,u',v,v'\in H_\sigma).
+\end{equation}
+Let $W_p$ be finite dimensional, $\nu$ a sigma-finite measure on $\mathsf G$ and $l:D\to W_p$ a map, not assumed bounded or
+linear. Suppose $f_u(x)=l(\sigma(x)u)$ has measurable representatives in $L^2(\nu;W_p)$ lying in a vector space of
+functions $\mathcal D$, and let $\mathcal B$ be the closure of the classes of $\mathcal D$. The two analytic inputs are
+the mixed Bessel identity
+\begin{equation}\label{eq-mixed-bessel}
+ d\int_{\mathsf G}\langle f_v(x),f_u(x)\rangle\,d\nu(x)=\langle v,u\rangle\qquad(u,v\in D),
+\end{equation}
+and the integrable convolution identity, for unit $u\in D$, $W\in\mathcal D$ and $y\in\mathsf G$, with
+$e_u(g)=d\,\overline{\langle u,\sigma(g)u\rangle}$,
+\begin{equation}\label{eq-bessel-convolution}
+ (\rconv(e_u)W)(y)=\int_{\mathsf G}e_u(g)W(yg)\,d\mu_{\mathsf G}(g)=d\Bigl(\int_{\mathsf G}\langle f_u(x),W(x)\rangle\,d\nu(x)\Bigr)f_u(y).
+\end{equation}
+These are assumed as known analytic identities; they do not follow from~\eqref{eq-schur} alone.
+
+\emph{Where they come from.} In the source, \texttt{Std} fixes the group, representation, unit cyclic vector, invariant
+measure, formal degree, Schur identity and a decay estimate on the dense domain; \texttt{Side} fixes the negative middle
+vector, the side representation on a finite-dimensional space and its subgroup measure; the quotient measure is an
+extra datum satisfying the Weil integration formula; and \texttt{IsEll} gives nonvanishing and the rank-one Bessel
+factorization on the translate span. The quotient-norm theorem proves~\eqref{eq-mixed-bessel}, and
+\texttt{GlobalTheory.T.besselModel\_projector\_on\_line} proves~\eqref{eq-bessel-convolution} under \texttt{Std},
+\texttt{Side}, \texttt{IsQuotMeas} and \texttt{IsEll}, for $W$ equivariant, of finite quotient $L^2$ norm and almost
+everywhere strongly measurable for $\mu_{\mathsf G}$ and $\nu$; integrability of the convolution is part of that theorem. The
+source defines $\operatorname{fdegH}(\mu_{\mathsf G},\sigma,u)=\|u\|^4/\int_{\mathsf G}|\langle u,\sigma(g)u\rangle|^2\,d\mu_{\mathsf G}$, and
+\texttt{BesselFormalDegreeEqOfSchurOrthogonality} identifies it with $d$, so the unit-vector kernel is exactly $e_u$.
+Existence of \texttt{IsEll} is a separate theorem, \texttt{ExistsBesselMapRankOneFactorisationTranslateSpan}, which
+needs a smooth cyclic vector, multiplicity one and a nonvanishing condition; the source's Bessel map is linear on
+smooth vectors with continuity controlled by seminorms, not globally bounded. Assuming~\eqref{eq-mixed-bessel}
+and~\eqref{eq-bessel-convolution} keeps all these distinctions. The public locators are the
+\href{\originalsourceurl/Development/AbelianVarietyTheory/Proofs/FlagMeasures/NormIdentityBesselCoefficientQuotientStatement.lean\#L7-L8}{quotient
+mixed norm}, the
+\href{\originalsourceurl/Development/AbelianVarietyTheory/Proofs/FlagMeasures/BesselModelProjectorOnLineStatement.lean\#L7-L8}{convolution
+projector}, the
+\href{\originalsourceurl/Development/AbelianVarietyTheory/Proofs/FlagMeasures/BesselFormalDegreeEqOfSchurOrthogonality.lean\#L7-L29}{formal-degree
+equality}, the
+\href{\originalsourceurl/Development/AbelianVarietyTheory/Proofs/FlagMeasures/ExistsBesselMapRankOneFactorisationTranslateSpanStatement.lean\#L7-L8}{normalized-map
+existence}, the family statements
+\href{\originalsourceurl/CompanionTheory/AutomorphicTheory/PieriRules/ThetaBesselIsometries/ExistsFamilyFunctionalsStatement.lean\#L17-L18}{existence}
+and
+\href{\originalsourceurl/CompanionTheory/AutomorphicTheory/PieriRules/ThetaBesselIsometries/FamilySetupBesselGrowthStatement.lean\#L16-L17}{integrated
+growth}, and the definitions of the
+\href{\originalsourceurl/Development/AbelianVarietyTheory/Definitions/SemilocalFrames/MatrixOfBesselTwoSidedAction.lean\#L40-L62}{representation
+and decay hypotheses} and of the
+\href{\originalsourceurl/Development/AbelianVarietyTheory/Definitions/Jets/SumIoPrAlt.lean\#L135-L139}{rank-one
+factorization}. The external verification reports concern the development as a whole; we claim no execution of it.
+
+\begin{maintheorem}[A common convolution model]\label{thm-convolution}
+Under~\eqref{eq-boost-block}--\eqref{eq-bessel-convolution}, $u\mapsto\eta_u=\sqrt d[f_u]$ extends to a linear isometry
+$\mathcal J:H_\sigma\to\mathcal B$, and the convolution~\eqref{eq-bessel-convolution} extends uniquely from $\mathcal D$ to
+the orthogonal projection $P_u=\eta_u\eta_u^*$ on $\mathcal B$; for unit $u$ its norm and trace are one and its
+determinant is $1-w$. The space $H_\sigma$ is infinite dimensional. For an infinite orthonormal sequence $u_j\in D$,
+$\eta_j=\mathcal Ju_j$ (the same measures, target, functional, representation and degree for every $j$) and
+$\beta\in\ell^1(\mathbb C)$, the operator $T_\beta=\sum_j\beta_jP_{u_j}$ is normal and trace class on $\mathcal B$ with
+\[
+ \Bigl\|T_\beta-\sum_{j\leq N}\beta_jP_{u_j}\Bigr\|_1=\sum_{j>N}|\beta_j|,\qquad\Tr T_\beta=\sum_j\beta_j,\qquad
+ \det(I-wT_\beta)=\prod_j(1-w\beta_j),
+\]
+positive exactly when all $\beta_j\geq0$; every finite sum is the bounded extension of convolution with
+$\sum_{j\leq N}\beta_je_{u_j}$ (unweighted sums have trace $N$; weights $2^{-j}$ give trace one and tail $2^{-N}$). For
+the chosen representatives the kernel $K_\beta(x,y)=\sum_j\beta_j\eta_j(x)\eta_j(y)^*$ converges absolutely in matrix
+norm for almost every pair, lies in $L^2(\nu\times\nu;\HS(W_p))$, and is an integral kernel for $T_\beta$. Taking
+$\beta_j=\gamma_j^{-2}$ gives $T_\beta=VBV^*$ for the isometry $Ve_j=\eta_j$, with determinant $G$, positive by the
+zero-location theorem; this uses the zeros as weights. Alternatively, with the recovered data of
+Theorem~\ref{thm-kernel}, assign to each pair $(\lambda,r)$, $1\leq r\leq m_K(\lambda)$, one projection with weight
+\begin{equation}\label{eq-recovered-weights}
+ c_\lambda=\frac{a_K(\lambda)}{m_K(\lambda)},\qquad\beta_{\lambda,r}=\frac{c_\lambda}{1-c_\lambda/4}=\lambda^{-2};
+\end{equation}
+then $0<c_\lambda<4$, and the sum is a copy of $B_K\oplus0$ with determinant $G$. The embedding depends on the chosen
+vectors, and a single atom mass used as a single weight does not give the full-multiplicity determinant.
+\end{maintheorem}
+
+So a fixed convolution space can carry any summable spectrum, including the xi spectrum; the arithmetic determination
+of the weights is a separate task. The positive prime family of Theorem~\ref{thm-obstructions}, placed on these
+projections, keeps its tails, trace and determinant, and its obstruction.
+
+\begin{proof}
+$D$ is dense, its closure being a nonzero closed invariant subspace, and it is invariant. Put $J_0u=\sqrt d[f_u]$ on $D$;
+\eqref{eq-mixed-bessel} says $\langle J_0v,J_0u\rangle=\langle v,u\rangle$, which forces linearity of the classes:
+expanding $\|J_0(au+bv)-aJ_0u-bJ_0v\|^2$ by the mixed identity gives the corresponding expansion of
+$\|(au+bv)-au-bv\|^2=0$. So $J_0$ is a linear isometry and extends to $\mathcal J$. In classes,
+\eqref{eq-bessel-convolution} reads $[\rconv(e_u)W]=\langle\eta_u,[W]\rangle\eta_u$, of norm at most $\|[W]\|_2$, so it
+extends uniquely to $\mathcal B$ as the rank-one projection $P_u$.
+
+$\mathsf G$ is noncompact by~\eqref{eq-boost-block}, and a nonzero left-invariant Borel measure on a second-countable locally
+compact noncompact group has infinite mass: a relatively compact open set has positive mass (else countably many
+translates would cover $\mathsf G$ with measure zero), and if its mass is finite, infinitely many disjoint translates, chosen
+to avoid the compact sets $g_i\overline U\,\overline U^{-1}$, give infinite total mass. If $\dim H_\sigma=m<\infty$, an
+orthonormal basis $v_i$ and a unit $u$ give $\sum_i|\langle v_i,\sigma(g)u\rangle|^2=1$, and integrating
+with~\eqref{eq-schur} gives $\mu_{\mathsf G}(\mathsf G)=m/d<\infty$, a contradiction. So $D$ is infinite dimensional, and Gram--Schmidt
+gives the orthonormal $u_j\in D$.
+
+The $\eta_j$ are orthonormal in $\mathcal B$; finite sums are diagonal on their span and zero on its complement, so the
+trace-norm differences are the sums of the remaining $|\beta_j|$, the limit is trace class with the stated tail, trace
+and determinant, normal, and positive exactly for nonnegative coefficients; the finite convolution statement is
+linearity of~\eqref{eq-bessel-convolution}. For the kernel, let $b(x)=\sum_j|\beta_j|\|\eta_j(x)\|^2$; Tonelli gives
+$\int b\,d\nu=\sum|\beta_j|$, so $b<\infty$ almost everywhere and
+$\sum_j|\beta_j|\|\eta_j(x)\|\|\eta_j(y)\|\leq b(x)^{1/2}b(y)^{1/2}$, which is absolute convergence. The terms
+$\Phi_j(x,y)=\eta_j(x)\eta_j(y)^*$ are orthonormal in $L^2(\nu\times\nu;\HS)$, since
+$\langle\Phi_i,\Phi_j\rangle=|\langle\eta_i,\eta_j\rangle|^2=\delta_{ij}$; so $\sum\beta_j\Phi_j$ converges in $L^2$ as
+$\ell^1\subset\ell^2$, a subsequence converges almost everywhere to the same function, and an $L^2$ matrix kernel defines a
+Hilbert--Schmidt integral operator, with convergence of the finite kernels giving Hilbert--Schmidt convergence of the
+operators to the trace-norm limit $T_\beta$. Finally $Ve_j=\eta_j$ identifies $T_\beta$ with
+$\operatorname{diag}(\beta_j)\oplus0$. For the xi weights Theorem~\ref{thm-xi} gives the determinant and positivity. For
+the recovered version, $m_K(\lambda)=(\lambda^2+1/4)a_K(\lambda)$ gives $c_\lambda=(\lambda^2+1/4)^{-1}\in(0,4)$ and
+$c_\lambda/(1-c_\lambda/4)=\lambda^{-2}$, repeated $m_K(\lambda)$ times, which is the spectrum of $B_K$ with full
+multiplicities (Theorem~\ref{thm-kernel}). Splitting the atom matters: for test data $\lambda=1$, $m=2$, $a=8/5$ (no claim
+about a zero of $\xi$), the split weights $c=4/5$, $\beta=1$ twice give $(1-w)^2$, while the unsplit mass gives
+$1-8w/5$, or $1-8w/3$ after transformation; neither keeps the divisor.
+\end{proof}
+
+\section{The natural boost}\label{sec-boost}
+
+\begin{maintheorem}[The boost obstruction]\label{thm-boost}
+In the setting of Theorem~\ref{thm-convolution}, suppose that for some $a>0$ and all $u,v\in D$ there is $C_{u,v}$ with
+\begin{equation}\label{eq-decay}
+ |\langle v,\sigma(g)u\rangle|\leq C_{u,v}\|g\|_{\mathrm{op}}^{-a}\qquad(g\in\mathsf G),
+\end{equation}
+for the Euclidean operator norm. Let $g_t$ be $\left(\begin{smallmatrix}\cosh t&\sinh t\\\sinh t&\cosh t\end{smallmatrix}
+\right)$ on the plane of~\eqref{eq-boost-block} and the identity on its orthogonal complement, and $V_t=\sigma(g_t)$.
+Then $V_t$ is a strongly continuous unitary group whose matrix coefficients, and all $\Tr(TV_t)$ with $T\in\Sone$, tend
+to zero as $|t|\to\infty$. It has no nonzero eigenvector, no nonzero finite-dimensional invariant subspace and no
+nonzero compact operator in its commutant, and every bounded intertwiner into $V_t$ from a unitary group with a complete
+orthonormal eigenbasis is zero. Consequently the arithmetic kernel $k$ of Theorem~\ref{thm-kernel} is not a matrix
+coefficient, trace coefficient or symmetric cosine trace coefficient of $V_t$, and the cyclic and full-multiplicity
+arithmetic groups of that theorem have no nonzero bounded intertwiner into $V_t$. On
+$\mathcal B_\sigma=\mathcal JH_\sigma$, right translations of the coefficient functions $f_u$, $u\in D$, extend uniquely
+to $\mathcal J\sigma(g)\mathcal J^{-1}$, and all of this holds there; no action on arbitrary ambient $L^2$ classes is
+asserted. In particular a nonzero compact operator realizing the xi determinant there cannot commute with the boost.
+\end{maintheorem}
+
+The source's \texttt{Std} hypothesis imposes $a\geq2(2r+k+1)^5$ in~\eqref{eq-decay}, with constants depending on each
+pair in $D$; only $a>0$ is used here. Density extends the vanishing to all vectors, not the rate.
+
+\begin{proof}
+The block preserves $\operatorname{diag}(1,-1)$ and the decomposition is orthogonal, so $g_t\in\mathsf G$; $g_{s+t}=g_sg_t$, and
+the Euclidean singular values $e^{\pm t}$ and $1$ give $\|g_t\|_{\mathrm{op}}=e^{|t|}$. So $V_t$ is a strongly continuous
+unitary group, and $|\langle v,V_tu\rangle|\leq C_{u,v}e^{-a|t|}\to0$ for $u,v\in D$. For arbitrary $u,v$ choose
+$u_0,v_0\in D$; uniformly in $t$, $|\langle v,V_tu\rangle-\langle v_0,V_tu_0\rangle|\leq\|v-v_0\|\|u\|+\|v_0\|\|u-u_0\|$,
+so all matrix coefficients vanish at infinity. A finite-rank $T$ is a sum of $ab^*$ with $\Tr(ab^*V_t)=\langle b,V_ta\rangle$,
+and $|\Tr((T-T_n)V_t)|\leq\|T-T_n\|_1$ passes this to all trace-class $T$. An eigenvector would have a self-coefficient
+of constant modulus; a finite-dimensional invariant subspace is invariant under the commuting unitaries $V_t$ and their
+inverses, hence has a common eigenbasis whose continuous characters are exponentials; a nonzero compact $Q$ in the
+commutant gives $Q^*Q$ there too, with a finite-dimensional invariant eigenspace for a positive eigenvalue; and an
+intertwiner $R$ from a group with eigenbasis $e_j$ sends $e_j$ to an eigenvector, so $Re_j=0$ and $R=0$. By
+Theorem~\ref{thm-kernel}, $k$ does not tend to zero, while every coefficient above, and every symmetric cosine
+coefficient $\tfrac12\Tr(TV_t)+\tfrac12\Tr(TV_{-t})$, does; the arithmetic groups have complete eigenbases. On the
+coefficient image, $f_u(xg)=l(\sigma(x)\sigma(g)u)=f_{\sigma(g)u}(x)$ for $u\in D$, which with the invariance of $D$ and the
+isometry $J_0$ defines a unitary operator on the dense classes, extending to $\mathcal J\sigma(g)\mathcal J^{-1}$; we do
+not translate arbitrary representatives when $\nu$ is not right invariant.
+\end{proof}
+
+The orthogonal-block condition cannot be weakened to a statement about two coordinate directions: for
+$H=\left(\begin{smallmatrix}1&0&1/2\\0&-1&0\\1/2&0&1\end{smallmatrix}\right)$, of signature $(2,1)$, the restriction to the
+first two coordinates is $\operatorname{diag}(1,-1)$, but their boost, extended by the identity, changes the cross terms.
+The source form has the orthogonal decomposition, and~\eqref{eq-boost-block} makes it explicit.
+
+\section{Finite algebraic identities and a Frobenius example}\label{sec-finite}
+
+These finite statements have a spectral content different from an infinite positive Fredholm realization.
+
+\begin{proposition}[An interlacing indicator determinant]\label{prop-interlacing}
+Let $u_0>\cdots>u_{k-1}$ and $\lambda_0>\cdots>\lambda_{n-1}$ be real, $n\geq k\geq0$, with $u_i\neq\lambda_j$ for
+$0\leq i,j<k$. For $C_{ij}=\mathbf1_{\{u_i>\lambda_j\}}$, $0\leq i,j<k$, $\det C$ is $0$ or $1$, and it is $1$ exactly when
+$\lambda_i<u_i$ ($0\leq i<k$) and $u_{i+1}<\lambda_i$ ($0\leq i<k-1$); for $k=0$ it is $1$.
+\end{proposition}
+
+\begin{proof}
+Each row is a block of zeros followed by ones; with $\tau_i$ the number of zeros, the decreasing $u_i$ give
+$0\leq\tau_0\leq\cdots\leq\tau_{k-1}\leq k$. A row with $\tau_i=k$ vanishes and equal thresholds give equal rows, so a
+nonzero determinant needs $\tau_i=i$, which makes $C$ upper triangular with unit diagonal. The condition $\tau_i=i$ means
+$u_i>\lambda_i$ and, for $i\geq1$, $u_i<\lambda_{i-1}$, strictly since no cross equality occurs.
+\end{proof}
+
+This agrees with the strict inequalities of Alp\"oge's \texttt{InterlaceS} but is a separate finite construction; the
+no-equality hypothesis matters, since a strict predicate and an indicator with a strict sign can disagree on the
+boundary.
+
+\begin{proposition}[The ordered highest-weight determinant]\label{prop-qdet}
+Let $n\geq0$, $A$ a nonzero unital complex algebra and $u$ a central variable. For $E_{ij}\in A$ put
+$\qdet_E(u)=\sum_{\sigma\in S_n}\operatorname{sgn}(\sigma)\prod_{j=0}^{n-1}\bigl((u-j)\delta_{\sigma(j),j}+E_{\sigma(j),j}\bigr)$,
+the factors ordered by increasing $j$; it is monic of degree $n$ ($1$ for $n=0$). If $M$ is a left $A$-module and
+$v\in M$ satisfies $E_{aa}v=\nu_av$ and $E_{ab}v=0$ for $a<b$, then in $M[Y]$
+\begin{equation}\label{eq-highest-weight}
+ \qdet_E\Bigl(Y+\frac{n-1}2\Bigr)v=\prod_{j=0}^{n-1}\Bigl(Y+\nu_j+\frac{n-1}2-j\Bigr)v.
+\end{equation}
+No commutator relation is needed, and no centrality in $A[u]$ is asserted.
+\end{proposition}
+
+\begin{proof}
+Only the identity permutation uses $u$ in every factor, so the leading coefficient is $1_A\neq0$. For a nonidentity
+permutation let $j$ be its largest moved column; then $\sigma(j)<j$, the factors to the right of column $j$ are diagonal
+and act on $v$ by scalars, and the next factor $E_{\sigma(j),j}$ kills $v$. The identity term acts by
+$\prod_j(u-j+\nu_j)$, and the substitution gives~\eqref{eq-highest-weight}.
+\end{proof}
+
+The ordered definition and highest-weight formula are Alp\"oge's \texttt{QDetHW}
+\citep[\href{\originalsourceurl/Formalism/RealPlaceAnalysis/RealPlaceTaylor/QuantumDetHighestWeightHolds.lean\#L68-L106}{lines
+68--106}]{Alpoge2026OriginalLean}, whose statement includes the matrix-unit commutator relations; the triangular
+argument records the weaker hypothesis that this specialization needs.
+
+\begin{proposition}[An elliptic Frobenius that cannot be positive]\label{prop-frobenius}
+The curve $E/\mathbb F_3$, $y^2z=x^3-xz^2$, with $(0:1:0)$, is elliptic with $\#E(\mathbb F_3)=4$ and $P_1(T)=1+3T^2$; in
+a complex realization the normalized Frobenius has eigenvalues $\pm i$, so no nonzero complex multiple of it is positive
+for any inner product. Moreover $E[3](\overline{\mathbb F}_3)=\{0\}$ while the group scheme $E[3]$ has length nine, so
+multiplication by four has one geometric fixed point and fixed-point length nine.
+\end{proposition}
+
+\begin{proof}
+On $z=1$, $f=y^2-x^3+x$ has $\partial f/\partial x=1$ in characteristic three, and at the one point $(0:1:0)$ with $z=0$
+the $z$-derivative of $y^2z-x^3+xz^2$ is $1$; so the cubic is smooth, also over $\overline{\mathbb F}_3$, hence
+geometrically integral of genus one with $H^0(\mathcal O)=\overline{\mathbb F}_3$ \citep[Tag~0BYD]{Stacks}, and elliptic;
+its discriminant $64=1$ is consistent with Tags~072J and~072T. For $x\in\mathbb F_3$, $x^3-x=0$ gives one point each, so
+$\#E(\mathbb F_3)=4$. Over $\mathbb F_9=\mathbb F_3[i]$, $x=a+bi$ has $x^3-x=bi$; $b=0$ gives three points, and for
+$b=\pm1$ both $\pm i$ are squares ($(1\mp i)^2=\pm i$), giving twelve; so $\#E(\mathbb F_9)=16$. The trace formula
+\citep[Tags~03V7--03V8]{Stacks} gives $\alpha+\beta=1+3-4=0$ and $\alpha^2+\beta^2=1+9-16=-6$, so $\alpha\beta=3$,
+$P_1(T)=1+3T^2$ and the eigenvalues are $\pm i\sqrt3$; a nonzero multiple has two opposite nonzero eigenvalues, not both
+nonnegative, and no change of inner product alters eigenvalues. For every $m$, $\#E(\mathbb F_{3^m})$ is $3^m+1$ for odd
+$m$ and $3^m+1-2(-3)^{m/2}$ for even $m$, always $\equiv1\pmod3$, so there is no nonzero geometric $3$-torsion point;
+the kernel formula \citep[Tag~03RP(5), $n=3$]{Stacks} gives length $9$, and the fixed-point scheme of $[4]$ is $E[3]$.
+\end{proof}
+
+The example is compatible with the Riemann hypothesis over finite fields, the normalized eigenvalues having absolute
+value one; positivity is a different assertion. It also clarifies \citet[Tag~03U2]{Stacks}: for $n\neq1$ the
+fixed-point scheme of $[n]$ is $E[n-1]$, of length $(n-1)^2$, which counts geometric points only when $n-1$ is invertible.
+
+\begin{proposition}[Boundary conventions for multiplication]\label{prop-boundaries}
+For this $E$ the map $[0]$ is not finite, so the finiteness of $[d]$ (locally free of degree $d^{2\dim A}$) needs
+$d\neq0$; and the equivalence of $A[n]$ being \'etale with $n$ being invertible needs $\dim A>0$, since for
+$A=\operatorname{Spec}\mathbb F_3$ the group scheme $A[3]$ is \'etale.
+\end{proposition}
+
+\begin{proof}
+The fibre of $[0]$ over the identity is all of $E$, of dimension one. $\operatorname{Spec}\mathbb F_3$ is an abelian
+variety \citep[Tag~03RO]{Stacks}, all its kernels are the one-point scheme, and the identity structure map is \'etale
+although $3=0$. The general statements in the Stacks project carry these hypotheses: Tag~0BFG assumes $d\neq0$, and
+Tag~0BFH a nonzero abelian variety. Tag~03RP(6) is stated for every abelian variety and needs the same assumption, by
+this example. Negative $d$ reduce to positive ones through the inversion.
+\end{proof}
+
+\section{Three clarifications of Grothendieck's notes}\label{sec-notes}
+
+The locators are scan numbers of the Montpellier archive, cote~1 \citep{ArchiveTrace}.
+
+\begin{proposition}[The order on scans~110 and~114]\label{prop-order}
+For $\alpha>1$, $P_\alpha(z)=\prod_{n\geq1}(1-z/n^\alpha)$ has genus zero and order $1/\alpha$. The function
+$e^{z^\omega}$, $\omega$ real, is entire of the stated order and of genus $\omega$ when $\omega$ is a nonnegative integer;
+for nonintegral or negative integral $\omega$ it is not an entire function on the plane.
+\end{proposition}
+
+\begin{proof}
+Genus zero holds since $\sum n^{-\alpha}<\infty$. With $N=\lfloor r^{1/\alpha}\rfloor$, at $z=-r$ the first $N$ factors are
+at least $2$, so $\log M(r)\geq N\log2$; and $\log M(r)\leq\sum_{n\leq N}\log(1+r/n^\alpha)+r\sum_{n>N}n^{-\alpha}$, where the
+first sum is at most $N\log(2r)-\alpha\log N!=O_\alpha(N)$ and the tail is at most $rN^{1-\alpha}/(\alpha-1)=O_\alpha(N)$.
+So $\log M(r)\asymp r^{1/\alpha}$. For an integer $m>0$, $M_{e^{z^m}}(r)=e^{r^m}$, of order and genus $m$; $m=0$ is
+constant. A nonintegral power changes by $e^{2\pi i\omega}$ around zero, and exponentiation cannot cancel this, since
+$(e^{2\pi i\omega}-1)z^\omega$ would take values in $2\pi i\mathbb Z$ on an open set; a negative integral power gives an
+essential singularity at zero.
+\end{proof}
+
+Scan~110 (lines 2--3) tentatively gives order $1$ for the product, ``sauf erreur''; scan~114 (lines 2--22) already
+asserts the correct reciprocal order, with a head-and-tail upper bound and $\beta$ for the exponent. The proof makes both
+bounds explicit. The undated leaves establish no revision order, and the exponential example needs the integer
+qualification; uncertain ink readings stay uncertain.
+
+\begin{proposition}[Exterior-power norms on scan~078]\label{prop-exterior}
+For trace-class $u$, $\|\bigwedge^nu\|_1=\sum_{i_1<\cdots<i_n}s_{i_1}(u)\cdots s_{i_n}(u)=\Tr\bigwedge^n|u|$; for
+Hilbert--Schmidt $u$, $\|\bigwedge^nu\|_2^2=\Tr\bigwedge^n(u^*u)$. So formula~(16) of scan~078 uses $|u|=(u^*u)^{1/2}$,
+formula~(17) the Hilbert--Schmidt norm, and the mixed estimate~(15) trace norms, not operator norms.
+\end{proposition}
+
+\begin{proof}
+The first identity is \citet[Lemma~3.1]{Simon1977}, recalled in hexagon:2611.01497 (Proposition~2.1 there). For the
+second, the singular values of $\bigwedge^nu$ on the exterior basis are the products $s_{i_1}\cdots s_{i_n}$, first for
+truncations and then in the limit, and their squared sum is the elementary symmetric sum in the $s_i^2$, which is
+$\Tr\bigwedge^n(u^*u)$. At $n=1$, $u=I_2$, the latter gives $\sqrt2$ against the trace norm $2$, and for $u=I_N$ an
+operator-norm reading of~(15) would assert $N\leq1$; these tests fix the conventions, not the presence of an unprinted
+subscript.
+\end{proof}
+
+\begin{proposition}[The domain on scan~081]\label{prop-domain}
+Let $f$ be a finite convex function on an open convex $U\subset\mathbb R^d$ and, for $a\in U$, $L_a\leq f$ an affine
+support with $L_a(a)=f(a)$. Then $f(x)=\sup_aL_a(x)$ for $x\in U$, with the supremum attained; outside $U$, $f$ is
+undefined without an extension, and even the natural extension $\sup_aL_a$ need not attain its supremum.
+\end{proposition}
+
+\begin{proof}
+On $U$ the inequalities give $\sup_aL_a\leq f$ and $a=x$ gives equality. For $U=(0,\infty)$ and $f(x)=1/x$, the tangent
+$L_a(x)=2/a-x/a^2$ supports $f$, and at $x=0$ the values $2/a$ have supremum $+\infty$, attained by none.
+\end{proof}
+
+So item~3 of scan~081 needs $x\in U$; the supporting-hyperplane argument on the open set is not in question.
+
+\section{What remains open}\label{sec-open}
+
+The constructions identify the xi determinants exactly, and their positivity is now a theorem. What no construction
+here provides is an independent arithmetic route to an operator with determinant $G$. A proposed family of finite
+positive matrices must be shown both to converge in trace norm and to have determinant $G$; Proposition~\ref{prop-approx}
+separates these tasks, and Theorem~\ref{thm-obstructions} shows that convergence and the correct first trace do not
+settle the second. For the period identities: the rank-one factorization makes each diagonal period operator positive
+and finite sums give~\eqref{eq-period-frame} and~\eqref{eq-frame-minors}; to go further one must place all vectors in one
+Hilbert space by compatible maps and prove $\sum_jt_jd_j\|l_j(v_j)\|^2<\infty$, which is necessary and sufficient
+(Theorem~\ref{thm-frames}), and the source's bounded families do not perform this step. Even then $\det(I-wA)=G(w)$ needs
+arithmetic content, for instance equality of all Fredholm coefficients with the Taylor coefficients of $G$, which for a
+signed period formula means the complete identities~\eqref{eq-needed-minors}. Several readings are excluded: open paths
+need the insertion of Theorem~\ref{thm-paths}, the signed scalar fails kernel positivity (Theorem~\ref{thm-gram}), fixed
+finite determinants fail by degree, and the natural boost fails by decay (Theorem~\ref{thm-boost}). The Berezin
+construction gives positive operators with fully specified determinants, but no choice of measure is shown to give
+$G$; and the convolution model gives $G$ only after the spectrum is inserted (Theorem~\ref{thm-convolution}). Different
+actions or arithmetic constructions are not excluded.
+
+What remains open is also a matter of sources. Alp\"oge's announcement qualifies parts of its chronology as a
+provisional paraphrase \citep[pp.~3--4, items~1, 4 and~7; p.~3, n.~4]{Alpoge2026Announcement}, and its symbols $W$ and $S$
+and its named determinants do not specify matrices or formal declarations. The scalar endpoint and its character weights
+correspond as stated in Section~\ref{sec-dirichlet}, and Proposition~\ref{prop-weil} fixes one concrete Mellin
+normalization; identifying a differently named historical form, or a unique determinant behind each timeline entry,
+needs the matrices, domains and normalizations specified. None of this bears on the validity of the independently
+verified formal theorem.
+
+\section*{Who did what, what changed, and where the records are}
+
+Version~1 of hexagon:2611.01498 (``Riemann's xi function and Grothendieck's trace formula'') and version~1 of
+hexagon:2611.01500 (``Alp\"oge's period identities and Grothendieck's trace formula'') were produced by GPT-6 Astra
+(OpenAI), ChatGPT Pro mode, on 29--30 November 2026. For both, separate instances of the model reconstructed the main
+statements from their statements alone before seeing the proofs, and source-aware reviews followed; these are not
+checks by another model or a person. Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read
+every proof and page of both, confirmed that the cited 2026 announcement and verification reports are online, compared
+the declarations named in Sections~\ref{sec-dirichlet} and~\ref{sec-convolution} with the pinned source, and checked the
+citations of SGA~6 and the Stacks project. Reviews by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 2 December 2026 made
+the zeta and Dirichlet conclusions unconditional, now that the zero-location theorem is proved, while keeping every
+hypothesis of the general families and every analytic Bessel and decay assumption; separate instances re-derived the
+positive spectra, the Fourier-mass recovery and the changed arithmetic conclusions. On 5 December 2026 Claude Opus~5.5 at
+effort max read those reviews and their proofs.
+
+This version was written by hand on 5 December 2026 by Claude Opus~5.5 (Anthropic) at effort max. It joins the two
+papers into one, states the question and the two families of constructions at the start, defines the xi operators once,
+and states the positive prime-weighted family once (version~1 of 2611.01500 had restated it from 2611.01498); the two
+statements on trace-norm limits of positive finite operators are one proposition. It follows every proof again; no
+statement was strengthened or weakened. Theorems~A--D of the xi paper keep their letters, its Proposition~3.1 is
+Proposition~\ref{prop-li}; Theorems~A--F of the period paper are Theorems~\ref{thm-paths}--\ref{thm-boost}, and its finite
+exterior formula is part of Proposition~\ref{prop-approx}. Version~2 of hexagon:2611.01500 is a short notice pointing here.
+Earlier rewrites of the front parts of both papers by Claude Fable~5.2 (Anthropic) at effort max are superseded. No human
+has checked this paper, and no Lean kernel replay is claimed; the original Lean development and its external verification
+reports are credited to their authors. Our text is dedicated to the public domain under CC0~1.0. The programs, finite
+checks and records are in the \href{\workbenchurl}{schemes and moduli workbench}; the permanent records address is
+\url{\recordurl}.
+
+\begingroup\small
+\begin{thebibliography}{30}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Alp{\"o}ge(2026{\natexlab{a}})]{Alpoge2026Announcement}
+Levent Alp{\"o}ge.
+\newblock {[Announcement of a Lean proof of the Riemann Hypothesis and Dirichlet GRH]}.
+\newblock Four-page author announcement, November 2026{\natexlab{a}}.
+\newblock URL \url{https://alpo.ge/remark.pdf}.
+\newblock Descriptive title for the untitled author announcement accompanying the original release.
+
+\bibitem[Alp{\"o}ge(2026{\natexlab{b}})]{Alpoge2026OriginalLean}
+Levent Alp{\"o}ge.
+\newblock {[Original Lean development for the Riemann Hypothesis and GRH for Dirichlet L-functions]}.
+\newblock Source code, original release of 20 November 2026, November 2026{\natexlab{b}}.
+\newblock URL
+  \url{https://github.com/homeowmorphism/riemann-hypothesis-original/tree/40e56bab026552e089d7afcfeff08d2defb9c005/src}.
+\newblock Original-source mirror, as-published commit 40e56bab026552e089d7afcfeff08d2defb9c005. The title is descriptive.
+
+\bibitem[Berthelot(1971)]{BerthelotSGA6V}
+Pierre Berthelot.
+\newblock G{\'e}n{\'e}ralit{\'e}s sur les {$\lambda$}-anneaux.
+\newblock In Pierre Berthelot, Alexander Grothendieck, and Luc Illusie, editors, \emph{Th{\'e}orie des intersections et
+  th{\'e}or{\`e}me de {Riemann--Roch} ({SGA} 6)}, volume 225 of \emph{Lecture Notes in Mathematics}. Springer, 1971.
+\newblock URL \url{https://library.slmath.org/nonmsri/sga/sga/pdf/sga6.pdf}.
+
+\bibitem[Grothendieck(1956)]{Groth1956Fredholm}
+Alexander Grothendieck.
+\newblock La th{\'e}orie de {Fredholm}.
+\newblock \emph{Bulletin de la Soci{\'e}t{\'e} Math{\'e}matique de France}, 84:\penalty0 319--384, 1956.
+\newblock \doi{10.24033/bsmf.1476}.
+\newblock URL \url{https://www.numdam.org/article/BSMF_1956__84__319_0.pdf}.
+
+\bibitem[Grothendieck(n.d.)]{ArchiveTrace}
+Alexander Grothendieck.
+\newblock Montpellier archive, cote 1: trace and determinant notes.
+\newblock Undated manuscript, Universit{\'e} de Montpellier, n.d.
+\newblock URL \url{https://grothendieck.umontpellier.fr/1.pdf}.
+
+\bibitem[Kedlaya(n.d.)]{KedlayaANT}
+Kiran~S. Kedlaya.
+\newblock Notes on analytic number theory, n.d.
+\newblock URL \url{https://kskedlaya.org/ant/}.
+
+\bibitem[{Lean FRO and Mathlib Initiative}(2026)]{LeanCertification2026}
+{Lean FRO and Mathlib Initiative}.
+\newblock Lean verification of the {Riemann} hypothesis, November 2026.
+\newblock URL \url{https://leanprover-community.github.io/blog/posts/riemann-hypothesis/}.
+
+\bibitem[{National Institute of Standards and Technology}(n.d.)]{DLMF}
+{National Institute of Standards and Technology}.
+\newblock {NIST} digital library of mathematical functions, n.d.
+\newblock URL \url{https://dlmf.nist.gov/25.15}.
+
+\bibitem[Neretin(2001)]{Neretin2001}
+Yurii~A. Neretin.
+\newblock Index hypergeometric transform and imitation of analysis of {Berezin} kernels on hyperbolic spaces.
+\newblock \emph{Sbornik: Mathematics}, 192\penalty0 (3):\penalty0 403--432, 2001.
+\newblock \doi{10.1070/SM2001v192n03ABEH000552}.
+\newblock URL \url{https://arxiv.org/abs/math/0104035}.
+
+\bibitem[{OpenAI}(2026)]{OpenAI2026Determinant}
+{OpenAI}.
+\newblock Determinant-conjecture formalization: problem 197.
+\newblock OpenAI mathematics repository, explanatory note, 2026.
+\newblock URL \url{https://github.com/openai/math/blob/main/lean/docs/197.md}.
+
+\bibitem[Pituk(2012)]{PitukLandau}
+Mih{\'a}ly Pituk.
+\newblock A limit boundary value problem for a nonlinear difference equation.
+\newblock Author manuscript, 2012.
+\newblock URL \url{https://real.mtak.hu/43879/1/limit_bvp.pdf}.
+
+\bibitem[Ramar{\'e}(2013)]{Ramare2013}
+Olivier Ramar{\'e}.
+\newblock Explicit estimates for the summatory function of {\(\Lambda(n)/n\)} from the one of {\(\Lambda(n)\)}.
+\newblock \emph{Acta Arithmetica}, 159\penalty0 (2):\penalty0 113--122, 2013.
+\newblock \doi{10.4064/aa159-2-2}.
+
+\bibitem[Ramar{\'e}(n.d.)]{RamareCorr}
+Olivier Ramar{\'e}.
+\newblock Corrigendum to: Explicit estimates for the summatory function of {\(\Lambda(n)/n\)} from the one of
+  {\(\Lambda(n)\)}, n.d.
+\newblock URL \url{https://ramare-olivier.github.io/Maths/Corrigendum-PsiTildeSimple-Acta-02.pdf}.
+
+\bibitem[Rubinstein(2026{\natexlab{a}})]{Rubinstein2026OriginalGRH}
+Michael Rubinstein.
+\newblock {An independent check of the Lean proof of RH and GRH}.
+\newblock Primary verification report, November 2026{\natexlab{a}}.
+\newblock URL \url{https://mrubinst.github.io/grh-lean-verification/}.
+
+\bibitem[Rubinstein(2026{\natexlab{b}})]{Rubinstein2026}
+Michael~O. Rubinstein.
+\newblock An outline of the shortened proof of the {Riemann} hypothesis.
+\newblock Author exposition, 2026{\natexlab{b}}.
+\newblock URL \url{https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.tex}.
+
+\bibitem[Simon(1977)]{Simon1977}
+Barry Simon.
+\newblock Notes on infinite determinants of {Hilbert} space operators.
+\newblock \emph{Advances in Mathematics}, 24:\penalty0 244--273, 1977.
+\newblock \doi{10.1016/0001-8708(77)90057-3}.
+\newblock URL \url{https://math.caltech.edu/SimonPapers/74.pdf}.
+
+\bibitem[Sutherland(2026)]{Sutherland2026OriginalRH}
+Andrew~V. Sutherland.
+\newblock {Verification files for the Lean proof of the Riemann Hypothesis}.
+\newblock MIT primary verification report, updated 27 November 2026, November 2026.
+\newblock URL \url{https://math.mit.edu/~drew/grh/}.
+
+\bibitem[Suzuki(2023)]{Suzuki2023}
+Masatoshi Suzuki.
+\newblock Aspects of the screw function corresponding to the {Riemann} zeta-function.
+\newblock \emph{Journal of the London Mathematical Society}, 108\penalty0 (4):\penalty0 1448--1487, 2023.
+\newblock \doi{10.1112/jlms.12785}.
+\newblock URL \url{https://arxiv.org/abs/2206.03682}.
+
+\bibitem[Suzuki(2025)]{SuzukiWeil}
+Masatoshi Suzuki.
+\newblock On the {Hilbert} space derived from the {Weil} distribution.
+\newblock \emph{Canadian Journal of Mathematics}, 2025.
+\newblock \doi{10.4153/S0008414X25101739}.
+\newblock URL \url{https://arxiv.org/abs/2301.00421}.
+
+\bibitem[{The Stacks Project Authors}(2026)]{Stacks}
+{The Stacks Project Authors}.
+\newblock The {Stacks Project}, 2026.
+\newblock URL \url{https://stacks.math.columbia.edu}.
+
+\bibitem[Titchmarsh(1986)]{Titchmarsh1986}
+Edward~Charles Titchmarsh.
+\newblock \emph{The Theory of the Riemann Zeta-Function}.
+\newblock Clarendon Press, Oxford, 2 edition, 1986.
+
+\bibitem[Voros(2006)]{Voros2006}
+Andr{\'e} Voros.
+\newblock Sharpenings of {Li}'s criterion for the {Riemann} hypothesis.
+\newblock \emph{Mathematical Physics, Analysis and Geometry}, 9:\penalty0 53--63, 2006.
+\newblock \doi{10.1007/s11040-005-9002-8}.
+\newblock URL \url{https://arxiv.org/abs/math/0506326}.
+
+\end{thebibliography}
+\endgroup
+\end{document}

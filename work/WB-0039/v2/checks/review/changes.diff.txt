@@ -1,0 +1,285 @@
+--- posted/paper.tex
++++ next_version/paper.tex
+@@ -30,32 +30,33 @@
+ \newcommand{\Sone}{\mathcal S_1}
+ \newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+ \newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+-\title{Riemann's xi function and Grothendieck's trace formula\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+-mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
++\title{Riemann's xi function and Grothendieck's trace formula\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI), ChatGPT Pro
++mode and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+ who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+ they are dedicated to the public domain under CC0~1.0.}\\[0.6em]
+ \large Cohomology and motives IV: schemes, XV}
+ \author{}
+-\date{30 November 2026}
++\date{2 December 2026; version 2}
+ \begin{document}
+ \maketitle
+ \begin{abstract}
+-Grothendieck's determinant theory and the classical product for Riemann's
+-xi function provide trace-class realizations whose positivity is exactly
+-the Riemann hypothesis. We give the complete normalization, compare the
+-resulting trace polynomials with Voros's formulas for Li's coefficients,
+-and reconstruct the same spectra from an arithmetic cosine kernel.
+-The kernel's cyclic representation has one dimension at each distinct
+-frequency; its atomic masses recover the integer zero multiplicities
+-needed by the ordinary Fredholm determinant. For finite rationally
+-weighted completed families, we prove the precise divisor integrality
+-criterion, including the halving of a central multiplicity under the
+-quadratic change of variable. A positive prime-weighted family with the
+-correct logarithmic-derivative trace nevertheless has the wrong zero
+-count for the xi determinant. These are operator realizations and
+-criteria, using classical analytic inputs; the recent externally
+-certified theorem of Alp\"oge is identified separately and is not
+-reproved here.
++Riemann's xi product and Grothendieck's determinant theory give positive
++trace-class realizations after Alp\"oge's theorem of 20 November 2026.
++We state the resulting positivity, Li trace-polynomial inequalities and
++arithmetic Fourier representation unconditionally, with the zero-location
++theorem as a known input. The arithmetic kernel's atomic masses recover
++the integer zero multiplicities required by the ordinary Fredholm
++determinant; its cyclic representation alone records one dimension per
++distinct frequency. For finite rationally weighted completed families,
++we give the divisor integrality criterion, including the halving of a
++central multiplicity under the quadratic change of variable. The
++positive conclusion applies to Dirichlet families; general completed
++families keep their own zero-location hypotheses. A positive
++prime-weighted family with the correct logarithmic-derivative trace has
++the wrong zero count for the xi determinant. Classical product,
++explicit-formula and positivity results receive their exact credit.
++The text was produced and reviewed by GPT-6 Astra (OpenAI),
++ChatGPT Pro mode; no human has checked it.
+ \end{abstract}
+ 
+ \section{The determinant and its arithmetic meaning}
+@@ -97,28 +98,46 @@
+ \citet[Theorems 3.8, 3.10 and 3.11]{KedlayaANT}.
+ None of these inputs assumes the Riemann hypothesis or simple zeros.
+ 
++We also use Alp\"oge's theorem, announced with Claude on 20 November
++2026: every nontrivial zero of $\zeta$ is on the critical line, and every
++zero in $0<\Re s<1$ of every Dirichlet $L$-function is on that line.
++The exact public statements are \texttt{riemannHypothesis},
++\texttt{LFunction\_ne\_zero\_of\_half\_lt\_re}, and
++\texttt{LFunction\_eq\_zero\_re}; the last two range over every positive
++modulus and every character, including imprimitive characters
++\citep{Alpoge2026Announcement,Sutherland2026OriginalRH,Rubinstein2026OriginalGRH}.
++The reported independent kernel checks and statement comparisons are
++external verification of this known input; no kernel replay is claimed
++here. Thus the zeta and Dirichlet positivity conclusions below are
++unconditional as of 2 December 2026. Neither simplicity nor zero
++location for general Hecke, Artin or automorphic functions follows
++from this input. The historical equivalences below describe the
++mechanism, not an open reformulation or a new proof of that theorem.
++
++
+ \begin{maintheorem}[The two xi determinants]\label{theorem-xi-determinants}
+-Choose one member $\gamma_j$ of each pair $\{\gamma,-\gamma\}$ of
+-zeros of $\Xi$, repeating it according to its multiplicity. On
++Enumerate the positive zeros $\gamma_j>0$ of $\Xi$, repeating each
++according to its multiplicity. On
+ $\ell^2(J)$ define $Be_j=\gamma_j^{-2}e_j$ and
+-$C=B(I+B/4)^{-1}$. Both operators are normal and trace class, and
++$C=B(I+B/4)^{-1}$. Both operators are positive, injective and trace class, and
+ \begin{equation}\label{eq-two-determinants}
+  \det(I-wB)=G(w),\qquad
+  \det(I-s(1-s)C)=2\xi(s).
+ \end{equation}
+-The inverse in the definition of $C$ exists. The following conditions
+-are equivalent: the Riemann hypothesis; $B\geq0$; and $0\leq C\leq4I$.
+-Under these conditions $B$ is injective, but $0$ belongs to its
+-spectrum and no positive constant $\varepsilon$ satisfies
+-$B\geq\varepsilon I$.
++The inverse in the definition of $C$ exists, and every eigenvalue of
++$C$ lies in $(0,4)$. Both $C$ and $4I-C$ have strictly positive
++quadratic forms on nonzero vectors. The point $0$ belongs to the
++spectrum of $B$ and of $C$; neither is bounded below by a positive
++multiple of the identity. Historically, $B\geq0$ and
++$0\leq C\leq4I$ were equivalent criteria for the Riemann hypothesis;
++the cited zero-location theorem now establishes both.
+ Away from the zeros of $\xi$,
+ \begin{equation}\label{eq-xi-resolvent}
+  \frac{\xi'(s)}{\xi(s)}
+  =(2s-1)\Tr\bigl(C(I-s(1-s)C)^{-1}\bigr).
+ \end{equation}
+ Every trace-class operator with determinant $G$ has the same power
+-traces as $B$, but it need not be positive, even when the Riemann
+-hypothesis holds. There is also a realization of $B$ on $L^2(0,1)$
++traces as $B$, but it need not be positive. There is also a realization of $B$ on $L^2(0,1)$
+ with continuous integral kernel
+ $2\sum_{j\geq1}\gamma_j^{-2}\sin(\pi jx)\sin(\pi jy)$.
+ \end{maintheorem}
+@@ -146,10 +165,8 @@
+ 
+ \begin{maintheorem}[The arithmetic kernel and full multiplicities]
+ \label{theorem-arithmetic-kernel}
+-The function $k$ is continuous, real and even. The Riemann hypothesis,
+-boundedness of $k$ on $\mathbb R$, and positive definiteness of $k$
+-are equivalent. Under these conditions its unique finite positive
+-Fourier measure is
++The function $k$ is continuous, real, even, bounded and positive
++definite. Its unique finite positive Fourier measure is
+ \[
+  \mu_K=\sum_{\gamma>0}\frac{m_\gamma}{\gamma^2+1/4}
+                  (\delta_\gamma+\delta_{-\gamma}),
+@@ -177,8 +194,10 @@
+ In contrast, the cyclic representation of $k$ has one dimension per
+ distinct signed atom. The determinant of the inverse square of its
+ positive-frequency generator equals $G$ if and only if all zeros are
+-simple. Finally, $k$ does not tend to zero at infinity, whether or not
+-the Riemann hypothesis is assumed.
++simple; simplicity is not asserted. Finally, $k$ does not tend to
++zero at infinity. Boundedness and positive definiteness were each
++classical criteria for the Riemann hypothesis, and are now established
++properties of this arithmetic kernel.
+ \end{maintheorem}
+ 
+ The explicit formula carrying this theorem is Ramar\'e's corrected
+@@ -320,9 +339,10 @@
+ formal endpoint for primitive characters is discussed in
+ Section~\ref{sec-character-family}, with its finite-family
+ definitions. This paper does not rerun that formal verification.
+-Its equivalences and constructions are proved from the classical
+-inputs above, so the source and role of the recent theorem stay
+-separate from the determinant arguments.
++Its operator constructions follow from the classical analytic inputs;
++the zero-location theorem supplies the unconditional positive spectra.
++The argument below also records the reverse implications to locate
++exactly where that known theorem is used.
+ 
+ \section{Proof overview}
+ 
+@@ -371,7 +391,9 @@
+ $\gamma=(\rho-1/2)/i=\tau+i(1/2-\beta)$. Thus
+ $|\Im\gamma|<1/2$, and the reflection $\rho\mapsto1-\rho$
+ corresponds to $\gamma\mapsto-\gamma$. There is no zero at
+-$\gamma=0$. On dyadic height ranges, \eqref{eq-zero-count} gives
++$\gamma=0$: the alternating eta series is positive at $1/2$, and
++$\zeta(1/2)=\eta(1/2)/(1-\sqrt2)<0$. Alp\"oge's theorem makes
++all the $\gamma$ real, so we take the positive member of each pair. On dyadic height ranges, \eqref{eq-zero-count} gives
+ $O(2^k(k+1))$ zeros and $|\gamma|\gg2^k$. Hence
+ $\sum_j|\gamma_j|^{-2}<\infty$. The diagonal $B$ is therefore
+ normal and trace class.
+@@ -421,7 +443,11 @@
+ $\rho=\beta+i\tau$, the imaginary part of $\rho(1-\rho)$ is
+ $\tau(1-2\beta)$. Nonreal zeros have $\tau\ne0$, so its reality
+ forces $\beta=1/2$. Conversely the critical line gives
+-$c=(\tau^2+1/4)^{-1}\in(0,4)$. This proves the equivalences.
++$c=(\tau^2+1/4)^{-1}\in(0,4)$. This proves the historical equivalences; the cited theorem supplies
++the critical-line condition. Since the eigenvalues of $C$ are positive
++and tend to zero, $C$ is injective but not bounded below, and $0$ is in
++its spectrum. Since all eigenvalues are less than $4$, both asserted
++quadratic forms are strictly positive.
+ Every diagonal value of $B$ is nonzero, so $B$ is injective.
+ Infinitely many of its values tend to zero by
+ \eqref{eq-zero-count}. The unit eigenvectors then rule out
+@@ -432,8 +458,8 @@
+  \log\det(I-wT)=-\sum_{n\geq1}\frac{w^n}{n}\Tr(T^n).
+ \]
+ Equality of determinants therefore gives equality of all power
+-traces. Under the Riemann hypothesis these are
+-$\sum_j\gamma_j^{-2n}>0$. To see why this is not positivity of
++traces. These are $\sum_j\gamma_j^{-2n}>0$ by the proved
++zero-location theorem. To see why this is not positivity of
+ $T$, let $N$ on $\mathbb C^2$ have matrix
+ $\left(\begin{smallmatrix}0&1\\0&0\end{smallmatrix}\right)$.
+ Then $T=B\oplus N$ is trace class, has the same determinant and
+@@ -454,8 +480,8 @@
+  \lambda_n=\Tr P_n(C)=\Tr\bigl(2I-2T_n(I-C/2)\bigr).
+ \]
+ The expression inside the last trace is one trace-class polynomial;
+-the two terms are not traced separately. Under the Riemann
+-hypothesis $P_n(C)\geq0$ and $\lambda_n>0$.
++the two terms are not traced separately. One has $P_n(C)\geq0$
++and $\lambda_n>0$.
+ \end{proposition}
+ \begin{proof}
+ We use the known paired-zero formula for $\lambda_n$ in
+@@ -468,7 +494,8 @@
+ converges absolutely. This proves the stated reformulation of
+ Voros's identity, without assuming simplicity.
+ 
+-Under the Riemann hypothesis, $0<c<4$ and
++By the positive conclusion of Theorem~\ref{theorem-xi-determinants},
++$0<c<4$ and
+ $1-c/2\in[-1,1]$, where $|T_n|\leq1$. Every diagonal value
+ $P_n(c)$ is nonnegative. Furthermore $P_n'(0)=n^2>0$, so
+ $P_n(c)>0$ for all sufficiently small positive $c$. There are
+@@ -530,7 +557,7 @@
+ is normal. Equivalently,
+ $G_\zeta(X)=b(X)+2\sqrt X\Tr(C\cos(A\log X))$ for $X\geq1$.
+ Moreover $\log(4\pi)-1\leq b(X)<\log(2\pi)$ for finite
+-$X\geq1$. Under the Riemann hypothesis,
++$X\geq1$. By the proved zero-location theorem,
+ $|G_\zeta(X)-b(X)|\leq2\lambda_1\sqrt X$.
+ \end{proposition}
+ \begin{proof}
+@@ -581,8 +608,8 @@
+ domain. This gives closedness and normality of $A$.
+ The nonnegative terms subtracted in \eqref{eq-b} decrease
+ as $X$ increases, and their sum is strictly positive for
+-finite $X$, proving both bounds for $b$. Under the
+-Riemann hypothesis, $C\geq0$ and the self-adjoint $A$
++finite $X$, proving both bounds for $b$. By the proved
++zero-location theorem, $C\geq0$ and the self-adjoint $A$
+ has $\|\cos(tA)\|\leq1$; its diagonal trace is bounded
+ in modulus by $\Tr C=\lambda_1$. The cosine formula
+ then gives the square-root bound.
+@@ -644,7 +671,7 @@
+ \end{proof}
+ 
+ \begin{proof}[Proof of Theorem~\ref{theorem-arithmetic-kernel}]
+-Under the Riemann hypothesis, pair the signed ordinates in
++By the proved zero-location theorem, pair the signed ordinates in
+ \eqref{eq-k-spectral}. The result is
+ \begin{equation}\label{eq-cosine-measure}
+  k(t)=2\sum_{\gamma>0}\frac{m_\gamma\cos(\gamma t)}{\gamma^2+1/4}
+@@ -747,7 +774,7 @@
+ 
+ \begin{proposition}[Cyclic traces and the signed realization]
+ \label{proposition-cyclic-traces}
+-Under the equivalent conditions of Theorem
++By the established positive conclusion of Theorem
+ \ref{theorem-arithmetic-kernel}, let $A_{\rm cyc}$ and $U_t$ be
+ the generator and translations on $L^2(\mu_K)$. Multiplication
+ by $a_K(\lambda)$ defines a positive trace-class operator $D_K$,
+@@ -822,7 +849,7 @@
+ At $X=1$ the two quadratic values are $8\lambda_1$ and $0$.
+ Thus positivity of this specified Weil form is equivalent to
+ positive definiteness of $k$ on the finite span.
+-Under the Riemann hypothesis, $A$ is self-adjoint and, for
++By the proved zero-location theorem, $A$ is self-adjoint and, for
+ $F_\pm=I\pm ae^{itA}$, the same value is
+ $2\Tr(CF_\pm^*F_\pm)=2\|F_\pm C^{1/2}\|_2^2$.
+ \end{proposition}
+@@ -843,7 +870,7 @@
+ The two inequalities follow by dividing the real-amplitude
+ formula by $2X^{\eta-1}>0$. At $X=1$, the two vectors are
+ $2q_0$ and zero, proving the endpoint values directly.
+-Under the Riemann hypothesis, $1-\overline\rho=\rho$, so
++By the proved zero-location theorem, $1-\overline\rho=\rho$, so
+ $W(f,f)=\sum_\rho N_\rho|\mathcal Mf(\rho)|^2$.
+ Also $F_\pm^*F_\pm=(1+a^2)I\pm2a\cos(tA)$ for the real
+ $a$ in the statement. The trace formula just proved and
+@@ -1240,7 +1267,7 @@
+ projections. A particular convolution or Bessel realization
+ requires its own hypotheses; those are independent of the
+ zero-count argument. The arithmetic kernel supplies
+-the needed multiplicities once its positivity is known,
++the needed multiplicities with its established positivity,
+ whereas the prime weights $\Lambda(n)n^{-2}$ do not.
+ 
+ \section{Three clarifications of Grothendieck's analytic notes}
+@@ -1412,6 +1439,11 @@
+ expert and newcomer readings, primary-source comparisons,
+ and the typesetting inspection are also recorded.
+ Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page, confirmed that the cited 2026 announcement and verification reports are online at their addresses, and compared the definitions and declarations named in Section~\ref{sec-character-family} with the pinned source.
++This review by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on
++2 December 2026 makes the zeta and Dirichlet consequences unconditional,
++retains the exact scope of the general-family hypotheses, and preserves
++Suzuki's credit; a separate instance independently re-derived the
++positive spectra and the Fourier-mass recovery before their inclusion.
+ No human has checked this paper. The external Lean
+ verification reports are attributed to their authors;
+ no Lean kernel replay is claimed here.
