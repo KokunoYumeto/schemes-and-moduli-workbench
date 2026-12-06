@@ -1,0 +1,132 @@
+--- posted/paper.tex
++++ next_version/paper.tex
+@@ -35,13 +35,13 @@
+ \newcommand{\workbenchurl}{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}
+ \newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+ \newcommand{\originalsourceurl}{https://github.com/homeowmorphism/riemann-hypothesis-original/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src}
+-\title{Alp\"oge's period identities and Grothendieck's trace formula\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+-mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
++\title{Alp\"oge's period identities and Grothendieck's trace formula\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI), ChatGPT Pro
++mode and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+ who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+ they are dedicated to the public domain under CC0~1.0.}\\[0.6em]
+ \large Cohomology and motives IV: schemes, XVI}
+ \author{}
+-\date{30 November 2026}
++\date{2 December 2026; version 2}
+ \begin{document}
+ \maketitle
+ \begin{abstract}
+@@ -59,7 +59,11 @@
+ The natural boost action is nevertheless mixing and cannot realize the
+ arithmetic pure-point flow. Exact weighted path counts and a Frobenius
+ example distinguish finite determinants, positivity and the spectral
+-information required by Riemann's xi function.
++information required by Riemann's xi function. Alp\"oge's
++zero-location theorem now makes the chosen xi spectrum positive; the
++Bessel identities and decay assumptions remain explicit. This text was
++produced and reviewed by GPT-6 Astra (OpenAI), ChatGPT Pro mode;
++no human has checked it.
+ \end{abstract}
+ 
+ \section{Positive operators and the determinant question}
+@@ -73,6 +77,20 @@
+ identities or normalized Bessel convolutions identify a positive operator
+ with that determinant. Each construction has precise content; the
+ passage between them requires additional identities.
++
++Throughout, we use Alp\"oge's theorem of 20 November 2026, announced
++with Claude, that the nontrivial zeta zeros, and the zeros in the
++critical strip of every Dirichlet $L$-function, lie on the critical
++line. The public statements \texttt{riemannHypothesis} and
++\texttt{LFunction\_eq\_zero\_re} and their external kernel and
++statement checks are recorded by
++\citet{Sutherland2026OriginalRH,Rubinstein2026OriginalGRH}.
++Consequently the xi positivity and arithmetic pure-point conclusions
++below are unconditional as of 2 December 2026. This removes no
++hypothesis concerning Schur orthogonality, Bessel maps, convolution,
++measurability or decay, and gives no claim about general Hecke or
++automorphic functions or simplicity of zeros.
++
+ 
+ All Hilbert spaces are complex and their inner products are
+ conjugate-linear in the first variable. An operator is positive when it
+@@ -95,7 +113,8 @@
+ count imply that it has infinitely many zeros. Paper XV, Theorem~A,
+ gives $B=\operatorname{diag}(\gamma_j^{-2})\in\Sone$ with
+ $\det(I-wB)=G(w)$, taking one zero of $\Xi$ from each signed pair,
+-with full multiplicity. It also proves $B\geq0$ if and only if $\RH$.
++with full multiplicity. The proved zero-location theorem gives
++$B\geq0$; no simplicity assumption is needed.
+ These facts are inputs here, not consequences of the period identities.
+ 
+ \subsection{Finite paths and signed Gram forms}
+@@ -421,10 +440,11 @@
+ 
+ Taking $\beta_j=\gamma_j^{-2}$ from Paper XV, Theorem~A,
+ gives $T_\beta=VBV^*$ for the isometry $Ve_j=\eta_j$.
+-It has determinant $G$ and is positive exactly when $\RH$ holds.
++It has determinant $G$ and is positive by the proved zeta
++zero-location theorem.
+ This identification uses the zeros as weights.
+ 
+-Alternatively, assume the equivalent positivity conditions of
++Alternatively, use the established positive conclusion of
+ Paper XV, Theorem~B. Let $\Gamma_K$, $a_K(\lambda)$ and
+ $m_K(\lambda)=(\lambda^2+1/4)a_K(\lambda)\in\mathbb Z_{>0}$
+ be its recovered positive frequencies, atom masses and
+@@ -493,7 +513,7 @@
+ 
+ Consequently the arithmetic kernel $k$ of Paper XV, equation~(6)
+ and Theorem~B, cannot be a matrix coefficient, trace coefficient
+-or symmetric cosine trace coefficient of $V_t$. Under $\RH$,
++or symmetric cosine trace coefficient of $V_t$. By the proved zeta zero-location theorem,
+ the cyclic and full-multiplicity arithmetic groups of that theorem
+ have no nonzero bounded intertwiner into $V_t$.
+ 
+@@ -1227,10 +1247,10 @@
+ are $c=4/5$ and $\beta=1$, twice, giving $(1-w)^2$.
+ A single raw mass gives $1-8w/5$, and transforming that
+ unsplit mass gives $1-8w/3$. Neither preserves the divisor.
+-The arithmetic positive-definiteness assumption here is
+-RH-equivalent, and its Fourier averages recover the
+-integer multiplicities. It is not a generic property
+-of a positive kernel or an independent proof of $\RH$.
++The arithmetic positive definiteness here follows from the proved
++zeta zero-location theorem, and the Fourier averages recover the
++integer multiplicities. A generic positive kernel need not have this
++arithmetic integrality. The construction uses the known zero theorem.
+ 
+ For $\Re s>1$, the prime sequence is absolutely summable
+ because $\Lambda(n)\leq\log n$ and
+@@ -1310,7 +1330,7 @@
+ It therefore cannot be any of the preceding coefficients.
+ A symmetric cosine trace coefficient is
+ $\tfrac12\Tr(TV_t)+\tfrac12\Tr(TV_{-t})$ and also vanishes.
+-Under $\RH$, both arithmetic models in that theorem have
++By the proved zeta zero-location theorem, both arithmetic models in that theorem have
+ complete orthonormal eigenbases, so the intertwiner
+ conclusion applies to each, including the repeated
+ eigenspaces of the full-multiplicity model.
+@@ -1667,7 +1687,7 @@
+ insert the xi-zero weights into the orthogonal
+ convolution projections. Theorem~\ref{theorem-common-convolution}
+ then gives the exact determinant, including multiplicities,
+-and its positivity criterion. This proves a realization
++and its unconditional positivity. This proves a realization
+ after the spectrum is known; it leaves unresolved an
+ independent arithmetic determination of those weights.
+ The boost obstruction also shows that its compact
+@@ -1703,7 +1723,11 @@
+ pinned source, and checked the citation of SGA~6 against the French edition
+ of the EGA, FGA and SGA site
+ \url{https://kokunoyumeto.github.io/ega-fga-sga/} and the Stacks tags at the Stacks project.
+-No human has checked this paper.
++This review by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on
++2 December 2026 discharges the zeta zero-location premises in the
++convolution and pure-point conclusions while preserving all analytic
++Bessel and decay assumptions; a separate instance checked the
++arithmetic implication. No human has checked this paper.
+ The cited original Lean development and its external
+ verification reports are credited separately; they do
+ not constitute a formal verification of this paper.
