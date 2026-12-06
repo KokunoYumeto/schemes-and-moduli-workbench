@@ -1,0 +1,450 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage{enumitem}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\usepackage{xurl}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{question}[theorem]{Question}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\R}{\mathbf R}
+\newcommand{\F}{\mathbf F}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\cd}{\operatorname{cd}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Frac}{\operatorname{Frac}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Br}{\operatorname{Br}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\coker}{\operatorname{coker}}
+\hypersetup{pdftitle={The cohomological dimension of small affine opens can exceed that of the function field},pdfauthor={}}
+\title{The cohomological dimension of small affine opens can exceed\\ that of the function field\thanks{AI-produced. Version~1 was written by Claude Opus~5.5 (Anthropic) at effort max. GPT-6 Astra (OpenAI), ChatGPT Pro mode, reviewed it and wrote this version~2, which corrects one assertion of Section~6; Claude Fable~5.2 (Anthropic) at effort max reworded the abstract, Section~1 and the closing paragraphs. The closing paragraphs say who found what, what changed and what was checked. No human has checked it.}}
+\author{}
+\date{6 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For every prime $\ell$ we construct an excellent Dedekind domain $R$ in which $\ell$ is invertible, with fraction field $K$ algebraic over $\Q$, such that $\cd_\ell(K)=1$ and $\cd_\ell(U)=2$ for every non-empty open $U\subset\Spec R$, because $\Pic(U)/\ell$ is infinite. So the bound $\cd_\ell(X)\le\cd_\ell(K)$, which Grothendieck conjectured for excellent integral affine schemes $X$ with function field $K$ on which $\ell$ is invertible (Montpellier notes, cote 31, sheet 84), fails for every non-empty open subscheme of $\Spec R$; other counterexamples to it were known. For Dedekind domains the bound is equivalent to the surjectivity of residue maps of Milnor $K$-theory in the finite extensions of $K$. The second and third conjectures of the sheet, for $\ell$ not invertible, fail as well, the second for $\ell=2$ because of real residue fields. The fourth is $\cd_\ell(U)\le d+\delta+\cd_\ell(k)$ for the affine opens $U$ of $\Spec A$, where $A$ is an excellent henselian local domain of dimension $d$ and mixed characteristic $(0,\ell)$ with residue field $k$, $[k:k^\ell]=\ell^\delta$. For $U\ne\Spec A$ containing a point of characteristic $\ell$ we prove $d+\delta+1\le\cd_\ell(U)\le d+\dim_\ell(k)+1$, with Kato's dimension $\dim_\ell$. So this conjecture holds after $1$ is added to its bound, and fails for these $U$ if $\cd_\ell(k)=0$. If $d=2$ and $k$ is perfect, then $\cd_\ell(U)=3$, by T.~Suzuki's arithmetic duality.
+\end{abstract}
+
+\section{The conjectures, and what is shown here}
+
+Cote 31 (the shelf mark) of Grothendieck's manuscripts at the University of Montpellier contains notes on the cohomological dimension of schemes, and one of its sheets states four bounds for affine schemes as conjectures. We show that the first, to which counterexamples were known, fails on every non-empty open of a suitable Dedekind scheme; that the third is false; that the second is false for $\ell=2$; and that the fourth holds after $1$ is added to its bound and can fail without it. Sheets are cited by the numbers of the archive; sheets 81, 82, 84 and 86 are pages 82, 83, 85 and 87 of its facsimile of the cote \cite{Cote31}. For a scheme $X$ and a prime number $\ell$ we write $\cd_\ell(X)$ for the smallest $d\le\infty$ such that $H^q(X,\mathcal F)=0$ for all $q>d$ and all $\ell$-primary torsion sheaves $\mathcal F$ on the \'etale site of $X$, and for a field $k$ of characteristic $\ell$ we write $[k:k^\ell]=\ell^{\delta(k)}$. Sheet 84, which has the title ``Conjectures sur la cohomologie des sch\'emas affines'', lets $X$ be a ``good'' affine integral scheme with generic point $x$, and states \cite[sheet 84]{Cote31}:
+\begin{enumerate}[label=\arabic*)]
+\item\label{C1} If $\ell$ is invertible on $X$, then $\cd_\ell(X)\le\cd_\ell(k(x))$. In the margin: ``[et cela devient une \'egalit\'e pour les ouverts assez petits ?]''
+\item\label{C2} If $\ell$ is neither invertible nor nilpotent on $X$, then $\cd_\ell(X)\le\sup\bigl(\cd_\ell(k(x)),\delta(V(\ell))+3\bigr)$, where $\delta(V(\ell))$ is the supremum of the $\delta(\kappa(z))$ for the maximal points $z$ of $V(\ell)$.
+\item\label{C3} If, moreover, some prime $\ell'$ is invertible on $X$, then $\cd_\ell(X)\le\cd_\ell(k(x))$.
+\setcounter{enumi}{3}
+\item\label{C4} If $A$ is a good henselian integral local ring with residue field $k$ of characteristic $\ell$ and fraction field of characteristic $0$, and $U$ is an affine open of $\Spec A$, then $\cd_\ell(U)\le\dim A+\delta(k)+\cd_\ell(k)$.
+\end{enumerate}
+The number $3$ is not on the sheet; we number the third assertion so for convenience. (The bound $\sup\bigl(\cd_\ell(k(x)),\delta(V(\ell))+1\bigr)$ was written first and then replaced by $\cd_\ell(k(x))$.) M.~Hua finds the words around ``ouvert'' in \ref{C4} hard to read, so that whether $U$ is meant to be affine, and whether it may meet $V(\ell)$, is uncertain \cite[p.~439]{Hua}; we read an affine open, and (D) below treats the affine opens which meet $V(\ell)$. Sheet 86 adds that for good henselian local rings of residue characteristic $0$ everything holds, by Artin. For $\ell=2$ this needs the hypothesis that no residue field is orderable: the first point of Section~\ref{sec:true} gives the example $\R[[x,y]]/(x^2+y^2)$, whose fraction field $\mathbf C((x))$ has $\cd_2=1$. The ring $\R[x,y]/(x^2+y^2)$, localized, is Grothendieck's own example, in the margin of sheet 22 \cite[sheet 22]{Cote31}, of the real exception to his inequality $\cd_r(K)\ge\cd_r(k)+\dim A$ for a noetherian local domain $A$ with fraction field $K$ and residue field $k$; M.~Hua states this inequality, its two exceptions and this example as an open problem \cite[p.~440, Problem~2]{Hua}. On sheet 81 Grothendieck asks, for a noetherian affine scheme $X$ on which $\ell$ is invertible, whether
+\begin{equation}\label{eq:n}
+n=\sup_{x\in X}\bigl(\cd_\ell\kappa(x)+\dim\OO_{X,x}\bigr)
+\end{equation}
+is the supremum of the numbers $\cd_\ell(U)$ for the affine opens $U$ of $X$, the hard part being $\cd_\ell(X)\le n$, and remarks that this is false for rings of integers of number fields (on which $\ell$ is not invertible).
+
+``Good'' can be read as excellent. Counterexamples to \ref{C1} with $X$ excellent are known, of two kinds. One comes from real residue fields: SGA~4 gives the cone $x^2+y^2+z^2=0$ over $\R$ \cite[X, Ex.~4.5]{SGA4}. The other is a construction of Gabber: there is a strictly henselian regular local $\overline\Q$-algebra $B$ of dimension $2$, not excellent, and $F\in B$ such that the Dedekind scheme $U=\Spec B[1/F]$ has $\cd_\ell(U)=3$ while $\cd_\ell(\Frac B)=2$ \cite[Exp.~XVIII$_{\mathrm B}$, \S2 and Th.~4.1.1]{ILO}; $U$ is excellent, like every Dedekind scheme whose function field has characteristic $0$. The results of this paper are the following.
+
+\begin{enumerate}[label=(\Alph*)]
+\item For every prime $\ell$ there is an excellent Dedekind domain $R$ in which $\ell$ is invertible, with fraction field $K$ algebraic over $\Q$ and without real residue fields, such that $\cd_\ell(K)=1$ and $\cd_\ell(U)=2$ for every non-empty open $U\subset\Spec R$ (Theorem \ref{thm:arith}). So \ref{C1} is false, also for all sufficiently small opens, and so are both assertions of sheet~81: for these $U$ the number \eqref{eq:n} is $1$. The same happens in all dimensions: for every non-empty affine open $U$ of $\mathbf A^m_R$ we have $\cd_\ell(U)=m+2$, and the function field has $\cd_\ell=m+1$ (Corollary \ref{cor:alldim}).
+\item For the same field $K$, the integral closure of $\Z[1/\ell']$ in $K$ with $\ell'\ne\ell$ contradicts \ref{C3} (Proposition \ref{prop:C3}). Conjecture \ref{C2} fails for $\ell=2$ because of real residue fields, in an example which contradicts \ref{C3} as well (Proposition \ref{prop:C2}); we do not know whether \ref{C2} is true when there are none. M.~Hua states \ref{C2} as an open problem, and in Lean, with the supremum of $\cd_\ell\kappa(x)$ over all points $x$ of $X$ in place of the generic point \cite[pp.~439--440, Problem~1]{Hua}; with that supremum a real residue field makes the bound infinite, so Proposition~\ref{prop:C2} does not settle his problem.
+\item Let $X$ be the spectrum of a Dedekind domain, not a field, in which $\ell$ is invertible, with fraction field $K$, and let $n=\cd_\ell(K)$ be finite. Then $\cd_\ell(X)$ is at most $n+1$, and it is at most $n$ if and only if the residue maps $K_n^M(L)/\ell\to\bigoplus_yK_{n-1}^M(\kappa(y))/\ell$ of Milnor $K$-theory are surjective for all finite separable extensions $L$ of $K$ which contain the $\ell$-th roots of unity, where $y$ runs through the closed points of the normalization of $X$ in $L$; for $n=1$ the condition is that the Picard groups of the normalizations of $X$ in all finite separable extensions of $K$ are $\ell$-divisible. Moreover, the equality $\cd_\ell(U)=n$ holds for all non-empty opens $U$ of some non-empty open of $X$, which is what the margin of \ref{C1} asks, if and only if these maps become surjective for all $L$ after one and the same non-zero element of the Dedekind domain has been inverted (Theorem \ref{thm:criterion}).
+\item Let $A$ be an excellent henselian local domain of mixed characteristic $(0,\ell)$ with residue field $k$ with $\delta(k)$ finite. For every affine open $U\ne\Spec A$ of $\Spec A$ which contains a point of characteristic $\ell$ we have $\dim A+1+\delta(k)\le\cd_\ell(U)\le\dim A+1+\delta(k)+\cd_\ell(k)$, and $H^{\dim A+1+\delta(k)}(U,\Z/\ell)$ is infinite if $A$ is normal and contains the $\ell$-th roots of unity (Theorem \ref{thm:wild}). So \ref{C4} is true if $1$ is added to the bound, and if $\cd_\ell(k)=0$, for instance if $k$ is separably closed, it is false for all these $U$. If $\dim A=2$ and $k$ is perfect, then $\cd_\ell(U)=3$ for all these $U$, and \ref{C4} is true if $\cd_\ell(k)=1$, for instance if $k$ is finite (Theorem \ref{thm:perfect}); here the bound $\cd_\ell(U)\le3$ is a consequence of T.~Suzuki's arithmetic duality \cite{Suzuki1,Suzuki2}, which extends that of S.~Saito for finite $k$ \cite{Saito}.
+\end{enumerate}
+
+The idea of (A) is that line bundles see more than the function field: $\Pic(U)/\ell$ is contained in $H^2(U,\mu_\ell)$. One needs a tower of number fields in which every prime stays prime from some point on, no ideal class is lost modulo $\ell$, and new classes appear at every step. The first property makes the union of the rings of integers a Dedekind domain and, as the degrees of the steps are divisible by $\ell$, kills the $\ell$-torsion of the Brauer groups of the limit field and of its finite extensions. A single step $L=F(\theta)$ is made with an explicit polynomial $f$ with the root $\theta$. The ideal classes of $F$ modulo $\ell$ are detected by the power residue symbols of those $\alpha$ for which $F(\alpha^{1/\ell})$ is unramified and split above $\ell$. If $f\equiv\alpha s^\ell+gh$ modulo $g^2$ with $\deg g\equiv 1$ modulo $\ell$, then $\beta=g(\theta)$ has norm $\alpha$ up to $\ell$-th powers and, for suitable $f$ and $h$, generates the $\ell$-th power of an ideal prime to $\ell$ and is an $\ell$-th power at the places above $\ell$, so that $L(\beta^{1/\ell})$ is unramified and split above $\ell$, too. The symbol of $\beta$ at an ideal of $F$, extended to $L$, is the symbol of $\alpha$ at that ideal; so a class which $\alpha$ detects in $F$ is detected by $\beta$ in $L$, and is not lost. With $\alpha=1$ and further polynomials $g$ the same construction gives new elements $\beta$, hence, by duality, new classes. Towers of number fields with Dedekind integral closure in which every prime is inert from some point on were constructed before, for instance by S.~A.~Popescu \cite[Th.~1 and \S4]{Popescu}, and Claborn showed that every abelian group is the class group of a Dedekind domain \cite[Th.~7]{Claborn}; the point here is to have both properties together.
+
+For the non-empty affine opens $V$ of $\Spec A[1/\ell]$, Gabber and Orgogozo proved that $\cd_\ell(V)=\dim A+\dim_\ell(k)$, where Kato's $\ell$-dimension $\dim_\ell(k)$ is $\delta(k)$ or $\delta(k)+1$ \cite[1.1 and Th.~6.1]{GO}. The upper bound in (D) is deduced from their theorem, in the sharper form $\cd_\ell(U)\le\dim A+1+\dim_\ell(k)$, with Gabber's affine analogue of the proper base change theorem \cite[Tag 09ZI]{Stacks}. In the lower bound there is one degree more than $\dim A+\delta(k)$; it comes from the local fields at the points of height $1$ and characteristic $\ell$, and the idea is a reciprocity law. Let $\dim A=2$ and $\delta(k)=0$, say, and let $A$ be normal. The cokernel of $H^2(U[1/\ell])\to\bigoplus_zH^2(E_z)$, where $z$ runs through the points of $U$ of characteristic $\ell$ and $E_z$ is the henselian field at $z$, is contained in $H^3(U)$ (coefficients $\Z/\ell$). Kato's filtration of $H^2(E_z)$ \cite{KatoCDV,BlochKato} has a piece isomorphic to the differential forms of the local field $\kappa(z)$, and the reciprocity law of Kato on $\Spec A$ \cite[Prop.~1.7]{KatoHasse}, after the residue field has been enlarged by an indeterminate, shows that the forms which come from $U[1/\ell]$ have poles of bounded order. In higher dimension the same bound is applied at a point of height $2$.
+
+Section~\ref{sec:true} lists the cases in which the bounds of the sheet are known to hold; its first point corrects version~1 of this paper, as the closing paragraphs explain. Two questions remain: whether \ref{C2} is true when there are no real residue fields, and whether $\cd_\ell(U)$ is always equal to the lower bound in (D) (the question at the end of Section~\ref{sec:true}); for finite $k$ and $\dim A\ge3$ the second is the question whether \ref{C4} holds.
+
+Throughout, $\ell$ is a prime number and all cohomology is \'etale cohomology.
+
+\section{An arithmetic curve on which no shrinking helps}\label{sec:arith}
+
+\begin{theorem}\label{thm:arith}
+Let $\ell$ be a prime number and let $F_0$ be a number field which contains the $\ell$-th roots of unity and has no real place. There is an algebraic extension $K$ of $F_0$ such that, for every finite set $T$ of prime numbers, the integral closure $R$ of $\Z[1/T]$ in $K$ is an excellent Dedekind domain, with the following properties if $\ell\in T$.
+\begin{enumerate}[label=(\roman*)]
+\item $\cd_\ell(K)=1$, and $\cd_\ell(\kappa(x))=0$ for every closed point $x$ of $\Spec R$.
+\item For every non-empty open subscheme $U$ of $\Spec R$ the $\F_\ell$-vector space $\Pic(U)/\ell$ is infinite, and $\cd_\ell(U)=2$.
+\end{enumerate}
+\end{theorem}
+
+The field $K$ is the union of a tower in which every prime becomes inert after finitely many steps and in which no class of the groups $\Pic(\OO_F[1/\ell])/\ell$ is lost. For a number field $F$ put $C_F=\Pic(\OO_F[1/\ell])/\ell$.
+
+\begin{proposition}\label{prop:step}
+Let $F$ be a number field which contains the $\ell$-th roots of unity and has no real place, let $S$ be a finite set of finite places of $F$ which contains the places above $\ell$, and let $N\ge 0$. There is a finite extension $L/F$ of degree divisible by $\ell$ such that
+\begin{enumerate}[label=(\alph*)]
+\item every $v\in S$ is inert in $L$: there is one place of $L$ above $v$, and it is unramified over $v$;
+\item the map $C_F\to C_L$ given by extension of ideals is injective;
+\item $\dim_{\F_\ell}C_L\ge\dim_{\F_\ell}C_F+N$.
+\end{enumerate}
+\end{proposition}
+
+We use the following form of class field theory. Let $B_F\subset F^\times/F^{\times\ell}$ be the group of the classes of those $\alpha$ for which $v(\alpha)\equiv 0\bmod\ell$ for all finite places $v$ and $\alpha\in F_v^{\times\ell}$ for all $v$ above $\ell$. For $\alpha\in F^\times$ the extension $F(\alpha^{1/\ell})/F$ is unramified at all finite places and split at the places above $\ell$ if and only if the class of $\alpha$ is in $B_F$: this is clear at the places above $\ell$, and at the others it is tame ramification. Hence $\Gal(M/F)=C_F$ for $M=F(B_F^{1/\ell})$, and by Kummer theory the power residue symbol (the Frobenius element of $\mathfrak c$ in $F(\alpha^{1/\ell})/F$, as an $\ell$-th root of unity)
+\begin{equation}\label{eq:pairing}
+B_F\times C_F\longrightarrow\mu_\ell,\qquad (\alpha,[\mathfrak c])\longmapsto\Bigl(\frac{\alpha}{\mathfrak c}\Bigr)_\ell
+\end{equation}
+is a perfect pairing of finite groups. The proof of Proposition \ref{prop:step} follows the idea described in Section~1: part (a) comes from the conditions on $f$ at the places of $S$, part (b) from the norms of the elements $g_j(\theta)$ and this pairing, and part (c) from these norms and from conditions on $f$ at auxiliary places $w_i$.
+
+\begin{proof}[Proof of Proposition \ref{prop:step}]
+Let $r=\dim C_F=\dim B_F$ and $t=r+N$.
+
+\emph{The polynomials $g_j$.} Let $g_1=x+1$ and $g_{j+1}=1+x^{a_j}g_1g_2\cdots g_j$, where $a_j\ge 1$ is chosen so that $\deg g_{j+1}\equiv 1\bmod\ell$. The $g_j$ are monic polynomials with integral coefficients, $g_j(0)=1$, their degrees $m_j$ are congruent to $1$ modulo $\ell$, and any two of them generate the unit ideal of $\Z[x]$, since $g_{j}\equiv 1\bmod g_i$ for $i<j$. Put $A_j=\OO_F[x]/(g_j)$ and $G=g_1^2g_2^2\cdots g_t^2$. The class of $x$ is a unit of $A_j$, and $\OO_F[x]/(G)=\prod_j\OO_F[x]/(g_j^2)$.
+
+\emph{The numbers $\alpha_j$.} Let $\alpha_1,\dots,\alpha_r\in\OO_F$ represent a basis of $B_F$, and put $\alpha_j=1$ for $r<j\le t$. Multiplying by $\ell$-th powers we may assume that the $\alpha_j$ are units at all places of $S$.
+
+\emph{The degree.} Let $n$ be a multiple of $\ell$, larger than $\deg G+1$, and so large that for every $v\in S$ with residue field $k_v$ every class of units of $k_v[x]/(G)$ contains a monic irreducible polynomial of degree $n$; this holds for all large $n$ by the theorem on primes in arithmetic progressions in $k_v[x]$.
+
+\emph{Places above $\ell$.} Let $v\mid\ell$, let $E_v$ be the unramified extension of degree $n$ of $F_v$, let $\varpi$ be a uniformizer of $F_v$, and let $\eta\in\OO_{E_v}$ be an element whose residue class generates the residue field of $E_v$ over $k_v$ and is not zero. Let $k>v(\ell)\,\ell/(\ell-1)$, and let $f_v\in\OO_v[x]$ be the minimal polynomial of $\varpi^k\eta$; it is monic of degree $n$. In $A_j\otimes\OO_v$ we have $f_v\equiv x^n\bmod\varpi^k$, and $x$ is a unit, so $f_v=x^n(1+\varpi^ky)$ with $y\in A_j\otimes\OO_v$. By the choice of $k$ the binomial series of $(1+\varpi^ky)^{1/\ell}$ converges in the finite free $\OO_v$-algebra $A_j\otimes\OO_v$. Since $\ell$ divides $n$ and $\alpha_j$ is an $\ell$-th power in $\OO_v^\times$,
+\[
+f_v=\alpha_j\sigma_{j,v}^{\,\ell}\quad\text{in }A_j\otimes\OO_v,\qquad\sigma_{j,v}\in(A_j\otimes\OO_v)^\times .
+\]
+Let $P$ be so large that every monic $f\in\OO_v[x]$ of degree $n$ with $f\equiv f_v\bmod\varpi^P$ is irreducible and has a root $\theta\in E_v$ with $\theta\equiv\varpi^k\eta\bmod\varpi^{k+1}$ and $F_v(\theta)=E_v$ (Krasner's lemma). For such a root $g_j(\theta)\in 1+\varpi^k\OO_{E_v}$, because $g_j(0)=1$; so $g_j(\theta)$ is an $\ell$-th power in $E_v$. We take the same $P$ for all $v\mid\ell$.
+
+\emph{The congruences.} Choose $s_j\in A_j$ with $s_j\equiv\sigma_{j,v}\bmod\varpi_v^P$ for all $v\mid\ell$ and $s_j\equiv 1\bmod\mathfrak p_v$ for the other places $v\in S$. Then $\alpha_js_j$ is a unit modulo $\mathfrak p_v$ for every $v\in S$. So its norm from $A_j$ to $\OO_F$ is not zero, only finitely many maximal ideals of $A_j$ contain it, and none of these lies above a place of $S$. Lift $s_j$ to $\OO_F[x]$. For $v\mid\ell$ the difference $f_v-\alpha_js_j^\ell$ is in the ideal $(g_j,\varpi_v^P)$ of $\OO_v[x]$, and we write $f_v-\alpha_js_j^\ell\equiv g_jh_{j,v}\bmod\varpi_v^P$. Choose $h_j\in\OO_F[x]$ with
+\begin{itemize}
+\item $h_j\equiv h_{j,v}\bmod(g_j,\varpi_v^P)$ for all $v\mid\ell$, and
+\item $h_j\equiv 1$ modulo every maximal ideal of $A_j$ which contains $\alpha_js_j$.
+\end{itemize}
+Let $f_0\in\OO_F[x]$ be the polynomial of degree less than $\deg G$ with $f_0\equiv\alpha_js_j^\ell+g_jh_j\bmod g_j^2$ for $j=1,\dots,t$.
+
+\emph{The polynomial $f$.} We look for $f=f_0+cG$ with $c\in\OO_F[x]$ monic of degree $n-\deg G$. For $v\mid\ell$ we have $f_v\equiv f_0\bmod(G,\varpi_v^P)$ by construction, so the condition $f\equiv f_v\bmod\varpi_v^P$ is a congruence condition modulo $\varpi_v^P$ on $c$. For the other $v\in S$ the class of $f_0$ in $k_v[x]/(G)$ is a unit, since $f_0\equiv\alpha_j\bmod(g_j,\mathfrak p_v)$ and $\alpha_j$ is a unit at $v$; by the choice of $n$ there are congruence conditions modulo $\mathfrak p_v$ on $c$ under which $f$ is irreducible modulo $\mathfrak p_v$. We impose one more set of conditions, which serves for (c). The polynomials $g_{r+1},\dots,g_{r+N}$ are pairwise coprime and of degree prime to $\ell$; therefore no product $\prod g_{r+i}^{e_i}$ with exponents not all divisible by $\ell$ is a constant times an $\ell$-th power in $\overline F(x)$, and by Hilbert's irreducibility theorem there is $\rho\in\OO_F$ for which the classes of $g_{r+1}(\rho),\dots,g_{r+N}(\rho)$ in $F^\times/F^{\times\ell}$ are independent and no $g_j(\rho)$ is zero. By Chebotarev's theorem there are distinct places $w_1,\dots,w_N$ outside $S$, prime to all the $g_j(\rho)$, $j\le t$, such that $g_{r+i}(\rho)$ is an $\ell$-th power in the residue field of $w_{i'}$ if and only if $i\ne i'$. At $w_i$ we demand that $f$ be congruent to $(x-\rho)q_i$ modulo $\mathfrak p_{w_i}$, where $q_i$ is a monic polynomial of degree $n-1$ over the residue field with $q_i\equiv f_0/(x-\rho)\bmod G$ and $q_i(\rho)\ne 0$; such a $q_i$ exists, because $x-\rho$ is a unit modulo $G$ over this residue field and $n-1>\deg G$. Again this is a congruence condition on $c$. By the Chinese remainder theorem there is a $c$ which satisfies all these conditions.
+
+\emph{The field $L$.} The polynomial $f$ is monic of degree $n$ with coefficients in $\OO_F$ and irreducible over $F_v$ for every $v\in S$. Let $L=F[x]/(f)$ and let $\theta\in\OO_L$ be the class of $x$. Then $[L:F]=n$ is divisible by $\ell$, and (a) holds: modulo $\mathfrak p_v$ the polynomial is irreducible if $v\in S$ is not above $\ell$, and $L\otimes_FF_v\cong E_v$ if $v\mid\ell$.
+
+\emph{The elements $\beta_j=g_j(\theta)$ are in $B_L$.} At the place of $L$ above $v\mid\ell$ the element $\beta_j$ is an $\ell$-th power, as we saw. Let $\mathfrak P$ be a maximal ideal of $\OO_L$ which is not above $\ell$ and contains $\beta_j$. The homomorphism $\OO_F[x]\to\OO_L/\mathfrak P$, $x\mapsto\theta$, factors through $A_j$; let $\mathfrak m$ be its kernel in $A_j$. Since $f\equiv\alpha_js_j^\ell+g_jh_j\bmod g_j^2$ and $f(\theta)=0$,
+\[
+\alpha_j\,s_j(\theta)^\ell=-\beta_j\bigl(h_j(\theta)+\beta_je\bigr),\qquad e\in\OO_L .
+\]
+So $\mathfrak m$ contains $\alpha_js_j$, hence $h_j(\theta)\equiv 1\bmod\mathfrak P$, and
+\[
+v_{\mathfrak P}(\beta_j)=v_{\mathfrak P}(\alpha_j)+\ell\,v_{\mathfrak P}(s_j(\theta))\equiv 0\bmod\ell .
+\]
+Here $\beta_j\ne 0$, since its norm, computed next, is not zero.
+
+\emph{The norms.} Let $\theta_1,\dots,\theta_n$ be the roots of $f$ and $\rho_1,\dots,\rho_{m_j}$ the roots of $g_j$ in an algebraic closure. Then
+\[
+N_{L/F}(\beta_j)=\prod_{i}g_j(\theta_i)=\prod_{i,k}(\theta_i-\rho_k)=(-1)^{nm_j}\prod_kf(\rho_k)=(-1)^{nm_j}\alpha_j^{m_j}\Bigl(\prod_ks_j(\rho_k)\Bigr)^{\ell}.
+\]
+If $\ell=2$ then $n$ is even, and if $\ell$ is odd then $-1$ is an $\ell$-th power; as $m_j\equiv 1\bmod\ell$, the class of $N_{L/F}(\beta_j)$ in $F^\times/F^{\times\ell}$ is the class of $\alpha_j$.
+
+\emph{Proof of} (b). Let $c\in C_F$, represented by a maximal ideal $\mathfrak c$ of $\OO_F$ which is unramified in $L$ and prime to $\ell$, to the $\alpha_j$ and to the $\beta_j$ (Chebotarev). For the pairing \eqref{eq:pairing} of $L$ we have
+\[
+\Bigl(\frac{\beta_j}{\mathfrak c\OO_L}\Bigr)_\ell=\prod_{\mathfrak P\mid\mathfrak c}\Bigl(\frac{\beta_j}{\mathfrak P}\Bigr)_\ell=\Bigl(\frac{N_{L/F}(\beta_j)}{\mathfrak c}\Bigr)_\ell=\Bigl(\frac{\alpha_j}{\mathfrak c}\Bigr)_\ell .
+\]
+If $c$ maps to $0$ in $C_L$, the left side is $1$ for $j=1,\dots,r$, and so $c=0$, because the $\alpha_j$ form a basis of $B_F$.
+
+\emph{Proof of} (c). It is enough that the classes of $\beta_1,\dots,\beta_t$ in $B_L$ are independent. Let $\prod\beta_j^{e_j}\in L^{\times\ell}$. Taking norms we get $\prod_{j\le r}\alpha_j^{e_j}\in F^{\times\ell}$, so $e_j\equiv 0$ for $j\le r$. By the condition at $w_i$ there is a place $W_i$ of $L$ above $w_i$ with the same residue field, at which $\theta\equiv\rho$; there $\beta_{r+i'}$ is a unit with residue class $g_{r+i'}(\rho)$, which is an $\ell$-th power if and only if $i'\ne i$. So $e_{r+i}\equiv 0\bmod\ell$ for $i=1,\dots,N$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem \ref{thm:arith}]
+This assembles the tower described in Section~1 under (A) from the steps of Proposition~\ref{prop:step}; the upper bound $\cd_\ell(U)\le2$, which Section~1 does not discuss, comes from the generic point and the closed points through the Leray spectral sequence.
+
+Let $p_1=\ell,p_2,p_3,\dots$ be the prime numbers, $\ell$ first. Starting with $F_0$ we choose $F_{i+1}/F_i$ by Proposition \ref{prop:step} with $N=1$ and with the set $S_i$ of all places of $F_i$ above $p_1,\dots,p_{i+1}$. Let $K=\bigcup F_i$, let $T$ be a finite set of primes, and let $R=\bigcup\OO_{F_i}[1/T]$ be the integral closure of $\Z[1/T]$ in $K$.
+
+\emph{$R$ is an excellent Dedekind domain.} Let $p=p_{i+1}\notin T$. The places of $F_i$ above $p$ are inert in $F_{i+1},F_{i+2},\dots$, since they, and then the places above them, belong to $S_i,S_{i+1},\dots$. So there are finitely many maximal ideals of $R$ above $p$, and the local ring of $R$ at each of them is the union of a sequence of discrete valuation rings with ramification indices equal to $1$ from some point on; it is a discrete valuation ring. A non-zero element of $R$ is in finitely many maximal ideals, because its norm from a field $F_i$ to $\Q$ has finitely many prime divisors. An integral domain with these two properties is a Dedekind domain: if $I$ is a non-zero ideal, choose $a\in I$ non-zero and, for each of the finitely many maximal ideals $P$ which contain $a$, an element $b_P\in I$ of minimal valuation; then $a$ and the $b_P$ generate $I$ locally everywhere. A Dedekind domain of characteristic $0$ is excellent \cite[Tag 07QW]{Stacks}.
+
+\emph{The residue fields.} The residue field of a closed point is a union of finite fields, with degrees divisible by $\ell$ at all but finitely many steps. Its absolute Galois group is a closed subgroup of $\widehat\Z$ whose $\ell$-primary part is trivial, so $\cd_\ell(\kappa(x))=0$ when $x$ is not above $\ell$; the same holds at points above $\ell$, which occur when $\ell\notin T$.
+
+\emph{$\cd_\ell(K)=1$.} Let $E/K$ be a finite extension; it is $E_0K$ for a number field $E_0$ which contains some $F_i$. A class in $\Br(E)[\ell]$ comes from a class $b\in\Br(E_0F_m)[\ell]$ for some $m$, which has non-zero invariants at finitely many places, all of them finite; let $m$ be so large that all of them are above $p_1,\dots,p_m$. Let $w'\mid w\mid v$ be places of $E_0F_{m'}$, $E_0F_m$ and $F_m$, with $v$ above one of these primes. Since $v$ is inert in $F_{m'}$, the number $[(E_0F_{m'})_{w'}:(E_0F_m)_w]\cdot[(E_0F_m)_w:F_{m,v}]$ is divisible by $[F_{m'}:F_m]$, hence by $\ell^{m'-m}$. So the local degrees of $E_0F_{m'}/E_0F_m$ at all these $w'$ are divisible by $\ell$ when $m'$ is large, and $b$ becomes zero in $\Br(E_0F_{m'})$ by the theorem of Brauer, Hasse and Noether. So $\Br(E)[\ell]=0$ for every finite extension $E$ of $K$, and $\cd_\ell(K)\le 1$ by \cite[II, \S 2.3, Prop.~4]{SerreCG}. It is not $0$, because a uniformizer of a discrete valuation of $K$ is not an $\ell$-th power.
+
+\emph{The opens.} Let $\ell\in T$, and let $R_\ell=\bigcup\OO_{F_i}[1/\ell]$. Then $\Pic(R_\ell)/\ell=\varinjlim C_{F_i}$; by Proposition \ref{prop:step} the transition maps are injective and the dimensions tend to infinity, so this is an infinite group. A non-empty open $U$ of $\Spec R$ is the complement of finitely many closed points in $\Spec R_\ell$, and $\Pic(U)$ is the quotient of $\Pic(R_\ell)$ by the subgroup generated by their classes; so $\Pic(U)/\ell$ is infinite. By Kummer theory it is a subgroup of $H^2(U,\mu_\ell)$, and $\cd_\ell(U)\ge 2$. Conversely, let $\mathcal F$ be a constructible $\ell$-torsion sheaf on $U$, locally constant on the open $j\colon V\to U$. Sheaves with finite support have no cohomology in positive degrees, by (i). So $H^q(U,\mathcal F)=H^q(U,j_*j^*\mathcal F)$ for $q\ge 2$, and for $q\ge 3$ this is a subgroup of $H^q(V,\mathcal F)$, since the sheaf $R^1j_*j^*\mathcal F$ has finite support and $R^bj_*j^*\mathcal F=0$ for $b\ge 2$, $\ell$ being invertible. The same argument for $g\colon\Spec K\to V$, for which $R^bg_*g^*\mathcal F$ is zero for $b\ge 2$ and a direct sum of sheaves supported at closed points for $b=1$, shows that $H^q(V,\mathcal F)$ is a subgroup of $H^q(K,\mathcal F)=0$ for $q\ge 3$. Hence $\cd_\ell(U)=2$.
+\end{proof}
+
+\begin{corollary}\label{cor:alldim}
+Let $R$ be as in Theorem \ref{thm:arith}, with $\ell\in T$, and let $m\ge0$. For every non-empty affine open subscheme $U$ of the affine space $\mathbf A^m_R$ we have $\cd_\ell(U)=m+2$, while the function field $K(t_1,\dots,t_m)$ has $\ell$-cohomological dimension $m+1$.
+\end{corollary}
+
+\begin{proof}
+The last statement is \cite[X, Th.~2.1]{SGA4}. Let $f\colon X\to\Spec R$ be an affine scheme of finite type with fibres of dimension at most $m$, and $\mathcal F$ an $\ell$-torsion sheaf on $X$. By Gabber's affine theorem \cite[Exp.~XV, Th.~1.1.2]{ILO} $R^qf_*\mathcal F=0$ for $q>m+1$, and the sections of $R^{m+1}f_*\mathcal F$ are supported at closed points. By Theorem \ref{thm:arith} and the Leray spectral sequence $\cd_\ell(X)\le m+2$. In the same way an affine scheme of dimension at most $m$ over the residue field of a closed point of $\Spec R$ has $\cd_\ell\le m$.
+
+Let $m\ge1$, since the case $m=0$ is in Theorem \ref{thm:arith}. On the generic fibre, the complement of $U_K$ in $\mathbf A^m_K$ is pure of codimension one if nonempty, since $U_K$ is affine \cite[Tag 0BCU]{Stacks}. Factoriality gives one equation for the union of these finitely many hypersurfaces. If the complement is empty take the equation $1$. Spreading this equality of opens from the generic fibre gives a non-zero $a\in R$ and a non-zero polynomial $P\in R[1/a][t_1,\dots,t_m]$ such that the part of $U$ over $\Spec R[1/a]$ is the open subscheme $P\ne0$ of $\mathbf A^m_{R[1/a]}$. After a substitution $t_i\mapsto t_i+t_m^{N_i}$ for $i<m$ and after enlarging $a$ we may assume that $P$ is, as a polynomial in $t_m$, of degree $e\ge0$ with leading coefficient a unit of $R[1/a]$. Let $\widetilde U\to U$ be the finite covering obtained by the base change $\mathbf G_m^{m-1}\times\mathbf A^1\to\mathbf A^m$ with $t_i=u_i+u_i^{-1}$ for $i<m$, and, if $e=0$, also by $t_m=u_m+u_m^{-1}$. It is enough to show $\cd_\ell(\widetilde U)\ge m+2$. Let $\widetilde U_a$ be the part of $\widetilde U$ over $\Spec R[1/a]$, and $Y=\mathbf G^{m-1}_{m,R[1/a]}$. If $e\ge1$, then $\widetilde U_a=\mathbf A^1_Y\smallsetminus\{P=0\}$ is the complement in $X=\mathbf P^1_Y\smallsetminus\{P=0\}$ of the section $\infty\cong Y$, where $\{P=0\}$ is closed in $\mathbf P^1_Y$, finite over $Y$ and disjoint from $\infty$; $X$ is affine. If $e=0$, then $\widetilde U_a=\mathbf G_{m,Y}$ is the complement of a section in $X=\mathbf A^1_Y$. As $H^{m+3}(X,\mu_\ell^{\otimes(m+1)})=0$, the residue map
+\[
+H^{m+2}(\widetilde U_a,\mu_\ell^{\otimes(m+1)})\longrightarrow H^{m+1}(Y,\mu_\ell^{\otimes m})
+\]
+is surjective, and its target has $H^2(\Spec R[1/a],\mu_\ell)$ as a direct summand (cup product with $u_1,\dots,u_{m-1}$), which is infinite. Finally $\widetilde U$ is smooth over $R$, and $\widetilde U\smallsetminus\widetilde U_a$ is a finite union of fibres over closed points; by purity and the first paragraph
+\[
+H^{m+2}(\widetilde U,\mu_\ell^{\otimes(m+1)})\longrightarrow H^{m+2}(\widetilde U_a,\mu_\ell^{\otimes(m+1)})\longrightarrow\bigoplus_xH^{m+1}(\widetilde U_x,\mu_\ell^{\otimes m})=0
+\]
+is exact. So $H^{m+2}(\widetilde U,\mu_\ell^{\otimes(m+1)})$ is infinite.
+\end{proof}
+
+\begin{remark}
+The construction works for finitely many primes $\ell_1,\dots,\ell_s$ at once, with one field $K$. Put $\nu=\ell_1\cdots\ell_s$, let $F_0$ contain the roots of unity of order $\nu$, and work with the groups $\Pic(\OO_F[1/\nu])/\ell_i$, which are dual to the groups of the $\alpha\in F^\times/F^{\times\ell_i}$ with $v(\alpha)\equiv0\bmod\ell_i$ for all $v$ and $\alpha\in F_v^{\times\ell_i}$ for all $v$ above $\nu$; take polynomials $g_j$ for all the $\ell_i$, of degrees congruent to $1$ modulo $\nu$, let $n$ be divisible by $\nu$, and make the congruences with the polynomials $f_v$ at all places $v$ above $\nu$. Then $g_j(\theta)\in1+\varpi^k\OO_{E_v}$ is an $\ell_i$-th power at all these places, and the rest of the proof does not change.
+\end{remark}
+
+
+\section{A criterion for Dedekind schemes}\label{sec:criterion}
+
+\begin{theorem}\label{thm:criterion}
+Let $R$ be a Dedekind domain which is not a field and in which $\ell$ is invertible, let $K$ be its fraction field, and suppose that $n=\cd_\ell(K)$ is finite. Then $n\ge1$ and $\cd_\ell(\Spec R)\le n+1$. The following are equivalent:
+\begin{enumerate}[label=(\roman*)]
+\item $\cd_\ell(\Spec R)\le n$;
+\item for every finite separable extension $L$ of $K$ which contains the $\ell$-th roots of unity, with $R_L$ the integral closure of $R$ in $L$, the residue map
+\[
+K_n^M(L)/\ell\longrightarrow\bigoplus_{y}K_{n-1}^M(\kappa(y))/\ell,
+\]
+where $y$ runs through the closed points of $\Spec R_L$, is surjective.
+\end{enumerate}
+For $n=1$ condition {\rm(ii)} says that $\Pic(R_L)/\ell=0$ for all these $L$. Moreover, $\cd_\ell(U)=n$ for every nonempty open $U$ in some nonempty open of $\Spec R$ if and only if there is one $a\in R\setminus\{0\}$ such that {\rm(ii)} holds for every such $L$ after retaining only the closed points of $\Spec R_L[1/a]$.
+\end{theorem}
+
+\begin{proof}
+The idea: on a Dedekind scheme on which $\ell$ is invertible, the cohomology above the degree of the function field comes from the closed points, by purity. The Leray spectral sequence of the generic point gives $\cd_\ell\le n+1$, and in degree $n+1$ the localization sequence identifies $H^{n+1}$ with the cokernel of the residue map from $H^n$ of the function field to the groups $H^{n-1}$ of the residue fields; the norm residue isomorphism \cite[Th.~6.16]{Voevodsky} turns this into the residue map of Milnor $K$-theory in (ii). A d\'evissage reduces all coefficients to $\F_\ell$ over finite extensions which contain $\mu_\ell$.
+
+Let $X=\Spec R$. For a closed point $y$ of $X$ let $K_y$ be the fraction field of the henselization of the local ring. Then $\cd_\ell(K)\ge\cd_\ell(K_y)$. If $\ell=2$, then $\kappa(y)$ is not orderable: otherwise its characteristic is $0$, $K_y$ is orderable, and $\cd_2(K)$ is infinite. So $\cd_\ell(K_y)=1+\cd_\ell(\kappa(y))$ \cite[X, Th.~2.2]{SGA4}, and $\cd_\ell(\kappa(y))\le n-1$. The same holds for the integral closures $R_L$, which are Dedekind domains and finite over $R$ since $L/K$ is separable; here $\cd_\ell(L)\le n$.
+
+Let $\mathcal F$ be a constructible $\ell$-torsion sheaf on $X$ and $g\colon\Spec K\to X$ the inclusion. The kernel and the cokernel of $\mathcal F\to g_*g^*\mathcal F$ have finite support, so their cohomology is zero in degrees at least $n$. As $\ell$ is invertible, $R^bg_*g^*\mathcal F=0$ for $b\ge2$, and $R^1g_*g^*\mathcal F$ is a direct sum of sheaves supported at closed points, whose cohomology is also zero in degrees at least $n$. From the Leray spectral sequence, $H^q(X,g_*g^*\mathcal F)$ is contained in $H^q(K,g^*\mathcal F)$ for $q\ge n+2$, hence zero, and therefore $H^q(X,\mathcal F)=0$ for $q\ge n+2$. So $\cd_\ell(X)\le n+1$, and the functor $H^{n+1}(X,-)$ on $\ell$-torsion sheaves is right exact.
+
+Let $L/K$ be finite separable and contain $\mu_\ell$, and put $Y=\Spec R_L$. The localization sequences and purity for the closed points of $Y$ (the case of discrete valuation rings, in which $\ell$ is invertible) give in the limit the exact sequence
+\begin{equation}\label{eq:loc}
+H^n(L,\mu_\ell^{\otimes n})\longrightarrow\bigoplus_yH^{n-1}(\kappa(y),\mu_\ell^{\otimes(n-1)})\longrightarrow H^{n+1}(Y,\mu_\ell^{\otimes n})\longrightarrow H^{n+1}(L,\mu_\ell^{\otimes n})=0,
+\end{equation}
+and the norm residue isomorphism \cite[Th.~6.16]{Voevodsky} identifies the first map with the residue map of (ii). Indeed a symbol of units has zero residue, while a symbol beginning with a uniformizer and followed by units maps to the symbol of their reductions. These formulas determine both maps. If (i) holds, then $\cd_\ell(Y)\le n$ because $Y$ is finite over $X$, and the map in (ii) is surjective.
+
+Suppose that (ii) holds. By d\'evissage it is enough to show $H^{n+1}(X,\mathcal F)=0$ for a constructible sheaf of $\F_\ell$-modules $\mathcal F$. Let $L/K$ be a finite Galois extension which contains $\mu_\ell$ and over which $g^*\mathcal F$ becomes constant, $f\colon Y\to X$ as above, and $j\colon V\to X$ a non-empty open over which $f$ is \'etale and $\mathcal F$ is locally constant, $j'\colon f^{-1}(V)\to Y$. The finite $\Gal(L/K)$-module $g^*\mathcal F$ is a quotient of $\F_\ell[\Gal(L/K)]^r$ for some $r$; this gives a homomorphism $f_*j'_!\F_\ell^r\to\mathcal F$ whose cokernel has finite support. Since $H^{n+1}$ is right exact and vanishes on sheaves with finite support, $H^{n+1}(X,\mathcal F)$ is a quotient of $H^{n+1}(X,f_*j'_!\F_\ell^r)=H^{n+1}(Y,j'_!\F_\ell)^r=H^{n+1}(Y,\F_\ell)^r$; for the last equality note that $H^n$ and $H^{n+1}$ of the closed complement of $f^{-1}(V)$ vanish. As $\mu_\ell\subset L$, the last group is the cokernel of the map in (ii), so it is zero.
+
+For $n=1$ the map in (ii) is $L^\times/\ell\to\bigoplus_y\Z/\ell$, with cokernel $\Pic(R_L)/\ell$. For the assertion after shrinking, surjectivity in (ii) remains true on every smaller open by projecting the target onto the remaining closed points. Normalization commutes with localization. For the opposite inequality take a nonzero class of degree $n$ for a finite $\ell$-primary Galois module over $K$. Such a finite module suffices, since continuous cohomology commutes with filtered unions. Its finite trivializing cover spreads to a finite \'etale cover on a principal open, and the module spreads to a locally constant sheaf there. By continuity \cite[Tag 09YQ]{Stacks}, the class extends after a further shrinking. Its restrictions to all smaller nonempty opens are nonzero, as their generic restriction is the original class. Intersecting once with $\Spec R[1/a]$ gives the required open. Conversely, inside an open with the asserted equalities take a nonempty principal open and apply the criterion there.
+\end{proof}
+
+\begin{corollary}
+If $R$ is a semilocal Dedekind domain in which $\ell$ is invertible and $\cd_\ell(K)<\infty$, then $\cd_\ell(\Spec R)\le\cd_\ell(K)$.
+\end{corollary}
+
+\begin{proof}
+The rings $R_L$ are semilocal. Given a closed point $y$ of $\Spec R_L$ and units $\bar u_2,\dots,\bar u_n$ of $\kappa(y)$, choose by the Chinese remainder theorem a $\varpi\in R_L$ which is a uniformizer at $y$ and is not zero at the other closed points, and units $u_i$ of $R_L$ which lift the $\bar u_i$. The residue of $\{\varpi,u_2,\dots,u_n\}$ is $\{\bar u_2,\dots,\bar u_n\}$ at $y$ and zero at the other points.
+\end{proof}
+
+For $X=\Spec R$ as in Theorem \ref{thm:arith} the condition fails already for $L=K$.
+
+\section{Conjectures 2 and 3}\label{sec:mixed}
+
+\begin{proposition}\label{prop:C3}
+Let $K$ be as in Theorem \ref{thm:arith}, let $T$ be a finite set of primes which does not contain $\ell$, for instance $T=\{\ell'\}$, and let $R$ be the integral closure of $\Z[1/T]$ in $K$. For every non-empty open $U$ of $\Spec R$ the group $H^2(U,j_*\mu_\ell)$ is infinite, where $j\colon U[1/\ell]\to U$. In particular $\cd_\ell(U)\ge 2$, while $\cd_\ell(K)=1$.
+\end{proposition}
+
+\begin{proof}
+Put $V=U[1/\ell]$; by Theorem \ref{thm:arith} for $T\cup\{\ell\}$ the group $H^2(V,\mu_\ell)$ is infinite. The complement of $V$ in $U$ consists of finitely many closed points $z$, whose residue fields are algebraic extensions of $\F_\ell$ with $\cd_\ell(\kappa(z))=0$. The stalk of $R^bj_*\mu_\ell$ at a geometric point above $z$ is $H^b(E,\mu_\ell)$ for the fraction field $E$ of a strictly henselian discrete valuation ring with algebraically closed residue field; it is zero for $b\ge2$ \cite[X, Th.~2.2(ii)]{SGA4}. Moreover $H^1(U,R^1j_*\mu_\ell)=\bigoplus_zH^1(\kappa(z),-)=0$. So $H^2(U,j_*\mu_\ell)\to H^2(V,\mu_\ell)$ is surjective.
+\end{proof}
+
+\begin{proposition}\label{prop:C2}
+There is an excellent semilocal domain $A$ in which $2$ is neither invertible nor nilpotent, in which $3$ is a unit, with $\cd_2(\Frac A)=3$ and $\delta(V(2))=1$, but $\cd_2(\Spec A)=\infty$.
+\end{proposition}
+
+\begin{proof}
+Let $B=\Z[x,y]/(x^2+y^2)$, $P=(x,y)$, $Q=(2,x-1,y-1)$, and let $A$ be the localization of $B$ at the complement of $P\cup Q$. Since $3$ lies in neither prime, it is a unit of $A$; the example therefore also contradicts \ref{C3}. The fraction field is $\Q(i)(x)$, of $2$-cohomological dimension $3$ \cite[X, Th.~2.1]{SGA4}. The only minimal prime of $A/2A$ is generated by the image of $x+y$, since $x^2+y^2\equiv(x+y)^2$ modulo $2$; its residue field is $\F_2(x)$, and $\delta(V(2))=1$. The residue field of $A$ at $P$ is $\Q$, so $\Spec\Q$ is a closed subscheme of $\Spec A$, and $\cd_2(\Q)=\infty$.
+\end{proof}
+
+\section{Affine opens of henselian local schemes of mixed characteristic}\label{sec:wild}
+
+In this section $A$ is an excellent henselian local domain of dimension $d$, with fraction field of characteristic $0$ and residue field $k$ of characteristic $\ell$, with $\delta(k)$ finite. Kato's $\ell$-dimension $\dim_\ell(k)$ is $\delta(k)$ or $\delta(k)+1$ \cite[1.1]{GO}; it is $\delta(k)$ if $k$ is separably closed. Gabber and Orgogozo proved \cite[Th.~6.1]{GO} that
+\begin{equation}\label{eq:GO}
+\cd_\ell(V)=d+\dim_\ell(k)\quad\text{for every non-empty affine open }V\subset\Spec A[1/\ell].
+\end{equation}
+
+\begin{theorem}\label{thm:wild}
+Let $U\ne\Spec A$ be an affine open subscheme of $\Spec A$ which contains a point of characteristic $\ell$. Then
+\[
+d+1+\delta(k)\ \le\ \cd_\ell(U)\ \le\ d+1+\dim_\ell(k).
+\]
+If $A$ is normal and contains a primitive $\ell$-th root of unity, the group $H^{d+1+\delta(k)}(U,\Z/\ell)$ is infinite.
+\end{theorem}
+
+If $d=1$ there are no such $U$.
+
+\begin{corollary}\label{cor:wild2}
+Let $\dim_\ell(k)=\delta(k)$, for example $k$ separably closed. For a non-empty affine open subscheme $U$ of $\Spec A$
+\[
+\cd_\ell(U)=
+\begin{cases}
+\cd_\ell(k)&\text{if }U=\Spec A,\\
+d+\delta(k)&\text{if }U\subset\Spec A[1/\ell],\\
+d+\delta(k)+1&\text{otherwise.}
+\end{cases}
+\]
+\end{corollary}
+
+We have $\dim_\ell(k)\le\delta(k)+\cd_\ell(k)$: this is clear if $\cd_\ell(k)=1$, and if $\cd_\ell(k)=0$, then for every finite extension $k'$ of $k$ the group $H^{\delta(k)+1}(k',\Z/\ell(\delta(k)))$ (see below), which is $H^1$ of the Galois module of logarithmic differential forms over a separable closure, is zero, so that $\dim_\ell(k)=\delta(k)$. So Conjecture 4 becomes true if $1$ is added to the bound, and if $\cd_\ell(k)=0$ it is false, by exactly $1$, for all affine opens $U\ne\Spec A$ which contain a point of characteristic $\ell$.
+
+If $\dim_\ell(k)=\delta(k)+1$, for instance if $k$ is finite, the theorem leaves two possible values. In dimension $2$ the arithmetic duality of S.~Saito for finite $k$ \cite{Saito}, which T.~Suzuki has generalized to perfect $k$ \cite{Suzuki1,Suzuki2}, gives the answer.
+
+\begin{theorem}\label{thm:perfect}
+Let $d=2$ and let $k$ be perfect. Then $\cd_\ell(U)=3$ for every affine open $U\ne\Spec A$ of $\Spec A$ which contains a point of characteristic $\ell$.
+\end{theorem}
+
+So for $d=2$ and perfect $k$ Conjecture 4 is true if $\cd_\ell(k)=1$, for instance if $k$ is finite: the bound is $3$, and $\cd_\ell(U)$ is $1$ for $U=\Spec A$ and $3$ for all other non-empty affine opens $U$, by \eqref{eq:GO} and Theorem \ref{thm:perfect}. If $\cd_\ell(k)=0$ the bound is $2$, and it is false. (For complete normal $A$ with algebraically closed $k$ which contains the $\ell$-th roots of unity the last statement also follows from \cite[Th.~1.4]{Suzuki2}. The group $H^3(U,j_!\Z/\ell)$, $j\colon U[1/\ell]\to U$, is there up to finite groups Serre dual to the group of the classes in $H^1(U[1/\ell],\mu_\ell)$ which are trivial at the points of the complement of $U$, and this group is infinite: let $f\in A$ be zero on the complement and not at a point $z\in U$ of characteristic $\ell$; for large $n$ the units $1+f^na$, $a\in A$, are $\ell$-th powers at the points of the complement, and there are infinitely many of them modulo $\ell$-th powers at $z$.) The proof of Theorem \ref{thm:perfect} is at the end of this section.
+
+We recall what is used about a henselian discrete valuation ring $\OO$ of mixed characteristic $(0,\ell)$, with fraction field $E$ which contains a primitive $\ell$-th root of unity $\zeta$, valuation $v$, uniformizer $\pi$ and residue field $\kappa$ with $\delta(\kappa)<\infty$. By Bloch and Kato $H^q(E,\mu_\ell^{\otimes q})=K_q^M(E)/\ell$ \cite[Th.~5.12]{BlochKato}. Let $e=v(\ell)$ and $e'=e\ell/(\ell-1)$; since $v(\zeta-1)=e/(\ell-1)$ this is an integer, and $e'\ge\ell\ge 2$. Let $U^m\subset K_q^M(E)/\ell$ be generated by the symbols $\{1+\pi^ma,b_2,\dots,b_q\}$, $a\in\OO$, $b_i\in E^\times$.
+\begin{enumerate}[label=(K\arabic*)]
+\item\label{K1} The elements of $1+\pi^{m}\OO$ with $m>e'$ are $\ell$-th powers; $U^m=0$ for $m>e'$.
+\item\label{K2} \cite{KatoCDV}, \cite[Lem.~5.2 and (5.2.1)]{BlochKato} $U^1/U^2\cong\Omega^{q-1}_\kappa$, by $\{1+\pi a,b_2,\dots,b_q\}\mapsto\bar a\,d\log\bar b_2\wedge\dots\wedge d\log\bar b_q$ for units $b_i$. Here $1<e'$ and $\ell\nmid 1$ are used.
+\item\label{K3} For $\theta\in\OO$ the Kummer class of $1+(\zeta-1)^\ell\theta$ is unramified, and its image in $H^1(\kappa,\Z/\ell)=\kappa/\wp(\kappa)$, for a suitable identification $\mu_\ell=\Z/\ell$, is the class of $\bar\theta$ up to sign.
+\item\label{K4} For $x,y\in E$ with $x,y,1+x,1+y,1+x(1+y)$ not zero, $\{1+x,1+y\}=-\{1+xy/(1+x),-x(1+y)\}$ in $K_2(E)$. (This is the Steinberg relation for $1+x(1+y)=(1+x)(1+xy/(1+x))$, together with $\{1+x,-x\}=0$.)
+\end{enumerate}
+For a field $\kappa$ of characteristic $\ell$ put $H^{q+1}(\kappa,\Z/\ell(q))=\Omega^q_\kappa/\bigl((F-1)\Omega^q_\kappa+d\Omega^{q-1}_\kappa\bigr)$, where $F-1$ is given by $a\,d\log b_1\wedge\dots\wedge d\log b_q\mapsto(a^\ell-a)\,d\log b_1\wedge\dots\wedge d\log b_q$; for fields of characteristic different from $\ell$ these are the Galois cohomology groups. For a finite extension $\kappa'/\kappa$ there is Kato's trace $\operatorname{Tr}\colon\Omega^q_{\kappa'}\to\Omega^q_\kappa$, which induces the corestriction on these groups \cite[2.2.3]{GO}. Kato \cite[\S1, in particular Prop.~1.7]{KatoHasse} constructs residue maps $\partial$ for discrete valuations, and shows:
+\begin{enumerate}[label=(K\arabic*),resume]
+\item\label{K5} Let $X$ be the spectrum of an excellent normal local ring of dimension $2$, with fraction field $E$ and with residue field $k$ of characteristic $\ell$ and $\delta(k)\le i<\infty$. The composite
+\[
+H^{i+3}(E,\Z/\ell(i+2))\xrightarrow{\ \partial\ }\bigoplus_{y\in X^{(1)}}H^{i+2}(\kappa(y),\Z/\ell(i+1))\xrightarrow{\ \partial\ }H^{i+1}(k,\Z/\ell(i))
+\]
+is zero. Here the second map is, for each $y$, the sum over the points of the normalization of $\overline{\{y\}}$ of the residue followed by the corestriction. In the henselian application below, the points of characteristic $\ell$ and height one have residue $\ell$-rank $1+\delta(k)$ by \cite[2.1.4 and \S4]{GO}; thus the rank bound for these residue maps holds at every step.
+\item\label{K6} If $\kappa=k'((t))$ with $\delta(k')=i$ finite, then $H^{i+2}(\kappa,\Z/\ell(i+1))\to H^{i+1}(k',\Z/\ell(i))$ is induced by the residue of differential forms.
+\end{enumerate}
+In \ref{K6} the target is the top degree; the group $\Omega^{i+1}_\kappa$ has the $\kappa$-basis $d\log t\wedge d\log b$, where $d\log b=d\log b_1\wedge\dots\wedge d\log b_i$ for an $\ell$-basis $b_1,\dots,b_i$ of $k'$, and the class of $\sum_mc_mt^m\,d\log t\wedge d\log b$, $c_m\in k'$, is the class of $c_0\,d\log t\wedge d\log b$. Indeed $\sum_{m>0}c_mt^md\log t\wedge d\log b=(1-F)\sum_{n\ge0}F^n(\cdots)$; for $m<0$ prime to $\ell$ the form $c_mt^md\log t\wedge d\log b$ is $d(m^{-1}c_mt^md\log b)$, because $dc_m\wedge d\log b=0$; and for $m<0$ divisible by $\ell$ it is, up to exact forms, equal to $F$ of a form $c't^{m/\ell}d\log t\wedge d\log b$, hence equivalent to that form.
+
+\begin{proposition}\label{prop:poles}
+Let $A$ be normal of dimension $2$ and contain a primitive $\ell$-th root of unity $\zeta$. Let $z\in X=\Spec A$ be a point of height $1$ and of characteristic $\ell$, let $D$ be a closed subset of $X$ which does not contain $z$ and all of whose components have codimension $1$, and let $V=X\smallsetminus(D\cup\overline{\{z\}})$. Suppose that $\ell$ is invertible on $V$; so $D$ contains all points of height $1$ and of characteristic $\ell$ other than $z$. Let $E$ be the fraction field of the henselization of $\OO_{X,z}$, let $B$ be the normalization of $A/\mathfrak p_z$, and put $\delta=\delta(k)$ and $q=2+\delta$. There is an integer $M$ such that for every $c\in H^q(V,\mu_\ell^{\otimes q})$ whose restriction to $E$ is in $U^1$ the class of this restriction in $U^1/U^2=\Omega^{1+\delta}_{\kappa(z)}$ has a pole of order at most $M$ at the closed point of $\Spec B$.
+\end{proposition}
+
+Here $B$ is a henselian discrete valuation ring, finite over $A/\mathfrak p_z$, because $A/\mathfrak p_z$ is an excellent henselian local domain of dimension $1$. Let $k_B$ be its residue field, a finite extension of $k$, let $t$ be a uniformizer, let $\widehat B=k_B[[t]]$ be the completion, with the choice of a coefficient field, and let $b_1,\dots,b_\delta$ be an $\ell$-basis of $k_B$. Since $B$ is excellent, $[\kappa(z):\kappa(z)^\ell]=\ell^{1+\delta}$ is also the degree of $\Frac\widehat B$ over its $\ell$-th powers \cite[2.1.4]{GO}, and $\Omega^{1+\delta}_{\kappa(z)}$ is contained in the one-dimensional space $\Omega^{1+\delta}_{\Frac\widehat B}$ with the basis $d\log t\wedge d\log b$. The order of the pole of a form is defined by this basis.
+
+\begin{proof}
+The idea: cup the class $c$ with a unit $u$ which is an $\ell$-th power near the other components of the boundary and contains an indeterminate $s$ adjoined to the residue field. Kato's reciprocity law \ref{K5} makes the residue of $c\cup\{u\}$ at $z$ vanish after corestriction to the residue field, and by \ref{K6} this residue is the coefficient of $t^0$ in $s\bar w\omega$. A pole of $\omega$ of too high order would give, for a suitable $u$, a non-zero class $s\,d\log a$ over $k(s^{1/\ell^\infty})$, and the Cartier operator shows that there is none. Enlarging the residue field by $s$ is what lets the reciprocity law see the poles.
+
+\emph{Enlarging the residue field.} Let $k_1=\bigcup_nk(s^{1/\ell^n})$, where $s$ is an indeterminate. The extension $k_1/k$ is separable, and $\Omega^i_{k_1}=k_1\otimes_k\Omega^i_k$, so $\delta(k_1)=\delta$. There is a flat local homomorphism $A\to A_1$ to a complete noetherian local ring with $\mathfrak m_AA_1=\mathfrak m_{A_1}$ and residue field $k_1$ \cite[0$_{\mathrm{III}}$, 10.3.1]{EGA3}. It is formally smooth for the adic topologies \cite[0$_{\mathrm{IV}}$, 19.7.1]{EGA4}, and since $A$ is excellent it is a regular homomorphism by Andr\'e's theorem \cite{Andre} (also \cite[Tag 0H7U]{Stacks}). So $A_1$ is an excellent normal local domain of dimension $2$. Let $X_1=\Spec A_1$, and let $V_1$ be the inverse image of $V$. The ring $B_1=B\otimes_AA_1$ is finite over $A_1$, regular over $B$, and $B_1/tB_1=k_B\otimes_kk_1=\bigcup_nk_B(s^{1/\ell^n})=:k_{B,1}$ is a field; so $B_1$ is a complete discrete valuation ring with uniformizer $t$, there is exactly one point $z_1$ of $X_1$ above $z$ of height $1$, and $\kappa(z_1)=\Frac B_1$. Let $\tilde s\in A_1$ be the limit of the sequence $\tilde s_n^{\,\ell^n}$, where $\tilde s_n\in A_1$ lifts $s^{1/\ell^n}$. Its image in $B_1$ has $\ell^n$-th roots for all $n$; together with the coefficient field $k_B\subset\widehat B\subset B_1$ these roots generate a subfield of $B_1$ which maps isomorphically to $k_{B,1}$, because the residue class $s$ is transcendental over $k_B$. We take it as the coefficient field, so that $B_1=k_{B,1}[[t]]$ and the image of $\tilde s$ is $s\in k_{B,1}$.
+
+\emph{A global unit.} Choose $g\in A$ which is in $\mathfrak p_y$ for all generic points $y$ of $D$, but not in $\mathfrak p_z$, and, if $D$ is empty, in $\mathfrak m_A$. Choose $n\ge1$ such that $n\,v_y(g)>v_y(\ell)\,\ell/(\ell-1)$ for all these $y$. Let $b\in A$ be an element with $v_z(b)\ge e'-1$, where $e'=v_z(\ell)\,\ell/(\ell-1)$, and put
+\[
+u=1+\tilde s\,g^nb\ \in A_1 .
+\]
+As $g\in\mathfrak m_A$, $u$ is a unit of $A_1$. If $y_1\in X_1$ is a point of height $1$ above a generic point $y$ of $D$, then $v_{y_1}(g)=v_y(g)$ and $v_{y_1}(\ell)=v_y(\ell)$, because $A\to A_1$ is regular; by \ref{K1} (or by Hensel's lemma, if the residue characteristic is $0$) $u$ is an $\ell$-th power in the fraction field of the henselization at $y_1$. A point of $X_1$ of height $1$ which is above none of the $y$ and is not $z_1$ lies in $V_1$.
+
+\emph{The reciprocity law.} Let $c$ be as in the proposition and $\omega\in\Omega^{1+\delta}_{\kappa(z)}$ its class in $U^1/U^2$. Let $c_1$ be the inverse image of $c$ on $V_1$, and consider $c_1\cup\{u\}\in H^{q+1}(\Frac A_1,\mu_\ell^{\otimes(q+1)})\cong H^{\delta+3}(\Frac A_1,\Z/\ell(\delta+2))$. Its residue at a point of height $1$ is $0$ if the point is in $V_1$, since $c_1$ and $\{u\}$ are unramified there and $\ell$ is invertible, and it is $0$ at the points above the generic points of $D$, since $\{u\}$ is locally trivial there. By \ref{K5} for $X_1$, with $i=\delta$, the residue at $z_1$ has image $0$ in $H^{\delta+1}(k_1,\Z/\ell(\delta))$.
+
+\emph{The residue at $z_1$.} Let $\pi$ be a uniformizer at $z$; it is also one at $z_1$. Put $w=g^nb\,\pi(\zeta-1)^{-\ell}$; as $v_z((\zeta-1)^\ell)=e'$ this is integral at $z$. Modulo $U^2$ the restriction of $c$ is a sum of symbols $\{1+\pi a,y_2,\dots,y_q\}$ with units $a$, $y_i$ at $z$ (for symbols in which $\pi$ occurs use $\{\pi,\pi\}=\{\pi,-1\}$ and $\{1+\pi a,\pi\}=-\{1+\pi a,-a\}$), and $\omega=\sum\bar a\,d\log\bar y_2\wedge\dots\wedge d\log\bar y_q$. Since $u\in 1+\pi^{e'-1}\OO$, we have $U^2\cup\{u\}=0$ by \ref{K4} and \ref{K1}. By the same two facts, with $\alpha=\tilde sg^nb$ and $\pi\alpha=(\zeta-1)^\ell\tilde sw$,
+\[
+\{1+\pi a,1+\alpha\}=-\{1+\pi a\alpha,-\pi a(1+\alpha)\}=-\{1+\pi a\alpha,\pi a\}=-\{1+(\zeta-1)^\ell\tilde swa,\ \pi a\},
+\]
+because the symbols of elements of $1+\pi^{e'}\OO$ with $1+\alpha$ and with $-1$ vanish modulo $\ell$ (for odd $\ell$ the second is trivial, and for $\ell=2$ it holds because $-1\in 1+\pi^e\OO$). In $\{1+(\zeta-1)^\ell\tilde swa,\pi a,y_2,\dots,y_q\}$ the part with $a$ in place of $\pi a$ is, by \ref{K3}, the image of an element of $H^{q+1}(\kappa(z_1),\Z/\ell(q))$, which is zero because $\Omega^q_{\kappa(z_1)}=0$ for $q=2+\delta$. So the residue of $c_1\cup\{u\}$ at $z_1$ is, up to sign, the class of $s\,\bar w\,\omega$ in $H^{\delta+2}(\kappa(z_1),\Z/\ell(\delta+1))$.
+
+\emph{The bound.} As $b$ runs through the ideal $\{b\in A:v_z(b)\ge e'-1\}$, the elements $\bar w$ form a non-zero $A/\mathfrak p_z$-submodule of $\kappa(z)$. Since $B$ is finite over $A/\mathfrak p_z$, this module contains $t^{M}B$ for some $M$. Write $\omega=\sum_mc_mt^m\,d\log t\wedge d\log b$ in $\Omega^{1+\delta}$ of $k_B((t))$, and suppose that $c_m\ne 0$ for some $m<-M$. Take the smallest such $m$. For every $\lambda\in k_B$ there is a $b$ for which $\bar w\equiv\lambda t^{-m}$ modulo $t^{-m+1}$, and then the coefficient of $t^0$ in $\bar w\omega$ is $\lambda c_m$. By \ref{K6} the corestriction to $k_1$ of the class of $s\lambda c_m\,d\log b$ in $H^{\delta+1}(k_{B,1},\Z/\ell(\delta))$ is zero for all $\lambda\in k_B$; that is, the class of $s\operatorname{Tr}(\lambda c_m\,d\log b)$ in $H^{\delta+1}(k_1,\Z/\ell(\delta))$ is zero, where $\operatorname{Tr}\colon\Omega^\delta_{k_B}\to\Omega^\delta_k$. The trace in the top degree is $k$-linear and not zero, by the formulas of \cite[2.2.3]{GO} for separable extensions and for radicial extensions of degree $\ell$, and $\Omega_k^\delta$ has dimension $1$ over $k$; so $\operatorname{Tr}$ is surjective. Since every element of $\Omega^\delta_{k_B}$ is of the form $\lambda c_m\,d\log b$, it follows that the class of $s\,d\log a$ is zero in $H^{\delta+1}(k_1,\Z/\ell(\delta))$, where $a=(a_1,\dots,a_\delta)$ is an $\ell$-basis of $k$, which is also one of $k_1$.
+
+This is not so. Let $C\colon\Omega^\delta_{k_1}\to\Omega^\delta_{k_1}$ be the Cartier operator, $C((\sum_Ih_I^\ell a^I)\,d\log a)=h_0\,d\log a$, where $I$ runs through the multi-indices with entries from $0$ to $\ell-1$; its kernel is the group of exact forms. If $s\,d\log a=(F-1)(h\,d\log a)+$ an exact form, with $h\in k_1$, then, writing $C(h)$ for the coefficient of $C(h\,d\log a)$,
+\begin{equation}\label{eq:cartier}
+s^{1/\ell}=h-C(h).
+\end{equation}
+Let $v$ be the valuation of $k_1$ with values in $\Z[1/\ell]$, trivial on $k$, with $v(s)=-1$. We have $v(C(h))\ge v(h)/\ell$, since $C(h)^\ell$ is one of the components of $h$ with respect to the basis $a^I$ over $k_1^\ell$ and these components have valuations at least $v(h)$. If $v(h)\ge0$ the right side of \eqref{eq:cartier} has valuation at least $0$, a contradiction; so $v(h)<0$, $v(h)<v(C(h))$, and $v(h)=-1/\ell$. Then $h'=C(h)=h-s^{1/\ell}$ satisfies $h'-C(h')=C(s^{1/\ell})=s^{1/\ell^2}$, and in the same way $v(h')=-1/\ell^2$. Continuing, $h-s^{1/\ell}-s^{1/\ell^2}-\dots-s^{1/\ell^n}$ has valuation $-1/\ell^{n+1}$ for all $n$. But $h\in k(s^{1/\ell^n})$ for some $n$, where the values of $v$ are in $\ell^{-n}\Z$. This is a contradiction, so $c_m=0$ for all $m<-M$.
+\end{proof}
+
+\begin{proof}[Proof of the first inequality and of the last assertion of Theorem \ref{thm:wild}]
+This is the argument sketched in Section~1 for the lower bound in (D), written out: explicit symbols give classes on the henselian fields at the points of height $1$ and characteristic $\ell$ whose forms have poles of every order, and Proposition~\ref{prop:poles}, which bounds the poles of the forms that come from $U[1/\ell]$, shows that infinitely many of them do not come from there.
+
+Let $\zeta$ be a primitive $\ell$-th root of unity and $A'$ the normalization of $A$ in $\Frac(A)(\zeta)$. It is finite over $A$, hence a local ring of the same kind, and its residue field $k'$ is finite over $k$, so that $\delta(k')=\delta(k)$ \cite[2.1.1]{GO}. The scheme $U'=U\times_{\Spec A}\Spec A'$ is an affine open of $\Spec A'$, is not equal to $\Spec A'$, contains points of characteristic $\ell$ and is finite over $U$, so that $\cd_\ell(U')\le\cd_\ell(U)$. We may therefore assume that $A$ is normal and that $\zeta\in A$.
+
+Let $X=\Spec A$, $N=d+\delta(k)$ and $\Lambda=\Z/\ell$. As $U$ is affine, $D=X\smallsetminus U$ has pure codimension $1$ \cite[Tag 0BCU]{Stacks}; it contains the closed point. Let $j\colon V\to U$ and $i\colon T\to U$ be the open and the closed subscheme defined by $\ell$, and let $C$ be the henselization of $\OO(U)$ along the ideal $(\ell)$. By Gabber's affine analogue of the proper base change theorem \cite[Tag 09ZI]{Stacks}
+\[
+H^n(T,i^*Rj_*\Lambda)=H^n(\Spec C,Rj_*\Lambda)=H^n(\Spec C[1/\ell],\Lambda)
+\]
+for all $n$. Since $T$ is affine of characteristic $\ell$, $\cd_\ell(T)\le1$ \cite[X, Th.~5.1]{SGA4}; as $N\ge2$, we have $H^{N+1}(U,j_!\Lambda)=H^{N+1}(U,\Lambda)$. So there is an exact sequence
+\begin{equation}\label{eq:seq}
+H^N(V,\Lambda)\longrightarrow H^N(\Spec C[1/\ell],\Lambda)\longrightarrow H^{N+1}(U,\Lambda).
+\end{equation}
+As $\zeta\in A$, we may replace $\Lambda$ by $\mu_\ell^{\otimes N}$ in the first two groups.
+
+\emph{Some classes.} The scheme $T$ has pure codimension $1$ in $U$. Let $z$ be a generic point of $T$; it is of height $1$. Let $Y=\Spec A/\mathfrak p_z$ be its closure in $X$. By \cite[2.1.4, \S 4]{GO} $[\kappa(z):\kappa(z)^\ell]=\ell^{N-1}$. Choose $y_2,\dots,y_N\in A$ whose images in $\kappa(z)$ form an $\ell$-basis, $\pi\in A$ with $v_z(\pi)=1$, and $b_0\in A$ which is zero on all components of $T$ other than $Y\cap U$ and is not in $\mathfrak p_z$. Let $y=y_2\cdots y_N$. For $a\in\OO(U)$ the element $u_a=1+\pi b_0ya$ of $C$ is a unit, because $\pi b_0$ vanishes on $T$. The symbol
+\[
+\{u_a,y_2,\dots,y_N\}\in H^N(\Spec C[1/(\ell y)],\mu_\ell^{\otimes N})
+\]
+extends to $\Spec C[1/\ell]$. Indeed let $R=C[1/\ell]$ and let $R^h$ be the henselization of $R$ along $(y)$. As $u_a\equiv1$ modulo $y$ and $\ell$ is invertible, $u_a$ is an $\ell$-th power in $R^h$, and the symbol is zero on $\Spec R^h[1/y]$; so its image in the cohomology group $H^{N+1}_{y=0}(\Spec R,\mu_\ell^{\otimes N})=H^{N+1}_{y=0}(\Spec R^h,\mu_\ell^{\otimes N})$ with support is zero. Choose an extension $\sigma_a$. Its restriction to the fraction field $E_z$ of the henselization of $\OO_{X,z}$ is $\{u_a,y_2,\dots,y_N\}$; it is in $U^1$ and has the class
+\[
+\omega_a=\bar b_0\,\bar y\,\bar a\,\eta,\qquad\eta=d\log\bar y_2\wedge\dots\wedge d\log\bar y_N\ne0,
+\]
+in $U^1/U^2=\Omega^{N-1}_{\kappa(z)}$.
+
+\emph{A point of height $2$.} The open subscheme $U\cap Y$ of $Y$ is affine, not empty, and not $Y$; so $D\cap Y$ has pure codimension $1$ in $Y$. Let $\mathfrak r$ be a generic point of $D\cap Y$. As $A$ is catenary, $\mathfrak r$ has height $2$ in $A$. We apply Proposition \ref{prop:poles} to the henselization $A_{\mathfrak r}^h$ of $A_{\mathfrak r}$. It is an excellent henselian normal local domain of dimension $2$ which contains $\zeta$, and its residue field $\kappa(\mathfrak r)$ is the fraction field of the excellent henselian local domain $A/\mathfrak r$ of dimension $d-2$ with residue field $k$, so that $\delta(\kappa(\mathfrak r))=d-2+\delta(k)$ \cite[2.1.4, \S 4]{GO}; hence $N=2+\delta(\kappa(\mathfrak r))$. Let $z'$ be a point of $\Spec A_{\mathfrak r}^h$ of height $1$ above $z$, and let $D'$ be the union of the inverse image of $D$, of the inverse images of the components of the closed subset $\ell=0$ of $X$ other than $Y$, and of the other components of the inverse image of $Y$. Then $\Spec A_{\mathfrak r}^h\smallsetminus(D'\cup\overline{\{z'\}})$ is the inverse image of $V$. Let $w$ be the discrete valuation of $\kappa(z')$ which belongs to the normalization of $A_{\mathfrak r}^h/\mathfrak p_{z'}$. The field $\kappa(z')$ is a separable extension of $\kappa(z)$, and $\pi$ is a uniformizer at $z'$. So the proposition says that there is an integer $M$ such that for every $c\in H^N(V,\mu_\ell^{\otimes N})$ whose restriction to $E_z$ is in $U^1$ the class of this restriction in $\Omega^{N-1}_{\kappa(z)}\subset\Omega^{N-1}_{\kappa(z')}$ has a pole of order at most $M$ with respect to $w$.
+
+\emph{The end of the proof.} The valuation ring $\OO_w$ of $w$ dominates the localization of $A/\mathfrak p_z$ at $\mathfrak r$. If all functions on $U\cap Y$ had non-negative values for $w$, then $\Spec\OO_w\to Y$ would factor through $U\cap Y$, since this scheme is affine, and $\mathfrak r$ would be in $U$. So there is a function $h$ on $U\cap Y$ with $w(h)<0$. As $U$ is affine, the functions $h^m$, $m\ge1$, come from elements $a_m$ of $\OO(U)$. If $m>m'$ and the images of $\sigma_{a_m}$ and $\sigma_{a_{m'}}$ in $H^{N+1}(U,\Lambda)$ are equal, then $\sigma_{a_m}-\sigma_{a_{m'}}$ is by \eqref{eq:seq} the image of a class $c\in H^N(V,\mu_\ell^{\otimes N})$, and the form $\bar b_0\bar y(h^m-h^{m'})\eta$ has a pole of order at most $M$. The order of this pole is that of $\bar b_0\bar yh^m\eta$, which tends to infinity with $m$. So infinitely many of the $\sigma_{a_m}$ have different images in $H^{N+1}(U,\Lambda)$.
+\end{proof}
+
+\begin{proof}[Proof of the second inequality of Theorem \ref{thm:wild}]
+We first note: if $A'$ is a reduced finite $A$-algebra and $W$ an affine open of $\Spec A'[1/\ell]$, then $\cd_\ell(W)\le\dim A'+\dim_\ell(k)$. If $A'$ is a domain, then it is an excellent henselian local domain whose residue field is finite over $k$ and has the same $\ell$-dimension \cite[2.2.13]{GO}; so this is \eqref{eq:GO}, or $W$ is empty. In general let $f$ be the finite surjective morphism to $W$ from the disjoint sum of the irreducible components of $W$. For an $\ell$-torsion sheaf $\mathcal G$ the homomorphism $\mathcal G\to f_*f^*\mathcal G$ is injective, and its cokernel is supported on a closed subset of smaller dimension, whose cohomology is bounded by induction on $\dim A'$.
+
+Now let $i\colon T\to U$ be the closed subscheme defined by $\ell$ and $j\colon V\to U$ its complement. As $T$ is affine of characteristic $\ell$, $\cd_\ell(T)\le1$ \cite[X, Th.~5.1]{SGA4}. Because of the exact sequences $0\to j_!j^*\mathcal F\to\mathcal F\to i_*i^*\mathcal F\to0$ it is enough to consider sheaves $j_!\mathcal G$. From $j_!\mathcal G\to Rj_*\mathcal G\to i_*i^*Rj_*\mathcal G$ we get the exact sequence
+\[
+H^{n-1}(T,i^*Rj_*\mathcal G)\longrightarrow H^n(U,j_!\mathcal G)\longrightarrow H^n(V,\mathcal G).
+\]
+Let $C$ be the henselization of $\OO(U)$ along the ideal $(\ell)$. By Gabber's theorem, as above,
+\[
+H^{n}(T,i^*Rj_*\mathcal G)=H^{n}(\Spec C[1/\ell],\mathcal G)=\varinjlim H^{n}(\Spec C_\alpha[1/\ell],\mathcal G),
+\]
+where $C_\alpha$ runs through the \'etale $\OO(U)$-algebras with $C_\alpha/\ell=\OO(U)/\ell$. The scheme $\Spec C_\alpha$ is reduced and quasi-finite over $\Spec A$; by Zariski's main theorem it is an open subscheme of $\Spec A_\alpha$ for a reduced finite $A$-algebra $A_\alpha$, whose dimension is at most $d$. By the first part $H^n(T,i^*Rj_*\mathcal G)=0$ for $n>d+\dim_\ell(k)$, and the same holds for $H^n(V,\mathcal G)$. So $H^n(U,j_!\mathcal G)=0$ for $n>d+\dim_\ell(k)+1$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary \ref{cor:wild2}]
+If $U=\Spec A$, its cohomology is that of $k$; for $U\subset\Spec A[1/\ell]$ the statement is \eqref{eq:GO}; in the third case it is Theorem \ref{thm:wild}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem \ref{thm:perfect}]
+The lower bound is Theorem \ref{thm:wild}. For the upper bound one reduces, by the trace of a finite \'etale cover and by passing to the completion, to $H^4(U,j_!\Z/\ell)=0$ for a complete normal $A$ which contains the $\ell$-th roots of unity. There T.~Suzuki's duality \cite{Suzuki1,Suzuki2} writes $H^*(U,j_!\Z/\ell(r))$ as the cohomology, over the perfect field $k$, of a complex of ind-pro-algebraic groups in degrees $0$ to $3$ whose last group is connected; such groups have no cohomology over $k$ in degree $1$ or more when connected, and none in degree $2$ or more at all.
+
+By Theorem \ref{thm:wild} $\cd_\ell(U)\ge3$, and $H^5(U,\mathcal F)=0$ for all $\ell$-primary torsion sheaves $\mathcal F$, so that the functor $H^4(U,-)$ on these sheaves is right exact. We have to show that $H^4(U,\mathcal F)=0$, and we may assume that $\mathcal F$ is constructible. The scheme $U$ has dimension $1$. Its closed points $z$ have residue fields with $\cd_\ell(\kappa(z))\le2$: if $\kappa(z)$ has characteristic $0$, this is \eqref{eq:GO} for the local domain $A/\mathfrak p_z$ of dimension $1$, and otherwise $\cd_\ell(\kappa(z))\le1$. So $H^3$ and $H^4$ are zero for sheaves which are supported on finitely many closed points, and we may assume that $\mathcal F=j_!\mathcal G$, where $j\colon W\to U$ is a dense open subscheme of $U[1/\ell]$ which is normal and $\mathcal G$ is locally constant on $W$. Let $f\colon W_1\to W$ be a connected finite \'etale covering such that $f^*\mathcal G$ is constant and $\zeta\in\OO(W_1)$, let $A_1$ be the normalization of $A$ in the function field of $W_1$, and let $U_1=U\times_{\Spec A}\Spec A_1$, with the open subscheme $j_1\colon W_1\to U_1$. The trace $f_*f^*\mathcal G\to\mathcal G$ is surjective, and so $H^4(U_1,j_{1!}f^*\mathcal G)=H^4(U,j_!f_*f^*\mathcal G)\to H^4(U,j_!\mathcal G)$ is surjective. Since $f^*\mathcal G$ has a finite filtration with quotients $\Lambda=\Z/\ell$, it is enough to show that $H^4(U_1,j_{1!}\Lambda)=0$; and since $H^3$ is zero for sheaves supported on finitely many closed points, this group is contained in $H^4(U_1,j'_!\Lambda)$, where $j'\colon U_1[1/\ell]\to U_1$. So we may assume that $A$ is normal, that $\zeta\in A$, and that $\mathcal F=j_!\Lambda$ for $j\colon U[1/\ell]\to U$.
+
+Next we may assume that $A$ is complete. Let $\widehat A$ be the completion and $\widehat U=U\times_{\Spec A}\Spec\widehat A$. Since $A$ is excellent, $\widehat A$ is by Popescu's theorem a filtered inductive limit of smooth $A$-algebras $B$ \cite[Tag 07GC]{Stacks}. A class in $H^4(U,\mathcal F)$ which becomes zero on $\widehat U$ becomes zero on $U\times_{\Spec A}\Spec B$ for some $B$. As $A$ is henselian and $B$ has the $k$-valued point $B\to\widehat A\to k$, the morphism $\Spec B\to\Spec A$ has a section. So $H^4(U,\mathcal F)\to H^4(\widehat U,\mathcal F)$ is injective. The ring $\widehat A$ is a normal local domain, again of mixed characteristic and with residue field $k$.
+
+Now let $A$ be complete. For $r<0$ the sheaf $\mathcal F\cong j_!\Lambda(r)$ is the coefficient ``$\Z/\ell(r)$'' of \cite{Suzuki1,Suzuki2} on $U$. By \cite[Th.~1.3.1]{Suzuki1} and \cite[Th.~1.2]{Suzuki2} there is a complex of ind-pro-algebraic groups over the perfect field $k$ whose hypercohomology over $k$ is $H^*(U,\mathcal F)$, whose cohomology groups $\mathbf H^q$ are in the class $\mathcal W_k$ defined there, and are zero unless $0\le q\le 3$. By \cite[Th.~1.4]{Suzuki2} the group of components of $\mathbf H^3$ is dual to the one of $\mathbf H^0_c(U,\Z/\ell(2-r))$. This group is zero, since $U$ is not the whole punctured spectrum of $A$ and a section which is zero near a point of the complement is zero. So $\mathbf H^3$ is connected. The connected groups in $\mathcal W_k$ are extensions of inductive limits of connected unipotent algebraic groups by projective limits of such groups with surjective transition maps with connected kernels. As $k$ is perfect, $H^n(k,-)$ is zero for them if $n\ge1$, and as $\cd_\ell(k)\le1$ it is zero for all groups in $\mathcal W_k$ if $n\ge2$. So $H^4(U,\mathcal F)=H^1(k,\mathbf H^3)=0$.
+\end{proof}
+
+\begin{remark}
+The additional degree comes from the local fields at the points of height $1$ and characteristic $\ell$: a class on $U[1/\ell]$ cannot have poles of arbitrary order there. For $d=2$ and normal $A$ it can be put as follows. The cokernel of $H^{2+\delta}(U[1/\ell])\to\bigoplus_zH^{2+\delta}(E_z)$, where the sum is over the points $z$ of $U$ of characteristic $\ell$, is contained in $H^{3+\delta}(U)$ (for coefficients $\Z/\ell$), and if $\zeta\in A$ it is infinite. When more and more components of height $1$ are removed from $U[1/\ell]$, the bound on the poles is lost, and $H^{2+\delta}(\Frac A)\to\bigoplus_zH^{2+\delta}(E_z)$ is surjective, because symbols can be approximated.
+\end{remark}
+
+\section{What is known to be true}\label{sec:true}
+
+Let $X$ be an integral affine noetherian scheme with function field $K$, on which $\ell$ is invertible.
+\begin{itemize}
+\item If $X$ is of finite type over a field $k$ with $\cd_\ell(k)<\infty$, then $\cd_\ell(X)\le\cd_\ell(K)$ \cite[X, Th.~2.1 and XIV, Cor.~3.2]{SGA4}. For the corresponding henselian assertions assume $\ell$ invertible on the base. Over a strictly henselian excellent local base the same conclusion holds for affine $X$ of finite type. For an affine open $X$ in the spectrum of an excellent henselian local domain assume also that $\ell\ne2$ or that none of the residue fields of the base is orderable. These conclusions follow from Gabber's affine theorem \cite[Exp.~XV, 1.2.2, 1.2.4]{ILO} (and the Hochschild--Serre spectral sequence for the residue field), with the lower bound of \cite[X, Cor.~2.4]{SGA4} for the cohomological dimension of $K$. The real exception is necessary even in residue characteristic zero. Take $A=\R[[x,y]]/(x^2+y^2)$. Under $y\mapsto ix$ this ring identifies with $\R[[x]]+ix\R[[x]]\subset\mathbf C[[x]]$, using division by the monic polynomial $y^2+x^2$. Its fraction field is $\mathbf C((x))$ since $y/x=i$, and has $2$-cohomological dimension one by \cite[X, Th.~2.2]{SGA4}. But $A$ is a complete excellent local domain with closed residue field $\R$, and exact pushforward from the closed point gives nonzero cohomology in every degree on $\Spec A$.
+\item If $X$ is flat and of finite type over the ring of integers of a number field, and $\ell\ne2$ or the number field has no real place, then $\cd_\ell(X)\le\dim X+1=\cd_\ell(K)$; this is the computation of sheet~82, with Gabber's theorem in place of the conjectural input.
+\item If $X$ is the spectrum of a semilocal Dedekind domain and $\cd_\ell(K)<\infty$, then $\cd_\ell(X)\le\cd_\ell(K)$, by the corollary in Section \ref{sec:criterion}.
+\item Let $X=\Spec R$, where $R$ is a domain of characteristic $0$, not necessarily noetherian, whose fraction field has finite transcendence degree $e$ over $\Q$; if $\ell=2$ let $R$ contain a square root of $-1$. Then $\cd_\ell(X)\le e+2$. Indeed $R$ is the filtered union of its subrings $R_i$ which are finitely generated over $\Z[1/\ell]$ (over $\Z[1/2,\sqrt{-1}]$ if $\ell=2$); the schemes $\Spec R_i$ are flat and of finite type over $\Z[1/\ell]$, of dimension at most $e+1$, the bound of the previous point holds for them, and cohomology commutes with the limit. So \ref{C1} holds for all $X$ with the function field $K$ if $\cd_\ell(K)$ has the largest possible value $e+2$; in Theorem \ref{thm:arith} it is smaller by one.
+\item In general $\cd_\ell(X)\le\cd_\ell(K)+\dim X$, if $\ell\ne2$ or no residue field of $X$ is orderable \cite[X, Cor.~4.4]{SGA4}, whose hypothesis on strict localizations was proved by Gabber \cite[Exp.~XVIII$_{\mathrm B}$, Th.~4.1.1, applied to the identity]{ILO}. Theorem \ref{thm:arith} shows that this is sharp for all non-empty opens of some excellent $X$.
+\item For every $X$ there is a non-empty open $U$ with $\cd_\ell(U')\ge\cd_\ell(K)$ for all non-empty opens $U'\subset U$, if $\cd_\ell(K)$ is finite: a non-zero class in $H^n(K,M)$, $n=\cd_\ell(K)$, comes from some $U$ and remains non-zero on all $U'$.
+\end{itemize}
+In \ref{C4}, the bound holds if $k$ has characteristic different from $\ell$ \cite[Exp.~XV, 1.2.4]{ILO}, and if $U\subset\Spec A[1/\ell]$, where $\cd_\ell(U)$ is equal to $\dim A$ plus Kato's $\ell$-dimension of $k$, which is $\delta(k)$ or $\delta(k)+1$ \cite[Th.~6.1]{GO}. The remaining case is treated in Theorems \ref{thm:wild} and \ref{thm:perfect}.
+
+\begin{question}
+Is $\cd_\ell(U)=d+1+\delta(k)$ for all $A$ and $U$ as in Theorem \ref{thm:wild}? By Corollary \ref{cor:wild2} and Theorem \ref{thm:perfect} this is so if $\dim_\ell(k)=\delta(k)$, and if $d=2$ and $k$ is perfect. For finite $k$ and $d\ge3$ Conjecture 4 says that $\cd_\ell(U)\le d+1$; we know that $\cd_\ell(U)$ is $d+1$ or $d+2$.
+\end{question}
+
+\paragraph{How this text was made.} The conjectures were read in our transcription of cote 31, which was made by AI models from the scans of the University of Montpellier. GPT-6 Astra (OpenAI), ChatGPT Pro mode, in a run on these sheets in November 2026, found a counterexample to Conjecture~1 of the kind of Theorem \ref{thm:arith} for $\ell=2$ (with quadratic extensions and a computation of transfers in wreath products), the counterexample $\Spec W(\overline\F_2)[[t]][1/t]$ to Conjecture~4, the example of Proposition \ref{prop:C2}, and Theorem \ref{thm:criterion}. The proofs given here of Theorems \ref{thm:arith} and \ref{thm:wild}, which are different and give all primes $\ell$ and all affine opens, Corollaries \ref{cor:alldim} and \ref{cor:wild2}, Proposition \ref{prop:C3} and the deduction of Theorem \ref{thm:perfect} from Suzuki's theorems were found and written by Claude Opus~5.5 (Anthropic) at effort max on 1~December 2026; that text was version~1. GPT-6 Astra (OpenAI), ChatGPT Pro mode, reviewed version~1 on 2~December 2026 and wrote the present version. Claude Fable~5.2 (Anthropic) at effort max then reworded the abstract, Section~1 and these closing paragraphs; no statement was changed. On 5~December 2026 Claude Opus~5.5 at effort max added a short opening to the proofs of Theorems \ref{thm:arith}, \ref{thm:criterion} and \ref{thm:perfect}, of Proposition~\ref{prop:poles} and of the lower bound in Theorem \ref{thm:wild}, giving the idea of each proof or pointing to where Section~1 gives it, as a reader of another of our papers asked of long proofs; nothing else in these proofs changed. At M.~Hua's request, his work is cited from his Hexagon paper, not from his project's files. On 6~December 2026 Claude Opus~5.5 at effort max gave the paper a title that states its main result and reworded one sentence of the abstract; no statement changed.
+
+\paragraph{What changed in version 2.} Section~\ref{sec:true} of version~1 said that $\cd_\ell(X)\le\cd_\ell(K)$ if $X$ is an affine open of an excellent henselian local scheme, $X$ integral with function field $K$ and $\ell$ invertible on $X$. The review found that this is false for $\ell=2$ when orderable residue fields are allowed: the ring $A=\R[[x,y]]/(x^2+y^2)$ has the fraction field $\mathbf C((x))$, with $\cd_2=1$, and the residue field $\R$, so that $\cd_2(\Spec A)$ is infinite. The first point of Section~\ref{sec:true} now has the hypotheses under which the assertion follows from Gabber's theorem ($\ell$ invertible on the base, and $\ell\ne2$ or no orderable residue field), and this example. The review also restored the last assertion of Theorem \ref{thm:criterion}, on all sufficiently small opens, which was in the text of November and had been left out of version~1; it noted that the example of Proposition \ref{prop:C2} contradicts Conjecture~3 as well, supplied a step in the proof of Corollary \ref{cor:alldim}, and gave exact places for the results cited. Theorems \ref{thm:arith}, \ref{thm:wild} and \ref{thm:perfect} are unchanged.
+
+\paragraph{What was checked.} A separate instance of Claude Opus~5.5 at effort max read version~1 line by line, redid every proof (from the theorems cited; of Suzuki's papers the statements were read, not the proofs), and tested the step of Proposition \ref{prop:step} with programs; it found no gap in a theorem, proposition, lemma or corollary, and its corrections are taken in. Another session of the same model read the text whole without those reports, redid the proofs (Suzuki's, Kato's and Gabber's theorems taken as cited), and found no gap. Both passed the assertion of Section~\ref{sec:true} which the review then found to be false; it stands in a list of known results, not in a numbered statement. In its review of 2~December 2026, GPT-6 Astra (OpenAI), ChatGPT Pro mode, went through every numbered statement and found no error in them. Separate instances of the same model in that mode rederived the restored assertion of Theorem \ref{thm:criterion}, the example in Section~\ref{sec:true} and the step supplied in Corollary \ref{cor:alldim}, opened Proposition~1.7 of \cite{KatoHasse} in the printed journal, and read sheets 81, 82, 84 and 86 in the scans of the archive. Claude Opus~5.5 at effort max read every changed paragraph on 5~December 2026, verified the example, checked the reworded passages against the statements and proofs, and added the remark on sheet~22 in Section~1.
+
+The review also repeated the numerical test of the step of Proposition \ref{prop:step}, in its smallest case and with class groups certified by PARI (\texttt{bnfcertify}): $\ell=2$, $F=\Q(w)$ with $w^2-w+9=0$, which is $\Q(\sqrt{-35})$, $\alpha=5$, $g=x+1$, and $L=F[X]/(f)$ for quadratic polynomials $f=X^2+8aX+64b$ such that $f(8X)/64$ is irreducible modulo $2$. In sixty distinct fields $L$ with $f(-1)=5s^2$, $s=1+2w$, which is the congruence of the proof, the class of the prime of $F$ above $5$, the non-trivial class of $F$, was not a square in $\Pic(\OO_L[1/2])$, as part (b) of the proposition says. In sixty controls, with $a+8$ in place of $a$ and hence $f(-1)=5s^2-64$, this happened once. So the norm and class-group step was tested in degree two; the size of $n$ in the proof was not. Version~1 reported a test of this kind on random polynomials; the present one replaces it. The programs of both tests are in the records of this paper, WB-0132 in \url{https://github.com/KokunoYumeto/schemes-and-moduli-workbench}.
+
+No human has checked the text, and nothing is formalized. The text and its accompanying work are dedicated to the public domain under CC0~1.0.
+
+\begin{thebibliography}{99}
+\bibitem{Andre} M.~Andr\'e, \emph{Localisation de la lissit\'e formelle}, Manuscripta Math. \textbf{13} (1974), 297--307.
+\bibitem{BlochKato} S.~Bloch and K.~Kato, \emph{$p$-adic \'etale cohomology}, Publ. Math. IH\'ES \textbf{63} (1986), 107--152.
+\bibitem{Claborn} L.~Claborn, \emph{Every abelian group is a class group}, Pacific J. Math. \textbf{18} (1966), 219--222.
+\bibitem{Cote31} A.~Grothendieck, Montpellier manuscripts, cote 31, Archives Grothendieck, Universit\'e de Montpellier, \url{https://grothendieck.umontpellier.fr/}. Sheet numbers are those of the archive.
+\bibitem{EGA3} A.~Grothendieck and J.~Dieudonn\'e, \emph{\'El\'ements de g\'eom\'etrie alg\'ebrique} III, Publ. Math. IH\'ES \textbf{11} (1961).
+\bibitem{EGA4} A.~Grothendieck and J.~Dieudonn\'e, \emph{\'El\'ements de g\'eom\'etrie alg\'ebrique} IV, premi\`ere partie, Publ. Math. IH\'ES \textbf{20} (1964).
+\bibitem{GO} O.~Gabber and F.~Orgogozo, \emph{Sur la $p$-dimension des corps}, Invent. Math. \textbf{174} (2008), 47--80.
+\bibitem{Hua} M.~Hua, \emph{Grothendieck Montpellier. \'Enonc\'es des lectures modernis\'ees d\'emontr\'es}, Hexagon 2611.00125v3 (2026), \url{https://hexagonmath.org/2611.00125v3}.
+\bibitem{ILO} L.~Illusie, Y.~Laszlo and F.~Orgogozo (eds.), \emph{Travaux de Gabber sur l'uniformisation locale et la cohomologie \'etale des sch\'emas quasi-excellents}, Ast\'erisque \textbf{363--364} (2014).
+\bibitem{KatoCDV} K.~Kato, \emph{Galois cohomology of complete discrete valuation fields}, in: Algebraic $K$-theory, Part II (Oberwolfach, 1980), Lecture Notes in Math. \textbf{967}, Springer, 1982, 215--238.
+\bibitem{KatoHasse} K.~Kato, \emph{A Hasse principle for two dimensional global fields}, J. reine angew. Math. \textbf{366} (1986), 142--181, with an appendix by J.-L.~Colliot-Th\'el\`ene, 181--183.
+\bibitem{Popescu} S.~A.~Popescu, \emph{Infinite algebraic extensions of Dedekind structures}, Math. Reports \textbf{24(74)} (2022), 505--512.
+\bibitem{Saito} S.~Saito, \emph{Arithmetic on two dimensional local rings}, Invent. Math. \textbf{85} (1986), 379--414.
+\bibitem{SGA4} M.~Artin, A.~Grothendieck and J.-L.~Verdier, \emph{Th\'eorie des topos et cohomologie \'etale des sch\'emas} (SGA~4), Lecture Notes in Math. \textbf{269}, \textbf{270}, \textbf{305}, Springer, 1972--1973.
+\bibitem{SerreCG} J.-P.~Serre, \emph{Cohomologie galoisienne}, Lecture Notes in Math. \textbf{5}, 5th ed., Springer, 1994.
+\bibitem{Stacks} The Stacks project authors, \emph{The Stacks project}, \url{https://stacks.math.columbia.edu}.
+\bibitem{Suzuki1} T.~Suzuki, \emph{Arithmetic duality for two-dimensional local rings with perfect residue field}, J. Pure Appl. Algebra \textbf{228} (2024), 107465, \href{https://arxiv.org/abs/2112.06491}{arXiv:2112.06491}.
+\bibitem{Suzuki2} T.~Suzuki, \emph{Class field theory, Hasse principles and Picard--Brauer duality for two-dimensional local rings}, Algebraic Geometry \textbf{11} (2024), 460--505, \href{https://arxiv.org/abs/2210.01396}{arXiv:2210.01396}.
+\bibitem{Voevodsky} V.~Voevodsky, \emph{On motivic cohomology with $\mathbf Z/\ell$-coefficients}, Ann. of Math. (2) \textbf{174} (2011), 401--438.
+\end{thebibliography}
+\end{document}
