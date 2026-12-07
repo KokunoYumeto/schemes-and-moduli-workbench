@@ -1,0 +1,9 @@
+{
+  "source_sha256": "c7fd96a3ba60902d29b2b2399d8d01255b039eb5a2c50994911bce1c3d47b1f4",
+  "source_bytes": 50694,
+  "mathematically_refereed_source_sha256": "82cf431a3e50644fe135f8f06d038fa6ecd736840c42e76e130e60e36e55fc83",
+  "exact_relation": "Replacing only Theorems~\\mbox{A--C} by Theorems~A--C reproduces the C3-refereed source bytes exactly.",
+  "unchanged_mathematical_content": true,
+  "referee_record": "INDEPENDENT_NONINVERTIBLE_CITATION_REPAIR.md",
+  "reason": "Prevent the new audit-history range A\u2013C from splitting across pages; no mathematical or citation content changed."
+}

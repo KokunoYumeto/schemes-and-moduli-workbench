@@ -1,0 +1,401 @@
+{
+  "review_utc": "2026-12-07T00:27:26.208105+00:00",
+  "reviewer": "/root/trace_source_audit",
+  "review_kind": "Final visual-only review after keeping the A–C range together",
+  "review_scope": "Rendering and pagination only; proof and source corrections are handled by parent and other worker.",
+  "skill_applied": "e0/builtins/pdf",
+  "model_mode_effort_metadata": "Exact runtime model, mode and reasoning-effort metadata are not exposed by the worker tools.",
+  "source_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/01_2611.01497v4/next_version/lidskiis_trace_formula_and_the_fuglede_kadison_determinant.tex",
+  "source_sha256": "c7fd96a3ba60902d29b2b2399d8d01255b039eb5a2c50994911bce1c3d47b1f4",
+  "source_bytes": 50694,
+  "pdf_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/01_2611.01497v4/next_version/lidskiis_trace_formula_and_the_fuglede_kadison_determinant.pdf",
+  "pdf_sha256": "5d7fb68071b888bf4a4cf92e8632f62f2c78e14fb20fbedce926127e8915fec5",
+  "pdf_bytes": 418735,
+  "page_count": 13,
+  "build_result_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/01_2611.01497v4/records/BUILD_RESULT.json",
+  "build_result_sha256": "da7467d45be3477e27cc486a102230ea12591b0eae2264083ab827220722f698",
+  "build_hashes_match_reviewed_artifacts": true,
+  "build_passes": [
+    {
+      "pass": 1,
+      "exit_code": 0
+    },
+    {
+      "pass": 2,
+      "exit_code": 0
+    },
+    {
+      "pass": 3,
+      "exit_code": 0
+    }
+  ],
+  "build_gate_passed": true,
+  "render_method": "PyMuPDF get_pixmap, RGB, 150 dpi, no alpha",
+  "rendered_utc": "2026-12-07T00:26:37.125840+00:00",
+  "render_directory": "/tmp/paper1_final_visual_5d7fb680_trace_source_audit",
+  "visual_inspection_method": "Every final PDF page was rendered anew at150dpi. Current PNG SHA256 values were compared with images actually viewed in the immediately preceding13page inspection. Pages1–10 and13 match byte for byte, and their direct visual observations are carried by that identity. Changed pages11 and12 were directly opened and visually inspected again. No inspection was inferred from source text, PDF text extraction or the older12page build.",
+  "prior_direct_review_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/01_2611.01497v4/records/c3_first_build/PAGE_REVIEW.json",
+  "prior_direct_review_sha256": "6cf4bf27975d21c6f3f4cb99aab56f2906e47000f5c390fb35ee3cf519769026",
+  "prior_reviewed_pdf_sha256": "5c9d28b98e70df441331beb20c38e63a911419ece2ac497b6f67f2fb4c5a126f",
+  "pages_rendered": 13,
+  "pages_directly_viewed_this_build": [
+    11,
+    12
+  ],
+  "pages_covered_by_identical_previously_viewed_image": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    13
+  ],
+  "pages_inspection_covered": 13,
+  "pages": [
+    {
+      "page": 1,
+      "image_path": "/tmp/paper1_final_visual_5d7fb680_trace_source_audit/page-01.png",
+      "image_sha256": "90cd128f838ae48e879d47343cdb875776aae5c4b63e2eaf4602a8471ba10aa0",
+      "width": 1241,
+      "height": 1754,
+      "byte_identical_to_prior_reviewed_image": true,
+      "prior_image_sha256": "90cd128f838ae48e879d47343cdb875776aae5c4b63e2eaf4602a8471ba10aa0",
+      "prior_image_path": "/tmp/paper1_final_visual_5c9d28b9_trace_source_audit/page-01.png",
+      "inspection_method": "Carried direct visual inspection of exact byte-identical PNG, confirmed by SHA256 match to the prior actually viewed image.",
+      "directly_viewed_this_build": false,
+      "prior_image_actually_viewed": true,
+      "observations": [
+        "Title, version/date, abstract and opening definition are legible and fit within the page.",
+        "The displayed determinant definition and title footnote are intact; no clipping or collisions."
+      ],
+      "prior_review_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/01_2611.01497v4/records/c3_first_build/PAGE_REVIEW.json",
+      "prior_review_sha256": "6cf4bf27975d21c6f3f4cb99aab56f2906e47000f5c390fb35ee3cf519769026",
+      "reviewer": "/root/trace_source_audit",
+      "inspection_covered": true,
+      "visual_gate_passed": true,
+      "clipping_or_missing_glyphs": false
+    },
+    {
+      "page": 2,
+      "image_path": "/tmp/paper1_final_visual_5d7fb680_trace_source_audit/page-02.png",
+      "image_sha256": "0e98e1cd1dcbf92d2e004083240004c2f8bb62ff5d549aeb162bf6a74ba7802a",
+      "width": 1241,
+      "height": 1754,
+      "byte_identical_to_prior_reviewed_image": true,
+      "prior_image_sha256": "0e98e1cd1dcbf92d2e004083240004c2f8bb62ff5d549aeb162bf6a74ba7802a",
+      "prior_image_path": "/tmp/paper1_final_visual_5c9d28b9_trace_source_audit/page-02.png",
+      "inspection_method": "Carried direct visual inspection of exact byte-identical PNG, confirmed by SHA256 match to the prior actually viewed image.",
+      "directly_viewed_this_build": false,
+      "prior_image_actually_viewed": true,
+      "observations": [
+        "Running header and introductory continuation are clear.",
+        "Theorems1.1 and1.2, displayed products/traces and citations are legible.",
+        "The new reference to definition and continuity-proof corrections in Section4 appears clearly in the Azamov paragraph; no text is clipped."
+      ],
+      "prior_review_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/01_2611.01497v4/records/c3_first_build/PAGE_REVIEW.json",
+      "prior_review_sha256": "6cf4bf27975d21c6f3f4cb99aab56f2906e47000f5c390fb35ee3cf519769026",
+      "reviewer": "/root/trace_source_audit",
+      "inspection_covered": true,
+      "visual_gate_passed": true,
+      "clipping_or_missing_glyphs": false
+    },
+    {
+      "page": 3,
+      "image_path": "/tmp/paper1_final_visual_5d7fb680_trace_source_audit/page-03.png",
+      "image_sha256": "7e4a78b492e341b00706ef743b106adf76bc3fe88c4b110c01cc1f0df7b2d039",
+      "width": 1241,
+      "height": 1754,
+      "byte_identical_to_prior_reviewed_image": true,
+      "prior_image_sha256": "7e4a78b492e341b00706ef743b106adf76bc3fe88c4b110c01cc1f0df7b2d039",
+      "prior_image_path": "/tmp/paper1_final_visual_5c9d28b9_trace_source_audit/page-03.png",
+      "inspection_method": "Carried direct visual inspection of exact byte-identical PNG, confirmed by SHA256 match to the prior actually viewed image.",
+      "directly_viewed_this_build": false,
+      "prior_image_actually_viewed": true,
+      "observations": [
+        "Subsection1.3 begins cleanly at the top.",
+        "TheoremA, its bounded-attribution paragraph and TheoremB have unobstructed equations and readable labels.",
+        "The topology and metric discussion fits; it concludes before the page break without a stranded heading."
+      ],
+      "prior_review_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/01_2611.01497v4/records/c3_first_build/PAGE_REVIEW.json",
+      "prior_review_sha256": "6cf4bf27975d21c6f3f4cb99aab56f2906e47000f5c390fb35ee3cf519769026",
+      "reviewer": "/root/trace_source_audit",
+      "inspection_covered": true,
+      "visual_gate_passed": true,
+      "clipping_or_missing_glyphs": false
+    },
+    {
+      "page": 4,
+      "image_path": "/tmp/paper1_final_visual_5d7fb680_trace_source_audit/page-04.png",
+      "image_sha256": "2ace4f0378815db24290e969d93df407b2be18841704a02364f64299b713d05e",
+      "width": 1241,
+      "height": 1754,
+      "byte_identical_to_prior_reviewed_image": true,
+      "prior_image_sha256": "2ace4f0378815db24290e969d93df407b2be18841704a02364f64299b713d05e",
+      "prior_image_path": "/tmp/paper1_final_visual_5c9d28b9_trace_source_audit/page-04.png",
+      "inspection_method": "Carried direct visual inspection of exact byte-identical PNG, confirmed by SHA256 match to the prior actually viewed image.",
+      "directly_viewed_this_build": false,
+      "prior_image_actually_viewed": true,
+      "observations": [
+        "The normalization formula is legible at the top and the five TheoremC items are clearly separated.",
+        "The long Section2 heading wraps to two lines without collision.",
+        "Proposition2.1 and its explanatory paragraph fit above the footer."
+      ],
+      "prior_review_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/01_2611.01497v4/records/c3_first_build/PAGE_REVIEW.json",
+      "prior_review_sha256": "6cf4bf27975d21c6f3f4cb99aab56f2906e47000f5c390fb35ee3cf519769026",
+      "reviewer": "/root/trace_source_audit",
+      "inspection_covered": true,
+      "visual_gate_passed": true,
+      "clipping_or_missing_glyphs": false
+    },
+    {
+      "page": 5,
+      "image_path": "/tmp/paper1_final_visual_5d7fb680_trace_source_audit/page-05.png",
+      "image_sha256": "918dcde3aa5f5d67d65552961150929039b167bb7907194e2edad26337e36992",
+      "width": 1241,
+      "height": 1754,
+      "byte_identical_to_prior_reviewed_image": true,
+      "prior_image_sha256": "918dcde3aa5f5d67d65552961150929039b167bb7907194e2edad26337e36992",
+      "prior_image_path": "/tmp/paper1_final_visual_5c9d28b9_trace_source_audit/page-05.png",
+      "inspection_method": "Carried direct visual inspection of exact byte-identical PNG, confirmed by SHA256 match to the prior actually viewed image.",
+      "directly_viewed_this_build": false,
+      "prior_image_actually_viewed": true,
+      "observations": [
+        "Remark2.2 has a clear sum/product display.",
+        "Lemmas2.3 and2.4, their proof text and end-of-proof squares render without missing symbols or overlap.",
+        "The notes paragraph continues normally on page6; no displayed equation is divided across the page break."
+      ],
+      "prior_review_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/01_2611.01497v4/records/c3_first_build/PAGE_REVIEW.json",
+      "prior_review_sha256": "6cf4bf27975d21c6f3f4cb99aab56f2906e47000f5c390fb35ee3cf519769026",
+      "reviewer": "/root/trace_source_audit",
+      "inspection_covered": true,
+      "visual_gate_passed": true,
+      "clipping_or_missing_glyphs": false
+    },
+    {
+      "page": 6,
+      "image_path": "/tmp/paper1_final_visual_5d7fb680_trace_source_audit/page-06.png",
+      "image_sha256": "003d3d33443b50cc00c28d0ed03bf3b4a9a77304bdb7759ddfd2f5cdcf75f8a2",
+      "width": 1241,
+      "height": 1754,
+      "byte_identical_to_prior_reviewed_image": true,
+      "prior_image_sha256": "003d3d33443b50cc00c28d0ed03bf3b4a9a77304bdb7759ddfd2f5cdcf75f8a2",
+      "prior_image_path": "/tmp/paper1_final_visual_5c9d28b9_trace_source_audit/page-06.png",
+      "inspection_method": "Carried direct visual inspection of exact byte-identical PNG, confirmed by SHA256 match to the prior actually viewed image.",
+      "directly_viewed_this_build": false,
+      "prior_image_actually_viewed": true,
+      "observations": [
+        "The continuation of the notes paragraph and Section3 heading are intact.",
+        "The finite-rank tail bound and the analytic fractional expression fit within the text block.",
+        "Step3 continues normally at the page break; there is no clipped header/footer text."
+      ],
+      "prior_review_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/01_2611.01497v4/records/c3_first_build/PAGE_REVIEW.json",
+      "prior_review_sha256": "6cf4bf27975d21c6f3f4cb99aab56f2906e47000f5c390fb35ee3cf519769026",
+      "reviewer": "/root/trace_source_audit",
+      "inspection_covered": true,
+      "visual_gate_passed": true,
+      "clipping_or_missing_glyphs": false
+    },
+    {
+      "page": 7,
+      "image_path": "/tmp/paper1_final_visual_5d7fb680_trace_source_audit/page-07.png",
+      "image_sha256": "2f23a6c5baa74db9debeff1186b66fcbfd542cbff43a4ad05719841e3ae52402",
+      "width": 1241,
+      "height": 1754,
+      "byte_identical_to_prior_reviewed_image": true,
+      "prior_image_sha256": "2f23a6c5baa74db9debeff1186b66fcbfd542cbff43a4ad05719841e3ae52402",
+      "prior_image_path": "/tmp/paper1_final_visual_5c9d28b9_trace_source_audit/page-07.png",
+      "inspection_method": "Carried direct visual inspection of exact byte-identical PNG, confirmed by SHA256 match to the prior actually viewed image.",
+      "directly_viewed_this_build": false,
+      "prior_image_actually_viewed": true,
+      "observations": [
+        "TheoremA ends with a complete trace identity and unobstructed proof-end square.",
+        "Section4 and the positive-cone proof have clear equations and spacing.",
+        "The new corrections subsection is visible in the lower part of the page; the bounded/completed-space notation and the X_epsilon/f_epsilon display are readable above the footer."
+      ],
+      "prior_review_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/01_2611.01497v4/records/c3_first_build/PAGE_REVIEW.json",
+      "prior_review_sha256": "6cf4bf27975d21c6f3f4cb99aab56f2906e47000f5c390fb35ee3cf519769026",
+      "reviewer": "/root/trace_source_audit",
+      "inspection_covered": true,
+      "visual_gate_passed": true,
+      "clipping_or_missing_glyphs": false
+    },
+    {
+      "page": 8,
+      "image_path": "/tmp/paper1_final_visual_5d7fb680_trace_source_audit/page-08.png",
+      "image_sha256": "5633b1e6fdcfb6e16674138e6b4a54798b21acd95c1c39859ae0fdeab3de76af",
+      "width": 1241,
+      "height": 1754,
+      "byte_identical_to_prior_reviewed_image": true,
+      "prior_image_sha256": "5633b1e6fdcfb6e16674138e6b4a54798b21acd95c1c39859ae0fdeab3de76af",
+      "prior_image_path": "/tmp/paper1_final_visual_5c9d28b9_trace_source_audit/page-08.png",
+      "inspection_method": "Carried direct visual inspection of exact byte-identical PNG, confirmed by SHA256 match to the prior actually viewed image.",
+      "directly_viewed_this_build": false,
+      "prior_image_actually_viewed": true,
+      "observations": [
+        "The new correction argument continues with fully visible X_epsilon factorization, comparison inequalities and infimum formula.",
+        "The cutoff and product-law displays fit within the page; superscripts, adjoints, limits and norm subscripts are legible.",
+        "The arbitrary-semifinite-algebra and polar-decomposition paragraphs remain readable; no overlap or clipping in this dense page."
+      ],
+      "prior_review_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/01_2611.01497v4/records/c3_first_build/PAGE_REVIEW.json",
+      "prior_review_sha256": "6cf4bf27975d21c6f3f4cb99aab56f2906e47000f5c390fb35ee3cf519769026",
+      "reviewer": "/root/trace_source_audit",
+      "inspection_covered": true,
+      "visual_gate_passed": true,
+      "clipping_or_missing_glyphs": false
+    },
+    {
+      "page": 9,
+      "image_path": "/tmp/paper1_final_visual_5d7fb680_trace_source_audit/page-09.png",
+      "image_sha256": "8032c2e3a345cb97a6b2235b8f032a1896dabfe29c4bc057ce4e3dbb1bdf0577",
+      "width": 1241,
+      "height": 1754,
+      "byte_identical_to_prior_reviewed_image": true,
+      "prior_image_sha256": "8032c2e3a345cb97a6b2235b8f032a1896dabfe29c4bc057ce4e3dbb1bdf0577",
+      "prior_image_path": "/tmp/paper1_final_visual_5c9d28b9_trace_source_audit/page-09.png",
+      "inspection_method": "Carried direct visual inspection of exact byte-identical PNG, confirmed by SHA256 match to the prior actually viewed image.",
+      "directly_viewed_this_build": false,
+      "prior_image_actually_viewed": true,
+      "observations": [
+        "All five Section5 examples are visible in sequence.",
+        "The corner-supremum formula and integral render clearly, and Example5.5 concludes before the next heading.",
+        "Section6 begins with its introductory sentence on this page, so the heading is not stranded by itself at the foot."
+      ],
+      "prior_review_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/01_2611.01497v4/records/c3_first_build/PAGE_REVIEW.json",
+      "prior_review_sha256": "6cf4bf27975d21c6f3f4cb99aab56f2906e47000f5c390fb35ee3cf519769026",
+      "reviewer": "/root/trace_source_audit",
+      "inspection_covered": true,
+      "visual_gate_passed": true,
+      "clipping_or_missing_glyphs": false
+    },
+    {
+      "page": 10,
+      "image_path": "/tmp/paper1_final_visual_5d7fb680_trace_source_audit/page-10.png",
+      "image_sha256": "815c30b511dcc12e8c4d540eb2ab3d63bd3ab05fce1c8637de10046d77605708",
+      "width": 1241,
+      "height": 1754,
+      "byte_identical_to_prior_reviewed_image": true,
+      "prior_image_sha256": "815c30b511dcc12e8c4d540eb2ab3d63bd3ab05fce1c8637de10046d77605708",
+      "prior_image_path": "/tmp/paper1_final_visual_5c9d28b9_trace_source_audit/page-10.png",
+      "inspection_method": "Carried direct visual inspection of exact byte-identical PNG, confirmed by SHA256 match to the prior actually viewed image.",
+      "directly_viewed_this_build": false,
+      "prior_image_actually_viewed": true,
+      "observations": [
+        "Proposition6.1 and its source comparison are legible.",
+        "The PTT and Lidskii clarification wording is visibly preserved and fits within the text block.",
+        "The comparison concludes with an unobstructed proof-end square above the footer."
+      ],
+      "prior_review_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/01_2611.01497v4/records/c3_first_build/PAGE_REVIEW.json",
+      "prior_review_sha256": "6cf4bf27975d21c6f3f4cb99aab56f2906e47000f5c390fb35ee3cf519769026",
+      "reviewer": "/root/trace_source_audit",
+      "inspection_covered": true,
+      "visual_gate_passed": true,
+      "clipping_or_missing_glyphs": false
+    },
+    {
+      "page": 11,
+      "image_path": "/tmp/paper1_final_visual_5d7fb680_trace_source_audit/page-11.png",
+      "image_sha256": "a31fed8fffe3f9a67e0ac11ab4c24f60bd58c5da3b6360de7c9e2ad12da16a22",
+      "width": 1241,
+      "height": 1754,
+      "byte_identical_to_prior_reviewed_image": false,
+      "prior_image_sha256": "f21688cbe69b9a21693643a8f61ae09f318a780792ac5e05f4a0ae49eb5c81dd",
+      "prior_image_path": "/tmp/paper1_final_visual_5c9d28b9_trace_source_audit/page-11.png",
+      "inspection_method": "Direct new visual inspection through functions tools.view_image of the full rendered page.",
+      "directly_viewed_this_build": true,
+      "prior_image_actually_viewed": true,
+      "observations": [
+        "The Résumé paragraph, Section7 and the provenance heading are clearly rendered.",
+        "The long repository URL fits and the text has no clipped glyphs or collisions.",
+        "The closing audit paragraph now ends this page with reconstructed; the theorem range is no longer divided at this page boundary."
+      ],
+      "reviewer": "/root/trace_source_audit",
+      "inspection_covered": true,
+      "visual_gate_passed": true,
+      "clipping_or_missing_glyphs": false
+    },
+    {
+      "page": 12,
+      "image_path": "/tmp/paper1_final_visual_5d7fb680_trace_source_audit/page-12.png",
+      "image_sha256": "b8ff0d5cddb44371ec16a50af6a2f050038a662f17ddd2e75cebd7502180c5da",
+      "width": 1241,
+      "height": 1754,
+      "byte_identical_to_prior_reviewed_image": false,
+      "prior_image_sha256": "8128895c33c87937960dd5b2acea7ddafa15da04f4441a3a955a73ac25706f01",
+      "prior_image_path": "/tmp/paper1_final_visual_5c9d28b9_trace_source_audit/page-12.png",
+      "inspection_method": "Direct new visual inspection through functions tools.view_image of the full rendered page.",
+      "directly_viewed_this_build": true,
+      "prior_image_actually_viewed": true,
+      "observations": [
+        "The continuation begins with the complete phrase Theorems A–C independently; the earlier split range is resolved.",
+        "The audit-history paragraph concludes cleanly and the References heading has adequate separation.",
+        "Bibliographic entries, accents, hanging indents and long source URLs are readable; no clipping or overlapping text observed."
+      ],
+      "reviewer": "/root/trace_source_audit",
+      "inspection_covered": true,
+      "visual_gate_passed": true,
+      "clipping_or_missing_glyphs": false
+    },
+    {
+      "page": 13,
+      "image_path": "/tmp/paper1_final_visual_5d7fb680_trace_source_audit/page-13.png",
+      "image_sha256": "57ebbcee91eb2001acf88555deb988e1f803d4a882879d55a2eee5fa34fe8ddc",
+      "width": 1241,
+      "height": 1754,
+      "byte_identical_to_prior_reviewed_image": true,
+      "prior_image_sha256": "57ebbcee91eb2001acf88555deb988e1f803d4a882879d55a2eee5fa34fe8ddc",
+      "prior_image_path": "/tmp/paper1_final_visual_5c9d28b9_trace_source_audit/page-13.png",
+      "inspection_method": "Carried direct visual inspection of exact byte-identical PNG, confirmed by SHA256 match to the prior actually viewed image.",
+      "directly_viewed_this_build": false,
+      "prior_image_actually_viewed": true,
+      "observations": [
+        "The remaining references are legible and the bibliography terminates cleanly.",
+        "The Simon bibliography entry has no visible clipping or collision despite the recorded 0.99664pt horizontal overfull warning.",
+        "The footer page number is clear; the blank lower area is ordinary end-of-document space, not an inserted blank page."
+      ],
+      "prior_review_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/01_2611.01497v4/records/c3_first_build/PAGE_REVIEW.json",
+      "prior_review_sha256": "6cf4bf27975d21c6f3f4cb99aab56f2906e47000f5c390fb35ee3cf519769026",
+      "reviewer": "/root/trace_source_audit",
+      "inspection_covered": true,
+      "visual_gate_passed": true,
+      "clipping_or_missing_glyphs": false
+    }
+  ],
+  "clipping_check_passed": true,
+  "missing_glyph_check_passed": true,
+  "collision_check_passed": true,
+  "displayed_equation_break_check_passed": true,
+  "page_break_check_passed": true,
+  "page_visual_gate_passed": true,
+  "visual_review_status": "Pass: all13page images covered by direct viewing or exact byte-identity to a directly viewed image; the sole prior pagination finding is resolved.",
+  "open_visual_findings": [],
+  "resolved_visual_findings": [
+    {
+      "id": "PAGE_BREAK_11_12_RANGE",
+      "prior_status": "Theorem range A–C split between pages11 and12.",
+      "current_status": "Resolved; the entire phrase Theorems A–C appears at the start of page12.",
+      "verification": "Directly viewed the changed final images for pages11 and12."
+    }
+  ],
+  "nonblocking_build_findings": [
+    {
+      "kind": "overfull_hbox",
+      "width_pt": 0.99664,
+      "page": 13,
+      "location": "Simon bibliography entry",
+      "visual_impact": "No visible clipping, collision or loss of readable content. The final page13 image is byte-identical to the page directly inspected in the immediately preceding review."
+    }
+  ],
+  "undefined_reference_warnings": [],
+  "overfull_vbox_pt": [],
+  "limits": [
+    "This visual review does not certify the new mathematical argument or source correction.",
+    "The prior12page review is not reused as evidence for this13page artifact.",
+    "All final page PNGs remain under/tmp and are excluded from delivered output.",
+    "No manuscript or PDF was edited by this worker."
+  ]
+}

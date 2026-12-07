@@ -1,0 +1,14 @@
+{
+  "executed_utc": "2026-12-06T23:51:36.259235+00:00",
+  "source_url": "https://github.com/KokunoYumeto/schemes-and-moduli-workbench/blob/main/work/WB-0038/v1/checks/code/VOL_III_D_SCHEMES_finite_determinant_checks.py",
+  "git_blob": "30c8e7ba53cdc3c725799019da4ac257cee76d03",
+  "sha256": "d1111f0e6a05283846b3ba49daf51effc62944a6652872a80fbd254622ca352e",
+  "bytes": 3533,
+  "fresh_directory": "/tmp/trace-original-check-cz9g88cb",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "VOL_III_D_SCHEMES_finite_determinant_checks.py"
+  ],
+  "exit_code": 0,
+  "interpretation": "Output model string belongs to the unchanged historical program, not current runtime metadata; the execution is new. Finite exact checks only."
+}

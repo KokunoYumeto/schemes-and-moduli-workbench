@@ -1,0 +1,10 @@
+{
+  "result_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/01_2611.01497v4/checks/independent_exact_nv2m1y50/original_additional_run/VOL_III_D_SCHEMES_14_exact_checks_results.json",
+  "counts": {
+    "total": 44,
+    "mathematical": 41,
+    "integrity": 3
+  },
+  "all_passed": true,
+  "run_utc": "2026-12-06T23:57:23.295172Z"
+}

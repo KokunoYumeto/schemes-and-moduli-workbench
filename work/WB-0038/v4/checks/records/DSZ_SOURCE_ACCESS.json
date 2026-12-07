@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://arxiv.org/src/1509.03360v1",
+    "resolved": "https://arxiv.org/src/1509.03360v1",
+    "status": 200,
+    "bytes": 11954,
+    "sha256": "244b0443ea9433cc9287cb59493c090851e3baf1092737954b9d0ff704d39900",
+    "utc": "2026-12-07T00:09:56.370008+00:00",
+    "format": "gzip-compressed single TeX source",
+    "source_name": "Llog.arXiv.tex",
+    "source_bytes": 36978,
+    "source_sha256": "970ccb234862606df68cde1c27be45ececdbc0c610115aee0fea3a4798ae76cd"
+  },
+  {
+    "url": "https://arxiv.org/e-print/1509.03360v1",
+    "resolved": "https://arxiv.org/src/1509.03360v1",
+    "status": 200,
+    "bytes": 11954,
+    "sha256": "244b0443ea9433cc9287cb59493c090851e3baf1092737954b9d0ff704d39900",
+    "utc": "2026-12-07T00:10:03.677749+00:00",
+    "format": "gzip-compressed single TeX source",
+    "source_name": "Llog.arXiv.tex",
+    "source_bytes": 36978,
+    "source_sha256": "970ccb234862606df68cde1c27be45ececdbc0c610115aee0fea3a4798ae76cd"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "relocated_utc": "2026-12-06T23:59:50.811983+00:00",
+  "reason": "Parent requested unchanged repository inputs remain in /tmp; checks retains new deliverables and execution evidence.",
+  "execution_metadata_unchanged": true,
+  "original_execution_working_directory": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/01_2611.01497v4/checks/independent_exact_nv2m1y50/original_additional_run",
+  "input_directory": "/tmp/trace-additional-inputs-xtoj48zn",
+  "inputs": {
+    "VOL_III_D_SCHEMES_14_exact_checks.py": {
+      "git_blob": "2f74d6145088e2d237b1fd0e208da1dc0262319f",
+      "bytes": 6534,
+      "sha256": "26ca6145905144e0566be7c07e06fc0a4d02e8dfb39905ce068be216f83b4a0c",
+      "current_local_path": "/tmp/trace-additional-inputs-xtoj48zn/VOL_III_D_SCHEMES_14_exact_checks.py",
+      "source_blob_url": "https://api.github.com/repos/KokunoYumeto/schemes-and-moduli-workbench/git/blobs/2f74d6145088e2d237b1fd0e208da1dc0262319f",
+      "retained_in_deliverable_directory": false
+    },
+    "VOL_III_D_SCHEMES_14_original_reconstruction.md": {
+      "git_blob": "bd622d7063b4099cc80df2473c2a0b34426d1fda",
+      "bytes": 32311,
+      "sha256": "92284e06b96a01eded4c9a431ac02279ed94c27fcff90487c4f3eda62c7757f2",
+      "current_local_path": "/tmp/trace-additional-inputs-xtoj48zn/VOL_III_D_SCHEMES_14_original_reconstruction.md",
+      "source_blob_url": "https://api.github.com/repos/KokunoYumeto/schemes-and-moduli-workbench/git/blobs/bd622d7063b4099cc80df2473c2a0b34426d1fda",
+      "retained_in_deliverable_directory": false
+    }
+  }
+}

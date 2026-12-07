@@ -1,0 +1,162 @@
+[
+  {
+    "location": "running head; version date",
+    "kind": "presentation",
+    "old": "\\fancyhead[R]{\\small Version 4}",
+    "new": "\\fancyhead[R]{\\small Version 5}",
+    "reason": "Identify the corrected next version.",
+    "check": "Literal metadata check; the source title, licenses and record links are retained."
+  },
+  {
+    "location": "title footnote, original lines 35–36",
+    "kind": "presentation",
+    "old": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; this version was rewritten in full by Claude Opus~5.5 (Anthropic) at effort",
+    "new": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; version~4 was rewritten in full by Claude Opus~5.5 (Anthropic) at effort",
+    "reason": "Preserve the attribution to the author of version 4 without attributing this audit’s edits to that author.",
+    "check": "Compared with the original provenance and closing history."
+  },
+  {
+    "location": "date, original line 39",
+    "kind": "presentation",
+    "old": "\\date{Version 4, 6 December 2026}",
+    "new": "\\date{Version 5, 7 December 2026}",
+    "reason": "Identify this prepared version; 7 December is the user-facing Europe/Berlin date.",
+    "check": "Clock and client timezone checked."
+  },
+  {
+    "location": "HKS reference locator, original lines 117–118",
+    "kind": "credit and citation",
+    "old": "p.~205]{HKS2018}",
+    "new": "pp.~204--205]{HKS2018}",
+    "reason": "Definition 7.4 is on p. 204; Propositions 7.5–7.6 are on p. 205.",
+    "check": "Publisher PDF, Annals of K-Theory 3 (2018), pp. 204–205, read by root and source reviewer."
+  },
+  {
+    "location": "Theorem A outline, original lines 149–151",
+    "kind": "presentation",
+    "old": "For general $T$, the generalized\neigenvectors of nonzero eigenvalues span a closed subspace $M$ on which $T$ is triangular with the eigenvalues on\nthe diagonal,",
+    "new": "For general $T$, the closed span $M$ of the generalized\neigenvectors of nonzero eigenvalues carries a triangular restriction of $T$ with the eigenvalues on\nthe diagonal,",
+    "reason": "Specify the closure used in the proof. The algebraic span alone need not be closed.",
+    "check": "The proof defines M as the closed span and builds an orthonormal basis from invariant finite-dimensional flags."
+  },
+  {
+    "location": "Theorem B topology and credit paragraph, original lines 164–165",
+    "kind": "credit and citation",
+    "old": "This uses the trace norm alone, where Azamov's semicontinuity uses the sum of operator and trace norms; trace norm\ndoes not control operator norm in a general semifinite algebra, so the statement is genuinely different.",
+    "new": "The identity map from the sum-norm topology to the trace-norm topology is continuous, since\n$\\|K\\|_1\\leq\\|K\\|+\\|K\\|_1$. Its inverse need not be continuous: in $L^\\infty(0,1)$ the positive functions\n$C_n=1+n\\mathbf1_{(0,n^{-2})}$ satisfy $\\|C_n-1\\|_1=1/n$ and $\\|C_n-1\\|=n$.\nThus Azamov's stated topology alone does not give the assertion of Theorem~\\ref{thm-positive-cone}.\nThere is a relevant earlier account on logarithmically integrable operators: in their type~$\\mathrm{II}_\\infty$\nfactor setting, \\citet[\\S6, p.~958]{DykemaKalton2005} report Brown's upper semicontinuity of the determinant of\n$1+T$ in the natural topology on $\\mathcal L_{\\log}$. For the explicit metric\n$d_{\\log}(S,T)=\\tau\\log(1+|S-T|)$ used by\n\\citet[\\S4, Proposition~4.7, pp.~7--9]{DykemaSukochevZanin2015}, the affine injection $C\\mapsto C-1$,\nwith inverse $T\\mapsto1+T$ on its image, satisfies\n\\[\n d_{\\log}(C-1,A-1)\\leq\\|C-A\\|_1,\\qquad\n \\Delta_\\tau(1+(C-1))=\\exp\\ell(C).\n\\]\nThe inequality follows from $\\log(1+s)\\leq s$. We have not checked Brown's original topology against this\nexplicit metric, and make no priority claim for the semicontinuity statement. The proof below treats the stated\narbitrary semifinite setting directly.",
+    "reason": "C2: replace unsupported novelty positioning by exact topology maps, acknowledge the Dykema–Kalton report of Brown, and retain the unverified comparison with Brown’s original topology.",
+    "check": "Independent B proof, source audit and final literal referee; explicit affine injection and metric inequality; primary DK §6 p.958 and DSZ §4 Proposition4.7."
+  },
+  {
+    "location": "Theorem B normalization explanation, original lines166–169",
+    "kind": "mathematics",
+    "old": "The\nnormalization matters: adding $\\epsilon$ to $C$ without dividing by $1+\\epsilon$ would subtract $\\epsilon$ times\n$\\tau(1)$, which may be infinite. The proof bounds a regularized logarithm $\\log\\bigl((s+\\delta)/(1+\\delta)\\bigr)$ by\nthe resolvent identity, which gives the upper bound, and uses operator concavity of the logarithm for the lower\nbound along the normalized paths.",
+    "new": "The normalization preserves the domain because\n$\\bigl((C+\\epsilon1)/(1+\\epsilon)\\bigr)-1=(C-1)/(1+\\epsilon)\\in\\J$.\nThe functional-calculus identity is\n\\[\n \\log\\Bigl(\\frac{C+\\epsilon1}{1+\\epsilon}\\Bigr)\n =\\log(C+\\epsilon1)-\\log(1+\\epsilon)1.\n\\]\nFor $\\tau(1)=\\infty$, the two terms on the right can have infinite traces even though their difference is\ntrace class; the trace must be taken after subtracting the operators. The proof bounds the regularized\nlogarithm by the resolvent identity and uses operator concavity of the logarithm for the lower bound along the\nnormalized paths.",
+    "reason": "M1: the scalar logarithm subtraction is log(1+epsilon), not epsilon; separate infinite traces cannot be subtracted.",
+    "check": "Independent B proof and final literal referee. C=1, epsilon=1 detects the old coefficient; tracing the combined operator yields0 in this control."
+  },
+  {
+    "location": "Section 5 opening, original lines 386–387",
+    "kind": "mathematics",
+    "old": "The examples prove Theorem~\\ref{thm-failures}, part by part, and show that no limiting argument can replace the\nnormalized regularization of Theorem~\\ref{thm-positive-cone}.",
+    "new": "The examples prove the five assertions of Theorem~\\ref{thm-failures}. Example~\\ref{example-discontinuity}\nshows that trace-norm convergence alone does not imply convergence of the determinant; convergence along the\npaths in Theorem~\\ref{thm-positive-cone} follows from its proof.",
+    "reason": "M2: the old universal claim excludes valid alternative regularizations. The spectral floor C_delta=max(C,delta 1) gives another limit construction.",
+    "check": "For 0<delta<1, |C_delta-1|<=|C-1|, |log C_delta|<=delta^{-1}|C-1| and ||C_delta-C||_1<=delta/(1-delta)||C-1||_1; positive logarithms are unchanged and negative parts increase to those of log C. Independent B worker and referee checked the counterargument and the bounded replacement."
+  },
+  {
+    "location": "Section 7 opening, original lines 498–500",
+    "kind": "mathematics",
+    "old": "The product laws above hold on their stated domains, and the extensions beyond them are refuted by\nTheorem~\\ref{thm-failures}; nothing mathematical is left open. The open question is historical: the date and\ncirculation of the cote~1 leaves.",
+    "new": "The product laws above hold on their stated domains. Theorem~\\ref{thm-failures} refutes the particular extensions\nand continuity assertions specified in its five parts, and the mathematical questions formulated in this paper\nhave been answered. The historical question that remains is the date and circulation of the cote~1 leaves.",
+    "reason": "M3: the old wording claims to exclude all larger multiplicative domains. The bounded domain E={zA: |z|=1, A in 1+J} admits the same spectral-logarithm determinant and product law.",
+    "check": "The multiplication map (z,A)->zA satisfies |zA|=|A| and (zA)(wB)=zwAB. For infinite trace, z1 lies outside 1+J when z is not 1, but lies in E. The known product law on 1+J therefore proves the extension; original closing claim is refuted, revised restricted claim follows directly from Theorem C."
+  },
+  {
+    "location": "closing history, original line 522",
+    "kind": "presentation",
+    "old": "This version~4 was rewritten in full",
+    "new": "Version~4 was rewritten in full",
+    "reason": "Keep the historical attribution accurate in version 5.",
+    "check": "Literal comparison with version history."
+  },
+  {
+    "location": "closing novelty description, original line 524",
+    "kind": "credit and citation",
+    "old": "rather than as lettered results, the new results are Theorems~\\ref{thm-foundations}--\\ref{thm-failures} with an",
+    "new": "rather than as lettered results, the results proved here are Theorems~\\ref{thm-foundations}--\\ref{thm-failures} with an",
+    "reason": "Do not collectively call the three results new when a relevant semicontinuity antecedent has been located.",
+    "check": "The literature record distinguishes the direct proof, reported antecedent, and unverified Brown topology."
+  },
+  {
+    "location": "closing audit sentence after original line 532",
+    "kind": "presentation",
+    "old": "address \\url{\\recordurl}; external sources are cited, not redistributed.",
+    "new": "address \\url{\\recordurl}; external sources are cited, not redistributed.\nOn 6--7 December 2026, GPT-6 Astra Pro (OpenAI), in a ChatGPT Work session whose exact effort setting was not\nexposed, audited version~4, reconstructed Theorems~\\mbox{A--C} independently from their statements through separate\ninstances, corrected the normalization explanation and two overbroad concluding claims, added the bounded\nsemicontinuity credit and the HKS page correction, supplied the explicit corrections to Azamov's determinant\ndefinition and noninvertible argument, and had separate instances check the revised wording and argument.",
+    "reason": "Record this audit and its corrections without claiming human verification or a nonexistent effort selector.",
+    "check": "Check events and recovered independent proofs; final literal source referee recorded separately before closure. The final A–C range is kept together typographically; removing only its mbox command reproduces the mathematically refereed source hash82cf431a3e50644fe135f8f06d038fa6ecd736840c42e76e130e60e36e55fc83 exactly."
+  },
+  {
+    "location": "bibliography entries after de la Harpe",
+    "kind": "credit and citation",
+    "old": "\\bibitem[Fack(1983)]{Fack1983}",
+    "new": "\\bibitem[Dykema and Kalton(2005)]{DykemaKalton2005}\nKenneth~J. Dykema and Nigel~J. Kalton.\n\\newblock Sums of commutators in ideals and modules of type {II} factors.\n\\newblock \\emph{Annales de l'Institut Fourier}, 55\\penalty0 (3):\\penalty0 931--971, 2005.\n\\newblock \\doi{10.5802/aif.2118}.\n\n\\bibitem[Dykema et~al.(2015)Dykema, Sukochev, and Zanin]{DykemaSukochevZanin2015}\nKen Dykema, Fedor Sukochev, and Dmitriy Zanin.\n\\newblock Algebras of log-integrable functions and operators.\n\\newblock arXiv:1509.03360v1, 2015.\n\\newblock \\url{https://arxiv.org/abs/1509.03360v1}.\n\n\\bibitem[Fack(1983)]{Fack1983}",
+    "reason": "Add the two sources used for the qualified semicontinuity account.",
+    "check": "Metadata checked against the publisher PDF and arXiv version 1."
+  },
+  {
+    "location": "records/SOURCES.tsv, Groth1951CR, GrothPTT1955 and GrothTrace1961 rows",
+    "kind": "presentation",
+    "old": "The citation text contains https://webusers.imj-prg.fr/ leila.schneps/... and the address field stops at https://webusers.imj-prg.fr/.",
+    "new": "The three citation and address fields use the complete ~leila.schneps URLs shown in records/SOURCES.diff.",
+    "reason": "P1: restore the three links truncated by tilde/space extraction. The manuscript bibliography already has the correct links.",
+    "check": "Literal comparison of keys and full URLs against the original TeX bibliography. This repairs the address, without claiming every endpoint was retrievable."
+  },
+  {
+    "location": "Theorem A attribution, original v4 line145",
+    "kind": "credit and citation",
+    "old": "These inputs are all printed in 1956; the deduction from them is not, and we do not attribute it to the article.",
+    "new": "These inputs appear in the 1956 Fredholm article. The three-step proof that follows is supplied here;\nwe do not attribute that proof to the article.",
+    "reason": "Specify that the attribution concerns the three-step proof here. The article contains other finite-dimensional and determinant/trace deductions. This is a scope clarification, not a new finding that the original theorem is false.",
+    "check": "Complete primary-article reading by prompt_requirements: printed319–384; finite-dimensional identities p331, determinant/trace identity p350, integral coefficients p375 and nuclear-space order-zero assertion p383 recorded."
+  },
+  {
+    "location": "Proposition6.1 source comparison, original v4 lines466–468",
+    "kind": "credit and citation",
+    "old": "exponential involving the nuclear trace, which is not removed for every trace-class Hilbert operator, and the\nquestion on p.~20 concerns the general Banach-space case.",
+    "new": "exponential involving the nuclear trace; that displayed derivation does not itself establish its vanishing\nfor every trace-class Hilbert operator, whereas p.~13 already asserts Hilbert genus zero. The question\non p.~20 concerns the general Banach-space case.",
+    "reason": "Make the statement explicitly about the printed derivation, consistently with the Hilbert genus-zero assertion already recorded from p13. It must not be read as asserting a nonzero residual exponent for a trace-class Hilbert operator.",
+    "check": "Fresh fourth-printing page images, ChapterII pp13–22, PRIMARY_SOURCE_FOLLOWUP.md; literal source referee passed in records/FINAL_SOURCE_CLARIFICATION_REFEREE.md."
+  },
+  {
+    "location": "Lidskii endnote description, original v4 lines482–484",
+    "kind": "credit and citation",
+    "old": "and 12 \\citep[p.~487]{Lidskii1959}, and say he learned of them after preparing the paper for press; the receipt line,",
+    "new": "and 12 \\citep[p.~487]{Lidskii1959}, and say that the relevant facts became known to him after the paper\nwas prepared for press; the receipt line,",
+    "reason": "Match the literal content of the endnote: it concerns learning the facts, without claiming when the author acquired or read each cited work.",
+    "check": "Fresh original p487 image, PRIMARY_SOURCE_FOLLOWUP.md; literal source referee passed in records/FINAL_SOURCE_CLARIFICATION_REFEREE.md."
+  },
+  {
+    "location": "Theorem 1.2 citation, original v4 lines114–116",
+    "kind": "credit and citation",
+    "old": "We use \\citet[Definition~1.7.9, Lemma~1.7.11 and Proposition~1.7.19, pp.~57--58, 63--64]{Azamov2008} for the\ndefinition, the adjoint invariance and the multiplicativity, zero values included. ",
+    "new": "We use \\citet[Definition~1.7.9, Lemma~1.7.11 and Proposition~1.7.19, pp.~57--58, 63--64]{Azamov2008} for the\ndefinition, the adjoint invariance and the multiplicativity, zero values included, with the definition and\ncontinuity-proof corrections given in Section~\\ref{sec-semifinite}. ",
+    "reason": "C3: the original citation did not disclose the bounded-ideal zero clause or the proof errors in the cited noninvertible argument.",
+    "check": "Fresh primary PDF definition/glyph and pp61–64; explicit T(x)=x and scalar A=2 counterexamples; corrected chain independently derived. Final literal referee passed in records/INDEPENDENT_NONINVERTIBLE_CITATION_REPAIR.md."
+  },
+  {
+    "location": "Section 4 lead, original v4 lines336–337",
+    "kind": "credit and citation",
+    "old": "Theorem~\\ref{thm-fk-known} is used at its published locator. We prove Theorem~\\ref{thm-positive-cone}, then extend\nthe cited product law from Azamov's separable setting to arbitrary semifinite algebras.",
+    "new": "We prove Theorem~\\ref{thm-positive-cone}, give the corrections needed in the cited noninvertible determinant\nargument, and extend the cited product law from Azamov's separable setting to arbitrary semifinite algebras.",
+    "reason": "C3: identify the qualified source use and the local repair.",
+    "check": "Literal consistency with the inserted correction and the unchanged arbitrary-semifinite reduction."
+  },
+  {
+    "location": "Section 4, after proof of Theorem B and before arbitrary-semifinite reduction",
+    "kind": "credit and citation",
+    "old": "[No citation qualification or local proof repair in v4.]",
+    "new": "\\emph{Corrections to the cited determinant argument.} Azamov's bounded ideal\n$\\mathcal L^1=\\M\\cap L^1(\\M,\\tau)$ (\\S1.3.6, p.~18) is our $\\J$; its inclusion into the completed\n$L^1(\\M,\\tau)$ sends each operator to itself. In Definition~1.7.9 (p.~57), the integrability test for\n$\\log_-|A|$ must use this completed space. Indeed, multiplication by $x$ on $L^2(0,1)$ belongs to\n$1+L^\\infty(0,1)$ and is injective, while $\\int_0^1\\log x\\,dx=-1$ and $\\log x$ is unbounded.\nThe spectral formula therefore gives $e^{-1}$; the printed bounded-ideal zero clause gives zero.\nWe retain the spectral formula and test the negative logarithm for absolute integrability.\n\nHere is the required repair of Proposition~1.7.18(B), pp.~62--63. For $A=1+K\\in\\D$, set\n\\[\n X_\\epsilon=A^*A+\\epsilon K^*K,\\qquad\n f_\\epsilon(A)=\\tfrac12\\tau\\log X_\\epsilon.\n\\]\nWe have $X_\\epsilon-1=K+K^*+(1+\\epsilon)K^*K\\in\\J$ and\n\\[\n X_\\epsilon=(1+\\epsilon)\n \\bigl(K+(1+\\epsilon)^{-1}1\\bigr)^*\\bigl(K+(1+\\epsilon)^{-1}1\\bigr)\n +\\frac{\\epsilon}{1+\\epsilon}1.\n\\]\nConsequently $f_\\epsilon$ is finite and continuous in the sum norm: multiplication is continuous in that\nnorm, and the resolvent estimate above gives\n$|\\tau(\\log X-\\log Y)|\\leq c^{-1}\\|X-Y\\|_1$ for $X,Y\\geq c1$ in $\\D$.\nThe same resolvent formula, followed by the normalized logarithmic limits already proved, gives\n$\\ell(C)\\leq\\ell(D)$ whenever $0\\leq C\\leq D$ in $\\D$.\nNow take $B_\\delta=\\max(|A|,\\delta1)$, $0<\\delta<1$.\nThe identity $|A|-1=(A^*A-1)(|A|+1)^{-1}$ and\n$|B_\\delta-1|\\leq\\bigl||A|-1\\bigr|$ show that $B_\\delta\\in\\D$.\nOrder comparison gives\n\\[\n \\log\\Delta_\\tau(A)\\leq f_\\epsilon(A)\n \\leq\\tfrac12\\tau\\log(B_\\delta^2+\\epsilon K^*K).\n\\]\nFirst let $\\epsilon\\downarrow0$, using the common lower bound $\\delta^21$ on the right, and then let\n$\\delta\\downarrow0$, using spectral monotone convergence of the negative logarithmic parts. This proves\n\\[\n \\log\\Delta_\\tau(A)=\\inf_{\\epsilon>0}f_\\epsilon(A).\n\\]\nThus the logarithmic determinant is upper semicontinuous in the sum norm, including at $-\\infty$.\nThe source's cutoff must therefore be applied to $|A|$ and belong to $1+\\mathcal L^1$; both inequalities\non p.~63 must retain $\\lim_{\\epsilon\\downarrow0}f_\\epsilon(A)$ on the left. Without that limit, already\n$A=2$ in the scalar algebra gives $f_\\epsilon(A)=\\frac12\\log(4+\\epsilon)>\\log2$.\nThe kernel case in Lemma~1.7.17 (p.~61) has determinant zero, with logarithm $-\\infty$.\n\nFor completeness, the subsequent product argument now applies as follows. For positive $S\\in\\D$,\n$S_n=\\max(S,n^{-1}1)$, $n\\geq2$, is invertible and\n\\[\n \\|S_n-S\\|\\leq n^{-1},\\qquad\n \\|S_n-S\\|_1\\leq(n-1)^{-1}\\|S-1\\|_1,\\qquad\n \\Delta_\\tau(S_n)\\longrightarrow\\Delta_\\tau(S).\n\\]\nFor positive invertible $T\\in\\D$, the operators $TS_n^2T$ decrease to $TS^2T$ in the sum norm.\nOrder comparison and upper semicontinuity therefore give\n$\\Delta_\\tau(S_nT)\\to\\Delta_\\tau(ST)$, so the invertible product law passes to $S,T$.\nNext replace arbitrary positive $T$ by $T_n=\\max(T,n^{-1}1)$ and use the ordered operators\n$ST_n^2S$, together with the adjoint invariance of Lemma~1.7.11. This proves the product law for\nall positive $S,T$, including zero determinant values. Finally, the exact modulus identities and adjoint\ninvariance give\n\\[\n \\Delta_\\tau(ST)=\\Delta_\\tau(|S|T)=\\Delta_\\tau(T^*|S|)\n =\\Delta_\\tau(|T^*||S|)=\\Delta_\\tau(T)\\Delta_\\tau(S),\n\\]\nwhich is the arbitrary-factor step of Proposition~1.7.19.",
+    "reason": "C3: use completed L1 for negative-log integrability; repair the positive cutoff, unitization, missing epsilon limits and zero-value typo; state the two-floor noninvertible product argument explicitly. The known theorem itself remains true.",
+    "check": "Foundation source/proof revalidation and independent noninvertible citation-repair record; explicit counterexamples distinguish the literal printed claims from the corrected spectral formula."
+  }
+]

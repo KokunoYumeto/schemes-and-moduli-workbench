@@ -1,0 +1,1496 @@
+{
+  "status": "PASS",
+  "implementation": "independent Python standard-library exact arithmetic",
+  "finite_scope": "N<=20 truncations, matrices of stated finite dimensions, and exact polynomial identities. No infinite-dimensional theorem follows from these samples. The scalar e inequality has a separately stated analytical proof.",
+  "groups_passed": 7,
+  "exact_checks_passed": 160,
+  "adverse_false_equalities_rejected": 28,
+  "additional_analytical_false_equality_rejected": "2/e=1",
+  "groups": [
+    {
+      "name": "rank_one_cutoff_and_full_product",
+      "checks": [
+        {
+          "name": "empty determinant",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "N=1: full product A",
+          "kind": "exact_equality",
+          "actual": "1/2",
+          "expected": "1/2",
+          "passed": true
+        },
+        {
+          "name": "N=1: full-product multiplicativity",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "N=1: cutoff A",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "N=1: cutoff A equals full A",
+          "kind": "adverse_false_equality",
+          "actual": "1",
+          "rejected_value": "1/2",
+          "passed": true
+        },
+        {
+          "name": "N=1: empty-cutoff product",
+          "kind": "exact_equality",
+          "actual": [
+            "1",
+            "1",
+            "1"
+          ],
+          "expected": [
+            "1",
+            "1",
+            "1"
+          ],
+          "passed": true
+        },
+        {
+          "name": "N=2: full product A",
+          "kind": "exact_equality",
+          "actual": "1/2",
+          "expected": "1/2",
+          "passed": true
+        },
+        {
+          "name": "N=2: full-product multiplicativity",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "N=2: cutoff A",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "N=2: cutoff A equals full A",
+          "kind": "adverse_false_equality",
+          "actual": "1",
+          "rejected_value": "1/2",
+          "passed": true
+        },
+        {
+          "name": "N=2: cutoff B",
+          "kind": "exact_equality",
+          "actual": "2",
+          "expected": "2",
+          "passed": true
+        },
+        {
+          "name": "N=2: cutoff multiplicativity",
+          "kind": "adverse_false_equality",
+          "actual": "1",
+          "rejected_value": "2",
+          "passed": true
+        },
+        {
+          "name": "N=3: full product A",
+          "kind": "exact_equality",
+          "actual": "1/2",
+          "expected": "1/2",
+          "passed": true
+        },
+        {
+          "name": "N=3: full-product multiplicativity",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "N=3: cutoff A",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "N=3: cutoff A equals full A",
+          "kind": "adverse_false_equality",
+          "actual": "1",
+          "rejected_value": "1/2",
+          "passed": true
+        },
+        {
+          "name": "N=3: cutoff B",
+          "kind": "exact_equality",
+          "actual": "2",
+          "expected": "2",
+          "passed": true
+        },
+        {
+          "name": "N=3: cutoff multiplicativity",
+          "kind": "adverse_false_equality",
+          "actual": "1",
+          "rejected_value": "2",
+          "passed": true
+        },
+        {
+          "name": "N=4: full product A",
+          "kind": "exact_equality",
+          "actual": "1/2",
+          "expected": "1/2",
+          "passed": true
+        },
+        {
+          "name": "N=4: full-product multiplicativity",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "N=4: cutoff A",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "N=4: cutoff A equals full A",
+          "kind": "adverse_false_equality",
+          "actual": "1",
+          "rejected_value": "1/2",
+          "passed": true
+        },
+        {
+          "name": "N=4: cutoff B",
+          "kind": "exact_equality",
+          "actual": "2",
+          "expected": "2",
+          "passed": true
+        },
+        {
+          "name": "N=4: cutoff multiplicativity",
+          "kind": "adverse_false_equality",
+          "actual": "1",
+          "rejected_value": "2",
+          "passed": true
+        },
+        {
+          "name": "N=5: full product A",
+          "kind": "exact_equality",
+          "actual": "1/2",
+          "expected": "1/2",
+          "passed": true
+        },
+        {
+          "name": "N=5: full-product multiplicativity",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "N=5: cutoff A",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "N=5: cutoff A equals full A",
+          "kind": "adverse_false_equality",
+          "actual": "1",
+          "rejected_value": "1/2",
+          "passed": true
+        },
+        {
+          "name": "N=5: cutoff B",
+          "kind": "exact_equality",
+          "actual": "2",
+          "expected": "2",
+          "passed": true
+        },
+        {
+          "name": "N=5: cutoff multiplicativity",
+          "kind": "adverse_false_equality",
+          "actual": "1",
+          "rejected_value": "2",
+          "passed": true
+        },
+        {
+          "name": "N=6: full product A",
+          "kind": "exact_equality",
+          "actual": "1/2",
+          "expected": "1/2",
+          "passed": true
+        },
+        {
+          "name": "N=6: full-product multiplicativity",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "N=6: cutoff A",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "N=6: cutoff A equals full A",
+          "kind": "adverse_false_equality",
+          "actual": "1",
+          "rejected_value": "1/2",
+          "passed": true
+        },
+        {
+          "name": "N=6: cutoff B",
+          "kind": "exact_equality",
+          "actual": "2",
+          "expected": "2",
+          "passed": true
+        },
+        {
+          "name": "N=6: cutoff multiplicativity",
+          "kind": "adverse_false_equality",
+          "actual": "1",
+          "rejected_value": "2",
+          "passed": true
+        },
+        {
+          "name": "N=7: full product A",
+          "kind": "exact_equality",
+          "actual": "1/2",
+          "expected": "1/2",
+          "passed": true
+        },
+        {
+          "name": "N=7: full-product multiplicativity",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "N=7: cutoff A",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "N=7: cutoff A equals full A",
+          "kind": "adverse_false_equality",
+          "actual": "1",
+          "rejected_value": "1/2",
+          "passed": true
+        },
+        {
+          "name": "N=7: cutoff B",
+          "kind": "exact_equality",
+          "actual": "2",
+          "expected": "2",
+          "passed": true
+        },
+        {
+          "name": "N=7: cutoff multiplicativity",
+          "kind": "adverse_false_equality",
+          "actual": "1",
+          "rejected_value": "2",
+          "passed": true
+        },
+        {
+          "name": "N=8: full product A",
+          "kind": "exact_equality",
+          "actual": "1/2",
+          "expected": "1/2",
+          "passed": true
+        },
+        {
+          "name": "N=8: full-product multiplicativity",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "N=8: cutoff A",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "N=8: cutoff A equals full A",
+          "kind": "adverse_false_equality",
+          "actual": "1",
+          "rejected_value": "1/2",
+          "passed": true
+        },
+        {
+          "name": "N=8: cutoff B",
+          "kind": "exact_equality",
+          "actual": "2",
+          "expected": "2",
+          "passed": true
+        },
+        {
+          "name": "N=8: cutoff multiplicativity",
+          "kind": "adverse_false_equality",
+          "actual": "1",
+          "rejected_value": "2",
+          "passed": true
+        }
+      ],
+      "scope": "Diagonal matrices N=1..8; largest N-1 entries versus all N entries."
+    },
+    {
+      "name": "exterior_coefficients_and_false_equalities",
+      "checks": [
+        {
+          "name": "rank_one, degree 0: exterior coefficient",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "rank_one, degree 0: ordered-distinct normalization",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "rank_one, degree 0: trace-norm bound",
+          "kind": "exact_predicate",
+          "evidence": {
+            "coefficient": "1",
+            "bound": "1"
+          },
+          "passed": true
+        },
+        {
+          "name": "rank_one, degree 1: exterior coefficient",
+          "kind": "exact_equality",
+          "actual": "2",
+          "expected": "2",
+          "passed": true
+        },
+        {
+          "name": "rank_one, degree 1: ordered-distinct normalization",
+          "kind": "exact_equality",
+          "actual": "2",
+          "expected": "2",
+          "passed": true
+        },
+        {
+          "name": "rank_one, degree 1: trace-norm bound",
+          "kind": "exact_predicate",
+          "evidence": {
+            "coefficient": "2",
+            "bound": "2"
+          },
+          "passed": true
+        },
+        {
+          "name": "rank_one, degree 2: exterior coefficient",
+          "kind": "exact_equality",
+          "actual": "0",
+          "expected": "0",
+          "passed": true
+        },
+        {
+          "name": "rank_one, degree 2: ordered-distinct normalization",
+          "kind": "exact_equality",
+          "actual": "0",
+          "expected": "0",
+          "passed": true
+        },
+        {
+          "name": "rank_one, degree 2: trace-norm bound",
+          "kind": "exact_predicate",
+          "evidence": {
+            "coefficient": "0",
+            "bound": "2"
+          },
+          "passed": true
+        },
+        {
+          "name": "rank_one, degree 3: exterior coefficient",
+          "kind": "exact_equality",
+          "actual": "0",
+          "expected": "0",
+          "passed": true
+        },
+        {
+          "name": "rank_one, degree 3: ordered-distinct normalization",
+          "kind": "exact_equality",
+          "actual": "0",
+          "expected": "0",
+          "passed": true
+        },
+        {
+          "name": "rank_one, degree 3: trace-norm bound",
+          "kind": "exact_predicate",
+          "evidence": {
+            "coefficient": "0",
+            "bound": "4/3"
+          },
+          "passed": true
+        },
+        {
+          "name": "rank_two, degree 0: exterior coefficient",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "rank_two, degree 0: ordered-distinct normalization",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "rank_two, degree 0: trace-norm bound",
+          "kind": "exact_predicate",
+          "evidence": {
+            "coefficient": "1",
+            "bound": "1"
+          },
+          "passed": true
+        },
+        {
+          "name": "rank_two, degree 1: exterior coefficient",
+          "kind": "exact_equality",
+          "actual": "5",
+          "expected": "5",
+          "passed": true
+        },
+        {
+          "name": "rank_two, degree 1: ordered-distinct normalization",
+          "kind": "exact_equality",
+          "actual": "5",
+          "expected": "5",
+          "passed": true
+        },
+        {
+          "name": "rank_two, degree 1: trace-norm bound",
+          "kind": "exact_predicate",
+          "evidence": {
+            "coefficient": "5",
+            "bound": "5"
+          },
+          "passed": true
+        },
+        {
+          "name": "rank_two, degree 2: exterior coefficient",
+          "kind": "exact_equality",
+          "actual": "6",
+          "expected": "6",
+          "passed": true
+        },
+        {
+          "name": "rank_two, degree 2: ordered-distinct normalization",
+          "kind": "exact_equality",
+          "actual": "6",
+          "expected": "6",
+          "passed": true
+        },
+        {
+          "name": "rank_two, degree 2: trace-norm bound",
+          "kind": "exact_predicate",
+          "evidence": {
+            "coefficient": "6",
+            "bound": "25/2"
+          },
+          "passed": true
+        },
+        {
+          "name": "rank_two, degree 3: exterior coefficient",
+          "kind": "exact_equality",
+          "actual": "0",
+          "expected": "0",
+          "passed": true
+        },
+        {
+          "name": "rank_two, degree 3: ordered-distinct normalization",
+          "kind": "exact_equality",
+          "actual": "0",
+          "expected": "0",
+          "passed": true
+        },
+        {
+          "name": "rank_two, degree 3: trace-norm bound",
+          "kind": "exact_predicate",
+          "evidence": {
+            "coefficient": "0",
+            "bound": "125/6"
+          },
+          "passed": true
+        },
+        {
+          "name": "false 1/2! applied again to increasing-index sum",
+          "kind": "adverse_false_equality",
+          "actual": "6",
+          "rejected_value": "3",
+          "passed": true
+        },
+        {
+          "name": "rank-one degree-two coefficient equals trace-norm square / 2",
+          "kind": "adverse_false_equality",
+          "actual": "0",
+          "rejected_value": "2",
+          "passed": true
+        },
+        {
+          "name": "rank-two degree-two coefficient equals trace-norm square / 2",
+          "kind": "adverse_false_equality",
+          "actual": "6",
+          "rejected_value": "25/2",
+          "passed": true
+        }
+      ],
+      "scope": "Two positive diagonal 3x3 matrices; degrees 0..3, including vanishing coefficients."
+    },
+    {
+      "name": "original_compact_diagonal_binomial_products",
+      "checks": [
+        {
+          "name": "N=0: empty product",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "N=1: product equals central binomial / 4^N",
+          "kind": "exact_equality",
+          "actual": "1/2",
+          "expected": "1/2",
+          "passed": true
+        },
+        {
+          "name": "N=1: positive strict decrease",
+          "kind": "exact_predicate",
+          "evidence": {
+            "product": "1/2",
+            "previous": "1"
+          },
+          "passed": true
+        },
+        {
+          "name": "N=2: product equals central binomial / 4^N",
+          "kind": "exact_equality",
+          "actual": "3/8",
+          "expected": "3/8",
+          "passed": true
+        },
+        {
+          "name": "N=2: positive strict decrease",
+          "kind": "exact_predicate",
+          "evidence": {
+            "product": "3/8",
+            "previous": "1/2"
+          },
+          "passed": true
+        },
+        {
+          "name": "N=3: product equals central binomial / 4^N",
+          "kind": "exact_equality",
+          "actual": "5/16",
+          "expected": "5/16",
+          "passed": true
+        },
+        {
+          "name": "N=3: positive strict decrease",
+          "kind": "exact_predicate",
+          "evidence": {
+            "product": "5/16",
+            "previous": "3/8"
+          },
+          "passed": true
+        },
+        {
+          "name": "N=4: product equals central binomial / 4^N",
+          "kind": "exact_equality",
+          "actual": "35/128",
+          "expected": "35/128",
+          "passed": true
+        },
+        {
+          "name": "N=4: positive strict decrease",
+          "kind": "exact_predicate",
+          "evidence": {
+            "product": "35/128",
+            "previous": "5/16"
+          },
+          "passed": true
+        },
+        {
+          "name": "N=5: product equals central binomial / 4^N",
+          "kind": "exact_equality",
+          "actual": "63/256",
+          "expected": "63/256",
+          "passed": true
+        },
+        {
+          "name": "N=5: positive strict decrease",
+          "kind": "exact_predicate",
+          "evidence": {
+            "product": "63/256",
+            "previous": "35/128"
+          },
+          "passed": true
+        },
+        {
+          "name": "N=6: product equals central binomial / 4^N",
+          "kind": "exact_equality",
+          "actual": "231/1024",
+          "expected": "231/1024",
+          "passed": true
+        },
+        {
+          "name": "N=6: positive strict decrease",
+          "kind": "exact_predicate",
+          "evidence": {
+            "product": "231/1024",
+            "previous": "63/256"
+          },
+          "passed": true
+        },
+        {
+          "name": "N=7: product equals central binomial / 4^N",
+          "kind": "exact_equality",
+          "actual": "429/2048",
+          "expected": "429/2048",
+          "passed": true
+        },
+        {
+          "name": "N=7: positive strict decrease",
+          "kind": "exact_predicate",
+          "evidence": {
+            "product": "429/2048",
+            "previous": "231/1024"
+          },
+          "passed": true
+        },
+        {
+          "name": "N=8: product equals central binomial / 4^N",
+          "kind": "exact_equality",
+          "actual": "6435/32768",
+          "expected": "6435/32768",
+          "passed": true
+        },
+        {
+          "name": "N=8: positive strict decrease",
+          "kind": "exact_predicate",
+          "evidence": {
+            "product": "6435/32768",
+            "previous": "429/2048"
+          },
+          "passed": true
+        },
+        {
+          "name": "N=9: product equals central binomial / 4^N",
+          "kind": "exact_equality",
+          "actual": "12155/65536",
+          "expected": "12155/65536",
+          "passed": true
+        },
+        {
+          "name": "N=9: positive strict decrease",
+          "kind": "exact_predicate",
+          "evidence": {
+            "product": "12155/65536",
+            "previous": "6435/32768"
+          },
+          "passed": true
+        },
+        {
+          "name": "N=10: product equals central binomial / 4^N",
+          "kind": "exact_equality",
+          "actual": "46189/262144",
+          "expected": "46189/262144",
+          "passed": true
+        },
+        {
+          "name": "N=10: positive strict decrease",
+          "kind": "exact_predicate",
+          "evidence": {
+            "product": "46189/262144",
+            "previous": "12155/65536"
+          },
+          "passed": true
+        },
+        {
+          "name": "N=11: product equals central binomial / 4^N",
+          "kind": "exact_equality",
+          "actual": "88179/524288",
+          "expected": "88179/524288",
+          "passed": true
+        },
+        {
+          "name": "N=11: positive strict decrease",
+          "kind": "exact_predicate",
+          "evidence": {
+            "product": "88179/524288",
+            "previous": "46189/262144"
+          },
+          "passed": true
+        },
+        {
+          "name": "N=12: product equals central binomial / 4^N",
+          "kind": "exact_equality",
+          "actual": "676039/4194304",
+          "expected": "676039/4194304",
+          "passed": true
+        },
+        {
+          "name": "N=12: positive strict decrease",
+          "kind": "exact_predicate",
+          "evidence": {
+            "product": "676039/4194304",
+            "previous": "88179/524288"
+          },
+          "passed": true
+        },
+        {
+          "name": "N=13: product equals central binomial / 4^N",
+          "kind": "exact_equality",
+          "actual": "1300075/8388608",
+          "expected": "1300075/8388608",
+          "passed": true
+        },
+        {
+          "name": "N=13: positive strict decrease",
+          "kind": "exact_predicate",
+          "evidence": {
+            "product": "1300075/8388608",
+            "previous": "676039/4194304"
+          },
+          "passed": true
+        },
+        {
+          "name": "N=14: product equals central binomial / 4^N",
+          "kind": "exact_equality",
+          "actual": "5014575/33554432",
+          "expected": "5014575/33554432",
+          "passed": true
+        },
+        {
+          "name": "N=14: positive strict decrease",
+          "kind": "exact_predicate",
+          "evidence": {
+            "product": "5014575/33554432",
+            "previous": "1300075/8388608"
+          },
+          "passed": true
+        },
+        {
+          "name": "N=15: product equals central binomial / 4^N",
+          "kind": "exact_equality",
+          "actual": "9694845/67108864",
+          "expected": "9694845/67108864",
+          "passed": true
+        },
+        {
+          "name": "N=15: positive strict decrease",
+          "kind": "exact_predicate",
+          "evidence": {
+            "product": "9694845/67108864",
+            "previous": "5014575/33554432"
+          },
+          "passed": true
+        },
+        {
+          "name": "N=16: product equals central binomial / 4^N",
+          "kind": "exact_equality",
+          "actual": "300540195/2147483648",
+          "expected": "300540195/2147483648",
+          "passed": true
+        },
+        {
+          "name": "N=16: positive strict decrease",
+          "kind": "exact_predicate",
+          "evidence": {
+            "product": "300540195/2147483648",
+            "previous": "9694845/67108864"
+          },
+          "passed": true
+        },
+        {
+          "name": "N=17: product equals central binomial / 4^N",
+          "kind": "exact_equality",
+          "actual": "583401555/4294967296",
+          "expected": "583401555/4294967296",
+          "passed": true
+        },
+        {
+          "name": "N=17: positive strict decrease",
+          "kind": "exact_predicate",
+          "evidence": {
+            "product": "583401555/4294967296",
+            "previous": "300540195/2147483648"
+          },
+          "passed": true
+        },
+        {
+          "name": "N=18: product equals central binomial / 4^N",
+          "kind": "exact_equality",
+          "actual": "2268783825/17179869184",
+          "expected": "2268783825/17179869184",
+          "passed": true
+        },
+        {
+          "name": "N=18: positive strict decrease",
+          "kind": "exact_predicate",
+          "evidence": {
+            "product": "2268783825/17179869184",
+            "previous": "583401555/4294967296"
+          },
+          "passed": true
+        },
+        {
+          "name": "N=19: product equals central binomial / 4^N",
+          "kind": "exact_equality",
+          "actual": "4418157975/34359738368",
+          "expected": "4418157975/34359738368",
+          "passed": true
+        },
+        {
+          "name": "N=19: positive strict decrease",
+          "kind": "exact_predicate",
+          "evidence": {
+            "product": "4418157975/34359738368",
+            "previous": "2268783825/17179869184"
+          },
+          "passed": true
+        },
+        {
+          "name": "N=20: product equals central binomial / 4^N",
+          "kind": "exact_equality",
+          "actual": "34461632205/274877906944",
+          "expected": "34461632205/274877906944",
+          "passed": true
+        },
+        {
+          "name": "N=20: positive strict decrease",
+          "kind": "exact_predicate",
+          "evidence": {
+            "product": "34461632205/274877906944",
+            "previous": "4418157975/34359738368"
+          },
+          "passed": true
+        },
+        {
+          "name": "N=2: replacing -1/(2n) by the telescoping diagonal gives wrong product",
+          "kind": "adverse_false_equality",
+          "actual": "3/8",
+          "rejected_value": "1/3",
+          "passed": true
+        },
+        {
+          "name": "N=2: incorrect denominator 2^N",
+          "kind": "adverse_false_equality",
+          "actual": "3/8",
+          "rejected_value": "3/2",
+          "passed": true
+        }
+      ],
+      "scope": "Only N=0..20 for K_N=-diag(1/(2n)); no infinite-limit assertion."
+    },
+    {
+      "name": "nilpotent_and_jordan_multiplicities",
+      "checks": [
+        {
+          "name": "kernel dimensions of N, N^2, N^3",
+          "kind": "exact_equality",
+          "actual": [
+            1,
+            2,
+            3
+          ],
+          "expected": [
+            1,
+            2,
+            3
+          ],
+          "passed": true
+        },
+        {
+          "name": "N^3=0",
+          "kind": "exact_equality",
+          "actual": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "expected": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "passed": true
+        },
+        {
+          "name": "nilpotent characteristic polynomial",
+          "kind": "exact_equality",
+          "actual": [
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          "expected": [
+            "0",
+            "0",
+            "0",
+            "1"
+          ],
+          "passed": true
+        },
+        {
+          "name": "nilpotent determinant det(I+zN)",
+          "kind": "exact_equality",
+          "actual": [
+            "1"
+          ],
+          "expected": [
+            "1"
+          ],
+          "passed": true
+        },
+        {
+          "name": "Jordan characteristic polynomial (lambda-2)^3",
+          "kind": "exact_equality",
+          "actual": [
+            "-8",
+            "12",
+            "-6",
+            "1"
+          ],
+          "expected": [
+            "-8",
+            "12",
+            "-6",
+            "1"
+          ],
+          "passed": true
+        },
+        {
+          "name": "Jordan determinant (1+2z)^3",
+          "kind": "exact_equality",
+          "actual": [
+            "1",
+            "6",
+            "12",
+            "8"
+          ],
+          "expected": [
+            "1",
+            "6",
+            "12",
+            "8"
+          ],
+          "passed": true
+        },
+        {
+          "name": "geometric multiplicity of 2",
+          "kind": "exact_equality",
+          "actual": 1,
+          "expected": 1,
+          "passed": true
+        },
+        {
+          "name": "trace uses algebraic multiplicity 3",
+          "kind": "exact_equality",
+          "actual": "6",
+          "expected": "6",
+          "passed": true
+        },
+        {
+          "name": "trace from geometric multiplicity",
+          "kind": "adverse_false_equality",
+          "actual": "6",
+          "rejected_value": "2",
+          "passed": true
+        },
+        {
+          "name": "determinant from geometric multiplicity",
+          "kind": "adverse_false_equality",
+          "actual": [
+            "1",
+            "6",
+            "12",
+            "8"
+          ],
+          "rejected_value": [
+            "1",
+            "2"
+          ],
+          "passed": true
+        },
+        {
+          "name": "det(I+J) at z=1",
+          "kind": "exact_equality",
+          "actual": "27",
+          "expected": "27",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "cyclotomic_identity_in_Q_omega",
+      "checks": [
+        {
+          "name": "omega^2=-1-omega",
+          "kind": "exact_equality",
+          "actual": {
+            "constant": "-1",
+            "omega": "-1"
+          },
+          "expected": {
+            "constant": "-1",
+            "omega": "-1"
+          },
+          "passed": true
+        },
+        {
+          "name": "omega^3=1",
+          "kind": "exact_equality",
+          "actual": {
+            "constant": "1",
+            "omega": "0"
+          },
+          "expected": {
+            "constant": "1",
+            "omega": "0"
+          },
+          "passed": true
+        },
+        {
+          "name": "1+omega+omega^2=0",
+          "kind": "exact_equality",
+          "actual": {
+            "constant": "0",
+            "omega": "0"
+          },
+          "expected": {
+            "constant": "0",
+            "omega": "0"
+          },
+          "passed": true
+        },
+        {
+          "name": "(1-z)(1-omega*z)(1-omega^2*z)=1-z^3",
+          "kind": "exact_equality",
+          "actual": [
+            {
+              "constant": "1",
+              "omega": "0"
+            },
+            {
+              "constant": "0",
+              "omega": "0"
+            },
+            {
+              "constant": "0",
+              "omega": "0"
+            },
+            {
+              "constant": "-1",
+              "omega": "0"
+            }
+          ],
+          "expected": [
+            {
+              "constant": "1",
+              "omega": "0"
+            },
+            {
+              "constant": "0",
+              "omega": "0"
+            },
+            {
+              "constant": "0",
+              "omega": "0"
+            },
+            {
+              "constant": "-1",
+              "omega": "0"
+            }
+          ],
+          "passed": true
+        },
+        {
+          "name": "duplicating omega instead of omega^2",
+          "kind": "adverse_false_equality",
+          "actual": [
+            {
+              "constant": "1",
+              "omega": "0"
+            },
+            {
+              "constant": "-1",
+              "omega": "-2"
+            },
+            {
+              "constant": "-1",
+              "omega": "1"
+            },
+            {
+              "constant": "1",
+              "omega": "1"
+            }
+          ],
+          "rejected_value": [
+            {
+              "constant": "1",
+              "omega": "0"
+            },
+            {
+              "constant": "0",
+              "omega": "0"
+            },
+            {
+              "constant": "0",
+              "omega": "0"
+            },
+            {
+              "constant": "-1",
+              "omega": "0"
+            }
+          ],
+          "passed": true
+        },
+        {
+          "name": "quadratic exponent on right",
+          "kind": "adverse_false_equality",
+          "actual": [
+            {
+              "constant": "1",
+              "omega": "0"
+            },
+            {
+              "constant": "0",
+              "omega": "0"
+            },
+            {
+              "constant": "0",
+              "omega": "0"
+            },
+            {
+              "constant": "-1",
+              "omega": "0"
+            }
+          ],
+          "rejected_value": [
+            {
+              "constant": "1",
+              "omega": "0"
+            },
+            {
+              "constant": "0",
+              "omega": "0"
+            },
+            {
+              "constant": "-1",
+              "omega": "0"
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "scope": "Exact polynomial identity in Q[omega][z], omega^2+omega+1=0; no floating roots."
+    },
+    {
+      "name": "noncommuting_normalized_positive_matrices",
+      "checks": [
+        {
+          "name": "commutator CD-DC",
+          "kind": "exact_equality",
+          "actual": [
+            [
+              "0",
+              "-1"
+            ],
+            [
+              "1",
+              "0"
+            ]
+          ],
+          "expected": [
+            [
+              "0",
+              "-1"
+            ],
+            [
+              "1",
+              "0"
+            ]
+          ],
+          "passed": true
+        },
+        {
+          "name": "C and D commute",
+          "kind": "adverse_false_equality",
+          "actual": [
+            [
+              "0",
+              "-1"
+            ],
+            [
+              "1",
+              "0"
+            ]
+          ],
+          "rejected_value": [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "passed": true
+        },
+        {
+          "name": "det D",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "symbolic det(C+epsilon*D)=epsilon^2+2epsilon",
+          "kind": "exact_equality",
+          "actual": [
+            "0",
+            "2",
+            "1"
+          ],
+          "expected": [
+            "0",
+            "2",
+            "1"
+          ],
+          "passed": true
+        },
+        {
+          "name": "epsilon=0: normalized determinant",
+          "kind": "exact_equality",
+          "actual": "0",
+          "expected": "0",
+          "passed": true
+        },
+        {
+          "name": "epsilon=1/8: normalized determinant",
+          "kind": "exact_equality",
+          "actual": "17/81",
+          "expected": "17/81",
+          "passed": true
+        },
+        {
+          "name": "epsilon=1/8: positive leading minors",
+          "kind": "exact_predicate",
+          "evidence": {
+            "first_minor": "2/9",
+            "determinant": "17/81"
+          },
+          "passed": true
+        },
+        {
+          "name": "epsilon=1/4: normalized determinant",
+          "kind": "exact_equality",
+          "actual": "9/25",
+          "expected": "9/25",
+          "passed": true
+        },
+        {
+          "name": "epsilon=1/4: positive leading minors",
+          "kind": "exact_predicate",
+          "evidence": {
+            "first_minor": "2/5",
+            "determinant": "9/25"
+          },
+          "passed": true
+        },
+        {
+          "name": "epsilon=1/2: normalized determinant",
+          "kind": "exact_equality",
+          "actual": "5/9",
+          "expected": "5/9",
+          "passed": true
+        },
+        {
+          "name": "epsilon=1/2: positive leading minors",
+          "kind": "exact_predicate",
+          "evidence": {
+            "first_minor": "2/3",
+            "determinant": "5/9"
+          },
+          "passed": true
+        },
+        {
+          "name": "epsilon=1: normalized determinant",
+          "kind": "exact_equality",
+          "actual": "3/4",
+          "expected": "3/4",
+          "passed": true
+        },
+        {
+          "name": "epsilon=1: positive leading minors",
+          "kind": "exact_predicate",
+          "evidence": {
+            "first_minor": "1",
+            "determinant": "3/4"
+          },
+          "passed": true
+        },
+        {
+          "name": "epsilon=2: normalized determinant",
+          "kind": "exact_equality",
+          "actual": "8/9",
+          "expected": "8/9",
+          "passed": true
+        },
+        {
+          "name": "epsilon=2: positive leading minors",
+          "kind": "exact_predicate",
+          "evidence": {
+            "first_minor": "4/3",
+            "determinant": "8/9"
+          },
+          "passed": true
+        },
+        {
+          "name": "epsilon=4: normalized determinant",
+          "kind": "exact_equality",
+          "actual": "24/25",
+          "expected": "24/25",
+          "passed": true
+        },
+        {
+          "name": "epsilon=4: positive leading minors",
+          "kind": "exact_predicate",
+          "evidence": {
+            "first_minor": "8/5",
+            "determinant": "24/25"
+          },
+          "passed": true
+        },
+        {
+          "name": "epsilon=1: omitted denominator",
+          "kind": "adverse_false_equality",
+          "actual": "3/4",
+          "rejected_value": "3",
+          "passed": true
+        },
+        {
+          "name": "epsilon=1: only one power in denominator",
+          "kind": "adverse_false_equality",
+          "actual": "3/4",
+          "rejected_value": "3/2",
+          "passed": true
+        },
+        {
+          "name": "epsilon=1: determinant of average equals average of determinants",
+          "kind": "adverse_false_equality",
+          "actual": "3/4",
+          "rejected_value": "1/2",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "M1_scalar_exact_log_correction_analytic_control",
+      "checks": [
+        {
+          "name": "C=1, epsilon=1: normalized scalar and determinant",
+          "kind": "exact_equality",
+          "actual": "1",
+          "expected": "1",
+          "passed": true
+        },
+        {
+          "name": "Euler-series terms through k=2",
+          "kind": "exact_equality",
+          "actual": "5/2",
+          "expected": "5/2",
+          "passed": true
+        },
+        {
+          "name": "next Euler-series term is positive",
+          "kind": "exact_predicate",
+          "evidence": "1/6",
+          "passed": true
+        },
+        {
+          "name": "2/(5/2)=4/5",
+          "kind": "exact_equality",
+          "actual": "4/5",
+          "expected": "4/5",
+          "passed": true
+        },
+        {
+          "name": "exact upper bound is below normalized determinant",
+          "kind": "exact_predicate",
+          "evidence": {
+            "bound": "4/5",
+            "normalized_determinant": "1"
+          },
+          "passed": true
+        }
+      ],
+      "analytical_control": {
+        "correct_logarithm": "log((1+1)/(1+1))=0",
+        "incorrect_subtraction": "log(1+1)-1=log(2)-1; exponential 2/e",
+        "proof": "e=sum_{k=0}^infinity 1/k! > 1+1+1/2=5/2 because all remaining terms are positive. Therefore 0<2/e<4/5<1.",
+        "scope": "The series positivity argument is explicit analytical reasoning; code checks only the exact rational certificate and does not numerically approximate e or log(2).",
+        "false_equality_rejected_analytically": "2/e=1"
+      }
+    }
+  ]
+}

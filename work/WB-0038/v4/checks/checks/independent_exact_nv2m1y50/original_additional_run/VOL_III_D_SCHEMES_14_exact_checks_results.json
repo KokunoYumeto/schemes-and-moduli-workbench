@@ -1,0 +1,288 @@
+{
+  "run_utc": "2026-12-06T23:57:23.295172Z",
+  "sympy_version": "1.14.0",
+  "original_sha256": "92284e06b96a01eded4c9a431ac02279ed94c27fcff90487c4f3eda62c7757f2",
+  "counts": {
+    "total": 44,
+    "mathematical": 41,
+    "integrity": 3
+  },
+  "all_passed": true,
+  "limitations": "Finite exact algebraic checks do not prove infinite-dimensional trace limits, semicontinuity, or entire-function growth.",
+  "checks": [
+    {
+      "name": "original_hash_before",
+      "passed": true,
+      "category": "integrity",
+      "details": null
+    },
+    {
+      "name": "original_read_only",
+      "passed": true,
+      "category": "integrity",
+      "details": null
+    },
+    {
+      "name": "intertwining_1",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "resolvent_commutator_sign_1",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "resolvent_trace_difference_1",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "intertwining_2",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "resolvent_commutator_sign_2",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "resolvent_trace_difference_2",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "intertwining_3",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "resolvent_commutator_sign_3",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "resolvent_trace_difference_3",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "rank_one_mixed_coefficient_n2",
+      "passed": true,
+      "category": "mathematical",
+      "details": {
+        "mixed_coefficient": "2 - 3*I",
+        "polarized_value": "1 - 3*I/2"
+      }
+    },
+    {
+      "name": "finite_difference_polarization_n2",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "mixed_gram_bound_n2",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "rank_one_mixed_coefficient_n3",
+      "passed": true,
+      "category": "mathematical",
+      "details": {
+        "mixed_coefficient": "3",
+        "polarized_value": "1/2"
+      }
+    },
+    {
+      "name": "finite_difference_polarization_n3",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "mixed_gram_bound_n3",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "mixed_rank_vanishing_r1",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "mixed_rank_boundary_nonzero_r1",
+      "passed": true,
+      "category": "mathematical",
+      "details": {
+        "coefficient": "14"
+      }
+    },
+    {
+      "name": "mixed_rank_vanishing_r2",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "mixed_rank_boundary_nonzero_r2",
+      "passed": true,
+      "category": "mathematical",
+      "details": {
+        "coefficient": "5"
+      }
+    },
+    {
+      "name": "conditional_majorant_factorials_r0",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "conditional_majorant_factorials_r1",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "conditional_majorant_factorials_r2",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "conditional_majorant_factorials_r3",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "nonnormal_jordan_product",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "nonnormal_trace_first_coefficient",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "jordan_zero_algebraic_multiplicity",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "nilpotent_determinant_one",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "nilpotent_trace_zero",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "normalized_log_at_one",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "normalized_log_x_derivative",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "normalized_log_delta_sign_formula",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "upper_semicontinuity_scalar_ratio",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "diffuse_log_gap",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "diffuse_l1_convergence",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "diffuse_determinant_gap",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "diffuse_divergent_log_variant",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "harmonic_mean_zero",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "harmonic_fourier_half_factor_k1",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "harmonic_fourier_half_factor_k2",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "origin_zero_leading_coefficient",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "origin_zero_order",
+      "passed": true,
+      "category": "mathematical",
+      "details": null
+    },
+    {
+      "name": "original_hash_after",
+      "passed": true,
+      "category": "integrity",
+      "details": null
+    }
+  ]
+}

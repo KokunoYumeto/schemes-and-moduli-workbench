@@ -1,0 +1,42 @@
+{
+  "closed_utc": "2026-12-07T00:38:57.093193+00:00",
+  "identifier": "2611.01497",
+  "version_checked": 4,
+  "prepared_version": 5,
+  "status": "corrected: next version ready",
+  "source_sha256": "c7fd96a3ba60902d29b2b2399d8d01255b039eb5a2c50994911bce1c3d47b1f4",
+  "pdf_sha256": "5d7fb68071b888bf4a4cf92e8632f62f2c78e14fb20fbedce926127e8915fec5",
+  "statements_checked": 15,
+  "events": 86,
+  "new_findings": {
+    "mathematics": 3,
+    "credit and citation": 3,
+    "presentation": 1
+  },
+  "known_findings_separate": 1,
+  "change_records": 20,
+  "relative_evidence_links_checked": 29,
+  "parent_reading": "Reconciled REVIEW, all appended events, C3 complete independent proof, final build and every page observation; all source records previously read at their declared scopes.",
+  "assertions_passed": [
+    "Original source SHA",
+    "Final source/PDF/build/page identities",
+    "Three clean passes and prescribed overfull threshold",
+    "Every final rendered page hash and documented visual coverage",
+    "Exact full unified diff",
+    "Exact layout reversal to nonauthor-refereed mathematical source",
+    "15 numbered statements in printed order",
+    "Event schema, allowed types and identifiers",
+    "All relative evidence links",
+    "New finding counts and change-record count"
+  ],
+  "record_hashes": {
+    "REVIEW.md": "acfdbd03b125fa8d5463d132db51d1334d657a2eecb8fc445bd4bae3d81c37da",
+    "CHECK_EVENTS.tsv": "46b97d1bc34e42255cfe3ba068a65ce472a4622b0ba0b724dd0201026fdce56e",
+    "CHANGES.md": "1a78afc10b06e2e1f62ad18ddf45e22cb1ef5e3e3948302d49fb38ab37a173f1",
+    "next_version.diff": "901f91c09ac04da31f82a9a118be026a35022ec154c54e1857742498c8e07b58",
+    "records/BUILD_RESULT.json": "da7467d45be3477e27cc486a102230ea12591b0eae2264083ab827220722f698",
+    "records/PAGE_REVIEW.json": "7a474fba0bebb9c9c04fff8e588c1fa24f0dcad7d751c9db6f8fe31c2e096e64",
+    "records/INDEPENDENT_NONINVERTIBLE_CITATION_REPAIR.md": "00af480b63610b4a3077f8b9e444b803901bdc05ac621183f3bd873c8fbd5809"
+  },
+  "limits": "Brown original topology, Fack scan/OCR, PTT first-printing and archive dating/two ink readings remain explicitly bounded; no unverified inference depends on resolving them."
+}

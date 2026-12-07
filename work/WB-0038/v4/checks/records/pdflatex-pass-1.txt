@@ -1,0 +1,381 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./lidskiis_trace_formula_and_the_fuglede_kadison_determinant.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2024/06/29 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size11.clo))
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty)
+(/usr/share/texmf/tex/latex/lm/lmodern.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amscls/amsthm.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/mathtools/mathtools.sty
+(/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/mathtools/mhsetup.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/enumitem/enumitem.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/natbib/natbib.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty)
+(/usr/share/texmf/tex/latex/lm/t1lmr.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+No file lidskiis_trace_formula_and_the_fuglede_kadison_determinant.aux.
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(/usr/share/texmf/tex/latex/lm/ot1lmr.fd)
+(/usr/share/texmf/tex/latex/lm/omllmm.fd)
+(/usr/share/texmf/tex/latex/lm/omslmsy.fd)
+(/usr/share/texmf/tex/latex/lm/omxlmex.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+(/usr/share/texmf/tex/latex/lm/ts1lmr.fd)
+
+Package natbib Warning: Citation `ArchiveTrace' on page 1 undefined on input li
+ne 71.
+
+
+[1{/tmp/complexity_texmf/fonts/map/pdftex/pdftex.map}{/usr/share/texmf/fonts/en
+c/dvips/lm/lm-ec.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc}{/usr/shar
+e/texmf/fonts/enc/dvips/lm/lm-rm.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-ma
+thit.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathex.enc}{/usr/share/texmf/f
+onts/enc/dvips/lm/lm-mathsy.enc}]
+
+Package natbib Warning: Citation `Lidskii1959' on page 2 undefined on input lin
+e 91.
+
+
+Package natbib Warning: Citation `Simon1977' on page 2 undefined on input line 
+92.
+
+
+Package natbib Warning: Citation `Azamov2008' on page 2 undefined on input line
+ 114.
+
+
+LaTeX Warning: Reference `sec-semifinite' on page 2 undefined on input line 116
+.
+
+
+Package natbib Warning: Citation `Brown1986' on page 2 undefined on input line 
+117.
+
+
+Package natbib Warning: Citation `HKS2018' on page 2 undefined on input line 11
+9.
+
+
+Package natbib Warning: Citation `deLaHarpe2013' on page 2 undefined on input l
+ine 119.
+
+
+Package natbib Warning: Citation `Fack1983' on page 2 undefined on input line 1
+23.
+
+
+Package natbib Warning: Citation `Groth1956Fredholm' on page 2 undefined on inp
+ut line 131.
+
+
+[2]
+
+LaTeX Warning: Reference `thm-positive-cone' on page 3 undefined on input line 
+169.
+
+
+Package natbib Warning: Citation `DykemaKalton2005' on page 3 undefined on inpu
+t line 171.
+
+
+Package natbib Warning: Citation `DykemaSukochevZanin2015' on page 3 undefined 
+on input line 174.
+
+
+[3]
+
+LaTeX Warning: Reference `sec-failures' on page 4 undefined on input line 210.
+
+
+LaTeX Warning: Reference `sec-sources' on page 4 undefined on input line 211.
+
+
+LaTeX Warning: Reference `prop-sources' on page 4 undefined on input line 212.
+
+
+LaTeX Warning: Reference `sec-open' on page 4 undefined on input line 212.
+
+
+Package natbib Warning: Citation `Yin2026' on page 4 undefined on input line 21
+5.
+
+
+Package natbib Warning: Citation `OpenAI2026Determinant' on page 4 undefined on
+ input line 218.
+
+
+Package natbib Warning: Citation `Simon1977' on page 4 undefined on input line 
+236.
+
+
+[4]
+
+Package natbib Warning: Citation `Simon1977' on page 5 undefined on input line 
+271.
+
+
+LaTeX Warning: Reference `lemma-three-sector' on page 5 undefined on input line
+ 293.
+
+
+LaTeX Warning: Reference `prop-coefficient-bounds' on page 5 undefined on input
+ line 305.
+
+
+LaTeX Warning: Reference `lemma-domination' on page 5 undefined on input line 3
+05.
+
+
+LaTeX Warning: Reference `thm-foundations' on page 5 undefined on input line 30
+8.
+
+
+[5]
+
+LaTeX Warning: Reference `thm-foundations' on page 6 undefined on input line 31
+2.
+
+
+Package natbib Warning: Citation `Groth1956Fredholm' on page 6 undefined on inp
+ut line 314.
+
+
+Package natbib Warning: Citation `Groth1956Fredholm' on page 6 undefined on inp
+ut line 330.
+
+
+Package natbib Warning: Citation `Groth1956Fredholm' on page 6 undefined on inp
+ut line 350.
+
+
+LaTeX Warning: Reference `thm-positive-cone' on page 6 undefined on input line 
+361.
+
+
+[6]
+
+LaTeX Warning: Reference `thm-positive-cone' on page 7 undefined on input line 
+364.
+
+
+[7]
+
+LaTeX Warning: Reference `thm-failures' on page 8 undefined on input line 474.
+
+
+LaTeX Warning: Reference `example-discontinuity' on page 8 undefined on input l
+ine 474.
+
+
+LaTeX Warning: Reference `thm-positive-cone' on page 8 undefined on input line 
+476.
+
+
+LaTeX Warning: Reference `thm-fk-known' on page 8 undefined on input line 485.
+
+
+[8]
+
+LaTeX Warning: Reference `thm-positive-cone' on page 9 undefined on input line 
+501.
+
+
+Package natbib Warning: Citation `Groth1951CR' on page 9 undefined on input lin
+e 540.
+
+
+[9]
+
+Package natbib Warning: Citation `GrothPTT1955' on page 10 undefined on input l
+ine 544.
+
+
+Package natbib Warning: Citation `GrothBourbaki91' on page 10 undefined on inpu
+t line 563.
+
+
+Package natbib Warning: Citation `Groth1956Erratum' on page 10 undefined on inp
+ut line 569.
+
+
+LaTeX Warning: Reference `thm-foundations' on page 10 undefined on input line 5
+69.
+
+
+Package natbib Warning: Citation `Lidskii1959' on page 10 undefined on input li
+ne 573.
+
+
+Package natbib Warning: Citation `GrothTrace1961' on page 10 undefined on input
+ line 576.
+
+
+Package natbib Warning: Citation `GrothMetricResume' on page 10 undefined on in
+put line 585.
+
+
+LaTeX Warning: Reference `thm-failures' on page 10 undefined on input line 589.
+
+
+
+Package natbib Warning: Citation `MontpellierCatalogue2019' on page 10 undefine
+d on input line 592.
+
+
+[10]
+
+LaTeX Warning: Reference `thm-foundations' on page 11 undefined on input line 6
+15.
+
+
+LaTeX Warning: Reference `thm-failures' on page 11 undefined on input line 615.
+
+
+
+LaTeX Warning: Reference `thm-failures' on page 11 undefined on input line 616.
+
+
+
+LaTeX Warning: Reference `thm-lidskii-known' on page 11 undefined on input line
+ 618.
+
+
+LaTeX Warning: Reference `thm-fk-known' on page 11 undefined on input line 618.
+
+
+
+LaTeX Warning: Reference `thm-foundations' on page 11 undefined on input line 6
+18.
+
+
+LaTeX Warning: Reference `thm-positive-cone' on page 11 undefined on input line
+ 619.
+
+
+LaTeX Warning: Reference `thm-failures' on page 11 undefined on input line 619.
+
+
+(/usr/share/texmf/tex/latex/lm/t1lmtt.fd)
+[11]
+Underfull \hbox (badness 7777) in paragraph at lines 741--746
+\T1/lmr/m/n/10 (+20) op-er-a-tors hav-ing a trace].  \T1/lmr/m/it/10 (+20) Dok-
+la-dy Akademi-i Nauk SSS-R\T1/lmr/m/n/10 (+20) , 125(3):485--487, 1959.
+
+Underfull \hbox (badness 10000) in paragraph at lines 741--746
+\T1/lmr/m/n/10 (+20) URL [][]$\T1/lmtt/m/n/10 https : / / archive . org / downl
+oad / rossiiskaya -[] akademiya -[] nauk -[] doklady _ 1959 -[] 03 -[]
+
+[12]
+Overfull \hbox (0.99664pt too wide) in paragraph at lines 754--759
+[]\T1/lmr/m/n/10 (-20) Barry Simon.  Notes on infinite determinants of Hilbert 
+space operators.  \T1/lmr/m/it/10 (-20) Advances in Mathematics\T1/lmr/m/n/10 (
+-20) , 24:244--
+
+Underfull \hbox (badness 2617) in paragraph at lines 761--764
+\T1/lmr/m/n/10 (+20) Grothendieck, Novem-ber 2019.  URL [][]$\T1/lmtt/m/n/10 ht
+tps : / / www . cirm -[] math . fr / RepOrga / 2095 / Slides /
+
+Package natbib Warning: There were undefined citations.
+
+
+[13] (./lidskiis_trace_formula_and_the_fuglede_kadison_determinant.aux
+
+Package natbib Warning: Citation(s) may have changed.
+(natbib)                Rerun to get citations correct.
+
+)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `lidskiis_trace_formula_and_the_fuglede_ka
+dison_determinant.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )
+(see the transcript file for additional information)</usr/share/texmf/fonts/typ
+e1/public/lm/lmbx10.pfb></usr/share/texmf/fonts/type1/public/lm/lmbx12.pfb></us
+r/share/texmf/fonts/type1/public/lm/lmex10.pfb></usr/share/texmf/fonts/type1/pu
+blic/lm/lmmi10.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi6.pfb></usr/shar
+e/texmf/fonts/type1/public/lm/lmmi7.pfb></usr/share/texmf/fonts/type1/public/lm
+/lmmi8.pfb></usr/share/texmf/fonts/type1/public/lm/lmr10.pfb></usr/share/texmf/
+fonts/type1/public/lm/lmr12.pfb></usr/share/texmf/fonts/type1/public/lm/lmr17.p
+fb></usr/share/texmf/fonts/type1/public/lm/lmr6.pfb></usr/share/texmf/fonts/typ
+e1/public/lm/lmr8.pfb></usr/share/texmf/fonts/type1/public/lm/lmr9.pfb></usr/sh
+are/texmf/fonts/type1/public/lm/lmri10.pfb></usr/share/texmf/fonts/type1/public
+/lm/lmsy10.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy6.pfb></usr/share/te
+xmf/fonts/type1/public/lm/lmsy8.pfb></usr/share/texmf/fonts/type1/public/lm/lmt
+t10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm
+10.pfb>
+Output written on lidskiis_trace_formula_and_the_fuglede_kadison_determinant.pd
+f (13 pages, 414691 bytes).
+Transcript written on lidskiis_trace_formula_and_the_fuglede_kadison_determinan
+t.log.

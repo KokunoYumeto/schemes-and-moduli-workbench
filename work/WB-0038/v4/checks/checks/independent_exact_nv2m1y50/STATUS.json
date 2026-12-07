@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "verified_utc": "2026-12-07T00:00:10.307066+00:00",
+  "independent": {
+    "groups": 7,
+    "checks": 160,
+    "adverse_controls": 28,
+    "analytical_control": "2/e < 4/5 < 1",
+    "exit_code": 0,
+    "source_sha256": "8c6ccad360698de93abf5a03679398ebc41d6a52bf58d9da3d8b9c2731a9cff5"
+  },
+  "additional_original": {
+    "total_checks": 44,
+    "mathematical_checks": 41,
+    "integrity_checks": 3,
+    "exit_code": 0,
+    "git_blob": "2f74d6145088e2d237b1fd0e208da1dc0262319f"
+  },
+  "original_tree": {
+    "truncated": false,
+    "entries": 60,
+    "unique_substantive_programs": 2,
+    "additional_unique_substantive_programs_rerun": 1
+  },
+  "unchanged_original_inputs": "/tmp/trace-additional-inputs-xtoj48zn",
+  "scope": "Paper 1 only. Finite exact checks and explicitly stated scalar analytical controls. No infinite-dimensional conclusion inferred from finite samples."
+}
