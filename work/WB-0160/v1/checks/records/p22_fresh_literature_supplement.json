@@ -1,0 +1,506 @@
+{
+  "paper": "22_picard_covers",
+  "completed_utc": "2026-12-07T02:03:56.206668+00:00",
+  "worker": "/root/p22_sources; GPT-6 Astra (ChatGPT Pro mode; reasoning effort not exposed)",
+  "authorization": "Root authorized post-freeze source inspection and supplement; later promoted KP to manuscript-used after independently verifying and inserting its introductory citation.",
+  "before": {
+    "LITERATURE.tsv": {
+      "bytes": 99262,
+      "sha256": "a7d8fd510ca936c6d5e6c67023f6994d528ce884d6fe10206d5bc661619675e7"
+    },
+    "LITERATURE.md": {
+      "bytes": 28767,
+      "sha256": "3e6a723fdbf6cab98a3e92541e29c5ca3266ff765c39e3a50e796597fd88ae9b"
+    },
+    "AUDIT_WAITING_PAPERS_20261206_references.bib": {
+      "bytes": 142743,
+      "sha256": "22408d6824d5d79ca1966b8fa928b1b43794a87bda4783df12b5564e0b243dd0"
+    }
+  },
+  "after": {
+    "LITERATURE.tsv": {
+      "bytes": 104960,
+      "sha256": "d012d2ef18b300a0356a49d027af7e89a1905d06c377f8afdae701dbd60390ae"
+    },
+    "LITERATURE.md": {
+      "bytes": 34347,
+      "sha256": "a8f8f177b6096c22df331d31725f3ef40c99b422a35df43870c9ffbeb1be6508"
+    },
+    "AUDIT_WAITING_PAPERS_20261206_references.bib": {
+      "bytes": 149880,
+      "sha256": "8b7ed4d7efe3f7797cd907342171970567e0e7be1f2c01bc4b6c711de5d16d63"
+    }
+  },
+  "append_hashes": {
+    "LITERATURE.tsv": {
+      "bytes": 5698,
+      "sha256": "8953252c912cd7796f0fe0fe802503e32a8faee811a5cd5cf8e45fd795adf4a8"
+    },
+    "LITERATURE.md": {
+      "bytes": 5580,
+      "sha256": "4fc7d62a1cd8eb005ba2567bec51aad6932e938b18aaa9050bd6c88def32b189"
+    },
+    "AUDIT_WAITING_PAPERS_20261206_references.bib": {
+      "bytes": 7137,
+      "sha256": "232982078013194bcaa5cc8131b4e959837f393f8e402d1b3fcae0a1be22b968"
+    }
+  },
+  "prefix_preservation": {
+    "LITERATURE.tsv": true,
+    "LITERATURE.md": true,
+    "AUDIT_WAITING_PAPERS_20261206_references.bib": true
+  },
+  "counts": {
+    "bib_entries_before": 162,
+    "bib_entries_after": 167,
+    "tsv_rows_before": 161,
+    "tsv_rows_after": 166,
+    "normalized_distinct_works_before": 149,
+    "normalized_distinct_works_after": 154,
+    "manuscript_used_global_keys_after": 132,
+    "audit_only_keys_after": 35,
+    "normalized_cited_works_after": 119,
+    "normalized_audit_only_works_after": 35,
+    "paper22_current_used_keys": 11,
+    "paper22_current_citation_occurrences": 29,
+    "new_works": 5,
+    "new_manuscript_used_keys": 1,
+    "new_audit_only_keys": 4
+  },
+  "normalization_check": [
+    {
+      "key": "picard-fresh-mumford1970",
+      "prior_normalized_title_matches": [
+        "milne",
+        "brauer_MilneAV"
+      ],
+      "prior_doi_matches": [],
+      "result": "new work",
+      "title_collision_resolution": "Mumford original 1970 monograph differs in author and publication from both Milne works titled Abelian varieties."
+    },
+    {
+      "key": "picard-fresh-heintz1983",
+      "prior_normalized_title_matches": [],
+      "prior_doi_matches": [],
+      "result": "new work",
+      "title_collision_resolution": "No prior normalized title match."
+    },
+    {
+      "key": "picard-fresh-esnault-shusterman-srinivas2022",
+      "prior_normalized_title_matches": [],
+      "prior_doi_matches": [],
+      "result": "new work",
+      "title_collision_resolution": "No prior normalized title match."
+    },
+    {
+      "key": "picard-kumar-parameswaran2019",
+      "prior_normalized_title_matches": [],
+      "prior_doi_matches": [],
+      "result": "new work",
+      "title_collision_resolution": "No prior normalized title match."
+    },
+    {
+      "key": "picard-fresh-hashemi2017",
+      "prior_normalized_title_matches": [],
+      "prior_doi_matches": [],
+      "result": "new work",
+      "title_collision_resolution": "No prior normalized title match."
+    }
+  ],
+  "normalized_work_aliases": {},
+  "normalization_notes": "All five works are new. Existing Knudsen-Mumford 1976 and Esnault-Kerz 2012 are different works; author overlap does not merge them. Two Milne works share the title Abelian varieties but differ from Mumford in author and publication. Earlier normalized-work conventions remain unchanged.",
+  "sources": [
+    {
+      "key": "picard-fresh-mumford1970",
+      "kind": "book",
+      "author": "Mumford, David",
+      "title": "Abelian varieties",
+      "year": "1970",
+      "url": "https://djvu.online/file/2tC7xp3dbqGCh",
+      "fields": {
+        "publisher": "Oxford University Press",
+        "series": "Tata Institute of Fundamental Research Studies in Mathematics",
+        "volume": "5"
+      },
+      "note": "Audit-only theorem input in frozen reconstruction Section 4.1. Original author work, not a result attributed to the mirror. Section 19, Theorem 4 and complete nearest proof pp. 180--182 were read; original scan pp. 180--181 actually viewed, continuation p. 182 read in its extraction. For l different from the ground-field characteristic, degree equals the determinant on the Tate module and the characteristic polynomial is integral and independent of l. This supports the determinant-tuple bound even for automorphism order divisible by p. Whole-book and preceding structural inputs were not re-audited. First publication: 1970; the mirrored scan includes appendices and its edition year was not established. Distinct from existing Knudsen--Mumford 1976.",
+      "role": "audit-only",
+      "local": null
+    },
+    {
+      "key": "picard-fresh-heintz1983",
+      "kind": "article",
+      "author": "Heintz, Joos",
+      "title": "Definability and fast quantifier elimination in algebraically closed fields",
+      "year": "1983",
+      "url": "https://www.academia.edu/76016550/Definability_and_fast_quantifier_elimination_in_algebraically_closed_fields",
+      "fields": {
+        "journal": "Theoretical Computer Science",
+        "volume": "24",
+        "number": "3",
+        "pages": "239--277",
+        "doi": "10.1016/0304-3975(83)90002-6"
+      },
+      "note": "Audit-only theorem input in frozen reconstruction Section 4.6. Read original article mirrored extraction: Definition 1/Remark 2 and linear-projection/product degree ingredients pp. 246--251; Theorem 1 and its complete short proof p. 251. For constructible subsets over an algebraically closed field, sum-of-component degree satisfies deg(X intersection Y) <= deg(X)deg(Y), with no characteristic-zero or proper-intersection restriction. This is geometric degree, not arbitrary nonreduced-ideal multiplicity. Earlier generic-projection inputs were not fully re-audited. Publisher text access failed; original article credit and publisher-deposited Crossref metadata were independently retained.",
+      "role": "audit-only",
+      "local": null
+    },
+    {
+      "key": "picard-fresh-esnault-shusterman-srinivas2022",
+      "kind": "article",
+      "author": "Esnault, Hélène and Shusterman, Mark and Srinivas, Vasudevan",
+      "title": "Finite presentation of the tame fundamental group",
+      "year": "2022",
+      "url": "https://page.mi.fu-berlin.de/esnault/preprints/helene/141_ess.pdf",
+      "fields": {
+        "journal": "Selecta Mathematica",
+        "volume": "28",
+        "number": "2",
+        "eid": "37",
+        "doi": "10.1007/s00029-021-00732-4"
+      },
+      "note": "Audit-only exploratory generator-bound and invariant-bundle exposure, not a theorem premise of the reconstruction or manuscript. Read author-preprint introduction/Theorem 1.1, Proposition 2.1 with nearest proof, and invariant-direct-image passage (4.3)--(4.5), pp. 16--17. The main finite-presentation statement assumes a smooth connected variety over an algebraically closed field of positive characteristic admitting a smooth projective normal-crossings compactification. The bundle argument uses tameness. No uniform wild generator bound is imported. Full upstream proof not audited. Author publication list and Crossref resolve the frozen reference's undated preprint to Selecta Mathematica 28(2), article 37 (2022).",
+      "role": "audit-only",
+      "local": null
+    },
+    {
+      "key": "picard-kumar-parameswaran2019",
+      "kind": "article",
+      "author": "Kumar, Manish and Parameswaran, A. J.",
+      "title": "Formal orbifolds and orbifold bundles in positive characteristic",
+      "year": "2019",
+      "url": "https://arxiv.org/pdf/1512.03235v1",
+      "fields": {
+        "journal": "International Journal of Mathematics",
+        "volume": "30",
+        "number": "12",
+        "eid": "1950067",
+        "doi": "10.1142/S0129167X19500678",
+        "eprint": "1512.03235",
+        "archivePrefix": "arXiv",
+        "version": "v1"
+      },
+      "note": "New manuscript qualitative credit. Numbered locators use 10 December 2015 arXiv v1; journal metadata is 2019. Definitions 2.1/2.6(3), Lemma 2.12, Corollary 2.13, Propositions 2.10/2.14/2.16/2.26/2.29/2.30 and Corollary 2.39 with complete nearest proofs were read by root and source worker. Maximal geometric Q below P has the same covering category; finite etale uniformization supplies an open finitely generated proper-curve subgroup. Fixed local kernel fields therefore imply qualitative finiteness for any fixed finite target, without the target uniform quadratic-rank exponent. Independently viewed v1 p. 5: Theorem 2.20 prints -1 where -2 is required; identity-map counterexample and full correction from different transitivity are in the verification record. This unused typo does not affect Corollary 2.39. Published formula not compared.",
+      "role": "manuscript-used",
+      "local": "KumarParameswaran"
+    },
+    {
+      "key": "picard-fresh-hashemi2017",
+      "kind": "misc",
+      "author": "Hashemi, Amir and Heintz, Joos and Pardo, Luis Miguel and Solernó, Pablo",
+      "title": "On {Bézout} inequalities for non-homogeneous polynomial ideals",
+      "year": "2017",
+      "url": "https://arxiv.org/pdf/1701.04341v1",
+      "fields": {
+        "eprint": "1701.04341",
+        "archivePrefix": "arXiv",
+        "version": "v1",
+        "date": "2017-01-16"
+      },
+      "note": "Audit-only exploratory source, not a theorem input. Frozen exposure inventory records substantive degree-convention and inequality excerpts, beyond an incidental search hit. Supplemental pass read Definitions 22/25, Remark 26, Examples 27--28 and Theorem 29, pp. 13--15. The ideal-theoretic Theorem 29 assumes characteristic zero and a regular sequence in an equidimensional ideal. Its examples distinguish embedded ideal components from geometric component-degree counting. No substitution for Heintz's all-characteristic geometric theorem is made; no complete proof audit is claimed. ArXiv v1 posted 16 January 2017; served PDF internally dated 18 October 2018, with no cause inferred.",
+      "role": "audit-only",
+      "local": null
+    }
+  ],
+  "new_key_mapping": {
+    "KumarParameswaran": "picard-kumar-parameswaran2019"
+  },
+  "all_current_paper22_key_mapping": {
+    "Crainic": "picard-crainic2004",
+    "deJongKatz": "picard-dejong-katz-curves",
+    "SGA1": "picard-sga1",
+    "Luo": "picard-luo2026",
+    "Milne": "picard-milne-lec2013",
+    "Mondal": "picard-mondal2021",
+    "Stacks": "picard-stacks",
+    "Katz": "picard-katz1986",
+    "PappasRapoport": "picard-pappas-rapoport2009",
+    "Saidi": "picard-saidi2004",
+    "KumarParameswaran": "picard-kumar-parameswaran2019"
+  },
+  "changed_keys": [
+    "picard-fresh-mumford1970",
+    "picard-fresh-heintz1983",
+    "picard-fresh-esnault-shusterman-srinivas2022",
+    "picard-kumar-parameswaran2019",
+    "picard-fresh-hashemi2017"
+  ],
+  "modified_existing_keys": [],
+  "removed_keys": [],
+  "prior_receipt": {
+    "path": "records/p22_literature_consolidation.json",
+    "bytes": 34666,
+    "sha256": "190b2f007c4d6306aacd5779d46290b3861253ac05e8c546d56c735adb5b6d1e"
+  },
+  "draft_snapshot": {
+    "path": "drafts/22_picard_covers/paper.tex",
+    "bytes": 95734,
+    "sha256": "a7b7c3a9b3fb85b2ae9847548e8b5a5d5ac0b2dd4ff49eab25ad2319b55100ed",
+    "used_keys": [
+      "Crainic",
+      "Katz",
+      "KumarParameswaran",
+      "Luo",
+      "Milne",
+      "Mondal",
+      "PappasRapoport",
+      "SGA1",
+      "Saidi",
+      "Stacks",
+      "deJongKatz"
+    ],
+    "citation_key_occurrences": [
+      {
+        "key": "KumarParameswaran",
+        "line": 89,
+        "command": "\\citet[Definition~2.6(3), Corollary~2.39]{KumarParameswaran}"
+      },
+      {
+        "key": "Katz",
+        "line": 91,
+        "command": "\\citet[Theorem~2.1.4 and \\S\\S2.2--2.4]{Katz}"
+      },
+      {
+        "key": "deJongKatz",
+        "line": 97,
+        "command": "\\citet[Proposition~4.2]{deJongKatz}"
+      },
+      {
+        "key": "Saidi",
+        "line": 99,
+        "command": "\\citet[Proposition~1.6]{Saidi}"
+      },
+      {
+        "key": "PappasRapoport",
+        "line": 101,
+        "command": "\\citet[Proposition~2.2 and Lemma~2.3]{PappasRapoport}"
+      },
+      {
+        "key": "Crainic",
+        "line": 101,
+        "command": "\\citep[\\S\\S2.1--2.4, 3.2]{Crainic}"
+      },
+      {
+        "key": "Mondal",
+        "line": 101,
+        "command": "\\citep[Corollary~VIII.3]{Mondal}"
+      },
+      {
+        "key": "Luo",
+        "line": 103,
+        "command": "\\citet[Theorem~1.3]{Luo}"
+      },
+      {
+        "key": "Stacks",
+        "line": 136,
+        "command": "\\citep[\\S49.8, Lemmas~49.8.2--3, Tag~0BW0]{Stacks}"
+      },
+      {
+        "key": "PappasRapoport",
+        "line": 172,
+        "command": "\\citet[Proposition~2.2 and Lemma~2.3]{PappasRapoport}"
+      },
+      {
+        "key": "Crainic",
+        "line": 295,
+        "command": "\\citep[\\S\\S2.1--2.4, 3.2]{Crainic}"
+      },
+      {
+        "key": "Crainic",
+        "line": 327,
+        "command": "\\citet[\\S\\S2.1--2.4, 3.2]{Crainic}"
+      },
+      {
+        "key": "Stacks",
+        "line": 386,
+        "command": "\\citep[Proposition~99.3.10, Tag~08K6]{Stacks}"
+      },
+      {
+        "key": "Stacks",
+        "line": 388,
+        "command": "\\citep[Lemma~58.8.3, Tag~0BQB]{Stacks}"
+      },
+      {
+        "key": "Stacks",
+        "line": 394,
+        "command": "\\citep[Tag~02HT; see also Tags~02HM, 00UR]{Stacks}"
+      },
+      {
+        "key": "Mondal",
+        "line": 412,
+        "command": "\\citep[Corollary~VIII.3]{Mondal}"
+      },
+      {
+        "key": "Milne",
+        "line": 448,
+        "command": "\\citep[Theorem~14.9]{Milne}"
+      },
+      {
+        "key": "Stacks",
+        "line": 448,
+        "command": "\\citep[Lemma~59.69.3, Tag~03RR]{Stacks}"
+      },
+      {
+        "key": "Milne",
+        "line": 454,
+        "command": "\\citep[Theorem~14.9 and Remark~14.10]{Milne}"
+      },
+      {
+        "key": "Stacks",
+        "line": 505,
+        "command": "\\citet[\\S49.12, especially Example~49.12.5, Tag~0BWB]{Stacks}"
+      },
+      {
+        "key": "SGA1",
+        "line": 647,
+        "command": "\\citep[Expos\\'e~XIII, Corollary~2.12 and its characteristic-zero proof]{SGA1}"
+      },
+      {
+        "key": "deJongKatz",
+        "line": 664,
+        "command": "\\citet[Lemma~4.4]{deJongKatz}"
+      },
+      {
+        "key": "Stacks",
+        "line": 732,
+        "command": "\\citep[Theorem~15.92.16, Tag~0BP2; Lemmas~15.92.18--19 in Tag~0BNI]{Stacks}"
+      },
+      {
+        "key": "SGA1",
+        "line": 745,
+        "command": "\\citep[Expos\\'e~III, Corollary~7.4]{SGA1}"
+      },
+      {
+        "key": "Stacks",
+        "line": 745,
+        "command": "\\citet[Tags~0DZQ and 0DZT]{Stacks}"
+      },
+      {
+        "key": "Stacks",
+        "line": 750,
+        "command": "\\citep[Lemma~58.8.3, Tag~0BQB]{Stacks}"
+      },
+      {
+        "key": "Stacks",
+        "line": 756,
+        "command": "\\citep[Lemma~30.28.2, Tag~09ZT]{Stacks}"
+      },
+      {
+        "key": "Stacks",
+        "line": 798,
+        "command": "\\citep[Lemma~59.69.1, Tag~03RQ]{Stacks}"
+      },
+      {
+        "key": "Saidi",
+        "line": 820,
+        "command": "\\citet[Proposition~1.6]{Saidi}"
+      }
+    ],
+    "citation_counts": {
+      "KumarParameswaran": 1,
+      "Katz": 1,
+      "deJongKatz": 2,
+      "Saidi": 2,
+      "PappasRapoport": 2,
+      "Crainic": 3,
+      "Mondal": 2,
+      "Luo": 1,
+      "Stacks": 11,
+      "Milne": 2,
+      "SGA1": 2
+    }
+  },
+  "frozen_reconstruction": {
+    "path": "records/p22_fresh_independent.md",
+    "bytes": 154193,
+    "sha256": "6da85d1099800594cf2927597c875adcf75a2750feb21fd215500cc53c2fc3f2",
+    "mode": "0444",
+    "unchanged_after_operation": true,
+    "actually_read_scope": "Sections 0/1/12, relevant source-exposure entries, and Sections 4.1/4.6 import applications; no new whole-proof reading claim."
+  },
+  "supporting_records": {
+    "records/p22_append_fresh_literature.py": {
+      "bytes": 20415,
+      "sha256": "244c81fbb0964d68ed0c5e72159fa3b1a5ef0805fb9b82debff74f8537ea841f"
+    },
+    "records/p22_kumar_parameswaran_verification.md": {
+      "bytes": 9241,
+      "sha256": "d4f509d34ecff1ac6e49e22db878f5cc6a2840c91b72de93e67b2c29004bc722"
+    },
+    "records/p22_fresh_literature_crossref.json": {
+      "bytes": 5389,
+      "sha256": "2261116c137c3be8f92addf6cf51dafdbfb6ac68a1027d9ae0e4ae326ca77df3"
+    }
+  },
+  "external_primary_assets": {
+    "tmp/p22_novelty_sources/Mumford_094.webp": {
+      "bytes": 224654,
+      "sha256": "c477a1e49862b3b47512f776ff9ddc58361efece2ada47973115a7928de50dcb"
+    },
+    "tmp/p22_novelty_sources/KumarParameswaran1512v1.pdf": {
+      "bytes": 243007,
+      "sha256": "068c836fbcf32385e0bbeb058f304ac0492ff6f4374fcde68fa267c3f287a7ea"
+    },
+    "tmp/p22_novelty_sources/KP_Theorem220_p5.png": {
+      "bytes": 317018,
+      "sha256": "2d81b5f6c47a7da7909ed365f842a940c211d6f56b2a18514809fd9c4e3432e3"
+    }
+  },
+  "primary_reader_refs": {
+    "Mumford": [
+      "turn438979766view0",
+      "turn799561843view0",
+      "turn351119117view0",
+      "turn531496028view0"
+    ],
+    "Heintz": [
+      "turn438979766view1",
+      "turn678767164view3",
+      "turn799561843view1",
+      "turn351119117view1",
+      "turn354797078view3"
+    ],
+    "ESS": [
+      "turn438979766view2",
+      "turn678767164view4",
+      "turn354797078view4",
+      "turn218245495view2",
+      "turn859703912view1"
+    ],
+    "KP": [
+      "turn678767164view1",
+      "turn351119117view3",
+      "turn859703912view3",
+      "turn164797651view0",
+      "turn164797651view1",
+      "turn164797651view2",
+      "turn164797651view3",
+      "turn218245495view0",
+      "turn491487304view0"
+    ],
+    "Hashemi": [
+      "turn678767164view2",
+      "turn351119117view2"
+    ]
+  },
+  "bounded_metadata_queries": [
+    "Finite presentation of the tame fundamental group journal Esnault Shusterman Srinivas",
+    "Formal orbifolds and orbifold bundles in positive characteristic journal",
+    "Mumford Abelian Varieties 1970 Oxford University Press Tata"
+  ],
+  "access_limitations": [
+    "Initial pinned KP reader open failed; unversioned reader served v1 and direct pinned-v1 download succeeded.",
+    "Heintz and ESS publisher reader endpoints failed; original mirrored/author texts and publisher-deposited Crossref metadata were used.",
+    "KP web screenshot failed; local render was actually viewed.",
+    "No published 2019 KP formula comparison; M09 applies to the pinned v1 only."
+  ],
+  "validation": {
+    "balanced_bib_entries": true,
+    "unique_bib_keys": true,
+    "all_prior_entries_identical": true,
+    "all_prior_global_bytes_retained": true,
+    "tsv_columns": 7,
+    "all_11_manuscript_keys_mapped": true,
+    "manuscript_edited_by_this_worker": false,
+    "frozen_proof_edited": false
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "completed_utc": "2026-12-07T02:04:23.504787+00:00",
+  "paper": "22_picard_covers",
+  "counts": {
+    "bib_entries_before": 162,
+    "bib_entries_after": 167,
+    "tsv_rows_before": 161,
+    "tsv_rows_after": 166,
+    "normalized_distinct_works_before": 149,
+    "normalized_distinct_works_after": 154,
+    "manuscript_used_global_keys_after": 132,
+    "audit_only_keys_after": 35,
+    "normalized_cited_works_after": 119,
+    "normalized_audit_only_works_after": 35,
+    "paper22_current_used_keys": 11,
+    "paper22_current_citation_occurrences": 29,
+    "new_works": 5,
+    "new_manuscript_used_keys": 1,
+    "new_audit_only_keys": 4
+  },
+  "files": {
+    "LITERATURE.tsv": {
+      "bytes": 104960,
+      "sha256": "d012d2ef18b300a0356a49d027af7e89a1905d06c377f8afdae701dbd60390ae"
+    },
+    "LITERATURE.md": {
+      "bytes": 34347,
+      "sha256": "a8f8f177b6096c22df331d31725f3ef40c99b422a35df43870c9ffbeb1be6508"
+    },
+    "AUDIT_WAITING_PAPERS_20261206_references.bib": {
+      "bytes": 149880,
+      "sha256": "8b7ed4d7efe3f7797cd907342171970567e0e7be1f2c01bc4b6c711de5d16d63"
+    },
+    "records/p22_fresh_literature_supplement.json": {
+      "bytes": 19497,
+      "sha256": "cbe9e9a1d48f5be05cb205a4532c21890fd663037d1e889453c6b256c29ab461"
+    },
+    "records/p22_kumar_parameswaran_verification.md": {
+      "bytes": 9241,
+      "sha256": "d4f509d34ecff1ac6e49e22db878f5cc6a2840c91b72de93e67b2c29004bc722"
+    },
+    "records/p22_fresh_literature_crossref.json": {
+      "bytes": 5389,
+      "sha256": "2261116c137c3be8f92addf6cf51dafdbfb6ac68a1027d9ae0e4ae326ca77df3"
+    },
+    "records/p22_append_fresh_literature.py": {
+      "bytes": 20415,
+      "sha256": "244c81fbb0964d68ed0c5e72159fa3b1a5ef0805fb9b82debff74f8537ea841f"
+    }
+  },
+  "scope": "Appended three global literature files only; no existing bytes changed; manuscript and frozen reconstruction not edited. Earlier receipts retain their historical snapshots.",
+  "qualitative_credit": "Kumar-Parameswaran is manuscript-used; source locators pinned to arXiv v1, publication metadata 2019.",
+  "external_error": "M09: v1 Theorem 2.20 p.5 has -1 instead of -2; actual page independently viewed and full correction proved. Journal formula not compared; qualitative chain unaffected.",
+  "frozen_proof_unchanged": true,
+  "all_previous_global_file_prefixes_verified": true
+}

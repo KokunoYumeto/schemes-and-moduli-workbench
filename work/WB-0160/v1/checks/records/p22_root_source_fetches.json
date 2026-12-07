@@ -1,0 +1,117 @@
+{
+  "utc": "2026-12-07T00:58:27.491523+00:00",
+  "files": [
+    {
+      "key": "00UR",
+      "url": "https://stacks.math.columbia.edu/tag/00UR",
+      "bytes": 14403,
+      "sha256": "4e0254efa94babf1312aae901b52c1ae61c306e9fc97a13b07b1852f10b84915",
+      "path": "tmp/p22_sources/00UR.html"
+    },
+    {
+      "key": "02HM",
+      "url": "https://stacks.math.columbia.edu/tag/02HM",
+      "bytes": 14919,
+      "sha256": "0e7edde808e34f026b1fab46574a26829799fff2d960665aba0abfd06868eac2",
+      "path": "tmp/p22_sources/02HM.html"
+    },
+    {
+      "key": "02HT",
+      "url": "https://stacks.math.columbia.edu/tag/02HT",
+      "bytes": 26111,
+      "sha256": "00fcba83fa7700d21b48b70b69b0f1baaf905ea4ef067fe1de3b4c5e1f2d4868",
+      "path": "tmp/p22_sources/02HT.html"
+    },
+    {
+      "key": "03RQ",
+      "url": "https://stacks.math.columbia.edu/tag/03RQ",
+      "bytes": 16760,
+      "sha256": "6fb003a6228aefa8627e6079d5d087940a39961f59ae4e909120e69f616523b2",
+      "path": "tmp/p22_sources/03RQ.html"
+    },
+    {
+      "key": "03RR",
+      "url": "https://stacks.math.columbia.edu/tag/03RR",
+      "bytes": 19828,
+      "sha256": "fa44e85de987b419e40953a6aebcae91b04eb94371680e53215cd33349d7e723",
+      "path": "tmp/p22_sources/03RR.html"
+    },
+    {
+      "key": "08K6",
+      "url": "https://stacks.math.columbia.edu/tag/08K6",
+      "bytes": 17344,
+      "sha256": "56521e8befdef0542d97f9ee13a034f1ad5a4882072bc1135639cc691a0204e9",
+      "path": "tmp/p22_sources/08K6.html"
+    },
+    {
+      "key": "09ZT",
+      "url": "https://stacks.math.columbia.edu/tag/09ZT",
+      "bytes": 15341,
+      "sha256": "fdefd617468a82d9e05ccbcb85e163e657d209e8fe3e76ec543cbd748b4f5381",
+      "path": "tmp/p22_sources/09ZT.html"
+    },
+    {
+      "key": "0BNI",
+      "url": "https://stacks.math.columbia.edu/tag/0BNI",
+      "bytes": 53173,
+      "sha256": "0376af0b12014aed2c77da5820d6049b6a00f7ce19fc792cd1be676e7f3ca9c9",
+      "path": "tmp/p22_sources/0BNI.html"
+    },
+    {
+      "key": "0BP2",
+      "url": "https://stacks.math.columbia.edu/tag/0BP2",
+      "bytes": 22489,
+      "sha256": "8eb10673cf72deefcff3f6edec786afc9b53edc0ee69537167da1ff1c31f2a1d",
+      "path": "tmp/p22_sources/0BP2.html"
+    },
+    {
+      "key": "0BQB",
+      "url": "https://stacks.math.columbia.edu/tag/0BQB",
+      "bytes": 15570,
+      "sha256": "0410a211b075ad429b6bcd61cf55897b639baa534ae88eaf015668b7d06259f3",
+      "path": "tmp/p22_sources/0BQB.html"
+    },
+    {
+      "key": "0BW0",
+      "url": "https://stacks.math.columbia.edu/tag/0BW0",
+      "bytes": 17201,
+      "sha256": "0615dff37470db0bc6ed411b7e9b340bc8636ebe2ba73f92155eb41b02af85da",
+      "path": "tmp/p22_sources/0BW0.html"
+    },
+    {
+      "key": "0BWB",
+      "url": "https://stacks.math.columbia.edu/tag/0BWB",
+      "bytes": 25183,
+      "sha256": "3f08ca631d04dcd310e4831f2129c98fc5aad0e16a374bfcd2dffeb7a65338b0",
+      "path": "tmp/p22_sources/0BWB.html"
+    },
+    {
+      "key": "0DZQ",
+      "url": "https://stacks.math.columbia.edu/tag/0DZQ",
+      "bytes": 14812,
+      "sha256": "eccc7643f4df2b69ebeace21fe44b1912c4d15b0fd56a1823dae55d335a3bfcf",
+      "path": "tmp/p22_sources/0DZQ.html"
+    },
+    {
+      "key": "0DZT",
+      "url": "https://stacks.math.columbia.edu/tag/0DZT",
+      "bytes": 19023,
+      "sha256": "58abe27dc5a2108f1ba2c814a86f783300940474f8fae15e5f9b25c9564ba90b",
+      "path": "tmp/p22_sources/0DZT.html"
+    },
+    {
+      "key": "Milne",
+      "url": "https://jmilne.org/math/CourseNotes/LEC.pdf",
+      "bytes": 1514442,
+      "sha256": "ac4f122f371d38a44c58c296b7dbf88081d89d2de2334070bff3606771c01077",
+      "pages": 202,
+      "path": "tmp/p22_sources/Milne_LEC.pdf"
+    }
+  ],
+  "access_failures": [
+    {
+      "url": "https://www.jmilne.org/math/CourseNotes/LEC.pdf",
+      "error": "HTTP Error 406: Not Acceptable (urllib default user agent)"
+    }
+  ]
+}

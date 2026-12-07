@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-07T02:01:36.464615+00:00",
+  "before_sha256": "31eeb062b412a9909627df9ea9dd4ccb958ee780863db0df76587c6441987692",
+  "after_sha256": "a7b7c3a9b3fb85b2ae9847548e8b5a5d5ac0b2dd4ff49eab25ad2319b55100ed",
+  "bytes": 95734,
+  "change": "Final verification provenance only; approved in advance by the nonediting referee. No mathematical statement, proof, abstract, or citation count changed.",
+  "comparison_evidence": "Independent worker reports complete mathematical comparison PASS; its frozen written record remains a final release gate, not a build prerequisite.",
+  "source_file": "audit_work/drafts/22_picard_covers/AUDIT_WAITING_PAPERS_20261206_picard_covers.tex",
+  "release_status": "Final candidate; written comparison, exact-hash final approval and visual gates pending."
+}

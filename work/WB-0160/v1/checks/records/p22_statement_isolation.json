@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-07T00:53:50.166460+00:00",
+  "source_sha256": "045e23ef8869573f77982bc9d25375dfd47dd3b14e98131cac9f4b3d3df91913",
+  "input_bytes": 4237,
+  "input_sha256": "e74d64f01b7a90c58444621043075f54d2ebd6e3e5ccca151996dd94b706410b",
+  "main_labels": [
+    "theorem-p11-linear",
+    "theorem-p11-semilinear",
+    "theorem-p11-covers"
+  ],
+  "excludes": "abstract, proof overview, relation-to-earlier-work argument, all proofs and prior referee"
+}

@@ -1,0 +1,72 @@
+{
+  "created_utc": "2026-12-07T01:31:10.092275+00:00",
+  "scope": "Only the four specifically requested arXiv version histories; no claim about author websites or unlisted revisions.",
+  "web_reader": {
+    "Hjelle": "turn153073249view1",
+    "Viehmann-Wedhorn": "turn153073249view2",
+    "Pappas-Rapoport": "turn153073249view3",
+    "Luo": "Reader returned an error; direct primary abstract-page retrieval succeeded."
+  },
+  "records": [
+    {
+      "work": "Luo",
+      "identifier": "2606.31341",
+      "url": "https://arxiv.org/abs/2606.31341",
+      "final_url": "https://arxiv.org/abs/2606.31341",
+      "checked_utc": "2026-12-07T01:31:05.325076+00:00",
+      "bytes": 40082,
+      "sha256": "d6de3c193fdcec60e3b5de8351a6bf8a8b82c188ae9f2aa135c1b796245ac203",
+      "raw_path": "tmp/p22_novelty_sources/2606.31341_abs.html",
+      "submission_history": "From: Yufan Luo [ view email ] [v1] Tue, 30 Jun 2026 08:41:30 UTC (35 KB) [v2] Tue, 7 Jul 2026 06:25:56 UTC (36 KB)",
+      "inspected_version": "v2",
+      "latest_listed_version": "v2",
+      "newer_listed_version": false,
+      "comparison_result": "No newer listed version; previously read statements remain the latest arXiv version."
+    },
+    {
+      "work": "Hjelle",
+      "identifier": "2506.11910",
+      "url": "https://arxiv.org/abs/2506.11910",
+      "final_url": "https://arxiv.org/abs/2506.11910",
+      "checked_utc": "2026-12-07T01:31:05.325803+00:00",
+      "bytes": 38632,
+      "sha256": "bc5de663ddb1ed97de7f1f52fa2370bc518db85f9654b29c9500a8f33aa882c4",
+      "raw_path": "tmp/p22_novelty_sources/2506.11910_abs.html",
+      "submission_history": "From: Eivind Otto Hjelle [ view email ] [v1] Fri, 13 Jun 2025 16:02:51 UTC (138 KB)",
+      "inspected_version": "v1",
+      "latest_listed_version": "v1",
+      "newer_listed_version": false,
+      "comparison_result": "No newer listed version; previously read statements remain the latest arXiv version."
+    },
+    {
+      "work": "Viehmann-Wedhorn",
+      "identifier": "2506.01740",
+      "url": "https://arxiv.org/abs/2506.01740",
+      "final_url": "https://arxiv.org/abs/2506.01740",
+      "checked_utc": "2026-12-07T01:31:05.326375+00:00",
+      "bytes": 37972,
+      "sha256": "5a0184887f7e5549dd4ea0d2075ff1e695ed1921b08b0ba68c3515a5caec1e18",
+      "raw_path": "tmp/p22_novelty_sources/2506.01740_abs.html",
+      "submission_history": "From: Torsten Wedhorn [ view email ] [v1] Mon, 2 Jun 2025 14:48:46 UTC (108 KB)",
+      "inspected_version": "v1",
+      "latest_listed_version": "v1",
+      "newer_listed_version": false,
+      "comparison_result": "No newer listed version; previously read statements remain the latest arXiv version."
+    },
+    {
+      "work": "Pappas-Rapoport",
+      "identifier": "0811.1170",
+      "url": "https://arxiv.org/abs/0811.1170",
+      "final_url": "https://arxiv.org/abs/0811.1170",
+      "checked_utc": "2026-12-07T01:31:05.327147+00:00",
+      "bytes": 38004,
+      "sha256": "e96d0aa42016158636c3f01a010e5e369c551352f082963f7d2a392c7dc79a7f",
+      "raw_path": "tmp/p22_novelty_sources/0811.1170_abs.html",
+      "submission_history": "From: Pappas [ view email ] [v1] Fri, 7 Nov 2008 18:39:29 UTC (50 KB)",
+      "inspected_version": "v1",
+      "latest_listed_version": "v1",
+      "newer_listed_version": false,
+      "comparison_result": "No newer listed version; previously read statements remain the latest arXiv version."
+    }
+  ]
+}

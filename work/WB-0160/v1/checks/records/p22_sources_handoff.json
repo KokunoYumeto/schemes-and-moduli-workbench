@@ -1,0 +1,48 @@
+{
+  "utc": "2026-12-07T01:16:11.719630+00:00",
+  "source_sha256": "045e23ef8869573f77982bc9d25375dfd47dd3b14e98131cac9f4b3d3df91913",
+  "files": [
+    {
+      "path": "records/p22_source_inventory.json",
+      "bytes": 39416,
+      "sha256": "db0d0f75ff2924bb8bc8b5887d60483a4499a9112ee8a0edb58fd03558bd3564"
+    },
+    {
+      "path": "records/p22_known_p_group_case.md",
+      "bytes": 6959,
+      "sha256": "1af391aa7d45760f106de445b103567fe234807d0867876f9d044be8559e0aca"
+    },
+    {
+      "path": "records/p22_novelty_search.md",
+      "bytes": 14835,
+      "sha256": "eafe0cebf85c1a5547590d2d150bdffc8fc61e4eb6991340c8f9fd8a334c9874"
+    },
+    {
+      "path": "records/p22_novelty_primary_locators.tsv",
+      "bytes": 2787,
+      "sha256": "022135d88a8528de2bd5b90807ead9925ab9c46c256e449143a509c58d1ffe06"
+    },
+    {
+      "path": "records/p22_novelty_fetches.json",
+      "bytes": 1221,
+      "sha256": "fc91e77a05de37c06c14867eee1ce297e5391dd2458c1e15db1d0f5efb284935"
+    },
+    {
+      "path": "records/p22_pappas_rapoport_control.py",
+      "bytes": 2342,
+      "sha256": "806f39fbe49c0633be833ad2e0a0306cd02af3243b63d51aa862eec94a8ca077"
+    },
+    {
+      "path": "records/p22_pappas_rapoport_control.json",
+      "bytes": 966,
+      "sha256": "292ce578bdfee91590619c584964f8451020fd5a13733bbdf4f73f1985166c0a"
+    },
+    {
+      "path": "records/p22_pappas_rapoport_control_run.json",
+      "bytes": 731,
+      "sha256": "ed3a10d5e952f567d20118afc430549e3270cc88c077ca8e7160f891952981a7"
+    }
+  ],
+  "reading_exposure": "Source-aware target complete; no isolated fresh-reproof files read or communication to isolated worker.",
+  "limitations": "Novelty search bounded; no full global novelty assertion; nearest primary scopes and known upstream limits explicit."
+}

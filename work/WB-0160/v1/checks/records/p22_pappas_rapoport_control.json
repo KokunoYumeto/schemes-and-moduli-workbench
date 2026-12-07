@@ -1,0 +1,54 @@
+{
+  "H_inverse_coefficients": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "correct_g_inverse_A_phi_g_coefficients": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "corrected_equality_passes": true,
+  "g_coefficients": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "parameters": {
+    "A": 1,
+    "m": 0,
+    "n": 1,
+    "p": 2
+  },
+  "printed_equality_fails_at_u_squared": true,
+  "printed_g_A_phi_g_inverse_coefficients": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "ring": "F_2[u]/(u^8)",
+  "scope": "An intermediate orientation slip only; the proposition statement and its subsequent contraction construction have the correct intended orientation. No counterexample to the proposition is asserted.",
+  "source": "Pappas–Rapoport, arXiv:0811.1170v1, printed p.8, proof of Proposition2.2(1), two sentences following the displayed definition of H^{-1}",
+  "strict_threshold_holds": true
+}

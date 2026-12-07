@@ -1,0 +1,224 @@
+[
+  {
+    "work": "Heintz",
+    "url": "https://api.crossref.org/works/10.1016%2F0304-3975%2883%2990002-6",
+    "retrieved_utc": "2026-12-07T01:50:07.658120+00:00",
+    "raw_bytes": 8684,
+    "raw_sha256": "607193732032d1532efffc5495407c75300c4dfde5c24755f069fa4e661393ec",
+    "metadata": {
+      "title": [
+        "Definability and fast quantifier elimination in algebraically closed fields"
+      ],
+      "author": [
+        {
+          "given": "Joos",
+          "family": "Heintz",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Theoretical Computer Science"
+      ],
+      "volume": "24",
+      "issue": "3",
+      "page": "239-277",
+      "article-number": null,
+      "published": {
+        "date-parts": [
+          [
+            1983,
+            8
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1983,
+            8
+          ]
+        ]
+      },
+      "published-online": null,
+      "DOI": "10.1016/0304-3975(83)90002-6",
+      "publisher": "Elsevier BV",
+      "URL": "https://doi.org/10.1016/0304-3975(83)90002-6"
+    }
+  },
+  {
+    "work": "Esnault-Shusterman-Srinivas",
+    "url": "https://api.crossref.org/works/10.1007%2Fs00029-021-00732-4",
+    "retrieved_utc": "2026-12-07T01:50:07.658652+00:00",
+    "raw_bytes": 10627,
+    "raw_sha256": "f8d20f201f5dad60717dd226c3adebb1744db522c4cbbb852f44c8c18aede42c",
+    "metadata": {
+      "title": [
+        "Finite presentation of the tame fundamental group"
+      ],
+      "author": [
+        {
+          "given": "Hélène",
+          "family": "Esnault",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Mark",
+          "family": "Shusterman",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Vasudevan",
+          "family": "Srinivas",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Selecta Mathematica"
+      ],
+      "volume": "28",
+      "issue": "2",
+      "page": null,
+      "article-number": "37",
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            1,
+            12
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2022,
+            4
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2022,
+            1,
+            12
+          ]
+        ]
+      },
+      "DOI": "10.1007/s00029-021-00732-4",
+      "publisher": "Springer Science and Business Media LLC",
+      "URL": "https://doi.org/10.1007/s00029-021-00732-4"
+    }
+  },
+  {
+    "work": "Kumar-Parameswaran",
+    "url": "https://api.crossref.org/works/10.1142%2FS0129167X19500678",
+    "retrieved_utc": "2026-12-07T01:50:07.659129+00:00",
+    "raw_bytes": 4717,
+    "raw_sha256": "825cd1ec8f1fb275c5a214809222cede6ee4bcf95fd0973939b5f24e48e17297",
+    "metadata": {
+      "title": [
+        "Formal orbifolds and orbifold bundles in positive characteristic"
+      ],
+      "author": [
+        {
+          "given": "Manish",
+          "family": "Kumar",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Statistics and Mathematics Unit, Indian Statistical Institute, Bangalore, 560059 India"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-2527-1141",
+          "authenticated-orcid": false,
+          "given": "A. J.",
+          "family": "Parameswaran",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Tata Institute of fundamental research, Homi Bhabha road, Mumbai, 400005 India"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "International Journal of Mathematics"
+      ],
+      "volume": "30",
+      "issue": "12",
+      "page": "1950067",
+      "article-number": null,
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            11
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2019,
+            11
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2019,
+            12,
+            5
+          ]
+        ]
+      },
+      "DOI": "10.1142/s0129167x19500678",
+      "publisher": "World Scientific Pub Co Pte Ltd",
+      "URL": "https://doi.org/10.1142/s0129167x19500678"
+    }
+  }
+]

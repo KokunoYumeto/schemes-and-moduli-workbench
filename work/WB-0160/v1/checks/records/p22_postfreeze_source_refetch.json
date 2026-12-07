@@ -1,0 +1,131 @@
+{
+  "kind": "post-freeze public-primary-source exposure metadata",
+  "note": "Exact returned source text was read; this record retains locators and displayed-line ranges rather than reproducing copyrighted source excerpts. Original response was not a full-text read of every linked document.",
+  "captured_response_sha256": "e2d38ca86149c5de2b24c4bcb5280e377fb5b65df87a81efb4b36d649a5d6134",
+  "entries": [
+    {
+      "ref": "turn124505794view0",
+      "url": "https://stacks.math.columbia.edu/tag/0BQB",
+      "source_operation": "open({\"ref_id\":\"https://stacks.math.columbia.edu/tag/0BQB\",\"lineno\":null})",
+      "displayed_line_ranges": [
+        [
+          0,
+          22
+        ]
+      ],
+      "title_header": "Lemma 58.8.3 (0BQB)—The Stacks project (https://stacks.math.columbia.edu/tag/0BQB)"
+    },
+    {
+      "ref": "turn124505794view1",
+      "url": "https://stacks.math.columbia.edu/tag/02HT",
+      "source_operation": "open({\"ref_id\":\"https://stacks.math.columbia.edu/tag/02HT\",\"lineno\":null})",
+      "displayed_line_ranges": [
+        [
+          0,
+          21
+        ]
+      ],
+      "title_header": "Lemma 10.141.2 (02HT)—The Stacks project (https://stacks.math.columbia.edu/tag/02HT)"
+    },
+    {
+      "ref": "turn124505794view2",
+      "url": "https://stacks.math.columbia.edu/tag/02HM",
+      "source_operation": "open({\"ref_id\":\"https://stacks.math.columbia.edu/tag/02HM\",\"lineno\":null})",
+      "displayed_line_ranges": [
+        [
+          0,
+          23
+        ]
+      ],
+      "title_header": "Lemma 37.8.10 (02HM)—The Stacks project (https://stacks.math.columbia.edu/tag/02HM)"
+    },
+    {
+      "ref": "turn124505794view3",
+      "url": "https://stacks.math.columbia.edu/tag/00UR",
+      "source_operation": "open({\"ref_id\":\"https://stacks.math.columbia.edu/tag/00UR\",\"lineno\":null})",
+      "displayed_line_ranges": [
+        [
+          0,
+          22
+        ]
+      ],
+      "title_header": "Lemma 10.150.3 (00UR)—The Stacks project (https://stacks.math.columbia.edu/tag/00UR)"
+    },
+    {
+      "ref": "turn124505794view4",
+      "url": "https://arxiv.org/pdf/1512.03235",
+      "source_operation": "open({\"ref_id\":\"https://arxiv.org/pdf/1512.03235\",\"lineno\":null})",
+      "displayed_line_ranges": [
+        [
+          0,
+          7
+        ]
+      ],
+      "title_header": "(https://arxiv.org/pdf/1512.03235)"
+    },
+    {
+      "ref": "turn124505794view5",
+      "url": "https://stacks.math.columbia.edu/tag/0BNI",
+      "source_operation": "find({\"ref_id\":\"https://stacks.math.columbia.edu/tag/0BNI\",\"pattern\":\"Lemma 15.92.18\"})",
+      "displayed_line_ranges": [
+        [
+          34,
+          54
+        ],
+        [
+          56,
+          74
+        ],
+        [
+          129,
+          139
+        ],
+        [
+          202,
+          204
+        ],
+        [
+          214,
+          215
+        ],
+        [
+          219,
+          220
+        ]
+      ],
+      "title_header": "Section 15.92 (0BNI): The Beauville-Laszlo theorem—The Stacks project (https://stacks.math.columbia.edu/tag/0BNI)"
+    },
+    {
+      "ref": "turn124505794view6",
+      "url": "https://stacks.math.columbia.edu/tag/0BNI",
+      "source_operation": "find({\"ref_id\":\"https://stacks.math.columbia.edu/tag/0BNI\",\"pattern\":\"Lemma 15.92.19\"})",
+      "displayed_line_ranges": [
+        [
+          34,
+          54
+        ],
+        [
+          56,
+          74
+        ],
+        [
+          129,
+          139
+        ],
+        [
+          203,
+          204
+        ],
+        [
+          214,
+          220
+        ],
+        [
+          223,
+          223
+        ]
+      ],
+      "title_header": "Section 15.92 (0BNI): The Beauville-Laszlo theorem—The Stacks project (https://stacks.math.columbia.edu/tag/0BNI)"
+    }
+  ]
+}

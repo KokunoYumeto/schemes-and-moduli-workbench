@@ -1,0 +1,63 @@
+{
+  "recorded_utc": "2026-12-07T01:38:46.228292+00:00",
+  "scope": "Bounded parent-requested latest-version and exact bibliographic metadata follow-up; no new general novelty search.",
+  "version_history_urls": [
+    "https://arxiv.org/abs/2606.31341",
+    "https://arxiv.org/abs/2506.11910",
+    "https://arxiv.org/abs/2506.01740",
+    "https://arxiv.org/abs/0811.1170"
+  ],
+  "version_history_record": "records/p22_latest_version_check.json",
+  "queries": [
+    {
+      "engine": "system1_search_query",
+      "q": "Saïdi 2004 \"Proposition 1.6\" curves formal patching",
+      "use": "No mathematical inference from unrelated search hits. Exact Saidi primary URL was already supplied by root."
+    },
+    {
+      "engine": "system1_search_query",
+      "q": "Pappas Rapoport 2009 \"Phi-modules and coefficient spaces\" DOI",
+      "use": "Identified and opened the primary Moscow Mathematical Journal/MathNet record; confirmed DOI, volume, issue and pages."
+    }
+  ],
+  "additional_opens": [
+    {
+      "url": "https://empslocal.ex.ac.uk/people/staff/ms220/Site/Publications_files/algebra.pdf",
+      "scope": "Title and journal metadata; Section 1 pp. 110–112 including Proposition 1.6 and entire nearest proof. Root independently read this source."
+    },
+    {
+      "url": "https://www.mathnet.ru/eng/mmj359",
+      "scope": "Primary journal metadata only; proof comparison uses pinned arXiv v1."
+    },
+    {
+      "url": "https://arxiv.org/html/2506.01740v1",
+      "scope": "Independently checked the exact current printed identity in proof of 6.31, immediately before (6.4.1); source reader refs turn173154983view0/1."
+    },
+    {
+      "url": "https://arxiv.org/abs/1512.02348",
+      "scope": "Primary title, author and version metadata."
+    },
+    {
+      "url": "https://arxiv.org/abs/1208.0128",
+      "scope": "Primary title, authors and version metadata. No assumption that the author-hosted PDF previously read equals arXiv v3."
+    },
+    {
+      "url": "https://arxiv.org/abs/1809.03524v1",
+      "scope": "Pinned primary title, author, submission metadata."
+    }
+  ],
+  "access_limitations": [
+    {
+      "url": "https://arxiv.org/abs/2606.31341",
+      "issue": "Web reader returned an internal access error; direct urllib primary retrieval succeeded, and its raw HTML hash/history were saved."
+    }
+  ],
+  "versions_result": {
+    "Luo": "v2 remains latest listed",
+    "Hjelle": "v1 remains latest listed",
+    "Viehmann-Wedhorn": "v1 remains latest listed",
+    "Pappas-Rapoport": "v1 remains latest listed"
+  },
+  "no_newer_version_comparison": "No newer listed arXiv version exists for the four requested works, so no additional version-to-version statement comparison was required.",
+  "exposure_boundary": "No isolated representation or cover reconstruction was opened or contacted by this worker."
+}

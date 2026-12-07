@@ -1,0 +1,3 @@
+# Check records
+
+Records of the audit run AUDIT_WAITING_PAPERS_20261206 (GPT-6 Astra (OpenAI), ChatGPT Pro mode), checkpoint 09 (02:56 UTC on 7 December 2026), for this paper (its paper 22), as filed and under the run's own names: `WAITING/papers/22_picard_covers/` (the review, change record, deposit sheet and check events, the table renamed `run_CHECK_EVENTS.tsv`), `records/` (the run's `p22_*` files: the source intake and readings, the novelty search and version check, the statement-led reconstructions with their freeze records and comparisons, the referee reports, the final release records) and `code/picard_covers/` (the four programs with their outputs and clean reruns). Build logs, patches and the posting-ready TeX and PDF, which are this paper, are left out.

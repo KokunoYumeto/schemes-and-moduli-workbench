@@ -1,0 +1,997 @@
+{
+  "source_path": "/workspace/scratch/26bba572f9b0/audit_work/drafts/22_picard_covers/paper.tex",
+  "sha256": "c2bd3eacb7f1cbf8ef490423e92643f726cf3ac81d9ce455f5d59da483dff884",
+  "bytes": 94513,
+  "lines": 858,
+  "read_chunks_inclusive": [
+    [
+      1,
+      180
+    ],
+    [
+      181,
+      370
+    ],
+    [
+      371,
+      560
+    ],
+    [
+      561,
+      738
+    ],
+    [
+      739,
+      858
+    ]
+  ],
+  "reader": "GPT-6 Astra (ChatGPT Pro mode; reasoning effort not separately exposed)",
+  "receipt_utc": "2026-12-07T01:43:20.160474+00:00",
+  "status": "Conditional mathematical approval of this exact source: no unresolved internal proof finding. The fresh first-two-main-theorem reconstruction remains an isolated release gate; final provenance and PDF approval are not issued here.",
+  "isolation": "No access to fresh parent reconstruction or cover-child report; primary Saidi source only was read.",
+  "formal_items": [
+    {
+      "number": "1.1",
+      "kind": "theorem",
+      "title": "Linear and projective local-type fibres",
+      "label": "theorem-p11-linear",
+      "start_line": 48,
+      "statement_end_line": 58,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "1.2",
+      "kind": "theorem",
+      "title": "A fixed field character",
+      "label": "theorem-p11-semilinear",
+      "start_line": 62,
+      "statement_end_line": 72,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "1.3",
+      "kind": "theorem",
+      "title": "Fibres of complete local algebras",
+      "label": "theorem-p11-covers",
+      "start_line": 78,
+      "statement_end_line": 86,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "3.1",
+      "kind": "lemma",
+      "title": "The different and one-step Frobenius",
+      "label": "lemma-p11-lattice",
+      "start_line": 121,
+      "statement_end_line": 129,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "3.2",
+      "kind": "lemma",
+      "title": "Comparison from finite jets over any ring",
+      "label": "lemma-p11-jets",
+      "start_line": 156,
+      "statement_end_line": 168,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "3.3",
+      "kind": "example",
+      "title": "Why the inequality is strict",
+      "label": "example-p11-threshold",
+      "start_line": 180,
+      "statement_end_line": 186,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "3.4",
+      "kind": "lemma",
+      "title": "Global canonical bundles and their slopes",
+      "label": "lemma-p11-slopes",
+      "start_line": 188,
+      "statement_end_line": 203,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "4.1",
+      "kind": "lemma",
+      "title": "Fixed terms and separated Hom lengths",
+      "label": "lemma-p11-resolution",
+      "start_line": 229,
+      "statement_end_line": 247,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "4.2",
+      "kind": "remark",
+      "title": "Equal lengths do not give the required comparison",
+      "label": "remark-p11-equal",
+      "start_line": 281,
+      "statement_end_line": 283,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "4.3",
+      "kind": "lemma",
+      "title": "Finite transferred complexes with bounded degree",
+      "label": "lemma-p11-transfer",
+      "start_line": 285,
+      "statement_end_line": 291,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "4.4",
+      "kind": "proposition",
+      "title": "A family for complete linear local types",
+      "label": "proposition-p11-atlas",
+      "start_line": 346,
+      "statement_end_line": 352,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "5.1",
+      "kind": "lemma",
+      "title": "The represented classes are open",
+      "label": "lemma-p11-open",
+      "start_line": 377,
+      "statement_end_line": 379,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "5.2",
+      "kind": "lemma",
+      "title": "Ordinary affine component bound",
+      "label": "lemma-p11-bezout",
+      "start_line": 397,
+      "statement_end_line": 403,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "6.1",
+      "kind": "lemma",
+      "title": "Cyclic coefficients with their actual action",
+      "label": "lemma-p11-twistedh2",
+      "start_line": 427,
+      "statement_end_line": 434,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "6.2",
+      "kind": "lemma",
+      "title": "The local twisted scalar group",
+      "label": "lemma-p11-localh1",
+      "start_line": 462,
+      "statement_end_line": 468,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "6.3",
+      "kind": "lemma",
+      "title": "The different after a scalar lift",
+      "label": "lemma-p11-scalardifferent",
+      "start_line": 488,
+      "statement_end_line": 494,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "6.4",
+      "kind": "corollary",
+      "title": "Allowing several local types",
+      "label": "corollary-p11-localchoices",
+      "start_line": 512,
+      "statement_end_line": 517,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "7.1",
+      "kind": "lemma",
+      "title": "The exact skew Frobenius model",
+      "label": "lemma-p11-skew",
+      "start_line": 526,
+      "statement_end_line": 532,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "8.1",
+      "kind": "lemma",
+      "title": "The characteristic-zero discriminant count",
+      "label": "lemma-p11-charzero",
+      "start_line": 633,
+      "statement_end_line": 635,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "8.2",
+      "kind": "proposition",
+      "title": "Limits of prescribed-discriminant lifting",
+      "label": "proposition-p11-discriminant-correction",
+      "start_line": 655,
+      "statement_end_line": 663,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "8.3",
+      "kind": "lemma",
+      "title": "Lifting a prescribed local algebra",
+      "label": "lemma-p11-locallift",
+      "start_line": 702,
+      "statement_end_line": 709,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "8.4",
+      "kind": "lemma",
+      "title": "Finite-algebra patching at nilpotent levels",
+      "label": "lemma-p11-patching",
+      "start_line": 723,
+      "statement_end_line": 725,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "9.1",
+      "kind": "example",
+      "title": "A different bound alone permits infinitely many classes",
+      "label": "example-p11-as",
+      "start_line": 777,
+      "statement_end_line": 793,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "9.2",
+      "kind": "example",
+      "title": "Rank one and the boundary-free cover count",
+      "label": "example-p11-rankone",
+      "start_line": 795,
+      "statement_end_line": 799,
+      "result": "pass after complete proof and dependency reading"
+    },
+    {
+      "number": "9.3",
+      "kind": "example",
+      "title": "Wild field order and nonreduced coefficients",
+      "label": "example-p11-wildfield",
+      "start_line": 801,
+      "statement_end_line": 809,
+      "result": "pass after complete proof and dependency reading"
+    }
+  ],
+  "proofs": [
+    {
+      "ordinal": 1,
+      "item_label": "lemma-p11-lattice",
+      "title": "The different and one-step Frobenius",
+      "outline_line": 131,
+      "start_line": 133,
+      "end_line": 154,
+      "outline_text": "The different gives a uniform denominator bound for averaging an integral vector into the invariant lattice. Trace-dual bases perform that averaging without dividing by the group order; applying Frobenius then multiplies the denominator valuation by $p$.",
+      "result": "pass"
+    },
+    {
+      "ordinal": 2,
+      "item_label": "lemma-p11-jets",
+      "title": "Comparison from finite jets over any ring",
+      "outline_line": 170,
+      "start_line": 172,
+      "end_line": 178,
+      "outline_text": "Following the contraction mechanism of \\citet[Proposition~2.2 and Lemma~2.3]{PappasRapoport}, transport an approximate comparison repeatedly through Frobenius. The strict inequality makes the error order increase. Only the prescribed $N$-jet is preserved, which is essential over nonreduced rings and for the later polynomial family.",
+      "result": "pass"
+    },
+    {
+      "ordinal": 3,
+      "item_label": "lemma-p11-slopes",
+      "title": "Global canonical bundles and their slopes",
+      "outline_line": 205,
+      "start_line": 207,
+      "end_line": 223,
+      "outline_text": "The invariant lattices give maps in both directions after a controlled divisor twist. Cycling their slope inequalities forces a uniform interval; no assertion that Frobenius preserves semistability is needed.",
+      "result": "pass"
+    },
+    {
+      "ordinal": 4,
+      "item_label": "lemma-p11-resolution",
+      "title": "Fixed terms and separated Hom lengths",
+      "outline_line": 249,
+      "start_line": 251,
+      "end_line": 279,
+      "outline_text": "Generate a positively twisted rank-$r$ bundle by $r+1$ sections, leaving a line kernel. Repeated two-section presentations keep every later rank equal to two. Different source and target lengths move the unwanted end terms outside the three degrees needed for maps, identities, and composition.",
+      "result": "pass"
+    },
+    {
+      "ordinal": 5,
+      "item_label": "lemma-p11-transfer",
+      "title": "Finite transferred complexes with bounded degree",
+      "outline_line": 293,
+      "start_line": 295,
+      "end_line": 344,
+      "outline_text": "Split the fixed \\v Cech complexes once over $k$, and treat the variable differentials as a perturbation. Crainic's homological perturbation formulas \\citep[\\S\\S2.1--2.4, 3.2]{Crainic} terminate because the internal degree has a fixed finite range. This controls polynomial degrees independently of $r$ and the coefficient-field degree.",
+      "result": "pass"
+    },
+    {
+      "ordinal": 6,
+      "item_label": "proposition-p11-atlas",
+      "title": "A family for complete linear local types",
+      "outline_line": 354,
+      "start_line": 356,
+      "end_line": 373,
+      "outline_text": "Encode each one-step Frobenius map through the separated resolutions, then impose local comparison only to the finite precision justified by Lemma~\\ref{lemma-p11-jets}. Keeping the one-step phases separate prevents the polynomial degree from growing with $q$.",
+      "result": "pass"
+    },
+    {
+      "ordinal": 7,
+      "item_label": "lemma-p11-open",
+      "title": "The represented classes are open",
+      "outline_line": 381,
+      "start_line": 383,
+      "end_line": 395,
+      "outline_text": "Nilpotent invariance lifts an isomorphism uniquely on the open curve. The fixed local models extend it across the boundary, so the proper Isom functor is formally \\'etale and its image is open.",
+      "result": "pass"
+    },
+    {
+      "ordinal": 8,
+      "item_label": "lemma-p11-bezout",
+      "title": "Ordinary affine component bound",
+      "outline_line": 405,
+      "start_line": 407,
+      "end_line": 411,
+      "outline_text": "Slice separately in each possible dimension, making every component under consideration contribute an isolated point. Ordinary isolated-intersection B\\'ezout then bounds the sum, including components of positive dimension.",
+      "result": "pass"
+    },
+    {
+      "ordinal": 9,
+      "item_label": "theorem-p11-linear",
+      "title": "Proof of the linear assertion of Theorem~\\ref{theorem-p11-linear}",
+      "outline_line": 413,
+      "start_line": 415,
+      "end_line": 422,
+      "outline_text": "Distinct representation classes have disjoint open images in the polynomial family. Counting its irreducible components therefore converts the coordinate and degree estimates into the required power of $q$.",
+      "result": "pass"
+    },
+    {
+      "ordinal": 10,
+      "item_label": "lemma-p11-twistedh2",
+      "title": "Cyclic coefficients with their actual action",
+      "outline_line": 436,
+      "start_line": 438,
+      "end_line": 460,
+      "outline_text": "Prime-to-$p$ cohomology on an affine curve removes the projective lifting obstruction. The scalar module must retain its field-character action, so the lift stays over the same coefficient field and has the prescribed field projection.",
+      "result": "pass"
+    },
+    {
+      "ordinal": 11,
+      "item_label": "lemma-p11-localh1",
+      "title": "The local twisted scalar group",
+      "outline_line": 470,
+      "start_line": 472,
+      "end_line": 486,
+      "outline_text": "First compute the cyclic cohomology with the true Frobenius action. After passing to the local field-character cover, Kummer theory identifies the remaining classes by valuations, and cyclic invariants give the precise bound.",
+      "result": "pass"
+    },
+    {
+      "ordinal": 12,
+      "item_label": "lemma-p11-scalardifferent",
+      "title": "The different after a scalar lift",
+      "outline_line": 496,
+      "start_line": 498,
+      "end_line": 504,
+      "outline_text": "The scalar kernel has order prime to $p$, so its extension of a local splitting field is tame; transitivity of the different gives the estimate directly.",
+      "result": "pass"
+    },
+    {
+      "ordinal": 13,
+      "item_label": "theorem-p11-linear",
+      "title": "Proof of the projective assertion of Theorem~\\ref{theorem-p11-linear}",
+      "outline_line": 506,
+      "start_line": 508,
+      "end_line": 510,
+      "outline_text": "Lift projective representations over the same field and sum the linear bound over the finitely many possible scalar refinements of each local type.",
+      "result": "pass"
+    },
+    {
+      "ordinal": 14,
+      "item_label": "corollary-p11-localchoices",
+      "title": "Allowing several local types",
+      "outline_line": 518,
+      "start_line": 520,
+      "end_line": 522,
+      "outline_text": "Apply the fixed-type theorem to each tuple of permitted local types and add the bounds.",
+      "result": "pass"
+    },
+    {
+      "ordinal": 15,
+      "item_label": "lemma-p11-skew",
+      "title": "The exact skew Frobenius model",
+      "outline_line": 534,
+      "start_line": 536,
+      "end_line": 550,
+      "outline_text": "Form the cyclic field-character cover itself. Its deck transformation combines with Frobenius into one skew operator; iterating that operator gives the usual unit Frobenius object and its semilinear descent, without an extra relation on a chosen fundamental-group lift.",
+      "result": "pass"
+    },
+    {
+      "ordinal": 16,
+      "item_label": "theorem-p11-semilinear",
+      "title": "Proof of Theorem~\\ref{theorem-p11-semilinear}",
+      "outline_line": 552,
+      "start_line": 554,
+      "end_line": 626,
+      "outline_text": "Passing to the field-character cover multiplies geometric complexity by its degree $a$, but the skew description needs only $f/a$ Frobenius phases. The two costs cancel in the exponent. The local scalar calculation then passes from linear to projective semilinear representations.",
+      "result": "pass"
+    },
+    {
+      "ordinal": 17,
+      "item_label": "lemma-p11-charzero",
+      "title": "The characteristic-zero discriminant count",
+      "outline_line": 637,
+      "start_line": 639,
+      "end_line": 652,
+      "outline_text": "Riemann existence turns a cover into a permutation tuple. A local discriminant exponent is the permutation index, and each index-$d$ permutation is a product of $d$ transpositions. The count includes nontransitive tuples and hence disconnected covers.",
+      "result": "pass"
+    },
+    {
+      "ordinal": 18,
+      "item_label": "proposition-p11-discriminant-correction",
+      "title": "Limits of prescribed-discriminant lifting",
+      "outline_line": 665,
+      "start_line": 666,
+      "end_line": 700,
+      "outline_text": "A tame cubic deformation has a two-parameter normal form. Its trace discriminant imposes a divisibility condition which an arbitrary lift of the special discriminant need not satisfy. For the positive statement, the bound on each factor degree prevents wild ramification anywhere in the deformation, restoring the zero-dimensional discriminant fibre required by the source argument.",
+      "result": "pass"
+    },
+    {
+      "ordinal": 19,
+      "item_label": "lemma-p11-locallift",
+      "title": "Lifting a prescribed local algebra",
+      "outline_line": 711,
+      "start_line": 713,
+      "end_line": 721,
+      "outline_text": "Lift an Eisenstein equation for each complete local factor. Its source is a smooth formal disc, while the trace discriminant reduces to the prescribed divisor; Weierstrass preparation fixes its total degree. No Galois action is part of this lifting problem.",
+      "result": "pass"
+    },
+    {
+      "ordinal": 20,
+      "item_label": "lemma-p11-patching",
+      "title": "Finite-algebra patching at nilpotent levels",
+      "outline_line": 727,
+      "start_line": 729,
+      "end_line": 735,
+      "outline_text": "Apply finite-projective module gluing to the algebra underlying the cover. Full faithfulness and compatibility with tensor products descend multiplication and unit as well, so the glued object is a finite algebra.",
+      "result": "pass"
+    },
+    {
+      "ordinal": 21,
+      "item_label": "theorem-p11-covers",
+      "title": "Proof of Theorem~\\ref{theorem-p11-covers}",
+      "outline_line": 737,
+      "start_line": 739,
+      "end_line": 773,
+      "outline_text": "Choose one lift of each prescribed local algebra, use these same lifts for every global cover, and patch through the nilpotent thickenings of a lifted base. Their common discriminant controls the characteristic-zero count. Normalization ensures that distinct special covers remain distinct after passing to the geometric generic fibre.",
+      "result": "pass"
+    }
+  ],
+  "numbered_equations": [
+    {
+      "number": 1,
+      "label": "equation-p11-mainlinear",
+      "start_line": 54,
+      "end_line": 56
+    },
+    {
+      "number": 2,
+      "label": "equation-p11-mainsemilinear",
+      "start_line": 68,
+      "end_line": 70
+    },
+    {
+      "number": 3,
+      "label": "equation-p11-maincovers",
+      "start_line": 82,
+      "end_line": 84
+    },
+    {
+      "number": 4,
+      "label": "equation-p11-traceidentity",
+      "start_line": 139,
+      "end_line": 141
+    },
+    {
+      "number": 5,
+      "label": "equation-p11-latticebounds",
+      "start_line": 143,
+      "end_line": 145
+    },
+    {
+      "number": 6,
+      "label": "equation-p11-jetequation",
+      "start_line": 158,
+      "end_line": 160
+    },
+    {
+      "number": 7,
+      "label": "equation-p11-unitcomparison",
+      "start_line": 162,
+      "end_line": 164
+    },
+    {
+      "number": 8,
+      "label": "equation-p11-arrows",
+      "start_line": 194,
+      "end_line": 197
+    },
+    {
+      "number": 9,
+      "label": "equation-p11-slopes",
+      "start_line": 199,
+      "end_line": 201
+    },
+    {
+      "number": 10,
+      "label": "equation-p11-fixedterms",
+      "start_line": 235,
+      "end_line": 238
+    },
+    {
+      "number": 11,
+      "label": "equation-p11-separatedhom",
+      "start_line": 242,
+      "end_line": 245
+    },
+    {
+      "number": 12,
+      "label": "equation-p11-transfer",
+      "start_line": 309,
+      "end_line": 314
+    },
+    {
+      "number": 13,
+      "label": "equation-p11-linecoho",
+      "start_line": 332,
+      "end_line": 334
+    },
+    {
+      "number": 14,
+      "label": "equation-p11-frames",
+      "start_line": 340,
+      "end_line": 342
+    },
+    {
+      "number": 15,
+      "label": "equation-p11-localh1",
+      "start_line": 464,
+      "end_line": 466
+    },
+    {
+      "number": 16,
+      "label": "equation-p11-skewmap",
+      "start_line": 528,
+      "end_line": 530
+    },
+    {
+      "number": 17,
+      "label": "equation-p11-fieldgenus",
+      "start_line": 566,
+      "end_line": 572
+    },
+    {
+      "number": 18,
+      "label": "equation-p11-skewarrows",
+      "start_line": 591,
+      "end_line": 595
+    },
+    {
+      "number": 19,
+      "label": "equation-p11-cancellation",
+      "start_line": 622,
+      "end_line": 624
+    },
+    {
+      "number": 20,
+      "label": "equation-p11-cubic-discriminant",
+      "start_line": 680,
+      "end_line": 682
+    }
+  ],
+  "citation_occurrences": [
+    {
+      "line": 89,
+      "command": "citet",
+      "locator": "[Theorem~2.1.4 and \\S\\S2.2--2.4]",
+      "keys": [
+        "Katz"
+      ],
+      "literal": "\\citet[Theorem~2.1.4 and \\S\\S2.2--2.4]{Katz}"
+    },
+    {
+      "line": 95,
+      "command": "citet",
+      "locator": "[Proposition~4.2]",
+      "keys": [
+        "deJongKatz"
+      ],
+      "literal": "\\citet[Proposition~4.2]{deJongKatz}"
+    },
+    {
+      "line": 97,
+      "command": "citet",
+      "locator": "[Proposition~1.6]",
+      "keys": [
+        "Saidi"
+      ],
+      "literal": "\\citet[Proposition~1.6]{Saidi}"
+    },
+    {
+      "line": 99,
+      "command": "citet",
+      "locator": "[Proposition~2.2 and Lemma~2.3]",
+      "keys": [
+        "PappasRapoport"
+      ],
+      "literal": "\\citet[Proposition~2.2 and Lemma~2.3]{PappasRapoport}"
+    },
+    {
+      "line": 99,
+      "command": "citep",
+      "locator": "[\\S\\S2.1--2.4, 3.2]",
+      "keys": [
+        "Crainic"
+      ],
+      "literal": "\\citep[\\S\\S2.1--2.4, 3.2]{Crainic}"
+    },
+    {
+      "line": 99,
+      "command": "citep",
+      "locator": "[Corollary~VIII.3]",
+      "keys": [
+        "Mondal"
+      ],
+      "literal": "\\citep[Corollary~VIII.3]{Mondal}"
+    },
+    {
+      "line": 101,
+      "command": "citet",
+      "locator": "[Theorem~1.3]",
+      "keys": [
+        "Luo"
+      ],
+      "literal": "\\citet[Theorem~1.3]{Luo}"
+    },
+    {
+      "line": 134,
+      "command": "citep",
+      "locator": "[\\S49.8, Lemmas~49.8.2--3, Tag~0BW0]",
+      "keys": [
+        "Stacks"
+      ],
+      "literal": "\\citep[\\S49.8, Lemmas~49.8.2--3, Tag~0BW0]{Stacks}"
+    },
+    {
+      "line": 170,
+      "command": "citet",
+      "locator": "[Proposition~2.2 and Lemma~2.3]",
+      "keys": [
+        "PappasRapoport"
+      ],
+      "literal": "\\citet[Proposition~2.2 and Lemma~2.3]{PappasRapoport}"
+    },
+    {
+      "line": 293,
+      "command": "citep",
+      "locator": "[\\S\\S2.1--2.4, 3.2]",
+      "keys": [
+        "Crainic"
+      ],
+      "literal": "\\citep[\\S\\S2.1--2.4, 3.2]{Crainic}"
+    },
+    {
+      "line": 325,
+      "command": "citet",
+      "locator": "[\\S\\S2.1--2.4, 3.2]",
+      "keys": [
+        "Crainic"
+      ],
+      "literal": "\\citet[\\S\\S2.1--2.4, 3.2]{Crainic}"
+    },
+    {
+      "line": 384,
+      "command": "citep",
+      "locator": "[Proposition~99.3.10, Tag~08K6]",
+      "keys": [
+        "Stacks"
+      ],
+      "literal": "\\citep[Proposition~99.3.10, Tag~08K6]{Stacks}"
+    },
+    {
+      "line": 386,
+      "command": "citep",
+      "locator": "[Lemma~58.8.3, Tag~0BQB]",
+      "keys": [
+        "Stacks"
+      ],
+      "literal": "\\citep[Lemma~58.8.3, Tag~0BQB]{Stacks}"
+    },
+    {
+      "line": 392,
+      "command": "citep",
+      "locator": "[Tag~02HT; see also Tags~02HM, 00UR]",
+      "keys": [
+        "Stacks"
+      ],
+      "literal": "\\citep[Tag~02HT; see also Tags~02HM, 00UR]{Stacks}"
+    },
+    {
+      "line": 410,
+      "command": "citep",
+      "locator": "[Corollary~VIII.3]",
+      "keys": [
+        "Mondal"
+      ],
+      "literal": "\\citep[Corollary~VIII.3]{Mondal}"
+    },
+    {
+      "line": 446,
+      "command": "citep",
+      "locator": "[Theorem~14.9]",
+      "keys": [
+        "Milne"
+      ],
+      "literal": "\\citep[Theorem~14.9]{Milne}"
+    },
+    {
+      "line": 446,
+      "command": "citep",
+      "locator": "[Lemma~59.69.3, Tag~03RR]",
+      "keys": [
+        "Stacks"
+      ],
+      "literal": "\\citep[Lemma~59.69.3, Tag~03RR]{Stacks}"
+    },
+    {
+      "line": 452,
+      "command": "citep",
+      "locator": "[Theorem~14.9 and Remark~14.10]",
+      "keys": [
+        "Milne"
+      ],
+      "literal": "\\citep[Theorem~14.9 and Remark~14.10]{Milne}"
+    },
+    {
+      "line": 503,
+      "command": "citet",
+      "locator": "[\\S49.12, especially Example~49.12.5, Tag~0BWB]",
+      "keys": [
+        "Stacks"
+      ],
+      "literal": "\\citet[\\S49.12, especially Example~49.12.5, Tag~0BWB]{Stacks}"
+    },
+    {
+      "line": 645,
+      "command": "citep",
+      "locator": "[Expos\\'e~XIII, Corollary~2.12 and its characteristic-zero proof]",
+      "keys": [
+        "SGA1"
+      ],
+      "literal": "\\citep[Expos\\'e~XIII, Corollary~2.12 and its characteristic-zero proof]{SGA1}"
+    },
+    {
+      "line": 662,
+      "command": "citet",
+      "locator": "[Lemma~4.4]",
+      "keys": [
+        "deJongKatz"
+      ],
+      "literal": "\\citet[Lemma~4.4]{deJongKatz}"
+    },
+    {
+      "line": 730,
+      "command": "citep",
+      "locator": "[Theorem~15.92.16, Tag~0BP2; Lemmas~15.92.18--19 in Tag~0BNI]",
+      "keys": [
+        "Stacks"
+      ],
+      "literal": "\\citep[Theorem~15.92.16, Tag~0BP2; Lemmas~15.92.18--19 in Tag~0BNI]{Stacks}"
+    },
+    {
+      "line": 743,
+      "command": "citep",
+      "locator": "[Expos\\'e~III, Corollary~7.4]",
+      "keys": [
+        "SGA1"
+      ],
+      "literal": "\\citep[Expos\\'e~III, Corollary~7.4]{SGA1}"
+    },
+    {
+      "line": 743,
+      "command": "citet",
+      "locator": "[Tags~0DZQ and 0DZT]",
+      "keys": [
+        "Stacks"
+      ],
+      "literal": "\\citet[Tags~0DZQ and 0DZT]{Stacks}"
+    },
+    {
+      "line": 748,
+      "command": "citep",
+      "locator": "[Lemma~58.8.3, Tag~0BQB]",
+      "keys": [
+        "Stacks"
+      ],
+      "literal": "\\citep[Lemma~58.8.3, Tag~0BQB]{Stacks}"
+    },
+    {
+      "line": 754,
+      "command": "citep",
+      "locator": "[Lemma~30.28.2, Tag~09ZT]",
+      "keys": [
+        "Stacks"
+      ],
+      "literal": "\\citep[Lemma~30.28.2, Tag~09ZT]{Stacks}"
+    },
+    {
+      "line": 796,
+      "command": "citep",
+      "locator": "[Lemma~59.69.1, Tag~03RQ]",
+      "keys": [
+        "Stacks"
+      ],
+      "literal": "\\citep[Lemma~59.69.1, Tag~03RQ]{Stacks}"
+    },
+    {
+      "line": 818,
+      "command": "citet",
+      "locator": "[Proposition~1.6]",
+      "keys": [
+        "Saidi"
+      ],
+      "literal": "\\citet[Proposition~1.6]{Saidi}"
+    }
+  ],
+  "bibliography": [
+    {
+      "key": "Crainic",
+      "author_year": "Crainic(2004)",
+      "line": 826,
+      "entry": "Crainic, M. (2004). \\emph{On the perturbation lemma, and deformations} (arXiv:math/0403266, version~1). \\url{https://arxiv.org/abs/math/0403266v1}"
+    },
+    {
+      "key": "deJongKatz",
+      "author_year": "de Jong and Katz(n.d.)",
+      "line": 829,
+      "entry": "de Jong, A. J., \\& Katz, N. M. (n.d.). \\emph{Counting the number of curves over a finite field} [Unpublished manuscript, written circa 1998--2000]. \\url{https://www.math.columbia.edu/~dejong/papers/curves.dvi}"
+    },
+    {
+      "key": "SGA1",
+      "author_year": "Grothendieck(1971)",
+      "line": 832,
+      "entry": "Grothendieck, A. (Ed.). (1971). \\emph{Rev\\^etements \\'etales et groupe fondamental (SGA~1)} (Lecture Notes in Mathematics, Vol.~224). Springer. Corrected reissue (2003), Documents Math\\'ematiques, Vol.~3, Soci\\'et\\'e Math\\'ematique de France. \\url{https://arxiv.org/abs/math/0206203}"
+    },
+    {
+      "key": "Katz",
+      "author_year": "Katz(1986)",
+      "line": 836,
+      "entry": "Katz, N. M. (1986). Local-to-global extensions of representations of fundamental groups. \\emph{Annales de l'Institut Fourier, 36}(4), 69--106. \\url{https://doi.org/10.5802/aif.1069}"
+    },
+    {
+      "key": "PappasRapoport",
+      "author_year": "Pappas and Rapoport(2009)",
+      "line": 839,
+      "entry": "Pappas, G., \\& Rapoport, M. (2009). $\\Phi$-modules and coefficient spaces. \\emph{Moscow Mathematical Journal, 9}(3), 625--663. Version read: arXiv:0811.1170v1. \\url{https://arxiv.org/abs/0811.1170v1}"
+    },
+    {
+      "key": "Luo",
+      "author_year": "Luo(2026)",
+      "line": 842,
+      "entry": "Luo, Y. (2026). \\emph{On the finiteness of geometric representations for varieties over finite fields} (arXiv:2606.31341, version~2). \\url{https://arxiv.org/abs/2606.31341v2}"
+    },
+    {
+      "key": "Milne",
+      "author_year": "Milne(2013)",
+      "line": 845,
+      "entry": "Milne, J. S. (2013). \\emph{Lectures on \\'etale cohomology} (Version~2.21). \\url{https://www.jmilne.org/math/CourseNotes/LEC.pdf}"
+    },
+    {
+      "key": "Mondal",
+      "author_year": "Mondal(2021)",
+      "line": 848,
+      "entry": "Mondal, P. (2021). \\emph{How many zeroes? Counting solutions of systems of polynomials via toric geometry at infinity}. Springer. \\url{https://doi.org/10.1007/978-3-030-75174-6}. The cited chapter numbering is that of arXiv:1806.05346, version~5, \\url{https://arxiv.org/abs/1806.05346v5}."
+    },
+    {
+      "key": "Saidi",
+      "author_year": "Sa\\\"idi(2004)",
+      "line": 851,
+      "entry": "Sa\\\"idi, M. (2004). Wild ramification and a vanishing cycles formula. \\emph{Journal of Algebra, 273}(1), 108--128. \\url{https://doi.org/10.1016/S0021-8693(03)00288-6}"
+    },
+    {
+      "key": "Stacks",
+      "author_year": "The Stacks Project Authors(2026)",
+      "line": 854,
+      "entry": "The Stacks Project Authors. (2026). \\emph{The Stacks Project}. Retrieved December~7, 2026, from \\url{https://stacks.math.columbia.edu/}. Tags used: 0BW0 and 0BWB (different), 08K6 (proper Hom), 0BQB (nilpotent \\'etale invariance), 02HT, 02HM and 00UR (infinitesimal criteria), 03RQ and 03RR (curve cohomology), 0DZQ and 0DZT (curve deformation), 0BP2 and 0BNI (finite-projective gluing), and 09ZT (algebraization of finite covers)."
+    }
+  ],
+  "source_scopes": {
+    "Crainic": {
+      "scope": "Personally read complete §§2.1–2.4 and §3.2, v1, pp1–4; source typos separately counterchecked.",
+      "role": "Perturbation formulas; manuscript independently derives finite-series identities."
+    },
+    "deJongKatz": {
+      "scope": "Personally read §4.1, full Proposition4.2 proof, §4.3 and Lemmas4.4–4.5 with proofs, pp4–7; substantive local-fitting failure proved and repaired.",
+      "role": "Historical strategy and source correction; failed fitting assertion is not used as an input."
+    },
+    "SGA1": {
+      "scope": "Personally read ExposéIII §4.1–4.2, §§6.1–6.10 and §§7.1–7.4; ExposéXIII Cor2.12 and full proof with inertia context.",
+      "role": "Target lifting and characteristic-zero curve fundamental-group presentation."
+    },
+    "Katz": {
+      "scope": "Personally read Theorem2.1.4 with setup, complete §§2.2–2.4, printedpp92–98; §1.4.8 completion comparison now also read at printedpp81–82.",
+      "role": "Harbater p-group predecessor and explicit comparison bound."
+    },
+    "PappasRapoport": {
+      "scope": "Personally read Proposition2.2 and Lemma2.3 with complete proofs, arXiv0811.1170v1 pp8–9 and immediate context; part1 orientation slip identified.",
+      "role": "Prior Frobenius-contraction mechanism; strengthened comparison is proved in manuscript."
+    },
+    "Saidi": {
+      "scope": "Personally read §1 formal-patching setup, Definitions1.1/Proposition1.2, and complete Proposition1.6 proof, journalpp110–112. Proposition1.2 cites the underlying Ferrand–Raynaud patching theorem; that source proof was not separately read by this referee.",
+      "role": "Non-Galois local-global lifting credit and frozen-cover method attribution; target main proof remains explicit and independently checked."
+    },
+    "Milne": {
+      "scope": "Root reviewer owns primary verification of Theorem14.9 and Remark14.10; this referee checked all manuscript uses and hypotheses but did not separately read Milne’s full source proof.",
+      "role": "Cartan–Leray and group-to-étale H2 comparison."
+    },
+    "Mondal": {
+      "scope": "Root reviewer owns full CorollaryVIII.3 verification in arXiv1806.05346v5. This referee checked the manuscript slicing argument, including positive-dimensional components, and did not separately read the source proof.",
+      "role": "Isolated-intersection Bézout input."
+    },
+    "Luo": {
+      "scope": "Root reviewer checked arXiv2606.31341v2 Theorem1.3 and comparison hypotheses. This referee checked the revised comparison text; no independent proof-reading of Luo’s theorem is claimed.",
+      "role": "Related but different finiteness problem, not an input to any proof."
+    },
+    "Stacks": {
+      "scope": "Root reviewer owns all14 cited tags and their precise primary proofs. This referee checked every use in the manuscript; additional personally read uncited auxiliary tags09EJ and0EXQ establish the completion bridge.",
+      "role": "Different, Hom representability, étale invariance, infinitesimal criteria, curve cohomology, deformation, gluing and algebraization."
+    }
+  },
+  "counts": {
+    "formal_items": 25,
+    "proofs": 21,
+    "outlines": 21,
+    "numbered_equations": 20,
+    "citation_occurrences": 28,
+    "used_bibliography_keys": 10,
+    "declared_bibliography_keys": 10,
+    "labels": 52,
+    "reference_occurrences": 81
+  },
+  "validation": {
+    "missing_bibliography_keys": [],
+    "unused_bibliography_keys": [],
+    "unresolved_labels": [],
+    "duplicate_labels": [],
+    "all_formal_items_read": true,
+    "all_proofs_read": true,
+    "all_outlines_match": true
+  },
+  "precision_fixes": {
+    "denominator_outline": "uniform denominator bound",
+    "normal_form": "error explicitly pi^m g and coefficient increments pi^m c0,pi^m c1",
+    "completed_fields": "Katz1.4.8 cited explicitly"
+  },
+  "additional_credit": "Saidi Proposition1.6 cited in introduction and Method note; exact primary statement and full nearest proof personally read.",
+  "verbal_source_locators": [
+    {
+      "line": 89,
+      "key": "Katz",
+      "locator": "§1.4.8",
+      "role": "Henselian/completed local-field Galois comparison; stated verbally after the citation command."
+    },
+    {
+      "line": 95,
+      "key": "deJongKatz",
+      "locator": "Lemmas4.4–4.5",
+      "role": "Statement of failed arbitrary-discriminant fitting; linked to the preceding citation."
+    },
+    {
+      "line": 662,
+      "key": "deJongKatz",
+      "locator": "Lemma4.5",
+      "role": "Positive product-factor repair, stated verbally after citation toLemma4.4."
+    }
+  ]
+}

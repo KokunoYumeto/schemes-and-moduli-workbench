@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-07T00:57:18.221235+00:00",
+  "source_sha256": "045e23ef8869573f77982bc9d25375dfd47dd3b14e98131cac9f4b3d3df91913",
+  "command": [
+    "pdflatex",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "-output-directory=/workspace/scratch/26bba572f9b0/tmp/p22_initial_build",
+    "/workspace/scratch/26bba572f9b0/incoming/22_picard_covers/paper.tex"
+  ],
+  "exit_codes": [
+    0,
+    0,
+    0
+  ],
+  "pages": 22,
+  "pdf_sha256": "459c417f5ed6e89d55b11a201596be1d147171280072ff02bd64bdc3d227a248",
+  "scope": "Incoming-source reading build; not final or visually inspected."
+}

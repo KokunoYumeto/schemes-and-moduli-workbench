@@ -1,0 +1,39 @@
+{
+  "built_utc": "2026-12-07T02:07:03.821355+00:00",
+  "source_sha256": "578f4d6284aca0ccfe9d06fb2153c3f64c2fc83f0b7249dea1722cadb1a62be9",
+  "pdf_sha256": "fb0a0f437eec561be3485972640878bdf828bb8c0d147edec190c50d2a2c7c6f",
+  "source_bytes": 95702,
+  "pdf_bytes": 589186,
+  "pages": 26,
+  "command": [
+    "pdflatex",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "-output-directory=/workspace/scratch/26bba572f9b0/tmp/p22_release_build",
+    "/workspace/scratch/26bba572f9b0/audit_work/drafts/22_picard_covers/AUDIT_WAITING_PAPERS_20261206_picard_covers.tex"
+  ],
+  "environment_overrides": {
+    "TEXMF": "{/usr/share/texlive/texmf-dist,/usr/share/texmf,/etc/texmf}",
+    "TEXMFVAR": "/workspace/scratch/26bba572f9b0/tmp/tex_local",
+    "TEXFORMATS": "/workspace/scratch/26bba572f9b0/tmp/tex_local:",
+    "TEXFONTMAPS": "/workspace/scratch/26bba572f9b0/tmp/tex_local:"
+  },
+  "passes": [
+    {
+      "pass": 1,
+      "exit_code": 0
+    },
+    {
+      "pass": 2,
+      "exit_code": 0
+    },
+    {
+      "pass": 3,
+      "exit_code": 0
+    }
+  ],
+  "undefined_or_rerun_warnings": [],
+  "overfull_box_count": 0,
+  "overfull_box_widths_pt": [],
+  "visual_status": "pending actual inspection of every page"
+}

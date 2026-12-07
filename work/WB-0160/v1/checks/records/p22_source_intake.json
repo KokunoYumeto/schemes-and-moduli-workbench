@@ -1,0 +1,38 @@
+{
+  "utc": "2026-12-07T00:53:25.647910+00:00",
+  "source": "telegram006 authorized folder",
+  "files": [
+    {
+      "name": "paper.tex",
+      "original_title": "VOL_III_C_PICARD_papers_11.tex",
+      "drive_id": "13PClozMEyyC_xAWKCMr1ifYtzJhXX0NK",
+      "bytes": 79687,
+      "sha256": "045e23ef8869573f77982bc9d25375dfd47dd3b14e98131cac9f4b3d3df91913",
+      "local_path": "/workspace/scratch/26bba572f9b0/incoming/22_picard_covers/paper.tex"
+    },
+    {
+      "name": "REFEREE_11.md",
+      "original_title": "REFEREE_11.md",
+      "drive_id": "16EDojoKr5rUSMgWFXT24ZBqlynMAe71U",
+      "bytes": 14320,
+      "sha256": "08aa60d69ca7706eafb54f9b823e24093a57bcc27383da9b1d3d963d9732f04c",
+      "local_path": "/workspace/scratch/26bba572f9b0/incoming/22_picard_covers/REFEREE_11.md"
+    },
+    {
+      "name": "DEPOSIT.md",
+      "original_title": "DEPOSIT.md",
+      "drive_id": "1auuxOQwFREBRJmXChAMQxkxck2-rkJQK",
+      "bytes": 5063,
+      "sha256": "bdd89cdea98b07f3202dcf287e5ce04ea6edbfb2f73c645a35718439e3b974e9",
+      "local_path": "/workspace/scratch/26bba572f9b0/incoming/22_picard_covers/DEPOSIT.md"
+    },
+    {
+      "name": "BUILD.md",
+      "original_title": "BUILD.md",
+      "drive_id": "1JaRE4ehH_e1c1bXD6q5MSfJH3Q9senkR",
+      "bytes": 3256,
+      "sha256": "9a8f63fbecc0d86d909bce40d1f3851c81381cc38b7f860e1cb75dd87d840aa7",
+      "local_path": "/workspace/scratch/26bba572f9b0/incoming/22_picard_covers/BUILD.md"
+    }
+  ]
+}

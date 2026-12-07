@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-07T01:24:33.080162+00:00",
+  "before": "7a28c12c0096c467a0990556db07c3700f720df7dfad70278158435fea922832",
+  "after": "3d7878f4901ac3ff7753728f0652e6ad29855d72e42b717bc7b26e1c28cbd551",
+  "edits": [
+    "Uniform ratherthanexactdifferent denominator",
+    "Explicit pi^m factor in cubicnormalform induction",
+    "Katzhenselian/completion bridge withown\u00a71.4.8locator"
+  ],
+  "validation": "Requested by noneditingreferee; root checked exact source and proof; rebuild pending finalprovenance"
+}

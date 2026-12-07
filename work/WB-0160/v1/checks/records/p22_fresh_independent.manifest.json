@@ -1,0 +1,37 @@
+{
+  "paper": "22_picard_covers",
+  "stage": "statement-led independent reconstruction frozen before target access",
+  "frozen_utc": "2026-12-07T01:41:58.327591+00:00",
+  "model_label": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime)",
+  "reconstruction": {
+    "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p22_fresh_independent.md",
+    "bytes": 154193,
+    "sha256": "6da85d1099800594cf2927597c875adcf75a2750feb21fd215500cc53c2fc3f2",
+    "mode": "0444"
+  },
+  "authorized_statement_inputs": [
+    {
+      "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p22_statement_only_input.tex",
+      "bytes": 4237,
+      "sha256": "e74d64f01b7a90c58444621043075f54d2ebd6e3e5ccca151996dd94b706410b",
+      "mode": "0444"
+    },
+    {
+      "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p22_statement_only_amendment.md",
+      "bytes": 1301,
+      "sha256": "273e35a654f1f88b0f945fae920931c2b4793c3c5645d0c3934b3186719df50e",
+      "mode": "0444"
+    }
+  ],
+  "delegated_cover_note": {
+    "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p22_cover_gate_child.md",
+    "bytes": 46858,
+    "sha256": "dd87f2ef5a0ff4b089ddd97ec1b6d4de29a3513b76e0f026abd252cc537cd49d",
+    "mode": "0444"
+  },
+  "target_content_accessed": false,
+  "comparison_authorized": false,
+  "outcome": "All three original statements and both statement-only strengthenings are reconstructed as true; exact cover bound retained.",
+  "provenance_limitation": "Initial search response was not cached before compaction; retained exact tool reference IDs are listed, but some full URLs/query metadata are not reconstructed. All later retained source blocks and delegated-child exposures are inventoried.",
+  "computational_mathematical_checks": "None executed or claimed; byte/hash and document-delimiter checks only."
+}

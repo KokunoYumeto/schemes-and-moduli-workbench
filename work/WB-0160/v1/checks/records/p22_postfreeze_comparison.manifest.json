@@ -1,0 +1,59 @@
+{
+  "record_type": "paper22 post-freeze comparison freeze",
+  "frozen_utc": "2026-12-07T02:07:48.095218+00:00",
+  "model": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime)",
+  "verdict": "PASS: all three main theorems, both strengthened forms, all target proofs, examples, and post-freeze discriminant correction; no outstanding mathematical gate",
+  "authorization_receipt_utc": "2026-12-07 01:45:25 UTC",
+  "comparison": {
+    "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p22_postfreeze_comparison.md",
+    "bytes": 55878,
+    "sha256": "847560a893b207ad61c9d8194f7c763556be58d5af15a545201dc2a29db8e973",
+    "mode": "0o444"
+  },
+  "word_count": 7573,
+  "immutable_independent_reconstruction": {
+    "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p22_fresh_independent.md",
+    "bytes": 154193,
+    "sha256": "6da85d1099800594cf2927597c875adcf75a2750feb21fd215500cc53c2fc3f2",
+    "mode": "0o444"
+  },
+  "immutable_independent_manifest": {
+    "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p22_fresh_independent.manifest.json",
+    "bytes": 1862,
+    "sha256": "2c360c4df8720497333953cfbb5e662c185ff65435fe3c39a20245252a1ca983",
+    "mode": "0o444"
+  },
+  "initial_target_sha256": "c2bd3eacb7f1cbf8ef490423e92643f726cf3ac81d9ce455f5d59da483dff884",
+  "latest_approved_target": {
+    "path": "/workspace/scratch/26bba572f9b0/audit_work/drafts/22_picard_covers/paper.tex",
+    "bytes": 95702,
+    "sha256": "578f4d6284aca0ccfe9d06fb2153c3f64c2fc83f0b7249dea1722cadb1a62be9",
+    "mode": "0o644"
+  },
+  "approved_deltas": [
+    "Kumar–Parameswaran qualitative predecessor credit and bibliography",
+    "completed-reconstruction verification-note update",
+    "four common-discriminant glyph corrections and Pappas–Rapoport bibliography ordering"
+  ],
+  "source_exposure_records": [
+    {
+      "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p22_postfreeze_source_refetch.json",
+      "bytes": 3829,
+      "sha256": "3ce50c9249d5043421a358a0d1974b4332637a6f0002e7d769cd57a4593a1d2b",
+      "mode": "0o444"
+    },
+    {
+      "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p22_postfreeze_source_targeted.json",
+      "bytes": 3334,
+      "sha256": "e8fc86e3114fc055ad492b3fb8d586675e66adf1dab28e21a0a2a1c132c71db1",
+      "mode": "0o444"
+    }
+  ],
+  "source_metadata_limitations": [
+    "Initial pre-freeze search query/full-URL metadata partly lost; disclosed in frozen Appendix A0.",
+    "One post-freeze output-truncated return lost on exec runtime replacement; exact requested URLs retained and requests repeated with metadata saved."
+  ],
+  "manuscript_edits_by_this_agent": false,
+  "mathematical_program_execution_by_this_agent": false,
+  "human_or_formal_verification_claimed": false
+}

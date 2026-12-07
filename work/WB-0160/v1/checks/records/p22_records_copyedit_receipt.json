@@ -1,0 +1,81 @@
+{
+  "utc": "2026-12-07T01:42:25.965065+00:00",
+  "scope": "Paper 22 record consolidation and copyediting only; no manuscript/source/frozen-proof/posting edits.",
+  "model": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime)",
+  "gates": {
+    "theorems_1_1_and_1_2_independent_reconstruction_and_comparison": "pending",
+    "theorem_1_3_isolated_reconstruction": "accepted by root after full proof and exposure-log reading",
+    "final_exact_hash_approval_build_visual_and_release": "pending"
+  },
+  "counts": {
+    "paper": {
+      "mathematics": 8,
+      "credit and citation": 4,
+      "presentation": 5
+    },
+    "global": {
+      "mathematics": 23,
+      "credit and citation": 24,
+      "presentation": 28
+    },
+    "paper_total": 17,
+    "global_total": 75
+  },
+  "earlier_content_preserved": {
+    "all_non_picard_covers_tsv_lines_byte_identical": true,
+    "global_report_prefix_bytes": 34119,
+    "global_report_prefix_sha256": "275a4f823128e8e3e9e9fcdd8f3bea2a0dea8958f400530e19c58600d695e4a2",
+    "earlier_decisive_steps_byte_identical": true
+  },
+  "changed_files": [
+    {
+      "path": "WAITING/papers/22_picard_covers/REVIEW.md",
+      "before_sha256": "6e4800a8fe55ef02a5461db08f95ff8e902ef735d2e28962199a549688a2e879",
+      "after_sha256": "5720d72dd433e6b3e25628b4ae502a3fca663c6ad29a4d78d25e4c7ea97148c9",
+      "bytes": 11808
+    },
+    {
+      "path": "WAITING/papers/22_picard_covers/CHANGES.md",
+      "before_sha256": "d08ee32ff58cdcc71f776585b1df1d8b3d4012f59d21bd8269f744f697dae910",
+      "after_sha256": "6c9a994f9644cb9098f2b59bd92f689e778fba29100f9c2db1ee6694e528e7dc",
+      "bytes": 6910
+    },
+    {
+      "path": "WAITING/FINDINGS.tsv",
+      "before_sha256": "0b0fac8056a082a9647bf7f6282f94ffc384e93dc5e824b424ca713c40622fab",
+      "after_sha256": "343dcb7f01c76976b7ecf8dea262c3480386b3128ae98cb00e3d803f42eb1c78",
+      "bytes": 36851
+    },
+    {
+      "path": "records/p22_working_findings.json",
+      "before_sha256": "0f3e9b37b800b34655b37398311b24332a3cf51db8b1717e17daa249e56787b3",
+      "after_sha256": "fa2650492428c2ec627ec1ba15ccacf671bc065a88b97040e98a5617f6ded98a",
+      "bytes": 14642
+    },
+    {
+      "path": "code/picard_covers/README.md",
+      "before_sha256": "1db4f2292a8c9e70e6d1df0766b59a55634c1e8bca5b3b0aec79f33f2b91bd56",
+      "after_sha256": "6f503f3878fb0d0674840c9b38a9d5e58bc9b95d023080f0944451e13eac0f43",
+      "bytes": 4260
+    },
+    {
+      "path": "AUDIT_WAITING_PAPERS_20261206_report.md",
+      "before_sha256": "9fad023d0ef4de9d0a83fdc22b2fa7870a7e4ab9679b51c1619173acf7bfd108",
+      "after_sha256": "9b3db74b96f64737536a367b52a705a63b0c50f6decab680ca2752dca93fce15",
+      "bytes": 48796
+    },
+    {
+      "path": "DECISIVE_STEPS.md",
+      "before_sha256": "226595d06028de0fcf88739c6ff9375e4c0f8f6deebe4c2fc1ffce87cd7dd525",
+      "after_sha256": "c56643e53367c427b2a70f7b3e8e4dbe5650b235cf6908f70cfe8274185dfe92",
+      "bytes": 26836
+    },
+    {
+      "path": "records/p22_method_record.md",
+      "before_sha256": null,
+      "after_sha256": "d2356a104487995f4c0766d670868b2941d75769540626a3da529e16eeb26b06",
+      "bytes": 12395
+    }
+  ],
+  "format_validation": "Math delimiters/macros and Markdown table column counts checked; no control characters remain in revised prose."
+}

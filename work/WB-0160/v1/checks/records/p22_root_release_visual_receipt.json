@@ -1,0 +1,89 @@
+{
+  "pdf_sha256": "fb0a0f437eec561be3485972640878bdf828bb8c0d147edec190c50d2a2c7c6f",
+  "scale": 1.3,
+  "pages": [
+    {
+      "page": 1,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_root_release_visual/p01.png",
+      "sha256": "22f4c816086c2b2b58da4d1e1fa38fb3668eafc7c29bcff58b3bab1c333004c2"
+    },
+    {
+      "page": 2,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_root_release_visual/p02.png",
+      "sha256": "077dffa70de3a14d19d134bae8bc70e02cf6c4b4e18184c70efac30f7d33d54f"
+    },
+    {
+      "page": 3,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_root_release_visual/p03.png",
+      "sha256": "21776a0939622c8b34eb92dad98ce4b2ff0d4b453b7ca1d4fa0625c93dd9214f"
+    },
+    {
+      "page": 4,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_root_release_visual/p04.png",
+      "sha256": "66208eb4266f013713d9e0bf3ccee17b2ea019123ba54c101a313e188afe7b79"
+    },
+    {
+      "page": 5,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_root_release_visual/p05.png",
+      "sha256": "d0b9b69a77c92185c5c5204701363ce4858cfddd39f092e1543a1f884970c674"
+    },
+    {
+      "page": 6,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_root_release_visual/p06.png",
+      "sha256": "239f9a15723aa60497e00aa17c5b78a2bc11ded8fb5ee46d547960d4f669ada0"
+    },
+    {
+      "page": 7,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_root_release_visual/p07.png",
+      "sha256": "fe383f2d75dbf5003e0eba37de61c28d3ee88b3ee124e79583da76b1915c6fd4"
+    },
+    {
+      "page": 8,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_root_release_visual/p08.png",
+      "sha256": "7ffb42ec6b1581b39aef8fe380e34ea1b1abcc25c79600ba30cacf3378f463c3"
+    },
+    {
+      "page": 9,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_root_release_visual/p09.png",
+      "sha256": "a5c76ea66afe4951191f9e97ea6e24c22f71d43c25f6539710fb68b616756afe"
+    },
+    {
+      "page": 10,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_root_release_visual/p10.png",
+      "sha256": "6816ceade84338013853995e8ab8078ec35d51fa10a196fe859038244365c918"
+    },
+    {
+      "page": 11,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_root_release_visual/p11.png",
+      "sha256": "e47324d8aad20615b1cad5b4e67dc75a8dd54c17f4a82b03def83b4510bbc8a0"
+    },
+    {
+      "page": 12,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_root_release_visual/p12.png",
+      "sha256": "e0c52017d1ef06d7a0cba29dc807360ffefe05e8df74199a3712ed4c4bf40e2d"
+    },
+    {
+      "page": 13,
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_root_release_visual/p13.png",
+      "sha256": "73a64e804cdfc11a26505eaec3d05c4c8838bfb3c602a34f17f9f0a50982ce65"
+    }
+  ],
+  "status": "PASS: root actually viewed every listed complete page image in returned image tool outputs",
+  "viewed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "completed_utc": "2026-12-07T02:08:01.110204+00:00",
+  "observations": "Pages 1\u201313 all inspected at 1.3x. Title/abstract/provenance footnote, all three full main statements, new qualitative-credit paragraph, proof overview, lattices, jets, resolution, finite complexes and component count are readable. No clipped text, overlap, missing glyph, incorrect running header or broken citation/reference seen. Source/PDF mathematical validation is separately recorded."
+}

@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-07T02:21:08.721114+00:00",
+  "removed": [
+    {
+      "path": "tmp/p22_root_visual",
+      "png_files": 13,
+      "bytes": 2344685,
+      "scope": "This task generated rasters; approved final visual receipts/PDFs and immutable checkpoint retained."
+    },
+    {
+      "path": "tmp/p22_root_release_visual",
+      "png_files": 13,
+      "bytes": 2344685,
+      "scope": "This task generated rasters; approved final visual receipts/PDFs and immutable checkpoint retained."
+    },
+    {
+      "path": "tmp/pdfs/p22_referee_final_corrected",
+      "png_files": 13,
+      "bytes": 5588308,
+      "scope": "This task generated rasters; approved final visual receipts/PDFs and immutable checkpoint retained."
+    }
+  ],
+  "reason": "Reclaim reproducible completed-paper visual caches for paper06 computations; no source/checkpoint/proof/input deleted."
+}

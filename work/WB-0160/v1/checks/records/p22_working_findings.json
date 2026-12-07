@@ -1,0 +1,158 @@
+{
+  "utc": "2026-12-07T02:14:11.028660+00:00",
+  "status": "posting-ready; all mathematical, reconstruction/comparison, referee, build, visual and assembly gates closed",
+  "findings": [
+    {
+      "paper": "picard_covers",
+      "location": "M01: Theorems 1.1–1.2, boundary hypothesis",
+      "kind": "mathematics",
+      "what_was_wrong": "The nonempty-boundary hypothesis was unnecessary. The original statements were true.",
+      "correction": "Allow P to be empty. Choose one point z, restrict along the surjection π₁(X∖{z}) → π₁(X), and prescribe the trivial complete local type, including the field character. The resulting injection on conjugacy classes increases the complexity from 1+g to 2+g ≤ 2(1+g), which is absorbed in the constant.",
+      "how_checked": "Root and the nonediting referee separately checked the surjection, the injection on conjugacy classes, and constant absorption, and reviewed the inserted proof. The argument reduces to the affine case; it does not assert affine H² vanishing on a proper curve."
+    },
+    {
+      "paper": "picard_covers",
+      "location": "M02: Theorem 1.3 and Example 9.2, connectedness",
+      "kind": "mathematics",
+      "what_was_wrong": "Connectedness of the smooth cover source was unused. The original statement was true.",
+      "correction": "Allow a possibly disconnected smooth projective source of total degree n over a connected base. Count arbitrary permutation actions, normalize in products of function fields, and apply patching componentwise. For genus zero and D=0, there is exactly one degree-n class: n disjoint identity covers.",
+      "how_checked": "Root and referee checked the strengthening. Root accepted the complete frozen, isolated cover reconstruction after reading its full argument and exposure log; that reconstruction includes the disconnected case."
+    },
+    {
+      "paper": "picard_covers",
+      "location": "M03: de Jong–Katz, Lemmas 4.4–4.5, pp. 6–7",
+      "kind": "mathematics",
+      "what_was_wrong": "The external finite-flat discriminant-map assertion and arbitrary-discriminant lifting assertion fail for a tame cubic of degree 3 in characteristic 2.",
+      "correction": "The new proposition proves the obstruction for D=t(t+2), the exact cubic criterion b₁∈4W and b₀−b₁²/4∈8W for b₀,b₁∈2W, and a sufficient repair when p exceeds each local factor degree. The criterion allows a finite DVR extension. These results refute the local fitting assertions, not the global statement of Proposition 4.2. The manuscript lifts fixed local algebras and uses their resulting discriminants.",
+      "how_checked": "Root and referee independently checked arbitrary-power-series normalization and both repairs. A definition-based program constructs multiplication by s, computes the trace Gram determinant −4a₁³−27(a₀−t)², and verifies the characteristic-2 degeneracy and forced a₀=−1. Its isolated rerun matches the recorded output. The general proofs are mathematical arguments, not consequences of the finite program."
+    },
+    {
+      "paper": "picard_covers",
+      "location": "M04: de Jong–Katz, Proposition 4.2/Lemma 4.4, pp. 5–6, source formulas",
+      "kind": "mathematics",
+      "what_was_wrong": "The external proof reverses the tangent-complex and representing-ring arrows, and labels the tame-factor discriminant by the whole discriminant D.",
+      "correction": "Read T_Y → h* T_{P¹}, W[[b]] → W[[a]], and D_t for the tame part, with D_w already accounting for the wild part. These typographical corrections do not repair the substantive failure of Lemmas 4.4–4.5.",
+      "how_checked": "The primary DVI was converted, and root and referee viewed pp. 5–6. They checked functor variance, the local derivative, and the product discriminant. The manuscript does not use the erroneous formulas."
+    },
+    {
+      "paper": "picard_covers",
+      "location": "M05: Crainic (2004), version 1, pp. 3–4",
+      "kind": "mathematics",
+      "what_was_wrong": "The external proof prints bhAb instead of bhAh, z∈M instead of z∈L, and A(1−hδ)=1 instead of A(1−hδ)=δ.",
+      "correction": "Use bhAh at the p. 3 step, z∈L before equation (9), and A(1−hδ)=δ. The p. 2 zero-factor placement is not counted as a false identity: both placements vanish under the stated hypotheses. The perturbation theorem remains applicable.",
+      "how_checked": "Root and referee read the complete nearest proof in §§2.1–2.4 and 3.2 and viewed the primary images. An exact rational 2×2 special deformation retract gives A=b/2, rejects the two false matrix identities, and passes the repaired identities. Its isolated rerun matches the recorded output."
+    },
+    {
+      "paper": "picard_covers",
+      "location": "M06: Stacks Tags 02HT and 09EJ, source proof text",
+      "kind": "mathematics",
+      "what_was_wrong": "The second cotangent display in 02HT indexes the free generators by m instead of n. The 09EJ proof says that B is finite over A where the completion of A is required, and omits the completion on the base field in the separability phrase.",
+      "correction": "Use n in the cotangent display, B finite over Â, and M/K̂ separable in the proof. The lemma statements remain valid. Tags 09EJ and 0EXQ are audit-only here; the manuscript states the henselian/completed-field bridge with Katz §1.4.8.",
+      "how_checked": "Root read both complete proofs. For 02HT, differentiating x² over F₃ and then setting x=0 gives a free cotangent module of rank 2, whereas the printed index gives rank 1. For 09EJ, A=F₂[t]_(t), M=K̂, and θ=0 give B=F₂[[t]], which is uncountable and hence not finite over countable A. The referee separately checked the completion reading."
+    },
+    {
+      "paper": "picard_covers",
+      "location": "M07: Pappas–Rapoport (2009), arXiv version 1, Proposition 2.2 proof, p. 8",
+      "kind": "mathematics",
+      "what_was_wrong": "After defining H⁻¹=g⁻¹Aφ(g)A⁻¹, two sentences in the external proof switch to gAφ(g)⁻¹ while keeping H fixed.",
+      "correction": "Retain the expression g⁻¹Aφ(g). The proposition and its intended contraction argument are unaffected.",
+      "how_checked": "Root, source worker, and referee checked the primary proof; the p. 8 image was inspected. In F₂[u]/(u⁸), with p=2, A=1 and g=1+u, the printed switch changes the expression at u². The exact control was read and independently rerun from an isolated directory."
+    },
+    {
+      "paper": "picard_covers",
+      "location": "M08: Viehmann–Wedhorn (2025), version 1, Theorem 6.31 proof before (6.4.1); audit-only source",
+      "kind": "mathematics",
+      "what_was_wrong": "For b′=h₁bh₂ and g⁻¹b₀φ(g)=b, the external background proof gives the incorrect second factor φ(gh₂g⁻¹)⁻¹ in the displayed expression for gb′φ(g)⁻¹.",
+      "correction": "The second factor is φ(g)h₂φ(g)⁻¹. The required congruence-coset containment survives because coefficient Frobenius preserves K_N. Neither Theorem 6.31 nor Corollary 6.32 is refuted. This source is not an input to the manuscript proofs.",
+      "how_checked": "Root and a separate source worker read the current primary HTML and checked the version. In G_m over F₂[z]/(z⁷), with N=2, g=b=b₀=h₁=1 and h₂=1+z², the left side is 1+z² while the printed right side is 1+z²+z⁴+z⁶; the corrected identity passes. The audit-only supplement has a clean isolated rerun receipt. External cutoff inputs and separate orientation conventions are not claimed to have been re-proved."
+    },
+    {
+      "paper": "picard_covers",
+      "location": "M09: Kumar–Parameswaran, arXiv v1, Theorem 2.20, printed p. 5",
+      "kind": "mathematics",
+      "what_was_wrong": "The external orbifold Riemann–Hurwitz display has d(2g(X,P)−1), contradicting the identity map with trivial branch data. This is a v1 source finding; the published 2019 formula was not compared.",
+      "correction": "Replace −1 by −2 for finite separable covers. The corrected formula is 2g(Y,Q)−2=d(2g(X,P)−2)+deg D. Different transitivity in the two local towers, the definitions of orbifold genus and ramification divisor, and ordinary Riemann–Hurwitz give a complete direct proof in records/p22_kumar_parameswaran_verification.md.",
+      "how_checked": "Root, source worker and nonediting referee independently read the complete nearest argument and actually viewed printed p. 5. The identity of P1 with trivial data gives −2=−1 for the printed formula and −2=−2 for the correction. Corollary 2.39 and the manuscript counting proofs do not use the faulty display."
+    },
+    {
+      "paper": "picard_covers",
+      "location": "C01: Introduction, Luo (2026), version 2, locator and scope",
+      "kind": "credit and citation",
+      "what_was_wrong": "The pinned version has Remark 1.2 and Theorem 1.3, rather than the cited Theorem 1.2. The comparison also omitted the odd coefficient-characteristic hypothesis.",
+      "correction": "Cite Theorem 1.3 and state its scope: odd coefficient characteristic different from the finite ground-field characteristic, semisimple geometric representations, and algebraically closed discrete coefficients.",
+      "how_checked": "Root read the primary introduction, and the source worker read the entire Section 2 proof. Its imported upstream finiteness theorem was not re-audited. No implication for the manuscript’s defining-characteristic finite-coefficient count is claimed."
+    },
+    {
+      "paper": "picard_covers",
+      "location": "C02: Introduction, the p-group-image special case",
+      "kind": "credit and citation",
+      "what_was_wrong": "The credit and novelty discussion omitted Harbater’s exact local-to-global p-group count, as stated and reproved by Katz.",
+      "correction": "Credit Katz, Theorem 2.1.4 and §§2.2–2.4, with Harbater’s attribution. State the deduction q^(|P|r²+γr(r−1)/2) ≤ q^((|P|+g/2)r²), where γ is the p-rank, and cite Katz §1.4.8 for the henselian/completed-field bridge. Conjugation into one fixed Sylow subgroup introduces no additional subgroup-counting factor.",
+      "how_checked": "Root, source worker, and referee read the complete nearest proof and checked actual local homomorphisms, local conjugacy choices, and Sylow accounting. They also checked the empty-boundary case through the free pro-p quotient. Harbater’s original article was identified bibliographically, not independently read. The p-group case does not prove the unrestricted finite-image theorems."
+    },
+    {
+      "paper": "picard_covers",
+      "location": "C03: Lemma 3.2 and its proof outline",
+      "kind": "credit and citation",
+      "what_was_wrong": "The closest published Frobenius-contraction method was not credited.",
+      "correction": "Cite Pappas–Rapoport, Proposition 2.2 and Lemma 2.3. Retain the manuscript’s short proof for absolute Frobenius, two-object cyclic comparisons, prescribed retained jets, and the one-sided inverse-pole bound.",
+      "how_checked": "Root, source worker, and referee read the complete primary nearest proof. They distinguished its depth improvement κ↦pκ−2m from the manuscript’s j↦pj−c and documented the coefficient-Frobenius conventions and the intermediate orientation error."
+    },
+    {
+      "paper": "picard_covers",
+      "location": "C04: Cover method and independent-proof context",
+      "kind": "credit and citation",
+      "what_was_wrong": "The published non-Galois local-to-global theorem directly relevant to the chosen completed local lifts was not identified.",
+      "correction": "Credit Saïdi (2004), Proposition 1.6, for existence of a global cover over a proper flat base with the chosen completed local covers. Retain the manuscript’s explicit finite-algebra compatibility argument for the common discriminant. The source’s uniqueness wording is not used.",
+      "how_checked": "Root, source worker, and isolated cover reconstructor read the published Proposition 1.6 and its whole proof on pp. 111–112, together with the §1 patching setup and Proposition 1.2 on p. 110. No lifting of a prescribed local Galois action is asserted."
+    },
+    {
+      "paper": "picard_covers",
+      "location": "C05: Introduction, qualitative finite-target finiteness",
+      "kind": "credit and citation",
+      "what_was_wrong": "The introduction did not identify qualitative finiteness already implied by Kumar–Parameswaran’s finite-generation theorem for formal-orbifold fundamental groups.",
+      "correction": "Cite Definition 2.6(3) and Corollary 2.39 in arXiv1512.03235v1. Prescribed local kernel fields define branch data; the representation factors through its finitely generated profinite group. The resulting finite |H|^d count does not give the uniform quadratic rank exponents. The published bibliography is identified separately from the pinned preprint numbering.",
+      "how_checked": "Root and source worker read the complete finite-generation chain through Proposition 2.30 and Corollary 2.39. The nonediting referee independently read that chain and approved the exact new paragraph before insertion. The deduction also covers fixed semilinear targets; no uniform generator bound is inferred."
+    },
+    {
+      "paper": "picard_covers",
+      "location": "P01: Title",
+      "kind": "presentation",
+      "what_was_wrong": "The intake title listed counting topics without stating the main quantitative result.",
+      "correction": "Use “Fixed local types give quadratic rank exponents for curve representations.” Retain explicit credit for the cover strategy in the abstract and introduction.",
+      "how_checked": "The nonediting referee supports the result-focused title and attribution. “Quadratic rank exponents” describes the exponent in an exponential count; it does not claim that the count itself is quadratic."
+    },
+    {
+      "paper": "picard_covers",
+      "location": "P02: Abstract",
+      "kind": "presentation",
+      "what_was_wrong": "The intake abstract exceeded the requested length and repeated the cover method.",
+      "correction": "Use the 182-word abstract stating both numerical bounds, their scope, the cubic source obstruction, and truthful AI/no-human provenance.",
+      "how_checked": "The whitespace-delimited count and the three-pass candidate build were recorded, and the referee read the abstract. The candidate PDF predates the later precision edits and Saïdi citation; it is not the final PDF."
+    },
+    {
+      "paper": "picard_covers",
+      "location": "P03: Title footnote",
+      "kind": "presentation",
+      "what_was_wrong": "The required AI/no-human/CC0 provenance was not present as a title footnote.",
+      "correction": "Add a title footnote giving the actual model and mode, noting that the runtime does not expose the reasoning-effort setting, describing separate AI checks, and stating no human verification and CC0.",
+      "how_checked": "The source was checked. The three-pass candidate build has no final undefined-reference, undefined-citation, rerun, or overfull-box warnings. No final PDF or visual approval is implied."
+    },
+    {
+      "paper": "picard_covers",
+      "location": "P04: Long proofs",
+      "kind": "presentation",
+      "what_was_wrong": "Many long proofs began without a motivating outline or precise method credit.",
+      "correction": "Add an outline to each of the 20 inherited proofs and to the new source-correction proof, giving 21 proof outlines.",
+      "how_checked": "The nonediting referee read all 21 outlines against their proofs. The lattice outline was corrected to describe a uniform denominator bound, without suggesting a sharp bound for every representation."
+    },
+    {
+      "paper": "picard_covers",
+      "location": "P05: Closing method note and final glyph/reference presentation",
+      "kind": "presentation",
+      "what_was_wrong": "Historical partial checks needed separation from the complete current audit. Final image inspection also found four calligraphic-Delta commands rendering as dots and a bibliography-order defect.",
+      "correction": "Preserve historical partial scope; record the completed frozen statement-led reconstructions, full comparisons, public-source exposures and metadata limits. Replace four malformed discriminant glyphs by plain Delta and alphabetize Pappas–Rapoport after Mondal. State no human or proof-assistant verification.",
+      "how_checked": "Root read complete frozen proof and comparison; nonediting referee separately checked the whole paper, complete mathematical reconstruction and all final deltas. Three clean passes and actual coverage of all26pages confirm the final rendering. Exact final source/PDF approved; all release gates closed."
+    }
+  ]
+}

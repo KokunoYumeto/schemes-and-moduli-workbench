@@ -1,0 +1,786 @@
+{
+  "paper": "22_picard_covers",
+  "completed_utc": "2026-12-07T01:36:59.147532+00:00",
+  "writer": "/root/p22_sources; GPT-6 Astra (ChatGPT Pro mode; reasoning effort not exposed)",
+  "scope": "Authorized append of ten current-manuscript and six audit-only source-use records. The working manuscript was read for its citation snapshot but was not edited. No release gate was edited and no frozen reconstruction was opened.",
+  "before": {
+    "LITERATURE.tsv": {
+      "bytes": 82522,
+      "sha256": "887389d36394d799f5fa8a910113710cacaa4aade6f4da361572d3bfcae18e4c"
+    },
+    "LITERATURE.md": {
+      "bytes": 20072,
+      "sha256": "a12e1742c152b93dedb31b7ffba1a7733e18c54e6c47ac9f5a067082726c69dc"
+    },
+    "AUDIT_WAITING_PAPERS_20261206_references.bib": {
+      "bytes": 122570,
+      "sha256": "cb0c21679ce2ab5f39d45bc61f66d5fa2e8cc4272725546c4a292a7d6874da44"
+    },
+    "HOW_THE_RUN_WORKED.md": {
+      "bytes": 7997,
+      "sha256": "cda7f996052fc5121330cb838f2bd8da5f31d3c6ff6eeb87f20018d223afda91"
+    },
+    "records/HOW_THE_RUN_WORKED.md": {
+      "bytes": 8428,
+      "sha256": "232904b601bb77a5cb3574b9a7b7bfcc41ad0f1e0b3d1cf0eea17be43bbf9628"
+    }
+  },
+  "after": {
+    "LITERATURE.tsv": {
+      "bytes": 99262,
+      "sha256": "a7d8fd510ca936c6d5e6c67023f6994d528ce884d6fe10206d5bc661619675e7"
+    },
+    "LITERATURE.md": {
+      "bytes": 28767,
+      "sha256": "3e6a723fdbf6cab98a3e92541e29c5ca3266ff765c39e3a50e796597fd88ae9b"
+    },
+    "AUDIT_WAITING_PAPERS_20261206_references.bib": {
+      "bytes": 142743,
+      "sha256": "22408d6824d5d79ca1966b8fa928b1b43794a87bda4783df12b5564e0b243dd0"
+    },
+    "HOW_THE_RUN_WORKED.md": {
+      "bytes": 12014,
+      "sha256": "2c87ed5c3689efff4375bf080262e434240dd3d58329474fc272fa87df53a200"
+    },
+    "records/HOW_THE_RUN_WORKED.md": {
+      "bytes": 12445,
+      "sha256": "01d493bf97e78db095c3a80155722a7b918ea7eee89aeef253f1915ed68583e0"
+    }
+  },
+  "append_hashes": {
+    "LITERATURE.tsv": {
+      "bytes": 16740,
+      "sha256": "f1707c3b07263024a375ebea53d127a45f722c65b8d74d4d06e92b730caf306e"
+    },
+    "LITERATURE.md": {
+      "bytes": 8695,
+      "sha256": "c77b442b0d35fab9969975e4be3995d10aa695091a982357430625a9aa8da8d4"
+    },
+    "AUDIT_WAITING_PAPERS_20261206_references.bib": {
+      "bytes": 20173,
+      "sha256": "5bbc980de50e5fbc3d45a1ed79095261cf8fd3bd911341d3bba30b6eaecee573"
+    },
+    "HOW_THE_RUN_WORKED.md": {
+      "bytes": 4017,
+      "sha256": "9762a7c8a64b2d359e624bb50c51f0c4c0d3654e094cf5748646fcb8080ddaa4"
+    },
+    "records/HOW_THE_RUN_WORKED.md": {
+      "bytes": 4017,
+      "sha256": "9762a7c8a64b2d359e624bb50c51f0c4c0d3654e094cf5748646fcb8080ddaa4"
+    }
+  },
+  "prefix_preservation": {
+    "LITERATURE.tsv": true,
+    "LITERATURE.md": true,
+    "AUDIT_WAITING_PAPERS_20261206_references.bib": true,
+    "HOW_THE_RUN_WORKED.md": true,
+    "records/HOW_THE_RUN_WORKED.md": true
+  },
+  "previous_consolidation": {
+    "path": "records/p05_literature_consolidation.json",
+    "bytes": 31031,
+    "sha256": "f348c4cb01a6c6b8a3817d772d36048dcb35d611a2f23d1fe93004ca603b18d7"
+  },
+  "counts": {
+    "bib_entries_before": 146,
+    "bib_entries_after": 162,
+    "tsv_rows_before": 145,
+    "tsv_rows_after": 161,
+    "normalized_distinct_works_before": 135,
+    "normalized_distinct_works_after": 149,
+    "manuscript_used_global_keys_after": 131,
+    "audit_only_keys_after": 31,
+    "normalized_cited_works_after": 118,
+    "normalized_audit_only_works_after": 31,
+    "paper22_original_used_keys": 7,
+    "paper22_original_citation_occurrences": 21,
+    "paper22_current_used_keys": 10,
+    "paper22_current_citation_occurrences": 28,
+    "paper22_added_bibkeys": 16,
+    "paper22_added_normalized_works": 14
+  },
+  "normalization_basis": "Previous verified total 135 normalized works. SGA1 is the same work as SGAOneSurface; Stacks is the same work as stacks and the existing tag aliases. The remaining fourteen entries have distinct work identifiers and titles from the earlier ledger. No existing row or key was merged, deleted or modified.",
+  "normalized_work_aliases": {
+    "picard-sga1": "SGAOneSurface",
+    "picard-stacks": "stacks"
+  },
+  "new_key_mapping": {
+    "Crainic": "picard-crainic2004",
+    "deJongKatz": "picard-dejong-katz-curves",
+    "SGA1": "picard-sga1",
+    "Luo": "picard-luo2026",
+    "Milne": "picard-milne-lec2013",
+    "Mondal": "picard-mondal2021",
+    "Stacks": "picard-stacks",
+    "Katz": "picard-katz1986",
+    "PappasRapoport": "picard-pappas-rapoport2009",
+    "Saidi": "picard-saidi2004"
+  },
+  "audit_only_keys": [
+    "picard-hjelle2025",
+    "picard-viehmann-wedhorn2025",
+    "picard-hiranouchi2017",
+    "picard-esnault-kerz2012",
+    "picard-litt2018",
+    "picard-harbater1980"
+  ],
+  "changed_keys": [
+    "picard-crainic2004",
+    "picard-dejong-katz-curves",
+    "picard-sga1",
+    "picard-luo2026",
+    "picard-milne-lec2013",
+    "picard-mondal2021",
+    "picard-stacks",
+    "picard-katz1986",
+    "picard-pappas-rapoport2009",
+    "picard-saidi2004",
+    "picard-hjelle2025",
+    "picard-viehmann-wedhorn2025",
+    "picard-hiranouchi2017",
+    "picard-esnault-kerz2012",
+    "picard-litt2018",
+    "picard-harbater1980"
+  ],
+  "removed_keys": [],
+  "modified_existing_keys": [],
+  "draft_snapshot": {
+    "path": "drafts/22_picard_covers/paper.tex",
+    "bytes": 94513,
+    "sha256": "c2bd3eacb7f1cbf8ef490423e92643f726cf3ac81d9ce455f5d59da483dff884",
+    "used_keys": [
+      "Crainic",
+      "Katz",
+      "Luo",
+      "Milne",
+      "Mondal",
+      "PappasRapoport",
+      "SGA1",
+      "Saidi",
+      "Stacks",
+      "deJongKatz"
+    ],
+    "bibliography_keys": [
+      "Crainic",
+      "deJongKatz",
+      "SGA1",
+      "Katz",
+      "PappasRapoport",
+      "Luo",
+      "Milne",
+      "Mondal",
+      "Saidi",
+      "Stacks"
+    ],
+    "citation_key_occurrences": [
+      {
+        "key": "Katz",
+        "line": 89,
+        "command": "\\citet[Theorem~2.1.4 and \\S\\S2.2--2.4]{Katz}"
+      },
+      {
+        "key": "deJongKatz",
+        "line": 95,
+        "command": "\\citet[Proposition~4.2]{deJongKatz}"
+      },
+      {
+        "key": "Saidi",
+        "line": 97,
+        "command": "\\citet[Proposition~1.6]{Saidi}"
+      },
+      {
+        "key": "PappasRapoport",
+        "line": 99,
+        "command": "\\citet[Proposition~2.2 and Lemma~2.3]{PappasRapoport}"
+      },
+      {
+        "key": "Crainic",
+        "line": 99,
+        "command": "\\citep[\\S\\S2.1--2.4, 3.2]{Crainic}"
+      },
+      {
+        "key": "Mondal",
+        "line": 99,
+        "command": "\\citep[Corollary~VIII.3]{Mondal}"
+      },
+      {
+        "key": "Luo",
+        "line": 101,
+        "command": "\\citet[Theorem~1.3]{Luo}"
+      },
+      {
+        "key": "Stacks",
+        "line": 134,
+        "command": "\\citep[\\S49.8, Lemmas~49.8.2--3, Tag~0BW0]{Stacks}"
+      },
+      {
+        "key": "PappasRapoport",
+        "line": 170,
+        "command": "\\citet[Proposition~2.2 and Lemma~2.3]{PappasRapoport}"
+      },
+      {
+        "key": "Crainic",
+        "line": 293,
+        "command": "\\citep[\\S\\S2.1--2.4, 3.2]{Crainic}"
+      },
+      {
+        "key": "Crainic",
+        "line": 325,
+        "command": "\\citet[\\S\\S2.1--2.4, 3.2]{Crainic}"
+      },
+      {
+        "key": "Stacks",
+        "line": 384,
+        "command": "\\citep[Proposition~99.3.10, Tag~08K6]{Stacks}"
+      },
+      {
+        "key": "Stacks",
+        "line": 386,
+        "command": "\\citep[Lemma~58.8.3, Tag~0BQB]{Stacks}"
+      },
+      {
+        "key": "Stacks",
+        "line": 392,
+        "command": "\\citep[Tag~02HT; see also Tags~02HM, 00UR]{Stacks}"
+      },
+      {
+        "key": "Mondal",
+        "line": 410,
+        "command": "\\citep[Corollary~VIII.3]{Mondal}"
+      },
+      {
+        "key": "Milne",
+        "line": 446,
+        "command": "\\citep[Theorem~14.9]{Milne}"
+      },
+      {
+        "key": "Stacks",
+        "line": 446,
+        "command": "\\citep[Lemma~59.69.3, Tag~03RR]{Stacks}"
+      },
+      {
+        "key": "Milne",
+        "line": 452,
+        "command": "\\citep[Theorem~14.9 and Remark~14.10]{Milne}"
+      },
+      {
+        "key": "Stacks",
+        "line": 503,
+        "command": "\\citet[\\S49.12, especially Example~49.12.5, Tag~0BWB]{Stacks}"
+      },
+      {
+        "key": "SGA1",
+        "line": 645,
+        "command": "\\citep[Expos\\'e~XIII, Corollary~2.12 and its characteristic-zero proof]{SGA1}"
+      },
+      {
+        "key": "deJongKatz",
+        "line": 662,
+        "command": "\\citet[Lemma~4.4]{deJongKatz}"
+      },
+      {
+        "key": "Stacks",
+        "line": 730,
+        "command": "\\citep[Theorem~15.92.16, Tag~0BP2; Lemmas~15.92.18--19 in Tag~0BNI]{Stacks}"
+      },
+      {
+        "key": "SGA1",
+        "line": 743,
+        "command": "\\citep[Expos\\'e~III, Corollary~7.4]{SGA1}"
+      },
+      {
+        "key": "Stacks",
+        "line": 743,
+        "command": "\\citet[Tags~0DZQ and 0DZT]{Stacks}"
+      },
+      {
+        "key": "Stacks",
+        "line": 748,
+        "command": "\\citep[Lemma~58.8.3, Tag~0BQB]{Stacks}"
+      },
+      {
+        "key": "Stacks",
+        "line": 754,
+        "command": "\\citep[Lemma~30.28.2, Tag~09ZT]{Stacks}"
+      },
+      {
+        "key": "Stacks",
+        "line": 796,
+        "command": "\\citep[Lemma~59.69.1, Tag~03RQ]{Stacks}"
+      },
+      {
+        "key": "Saidi",
+        "line": 818,
+        "command": "\\citet[Proposition~1.6]{Saidi}"
+      }
+    ],
+    "role_status": "Ten keys actually cited in this working snapshot, including Saidi twice; Hjelle and Viehmann-Wedhorn are audit-only. This is not a release approval."
+  },
+  "sources": [
+    {
+      "key": "picard-crainic2004",
+      "local": "Crainic",
+      "kind": "misc",
+      "author": "Crainic, Marius",
+      "title": "On the perturbation lemma, and deformations",
+      "year": "2004",
+      "url": "https://arxiv.org/pdf/math/0403266v1",
+      "note": "Primary arXiv v1, Sections 2.1--2.4 and 3.2, pp. 1--4, including complete nearest proofs; Section 3.1 also read. Root and nonediting referee checked the terminating homological-perturbation input. Printed intermediate identities contain the ordered-factor/sign slips documented in records/p22_referee_source_receipt.json and the associated exact controls; the applicable perturbation statement survives with corrected computations. The target supplies its own finite-series and polynomial-degree argument. No claim to audit the rest of the paper.",
+      "fields": {
+        "eprint": "math/0403266",
+        "archivePrefix": "arXiv",
+        "version": "v1"
+      },
+      "role": "manuscript-used",
+      "verification": "verified at stated locator/scope; no whole-work audit",
+      "normalized_work": "picard-crainic2004",
+      "readers": [
+        "root",
+        "nonediting referee"
+      ]
+    },
+    {
+      "key": "picard-dejong-katz-curves",
+      "local": "deJongKatz",
+      "kind": "misc",
+      "author": "de Jong, A. Johan and Katz, Nicholas M.",
+      "title": "Counting the number of curves over a finite field",
+      "year": "n.d.",
+      "url": "https://www.math.columbia.edu/~dejong/papers/curves.dvi",
+      "note": "Unpublished manuscript; the author's listing dates it approximately 1998--2000. Section 4.1, entire Proposition 4.2 proof pp. 4--6, and Section 4.3/Lemmas 4.4--4.5 with their proofs pp. 6--7 read in a local conversion of the primary DVI. Prior characteristic-zero lifting-and-counting strategy and stated fixed-discriminant/complete-wild-factor proposition are credited. Root and referee found Lemma 4.4's finite-flat discriminant assertion and Lemma 4.5's arbitrary prescribed-discriminant lifting false in residue characteristic 2 and tame degree 3. Thus Proposition 4.2's written general proof is not certified. The target instead fixes complete local algebras and proves compatible lifting; no disproof of the global Proposition 4.2 conclusion is claimed.",
+      "fields": {
+        "howpublished": "Unpublished manuscript, circa 1998--2000"
+      },
+      "role": "manuscript-used",
+      "verification": "verified statement/strategy and source defect; general written proof not verified",
+      "normalized_work": "picard-dejong-katz-curves",
+      "readers": [
+        "root",
+        "nonediting referee"
+      ]
+    },
+    {
+      "key": "picard-sga1",
+      "local": "SGA1",
+      "kind": "book",
+      "author": "Grothendieck, Alexander and others",
+      "title": "Rev\\^etements \\'etales et groupe fondamental ({SGA} 1)",
+      "year": "2003",
+      "url": "https://arxiv.org/pdf/math/0206203v2",
+      "note": "Corrected reissue of the 1971 Lecture Notes in Mathematics 224 volume; same normalized work as SGAOneSurface, with paper22 locators. Expose III Sections 4.1--4.2 p. 58, 6.1--6.10 and 7.1--7.4 pp. 64--70, including the complete nearest smooth-curve lifting proof; Expose XIII Corollary 2.12 and full characteristic-zero proof pp. 290--292, with Section 2.11 context. These support the smooth proper lift and characteristic-zero fundamental-group presentation. No entire-volume proof audit.",
+      "fields": {
+        "series": "Documents Math\\'ematiques",
+        "volume": "3",
+        "publisher": "Soci\\'et\\'e Math\\'ematique de France",
+        "origdate": "1971",
+        "related": "SGAOneSurface",
+        "relatedtype": "same-work"
+      },
+      "role": "manuscript-used",
+      "verification": "verified at stated locator/scope; no whole-work audit",
+      "normalized_work": "SGAOneSurface",
+      "readers": [
+        "root",
+        "nonediting referee"
+      ]
+    },
+    {
+      "key": "picard-luo2026",
+      "local": "Luo",
+      "kind": "misc",
+      "author": "Luo, Yufan",
+      "title": "On the finiteness of geometric representations for varieties over finite fields",
+      "year": "2026",
+      "url": "https://arxiv.org/pdf/2606.31341v2",
+      "note": "Version 2, 7 July 2026; still latest listed at the bounded 7 December UTC check. The exact curve result is Theorem 1.3, not the incoming Theorem 1.2: item 1.2 is a remark. Theorem 1.3 concerns odd coefficient characteristic different from the finite ground-field characteristic, semisimple geometric representations over a discrete algebraic closure, and bounded ramification. Theorem 1.3 and its complete Section 2 proof pp. 4--5 were read, including Theorem 2.1 and Lemma 2.2; its imported global-function-field finiteness theorem was not re-proved. It is context, not a proof premise for the target defining-characteristic quadratic-rank count over an algebraically closed base.",
+      "fields": {
+        "eprint": "2606.31341",
+        "archivePrefix": "arXiv",
+        "version": "v2",
+        "date": "2026-07-07"
+      },
+      "role": "manuscript-used",
+      "verification": "verified at stated locator/scope; no whole-work audit",
+      "normalized_work": "picard-luo2026",
+      "readers": [
+        "source worker",
+        "root"
+      ]
+    },
+    {
+      "key": "picard-milne-lec2013",
+      "local": "Milne",
+      "kind": "misc",
+      "author": "Milne, James S.",
+      "title": "Lectures on \\'etale cohomology",
+      "year": "2013",
+      "url": "https://www.jmilne.org/math/CourseNotes/LEC.pdf",
+      "note": "Version 2.21. Root read Theorem 14.9 and Remark 14.10 with the nearest Cartan--Leray/cover-tower argument. They support descent through a finite cover and the low-degree injection from continuous group cohomology to etale cohomology while retaining the finite module action. The target separately proves the relevant H2 vanishing and the central/projective lifting application. No full-notes audit. This is a different work from the already recorded Arithmetic Duality Theorems and Class Field Theory.",
+      "fields": {
+        "version": "2.21"
+      },
+      "role": "manuscript-used",
+      "verification": "verified at stated locator/scope; no whole-work audit",
+      "normalized_work": "picard-milne-lec2013",
+      "readers": [
+        "root"
+      ]
+    },
+    {
+      "key": "picard-mondal2021",
+      "local": "Mondal",
+      "kind": "book",
+      "author": "Mondal, Pinaki",
+      "title": "How many zeroes? Counting solutions of systems of polynomials via toric geometry at infinity",
+      "year": "2021",
+      "url": "https://arxiv.org/pdf/1806.05346v5",
+      "note": "Published book metadata: Springer, 2021; exact numbered locators refer to arXiv v5, 5 November 2021. Root read Proposition VIII.1, Theorem VIII.2 and complete nearest proof including Claim VIII.2.1, pp. 143--144, and Corollary VIII.3 with its whole proof p. 144. The cited input is ordinary isolated-intersection Bezout; the target's separate slicing argument counts components in every dimension. Bernstein/mixed-volume/intersection-multiplicity inputs remain standard upstream inputs; no full-book audit.",
+      "fields": {
+        "publisher": "Springer",
+        "doi": "10.1007/978-3-030-75174-6",
+        "eprint": "1806.05346",
+        "archivePrefix": "arXiv",
+        "version": "v5"
+      },
+      "role": "manuscript-used",
+      "verification": "verified at stated locator/scope; no whole-work audit",
+      "normalized_work": "picard-mondal2021",
+      "readers": [
+        "root"
+      ]
+    },
+    {
+      "key": "picard-stacks",
+      "local": "Stacks",
+      "kind": "misc",
+      "author": "{The Stacks Project Authors}",
+      "title": "The {Stacks Project}",
+      "year": "2026",
+      "url": "https://stacks.math.columbia.edu/",
+      "note": "Paper22 locator record for the already normalized Stacks work. Exact primary tags opened by root: 0BW0, 0BWB, 08K6, 0BQB, 02HT, 02HM, 00UR, 03RQ, 03RR, 0DZQ, 0DZT, 0BP2, 0BNI and 09ZT; retrieval hashes in records/p22_root_source_fetches.json. Confirmed complete nearest reads include 02HT and 0BNI Theorem 15.92.16/Lemmas 15.92.18--19. In a second differential-module display of 02HT, the printed summation bound m should be n; the theorem is unaffected. Additional audit-only completion-bridge tags 09EJ/0EXQ were read by root and referee; missing completion hats are documented, and Katz Section 1.4.8 supplies the manuscript bridge. Specific theorem/proof scope is recorded; no whole-Stacks verification is claimed.",
+      "fields": {
+        "urldate": "2026-12-07",
+        "related": "stacks",
+        "relatedtype": "same-work"
+      },
+      "role": "manuscript-used",
+      "verification": "verified at stated locator/scope; no whole-work audit",
+      "normalized_work": "stacks",
+      "readers": [
+        "root",
+        "nonediting referee for 09EJ/0EXQ"
+      ]
+    },
+    {
+      "key": "picard-katz1986",
+      "local": "Katz",
+      "kind": "article",
+      "author": "Katz, Nicholas M.",
+      "title": "Local-to-global extensions of representations of fundamental groups",
+      "year": "1986",
+      "url": "https://aif.centre-mersenne.org/item/10.5802/aif.1069.pdf",
+      "note": "Theorem 2.1.4, printed p. 93, is explicitly attributed to Harbater; its entire nearest proof in Sections 2.2--2.4, pp. 94--98, was read, with setup pp. 92--93. For a finite p-group G and specified actual local homomorphisms it gives exactly |G|^gamma global maps. The audit derives the passage to local conjugacy classes and a fixed Sylow subgroup, giving a prior p-group-image GL bound q^(s*r^2+gamma*r*(r-1)/2) without a different bound. Section 1.4.8, p. 82, supplies the henselian/completed local-field bridge. Correct credit is Harbater, as stated and reproved by Katz. The unrestricted finite-image and semilinear target is not wholly implied by this special case. Original Harbater proof was not read.",
+      "fields": {
+        "journal": "Annales de l'Institut Fourier",
+        "volume": "36",
+        "number": "4",
+        "pages": "69--106",
+        "doi": "10.5802/aif.1069"
+      },
+      "role": "manuscript-used",
+      "verification": "verified at stated locator/scope; no whole-work audit",
+      "normalized_work": "picard-katz1986",
+      "readers": [
+        "source worker",
+        "root",
+        "nonediting referee"
+      ]
+    },
+    {
+      "key": "picard-pappas-rapoport2009",
+      "local": "PappasRapoport",
+      "kind": "article",
+      "author": "Pappas, G. and Rapoport, M.",
+      "title": "{$\\Phi$}-modules and coefficient spaces",
+      "year": "2009",
+      "url": "https://arxiv.org/pdf/0811.1170v1",
+      "note": "ArXiv v1, 7 November 2008, remains the latest listed version; the served PDF has internal date 1 November 2018, without an inferred explanation. Read Section 2 setup, Proposition 2.2 and Lemma 2.3 with complete proofs pp. 8--9, Theorem 2.1 and quotient-stack construction pp. 9--11. Prior congruence-Frobenius contraction and finite-level quotient method works for arbitrary commutative Zp-algebras, including nonreduced bases; hence nonreduced bases alone are not new. It uses phi(u)=u^p and identity on the coefficient-ring factor. Target absolute coefficient Frobenius, cyclic integral comparison, fixed jets and uniform degree count require their stated arguments. A printed intermediate inverse-orientation slip is rejected by an exact scalar control; Proposition 2.2 itself is not refuted.",
+      "fields": {
+        "journal": "Moscow Mathematical Journal",
+        "volume": "9",
+        "number": "3",
+        "pages": "625--663",
+        "doi": "10.17323/1609-4514-2009-9-3-625-663",
+        "eprint": "0811.1170",
+        "archivePrefix": "arXiv",
+        "version": "v1"
+      },
+      "role": "manuscript-used",
+      "verification": "verified at stated locator/scope; no whole-work audit",
+      "normalized_work": "picard-pappas-rapoport2009",
+      "readers": [
+        "source worker",
+        "root",
+        "nonediting referee"
+      ]
+    },
+    {
+      "key": "picard-saidi2004",
+      "local": "Saidi",
+      "kind": "article",
+      "author": "Sa\\\"idi, Mohamed",
+      "title": "Wild ramification and a vanishing cycles formula",
+      "year": "2004",
+      "url": "https://empslocal.ex.ac.uk/people/staff/ms220/Site/Publications_files/algebra.pdf",
+      "note": "Root and source worker opened the primary author-hosted journal PDF. Section 1 setup and formal patching statement pp. 110--111, Proposition 1.6 and its whole nearest proof pp. 111--112 were read. It gives local-to-global lifting of a generically separable finite cover with prescribed local lifts, by etale lifting, patching and formal GAGA. This is method credit for the compatible cover-lifting route and a source used by the separately assigned cover reconstruction, as reported by root; this source worker did not read that reconstruction. The target separately establishes its complete-algebra/common-discriminant counting argument. The external formal-patching theorem behind Proposition 1.2 was not independently re-proved here.",
+      "fields": {
+        "journal": "Journal of Algebra",
+        "volume": "273",
+        "number": "1",
+        "pages": "108--128",
+        "doi": "10.1016/S0021-8693(03)00288-6"
+      },
+      "role": "manuscript-used",
+      "verification": "verified at stated locator/scope; no whole-work audit",
+      "normalized_work": "picard-saidi2004",
+      "readers": [
+        "root",
+        "source worker"
+      ]
+    },
+    {
+      "key": "picard-hjelle2025",
+      "local": null,
+      "kind": "misc",
+      "author": "Hjelle, Eivind Otto",
+      "title": "The moduli stack of Breuil--Kisin modules with descent data for reductive groups",
+      "year": "2025",
+      "url": "https://arxiv.org/pdf/2506.11910v1",
+      "note": "Audit-only method neighbor, not manuscript-cited. Version 1, 13 June 2025, remains the latest listed arXiv version; a reformatted/lightly edited August 2024 Northwestern thesis. Section 5.3 Lemmas 5.10--5.12 and Remark 5.13, pp. 71--72, with complete nearest proofs were read by source worker and root. Lemma 5.12 explicitly compares its Frobenius-contraction method with Pappas--Rapoport Proposition 2.2 and led the source search to that older primary proof. Its reductive Breuil--Kisin descent setting is a method predecessor, not the target global representation count. The entire thesis and its group-scheme inputs were not audited.",
+      "fields": {
+        "eprint": "2506.11910",
+        "archivePrefix": "arXiv",
+        "version": "v1",
+        "date": "2025-06-13"
+      },
+      "role": "audit-only",
+      "verification": "verified at stated locator/scope; no whole-work audit",
+      "normalized_work": "picard-hjelle2025",
+      "readers": [
+        "source worker",
+        "root"
+      ]
+    },
+    {
+      "key": "picard-viehmann-wedhorn2025",
+      "local": null,
+      "kind": "misc",
+      "author": "Viehmann, Eva and Wedhorn, Torsten",
+      "title": "Moduli of truncated shtukas and displays",
+      "year": "2025",
+      "url": "https://arxiv.org/html/2506.01740v1",
+      "note": "Audit-only finite-cutoff neighbor, not manuscript-cited; appendix by Christopher Lang. Version 1, 2 June 2025, remains the latest listed arXiv version. Read Introduction (0.0.1), Theorem 6.31, Corollary 6.32 and complete nearest proof, including Corollary 6.34 and Lemma 6.35. Here coefficient Frobenius fixes the parameter z; the stated cutoff controls isomorphism classes over algebraically closed fields. This is not the target arbitrary-base specified-jet extension statement. The printed identity immediately before (6.4.1) has an incorrect second factor; independently checked exact scalar control and repaired identity are in records/p22_viehmann_wedhorn_control.json. The coset argument survives the correction; no counterexample to the theorem is claimed. External inputs in Theorem 6.33 and the display counterpart 7.14 were not audited.",
+      "fields": {
+        "eprint": "2506.01740",
+        "archivePrefix": "arXiv",
+        "version": "v1",
+        "date": "2025-06-02"
+      },
+      "role": "audit-only",
+      "verification": "verified at stated locator/scope; no whole-work audit",
+      "normalized_work": "picard-viehmann-wedhorn2025",
+      "readers": [
+        "source worker",
+        "root"
+      ]
+    },
+    {
+      "key": "picard-hiranouchi2017",
+      "local": null,
+      "kind": "article",
+      "author": "Hiranouchi, Toshiro",
+      "title": "A Hermite--Minkowski type theorem of varieties over finite fields",
+      "year": "2017",
+      "url": "https://arxiv.org/pdf/1512.02348v3",
+      "note": "Audit-only finite-ground-field neighbor, not manuscript-cited. Read Theorem 3.4 and its whole proof, pp. 18--22 of arXiv v3 (9 December 2016), including reductions to the smooth case and the regular-characteristic-zero-representation use of Deligne finiteness. It gives smallness/finiteness for bounded-ramification covers over a finite field, not the target defining-characteristic quantitative count over an algebraically closed ground field. Definition 3.5 and Corollary 3.6 statement were also read; the corollary proof was not audited. Deligne's upstream proof was not re-proved.",
+      "fields": {
+        "journal": "Journal of Number Theory",
+        "volume": "176",
+        "pages": "473--499",
+        "eprint": "1512.02348",
+        "archivePrefix": "arXiv",
+        "version": "v3"
+      },
+      "role": "audit-only",
+      "verification": "verified at stated locator/scope; no whole-work audit",
+      "normalized_work": "picard-hiranouchi2017",
+      "readers": [
+        "source worker"
+      ]
+    },
+    {
+      "key": "picard-esnault-kerz2012",
+      "local": null,
+      "kind": "article",
+      "author": "Esnault, Hélène and Kerz, Moritz",
+      "title": "A finiteness theorem for Galois representations of function fields over finite fields (after Deligne)",
+      "year": "2012",
+      "url": "https://page.mi.fu-berlin.de/esnault/preprints/helene/109-final.pdf",
+      "note": "Audit-only cross-characteristic l-adic neighbor, not manuscript-cited. Read Theorems 2.1 and 2.4 with surrounding overview pp. 5--7, and Section 9 opening pp. 30--31 in the author PDF internally dated 13 September 2012. Its finite-field irreducible-sheaf finiteness is up to twist; the fixed-local-monodromy geometric discussion includes Frobenius-fixed classes. No full finiteness proof or upstream Langlands proof audit, and no search for the current status of all conjectures in Section 9. The correct arXiv identifier is 1208.0128; the current record lists v3, but equality of this author PDF to arXiv v3 was not assumed or checked.",
+      "fields": {
+        "journal": "Acta Mathematica Vietnamica",
+        "volume": "37",
+        "number": "4",
+        "pages": "531--562",
+        "eprint": "1208.0128",
+        "archivePrefix": "arXiv"
+      },
+      "role": "audit-only",
+      "verification": "verified metadata, exact statements and comparison scope; main proof not audited",
+      "normalized_work": "picard-esnault-kerz2012",
+      "readers": [
+        "source worker"
+      ]
+    },
+    {
+      "key": "picard-litt2018",
+      "local": null,
+      "kind": "misc",
+      "author": "Litt, Daniel",
+      "title": "Arithmetic representations of fundamental groups {II}: Finiteness",
+      "year": "2018",
+      "url": "https://arxiv.org/pdf/1809.03524v1",
+      "note": "Audit-only arithmetic cross-characteristic l-adic neighbor, not manuscript-cited. Pinned to the primary arXiv v1 posted 10 September 2018. Read Definition 1.1.1, Theorem 1.1.3, Corollary 1.1.5 and Remarks 1.1.4--1.1.9, pp. 2--3: arithmetic semisimple representations with residual trace/congruence conditions, and finite coefficient-field consequences under the stated characteristic-zero or tame hypotheses. Its wild-character examples delimit scope. Main proofs and later publication/revision history were not audited; no quantitative defining-characteristic claim is inferred.",
+      "fields": {
+        "eprint": "1809.03524",
+        "archivePrefix": "arXiv",
+        "version": "v1",
+        "date": "2018-09-10"
+      },
+      "role": "audit-only",
+      "verification": "verified exact introductory statements and comparison scope; main proofs not audited",
+      "normalized_work": "picard-litt2018",
+      "readers": [
+        "source worker"
+      ]
+    },
+    {
+      "key": "picard-harbater1980",
+      "local": null,
+      "kind": "article",
+      "author": "Harbater, David",
+      "title": "Moduli of p-covers of curves",
+      "year": "1980",
+      "url": "https://doi.org/10.1080/00927878008822511",
+      "note": "Audit-only original-priority reference, not directly manuscript-cited. Author/journal metadata and Katz's original reference were identified; Communications in Algebra 8(12), 1095--1122. Katz Theorem 2.1.4 explicitly credits Harbater and cites the original Section 2.7. The original paper's statement and proof were not read in this run and are unverified as direct proof support. Mathematical reliance is on the exact Katz statement and complete reproved argument actually read, not on this metadata-only entry.",
+      "fields": {
+        "journal": "Communications in Algebra",
+        "volume": "8",
+        "number": "12",
+        "pages": "1095--1122",
+        "doi": "10.1080/00927878008822511"
+      },
+      "role": "audit-only",
+      "verification": "verified metadata/attribution only; original statement and proof unverified",
+      "normalized_work": "picard-harbater1980",
+      "readers": [
+        "source worker"
+      ]
+    }
+  ],
+  "validation": {
+    "all_old_bytes_retained": true,
+    "all_old_bib_entries_identical": true,
+    "bib_entries_brace_balanced": true,
+    "duplicate_bib_keys": [],
+    "tsv_columns": 7,
+    "all_current_manuscript_keys_mapped": true,
+    "all_ten_current_bibliography_keys_used": true,
+    "citation_counts": {
+      "Katz": 1,
+      "deJongKatz": 2,
+      "Saidi": 2,
+      "PappasRapoport": 2,
+      "Crainic": 3,
+      "Mondal": 2,
+      "Luo": 1,
+      "Stacks": 11,
+      "Milne": 2,
+      "SGA1": 2
+    },
+    "no_newer_requested_arxiv_versions": true
+  },
+  "additional_primary_metadata": [
+    {
+      "url": "https://empslocal.ex.ac.uk/people/staff/ms220/Site/Publications_files/algebra.pdf",
+      "web_refs": [
+        "turn174566393view0",
+        "turn155359672view0"
+      ],
+      "read": "Title/metadata p. 108 and Section 1 pp. 110--112, including complete Proposition 1.6 proof."
+    },
+    {
+      "url": "https://www.mathnet.ru/eng/mmj359",
+      "web_refs": [
+        "turn174566393search0",
+        "turn155359672view1"
+      ],
+      "read": "Primary journal metadata, DOI, volume, issue and pages."
+    },
+    {
+      "url": "https://arxiv.org/html/2506.01740v1",
+      "web_refs": [
+        "turn173154983view0",
+        "turn173154983view1"
+      ],
+      "read": "Current version identity immediately before (6.4.1); exact same formula as independently reported by root."
+    },
+    {
+      "url": "https://arxiv.org/abs/1512.02348",
+      "web_ref": "turn683228380view0",
+      "read": "Primary title/author/version metadata."
+    },
+    {
+      "url": "https://arxiv.org/abs/1208.0128",
+      "web_ref": "turn683228380view1",
+      "read": "Primary title/author/version metadata; author-PDF equivalence to v3 not assumed."
+    },
+    {
+      "url": "https://arxiv.org/abs/1809.03524v1",
+      "web_ref": "turn683228380view2",
+      "read": "Pinned v1 title/author/version metadata."
+    }
+  ],
+  "primary_proof_scope_limit": "No whole-source certification. Exact statements, nearest proofs, metadata-only entries and external inputs are individually distinguished. de Jong-Katz's written general proof is explicitly not certified.",
+  "supporting_records": {
+    "records/p22_consolidate_literature.py": {
+      "bytes": 40932,
+      "sha256": "a36ed1a773133bb90760bc1255b864ff02cd7ca0b641a56a6f694c20c9f12727"
+    },
+    "records/p22_latest_version_check.py": {
+      "bytes": 3113,
+      "sha256": "8679cf8724f36c510b45fe6a53b73078e9e6038883af766586f38ec455066bad"
+    },
+    "records/p22_latest_version_check.json": {
+      "bytes": 3426,
+      "sha256": "aaf1ee4cd03b4b2ad989245736851c37b5228d853a022afabcdf3b3cacb37798"
+    },
+    "records/p22_literature_update_lookup_log.json": {
+      "bytes": 2841,
+      "sha256": "c67cff0e3487822734102a6d90afc3e03d6759f3d63859ea858eee1973275e0d"
+    },
+    "records/p22_viehmann_wedhorn_control.py": {
+      "bytes": 2519,
+      "sha256": "0771f1e05b5799c83d057fa44af1ed6e645ec8a9a351d4ca830b24089b324653"
+    },
+    "records/p22_viehmann_wedhorn_control.json": {
+      "bytes": 1396,
+      "sha256": "956a1a591c689f09dd19a5430d7f0b84dccac37f176c5d1676cd5698bc07078a"
+    },
+    "records/p22_viehmann_wedhorn_control_run.json": {
+      "bytes": 741,
+      "sha256": "5f45eaedc633edd99d78adb3d1af2e7a31528b9832b1c981b94a701a38e7b9e1"
+    }
+  },
+  "final_verified_utc": "2026-12-07T01:38:46.232389+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "scope": "Viehmann-Wedhorn arXiv:2506.01740v1, proof of Theorem 6.31, identity immediately preceding (6.4.1); latest listed arXiv version confirmed separately.",
+  "primary_url": "https://arxiv.org/html/2506.01740v1#S6.SS4",
+  "web_ref": "turn173154983view1",
+  "source_identity": "g b' phi(g)^(-1) = (g h1 g^(-1)) b0 phi(g h2 g^(-1))^(-1), with b'=h1 b h2 and g^(-1)b0 phi(g)=b",
+  "corrected_identity": "g b' phi(g)^(-1) = (g h1 g^(-1)) b0 (phi(g) h2 phi(g)^(-1))",
+  "ring": "F_2[z]/(z^7)",
+  "N": 2,
+  "data": "G=G_m; g=b=b0=h1=1; h2=1+z^2; phi fixes z and the displayed coefficients",
+  "lhs_coefficients_low_to_high": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "printed_rhs_coefficients_low_to_high": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+  ],
+  "corrected_rhs_coefficients_low_to_high": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "differing_degrees": [
+    4,
+    6
+  ],
+  "printed_identity_passes": false,
+  "corrected_identity_passes": true,
+  "theorem_status": "No counterexample to Theorem 6.31 or Corollary 6.32. The needed congruence-coset containment survives with the corrected second factor, because coefficient Frobenius preserves K_N and the bounds on the double cosets.",
+  "scope_limit": "No re-audit of external inputs in Theorem 6.33; no false-theorem claim about the separate orientation conventions in Corollary 6.34 or Lemma 6.35."
+}

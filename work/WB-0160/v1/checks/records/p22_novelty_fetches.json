@@ -1,0 +1,35 @@
+{
+  "utc": "2026-12-07T01:09:03.404457+00:00",
+  "files": [
+    {
+      "url": "https://aif.centre-mersenne.org/item/10.5802/aif.1069.pdf",
+      "path": "tmp/p22_novelty_sources/Katz1986.pdf",
+      "bytes": 2317297,
+      "sha256": "dbac7cd174a34660994fec429c39ff8b05c6553016942350b132b21aa7de98f0",
+      "status": "downloaded"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1512.02348v3",
+      "path": "tmp/p22_novelty_sources/Hiranouchi1512.pdf",
+      "bytes": 325043,
+      "sha256": "ac37d7e6fc4ee70efea6ccb3fcdea36330d03309e422241276b64cf0efa49d3e",
+      "status": "downloaded"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2506.11910v1",
+      "path": "tmp/p22_novelty_sources/Hjelle2506.pdf",
+      "bytes": 1357683,
+      "sha256": "0e21899cd2e74e4b966b162bce915c3b86da0b842f2856760ec107f82b8bbe8a",
+      "status": "downloaded",
+      "utc": "2026-12-07T01:10:12.045257+00:00"
+    },
+    {
+      "url": "https://arxiv.org/pdf/0811.1170v1",
+      "path": "tmp/p22_novelty_sources/PappasRapoport0811.pdf",
+      "bytes": 464271,
+      "sha256": "bdbaaedea34c3db9320d0d9940b37f8f7c600128e83f637dde3abccb4165d9ce",
+      "status": "downloaded",
+      "utc": "2026-12-07T01:12:03.034221+00:00"
+    }
+  ]
+}

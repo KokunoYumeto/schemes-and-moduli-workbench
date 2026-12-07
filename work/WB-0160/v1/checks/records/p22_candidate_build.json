@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-07T01:21:33.630743+00:00",
+  "source_sha256": "7a28c12c0096c467a0990556db07c3700f720df7dfad70278158435fea922832",
+  "command": [
+    "pdflatex",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "-output-directory=/workspace/scratch/26bba572f9b0/tmp/p22_candidate_build",
+    "/workspace/scratch/26bba572f9b0/audit_work/drafts/22_picard_covers/paper.tex"
+  ],
+  "exit_codes": [
+    0,
+    0,
+    0
+  ],
+  "warnings": [],
+  "abstract_whitespace_words": 182,
+  "release_status": "candidate; mathematical/fresh/referee gates pending",
+  "pages": 26,
+  "pdf_sha256": "9670fe5f244e89eaca7213f03d253f6678158f874659dad0258b42605df37cba"
+}

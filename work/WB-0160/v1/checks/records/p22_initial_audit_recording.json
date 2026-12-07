@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-07T01:23:08.762177+00:00",
+  "events_added": 156,
+  "inventory_counts": {
+    "formal_items": 24,
+    "proof_environments": 20,
+    "numbered_displays": 19,
+    "unnumbered_displays": 54,
+    "all_displays": 73,
+    "citation_commands": 21,
+    "citation_key_occurrences": 21,
+    "bibliography_keys": 7
+  },
+  "release_status": "inreview"
+}

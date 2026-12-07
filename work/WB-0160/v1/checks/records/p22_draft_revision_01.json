@@ -1,0 +1,20 @@
+{
+  "utc": "2026-12-07T01:19:41.099499+00:00",
+  "source_sha256": "045e23ef8869573f77982bc9d25375dfd47dd3b14e98131cac9f4b3d3df91913",
+  "draft_sha256": "7a28c12c0096c467a0990556db07c3700f720df7dfad70278158435fea922832",
+  "draft_bytes": 93851,
+  "title": "Fixed local types give quadratic rank exponents for curve representations",
+  "changes": [
+    "Result title and CC0/provenance title footnote",
+    "Abstract rewritten",
+    "Empty boundary allowed with explicit reduction",
+    "Disconnected cover sources allowed and genus-zero example adjusted",
+    "Harbater/Katz p-group credit and short Sylow deduction",
+    "Pappas–Rapoport contraction method credit",
+    "Luo1.3 locator and odd coefficient characteristic",
+    "Complete deJong–Katz local-fitting counterexample and sharp cubic/general sufficient corrections",
+    "Twenty motivating inherited-proof outlines",
+    "Current truthful verification note; independent representation gate explicitly pending"
+  ],
+  "release_status": "working draft; not posting-ready"
+}

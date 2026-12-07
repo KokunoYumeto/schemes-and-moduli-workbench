@@ -1,0 +1,43 @@
+% Main statements only. No target proof or proof overview included.
+% Macro meanings: F_q finite field; GL/PGL general/projective linear group; pi_1 geometric etale fundamental group.
+Throughout the first two theorems, $k$ is algebraically closed of characteristic $p>0$, $X/k$ is a smooth projective connected curve of genus $g$, $P\subset X(k)$ is a nonempty finite set, and $U=X\setminus P$. Set $q=p^f$ and $K_x=\operatorname{Frac}\widehat\OO_{X,x}$. All homomorphisms from profinite groups to finite groups are continuous. A local homomorphism has a finite Galois \emph{splitting field}, namely the fixed field of its kernel. For such a field $L/K_x$, write $e(L/K_x)$ for its ramification index and $\delta(L/K_x)$ for its different exponent, measured in the integral valuation of $L$. Its \emph{normalized different} is $\delta/e$, with value zero for the trivial extension. A complete local type records the entire homomorphism up to the stated conjugation, rather than its inertia image, its conductor, or its ramification filtration alone.
+
+\begin{theorem}[Linear and projective local-type fibres]\label{theorem-p11-linear}
+There is a positive constant $c_p$, depending only on $p$, with the following property. Fix $r\geq1$ and a complete conjugacy class
+\[
+\tau_x:G_{K_x}\longrightarrow\GL_r(\FF_q)
+\]
+at each $x\in P$. Suppose that the normalized different of its splitting field is at most $d_x\geq0$. The number of $\GL_r(\FF_q)$-conjugacy classes of homomorphisms $\pi_1(U)\to\GL_r(\FF_q)$ with these local types is at most
+\begin{equation}\label{equation-p11-mainlinear}
+q^{c_p(1+g+|P|+\sum_{x\in P}d_x)r^2}.
+\end{equation}
+The same assertion holds with $\GL_r(\FF_q)$ replaced by $\PGL_r(\FF_q)$, after increasing $c_p$.
+\end{theorem}
+
+The fibre may be empty. There is no bound on the orders of the prescribed local images and no hypothesis that the curve or the local types descend to a finite field. In particular, the finite field in the formula is the coefficient field, not a field of definition of the geometry.
+
+\begin{theorem}[A fixed field character]\label{theorem-p11-semilinear}
+Put $\Gamma_q=\Gal(\FF_q/\FF_p)$ and fix
+\[
+\chi:\pi_1(U)\longrightarrow\Gamma_q.
+\]
+At each $x\in P$ fix a complete local conjugacy class in $\PGL_r(\FF_q)\rtimes\Gamma_q$ with field projection $\chi|_{G_{K_x}}$, and suppose its splitting field has normalized different at most $d_x$. There is a constant $c_p^{\rm sl}$ depending only on $p$ such that the homomorphisms with field projection $\chi$ and these local types have at most
+\begin{equation}\label{equation-p11-mainsemilinear}
+q^{c_p^{\rm sl}(1+g+|P|+\sum_{x\in P}d_x)r^2}
+\end{equation}
+conjugacy classes even when conjugation is allowed only by the subgroup $\PGL_r(\FF_q)$. The order of $\im\chi$ may be divisible by $p$.
+\end{theorem}
+
+We prove the estimate first with local conjugation also taken in the linear subgroup. Allowing full semilinear conjugation in the prescribed local data introduces at most $f$ refinements at each point; this factor is absorbed in the displayed bound. Thus both interpretations of complete local conjugacy are covered.
+
+The third theorem concerns arbitrary covers, with no choice of a linear representation. The ground field may have any characteristic.
+
+\begin{theorem}[Fibres of complete local algebras]\label{theorem-p11-covers}
+Let $E/k$ be a smooth projective connected curve of genus $h$ over an algebraically closed field, let $B\subset E(k)$ be finite, and let $n\geq1$. Fix a parameter $t_b$ at each $b\in B$ and a finite free $k[[t_b]]$-algebra $A_b$ of rank $n$, which is a product of complete discrete valuation rings with residue field $k$ and has an \'etale generic algebra. Write $d_b$ for its discriminant exponent and $D=\sum_b d_b$.
+
+The number of $E$-isomorphism classes of finite generically \'etale degree-$n$ maps $C\to E$, with $C$ smooth projective connected, \'etale over $E\setminus B$, and with completed algebra $A_b$ at every $b$, is at most
+\begin{equation}\label{equation-p11-maincovers}
+(n!)^{2h}n^{2D}.
+\end{equation}
+The value for $n=1$ is one. The assertion includes $B=\varnothing$ and wild ramification. In particular, for fixed $h$ and $D\leq cn$, the bound is $n^{O_{h,c}(n)}$.
+\end{theorem}

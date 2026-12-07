@@ -1,0 +1,12 @@
+{
+  "time_utc": "2026-12-07T02:06:52.476156+00:00",
+  "before_sha256": "a7b7c3a9b3fb85b2ae9847548e8b5a5d5ac0b2dd4ff49eab25ad2319b55100ed",
+  "after_sha256": "578f4d6284aca0ccfe9d06fb2153c3f64c2fc83f0b7249dea1722cadb1a62be9",
+  "changes": [
+    "Four mathcal Delta occurrences replaced by plain Delta because actual final PDF rendered a dot",
+    "Pappas\u2013Rapoport reference moved after Mondal to alphabetize reference list"
+  ],
+  "separate_checker": "/root/p22_referee identified actual glyph defect and proposed both presentation corrections before insertion",
+  "mathematical_effect": "None; notation and bibliography order only",
+  "new_build_required": true
+}

@@ -1,0 +1,31 @@
+{
+  "accepted_utc": "2026-12-07T02:09:20.160726+00:00",
+  "model": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime); root",
+  "verdict": "PASS; complete whole-record mathematical acceptance; no remaining proof/comparison gate",
+  "read_scope": "All418 lines of p22_postfreeze_comparison.md in explicit ranges1\u2013150,151\u2013285,286\u2013418; entire manifest. Prior complete frozen proof read and accepted separately.",
+  "files": {
+    "p22_postfreeze_comparison.md": {
+      "bytes": 55878,
+      "sha256": "847560a893b207ad61c9d8194f7c763556be58d5af15a545201dc2a29db8e973",
+      "mode": "0444"
+    },
+    "p22_postfreeze_comparison.manifest.json": {
+      "bytes": 2796,
+      "sha256": "a7800214fdddf660bfb66b6401acbc18cf0f935db4b53f9d88ebcb79a8e3a5f4",
+      "mode": "0444"
+    },
+    "p22_fresh_independent.md": {
+      "bytes": 154193,
+      "sha256": "6da85d1099800594cf2927597c875adcf75a2750feb21fd215500cc53c2fc3f2",
+      "mode": "0444"
+    }
+  },
+  "checks": [
+    "All25 formal target items and every proof assessed by reconstructor; distinction between pre-freeze reproof and post-freeze cubic correction maintained",
+    "Quantitative alternate determinant-extension count, trait constancy and semilinear phase cancellation agree with manuscript route",
+    "Section4 explicit proper-normalization Isom proof handles finite algebras, arbitrary coefficient basechange, group equivariance, fixed quotient and H-only conjugacy",
+    "Exact final glyph/bibliography diff approved; target SHA578f4d6284aca0ccfe9d06fb2153c3f64c2fc83f0b7249dea1722cadb1a62be9",
+    "Source exposure limitations and lack of program execution by reconstructor explicitly preserved; root/referee separate program checks already complete"
+  ],
+  "optional_changes_decision": "Do not replace valid fully checked proofs by optional alternate exposition. Existing local branchwise and formal-coordinate arguments already have correct hypotheses; concise clarifications in comparison remain audit commentary, not missing proof steps."
+}

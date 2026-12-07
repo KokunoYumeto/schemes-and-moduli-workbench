@@ -1,0 +1,54 @@
+{
+  "completed_utc": "2026-12-07T02:14:11.028660+00:00",
+  "status": "posting-ready",
+  "source_sha256": "578f4d6284aca0ccfe9d06fb2153c3f64c2fc83f0b7249dea1722cadb1a62be9",
+  "pdf_sha256": "fb0a0f437eec561be3485972640878bdf828bb8c0d147edec190c50d2a2c7c6f",
+  "pages": 26,
+  "counts": {
+    "formal_items": 25,
+    "proofs": 21,
+    "outlines": 21,
+    "numbered_equations": 20,
+    "unnumbered_displays": 60,
+    "citation_occurrences": 29,
+    "bibliography_keys": 11,
+    "abstract_words": 182
+  },
+  "paper_check_events": 331,
+  "global_check_events": 923,
+  "added_final_events": 165,
+  "findings": {
+    "paper": 19,
+    "mathematics": 9,
+    "credit_and_citation": 5,
+    "presentation": 5,
+    "global": 77
+  },
+  "referee_receipt_sha256": "07cb1c29c7e598f7de45464023d55adcfb03f0a3b6e402480422167d91b65a42",
+  "referee_report_sha256": "7edfac75c3f8b934bb346a783acccaa2aa694d2662ea93a5fa9e8ec20bea00d3",
+  "posting_manifest_sha256": "f894fbbec1c751acc174a6f6df9b7cface68e6d8c684d1c1d72fbcd4ed2d8c71",
+  "next_paper": "06_E_SO_OGG",
+  "all_later_papers_unopened": true,
+  "next_checkpoint_utc": "2026-12-07 02:55:00 UTC",
+  "next_progress_review_utc": "2026-12-07 03:10:00 UTC",
+  "final_records": {
+    "WAITING/papers/22_picard_covers/REVIEW.md": {
+      "bytes": 29453,
+      "sha256": "f9facb189de8293ba17928ff6e47f4e9cea978ae2979fb738447b73a3e09d2c2"
+    },
+    "WAITING/papers/22_picard_covers/CHANGES.md": {
+      "bytes": 12118,
+      "sha256": "b0bb94d5d1ce2fc49aef2f3431359670bee2352efd38de0f59c6005f25500889"
+    },
+    "WAITING/papers/22_picard_covers/DEPOSIT.md": {
+      "bytes": 7121,
+      "sha256": "1d9bfbe653dbeeba512f6f6c63c8d9e8072096d6d4b6cf3a392664dd58f0399a"
+    },
+    "records/p22_method_record.md": {
+      "bytes": 18633,
+      "sha256": "7ee1cd22bde4d27ebd4e0bc76f53343b99d9f6222b665c32c421bd57687e968d"
+    }
+  },
+  "record_consistency_checked_utc": "2026-12-07T02:15:02.708154+00:00",
+  "record_consistency_note": "Stale pre-freeze pending sentence in DECISIVE_STEPS replaced with final acceptance; historical report schedule labelled historical; no source/PDF or proof change."
+}

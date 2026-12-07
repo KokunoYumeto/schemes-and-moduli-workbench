@@ -1,0 +1,30 @@
+{
+  "utc": "2026-12-07T01:41:46.678610+00:00",
+  "reader": "/root; GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime)",
+  "scope": "Root read the entire current audit-only shtuka identity program and output, its isolated clean rerun receipt, the complete novelty search log, all sixteen source-use notes in the consolidation receipt, and both appended narrative sections. Root independently verified all five previous global-file prefix hashes and all five current full-file hashes against the literature consolidation receipt. This accepts the recorded scopes, not unperformed whole-source audits.",
+  "files": {
+    "records/p22_literature_consolidation.json": {
+      "bytes": 34666,
+      "sha256": "190b2f007c4d6306aacd5779d46290b3861253ac05e8c546d56c735adb5b6d1e"
+    },
+    "records/p22_novelty_search.md": {
+      "bytes": 14835,
+      "sha256": "eafe0cebf85c1a5547590d2d150bdffc8fc61e4eb6991340c8f9fd8a334c9874"
+    },
+    "code/picard_covers/shtuka_source_orientation.py": {
+      "bytes": 2526,
+      "sha256": "aa7e50841af68f415d24c6f251f15d1d4792ed290671b328569ef85ae5651cd4"
+    },
+    "code/picard_covers/shtuka_source_orientation.json": {
+      "bytes": 1403,
+      "sha256": "e8aa90c6cbbae31514ccfb183cc6f328e19d9b341b1a19c10c60aadb188399b5"
+    },
+    "code/picard_covers/background_clean_rerun.json": {
+      "bytes": 781,
+      "sha256": "81642ebddd3497c2c558dafe7913fde92230af93e0e92f9890162792489bea55"
+    }
+  },
+  "historical_referee": "Root read the entire incoming REFEREE_11.md only after the current root and nonediting-referee proof checks. It is historical evidence and does not complete the earlier partial fresh proofs.",
+  "mathematical_control": "In F_2[z]/(z^7), inverse(1+z^2)=1+z^2+z^4+z^6; the printed neighboring-source identity fails at degrees 4 and 6. The corrected factor passes and congruence-coset containment survives. No false-theorem claim.",
+  "release_status": "The complete current first-two-main-theorem independent reconstruction has not yet been read or accepted; its frozen handoff is pending."
+}

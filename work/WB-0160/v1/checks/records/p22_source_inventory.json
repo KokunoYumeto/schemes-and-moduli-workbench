@@ -1,0 +1,1453 @@
+{
+  "paper": "22_picard_covers",
+  "created_utc": "2026-12-07T01:07:57.818028+00:00",
+  "source_path": "incoming/22_picard_covers/paper.tex",
+  "source_bytes": 79687,
+  "source_sha256": "045e23ef8869573f77982bc9d25375dfd47dd3b14e98131cac9f4b3d3df91913",
+  "source_lines": 746,
+  "numbering_source": "tmp/p22_initial_build/paper.aux",
+  "numbering_source_sha256": "4d0666d11e1e8c8256a319a9011b4e46cff30e0f51c3c47edb668ed3fb94b6eb",
+  "initial_pdf_pages": 22,
+  "model": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime)",
+  "reading_scope": "All source lines read; one initial combined tool result truncated and missing spans180–240 and241–380 were re-read fully. AUX read in full. This is an inventory, not an independent reconstruction or release approval.",
+  "counts": {
+    "formal_items": 24,
+    "proof_environments": 20,
+    "numbered_displays": 19,
+    "unnumbered_displays": 54,
+    "all_displays": 73,
+    "citation_commands": 21,
+    "citation_key_occurrences": 21,
+    "bibliography_keys": 7
+  },
+  "formal_items": [
+    {
+      "kind": "theorem",
+      "title": "Linear and projective local-type fibres",
+      "label": "theorem-p11-linear",
+      "number": "1.1",
+      "initial_pdf_page": 1,
+      "start_line": 48,
+      "end_line": 58,
+      "sha256": "278a464ce69cbd8833f6c133990b3926f2c6436a9a39959b2bcd21ebf150d4c2"
+    },
+    {
+      "kind": "theorem",
+      "title": "A fixed field character",
+      "label": "theorem-p11-semilinear",
+      "number": "1.2",
+      "initial_pdf_page": 2,
+      "start_line": 62,
+      "end_line": 72,
+      "sha256": "5fde7c28486a4afe20ec86dbf2500401782ab02cd9ed0676464ab7837c82f1d6"
+    },
+    {
+      "kind": "theorem",
+      "title": "Fibres of complete local algebras",
+      "label": "theorem-p11-covers",
+      "number": "1.3",
+      "initial_pdf_page": 2,
+      "start_line": 78,
+      "end_line": 86,
+      "sha256": "a1e8738821f478f2e5d8d5d55eafd1c2bc74be9495371dad3bc4e72689ad960e"
+    },
+    {
+      "kind": "lemma",
+      "title": "The different and one-step Frobenius",
+      "label": "lemma-p11-lattice",
+      "number": "3.1",
+      "initial_pdf_page": 4,
+      "start_line": 109,
+      "end_line": 117,
+      "sha256": "6f1d7568cef5ccb77a89473e7feea636afaba5a7c28c135d252434a2c6472633"
+    },
+    {
+      "kind": "lemma",
+      "title": "Comparison from finite jets over any ring",
+      "label": "lemma-p11-jets",
+      "number": "3.2",
+      "initial_pdf_page": 5,
+      "start_line": 142,
+      "end_line": 154,
+      "sha256": "66d91f62ab32abc558b3a8a5f2bf50c7f83b45b646f3b59781c8b7f4dad75c10"
+    },
+    {
+      "kind": "example",
+      "title": "Why the inequality is strict",
+      "label": "example-p11-threshold",
+      "number": "3.3",
+      "initial_pdf_page": 5,
+      "start_line": 164,
+      "end_line": 170,
+      "sha256": "58a705d804eb54db4cede218cb2bbfe79c71ba45acc9be6a37ad0554376a18d3"
+    },
+    {
+      "kind": "lemma",
+      "title": "Global canonical bundles and their slopes",
+      "label": "lemma-p11-slopes",
+      "number": "3.4",
+      "initial_pdf_page": 5,
+      "start_line": 172,
+      "end_line": 187,
+      "sha256": "156d772976bbde4abdb0905aead3dc249dd20b17e3ed01753b566b57339ab351"
+    },
+    {
+      "kind": "lemma",
+      "title": "Fixed terms and separated Hom lengths",
+      "label": "lemma-p11-resolution",
+      "number": "4.1",
+      "initial_pdf_page": 6,
+      "start_line": 211,
+      "end_line": 229,
+      "sha256": "0c48fe8534c9c40cd584b0f74e8c5e6cc252294a56f349d2d8594035e3835589"
+    },
+    {
+      "kind": "remark",
+      "title": "Equal lengths do not give the required comparison",
+      "label": "remark-p11-equal",
+      "number": "4.2",
+      "initial_pdf_page": 7,
+      "start_line": 261,
+      "end_line": 263,
+      "sha256": "1f028dff44c80f7245312dbe5aa7a96eef8b1b4798c0238a981a844aeb7b14b5"
+    },
+    {
+      "kind": "lemma",
+      "title": "Finite transferred complexes with bounded degree",
+      "label": "lemma-p11-transfer",
+      "number": "4.3",
+      "initial_pdf_page": 8,
+      "start_line": 265,
+      "end_line": 271,
+      "sha256": "102c82e3df91b72acfc5007fb567b4431e29059861fe64e193aa0057e6a6e422"
+    },
+    {
+      "kind": "proposition",
+      "title": "A family for complete linear local types",
+      "label": "proposition-p11-atlas",
+      "number": "4.4",
+      "initial_pdf_page": 9,
+      "start_line": 324,
+      "end_line": 330,
+      "sha256": "1c0d8a7fbfe751f77820f041ddabfb17e6e5fbc0ab70b3c2fbda1dc41dda5ef5"
+    },
+    {
+      "kind": "lemma",
+      "title": "The represented classes are open",
+      "label": "lemma-p11-open",
+      "number": "5.1",
+      "initial_pdf_page": 10,
+      "start_line": 353,
+      "end_line": 355,
+      "sha256": "388c0f03d03d6290be1d3d6a8f8137b02642b1ededd40e50373a421fce9a4f63"
+    },
+    {
+      "kind": "lemma",
+      "title": "Ordinary affine component bound",
+      "label": "lemma-p11-bezout",
+      "number": "5.2",
+      "initial_pdf_page": 11,
+      "start_line": 371,
+      "end_line": 377,
+      "sha256": "71f309c83de57b9952351ced9180be80126d97be56645a15842f5e9945b342d1"
+    },
+    {
+      "kind": "lemma",
+      "title": "Cyclic coefficients with their actual action",
+      "label": "lemma-p11-twistedh2",
+      "number": "6.1",
+      "initial_pdf_page": 12,
+      "start_line": 397,
+      "end_line": 404,
+      "sha256": "46d245e6e38b8fe0c8946424e0fdfef470d6d7a398a5f8c77447f9f7fe39f917"
+    },
+    {
+      "kind": "lemma",
+      "title": "The local twisted scalar group",
+      "label": "lemma-p11-localh1",
+      "number": "6.2",
+      "initial_pdf_page": 13,
+      "start_line": 430,
+      "end_line": 436,
+      "sha256": "9fcbfcd505eeb331d14aa2ef38c7b53400fc1dc5bb5eaf96e896c97466f59349"
+    },
+    {
+      "kind": "lemma",
+      "title": "The different after a scalar lift",
+      "label": "lemma-p11-scalardifferent",
+      "number": "6.3",
+      "initial_pdf_page": 13,
+      "start_line": 454,
+      "end_line": 460,
+      "sha256": "0ff76e2ec33949da5df85b1498cfbbbfbb201bc6faae9ca19d176774a54c36c7"
+    },
+    {
+      "kind": "corollary",
+      "title": "Allowing several local types",
+      "label": "corollary-p11-localchoices",
+      "number": "6.4",
+      "initial_pdf_page": 14,
+      "start_line": 474,
+      "end_line": 479,
+      "sha256": "e371a6e9385e2c563a43b8032362540ade2fd37afa2e6c59472e109021cef780"
+    },
+    {
+      "kind": "lemma",
+      "title": "The exact skew Frobenius model",
+      "label": "lemma-p11-skew",
+      "number": "7.1",
+      "initial_pdf_page": 14,
+      "start_line": 486,
+      "end_line": 492,
+      "sha256": "cef477c4dec2fa4d9cf04cefbae0b9a4fa54dd913deffa66263c6e08efaa8f9d"
+    },
+    {
+      "kind": "lemma",
+      "title": "The characteristic-zero discriminant count",
+      "label": "lemma-p11-charzero",
+      "number": "8.1",
+      "initial_pdf_page": 17,
+      "start_line": 589,
+      "end_line": 591,
+      "sha256": "6a36cca70693ea5f68c621bab6c0089e199e82f34663a38b87569a851f5feb70"
+    },
+    {
+      "kind": "lemma",
+      "title": "Lifting a prescribed local algebra",
+      "label": "lemma-p11-locallift",
+      "number": "8.2",
+      "initial_pdf_page": 17,
+      "start_line": 608,
+      "end_line": 615,
+      "sha256": "14e5f8532e914f3a2019d20ff701bbe225a524ba179666671d489d1b904461de"
+    },
+    {
+      "kind": "lemma",
+      "title": "Finite-algebra patching at nilpotent levels",
+      "label": "lemma-p11-patching",
+      "number": "8.3",
+      "initial_pdf_page": 18,
+      "start_line": 627,
+      "end_line": 629,
+      "sha256": "c323aef3deeaaf98e388a980a29d667ba91b71450b472b91fb2c14fc9b20766d"
+    },
+    {
+      "kind": "example",
+      "title": "A different bound alone permits infinitely many classes",
+      "label": "example-p11-as",
+      "number": "9.1",
+      "initial_pdf_page": 20,
+      "start_line": 677,
+      "end_line": 693,
+      "sha256": "3812ff9243246ddd2818be3429bf4a8d5474b3170b582a36ef924cac0561b281"
+    },
+    {
+      "kind": "example",
+      "title": "Rank one and the boundary-free cover count",
+      "label": "example-p11-rankone",
+      "number": "9.2",
+      "initial_pdf_page": 20,
+      "start_line": 695,
+      "end_line": 699,
+      "sha256": "cf79ef730bb4f28f83837b5463072ef2ea34dd43d7e526953edf97bc17c7544c"
+    },
+    {
+      "kind": "example",
+      "title": "Wild field order and nonreduced coefficients",
+      "label": "example-p11-wildfield",
+      "number": "9.3",
+      "initial_pdf_page": 20,
+      "start_line": 701,
+      "end_line": 709,
+      "sha256": "ff3fb228ca1f629ddb0eadcc22a0c0e718c4dc6d423864fa07d77a59d0edc056"
+    }
+  ],
+  "proofs": [
+    {
+      "id": "proof_01",
+      "heading": "Proof",
+      "for_labels": [
+        "lemma-p11-lattice"
+      ],
+      "start_line": 119,
+      "end_line": 140,
+      "sha256": "b9d70f31491621eafdf1c6f28e7380e3da5e2f23708dceccf14b162cb4e2faf8"
+    },
+    {
+      "id": "proof_02",
+      "heading": "Proof",
+      "for_labels": [
+        "lemma-p11-jets"
+      ],
+      "start_line": 156,
+      "end_line": 162,
+      "sha256": "3c7b35a14d876cb515e232976b3be75f1c21509f5d7358d40c4518dad995589d"
+    },
+    {
+      "id": "proof_03",
+      "heading": "Proof",
+      "for_labels": [
+        "lemma-p11-slopes"
+      ],
+      "start_line": 189,
+      "end_line": 205,
+      "sha256": "d8f348c53466ac295bf27b306b17db3fe8c95886be369b4c4daab70317254829"
+    },
+    {
+      "id": "proof_04",
+      "heading": "Proof",
+      "for_labels": [
+        "lemma-p11-resolution"
+      ],
+      "start_line": 231,
+      "end_line": 259,
+      "sha256": "3246a3b6910cd2cb3b398d5e8bc10d86f18f5a6651fc7309275444582569bbfd"
+    },
+    {
+      "id": "proof_05",
+      "heading": "Proof",
+      "for_labels": [
+        "lemma-p11-transfer"
+      ],
+      "start_line": 273,
+      "end_line": 322,
+      "sha256": "2c661fa22b86ddcc69c4195e832993cbba16ba5e8a94600df296e690e3c69211"
+    },
+    {
+      "id": "proof_06",
+      "heading": "Proof",
+      "for_labels": [
+        "proposition-p11-atlas"
+      ],
+      "start_line": 332,
+      "end_line": 349,
+      "sha256": "dcd5e15b5a7a487fa8ea07439b970a25dc7d20d6b41a4ed6e77ea5cfbb483f69"
+    },
+    {
+      "id": "proof_07",
+      "heading": "Proof",
+      "for_labels": [
+        "lemma-p11-open"
+      ],
+      "start_line": 357,
+      "end_line": 369,
+      "sha256": "f393256288d88dd4cdb4f103d6ac642906a505390bc7ca040ad070a09c7eae20"
+    },
+    {
+      "id": "proof_08",
+      "heading": "Proof",
+      "for_labels": [
+        "lemma-p11-bezout"
+      ],
+      "start_line": 379,
+      "end_line": 383,
+      "sha256": "85aada648163db99bd03036db6aa8706ef29f73bdb1af2f9ea9ec884dfb4c6c7"
+    },
+    {
+      "id": "proof_09",
+      "heading": "Proof of the linear assertion of Theorem~\\ref{theorem-p11-linear}",
+      "for_labels": [
+        "theorem-p11-linear"
+      ],
+      "start_line": 385,
+      "end_line": 392,
+      "sha256": "16bad50435be83886f0d3bd7e90291cc860c52d8cfadb84e7582a869b98d072f"
+    },
+    {
+      "id": "proof_10",
+      "heading": "Proof",
+      "for_labels": [
+        "lemma-p11-twistedh2"
+      ],
+      "start_line": 406,
+      "end_line": 428,
+      "sha256": "e4d33a31250de940df42192eb85a72741adb2218d6c52d4ce447047085e62048"
+    },
+    {
+      "id": "proof_11",
+      "heading": "Proof",
+      "for_labels": [
+        "lemma-p11-localh1"
+      ],
+      "start_line": 438,
+      "end_line": 452,
+      "sha256": "1d122b95cc4c43aff5bf79713cf98afc63ef3733ed174bd3d2ae671458495dfe"
+    },
+    {
+      "id": "proof_12",
+      "heading": "Proof",
+      "for_labels": [
+        "lemma-p11-scalardifferent"
+      ],
+      "start_line": 462,
+      "end_line": 468,
+      "sha256": "3b49bb7ea24c642dd860b7cb09b5b78abc2368434933eabbb607e5ea681815cd"
+    },
+    {
+      "id": "proof_13",
+      "heading": "Proof of the projective assertion of Theorem~\\ref{theorem-p11-linear}",
+      "for_labels": [
+        "theorem-p11-linear"
+      ],
+      "start_line": 470,
+      "end_line": 472,
+      "sha256": "0608d1937313bf74811300c34f2903541bdce962126a75537cf2b726646890b0"
+    },
+    {
+      "id": "proof_14",
+      "heading": "Proof",
+      "for_labels": [
+        "corollary-p11-localchoices"
+      ],
+      "start_line": 480,
+      "end_line": 482,
+      "sha256": "3a30a31ab4df22663b4a044f610cad6b4708ec491d2620487dcc022495e5a646"
+    },
+    {
+      "id": "proof_15",
+      "heading": "Proof",
+      "for_labels": [
+        "lemma-p11-skew"
+      ],
+      "start_line": 494,
+      "end_line": 508,
+      "sha256": "8ae2c8c345cd44bc0768239c8ebdc7567321f81d840aecf8fb9df18cb1469f25"
+    },
+    {
+      "id": "proof_16",
+      "heading": "Proof of Theorem~\\ref{theorem-p11-semilinear}",
+      "for_labels": [
+        "theorem-p11-semilinear"
+      ],
+      "start_line": 510,
+      "end_line": 582,
+      "sha256": "660624a3c369d2655e2857b963814d4de0074a277e4394aea26ef2491f6a8abf"
+    },
+    {
+      "id": "proof_17",
+      "heading": "Proof",
+      "for_labels": [
+        "lemma-p11-charzero"
+      ],
+      "start_line": 593,
+      "end_line": 606,
+      "sha256": "bbbd09f321303aed8cb256a5f1febedf843500c715560c6ffdbd356a56cd8e00"
+    },
+    {
+      "id": "proof_18",
+      "heading": "Proof",
+      "for_labels": [
+        "lemma-p11-locallift"
+      ],
+      "start_line": 617,
+      "end_line": 625,
+      "sha256": "7a72815f86a42c585c33a98d43a8a68f8d7be5507796ef5f2c4ac200b388487a"
+    },
+    {
+      "id": "proof_19",
+      "heading": "Proof",
+      "for_labels": [
+        "lemma-p11-patching"
+      ],
+      "start_line": 631,
+      "end_line": 637,
+      "sha256": "ace8aba2462ce5d227c35be06bca221b1bc42ce1c1c57f9eb7cc78e602edbb9b"
+    },
+    {
+      "id": "proof_20",
+      "heading": "Proof of Theorem~\\ref{theorem-p11-covers}",
+      "for_labels": [
+        "theorem-p11-covers"
+      ],
+      "start_line": 639,
+      "end_line": 673,
+      "sha256": "bd8dd523e769ce9cbfe94b2bb716014c281aa2be77c690d0df8413c1172a2974"
+    }
+  ],
+  "displays": [
+    {
+      "id": "display_001",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 50,
+      "end_line": 52,
+      "sha256": "b28ae013d3edb87a69cb7082e0c466b231bb9fe0b30846b3476224662e909b6f"
+    },
+    {
+      "id": "display_002",
+      "kind": "equation",
+      "label": "equation-p11-mainlinear",
+      "number": "1",
+      "initial_pdf_page": 2,
+      "start_line": 54,
+      "end_line": 56,
+      "sha256": "021261f1fec34cf995502b0d31ca5d428b64726b24aa8279a744c8d21dc88067"
+    },
+    {
+      "id": "display_003",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 64,
+      "end_line": 66,
+      "sha256": "2dd21927be54445ff847d6acd6549fca6ae393664c0bef8279a44e93fd522e95"
+    },
+    {
+      "id": "display_004",
+      "kind": "equation",
+      "label": "equation-p11-mainsemilinear",
+      "number": "2",
+      "initial_pdf_page": 2,
+      "start_line": 68,
+      "end_line": 70,
+      "sha256": "942966b7cecdb31bf00ece3727949973381b471a547d7e70fb58a477f5a2a6e6"
+    },
+    {
+      "id": "display_005",
+      "kind": "equation",
+      "label": "equation-p11-maincovers",
+      "number": "3",
+      "initial_pdf_page": 2,
+      "start_line": 82,
+      "end_line": 84,
+      "sha256": "5c0194ee4d729d45fa1cd9bb9af6be0880851aae057663512f14d2ca216104be"
+    },
+    {
+      "id": "display_006",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 111,
+      "end_line": 115,
+      "sha256": "b4182e13b5a738afc6122e82117432ada3f778b1f8535148f99897d6b1b1fe8c"
+    },
+    {
+      "id": "display_007",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 121,
+      "end_line": 123,
+      "sha256": "4abc3a403f105d37ddc221c5b35d526bcfc8ef2f3bda69deeda200fa31803ea3"
+    },
+    {
+      "id": "display_008",
+      "kind": "equation",
+      "label": "equation-p11-traceidentity",
+      "number": "4",
+      "initial_pdf_page": 4,
+      "start_line": 125,
+      "end_line": 127,
+      "sha256": "333f2f75017a64c4abbe50d3707a7d564fa0a03e5fe3a20bd5ff0f6a53329b6a"
+    },
+    {
+      "id": "display_009",
+      "kind": "equation",
+      "label": "equation-p11-latticebounds",
+      "number": "5",
+      "initial_pdf_page": 4,
+      "start_line": 129,
+      "end_line": 131,
+      "sha256": "d6873b0fd3826f490c4ffc719adf3b62709666e11ddcd54f4574906a5f7c32ec"
+    },
+    {
+      "id": "display_010",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 136,
+      "end_line": 138,
+      "sha256": "c367376dcb31a04601aae5390a7b521a9084be599af0ca6b79036cdeae1d5751"
+    },
+    {
+      "id": "display_011",
+      "kind": "equation",
+      "label": "equation-p11-jetequation",
+      "number": "6",
+      "initial_pdf_page": 5,
+      "start_line": 144,
+      "end_line": 146,
+      "sha256": "ec88780b3e4239bea8c8b5f866913f45f46e4c3e2ad41a5ea9abb8e1752dd2cf"
+    },
+    {
+      "id": "display_012",
+      "kind": "equation",
+      "label": "equation-p11-unitcomparison",
+      "number": "7",
+      "initial_pdf_page": 5,
+      "start_line": 148,
+      "end_line": 150,
+      "sha256": "446c82527ac24158246baa58710bc22b410a252ad0599e1c45dd693a2c3188e7"
+    },
+    {
+      "id": "display_013",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 158,
+      "end_line": 160,
+      "sha256": "33f9e66200075d9bf21974e6bcfa6dfec28fa6a8104fdac3659fd3687430b9a1"
+    },
+    {
+      "id": "display_014",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 166,
+      "end_line": 168,
+      "sha256": "dbae75780cbc99afbd74d5c172ff27ed0f02004f699394ff90ba7fba8832366c"
+    },
+    {
+      "id": "display_015",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 174,
+      "end_line": 176,
+      "sha256": "3e24cd9a704892aacc4c846e6f7b67238560bfa5e6011bed955845e18d52c024"
+    },
+    {
+      "id": "display_016",
+      "kind": "equation",
+      "label": "equation-p11-arrows",
+      "number": "8",
+      "initial_pdf_page": 5,
+      "start_line": 178,
+      "end_line": 181,
+      "sha256": "ed6ff260471265b6e18dbc59fc8d377a9512346e1d3c8bab78f0e06432463d55"
+    },
+    {
+      "id": "display_017",
+      "kind": "equation",
+      "label": "equation-p11-slopes",
+      "number": "9",
+      "initial_pdf_page": 5,
+      "start_line": 183,
+      "end_line": 185,
+      "sha256": "d6a7818a6b29379c984b2d2b36cf2c699e3ae729b143f13af2042721487f22d9"
+    },
+    {
+      "id": "display_018",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 191,
+      "end_line": 193,
+      "sha256": "9a293072a3f2bc5911cc2099e5a245205bbba74aa8220f15586fd69a851cf7f6"
+    },
+    {
+      "id": "display_019",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 197,
+      "end_line": 199,
+      "sha256": "3bdc644ad7e5b776df7365879369b12689b58c2071a4bfa0db7803e28b81e5c2"
+    },
+    {
+      "id": "display_020",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 201,
+      "end_line": 203,
+      "sha256": "7f2c3d2bb5214cfd741daa1d7cfadf154a12702581555612716dd6eb7f895fd1"
+    },
+    {
+      "id": "display_021",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 213,
+      "end_line": 215,
+      "sha256": "fbfcbc16c07704bfe59d05acb870b1a4fdd67d34e65be296783b9cdc310beebf"
+    },
+    {
+      "id": "display_022",
+      "kind": "equation",
+      "label": "equation-p11-fixedterms",
+      "number": "10",
+      "initial_pdf_page": 6,
+      "start_line": 217,
+      "end_line": 220,
+      "sha256": "8222f1bdcbbf083a4d9e44bd41735f10568d115d7b1df1822e4fd78b183ae210"
+    },
+    {
+      "id": "display_023",
+      "kind": "equation",
+      "label": "equation-p11-separatedhom",
+      "number": "11",
+      "initial_pdf_page": 6,
+      "start_line": 224,
+      "end_line": 227,
+      "sha256": "0685dca95f150085276fd2ad0551d411bd0adf43f87ea2ef1ee0e5c893d3c5eb"
+    },
+    {
+      "id": "display_024",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 235,
+      "end_line": 237,
+      "sha256": "4ece25b4cf258e0f39fdd884c40d910a62eabb0213083c07b0ae1845efbd24da"
+    },
+    {
+      "id": "display_025",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 239,
+      "end_line": 242,
+      "sha256": "fc07b836dcab0da2bd06eb8ab684be473ee27706b0b8ec9dc714a2244efbd7fe"
+    },
+    {
+      "id": "display_026",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 248,
+      "end_line": 251,
+      "sha256": "b6ff42b8787abd7ac8aea655feb0f33e73ded125bb5530ba552c1949a401018e"
+    },
+    {
+      "id": "display_027",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 255,
+      "end_line": 257,
+      "sha256": "47c11e98d91920f599e838f4d2e95a6b1222376aca6e60132b409a09d481d338"
+    },
+    {
+      "id": "display_028",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 267,
+      "end_line": 269,
+      "sha256": "27272e5d2990f12884ace6dc6db0ef4daba25ba80d51c114b5fc9300360a3a4d"
+    },
+    {
+      "id": "display_029",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 275,
+      "end_line": 278,
+      "sha256": "8bf565151ff35a2236197267e2f553a8d478c80e5b6d3bf465b230f8f6dc5879"
+    },
+    {
+      "id": "display_030",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 282,
+      "end_line": 285,
+      "sha256": "4608b017c4c1c6bb5fbe9a920f1e93185b3c0b491ae14b1f1a8a42f3a361b263"
+    },
+    {
+      "id": "display_031",
+      "kind": "equation",
+      "label": "equation-p11-transfer",
+      "number": "12",
+      "initial_pdf_page": 8,
+      "start_line": 287,
+      "end_line": 292,
+      "sha256": "d86e878773f9c9169df0b2b118162a78f6f84deb603dd5a19215d39bb0c62bc0"
+    },
+    {
+      "id": "display_032",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 294,
+      "end_line": 297,
+      "sha256": "934a14b360a02318ed3b316023e9196ac1f3a9894b45522704fb3d7fdd535087"
+    },
+    {
+      "id": "display_033",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 299,
+      "end_line": 302,
+      "sha256": "9e46a8550b8830b954d3407851cc3b76860b1f214999a4fbe79ecde4fa4b6826"
+    },
+    {
+      "id": "display_034",
+      "kind": "equation",
+      "label": "equation-p11-linecoho",
+      "number": "13",
+      "initial_pdf_page": 9,
+      "start_line": 310,
+      "end_line": 312,
+      "sha256": "3a6a8d40780a187ec5d8e6ec421ca2f7ee737e221c18824ca830d530fd66fbb7"
+    },
+    {
+      "id": "display_035",
+      "kind": "equation",
+      "label": "equation-p11-frames",
+      "number": "14",
+      "initial_pdf_page": 9,
+      "start_line": 318,
+      "end_line": 320,
+      "sha256": "db919a1bc03cb5cc3720c45f892f04b2f8793adf86463ea60edf066eca161f8c"
+    },
+    {
+      "id": "display_036",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 326,
+      "end_line": 328,
+      "sha256": "dee4cabb1d00aa65012274ea12f9399e7a673962eaf21b89908dcaff782055c6"
+    },
+    {
+      "id": "display_037",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 334,
+      "end_line": 336,
+      "sha256": "4f89c2595803e1a1028ba5b447ee454a0532a6dcc6b94b1671630c53d00910a1"
+    },
+    {
+      "id": "display_038",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 340,
+      "end_line": 343,
+      "sha256": "08fe5a2943f0dd97c30b780fd9b4e37d00af1c15553043fd3ab5f27acdab5df2"
+    },
+    {
+      "id": "display_039",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 373,
+      "end_line": 375,
+      "sha256": "9a8b85ee37c5d93ecacb1b6bfdcb3b43df83def752ac8d0a1262e0c8e95b3a8b"
+    },
+    {
+      "id": "display_040",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 387,
+      "end_line": 390,
+      "sha256": "922397043f42a7cb138b411be43cede33c6a075260365697b4c35038485f0ae3"
+    },
+    {
+      "id": "display_041",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 399,
+      "end_line": 402,
+      "sha256": "046f2a943e6cf59be0c23924e2fabce9be49ba3ce8ee222e70e4534becb3e0c9"
+    },
+    {
+      "id": "display_042",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 410,
+      "end_line": 413,
+      "sha256": "5f23f041ac1b780cc38fee3e3009c42d8425f41977bf89993c124770aadb0f92"
+    },
+    {
+      "id": "display_043",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 417,
+      "end_line": 419,
+      "sha256": "b1226e98f9b994d5c2a6975bf8088589dafd47104a6394445e7fda98a0ac8e08"
+    },
+    {
+      "id": "display_044",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 423,
+      "end_line": 426,
+      "sha256": "932547c2499a8632e98d694c8e1c7dc766071393101cfa0719422b68f0fc0b75"
+    },
+    {
+      "id": "display_045",
+      "kind": "equation",
+      "label": "equation-p11-localh1",
+      "number": "15",
+      "initial_pdf_page": 13,
+      "start_line": 432,
+      "end_line": 434,
+      "sha256": "a1927d908988cadadc02a66dd9450d9ad0bde24a95efbdc1f5b085b8521de740"
+    },
+    {
+      "id": "display_046",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 440,
+      "end_line": 442,
+      "sha256": "078c03b442b576d3086757bdabf49db36ceeea18502f34354da44002ae768b6f"
+    },
+    {
+      "id": "display_047",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 446,
+      "end_line": 448,
+      "sha256": "768182386980432745a26154d734a4124d931880227d86672b393e285fd2030f"
+    },
+    {
+      "id": "display_048",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 456,
+      "end_line": 458,
+      "sha256": "0e89627fd8fadf85e9ca81b802e0297e8b15d303f4ddccc87635b097b19160d0"
+    },
+    {
+      "id": "display_049",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 464,
+      "end_line": 466,
+      "sha256": "0ca02840aa195e7cc7763a0e9fe22f132274fd10547b85221625312f298399e7"
+    },
+    {
+      "id": "display_050",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 476,
+      "end_line": 478,
+      "sha256": "fe8ba1d4ce53d0062f2d6922f4b5bc8514522e4888cb83c06828640c97dc9b47"
+    },
+    {
+      "id": "display_051",
+      "kind": "equation",
+      "label": "equation-p11-skewmap",
+      "number": "16",
+      "initial_pdf_page": 14,
+      "start_line": 488,
+      "end_line": 490,
+      "sha256": "65e7abf8ec9dc5d4dd7ba68a76ea0aae6be995901cfccab7d29184d7d36eaf55"
+    },
+    {
+      "id": "display_052",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 496,
+      "end_line": 498,
+      "sha256": "e10791eb46e76ee59b079f392a5efebe3f5c68fcfd9105f3eb015f8e1134ab77"
+    },
+    {
+      "id": "display_053",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 500,
+      "end_line": 502,
+      "sha256": "80cd44febdfceb34b85666535486972ad765596aec2c2cd9dee121ea99a2e8bf"
+    },
+    {
+      "id": "display_054",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 514,
+      "end_line": 516,
+      "sha256": "dee4cabb1d00aa65012274ea12f9399e7a673962eaf21b89908dcaff782055c6"
+    },
+    {
+      "id": "display_055",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 518,
+      "end_line": 520,
+      "sha256": "ec562f578864076238337d8fe4746ba93eb0baf585ed2ce3165c253f41882b27"
+    },
+    {
+      "id": "display_056",
+      "kind": "equation",
+      "label": "equation-p11-fieldgenus",
+      "number": "17",
+      "initial_pdf_page": 15,
+      "start_line": 522,
+      "end_line": 528,
+      "sha256": "5edec37af91a400f103a272c78ce75e59cfa00fe681d1d9a041218e8fac698dd"
+    },
+    {
+      "id": "display_057",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 531,
+      "end_line": 535,
+      "sha256": "207a71f501fb0b0449f037305e9777241bdf9bf1953289d3641fd657afd8b777"
+    },
+    {
+      "id": "display_058",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 537,
+      "end_line": 539,
+      "sha256": "0d03dc8e3dcdfd8e977f70083113a141e9d1f4f001532d67e4cc6ebbdbe79cc6"
+    },
+    {
+      "id": "display_059",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 541,
+      "end_line": 543,
+      "sha256": "be74ac158242117064f80cdfaa1afef9f53510dde88a3ef85a6cfb3dfcbdbd79"
+    },
+    {
+      "id": "display_060",
+      "kind": "equation",
+      "label": "equation-p11-skewarrows",
+      "number": "18",
+      "initial_pdf_page": 15,
+      "start_line": 547,
+      "end_line": 551,
+      "sha256": "c3803b4dac6e56bf4420552775b91dd1ff059f1adbd727af7da9ad9cdaaeef60"
+    },
+    {
+      "id": "display_061",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 555,
+      "end_line": 558,
+      "sha256": "aa5801bfa9798c58fa9fde78ce45d5c31950827144ce1bef5b89e7787738ad02"
+    },
+    {
+      "id": "display_062",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 566,
+      "end_line": 570,
+      "sha256": "f94eac5ecb8753f2de64e4e27dc759f53f21d841bed3769064219931868005bc"
+    },
+    {
+      "id": "display_063",
+      "kind": "equation",
+      "label": "equation-p11-cancellation",
+      "number": "19",
+      "initial_pdf_page": 16,
+      "start_line": 578,
+      "end_line": 580,
+      "sha256": "39964d63f70059116fb2d25e2d58bb497790c75c52091ac64d99ecfff4e78679"
+    },
+    {
+      "id": "display_064",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 595,
+      "end_line": 598,
+      "sha256": "1372bb7a275ee63987e4e61cee1196052a186d4998862f6c583bfbc0ee7dca7e"
+    },
+    {
+      "id": "display_065",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 602,
+      "end_line": 604,
+      "sha256": "2d258c1413abb27c868f8a967ba9dcd310690acc157acb1c7fe2218fbf9f2667"
+    },
+    {
+      "id": "display_066",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 610,
+      "end_line": 613,
+      "sha256": "38c8941fe1ae5fdd3958f9be68187c2010d7b54354cb8ace99736c163c2512da"
+    },
+    {
+      "id": "display_067",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 619,
+      "end_line": 621,
+      "sha256": "c2be65f591cad890a60646546c0c2bf8fa75736a4b5536f3aa56294a7fe6aea5"
+    },
+    {
+      "id": "display_068",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 651,
+      "end_line": 653,
+      "sha256": "5af61a8f3c77b326a72356148cef59124be253b09a77dc2e10bfb95b0a57127e"
+    },
+    {
+      "id": "display_069",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 660,
+      "end_line": 662,
+      "sha256": "fbbe88eec285b2c6fd5b9b9ad503df90dbd685e094b47b87ec2d10e6e92f4774"
+    },
+    {
+      "id": "display_070",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 679,
+      "end_line": 681,
+      "sha256": "c7e9200877e930f470528aaa936db1df14aac50347692754cf15c699c70d2590"
+    },
+    {
+      "id": "display_071",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 683,
+      "end_line": 686,
+      "sha256": "ae2e4c59ec1b82d84fe9954399e8368a135e7264cb0567ba6e093f64fa9acb07"
+    },
+    {
+      "id": "display_072",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 688,
+      "end_line": 691,
+      "sha256": "54a0aeba7d6e4ff63d045ea4d2f5d4b576690b4eaec478d76fc9d378d3f6b5ab"
+    },
+    {
+      "id": "display_073",
+      "kind": "bracket",
+      "label": null,
+      "start_line": 705,
+      "end_line": 707,
+      "sha256": "92c2631d03ab48e7a0bd58181870ccb4f20d68a00a1adf8d465029223c1c608a"
+    }
+  ],
+  "citations": [
+    {
+      "id": "citation_01",
+      "line": 89,
+      "command": "citet",
+      "keys": [
+        "deJongKatz"
+      ],
+      "optional_arguments": [
+        "Proposition~4.2"
+      ],
+      "literal": "\\citet[Proposition~4.2]{deJongKatz}"
+    },
+    {
+      "id": "citation_02",
+      "line": 91,
+      "command": "citep",
+      "keys": [
+        "Crainic"
+      ],
+      "optional_arguments": [
+        "\\S\\S2.1--2.4, 3.2"
+      ],
+      "literal": "\\citep[\\S\\S2.1--2.4, 3.2]{Crainic}"
+    },
+    {
+      "id": "citation_03",
+      "line": 91,
+      "command": "citep",
+      "keys": [
+        "Mondal"
+      ],
+      "optional_arguments": [
+        "Corollary~VIII.3"
+      ],
+      "literal": "\\citep[Corollary~VIII.3]{Mondal}"
+    },
+    {
+      "id": "citation_04",
+      "line": 93,
+      "command": "citet",
+      "keys": [
+        "Luo"
+      ],
+      "optional_arguments": [
+        "Theorem~1.2"
+      ],
+      "literal": "\\citet[Theorem~1.2]{Luo}"
+    },
+    {
+      "id": "citation_05",
+      "line": 120,
+      "command": "citep",
+      "keys": [
+        "Stacks"
+      ],
+      "optional_arguments": [
+        "\\S49.8, Lemmas~49.8.2--3, Tag~0BW0"
+      ],
+      "literal": "\\citep[\\S49.8, Lemmas~49.8.2--3, Tag~0BW0]{Stacks}"
+    },
+    {
+      "id": "citation_06",
+      "line": 303,
+      "command": "citet",
+      "keys": [
+        "Crainic"
+      ],
+      "optional_arguments": [
+        "\\S\\S2.1--2.4, 3.2"
+      ],
+      "literal": "\\citet[\\S\\S2.1--2.4, 3.2]{Crainic}"
+    },
+    {
+      "id": "citation_07",
+      "line": 358,
+      "command": "citep",
+      "keys": [
+        "Stacks"
+      ],
+      "optional_arguments": [
+        "Proposition~99.3.10, Tag~08K6"
+      ],
+      "literal": "\\citep[Proposition~99.3.10, Tag~08K6]{Stacks}"
+    },
+    {
+      "id": "citation_08",
+      "line": 360,
+      "command": "citep",
+      "keys": [
+        "Stacks"
+      ],
+      "optional_arguments": [
+        "Lemma~58.8.3, Tag~0BQB"
+      ],
+      "literal": "\\citep[Lemma~58.8.3, Tag~0BQB]{Stacks}"
+    },
+    {
+      "id": "citation_09",
+      "line": 366,
+      "command": "citep",
+      "keys": [
+        "Stacks"
+      ],
+      "optional_arguments": [
+        "Tag~02HT; see also Tags~02HM, 00UR"
+      ],
+      "literal": "\\citep[Tag~02HT; see also Tags~02HM, 00UR]{Stacks}"
+    },
+    {
+      "id": "citation_10",
+      "line": 382,
+      "command": "citep",
+      "keys": [
+        "Mondal"
+      ],
+      "optional_arguments": [
+        "Corollary~VIII.3"
+      ],
+      "literal": "\\citep[Corollary~VIII.3]{Mondal}"
+    },
+    {
+      "id": "citation_11",
+      "line": 414,
+      "command": "citep",
+      "keys": [
+        "Milne"
+      ],
+      "optional_arguments": [
+        "Theorem~14.9"
+      ],
+      "literal": "\\citep[Theorem~14.9]{Milne}"
+    },
+    {
+      "id": "citation_12",
+      "line": 414,
+      "command": "citep",
+      "keys": [
+        "Stacks"
+      ],
+      "optional_arguments": [
+        "Lemma~59.69.3, Tag~03RR"
+      ],
+      "literal": "\\citep[Lemma~59.69.3, Tag~03RR]{Stacks}"
+    },
+    {
+      "id": "citation_13",
+      "line": 420,
+      "command": "citep",
+      "keys": [
+        "Milne"
+      ],
+      "optional_arguments": [
+        "Theorem~14.9 and Remark~14.10"
+      ],
+      "literal": "\\citep[Theorem~14.9 and Remark~14.10]{Milne}"
+    },
+    {
+      "id": "citation_14",
+      "line": 467,
+      "command": "citet",
+      "keys": [
+        "Stacks"
+      ],
+      "optional_arguments": [
+        "\\S49.12, especially Example~49.12.5, Tag~0BWB"
+      ],
+      "literal": "\\citet[\\S49.12, especially Example~49.12.5, Tag~0BWB]{Stacks}"
+    },
+    {
+      "id": "citation_15",
+      "line": 599,
+      "command": "citep",
+      "keys": [
+        "SGA1"
+      ],
+      "optional_arguments": [
+        "Expos\\'e~XIII, Corollary~2.12 and its characteristic-zero proof"
+      ],
+      "literal": "\\citep[Expos\\'e~XIII, Corollary~2.12 and its characteristic-zero proof]{SGA1}"
+    },
+    {
+      "id": "citation_16",
+      "line": 632,
+      "command": "citep",
+      "keys": [
+        "Stacks"
+      ],
+      "optional_arguments": [
+        "Theorem~15.92.16, Tag~0BP2; Lemmas~15.92.18--19 in Tag~0BNI"
+      ],
+      "literal": "\\citep[Theorem~15.92.16, Tag~0BP2; Lemmas~15.92.18--19 in Tag~0BNI]{Stacks}"
+    },
+    {
+      "id": "citation_17",
+      "line": 643,
+      "command": "citep",
+      "keys": [
+        "SGA1"
+      ],
+      "optional_arguments": [
+        "Expos\\'e~III, Corollary~7.4"
+      ],
+      "literal": "\\citep[Expos\\'e~III, Corollary~7.4]{SGA1}"
+    },
+    {
+      "id": "citation_18",
+      "line": 643,
+      "command": "citet",
+      "keys": [
+        "Stacks"
+      ],
+      "optional_arguments": [
+        "Tags~0DZQ and 0DZT"
+      ],
+      "literal": "\\citet[Tags~0DZQ and 0DZT]{Stacks}"
+    },
+    {
+      "id": "citation_19",
+      "line": 648,
+      "command": "citep",
+      "keys": [
+        "Stacks"
+      ],
+      "optional_arguments": [
+        "Lemma~58.8.3, Tag~0BQB"
+      ],
+      "literal": "\\citep[Lemma~58.8.3, Tag~0BQB]{Stacks}"
+    },
+    {
+      "id": "citation_20",
+      "line": 654,
+      "command": "citep",
+      "keys": [
+        "Stacks"
+      ],
+      "optional_arguments": [
+        "Lemma~30.28.2, Tag~09ZT"
+      ],
+      "literal": "\\citep[Lemma~30.28.2, Tag~09ZT]{Stacks}"
+    },
+    {
+      "id": "citation_21",
+      "line": 696,
+      "command": "citep",
+      "keys": [
+        "Stacks"
+      ],
+      "optional_arguments": [
+        "Lemma~59.69.1, Tag~03RQ"
+      ],
+      "literal": "\\citep[Lemma~59.69.1, Tag~03RQ]{Stacks}"
+    }
+  ],
+  "bibliography": [
+    {
+      "key": "Crainic",
+      "start_line": 724,
+      "end_line": 727,
+      "sha256": "5195b32cef5ac7cdce0b92b0c844781e759ef4922e35ddf40589904cf7ef3e2f",
+      "urls": [
+        "https://arxiv.org/abs/math/0403266v1"
+      ]
+    },
+    {
+      "key": "deJongKatz",
+      "start_line": 727,
+      "end_line": 730,
+      "sha256": "d94bd339a0c9826223fa9de8a9730ff5211147837fbcc949d3206e1e833c1647",
+      "urls": [
+        "https://www.math.columbia.edu/~dejong/papers/curves.dvi"
+      ]
+    },
+    {
+      "key": "SGA1",
+      "start_line": 730,
+      "end_line": 733,
+      "sha256": "975ce111a7faa2336376120d7cbd39ffa8a1f21cf3e129080ba387484ee4b502",
+      "urls": [
+        "https://arxiv.org/abs/math/0206203"
+      ]
+    },
+    {
+      "key": "Luo",
+      "start_line": 733,
+      "end_line": 736,
+      "sha256": "bcb9d3ff149a77c2ea7b35034c05c121974d252834df4cbf12ccadf6ec692f22",
+      "urls": [
+        "https://arxiv.org/abs/2606.31341v2"
+      ]
+    },
+    {
+      "key": "Milne",
+      "start_line": 736,
+      "end_line": 739,
+      "sha256": "0cd41174c096d935b25c00067fd166d48db504f0f25dc963156673a7c39a69d8",
+      "urls": [
+        "https://www.jmilne.org/math/CourseNotes/LEC.pdf"
+      ]
+    },
+    {
+      "key": "Mondal",
+      "start_line": 739,
+      "end_line": 742,
+      "sha256": "52b8f10365c1ff338b83b42da19f99609cbc12fec966d560d1faccbd659e130b",
+      "urls": [
+        "https://doi.org/10.1007/978-3-030-75174-6",
+        "https://arxiv.org/abs/1806.05346v5"
+      ]
+    },
+    {
+      "key": "Stacks",
+      "start_line": 742,
+      "end_line": 745,
+      "sha256": "1e26c519783b21ded81c0f2642d526dd14a53dcc29a1e14a7c74f7173d93a60f",
+      "urls": [
+        "https://stacks.math.columbia.edu/"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "title": "The counting theorems",
+      "line": 42
+    },
+    {
+      "title": "Proof overview",
+      "line": 95
+    },
+    {
+      "title": "Invariant lattices and integral jets",
+      "line": 107
+    },
+    {
+      "title": "A finite polynomial presentation",
+      "line": 207
+    },
+    {
+      "title": "Open isomorphism classes and the component count",
+      "line": 351
+    },
+    {
+      "title": "Scalar cohomology and projective lifting",
+      "line": 395
+    },
+    {
+      "title": "Semilinear descent and the cancellation of the field degree",
+      "line": 484
+    },
+    {
+      "title": "Covers with prescribed completed local algebras",
+      "line": 585
+    },
+    {
+      "title": "Scope and controls",
+      "line": 675
+    },
+    {
+      "title": "Method and verification note",
+      "line": 714
+    }
+  ]
+}

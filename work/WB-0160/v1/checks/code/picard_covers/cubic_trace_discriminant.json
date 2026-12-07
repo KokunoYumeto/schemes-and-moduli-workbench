@@ -1,0 +1,85 @@
+{
+  "b1_equals_minus2_a0": true,
+  "basis": [
+    "1",
+    "s",
+    "s^2"
+  ],
+  "closed_fibre": "k[[a0,a1]]/(a0^2), not finite-dimensional over k",
+  "defining_equation": "s^3+a1*s+a0-t=0",
+  "forced_parameter": "a0=-1, incompatible with a0 in the maximal ideal",
+  "independent_of_a1_mod2": true,
+  "limitations": [
+    "The trace determinant is computed exactly from the algebra definition.",
+    "Formal normalization and the impossibility over every finite DVR extension are proved in the referee report.",
+    "This counterexample concerns the nearest source, not the paper's fixed-local-algebra lifting lemma."
+  ],
+  "mod2_monic_discriminant": [
+    {
+      "a0_exponent": 0,
+      "a1_exponent": 0,
+      "coefficient": "1",
+      "t_exponent": 2
+    },
+    {
+      "a0_exponent": 2,
+      "a1_exponent": 0,
+      "coefficient": "1",
+      "t_exponent": 0
+    }
+  ],
+  "monic_discriminant": [
+    {
+      "a0_exponent": 0,
+      "a1_exponent": 0,
+      "coefficient": "1",
+      "t_exponent": 2
+    },
+    {
+      "a0_exponent": 0,
+      "a1_exponent": 3,
+      "coefficient": "4/27",
+      "t_exponent": 0
+    },
+    {
+      "a0_exponent": 1,
+      "a1_exponent": 0,
+      "coefficient": "-2",
+      "t_exponent": 1
+    },
+    {
+      "a0_exponent": 2,
+      "a1_exponent": 0,
+      "coefficient": "1",
+      "t_exponent": 0
+    }
+  ],
+  "prescribed_lift": "t^2+2*t",
+  "scope": "de Jong-Katz Lemmas4.4-4.5: tame degree3 in residue characteristic2",
+  "trace_gram_determinant": [
+    {
+      "a0_exponent": 0,
+      "a1_exponent": 0,
+      "coefficient": "-27",
+      "t_exponent": 2
+    },
+    {
+      "a0_exponent": 0,
+      "a1_exponent": 3,
+      "coefficient": "-4",
+      "t_exponent": 0
+    },
+    {
+      "a0_exponent": 1,
+      "a1_exponent": 0,
+      "coefficient": "54",
+      "t_exponent": 1
+    },
+    {
+      "a0_exponent": 2,
+      "a1_exponent": 0,
+      "coefficient": "-27",
+      "t_exponent": 0
+    }
+  ]
+}

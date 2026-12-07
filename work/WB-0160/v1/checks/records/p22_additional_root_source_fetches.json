@@ -1,0 +1,28 @@
+{
+  "utc": "2026-12-07T01:33:19.832530+00:00",
+  "files": [
+    {
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p22_sources/Saidi2004.pdf",
+      "url": "https://empslocal.ex.ac.uk/people/staff/ms220/Site/Publications_files/algebra.pdf",
+      "bytes": 322041,
+      "sha256": "a02d621cb90890c15155c99930d09856c24866c3db659f1b994e3006d2706e8a"
+    },
+    {
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p22_sources/09EJ.html",
+      "url": "https://stacks.math.columbia.edu/tag/09EJ",
+      "bytes": 15732,
+      "sha256": "d20df674819ef8dc3bee92b8a193ae4b38de67ccd2b0443e967cf168119bff44"
+    },
+    {
+      "file": "/workspace/scratch/26bba572f9b0/tmp/p22_sources/0EXQ.html",
+      "url": "https://stacks.math.columbia.edu/tag/0EXQ",
+      "bytes": 24479,
+      "sha256": "aa48a4b8ccf03b73abcc98740824ce5fbe64dd0fc968de4dda89596e8426f3d1"
+    }
+  ],
+  "read_scope": {
+    "Saidi2004.pdf": "pp110\u2013112 \u00a7\u00a71.1\u20131.2 and1.5\u20131.6 whole nearest proof via primarywebtext; no fullpaperproofreadingclaim",
+    "09EJ.html": "Complete lemma and proof; corrected omittedhats inproofparagraph; originaltheorem unaffected",
+    "0EXQ.html": "Remark15.113.6 and finiteextensioncontext; completionbridge only"
+  }
+}

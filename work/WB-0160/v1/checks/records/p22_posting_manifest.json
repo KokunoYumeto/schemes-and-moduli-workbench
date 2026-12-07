@@ -1,0 +1,22 @@
+{
+  "completed_utc": "2026-12-07T02:14:11.028660+00:00",
+  "paper": "picard_covers",
+  "status": "posting-ready",
+  "files": [
+    {
+      "path": "WAITING/papers/22_picard_covers/posting_ready/AUDIT_WAITING_PAPERS_20261206_picard_covers.pdf",
+      "bytes": 589186,
+      "sha256": "fb0a0f437eec561be3485972640878bdf828bb8c0d147edec190c50d2a2c7c6f"
+    },
+    {
+      "path": "WAITING/papers/22_picard_covers/posting_ready/AUDIT_WAITING_PAPERS_20261206_picard_covers.tex",
+      "bytes": 95702,
+      "sha256": "578f4d6284aca0ccfe9d06fb2153c3f64c2fc83f0b7249dea1722cadb1a62be9"
+    },
+    {
+      "path": "WAITING/papers/22_picard_covers/posting_ready/BUILD.md",
+      "bytes": 3121,
+      "sha256": "5c1fc996e875f13b8a20ab16cf4315e6f043f43e51dc83bf123bfe64f6733c04"
+    }
+  ]
+}

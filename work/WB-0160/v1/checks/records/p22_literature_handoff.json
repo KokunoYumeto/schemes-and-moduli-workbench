@@ -1,0 +1,88 @@
+{
+  "completed_utc": "2026-12-07T01:38:46.232389+00:00",
+  "paper": "22_picard_covers",
+  "status": "Literature and method integration complete; not a manuscript release decision",
+  "receipt": {
+    "path": "records/p22_literature_consolidation.json",
+    "bytes": 34666,
+    "sha256": "190b2f007c4d6306aacd5779d46290b3861253ac05e8c546d56c735adb5b6d1e"
+  },
+  "global_files": {
+    "LITERATURE.tsv": {
+      "bytes": 99262,
+      "sha256": "a7d8fd510ca936c6d5e6c67023f6994d528ce884d6fe10206d5bc661619675e7"
+    },
+    "LITERATURE.md": {
+      "bytes": 28767,
+      "sha256": "3e6a723fdbf6cab98a3e92541e29c5ca3266ff765c39e3a50e796597fd88ae9b"
+    },
+    "AUDIT_WAITING_PAPERS_20261206_references.bib": {
+      "bytes": 142743,
+      "sha256": "22408d6824d5d79ca1966b8fa928b1b43794a87bda4783df12b5564e0b243dd0"
+    },
+    "HOW_THE_RUN_WORKED.md": {
+      "bytes": 12014,
+      "sha256": "2c87ed5c3689efff4375bf080262e434240dd3d58329474fc272fa87df53a200"
+    },
+    "records/HOW_THE_RUN_WORKED.md": {
+      "bytes": 12445,
+      "sha256": "01d493bf97e78db095c3a80155722a7b918ea7eee89aeef253f1915ed68583e0"
+    }
+  },
+  "supporting_records": {
+    "records/p22_consolidate_literature.py": {
+      "bytes": 40932,
+      "sha256": "a36ed1a773133bb90760bc1255b864ff02cd7ca0b641a56a6f694c20c9f12727"
+    },
+    "records/p22_latest_version_check.py": {
+      "bytes": 3113,
+      "sha256": "8679cf8724f36c510b45fe6a53b73078e9e6038883af766586f38ec455066bad"
+    },
+    "records/p22_latest_version_check.json": {
+      "bytes": 3426,
+      "sha256": "aaf1ee4cd03b4b2ad989245736851c37b5228d853a022afabcdf3b3cacb37798"
+    },
+    "records/p22_literature_update_lookup_log.json": {
+      "bytes": 2841,
+      "sha256": "c67cff0e3487822734102a6d90afc3e03d6759f3d63859ea858eee1973275e0d"
+    },
+    "records/p22_viehmann_wedhorn_control.py": {
+      "bytes": 2519,
+      "sha256": "0771f1e05b5799c83d057fa44af1ed6e645ec8a9a351d4ca830b24089b324653"
+    },
+    "records/p22_viehmann_wedhorn_control.json": {
+      "bytes": 1396,
+      "sha256": "956a1a591c689f09dd19a5430d7f0b84dccac37f176c5d1676cd5698bc07078a"
+    },
+    "records/p22_viehmann_wedhorn_control_run.json": {
+      "bytes": 741,
+      "sha256": "5f45eaedc633edd99d78adb3d1af2e7a31528b9832b1c981b94a701a38e7b9e1"
+    }
+  },
+  "counts": {
+    "bib_entries_before": 146,
+    "bib_entries_after": 162,
+    "tsv_rows_before": 145,
+    "tsv_rows_after": 161,
+    "normalized_distinct_works_before": 135,
+    "normalized_distinct_works_after": 149,
+    "manuscript_used_global_keys_after": 131,
+    "audit_only_keys_after": 31,
+    "normalized_cited_works_after": 118,
+    "normalized_audit_only_works_after": 31,
+    "paper22_original_used_keys": 7,
+    "paper22_original_citation_occurrences": 21,
+    "paper22_current_used_keys": 10,
+    "paper22_current_citation_occurrences": 28,
+    "paper22_added_bibkeys": 16,
+    "paper22_added_normalized_works": 14
+  },
+  "old_prefix_preserved": {
+    "LITERATURE.tsv": true,
+    "LITERATURE.md": true,
+    "AUDIT_WAITING_PAPERS_20261206_references.bib": true,
+    "HOW_THE_RUN_WORKED.md": true,
+    "records/HOW_THE_RUN_WORKED.md": true
+  },
+  "manuscript_snapshot_sha256": "c2bd3eacb7f1cbf8ef490423e92643f726cf3ac81d9ce455f5d59da483dff884"
+}

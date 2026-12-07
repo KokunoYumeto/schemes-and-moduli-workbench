@@ -1,0 +1,107 @@
+{
+  "created_utc": "2026-12-07T02:01:00.822031+00:00",
+  "referee": "GPT-6 Astra (ChatGPT Pro mode; reasoning effort not separately exposed)",
+  "comparison_stage": "post-freeze additional mathematical review",
+  "frozen_reconstruction": {
+    "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p22_fresh_independent.md",
+    "bytes": 154193,
+    "lines": 1460,
+    "sha256": "6da85d1099800594cf2927597c875adcf75a2750feb21fd215500cc53c2fc3f2",
+    "mode": "0o444",
+    "freeze_utc_reported_by_root": "01:41:58 UTC"
+  },
+  "prior_complete_manuscript_review_sha256": "c2bd3eacb7f1cbf8ef490423e92643f726cf3ac81d9ce455f5d59da483dff884",
+  "read_scopes": [
+    {
+      "sections": "0–12, including references",
+      "lines": [
+        1,
+        786
+      ],
+      "complete": true,
+      "nontruncated_blocks": [
+        [
+          1,
+          200
+        ],
+        [
+          201,
+          398
+        ],
+        [
+          399,
+          588
+        ],
+        [
+          589,
+          786
+        ]
+      ]
+    },
+    {
+      "sections": "4.1–5.3, adversarial reread",
+      "lines": [
+        161,
+        398
+      ],
+      "complete": true,
+      "nontruncated_blocks": [
+        [
+          161,
+          285
+        ],
+        [
+          286,
+          398
+        ]
+      ]
+    },
+    {
+      "sections": "Appendices C–D",
+      "lines": [
+        1426,
+        1460
+      ],
+      "complete": true
+    },
+    {
+      "sections": "Appendix A0 introduction and initial retained rows",
+      "lines": [
+        787,
+        810
+      ],
+      "complete": false,
+      "purpose": "verify stated first-search metadata-retention limitation"
+    }
+  ],
+  "exposure_limit": "Appendices A–B not independently audited in full; truncated extraction not counted. Isolation beyond the referee's own nonaccess before authorization is as recorded by reconstructor/root.",
+  "result": "pass; no remaining mathematical gap found in all three reconstructed main statements and both strengthenings",
+  "critical_checks": [
+    "extension presentations",
+    "triangular Cech polynomial degrees",
+    "jet contraction over arbitrary rings",
+    "automatic invertibility",
+    "component bound",
+    "constant arithmetic",
+    "trait purity and proper Kunneth",
+    "finite-type Isom descent made explicit",
+    "scalar kernel with actual action",
+    "field-degree/phase cancellation",
+    "empty boundary",
+    "disconnected covers"
+  ],
+  "source_scope_limits": [
+    "Mumford and Heintz are independent-reconstruction imports, not current-manuscript inputs.",
+    "No new whole-primary-proof reading claim for all purity/Kunneth/Mumford/Heintz imports."
+  ],
+  "pending": [
+    "final provenance and credit delta",
+    "exact final manuscript hash",
+    "actual final PDF inspection"
+  ],
+  "comparison_report": {
+    "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p22_referee_fresh_comparison.md",
+    "bytes": 12933,
+    "sha256": "e973f3acdae302ee773dce1793923a653ef42d3fae8f7ad583c0563c3ccdb4d5"
+  }
+}

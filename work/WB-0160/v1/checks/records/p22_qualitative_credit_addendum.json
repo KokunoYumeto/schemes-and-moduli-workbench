@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-07T01:56:42.766583+00:00",
+  "before_sha256": "c2bd3eacb7f1cbf8ef490423e92643f726cf3ac81d9ce455f5d59da483dff884",
+  "after_sha256": "31eeb062b412a9909627df9ea9dd4ccb958ee780863db0df76587c6441987692",
+  "bytes": 95513,
+  "change": "Added checked qualitative predecessor and precise uniform-quantitative distinction; new bibliography key KumarParameswaran; method-credit list updated. No theorem/proof changed.",
+  "separate_check": "Nonediting referee approved exact paragraph before insertion; personally read full nearest primary chain and viewed p5.",
+  "source_receipt": "records/p22_kumar_primary_read.json",
+  "formal_items": 25,
+  "proofs": 21,
+  "citation_commands": 29,
+  "bibliography_keys": 11,
+  "fresh_comparison_status": "Comparison of prior c2bd3eac complete mathematical text is ongoing; new paragraph separately targeted-checked."
+}

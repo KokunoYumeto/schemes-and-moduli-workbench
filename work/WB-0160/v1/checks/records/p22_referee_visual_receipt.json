@@ -1,0 +1,397 @@
+{
+  "created_utc": "2026-12-07T02:05:52.949132+00:00",
+  "reviewer": "GPT-6 Astra (ChatGPT Pro mode; reasoning effort not separately exposed)",
+  "skill": "pdf",
+  "scope": "Actual rendered-image inspection of pages14–26; root independently owns pages1–13.",
+  "initial_candidate": {
+    "source_sha256": "a7b7c3a9b3fb85b2ae9847548e8b5a5d5ac0b2dd4ff49eab25ad2319b55100ed",
+    "source_bytes": 95734,
+    "pdf_sha256": "046df8d79db7b755b3ec5537601c45a8266513b2d7e112ce6e4a42696214a5ef",
+    "pdf_bytes": 589209,
+    "pdf_pages": 26,
+    "render_command": "pdftoppm -f 14 -l 26 -scale-to 1900 -png PDF tmp/pdfs/p22_referee_final/page",
+    "actual_pages_viewed": [
+      {
+        "page": 14,
+        "actual_image_viewed": true,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final/page-14.png",
+        "image_bytes": 410487,
+        "image_sha256": "da2c3f30c3af6adc1abb8f1d0de60a860ac09eead1b2eae42a705d10208f9733",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "result": "pass",
+        "notes": "Scalar H2 lemma, displayed spectral sequence, local scalar statement; readable, no clipping."
+      },
+      {
+        "page": 15,
+        "actual_image_viewed": true,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final/page-15.png",
+        "image_bytes": 368294,
+        "image_sha256": "76610b0f51b5700692b30fc6445ff9efbfe13212629abbfa0df29ac5b7ae8141",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "result": "pass",
+        "notes": "Twisted cyclic cohomology and different-after-lift proof; fractions and subscripts readable."
+      },
+      {
+        "page": 16,
+        "actual_image_viewed": true,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final/page-16.png",
+        "image_bytes": 388145,
+        "image_sha256": "58590dedf841294d8be1a1d82b4e77241fd7252c3c0a9bc6e741b832697519e4",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "result": "pass",
+        "notes": "Projective conclusion, multiple-type corollary, skew-model heading and first proof portion; no overflow."
+      },
+      {
+        "page": 17,
+        "actual_image_viewed": true,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final/page-17.png",
+        "image_bytes": 346168,
+        "image_sha256": "4667053baeeaef7bba27b540062e0f9d8e398e03ade6c2d00686635f85345e2b",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "result": "pass",
+        "notes": "Skew-model conclusion, semilinear proof, Riemann–Hurwitz and different displays; readable."
+      },
+      {
+        "page": 18,
+        "actual_image_viewed": true,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final/page-18.png",
+        "image_bytes": 462808,
+        "image_sha256": "2d928b5d8af068bc8d407f08cb0be87b1897c407424f7adec37c51baf1875853",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "result": "pass",
+        "notes": "Semilinear parameter construction, inverse-arrow display, jet bounds; clear equations and page break."
+      },
+      {
+        "page": 19,
+        "actual_image_viewed": true,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final/page-19.png",
+        "image_bytes": 385436,
+        "image_sha256": "73e9fa201ad6d2bd162d91bb231e0c87100324dab0e5997e97bc76bd216abf4d",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "result": "pass",
+        "notes": "Cancellation conclusion and characteristic-zero count; heading, permutation display and proof fit."
+      },
+      {
+        "page": 20,
+        "actual_image_viewed": true,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final/page-20.png",
+        "image_bytes": 418524,
+        "image_sha256": "255019ac1870e18737dfc40f8353b5d89d7336349e4b466f463784a8ed3bdf6e",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "result": "pass",
+        "notes": "Cubic obstruction statement and normal-form/trace calculation; equation20 and valuation criterion fit."
+      },
+      {
+        "page": 21,
+        "actual_image_viewed": true,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final/page-21.png",
+        "image_bytes": 473431,
+        "image_sha256": "bc8261e6f642e97cce12bcff400f691a692a705e45855f9862f1b42c1adc49af",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "result": "pass",
+        "notes": "Positive repair and local lifting lemma; all displayed ring/formula symbols readable."
+      },
+      {
+        "page": 22,
+        "actual_image_viewed": true,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final/page-22.png",
+        "image_bytes": 511741,
+        "image_sha256": "7b37fef4c460e4e65106570080cd1d6ff6a9cf344a245f6ac42aeebd2f04885b",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "result": "pass",
+        "notes": "Finite-algebra patching and start of cover proof; citations and equations clear."
+      },
+      {
+        "page": 23,
+        "actual_image_viewed": true,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final/page-23.png",
+        "image_bytes": 495752,
+        "image_sha256": "dcfbf4767a4acf0df918cb38657ffcc81e6d95d01e2b22f767fdc72644bc95e4",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "result": "repair required",
+        "notes": "Common discriminant \\mathcal\\Delta appears as centered dot, including its definition and degree. Remaining text/layout clear."
+      },
+      {
+        "page": 24,
+        "actual_image_viewed": true,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final/page-24.png",
+        "image_bytes": 414110,
+        "image_sha256": "2137dea4dfd06d37b52bf6e13f7e77072571e6f0df3227d4042ce2fde5dd9dd3",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "result": "repair required",
+        "notes": "Generic discriminant \\mathcal\\Delta_{Kbar} has same dot defect. Scope examples otherwise readable."
+      },
+      {
+        "page": 25,
+        "actual_image_viewed": true,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final/page-25.png",
+        "image_bytes": 483569,
+        "image_sha256": "2704f4e47d83f85463b386271b3fe51d1f2c8cc4258f1866f8bebabc4066cb32",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "result": "pass",
+        "notes": "Examples, Method/provenance and controls paragraphs; approved 'paper’s proofs' wording visible, no overlap."
+      },
+      {
+        "page": 26,
+        "actual_image_viewed": true,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final/page-26.png",
+        "image_bytes": 427528,
+        "image_sha256": "53fc969132d1f99606175c050f455fc24e9925c2a8a75f04baf42dcf12b972d1",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "result": "pass",
+        "notes": "All11 bibliography entries and URLs legible. Pappas–Rapoport precedes Kumar rather than APA alphabetical position."
+      }
+    ],
+    "result": "not approved: four mathcal-Delta glyphs require correction on pages23–24",
+    "other_presentation_note": "Move Pappas–Rapoport after Mondal, before Saidi for alphabetical APA reference order."
+  },
+  "final_candidate": {
+    "source_sha256": "578f4d6284aca0ccfe9d06fb2153c3f64c2fc83f0b7249dea1722cadb1a62be9",
+    "source_bytes": 95702,
+    "pdf_sha256": "fb0a0f437eec561be3485972640878bdf828bb8c0d147edec190c50d2a2c7c6f",
+    "pdf_bytes": 589186,
+    "pdf_pages": 26,
+    "pages": [
+      {
+        "page": 14,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final_corrected/page-14.png",
+        "image_bytes": 410487,
+        "image_sha256": "da2c3f30c3af6adc1abb8f1d0de60a860ac09eead1b2eae42a705d10208f9733",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "byte_identical_to_initial": true,
+        "actual_final_image_viewed_again": false,
+        "inspection_binding": "exact raster equality to actually viewed initial image",
+        "result": "pass",
+        "notes": "Final rendered PNG byte-for-byte identical to the initially actually viewed image."
+      },
+      {
+        "page": 15,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final_corrected/page-15.png",
+        "image_bytes": 368294,
+        "image_sha256": "76610b0f51b5700692b30fc6445ff9efbfe13212629abbfa0df29ac5b7ae8141",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "byte_identical_to_initial": true,
+        "actual_final_image_viewed_again": false,
+        "inspection_binding": "exact raster equality to actually viewed initial image",
+        "result": "pass",
+        "notes": "Final rendered PNG byte-for-byte identical to the initially actually viewed image."
+      },
+      {
+        "page": 16,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final_corrected/page-16.png",
+        "image_bytes": 388145,
+        "image_sha256": "58590dedf841294d8be1a1d82b4e77241fd7252c3c0a9bc6e741b832697519e4",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "byte_identical_to_initial": true,
+        "actual_final_image_viewed_again": false,
+        "inspection_binding": "exact raster equality to actually viewed initial image",
+        "result": "pass",
+        "notes": "Final rendered PNG byte-for-byte identical to the initially actually viewed image."
+      },
+      {
+        "page": 17,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final_corrected/page-17.png",
+        "image_bytes": 346168,
+        "image_sha256": "4667053baeeaef7bba27b540062e0f9d8e398e03ade6c2d00686635f85345e2b",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "byte_identical_to_initial": true,
+        "actual_final_image_viewed_again": false,
+        "inspection_binding": "exact raster equality to actually viewed initial image",
+        "result": "pass",
+        "notes": "Final rendered PNG byte-for-byte identical to the initially actually viewed image."
+      },
+      {
+        "page": 18,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final_corrected/page-18.png",
+        "image_bytes": 462808,
+        "image_sha256": "2d928b5d8af068bc8d407f08cb0be87b1897c407424f7adec37c51baf1875853",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "byte_identical_to_initial": true,
+        "actual_final_image_viewed_again": false,
+        "inspection_binding": "exact raster equality to actually viewed initial image",
+        "result": "pass",
+        "notes": "Final rendered PNG byte-for-byte identical to the initially actually viewed image."
+      },
+      {
+        "page": 19,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final_corrected/page-19.png",
+        "image_bytes": 385436,
+        "image_sha256": "73e9fa201ad6d2bd162d91bb231e0c87100324dab0e5997e97bc76bd216abf4d",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "byte_identical_to_initial": true,
+        "actual_final_image_viewed_again": false,
+        "inspection_binding": "exact raster equality to actually viewed initial image",
+        "result": "pass",
+        "notes": "Final rendered PNG byte-for-byte identical to the initially actually viewed image."
+      },
+      {
+        "page": 20,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final_corrected/page-20.png",
+        "image_bytes": 418524,
+        "image_sha256": "255019ac1870e18737dfc40f8353b5d89d7336349e4b466f463784a8ed3bdf6e",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "byte_identical_to_initial": true,
+        "actual_final_image_viewed_again": false,
+        "inspection_binding": "exact raster equality to actually viewed initial image",
+        "result": "pass",
+        "notes": "Final rendered PNG byte-for-byte identical to the initially actually viewed image."
+      },
+      {
+        "page": 21,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final_corrected/page-21.png",
+        "image_bytes": 473431,
+        "image_sha256": "bc8261e6f642e97cce12bcff400f691a692a705e45855f9862f1b42c1adc49af",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "byte_identical_to_initial": true,
+        "actual_final_image_viewed_again": false,
+        "inspection_binding": "exact raster equality to actually viewed initial image",
+        "result": "pass",
+        "notes": "Final rendered PNG byte-for-byte identical to the initially actually viewed image."
+      },
+      {
+        "page": 22,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final_corrected/page-22.png",
+        "image_bytes": 511741,
+        "image_sha256": "7b37fef4c460e4e65106570080cd1d6ff6a9cf344a245f6ac42aeebd2f04885b",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "byte_identical_to_initial": true,
+        "actual_final_image_viewed_again": false,
+        "inspection_binding": "exact raster equality to actually viewed initial image",
+        "result": "pass",
+        "notes": "Final rendered PNG byte-for-byte identical to the initially actually viewed image."
+      },
+      {
+        "page": 23,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final_corrected/page-23.png",
+        "image_bytes": 496509,
+        "image_sha256": "1b98038d8e40c7d96e1d37b663db2d55588dc3032f72816ac6e96169733aa8cf",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "byte_identical_to_initial": false,
+        "actual_final_image_viewed_again": true,
+        "inspection_binding": "actual final image view",
+        "result": "pass",
+        "notes": "Actual corrected image viewed: Delta glyphs now visible; no clipping or overlap."
+      },
+      {
+        "page": 24,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final_corrected/page-24.png",
+        "image_bytes": 415642,
+        "image_sha256": "57f701277f6a713ba368a72229900e7f2c6cb211cca96f6f598494f268bba96f",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "byte_identical_to_initial": false,
+        "actual_final_image_viewed_again": true,
+        "inspection_binding": "actual final image view",
+        "result": "pass",
+        "notes": "Actual corrected image viewed: Delta glyphs now visible; no clipping or overlap."
+      },
+      {
+        "page": 25,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final_corrected/page-25.png",
+        "image_bytes": 483569,
+        "image_sha256": "2704f4e47d83f85463b386271b3fe51d1f2c8cc4258f1866f8bebabc4066cb32",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "byte_identical_to_initial": true,
+        "actual_final_image_viewed_again": true,
+        "inspection_binding": "actual final image view",
+        "result": "pass",
+        "notes": "Actual corrected image viewed: Method text unchanged and readable."
+      },
+      {
+        "page": 26,
+        "image_path": "/workspace/scratch/26bba572f9b0/tmp/pdfs/p22_referee_final_corrected/page-26.png",
+        "image_bytes": 427554,
+        "image_sha256": "725b972bc1a686da5fb8046872583a0586ac201a0d0802f5c8b61a15b95a30cd",
+        "pixels": [
+          1344,
+          1900
+        ],
+        "byte_identical_to_initial": false,
+        "actual_final_image_viewed_again": true,
+        "inspection_binding": "actual final image view",
+        "result": "pass",
+        "notes": "Actual corrected image viewed: all eleven references readable in alphabetical author order."
+      }
+    ],
+    "result": "PASS for pages14–26; root independently reports final pages1–13 PASS",
+    "exact_correction_diff": "records/p22_visual_correction.diff, read in full",
+    "corrections": "Four mathcal-Delta occurrences replaced with plain Delta; Pappas–Rapoport moved after Mondal, before Saidi.",
+    "root_remaining_math_gate": "Root reports complete fresh comparison and manifest accepted; no remaining gate."
+  },
+  "status": "APPROVED for exact final source/PDF within referee scope; no unresolved visual defect.",
+  "updated_utc": "2026-12-07T02:10:11.334924+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "utc": "2026-12-07T02:01:19.804831+00:00",
+  "new_findings": [
+    {
+      "paper": "picard_covers",
+      "location": "M09: Kumar–Parameswaran, arXiv v1, Theorem 2.20, printed p. 5",
+      "kind": "mathematics",
+      "what_was_wrong": "The external orbifold Riemann–Hurwitz display has d(2g(X,P)−1), contradicting the identity map with trivial branch data. This is a v1 source finding; the published 2019 formula was not compared.",
+      "correction": "Replace −1 by −2 for finite separable covers. The corrected formula is 2g(Y,Q)−2=d(2g(X,P)−2)+deg D. Different transitivity in the two local towers, the definitions of orbifold genus and ramification divisor, and ordinary Riemann–Hurwitz give a complete direct proof in records/p22_kumar_parameswaran_verification.md.",
+      "how_checked": "Root, source worker and nonediting referee independently read the complete nearest argument and actually viewed printed p. 5. The identity of P1 with trivial data gives −2=−1 for the printed formula and −2=−2 for the correction. Corollary 2.39 and the manuscript counting proofs do not use the faulty display."
+    },
+    {
+      "paper": "picard_covers",
+      "location": "C05: Introduction, qualitative finite-target finiteness",
+      "kind": "credit and citation",
+      "what_was_wrong": "The introduction did not identify qualitative finiteness already implied by Kumar–Parameswaran’s finite-generation theorem for formal-orbifold fundamental groups.",
+      "correction": "Cite Definition 2.6(3) and Corollary 2.39 in arXiv1512.03235v1. Prescribed local kernel fields define branch data; the representation factors through its finitely generated profinite group. The resulting finite |H|^d count does not give the uniform quadratic rank exponents. The published bibliography is identified separately from the pinned preprint numbering.",
+      "how_checked": "Root and source worker read the complete finite-generation chain through Proposition 2.30 and Corollary 2.39. The nonediting referee independently read that chain and approved the exact new paragraph before insertion. The deduction also covers fixed semilinear targets; no uniform generator bound is inferred."
+    }
+  ],
+  "counts": {
+    "paper_findings": 19,
+    "global_findings": 77,
+    "paper_mathematics": 9,
+    "paper_credit": 5,
+    "paper_presentation": 5,
+    "global_events": 758,
+    "paper_events": 166
+  },
+  "prior_nonpaper_finding_bytes_preserved": true,
+  "new_event_rows": 10,
+  "release_status": "Not posting-ready; written comparison and final production pending"
+}

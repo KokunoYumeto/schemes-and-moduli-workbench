@@ -1,0 +1,18 @@
+{
+  "accepted_utc": "2026-12-07T02:08:01.114445+00:00",
+  "checks": {
+    "LITERATURE.tsv": {
+      "prefix": true,
+      "current": true
+    },
+    "LITERATURE.md": {
+      "prefix": true,
+      "current": true
+    },
+    "AUDIT_WAITING_PAPERS_20261206_references.bib": {
+      "prefix": true,
+      "current": true
+    }
+  },
+  "sources_scope": "Root read full source-scope supplement and prior source verification. KP complete nearest chain and corrected RH proof read by root; other fresh inputs source worker verified at exact scopes, not represented as full upstream proof audits."
+}

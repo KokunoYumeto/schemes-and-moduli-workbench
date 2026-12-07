@@ -1,0 +1,95 @@
+{
+  "A": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "1/2",
+      "0"
+    ]
+  ],
+  "b": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0"
+    ]
+  ],
+  "corrected_special_retract_identity_passes": true,
+  "delta": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0"
+    ]
+  ],
+  "h": [
+    [
+      "0",
+      "-1"
+    ],
+    [
+      "0",
+      "0"
+    ]
+  ],
+  "hypotheses": {
+    "b_plus_delta_squared_zero": true,
+    "b_squared_zero": true,
+    "h_squared_zero": true,
+    "identity_minus_delta_h_invertible": true,
+    "ip_equals_identity_plus_bh_plus_hb_for_L_zero": true
+  },
+  "limitation": "A finite exact control, not a proof of the whole manuscript or the perturbation lemma.",
+  "p2_ordering_zero_factor_caveat": "Both placements vanish; no false equality is asserted from this example.",
+  "p3_step4_correct_bhAh": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1/2"
+    ]
+  ],
+  "p3_step4_printed_bhAb": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ]
+  ],
+  "p3_terms_differ": true,
+  "p4_correct_rhs_delta": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0"
+    ]
+  ],
+  "p4_printed_A_times_identity_minus_h_delta": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0"
+    ]
+  ],
+  "p4_printed_rhs_identity_is_false": true,
+  "scope": "Crainic arXiv:math/0403266v1, exact rational 2x2 countercontrols"
+}

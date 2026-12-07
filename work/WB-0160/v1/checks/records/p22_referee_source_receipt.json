@@ -1,0 +1,125 @@
+{
+  "created_utc": "2026-12-07T01:04:37.292050+00:00",
+  "referee": "GPT-6 Astra (ChatGPT Pro mode; reasoning effort not separately exposed)",
+  "input_sha256": "045e23ef8869573f77982bc9d25375dfd47dd3b14e98131cac9f4b3d3df91913",
+  "source_files": [
+    {
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_referee_sources/crainic.pdf",
+      "url": "https://arxiv.org/pdf/math/0403266v1",
+      "bytes": 203151,
+      "sha256": "7999b34428a9193c6cf96137abb2feb58d83a9eaab403ba8f125f0e4972da96b",
+      "read_scope": "Complete §§2.1–2.4 and §3.2, pp.1–4; §3.1 also read. Source page images3 and4 actually viewed."
+    },
+    {
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_referee_sources/dejong_katz.dvi",
+      "url": "https://www.math.columbia.edu/~dejong/papers/curves.dvi",
+      "bytes": 55584,
+      "sha256": "628402ad6f4dd7809d75ce9f107e2a0d33c33ae6b7150d30125731b5b5f4f45f",
+      "read_scope": "Original primary DVI; locally converted for extraction and visual inspection."
+    },
+    {
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_referee_sources/dejong_katz.pdf",
+      "url": "local conversion of curves.dvi with dvipdfmx",
+      "bytes": 113116,
+      "sha256": "929bc20a2fa93c31d3aa887a0b2fa3c6655f939cf24f7a5122822cddd8cec9ff",
+      "read_scope": "§4.1 and entire Proposition4.2 proof, pp.4–6; §4.3 and Lemmas4.4–4.5 with proofs, pp.6–7. Images of pp.5–6 actually viewed."
+    },
+    {
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_referee_sources/sga1.pdf",
+      "url": "https://arxiv.org/pdf/math/0206203v2",
+      "bytes": 2566756,
+      "sha256": "8e64218d356456c534eebf996940f0f957e43b54f1a080241debe12cbaf60d3c",
+      "read_scope": "ExposéIII: §4.1–4.2, printedp58; §6.1–6.10 and §7.1–7.4, printedpp64–70 (including whole nearest lifting proof). ExposéXIII: Corollary2.12 and full proof, printedpp290–292, with §2.11 context. No claim to have proof-read all343pages."
+    },
+    {
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_referee_sources/luo.pdf",
+      "url": "https://arxiv.org/pdf/2606.31341v2",
+      "bytes": 311331,
+      "sha256": "74779c8928dcef992abd4b7f9ae20425c33d241c9eeb8cf8351f3590ece2ce11",
+      "read_scope": "Fetched and handed to root; NOT proof-read by this referee."
+    },
+    {
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_referee_sources/mondal.pdf",
+      "url": "https://arxiv.org/pdf/1806.05346v5",
+      "bytes": 4206315,
+      "sha256": "6fed5b20d631b83eca120ecf4f17fb03e14b8d8fce03382cd5aedb04c723332d",
+      "read_scope": "Fetched and handed to root; NOT proof-read by this referee."
+    },
+    {
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_novelty_sources/Katz1986.pdf",
+      "url": "https://doi.org/10.5802/aif.1069",
+      "bytes": 2317297,
+      "sha256": "dbac7cd174a34660994fec429c39ff8b05c6553016942350b132b21aa7de98f0",
+      "read_scope": "Theorem2.1.4 with setup and complete §§2.2–2.4, printedpp92–98; independently read for the revised p-group comparison. Section1.4.8 at printedpp81–82 also read for the henselian/completed Galois comparison.",
+      "provenance": "Shared primary source fetched by root/source worker; this referee read the primary extraction, not another referee report."
+    },
+    {
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_novelty_sources/PappasRapoport0811.pdf",
+      "url": "https://arxiv.org/abs/0811.1170v1",
+      "bytes": 464271,
+      "sha256": "bdbaaedea34c3db9320d0d9940b37f8f7c600128e83f637dde3abccb4165d9ce",
+      "read_scope": "Proposition2.2 and Lemma2.3 with complete proofs, pp8–9, with preceding setup and following remark context. Orientation slip in part1 independently confirmed from the proof computation.",
+      "provenance": "Shared primary source fetched by root/source worker; this referee read the primary extraction, not another referee report."
+    },
+    {
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_sources/Saidi2004.pdf",
+      "url": "https://doi.org/10.1016/S0021-8693(03)00288-6",
+      "bytes": 322041,
+      "sha256": "a02d621cb90890c15155c99930d09856c24866c3db659f1b994e3006d2706e8a",
+      "read_scope": "Formal-patching setup §1, Definition1.1 and Proposition1.2, followed by complete Proposition1.6 proof, journalpp110–112. No whole-paper or underlying Ferrand–Raynaud proof-reading claim.",
+      "provenance": "Root-shared primary journal PDF; extraction made in own tmp directory."
+    },
+    {
+      "path": "/workspace/scratch/26bba572f9b0/tmp/p22_referee_sources/KumarParameswaran1512v1.pdf",
+      "url": "https://arxiv.org/pdf/1512.03235v1",
+      "bytes": 243007,
+      "sha256": "068c836fbcf32385e0bbeb058f304ac0492ff6f4374fcde68fa267c3f287a7ea",
+      "read_scope": "Definitions2.1,2.6,2.25; complete Lemma2.12, Corollary2.13, Proposition2.26, Proposition2.30, Corollary2.39 proofs and intervening product/geometric-branch setup; printedpp2–4,7–8,10. Separately Definitions2.17–2.18, Lemma2.19 and complete Theorem2.20 proof, pp5–6. Actual printedp5 image viewed. No full-paper or recursive whole-source-reading claim.",
+      "extraction": {
+        "path": "/workspace/scratch/26bba572f9b0/tmp/p22_referee_sources/KumarParameswaran1512v1.txt",
+        "bytes": 57329,
+        "sha256": "9bfad924109352619410f7c94ca63fb7cccba721dfdf9fb48dbad830787322f6"
+      },
+      "actual_page_image": {
+        "path": "/workspace/scratch/26bba572f9b0/tmp/p22_referee_sources/KumarParameswaran_page5.png",
+        "page": 5,
+        "bytes": 276050,
+        "sha256": "7c00c3304c5220e4b7705aaa820c202a5581715ab0fca2e27304b9ff7e410a96"
+      },
+      "provenance": "Independently fetched from primary arXivv1 URL by this referee after root identified relevant prior credit."
+    }
+  ],
+  "source_date_verification": {
+    "url": "https://www.math.columbia.edu/~dejong/",
+    "web_ref": "turn200581688view0",
+    "locator": "Preprints and papers; entry Counting the number of curves over a finite field; retrieved line114",
+    "conclusion": "Author labels this unpublished and approximately1998–2000; exact date not established."
+  },
+  "limitations": [
+    "No full proof-reading claim for Luo, Mondal, Milne or Stacks; those source checks are independently owned by root.",
+    "Primary PDFs and extractions remain outside audit_work and are not intended for the release archive.",
+    "An earlier de Jong page6 image output was truncated and not counted as inspected; pages5–6 were subsequently viewed successfully in separate calls.",
+    "After root authorized post-freeze comparison, the complete frozen fresh mathematical body Sections0–12 was read; exposure and imported-source limits are in p22_referee_fresh_comparison.md/.json."
+  ],
+  "source_mathematical_findings": {
+    "Crainic": "Main perturbation statement applicable; exact source typos identified and counterchecked.",
+    "de_Jong_Katz": "Lemma4.4 finite-flat assertion and Lemma4.5 arbitrary-discriminant fitting are false for residue characteristic2 and tame degree3. Explicit counterexample, formal normalization proof, sharp cubic repair, and p>localdegree repair are in the referee report. This rejects the written proof step, not the global conclusion of Proposition4.2.",
+    "SGA1": "The precisely read lifting and characteristic-zero presentation inputs support their manuscript applications.",
+    "Kumar_Parameswaran": "Corollary2.39 implies qualitative finiteness for fixed local splitting fields and a fixed finite target. Unused Theorem2.20 display has -1 where -2 is required; actual page image and identity counterexample confirm it, while the full proof already establishes corrected -2."
+  },
+  "additional_web_sources": [
+    {
+      "url": "https://stacks.math.columbia.edu/tag/09EJ",
+      "locator": "Lemma15.115.2 and full proof",
+      "web_ref": "turn458481776view0",
+      "result": "Finite separable extensions descend from completion by Krasner approximation; prose missing hats on A and K are read as A-completion and K-completion."
+    },
+    {
+      "url": "https://stacks.math.columbia.edu/tag/0EXQ",
+      "locator": "Remark15.113.6",
+      "web_ref": "turn458481776view1",
+      "result": "Integral closure in a finite separable extension is one finite DVR when the original DVR is henselian; combined with completion, this supplies connectedness preservation for the Katz comparison."
+    }
+  ],
+  "updated_utc": "2026-12-07T02:01:59.385239+00:00"
+}
