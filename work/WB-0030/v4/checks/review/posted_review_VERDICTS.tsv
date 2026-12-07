@@ -1,0 +1,18 @@
+change	verdict	change_description	reason	proof_or_evidence
+E_IIID_05_DEPTH-h01	accept	Title footnote and date	Preserve AI/CC0/no-human-check footnote and identify the current v3 date.	Successor title/date
+E_IIID_05_DEPTH-h02	revise	Abstract provenance removed	Restore concise provenance/no-human-check sentence as required now; no mathematical alteration.	Successor abstract
+E_IIID_05_DEPTH-h03	accept	Exact scope of SGA2 Conjecture A	The attached annotated SGA2 XIII§6 permits a topological space and locally closed subset with regularity assumptions as needed, including local triangulability. This is the correct report of the conjecture; successor theorem deliberately has precise locally finite polyhedral hypotheses.	REVIEW.md § Scope; successor Section 1
+E_IIID_05_DEPTH-h04	accept	Ragged-right table	Typography only; no mathematical modification. The successor reorganizes the subject and removes this table.	Successor Section 1 and algebraic section
+E_IIID_05_DEPTH-h05	revise	Method, effort and historic checks	Preserve the 30 November review as historical. Use the prescribed model form; record current source checks separately.	Successor Method
+E_IIID_05_DEPTH-h06	accept	Standalone inline bibliography	Citation-key preserving conversion, not a new proof claim. Successor embeds its bibliography.	Successor bibliography
+E_IIID_05_DEPTH-v2-h01	accept	Version 2 date	The supplement and posted metadata identify v2 on2 December 2026; successor is v3.	Successor date and CHANGES.md
+E_IIID_05_DEPTH-v2-h02	accept	Hamm–Lê reference in credit paragraph	Accept the citation with the explicit distinction: chapter metadata/abstract opened; Example 3.1.3 and Theorem 3.1.4 are verified through the annotated SGA2 note. No proof here relies on an unopened chapter.	REVIEW.md § Literature; successor Section 1
+E_IIID_05_DEPTH-v2-h03	accept	Balagopalan and classical RP2 triangulation	Slides 3 and 6 opened; the ten facets are identical. Its classical status is correctly credited.	Successor ex-vsd-six
+E_IIID_05_DEPTH-v2-h04	revise	Hartshorne original ring and Hochster–Yao Example 5.1	Original/complete-ring distinction is correct; add Singh §1 for the polynomial version and explicit infinite socle family omitted by v2. The successor states the exact change of variables.	REVIEW.md § Singh; successor algebraic section
+E_IIID_05_DEPTH-v2-h05	revise	Account of new references and earlier checks	Preserve dated provenance but do not inherit its verification claims as ours. Record Singh’s omission in the v3 version note.	Successor Method and CHANGES.md
+E_IIID_05_DEPTH-v2-h06	accept	Balagopalan bibliography entry	Primary slides opened at 3 and 6; same facet list.	SOURCE_READINGS.tsv; successor bibliography
+E_IIID_05_DEPTH-v2-h07	accept	Hamm–Lê bibliography entry	Bibliographic metadata verified at publisher; exact theorem numbers expressly indirect through SGA2.	SOURCE_READINGS.tsv; successor bibliography
+E_IIID_05_DEPTH-v2-h08	accept	Hochster–Yao bibliography entry	Author PDF Example 5.1 opened; completed hypersurface and socle computation agree. Singh remains earlier source for polynomial formulation.	SOURCE_READINGS.tsv; successor bibliography
+E_IIID_05_DEPTH-c01	accept	Objection recorded in CHANGES.tsv	The named results are prior work; exact SGA2 and Eyral locators checked. Hamm–Lê numbers remain explicitly through SGA2.	REVIEW.md; per-hunk rows above
+E_IIID_05_DEPTH-c02	accept	Objection recorded in CHANGES.tsv	All named antecedents retain their ownership; Singh’s polynomial-family credit is added where v2 omitted it.	REVIEW.md; per-hunk rows above
+E_IIID_05_DEPTH-diff	accept	Objection recorded in CHANGES.tsv	All six v1 diff hunks and all eight v2 diff hunks are adjudicated separately.	REVIEW.md; per-hunk rows above
