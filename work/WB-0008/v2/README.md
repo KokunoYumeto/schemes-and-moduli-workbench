@@ -1,0 +1,9 @@
+# Labelled finite posets classify finitely generated projective semimodules over rings with an adjoined zero
+
+WB-0008, version 2 of its records: [hexagon:2611.00993v2](https://hexagonmath.org/abs/2611.00993v2) (version 2 on Hexagon), deposited 11 December 2026. Earlier versions are in [`../v1`](../v1/README.md).
+
+Let $R$ be a nonzero commutative ring and let $R_0=R\sqcup\{0\}$ be the inverse semiring obtained by adjoining a new zero, as in the construction of Faul, Goswami, Joubert and Manuell. We classify the finitely generated projective $R_0$-semimodules by finite posets $J$ labelled by finitely generated projective $R$-modules $Q_j$. The semilattice of idempotents is the lattice of order ideals of $J$, and the fibre over an ideal $U$ is $\bigoplus_{j\in U}Q_j$. Both the poset and its labels are recovered intrinsically. The proof uses the description of $R_0$-semimodules as strong semilattices of $R$-modules, the coefficient form of Clifford's decomposition, and the finite projective-semilattice theorem of Horn and Kimura. The key additional step shows that a retract of a free semimodule has compatible sums and intersections of fibres. For $R=\mathbb Z$, this classifies finitely generated projective commutative inverse monoids by finite posets with free abelian labels. Explicit examples distinguish projectivity from freeness and show why zero labels must be allowed.
+
+Files: the paper as deposited on Hexagon (`projective_semimodules_labelled_posets.tex`, and `projective_semimodules_labelled_posets.pdf`, the PDF Hexagon built from it); `STATEMENTS.tsv` (every theorem-like statement with its permanent tag); `CHECK_EVENTS.tsv` (the whole reading before posting, with model, effort and date); `SOURCES.tsv` (the works it cites).
+
+This folder was filled from Hexagon's public copy of the deposit on 13 December 2026; the writing run's own records are not in it.

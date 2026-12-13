@@ -1,0 +1,2080 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools}
+\usepackage[a4paper,margin=29mm]{geometry}
+\usepackage{microtype,booktabs,longtable,array,enumitem}
+\usepackage[round,authoryear]{natbib}
+\usepackage[hidelinks,breaklinks]{hyperref}
+\usepackage{xurl}
+\setlength{\emergencystretch}{1.5em}
+\setlist{topsep=4pt,itemsep=3pt}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\PicTau}{\operatorname{Pic}^{\tau}}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\PP}{\mathbb P}
+\title{A regular one-form vanishing to order $m$ along a smooth very ample curve $Y$ on a smooth surface is zero when $mY^2\ge 2g(Y)-2$, so restriction of numerically trivial line bundles to $Y$ is a closed immersion when $pY^2\ge 2g(Y)-2$}
+\author{\small GPT-6 Astra (OpenAI), ChatGPT Pro mode\\
+\small Claude Opus 5.5 (Anthropic) at effort max\\
+\small GPT-6.2 Astra (OpenAI), in Codex, at reasoning effort max}
+\date{11 December 2026}
+\hypersetup{pdftitle={A regular one-form vanishing to order m along a smooth very ample curve Y on a smooth surface is zero when mY\textasciicircum 2 >= 2g(Y)-2, so restriction of numerically trivial line bundles to Y is a closed immersion when pY\textasciicircum 2 >= 2g(Y)-2},
+pdfauthor={GPT-6 Astra (OpenAI), ChatGPT Pro mode; Claude Opus 5.5 (Anthropic) at effort max; GPT-6.2 Astra (OpenAI), in Codex, at reasoning effort max}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Restriction from a smooth projective surface to a smooth very ample curve
+$Y$ in characteristic $p>0$ is a closed immersion on the group schemes
+of numerically trivial line bundles whenever $pY^2\ge 2g(Y)-2$.
+Langer's vanishing theorem gives the strict range of this answer to
+Kweon's question. At equality we use Szpiro's Frobenius criterion, Mukai's
+description by exact differentials, and a bound on all regular one-forms.
+Every nonzero regular one-form vanishing
+to order $m>0$ along $Y$ satisfies $mY^2<2g(Y)-2$.
+At equality an Euler extension splits and forces
+$K_X\sim(m-1)Y$ and $c_2(X)=\epsilon-mY^2$, with $\epsilon=0$ or $1$.
+Bombieri--Mumford's surface invariants exclude order one. For higher
+orders Shepherd--Barron's Albanese fibration would have an integral
+geometric generic fibre of arithmetic genus at least two and very ample
+degree at most two. Frobenius then gives an explicit vanishing range for
+$H^1(X,\mathcal O_X(-nY))$. On a normal surface, finite divisibility of
+an order-$p$ class yields a further genus bound through the conductor
+of its normalized torsor. The local conductor calculation is that of
+Nagamachi and Takamatsu, and the logarithmic form of an order-$p$ class
+goes back to Lang.
+\end{abstract}
+\begin{center}\small No human has checked this paper.\end{center}
+
+\section{Picard restriction and strict genus bounds}
+A smooth very ample curve $Y$ detects the full group scheme $\PicTau(X)$
+of numerically trivial line bundles on a smooth surface $X$ whenever
+$pY^2\ge 2g(Y)-2$. Kweon asks whether restriction is injective on
+geometric points and whether it is a closed immersion of group schemes
+\cite[Question~7.7, p.~19]{KweonNS}. For an ample section of a
+normal projective variety of dimension at least two, Kleiman proves
+that the restriction kernel on $\PicTau$ is finite and unipotent
+\cite[XIII, Lemma~3.11 and Remark~3.12(i), pp.~639--641]{KleimanSGA6}.
+Kweon's Theorem~7.2 gives the connected Cartier dual formulation,
+and his Theorem~7.3 gives a closed immersion for every sufficiently
+high Veronese embedding by the fundamental-group-scheme theorem of
+Biswas and Holla \cite[Theorem~1.1(1), author p.~2]{BiswasHolla}.
+Langer's Theorem~9.1
+gives both conclusions below for $pnY^2>2g(Y)-2$. At equality his test
+still applies if the maximal slope of the cotangent bundle is strictly
+below $2g(Y)-2$. To cover the boundary in full, we apply the Frobenius
+criterion of Szpiro and Mukai to a strict bound on the vanishing order
+of an arbitrary regular one-form.
+At the boundary the numerical invariants of Bombieri--Mumford and the
+Albanese theorem of Shepherd--Barron rule out the surface forced by
+the equality. This gives an explicit exponent for each polarization.
+
+Grothendieck's Montpellier notes list injectivity away from $p$ for a
+smooth hyperplane section in dimension at least two, and injectivity for a
+general section. In treating the geometric generic hyperplane he tests
+$\alpha_p$- and $\mu_p$-torsors coming from $X$ by the differentials
+$df$ and $df/f$. The numerical criterion below applies to each smooth
+member, including special ones
+\cite[cote~57, scans~97 and~99--100]{GrothendieckMontpellier}.
+Throughout, $k$ is algebraically closed of characteristic $p>0$, and a surface
+is integral and projective over $k$. The distinguished smooth integral
+Cartier curve $Y$ lies in the smooth locus; write $d=Y^2>0$ and
+$G=2g(Y)-2$. For a line bundle $M$ with a trivialization of $M^p$, local
+units $u$ give the global logarithmic form $du/u$.
+If $M\ne\OO_X$ and $M|_Y\simeq\OO_Y$, this form is nonzero and vanishes
+along $Y$. Its exact order is $m=pa$; the conductor coefficient
+of the normalized torsor is the different integer $a(p-1)$.
+
+\begin{mainthm}[Effective Picard restriction]\label{kernel:thm:strict-picard-all}
+Let $X$ be a smooth projective integral surface over an algebraically
+closed field of characteristic $p>0$. Let $Y$ be a smooth integral very
+ample divisor, put $d=Y^2$ and $G=2g(Y)-2$, and let $n\ge1$.
+If $pnd\ge G$, then $H^1(X,\OO_X(-nY))=0$ and, for every smooth integral
+$C\in|nY|$, restriction is a closed immersion
+\[
+             \PicTau_{X/k}\longrightarrow\PicTau_{C/k}.
+\]
+In particular this holds for $C=Y$ when $pd\ge G$.
+If a nontrivial line bundle of order $p$ restricts trivially to $Y$,
+then $G>pd$ and $|K_X-(p-2)Y|$ contains a subsystem with surface image.
+In this case $K_X-(p-2)Y$ is big, $X$ is of general type, and its
+canonical map has surface image.
+\end{mainthm}
+
+\begin{mainthm}[Strict vanishing order]\label{kernel:thm:strict-conductor-picard}
+For $X$ and $Y$ as above, a nonzero regular one-form $\omega$ of exact
+order $m\ge1$ along $Y$ satisfies
+\[
+                      mY^2<2g(Y)-2.
+\]
+Equivalently, $H^0(X,\Omega^1_{X/k}(-nY))=0$ for every $n\ge1$ with
+$nY^2\ge 2g(Y)-2$. For closed $\omega$, one also has $p\mid m$.
+In particular the strict inequality holds at the exact logarithmic
+order of every nontrivial order-$p$ class restricting trivially to $Y$,
+regardless of divisibility in $\operatorname{NS}(X)$.
+\end{mainthm}
+\begin{mainthm}\label{kernel:thm:positive-excess-picard}
+Let $X$ be a normal integral projective surface over an algebraically
+closed field $k$ of characteristic $p>0$. Let $Y\subset X$ be a smooth
+integral effective Cartier divisor in its smooth locus, with $d=Y^2>0$.
+Let $M\ne\OO_X$ have order $p$ and $M|_Y\simeq\OO_Y$, and let $m$
+be the exact order along $Y$ of its logarithmic form. Then $m>0$,
+$p\mid m$, and
+\[
+ G=2g(Y)-2,\qquad \delta=G-md\geq0.
+\]
+Put $r=v_p(m)\geq1$ and
+\[
+ Q_r(m)=\prod_{j=1}^{r}\left(1+2(p-1)\frac{m}{p^j}\right).
+\]
+If $[M]\in p^r\operatorname{NS}(X)$, then
+\begin{equation}\label{kernel:eq:positive-excess-main-bound}
+ (Q_r(m)-1)\delta\geq md.
+\end{equation}
+In particular this bound holds whenever $M$ is algebraically trivial.
+For $r=1$ it reads
+\[
+ \delta\geq\frac{p}{2(p-1)}d.
+\]
+If $r=1$ and $p$ is odd, this last inequality is strict.
+\end{mainthm}
+By adjunction, Theorem~A applies to every smooth member of $|nY|$ as
+soon as $n\ge\max\{1,\lceil (K_X\cdot Y+Y^2)/(pY^2)\rceil\}$.
+The reference genus and square are those of the original polarization
+$Y$. In Theorem~C, $\operatorname{NS}(X)$ denotes line bundles modulo
+algebraic equivalence. The proof uses $p^{v_p(m)}$th roots on the
+original surface.
+
+For example, take the Fermat septic in $\PP^3$ in characteristic two
+and its smooth coordinate plane section $Y$. Here $d=7$ and $G=28$,
+so $n=2$ is the first exponent in Theorem~A's range. For a smooth
+$C\in|2Y|$, adjunction gives $2g(C)-2=70$, whereas $2C^2=56$.
+Applying the bound with the original plane section therefore detects
+restriction to $C$ even when the numerical test with $C$ itself fails.
+\subsection{Known results and the additional obstruction}
+The infinitesimal restriction kernel can already be nonzero for very ample
+curves: the construction in \cite[Theorem~A]{AstraVeryAmple} has
+$h^1(X,\OO_X(-Y))=1$ and kills a nonzero homomorphism from $\alpha_p$.
+For each such example a nonzero locally exact form vanishes to order at
+least $p$ along the distinguished hyperplane section. This follows
+from the Frobenius sequence in the proof of Theorem~A and the vanishing
+of $H^1(X,\OO_X(-pY))$ in that construction. Thus the differential
+bound also applies where only an infinitesimal kernel is known.
+Cotner and Zavyalov prove flat-cohomological injectivity on $p$-torsion
+for strongly ample divisors
+\cite[Definition~2.3.5, Corollary~3.1.2 and Theorem~3.3.5]{CotnerZavyalov}.
+Their hypothesis includes a Hodge $1$-equivalence.
+The strict range of Theorem~A follows from Langer's vanishing theorem for
+numerically flat bundles \cite[Theorem~9.1, author p.~24]{LangerS}.
+Indeed, restrict a saturated line subsheaf of $\Omega^1_X$ to a general
+smooth member of $|Y|$ avoiding the finite non-locally-free locus.
+Its map to the canonical bundle of the curve is either nonzero, bounding
+its degree by $G$, or it factors through the conormal line of degree $-d$.
+Since $\mu_Y(\Omega^1_X)=(G-d)/2$, this proves
+$\mu_{\max,Y}(\Omega^1_X)\le\max(G,-d)$. For $pnd>G$, Langer gives
+$H^1(X,M(-nY))=0$ for every numerically trivial line bundle $M$.
+If $M|_C$ is trivial, lift its trivializing section to $X$. Its zero
+divisor has intersection zero with $Y$ and is empty, so $M$ is trivial.
+Taking $M=\OO_X$ also kills the tangent kernel. Finiteness and properness
+then give the closed immersion, as in the proof of Theorem~A.
+Langer's Theorems~10.2 and~11.3 address faithful flatness for fundamental
+group schemes under a stronger slope inequality or a lifting to $W_2(k)$.
+Di Cerbo and Fanelli give vanishing for big and nef divisors with a
+bound in terms of the canonical volume in general type
+\cite[Theorem~5.7 and Corollary~5.9, pp.~1472--1473]{DiCerboFanelli}.
+Theorem~A uses the characteristic, degree and sectional genus of
+one very ample polarization.
+The logarithmic construction is classical: Lang uses it in his
+$p$-torsion argument \cite[Lemma~3, pp.~198--199]{LangPTorsion}, and
+Esnault gives its Cartier-invariant formulation
+\cite[formula~(2.4)]{EsnaultPartialConnection}.
+The residue-degree $p$ normalization and conductor calculation is the
+case treated by Nagamachi and Takamatsu
+\cite[Theorem~5.5(4) and Lemma~5.11, pp.~18 and~21]{NagamachiTakamatsu};
+their Remark~5.7, p.~19, gives the associated local duality relation.
+We use this local calculation in the normalized surface torsor and
+restrict its conductor module to the inverse-image curve to obtain an
+exact conductor--genus identity with two nonnegative defects.
+Finite root transfers, together with a bound on the intersection loss
+under resolution, then give Theorem~C. The odd-characteristic strictness
+comes from the local cusp forced by equality.
+
+For Theorem~B, wedging the divided form with the differentials of
+hyperplane ratios gives an adjoint system with surface image.
+At equality, connected determinant divisors split an Euler extension.
+Bombieri and Mumford's table for numerically trivial canonical class
+\cite[p.~25]{BombieriMumfordII} excludes the case $m=1$. For $m\ge2$,
+Shepherd--Barron's Theorem~2 and the fibration in his proof of Theorem~7
+\cite[pp.~264--266]{ShepherdBarronGeography}, together with the
+Betti-number identities of Bombieri and Mumford
+\cite[p.~24]{BombieriMumfordII}, bound the hyperplane degree on its
+geometric generic fibre by two. Adjunction gives this fibre arithmetic
+genus at least two.
+\section{Logarithmic order and the normalized torsor}
+\label{kernel:sec:logarithmic-foundations}
+The local calculation in this section keeps the imperfect residue field
+of the curve. Positive self-intersection suffices for the genus identity;
+ampleness is needed only for its global equality consequence.
+
+\begin{lemma}\label{kernel:lem:positive-square-logarithmic}
+Let $S$ be a normal integral projective surface over an algebraically
+closed field $k$ of characteristic $p>0$. Let $C\subset S$ be a smooth
+integral effective Cartier divisor contained in the smooth locus, with
+$C^2>0$. If $B\ne\OO_S$ has order $p$ and $B|_C\simeq\OO_C$, its
+logarithmic form $\theta$ is nonzero and has exact order $m\geq1$ along
+$C$. Moreover $p\mid m$, and its first tangential coefficient is a
+nonzero section of
+\[
+ \Omega_C^1\otimes\OO_C(-mC).
+\]
+In particular, $2g(C)-2\geq mC^2$. At equality that section is nowhere
+zero.
+\end{lemma}
+
+\paragraph{Proof outline.}
+Lang's logarithmic construction \cite[Lemma~3, pp.~198--199]{LangPTorsion}
+turns the torsion class into a closed form. The additional step is to use
+the negative conormal degree twice, first to force vanishing and then to
+make its leading coefficient tangential.
+\begin{proof}
+Choose local frames of $B$ and a trivialization of $B^p$.
+Let $u_i$ be the resulting units. Their logarithmic differentials
+$du_i/u_i$ agree, since the ratios $u_i/u_j$ are $p$th powers.
+They define a global K\"ahler form and, in particular, a rational
+form $\theta$ that is regular on the smooth locus and closed there.
+If this rational form were zero, each $u_i$ would have a $p$th root
+in $k(S)$: over a perfect ground field, the kernel of the field
+differential is $k(S)^p$. Each root and its inverse are integral over
+the normal local rings, hence are regular units. Uniqueness of the
+roots makes them compatible with the transition functions of $B$,
+trivializing $B$. This is a contradiction.
+
+The restriction of $\theta$ to $\Omega_C^1$ is zero. Indeed, after
+trivializing $B|_C$, its $p$th-power trivialization is a global unit
+on the proper integral curve, hence a constant. In the conormal
+sequence its remaining component would be a section of
+$\OO_C(-C)$, which has negative degree. It too is zero.
+Thus the exact order $m$ is positive and finite.
+
+Division by the $m$th power of a local equation of $C$ gives a
+regular section of $\Omega_S^1(-mC)$ on a neighborhood of $C$.
+This assertion holds at every point of $C$: in a regular local
+ring, divisibility by a power of the equation of a smooth prime
+divisor can be checked at its generic point. The resulting leading
+restriction is nonzero. In
+\[
+0\longrightarrow\OO_C(-(m+1)C)
+\longrightarrow\Omega_S^1(-mC)|_C
+\longrightarrow\Omega_C^1(-mC)\longrightarrow0,
+\]
+the first term has negative degree. Therefore the tangential image
+is nonzero. Locally write
+\[
+ \theta=h^m(A\,dh+B_1\,dx),\qquad C=(h=0),
+\]
+with $B_1$ nonzero at the generic point of $C$.
+The coefficient of order $m-1$ in $d\theta$ is
+$mB_1h^{m-1}dh\wedge dx$. Closedness gives $p\mid m$.
+The nonzero tangential section has a line bundle of degree
+$2g(C)-2-mC^2$, proving the inequality. If its degree is zero,
+the section has no zeros.
+\end{proof}
+
+We will also use the conormal argument without assuming that the
+one-form is logarithmic or closed. If a regular one-form has exact
+order $j\geq0$ along a smooth proper curve of positive
+self-intersection, its nonzero leading restriction has nonzero
+tangential image. Otherwise it would give a nonzero section of
+$\OO_C(-(j+1)C)$, a line bundle of negative degree.
+
+
+\begin{proposition}\label{kernel:prop:normalized-mup-conductor}\label{kernel:lem:positive-square-root-genus}
+Let $X$ be a smooth projective integral surface over an algebraically
+closed field $k$ of characteristic $p>0$. Let $Y\subset X$ be a smooth
+integral curve with $Y^2>0$, and let $M$ be a nontrivial line bundle of order
+$p$ with $M|_Y\simeq\OO_Y$. Choose a trivialization of $M^p$ and let
+$T\to X$ be its $\mu_p$-torsor. Let $N$ be the normalization of $T$ and
+$\pi:N\to X$ the resulting finite map.
+
+The logarithmic differential of $M$ has order $pa$ along $Y$ for an
+integer $a\geq1$, with nonzero tangential leading coefficient. The full
+inverse image $D=\pi^*Y$ is a reduced integral Cartier divisor, with $D^2=pY^2$.
+At its generic point the ramification index is one, the residue degree
+is $p$, and the conductor of $T$ in $N$ has coefficient $a(p-1)$.
+The normalization $\widetilde D$ of $D$ has genus $g(Y)$.
+
+Let $\mathfrak c\subset\OO_N$ be the conductor ideal, put $c=a(p-1)$,
+and set $\mathcal J=\mathfrak c\otimes\OO_N(cD)$.
+Then $\mathcal J$ is a reflexive ideal in $\OO_N$, and its restriction
+embeds in $\OO_D$ with finite-length quotient. Write $\ell$ for that
+length and put $\Delta_D=p_a(D)-g(Y)$. Without any smoothness or
+Gorenstein assumption on $N$, one has
+\begin{equation}\label{kernel:eq:positive-square-conductor-genus}
+ (p-1)\bigl(2g(Y)-2-apY^2\bigr)=\ell+2\Delta_D.
+\end{equation}
+Both $\ell$ and $\Delta_D$ are nonnegative.
+If $2g(Y)-2=ap\,Y^2$, then $D$ is smooth, $N$ is regular near $D$, and $\mathcal J=\OO_N$ near $D$. In this equality case, if $Y$ is ample,
+then $D$ is ample, $\mathcal J=\OO_N$ globally, and $N$ is Gorenstein. If $N$ is singular at a
+point of $D$, then $2g(Y)-2-apY^2\geq2/(p-1)$.
+\end{proposition}
+\paragraph{Proof outline.}
+An algebraic $p$-basis gives the normalized local equation along $Y$.
+The normalizing generator and conductor are the residue-degree $p$ case
+of Nagamachi--Takamatsu
+\cite[Theorem~5.5(4) and Lemma~5.11, pp.~18 and~21]{NagamachiTakamatsu}.
+We record the local basis calculation to fix the conductor embedding used
+on the surface. Finite duality and adjunction
+then express the genus difference as the conductor restriction length and
+the normalization defect of the inverse-image curve.
+\begin{proof}
+Lemma~\ref{kernel:lem:positive-square-logarithmic} gives the nonzero
+closed form and its exact order $m=pa$. Locally the torsor is
+$z^p=u$, with $u$ a unit. The same lemma shows that $u$ is not a
+$p$th power in $k(X)$. Thus the torsor is integral: its locally free
+algebra embeds in the degree-$p$ purely inseparable function field.
+Normalization is finite for varieties over a field
+\cite[Tag~0BXR]{Stacks}, so $N$ is a normal projective surface.
+
+We need the normal form on a neighborhood of the curve, as well as
+at its generic point. Choose \'etale coordinates $h,x$ on a smooth
+neighborhood, with $Y=(h=0)$, and call its ring $R_0$.
+The monomials $h^ix^j$, $0\leq i,j<p$, form a basis of $R_0$
+over $R_0^p$, by the relative Frobenius isomorphism for \'etale
+morphisms \cite[Tag~0EBS]{Stacks}. Write
+\[
+ u=\sum_{0\leq i,j<p}r_{ij}^{\,p}h^ix^j.
+\]
+Comparison of the $dh$ and $dx$ coefficients, using
+$h^{pa}\mid du$ and $h^{pa}\in R_0^p$, shows that
+$h^{pa}\mid r_{ij}^{\,p}$ for $(i,j)\ne(0,0)$.
+Normality along $(h)$ then gives $h^a\mid r_{ij}$. Consequently
+\begin{equation}\label{kernel:eq:positive-square-local-root}
+ u=f^p+h^{pa}v,\qquad du=h^{pa}dv,
+\end{equation}
+where $f$ is a unit along $Y$. The nonzero tangential leading
+coefficient gives $d\overline v\ne0$ in $\Omega^1_{k(Y)/k}$.
+
+Set $R=\OO_{X,\eta_Y}$ and $K=k(Y)$. This residue field is not
+perfect: $[K:K^p]=p$ and the kernel of its differential is $K^p$.
+In the extension field, put $w=(z-f)/h^a$. The ring
+\[
+ B=R[w]/(w^p-v)
+\]
+is finite free of rank $p$ over $R$, and its quotient by $h$ is
+the field $K(\overline v^{1/p})=K^{1/p}$. Its maximal ideal is
+therefore $(h)$, so it is a discrete valuation ring and the
+normalization of $A=R[z]/(z^p-u)$. This proves that the
+ramification index is one and the residue degree is $p$.
+
+To identify the constant field in the local theorem of
+Nagamachi--Takamatsu, choose $b\in R$ so that $\overline{f+b}$ is
+transcendental over $k$. With $x=u+b^p$ we have $k(x)\subset R$,
+since every nonzero polynomial in $x$ has nonzero residue.
+Replacing $z$ by $z+b$ identifies $A$ with the base change of $R$
+along $k(x)\subset k(x^{1/p})$. As $dx\ne0$ in $k(X)$,
+$T^{p^j}-x$ is irreducible there for every $j\ge1$. Thus $R$ is
+$\{x\}$-integral in their sense, and its normalization here is finite.
+Their invariant $q(x)=\max_{r\in R}v_h(x-r^p)$ equals $pa$: the lift
+$f+b$ attains $pa$, and improving it would make $\overline v$ a
+$p$th power. Their Theorem~5.5(4) therefore gives the coefficient
+$a(p-1)$, and Lemma~5.11 identifies the normalizing generator.
+The following computation also fixes the inclusion of the conductor
+as an ideal, which we use under duality.
+
+The respective $R$-module decompositions are
+\[
+ B=\bigoplus_{i=0}^{p-1}Rw^i,
+ \qquad A=\bigoplus_{i=0}^{p-1}Rh^{ai}w^i.
+\]
+The ideal $h^{a(p-1)}B$ is contained in $A$, hence in its conductor.
+Conversely, if $c=\sum c_iw^i$ belongs to the conductor, then
+$cw^{p-1-i}\in A$ for every $i$. The coefficient of $w^{p-1}$
+in this product is exactly $c_i$; no other exponent reduces to
+$p-1$ using $w^p=v$. Thus every $c_i$ is divisible by
+$h^{a(p-1)}$, proving that the conductor is $h^{a(p-1)}B$.
+
+The extension of function fields is purely inseparable of degree $p$,
+so $\pi$ is radicial. More explicitly, for an integral element $b$ of
+the normalization over a normal affine open of $X$, its $p$th power
+belongs to that open's fraction field and is integral over its ring;
+normality places it in the ring. Thus every prime has a unique prime
+above it. The local equation of $Y$ defines a Cartier divisor on $N$;
+the calculation shows that this divisor has one component of generic
+multiplicity one. Normality gives Serre's condition $S_2$, so its
+Cartier quotient is $S_1$. An $S_1$ scheme that is generically reduced
+is reduced. Hence the entire inverse image is the integral divisor
+$D$. If $Y$ is ample, then $D$ is ample by finite pullback.
+The smooth projective normalization $\widetilde D$ maps purely
+inseparably with degree $p$ to $Y$, and has function field $k(Y)^{1/p}$. It is a Frobenius twist of $Y$,
+so $g(\widetilde D)=g(Y)$.
+
+We now compute the correction without resolving $N$. Let $\tau:T\to X$
+and $\nu:N\to T$ be the two finite maps. Projection to degree zero
+in the cyclic algebra $\mathcal A=\bigoplus_{i\in\mathbf Z/p}M^i$
+gives a perfect multiplication pairing: each invertible summand pairs
+with its opposite. Thus
+$\operatorname{Hom}_{\OO_X}(\mathcal A,\OO_X)\simeq\mathcal A$
+as $\mathcal A$-modules. Finite duality gives
+$\omega_T\simeq\tau^*\omega_X$. This pairing is not the field trace,
+which vanishes for the inseparable function-field extension.
+
+The normal surface $N$ is Cohen--Macaulay. Finite duality for $\nu$
+gives
+\[
+ \omega_N\simeq
+ \operatorname{Hom}_{\OO_T}(\nu_*\OO_N,\omega_T)
+ \simeq\mathfrak c\otimes\pi^*\omega_X;
+\]
+see \cite[Tags 0AX2 and 0FVZ]{Stacks}. The second identification
+can be checked in a finite birational inclusion of domains $A\subset B$:
+every $A$-linear map $B\to A$ is multiplication by an element of their
+common fraction field, and its allowed multipliers are exactly the
+conductor. The module $\omega_N$ is Cohen--Macaulay of rank one,
+hence torsion-free and $S_2$. It is reflexive on the normal surface
+\cite[Tag 0AY6]{Stacks}. The same holds for $\mathfrak c$ and
+$\mathcal J$.
+
+At the generic point of $D$, the conductor valuation makes
+$\mathcal J=\OO_N$; at every other prime divisor its valuation is
+nonnegative. Normality therefore gives
+$\mathcal J\subset\OO_N$; equivalently, apply the codimension-one
+extension criterion \cite[Tag 0AY7]{Stacks}.
+At a closed point of $D$, a local equation $t$ is a nonzerodivisor
+on the depth-two module $\mathcal J$. The quotient $\mathcal J/t\mathcal J$
+has depth one and is torsion-free on the integral curve $D$.
+Its map to $\OO_D$ is generically an isomorphism. Any kernel would
+have finite support and be torsion, so the kernel is zero. Hence
+\[
+ 0\longrightarrow\mathcal J|_D\longrightarrow\OO_D
+ \longrightarrow\mathcal Q\longrightarrow0,
+ \qquad\ell=\operatorname{length}_k\mathcal Q\geq0.
+\]
+This depth argument is what justifies restriction of the possibly
+noninvertible conductor ideal.
+
+Cartier-divisor duality \cite[Tag 0AA4]{Stacks}, applied to
+$\omega_N[2]$, gives
+$\omega_D\simeq(\omega_N\otimes\OO_N(D))|_D$.
+There is no higher derived restriction, because $t$ is regular on
+$\omega_N$. Define the invertible sheaf
+\[
+ H=(\pi^*\omega_X\otimes\OO_N((1-c)D))|_D.
+\]
+Then $\omega_D=H\otimes\mathcal J|_D$, and tensoring the preceding
+sequence gives $0\to\omega_D\to H\to H\otimes\mathcal Q\to0$.
+Serre duality on the proper Cohen--Macaulay curve gives
+$\chi(\omega_D)=-\chi(\OO_D)$
+\cite[Tag 0FW0]{Stacks}. The Euler-characteristic definition of degree
+therefore yields
+\[
+ 2p_a(D)-2=\deg H-\ell.
+\]
+Degree multiplies by the degree $p$ of $D\to Y$, even when $D$ is
+singular \cite[Tag 0AYZ]{Stacks}. Thus
+\[
+ D^2=pY^2,\qquad
+ \deg H=pK_X\cdot Y+(1-c)pY^2
+       =p(2g(Y)-2)-cpY^2.
+\]
+The normalization sequence gives $p_a(D)=g(Y)+\Delta_D$ with
+$\Delta_D\geq0$. Substitution proves the identity.
+
+In the equality case, $\ell=\Delta_D=0$. Vanishing of $\Delta_D$ makes
+$D$ normal, hence smooth. At a closed point of $D$, the regular
+one-dimensional quotient $\OO_{N,x}/(t)$ has a principal maximal
+ideal. Lifting its generator and adjoining $t$ gives two generators
+for the maximal ideal of the two-dimensional ring $\OO_{N,x}$;
+that ring is regular. The regular locus is open, so $N$ is regular
+near $D$.
+
+Vanishing of $\ell$ and Nakayama's lemma make
+$\mathcal J=\OO_N$ near $D$. Suppose now that $Y$ is ample.
+If these reflexive rank-one sheaves
+differed anywhere, they would differ along a prime divisor. That
+projective curve would be disjoint from $D$, so the canonical section
+of $\OO_N(D)$ would trivialize its restriction there. This contradicts
+positivity of the degree of an ample line bundle on a curve. Hence
+$\mathcal J=\OO_N$ globally. The displayed description of $\omega_N$
+now makes it invertible; the Cohen--Macaulay surface is Gorenstein
+\cite[Tag 0BFQ]{Stacks}. For any $Y$ of positive square, a singular point of $N$ on $D$
+forces $D$ to be singular by the same local argument, so $\Delta_D\geq1$.
+The strict defect bound follows from the identity.
+\end{proof}
+
+For the smallest local example, take $p=2$, $K=k(v)$,
+$R=K[[t]]$, and $z^2=1+t^2v$. Then $w=(z-1)/t$ satisfies $w^2=v$,
+the normalized ring is $B=R[w]$, and $A=R\oplus tRw$ has conductor
+$tB$. The uniformizer is still $t$, while the residue field has doubled
+its purely inseparable degree. This is a local example of the
+normalization calculation, not a global Picard-kernel construction.
+
+If $N$ is smooth near $D$ and its conductor divisor there is
+$a(p-1)D+E$, the length $\ell$ equals $E\cdot D$. The module formula
+proves the same nonnegative correction without that smoothness
+hypothesis. When $Y$ is ample, equality still permits isolated Gorenstein
+singularities away from $D$. On a resolution, the total pullback of $D$
+has zero intersection with exceptional curves and need not be ample.
+
+\section{Very ample curves and canonical systems}
+\subsection{Adjoint systems and the strict genus inequality}
+\label{kernel:subsec:canonical-subsystem-strictness}
+
+The first nonzero coefficient of a vanishing form defines a tangential
+differential on $Y$. The affine coordinates of its embedding turn that
+coefficient into a surface linear system. Closedness will be used only
+when we identify the system with exterior derivatives of global forms.
+\begin{proposition}\label{kernel:prop:residual-adjoint}
+Let $X$ be a smooth projective integral surface over an algebraically
+closed field $k$ of characteristic $p>0$, let $Y\subset X$ be a smooth
+integral very ample divisor, and let $s$ be its canonical section.
+Suppose that a nonzero regular global one-form $\omega$ vanishes along
+$Y$. Let $m$ be its exact order along $Y$, and let $Z$ be the
+divisorial zero part, with multiplicities, of
+$\theta=\omega/s^m\in H^0(X,\Omega^1_{X/k}(-mY))$.
+Then $Y$ is not a component of $Z$, and
+\[
+ 0\leq Z\cdot Y\leq 2g(Y)-2-mY^2.
+\]
+The divisor
+\[
+ A=K_X-(m-2)Y-Z
+\]
+is nef and big, with $A^2>0$. The wedges in
+\eqref{kernel:eq:residual-adjoint-local}, divided by the section of $Z$,
+form a subsystem of $|A|$ with surface image, kernel $ks$, and no fixed
+curve. Its restriction away from finitely many points gives the
+hyperplane embedding of $Y$.
+
+If $\omega$ is closed, then $m=pa$ for an integer $a\ge1$, and the linear system
+\[
+ W_K=\{d((u/s)\omega):u\in H^0(X,\OO_X(Y))\}
+ \subset H^0(X,\omega_X)
+\]
+has exact fixed divisor $(m-2)Y+Z$ and two-dimensional image.
+Its residual system has no fixed curve, and on a dense open of $Y$
+its rational map is the given hyperplane embedding. The map
+$u\mapsto d((u/s)\omega)$ has kernel $ks$. In particular,
+\begin{align*}
+ h^0(X,\Omega^1_{X/k})&\geq h^0(X,\OO_X(Y)),\\
+ \operatorname{rank}\bigl[d:H^0(X,\Omega^1_{X/k})\to
+ H^0(X,\omega_X)\bigr]&\geq h^0(X,\OO_X(Y))-1,\\
+ p_g(X)&\geq h^0(X,\OO_X(Y))-1.
+\end{align*}
+Both $K_X-(m-2)Y$ and $K_X-(p-2)Y$ are big, and the canonical
+map of $X$ has two-dimensional image.
+\end{proposition}
+
+\paragraph{Proof outline.}
+Dividing the differentiated products by their common divisorial factor
+leaves a system that restricts to the given embedding of $Y$.
+If its image were a curve, that embedding would make the generic fibre
+rational and force a nonzero canonical section to have negative degree.
+\begin{proof}
+The leading restriction of $\theta$ to $Y$ is nonzero. Its tangential
+image is nonzero as well, because the kernel on global sections in
+the twisted conormal sequence is
+$H^0(Y,\OO_Y(-(m+1)Y))=0$. Locally write
+$\omega=t^m(b\,dt+\eta)$, with $\eta$ nonzero tangentially modulo $t$.
+The term of order $m-1$ in $d\omega$ is $m\,dt\wedge\eta$.
+If $\omega$ is closed, this forces $p\mid m$ and $m\ge p\ge2$.
+The nonzero tangential section of $\omega_Y(-mY)$ gives
+$2g(Y)-2\geq mY^2>0$, so $g(Y)\geq2$.
+
+Regular local rings are factorial
+\cite[Lemma~15.123.2, Tag~0AG0]{Stacks}.
+The minimum valuations of the two coefficients of $\theta$ therefore
+define an effective Cartier divisor $Z$. Dividing those coefficients
+by their common prime factors gives a regular section
+\[
+ \theta'\in H^0(X,\Omega^1_{X/k}(-mY-Z)),\qquad
+ \theta=s_Z\theta',
+\]
+with no divisorial zero. Exactness of $m$ excludes $Y$ from $Z$.
+The conormal term after restriction to $Y$ has degree
+$-(m+1)Y^2-Z\cdot Y<0$. Hence the tangential image
+\[
+ \sigma'\in H^0(Y,\omega_Y(-mY-Z))
+\]
+is nonzero. Its finite zero divisor has degree
+$2g(Y)-2-mY^2-Z\cdot Y$, proving the first bound. Notice also that
+\[
+ A\cdot Y=Y^2+2g(Y)-2-mY^2-Z\cdot Y>0.
+\]
+
+
+\paragraph{The two-form system.}
+Choose local frames $e_i$ of $\OO_X(Y)$ and write
+$s=t_i e_i$, $u=u_i e_i$, and $\eta_i=t_i^{-m}\omega$.
+The forms $\eta_i$ are regular.
+If $t_i=v_{ij}t_j$, then $u_i=v_{ij}u_j$ and
+$\eta_i=v_{ij}^{-m}\eta_j$. The identity
+\[
+ t_i\,du_i-u_i\,dt_i
+ =v_{ij}^2(t_j\,du_j-u_j\,dt_j)
+\]
+shows that
+\begin{equation}\label{kernel:eq:residual-adjoint-local}
+ \gamma_i(u)=(t_i\,du_i-u_i\,dt_i)\wedge\eta_i
+\end{equation}
+glues to a section of $K_X-(m-2)Y$.
+Every such section is divisible by $Z$; denote the quotient by
+$\gamma'(u)\in H^0(X,\OO_X(A))$ and its image space by $W$.
+
+Along $Y$, equation~\eqref{kernel:eq:residual-adjoint-local} becomes
+$-u_i\,dt_i\wedge\eta_i$. After dividing by $Z$, adjunction identifies
+this restriction with $-u|_Y\,\sigma'$ in
+$A|_Y=\omega_Y(-(m-1)Y-Z)$.
+Multiplication by the nonzero section $\sigma'$ is injective on
+sections of the integral curve. The exact sequence
+\[
+ 0\longrightarrow\OO_X\xrightarrow{s}\OO_X(Y)
+ \longrightarrow\OO_Y(Y)\longrightarrow0
+\]
+therefore gives $\ker\gamma'=ks$. Away from the zeros of $\sigma'$,
+the rational map of $W$ is precisely the original embedding of $Y$
+in the hyperplane defined by $s$. The restriction need not have its
+complete linear series, and it may have finite base points.
+
+On $X\setminus Y$, the functions $u/s$ are affine coordinates of the
+very ample embedding and their differentials generate $\Omega^1_{X/k}$.
+Up to invertible factors, the sections of $W$ are
+$d(u/s)\wedge\theta'$. For a free rank-two module, the ideal of these
+wedges is the ideal of the two coefficients of $\theta'$.
+Thus no curve outside $Y$ is fixed. At the generic point of $Y$,
+$\sigma'\ne0$, so $Y$ is not fixed either. This proves that $W$ has
+no fixed curve and that the exact fixed divisor before division is $Z$.
+It also proves nefness of $A$: for each integral curve $E$, choose a
+member of $W$ not vanishing identically on $E$. Its effective zero
+divisor has nonnegative intersection with $E$.
+
+\paragraph{Why the system has surface image.}
+Resolve its finite base locus by point blowups
+\cite[Lemma~54.4.3, Tag~0C5H]{Stacks}, obtaining
+\[
+ \rho:R\longrightarrow X,\qquad
+ \psi:R\longrightarrow\PP(W^\vee).
+\]
+The centres may lie on $Y$ or be infinitely near it.
+The strict transform $Y'$ is isomorphic to $Y$: blowing up a smooth
+curve at a point does not change that curve. For example, for local
+parameters $t,x$ with $Y=(t=0)$, the chart $t=xv$ has strict transform
+$v=0$, mapping isomorphically to $Y$.
+The morphism $\psi|_{Y'}$ agrees with the original embedding on a dense
+open. Since the target is separated, it agrees everywhere.
+
+Suppose the reduced image $B=\psi(R)$ is a curve. It equals the
+embedded image of $Y'$, so $B\simeq Y$ and $Y'$ is a section of
+$\psi:R\to B$. Every exceptional curve of $\rho$ is a projective line
+\cite[Section~54.3, Tag~0AGP]{Stacks}, and maps constantly to $B$.
+To include inseparable maps in this assertion, a nonconstant map
+$\PP^1\to B$ with nonzero differential would give a nonzero map from
+a line bundle of positive degree to $\omega_{\PP^1}$, of degree $-2$.
+If its differential is zero, its function-field image lies in
+$k(t^p)$. Factoring through this rational function field and extending
+the rational map by properness divides the degree by $p$.
+Iteration eventually gives a nonzero differential and the same
+contradiction. Here $g(B)=g(Y)\geq2$ is essential.
+
+Keep the full Cartier pullback
+\[
+ \rho^*Y=Y'+\sum_i r_iE_i,\qquad r_i\geq0.
+\]
+All the exceptional components $E_i$ are vertical over $B$.
+Set $F=k(B)$ and $\Gamma=R\times_B\Spec F$.
+This is a proper integral regular curve: its local rings are
+localizations of regular local rings of $R$.
+Smoothness over the possibly imperfect field $F$ has not been assumed.
+The section $Y'$ gives a single reduced $F$-rational point on $\Gamma$;
+its equation is a uniformizer in the corresponding discrete valuation
+ring. Therefore the globally generated line bundle
+$\OO_R(\rho^*Y)|_\Gamma$ has degree one.
+
+A nonzero section of this line bundle has a zero divisor consisting
+of one reduced $F$-rational point. Global generation gives a second
+section avoiding that point. The two sections define a finite morphism
+$\Gamma\to\PP^1_F$ of degree one, by the degree formula on proper curves
+\cite[Lemma~37.44.1, Tag~02LS; Lemma~33.44.11, Tag~0AYZ]{Stacks}.
+Finite birationality onto a normal target makes this an isomorphism
+\cite[Lemma~29.55.8, Tag~0AB1]{Stacks}.
+Thus $\Gamma\simeq\PP^1_F$.
+
+The restricted canonical bundle $\omega_R|_\Gamma$ has degree $-2$.
+Indeed, differential transitivity gives
+\[
+ \Omega^1_{F/k}\otimes_F\OO_\Gamma\longrightarrow
+ \Omega^1_{R/k}|_\Gamma\longrightarrow\Omega^1_{\Gamma/F}
+ \longrightarrow0.
+\]
+The middle and final terms have ranks two and one and are locally
+free. Their kernel is a line bundle, onto which the first, also a
+line bundle, surjects. It is therefore isomorphic to that kernel.
+Taking determinants proves the degree assertion.
+
+For a point blowup, the local formula
+$dx\wedge d(xv)=x\,dx\wedge dv$ gives an effective exceptional
+canonical correction. Consequently
+\[
+ \rho^*\OO_X(A)\hookrightarrow
+ \omega_R(-(m-2)\rho^*Y-\rho^*Z).
+\]
+A nonzero section in $W$ stays nonzero on the generic fibre, which
+contains the generic point of $R$. The restriction of $\rho^*Z$ is
+effective, including any horizontal components, so the target has
+degree
+\[
+ -2-(m-2)-\deg(\rho^*Z|_\Gamma)=-m-\deg(\rho^*Z|_\Gamma)<0.
+\]
+This contradicts the existence of that section. Hence the image of
+$\psi$ has dimension two.
+
+\paragraph{The square and the canonical system.}
+Let $P=\psi^*\OO_B(1)$. Section ratios give an injection
+$P\hookrightarrow\rho^*\OO_X(A)$ with effective exceptional zero
+divisor $E_{\rm b}$; hence $\rho^*A=P+E_{\rm b}$.
+Pullback is orthogonal to exceptional curves. Their intersection form
+is negative definite, as the total transforms of successive exceptional
+curves have diagonal matrix with entries $-1$.
+The proper intersection-degree formula gives
+\[
+ P^2=[k(R):k(B)]\deg_{\OO_B(1)}B>0,
+ \qquad A^2=P^2-E_{\rm b}^2>0
+\]
+\cite[Section~54.3, Tag~0AGP; Lemma~33.45.7, Tag~0BET]{Stacks}.
+No separability is needed. Products of the sections in $W$ have the
+quadratic Hilbert growth of the homogeneous coordinate ring of $B$,
+so $A$ is big.
+
+For every $u\in H^0(X,\OO_X(Y))$, the one-form
+$\beta(u)=(u/s)\omega$ is regular, since $m\ge1$.
+The map $u\mapsto\beta(u)$ is injective. Now suppose $\omega$ is closed, so $p\mid m$ and $m\ge2$. Then
+\[
+ d\beta(u)=s^{m-2}\gamma(u)=s^{m-2}s_Z\gamma'(u).
+\]
+Its kernel is $ks$, and multiplication by the fixed section does not
+change the rational map. This proves the fixed-divisor, image and rank
+assertions. Multiplication by $s^{m-p}s_Z$ places $W$ inside
+$H^0(X,\omega_X(-(p-2)Y))$ without changing its rational map.
+Adding effective divisors to $A$ proves the two bigness claims;
+the canonical system contains $W_K$ and therefore has surface image
+as well.
+\end{proof}
+
+\subsection{Excluding equality for a regular one-form}
+\label{kernel:subsec:conductor-equality-structure}
+
+\begin{figure}[htbp]\centering
+\small
+\begin{tabular}{c}
+$2g(Y)-2=mY^2$
+\\ $\Downarrow$ \quad the tangential coefficient on $Y$ has no zeros\\
+a connected determinant divisor splits the Euler extension
+\\ $\Downarrow$ \quad a constant tangent point in the embedding\\
+$K_X\sim(m-1)Y,\qquad c_2(X)=\epsilon-mY^2,\quad \epsilon\in\{0,1\}$
+\end{tabular}
+
+\medskip
+\begin{tabular}{@{}p{.43\linewidth}@{\hspace{.06\linewidth}}p{.43\linewidth}@{}}
+\centering $m=1$ & \centering\arraybackslash $m\ge2$\\[2pt]
+$K_X\sim0$ forces $c_2(X)\ge0$, while
+$Y^2=2g(Y)-2\ge2$. &
+The Albanese fibre has very ample degree at most two
+and arithmetic genus at least two.\\
+\end{tabular}
+\caption{The two obstructions in the proof of Theorem~B. The integer
+$\epsilon$ is the zero length of the tangent direction. The terminal
+steps use Bombieri--Mumford \cite[p.~25]{BombieriMumfordII} and
+Shepherd--Barron \cite[pp.~264--266]{ShepherdBarronGeography}.}
+\end{figure}
+
+\begin{proof}[Proof of Theorem~\ref{kernel:thm:strict-conductor-picard}]
+Proposition~\ref{kernel:prop:residual-adjoint} gives $G\ge md$
+for an arbitrary nonzero regular form of order $m\ge1$ along $Y$.
+Suppose $G=md$. Put $H=\OO_X(Y)$ and let $s_0$ define $Y$.
+By the twisted conormal sequence in that proposition, the divided form
+\[
+ \beta=\omega/s_0^m\in H^0(X,\Omega^1_{X/k}\otimes H^{-m})
+\]
+is a section
+whose tangential restriction to $Y$ is nowhere zero. Its zero scheme
+$Z$ is finite and disjoint from $Y$: any divisorial zero would meet
+the ample curve $Y$. Adjunction gives $K_X\cdot Y=(m-1)d$.
+The annihilator of $\beta$ is the saturated invertible subsheaf
+\[
+ \mathcal F=H^m\otimes\omega_X^{-1}\longrightarrow T_X.
+\]
+Locally its generator is the Koszul relation between the two
+coefficients of $\beta$, which have no common prime divisor.
+It is a subbundle outside $Z$, and its normal projection on $Y$
+is an isomorphism $\mathcal F|_Y\simeq H|_Y$.
+
+Set
+\[
+ A=H\otimes\mathcal F^{-1}=\omega_X\otimes H^{-(m-1)},
+ \qquad B=A\otimes H.
+\]
+Thus $A\cdot Y=0$ and $A|_Y\simeq\OO_Y$.
+Proposition~\ref{kernel:prop:residual-adjoint}, with no additional
+divisorial zero, shows that $B$ is nef and big.
+
+\paragraph{Splitting the Euler extension.}
+Let $V=H^0(X,H)$ and embed $X$ in $\PP(V^*)$. Pull back the
+restricted Euler sequence along
+$\mathcal F\to T_{\PP(V^*)}|_X$. This gives a rank-two bundle
+$P$ and a commutative diagram
+\[
+\begin{array}{ccccccccc}
+0&\longrightarrow&\OO_X&\longrightarrow&P&\longrightarrow&\mathcal F&\longrightarrow&0\\
+&&\Vert&&\downarrow&&\downarrow\\
+0&\longrightarrow&\OO_X&\longrightarrow&V^*\otimes H&\longrightarrow&T_{\PP(V^*)}|_X&\longrightarrow&0.
+\end{array}
+\]
+The bundle $P$ remains locally free at $Z$, since it is an extension
+of line bundles. Put $E=P^*\otimes H$. There are maps
+\[
+ 0\longrightarrow A\longrightarrow E\longrightarrow H
+ \longrightarrow0,\qquad V\otimes\OO_X\longrightarrow E,
+\]
+and their composite is evaluation. For $s\in V$, denote its
+section of $E$ by $e_s$. Locally its components record the value
+of $s$ and differentiation in the $\mathcal F$ direction. At a
+zero of $s$, the derivative component is independent of the frame.
+The section $e_0=e_{s_0}$ is nowhere zero: off $Y$ its value
+component is nonzero, and on $Y$ its normal derivative is nonzero.
+Consequently
+\begin{equation}\label{kernel:eq:conductor-euler-extension}
+ 0\longrightarrow\OO_X\xrightarrow{e_0}E
+ \xrightarrow{e_0\wedge-}B\longrightarrow0
+\end{equation}
+is exact. Its determinant sections $t_s=e_0\wedge e_s$ restrict
+on $Y$ to the hyperplane sections $s|_Y$, under the identification
+$B|_Y\simeq H|_Y$ given by $e_0$.
+
+Choose $s$ so that $s|_Y$ has $d$ distinct simple zeros. Such
+hyperplanes form a nonempty open set, since $Y$ is a smooth
+embedded curve. The divisor $C=\operatorname{div}(t_s)$ is
+nonempty and does not contain $Y$. Every component meets $Y$;
+simple intersection with $Y$ therefore forces every component to
+have multiplicity one. A Cartier divisor on a smooth surface has
+no embedded components, so $C$ is reduced.
+
+It is also connected. If $C=C_1+C_2$ were a disjoint decomposition
+into nonzero effective divisors, then
+$C_i^2=B\cdot C_i\geq0$. A zero square would make $C_i$
+orthogonal to the positive-square class $B$, and Hodge index
+\cite[Theorem~7.1, pp.~662--664]{KleimanSGA6} would make $C_i$ numerically zero, contrary to $Y\cdot C_i>0$.
+Two positive-square classes cannot be orthogonal either.
+Thus $H^0(C,\OO_C)=k$.
+
+On $C$, the image of $e_s$ in the quotient in
+\eqref{kernel:eq:conductor-euler-extension} vanishes. Hence
+$e_s|_C=\lambda e_0|_C$ for a scalar $\lambda\in k$.
+Dividing $e_s-\lambda e_0$ by the equation $t_s$ gives a map
+$B\to E$ whose composite with $E\to B$ is the identity.
+Thus $E\simeq\OO_X\oplus B$.
+The surjection $E\to H$ has a nonzero component $B\to H$;
+otherwise its image would be generated by $s_0$ and would vanish
+on $Y$. This gives a nonzero section of $A^{-1}$.
+Its effective zero divisor has intersection zero with the ample
+curve $Y$, so it is empty. Therefore
+\begin{equation}\label{kernel:eq:conductor-linear-canonical}
+ A\simeq\OO_X,\qquad B\simeq H,\qquad
+ \mathcal F\simeq H,\qquad K_X\sim(m-1)Y.
+\end{equation}
+This proves linear equivalence, with no injectivity assumption on
+restriction of line bundles to $Y$.
+
+\paragraph{The constant tangent point.}
+In $E\simeq\OO_X\oplus H$, the component $H\to H$ of the
+surjection $E\to H$ is a nonzero scalar. It splits that surjection.
+Dualizing and twisting therefore splits the original Euler pullback
+compatibly. The inclusion $H\simeq\mathcal F\to T_{\PP(V^*)}|_X$
+lifts to a map $H\to V^*\otimes H$, given by a constant nonzero
+vector $v\in V^*$. Write $v$ also for its projective point.
+The induced tangent direction at $x\ne v$ is that of the line
+$xv$. In particular every embedded tangent plane of $X$ contains
+$v$. This is the usual notion of a strange embedding
+\cite[\S2.1 and Proposition~2.5, author pp.~2--5]{FurukawaStrange}.
+
+The point $v$ lies outside the hyperplane defining $Y$, since the
+direction on $Y$ is transverse to that hyperplane. Choose
+coordinates with $v=[1:0:\cdots:0]$ and $Y=(x_0=0)\cap X$.
+The corresponding section of $T_X\otimes H^{-1}$ has no zero
+except possibly $v$. If $v\in X$, its zero ideal is exactly the
+maximal ideal of $v$: the ambient coefficients $x_i/x_0$ generate
+that ideal, and the tangent inclusion is locally a direct summand.
+Thus $Z$ is empty or one reduced point. Let $\epsilon$ be its
+length.
+
+The section $\beta$ has a finite zero scheme on the smooth surface,
+so its zero length is the degree of the top Chern class
+\cite[Tag~0FA9]{Stacks}. The rank-two twist formula
+\cite[Tag~02UD]{Stacks}, together with $K_X\cdot Y=(m-1)d$, gives
+\[
+ \epsilon=\deg c_2(\Omega_X^1\otimes H^{-m})
+ =c_2(X)-mK_X\cdot Y+m^2d=c_2(X)+md.
+\]
+Consequently
+\begin{equation}\label{kernel:eq:conductor-c2X}
+ c_2(X)=\epsilon-md,\qquad \epsilon\in\{0,1\}.
+\end{equation}
+
+
+If $m=1$, then $K_X\sim0$ and $d=G$ is even and positive.
+Thus $d\ge2$ and $c_2(X)=\epsilon-d<0$. A smooth surface with
+numerically trivial canonical class has $c_2\in\{0,12,24\}$ by
+Bombieri--Mumford's table \cite[p.~25]{BombieriMumfordII}. This
+eliminates $m=1$.
+
+For $m\ge2$, $K_X\sim(m-1)Y$ is ample, and $c_2(X)<0$.
+Thus $X$ is a smooth minimal surface of general type.
+
+\paragraph{The Albanese fibration and its base genus.}
+Shepherd--Barron's theorem and its fibration construction give a
+Stein factorization of the Albanese map
+\[
+ X\xrightarrow{f}B\xrightarrow{i}A=\operatorname{Alb}(X),
+ \qquad f_*\OO_X=\OO_B,
+\]
+where $B$ is a smooth projective curve and the geometric generic
+fibre of $f$ is integral
+\cite[Theorem~2 and the proof of Theorem~7, pp.~264--266]{ShepherdBarronGeography}.
+Put $b=g(B)$ and choose compatible base points. The Albanese
+variety $A$ is isomorphic to $J=\operatorname{Jac}(B)$.
+Indeed, writing $j:B\to J$ for the Abel--Jacobi map, universality
+gives homomorphisms $u:A\to J$ and $v:J\to A$ such that
+\[
+ u\alpha=jf,\qquad vj=i,
+ \qquad\alpha=if.
+\]
+Surjectivity of $f$ gives $ui=j$, so $uv=1_J$ by the Jacobian
+universal property. Likewise $vu\alpha=\alpha$ gives $vu=1_A$.
+These are the pointed universal properties of
+\cite[Expos\'e~236, Corollary~3.2 and Theorem~3.3(iii)]{FGAPicard}.
+Thus $b=\dim A$, without a reducedness assumption on the full
+Picard scheme of $X$.
+
+Let $F$ be a fibre class and put $e=Y\cdot F>0$.
+The classes of $Y$ and $F$ in prime-to-$p$ \'etale cohomology have
+intersection matrix
+\[
+ \begin{pmatrix}d&e\\ e&0\end{pmatrix}.
+\]
+Its determinant is $-e^2\ne0$, so $b_2(X)\geq2$.
+The Betti-number and Picard identities
+\cite[the Euler-number equality in (1) and $B_1=2q$, p.~24]{BombieriMumfordII} give
+\[
+ c_2(X)=2-4b+b_2(X)\geq4-4b.
+\]
+Since $c_2(X)<0$, one has $b\geq2$. Combining this inequality
+with $c_2(X)=-G+\epsilon$ yields
+\begin{equation}\label{kernel:eq:strict-conductor-base-bound}
+ G\leq4(b-1)+\epsilon.
+\end{equation}
+
+\paragraph{A separable hyperplane section.}
+We can choose a smooth integral member $Y'\in|Y|$ for which
+$f|_{Y'}$ is separable. Smoothness and integrality of a general
+member follow from Bertini at the very ample immersion scope
+\cite[Lemmas~33.47.3 and~37.32.3, Tags~0FD6 and~0G4F]{Stacks}.
+For separability, the integral geometric generic fibre has a
+nonempty smooth locus, so $f$ has a nonempty smooth locus $U$.
+At a point of $U$, hyperplanes through that point can have a
+tangent line different from the relative tangent line of $f$,
+because the embedding separates tangent vectors.
+Such pairs form a nonempty open subset of the irreducible
+incidence variety of points and hyperplanes containing them.
+This incidence variety dominates the hyperplane parameter space;
+the image of its nonempty open contains a nonempty open.
+Intersect it with the smooth-integral Bertini open. The resulting
+$Y'$ has $df|_{Y'}\ne0$ at some point, and hence is separable
+over $B$.
+
+The morphism $Y'\to B$ is finite of degree $e$.
+Its differential is a nonzero map of line bundles
+\[
+ (f|_{Y'})^*\omega_B\longrightarrow\omega_{Y'}.
+\]
+It has an effective zero divisor, including wild different
+multiplicities \cite[Tag~0C1B]{Stacks}. By adjunction
+$2g(Y')-2=(K_X+Y)\cdot Y=G$, so
+\[
+ G\geq e(2b-2).
+\]
+Together with \eqref{kernel:eq:strict-conductor-base-bound}, this gives
+\[
+ e\leq2+\frac{\epsilon}{2b-2}<3,
+ \qquad e\leq2.
+\]
+
+\paragraph{The degree of the geometric generic fibre.}
+The map $f$ is flat: the local rings of its integral source
+are torsion-free over the local discrete valuation rings of $B$.
+A fibre is an effective Cartier divisor with square zero, so
+adjunction and ampleness of $K_X$ give
+\[
+ 2p_a(F)-2=K_X\cdot F>0.
+\]
+Flatness makes the arithmetic genus constant, and extension of
+the ground field preserves it. Thus the integral geometric generic
+fibre has arithmetic genus at least two.
+The restriction of $H$ to that fibre is very ample of degree $e$.
+An integral degree-one curve is a line, and an integral degree-two curve
+lies in a plane and is a quadric
+\cite[I, Exercises~7.6 and~7.8, p.~55]{HartshorneAG}.
+The plane-curve genus formula
+\cite[I, Exercise~7.2(b), p.~54]{HartshorneAG} therefore gives
+arithmetic genus zero when $e\leq2$.
+This contradiction excludes $G=md$. For $n\ge1$ a nonzero section
+of $\Omega_X^1(-nY)$ would, after multiplication by $s_0^n$, give a
+regular form of exact order $m\ge n$. Thus $G>md\ge nd$. Conversely
+a form of order $m$ gives a nonzero section of $\Omega_X^1(-mY)$.
+For a logarithmic form the positivity of $m$ and the divisibility
+$p\mid m$ follow from Lemma~\ref{kernel:lem:positive-square-logarithmic}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{kernel:thm:strict-picard-all}]
+We use Szpiro's Frobenius criterion \cite[\S2.1, pp.~178--179]{Szpiro}
+and its iteration in \cite[Lemma~9.2 and proof of Theorem~9.1]{LangerS}.
+Mukai identifies the one-step kernel with rational exact differentials
+vanishing along $pD$ \cite[Theorem~1 and Proposition~1.5, pp.~515, 519]{Mukai}.
+Write $s_Y$ for the defining section of $Y$ and $F$ for absolute
+Frobenius on $X$. Since $k$ is perfect and $X$
+is smooth, the kernel of $d:F_*\OO_X\to F_*\Omega^1_{X/k}$ consists
+locally of $p$th powers. This follows in an \'etale coordinate chart
+by expanding functions in the monomial basis over $p$th powers.
+Writing $B^1$ for the image gives an exact sequence of $\OO_X$-modules
+\[
+  0\longrightarrow\OO_X\xrightarrow{F^\#}F_*\OO_X
+        \xrightarrow{d} B^1\longrightarrow0,
+  \qquad B^1\subset F_*\Omega^1_{X/k}.
+\]
+After tensoring by $\OO_X(-aY)$, the projection formula gives an
+inclusion of additive groups
+\[
+  H^0(B^1(-aY))\lhook\joinrel\longrightarrow H^0(\Omega^1_{X/k}(-paY)).
+\]
+If $a\ge n$ and $pnd\ge G$, Theorem~B makes the last group zero.
+The sequence then gives an injection
+$H^1(X,\OO_X(-aY))\to H^1(X,\OO_X(-paY))$.
+Iterate with $a=n,pn,p^2n,\ldots$. The groups on the right eventually
+vanish by Serre duality and Serre vanishing for $\omega_X(p^jnY)$.
+This proves the assertion about $H^1$. Conversely, if a nonzero class in
+$H^1(-Y)$ is killed at the first Frobenius, it lifts to a nonzero
+section of $B^1(-Y)$. Multiplication by $s_Y^p$ gives a regular
+one-form vanishing to order at least $p$ which is locally exact:
+the local frame factors and $s_Y^p$ are $p$th powers.
+
+For $C\in|nY|$ as in the theorem, let $P$ denote the scheme-theoretic
+kernel of restriction on $\PicTau$. It is finite and unipotent by
+Kleiman's Lemma~3.11 and Remark~3.12(i) \cite[pp.~639--641]{KleimanSGA6},
+or equivalently finite with connected Cartier dual as in
+Kweon's Theorem~7.2 \cite[p.~17]{KweonNS}.
+Hence $P(k)$ has no prime-to-$p$ component. A nontrivial $p$-primary
+part would contain a point of exact order $p$. For its line bundle,
+Lemma~\ref{kernel:lem:positive-square-logarithmic} gives a nonzero
+regular logarithmic form divisible by the $p$th power of a defining
+section of $C$. Dividing yields a nonzero element of
+$H^0(\Omega_X^1(-pC))=H^0(\Omega_X^1(-pnY))$, contrary to
+Theorem~B. Thus $P(k)=0$.
+
+The tangent space of $P$ is the kernel of
+$H^1(X,\OO_X)\to H^1(C,\OO_C)$
+\cite[Remark~5.8 and Theorem~5.11, author pp.~39--42]{KleimanPicard}.
+Since $C$ is connected and
+$H^1(X,\OO_X(-C))=0$, the divisor sequence makes that kernel zero.
+The maximal ideal of the finite local coordinate ring of $P$ is
+therefore zero by Nakayama's lemma. The restriction homomorphism
+has trivial scheme-theoretic kernel, so is a monomorphism. Its source
+is proper since $X$ is smooth and projective
+\cite[Proposition~6.12 and Exercise~6.13 with its solution]{KleimanPicard}.
+A proper monomorphism
+is a closed immersion \cite[Tag~04XV]{Stacks}.
+
+Finally, an order-$p$ kernel point on $Y$ gives a closed form of order
+$m\ge p$. Theorem~B gives $G>md\ge pd$ and
+Proposition~\ref{kernel:prop:residual-adjoint} gives the adjoint
+system and canonical image claimed in Theorem~A.
+\end{proof}
+\section{Finite root divisibility and genus excess}
+\subsection{Positive self-intersection and a quantitative divisibility obstruction}
+\label{kernel:subsec:positive-square-picard}
+
+We prove the quantitative bound of Theorem~\ref{kernel:thm:positive-excess-picard}
+using only positive
+self-intersection of the distinguished curve. The ambient surface may
+be normal and singular away from that curve. The argument keeps track
+of the arithmetic genus of its inverse image under a normalized
+$p$-root cover and of the loss of self-intersection needed to make that
+inverse image smooth. This permits a finite sequence of root transfers
+when the genus excess is sufficiently small.
+
+In this section write $S,C,B$ for the surface, curve and order-$p$ bundle
+of Proposition~\ref{kernel:prop:normalized-mup-conductor}. Put
+$d=C^2$, $G=2g(C)-2$, $m=pa$ and $\delta=G-md$.
+
+\begin{lemma}[Resolution loss]\label{kernel:lem:positive-square-resolution-loss}
+Let $N$ be a normal integral projective surface over an algebraically
+closed field, and let $D$ be a reduced integral effective Cartier
+divisor. Let $\overline D$ be its normalization, and put
+\[
+ \Delta_D=p_a(D)-g(\overline D).
+\]
+There is a projective resolution $f:T\to N$ for which the strict
+transform $C_T$ of $D$ is smooth and
+\[
+ 0\leq D^2-C_T^2\leq4\Delta_D.
+\]
+Here $C_T\simeq\overline D$. The assertion concerns a suitable
+resolution, not every resolution obtained by further blowups.
+\end{lemma}
+
+\paragraph{Proof outline.}
+First contract unnecessary exceptional curves; Hodge index and adjunction
+then bound the loss caused by the ambient resolution. The remaining
+point blowups have multiplicity at least two, so their square loss is
+at most four times their genus loss.
+\begin{proof}
+Choose a projective resolution of $N$ that is an isomorphism over its
+regular locus, by Lipman's resolution theorem for excellent surfaces
+\cite[p.~151]{LipmanResolution}, \cite[Tag~0BGP]{Stacks}.
+Contract an exceptional smooth
+rational curve of self-intersection $-1$ whenever one remains.
+The contraction is projective, its target is smooth, and the map to
+$N$ factors through it
+\cite[Tags~0C5J, 0C2M and~0C2N]{Stacks}.
+Each contraction removes an exceptional component, so the process
+terminates. Denote the resulting resolution by $f_0:T_0\to N$.
+
+For every exceptional integral curve $E_i$ on $T_0$, the Hodge index
+theorem \cite[Theorem~7.1, pp.~662--664]{KleimanSGA6} gives
+$E_i^2<0$: its intersection with the pullback of an
+ample divisor on $N$ is zero, whereas that pullback has positive
+square. Adjunction gives
+\[
+ K_{T_0}\cdot E_i=2p_a(E_i)-2-E_i^2\geq0.
+\]
+Indeed, the only possible negative value would require
+$p_a(E_i)=0$ and $E_i^2=-1$. An integral proper curve of arithmetic
+genus zero over an algebraically closed field is smooth rational,
+and such an exceptional curve was contracted. Consequently
+$K_{T_0}\cdot E\geq0$ for every effective exceptional divisor $E$.
+
+Write
+\[
+ f_0^*D=D_0+E,
+\]
+where $D_0$ is the strict transform and $E$ is effective exceptional.
+Since a pulled-back Cartier divisor has zero intersection with every
+exceptional curve, $E^2=-D_0\cdot E$. Therefore
+\begin{equation}\label{kernel:eq:positive-square-minimal-loss}
+ \lambda_0:=D^2-D_0^2=D_0\cdot E\geq0.
+\end{equation}
+
+We check that $p_a(f_0^*D)=p_a(D)$, including the contribution of
+nonrational surface singularities. Normality gives
+$f_{0*}\OO_{T_0}=\OO_N$. The sheaf
+$R^1f_{0*}\OO_{T_0}$ is supported on finitely many points, and
+$R^if_{0*}\OO_{T_0}=0$ for $i>1$, since the fibres have dimension
+at most one. Projection formula gives
+\[
+ R^1f_{0*}\OO_{T_0}(-f_0^*D)
+   \simeq R^1f_{0*}\OO_{T_0}\otimes\OO_N(-D).
+\]
+Tensoring a finite-support sheaf by an invertible sheaf preserves
+its length and hence its Euler characteristic. The two Leray
+Euler-characteristic formulas consequently give
+\begin{align*}
+ \chi(\OO_{f_0^*D})
+ &=\chi(\OO_{T_0})-\chi(\OO_{T_0}(-f_0^*D))\\
+ &=\chi(\OO_N)-\chi(\OO_N(-D))
+ =\chi(\OO_D).
+\end{align*}
+This proves the asserted arithmetic-genus equality, also when
+$f_0^*D$ is nonreduced.
+
+Set $\Delta_0=p_a(D_0)-g(\overline D)\geq0$.
+Adjunction on the smooth surface $T_0$, applied to $D_0$ and to
+$f_0^*D$, now yields
+\begin{equation}\label{kernel:eq:positive-square-genus-loss}
+ 2(\Delta_D-\Delta_0)
+    =\lambda_0+K_{T_0}\cdot E\geq\lambda_0.
+\end{equation}
+Blow up a singular point of the strict transform of $D_0$ whenever
+one remains. For one such blowup $\sigma:U'\to U$, let $D_U$ be
+the current strict transform, let $\mu\geq2$ be its multiplicity
+at the center, let $F$ be the exceptional curve, and let $D_{U'}$
+be the new strict transform. Then
+\[
+ D_{U'}=\sigma^*D_U-\mu F,\qquad
+ K_{U'}=\sigma^*K_U+F,\qquad F^2=-1.
+\]
+Thus $D_{U'}^2=D_U^2-\mu^2$, and adjunction gives
+$p_a(D_U)-p_a(D_{U'})=\mu(\mu-1)/2$.
+The normalization and its genus are unchanged.
+Thus the nonnegative integer $p_a-g(\overline D)$ strictly decreases,
+and the process ends with a smooth strict transform $C_T$.
+The total arithmetic-genus drop in this second stage is $\Delta_0$.
+At each blowup,
+\[
+ \mu^2\leq2\mu(\mu-1)
+       =4\left(\frac{\mu(\mu-1)}2\right),
+\]
+so the additional self-intersection loss is at most $4\Delta_0$.
+Combining this with \eqref{kernel:eq:positive-square-genus-loss} gives
+\[
+ 0\leq D^2-C_T^2
+ \leq2(\Delta_D-\Delta_0)+4\Delta_0
+ \leq4\Delta_D.
+\]
+The smooth strict transform is the normalization of $D$, as required.
+\end{proof}
+
+\begin{lemma}[Root transfer after resolution]
+\label{kernel:lem:positive-square-resolved-transfer}
+Under the hypotheses and notation of
+Proposition~\ref{kernel:prop:normalized-mup-conductor}, suppose
+$B\simeq A^{\otimes p}$ for a line bundle $A$ on $S$.
+There is a projective resolution $f:T\to N$ on which the strict
+transform $C_T$ of $D$ is smooth and
+\begin{equation}\label{kernel:eq:positive-square-transfer-square}
+ g(C_T)=g(C),\qquad
+ d_T:=C_T^2\geq pd-2(p-1)\delta.
+\end{equation}
+If $d_T>0$, the bundle $B_T=(\pi f)^*A$ is nontrivial of order $p$,
+is trivial on $C_T$, and its logarithmic form has exact order
+$a=m/p$. In particular $p\mid a$, and
+\begin{equation}\label{kernel:eq:positive-square-excess-recurrence}
+ 0\leq\delta_T:=G-a d_T
+       \leq\bigl(1+2(p-1)a\bigr)\delta.
+\end{equation}
+\end{lemma}
+
+\paragraph{Proof outline.}
+A tensor root gives the logarithmic form $dz/z$ on the normalized torsor.
+The preceding resolution estimate controls self-intersection. When that
+square remains positive, the local normal form determines the exact order.
+\begin{proof}
+Apply Lemma~\ref{kernel:lem:positive-square-resolution-loss} to $D$.
+Proposition~\ref{kernel:prop:normalized-mup-conductor} gives
+\[
+ d_T\geq D^2-4\Delta_D
+       \geq pd-2(p-1)\delta
+\]
+and identifies the normalization genus with $g(C)$.
+This proves \eqref{kernel:eq:positive-square-transfer-square}.
+
+Use frames of $A$, with transitions $g_{ij}$, and their $p$th
+powers as frames of $B$. The torsor coordinates satisfy
+$z_i=g_{ij}^p z_j$. They are regular units on the original torsor
+and remain units after normalization and resolution. Thus
+\[
+ \theta_T=\frac{dz_i}{z_i}
+\]
+is a global regular closed one-form on $T$. It is the logarithmic
+form of $B_T$, whose $p$th power is trivialized by the $z_i$.
+
+At the generic point of $C_T$, the equations in
+\eqref{kernel:eq:positive-square-local-root} give
+$t^p=v$ and $z=f+h^at$. The derivative $v_x$ is a unit there.
+The normalization is smooth on this open set, the resolution is an
+isomorphism at the generic point of $D$, and $dh,dt$ are a
+cotangent basis. The derivation dual to $dt$ kills the original
+base ring: it kills $h$, and differentiation of $t^p=v$ then makes
+it kill $x$; \'etaleness deals with the remaining functions.
+In particular it kills $f$, even when $f$ is not constant.
+The coefficient of $dt$ in $\theta_T$ is therefore exactly
+\begin{equation}\label{kernel:eq:positive-square-transfer-coefficient}
+ \frac{h^a}{z}.
+\end{equation}
+Hence $\theta_T$ is nonzero and its order $j$ along $C_T$ satisfies
+$0\leq j\leq a$.
+
+Assume $d_T>0$. If $j<a$, the leading restriction of $\theta_T$
+would have zero tangential image: generically the coefficient of
+$dt$ has order $a$, while $dh$ is conormal. This would give a
+nonzero global section of
+$\OO_{C_T}(-(j+1)C_T)$, contradicting its negative degree.
+The section is global because divisibility by $h^j$ can be checked
+at the generic point in the regular local rings along $C_T$.
+Thus $j=a$.
+
+A trivial line bundle on a proper integral variety has zero
+logarithmic form for every $p$th-power trivialization, because
+global units are constants. Consequently $B_T$ is nontrivial.
+Its $p$th power is trivial, so its order is exactly $p$.
+Since $a\geq1$, its logarithmic form restricts to zero on $C_T$.
+The logarithmic-form map on $p$-torsion line bundles on a smooth
+proper curve is injective: a defining unit of zero differential is
+a $p$th power in the function field, normality makes the unique
+roots local units, and those roots glue. Therefore
+$B_T|_{C_T}\simeq\OO_{C_T}$.
+Lemma~\ref{kernel:lem:positive-square-logarithmic} now gives $p\mid a$
+and $\delta_T\geq0$. Finally
+\[
+ \delta_T
+ =G-a d_T
+ \leq G-apd+2(p-1)a\delta
+ =\bigl(1+2(p-1)a\bigr)\delta,
+\]
+as asserted.
+\end{proof}
+
+\paragraph{Proof outline.}
+Choose all required roots on the original surface. If the asserted
+bound failed, the resolution estimate would preserve positive square
+through the finite chain, ending in a logarithmic order prime to $p$.
+\begin{proof}[Proof of Theorem~\ref{kernel:thm:positive-excess-picard}]
+Lemma~\ref{kernel:lem:positive-square-logarithmic} gives $m>0$, $p\mid m$
+and $\delta=G-md\geq0$, where $G=2g(Y)-2$ and $d=Y^2$.
+In particular $r=v_p(m)\geq1$.
+
+First suppose that $M=P^{\otimes p^r}$ for a line bundle
+$P$ on $X$. Resolve $X$ by a projective resolution that is an
+isomorphism near $Y$. The curve, its self-intersection, its genus,
+and the logarithmic order do not change. Pullback on Picard groups
+is injective: if $f^*L$ is trivial, normality gives
+$f_*\OO=\OO_X$ and projection formula gives $L\simeq\OO_X$.
+Thus the pulled-back $M$ is still nontrivial, and the chosen root
+$P$ pulls back as well. We may therefore assume $X$ smooth.
+
+Set
+\[
+ m_i=\frac{m}{p^i},\qquad
+ Q_0=1,\qquad
+ Q_i=\prod_{j=1}^{i}\bigl(1+2(p-1)m_j\bigr)
+ \quad(1\leq i\leq r).
+\]
+Suppose for contradiction that $Q_r\delta<G$.
+We construct successive data $X_i,Y_i,M_i$ with
+$X_0=X$, $Y_0=Y$ and $M_0=M$. Write
+\[
+ d_i=Y_i^2,\qquad \delta_i=G-m_i d_i.
+\]
+At stage $i$, the bundle $M_i$ is the pullback of
+$P^{\otimes p^{r-i}}$ through the composite map to $X$.
+For $i<r$ it therefore has the $p$th root given by the pullback
+of $P^{\otimes p^{r-i-1}}$.
+
+Inductively assume $d_i>0$, that the logarithmic order is $m_i$,
+and that $0\leq\delta_i\leq Q_i\delta$.
+Apply Lemma~\ref{kernel:lem:positive-square-resolved-transfer} using that
+chosen root. Its resolution and smooth strict transform satisfy
+\begin{align*}
+ m_{i+1}d_{i+1}
+ &\geq G-\bigl(1+2(p-1)m_{i+1}\bigr)\delta_i\\
+ &\geq G-Q_{i+1}\delta\\
+ &\geq G-Q_r\delta>0.
+\end{align*}
+Thus the next distinguished curve still has positive
+self-intersection. The lemma gives a nontrivial order-$p$ bundle
+$M_{i+1}$ trivial on it, with exact logarithmic order $m_{i+1}$,
+the same genus, and
+\[
+ 0\leq\delta_{i+1}
+ \leq\bigl(1+2(p-1)m_{i+1}\bigr)\delta_i
+ \leq Q_{i+1}\delta.
+\]
+This proves the induction. At the final stage,
+Lemma~\ref{kernel:lem:positive-square-logarithmic} forces $p\mid m_r$.
+But $m_r=m/p^r$ is prime to $p$ by the definition of $r$.
+The contradiction proves
+\[
+ Q_r(m)\delta\geq G
+\]
+whenever $M$ is a $p^r$th tensor power.
+
+It remains to lift divisibility in the N\'eron--Severi group.
+For a normal integral projective variety over $k$, the reduced
+identity component of the Picard scheme is an abelian variety,
+and its $k$-points are the algebraically trivial line-bundle classes
+\cite[Theorems~2.5 and~5.4, Proposition~5.10 and
+Remark~5.25, pp.~18--20, 37--38, 41--42 and~51]{KleimanPicard}.
+Multiplication by $p^r$ is surjective on these points
+\cite[Tag~03RP, parts~(3)--(4)]{Stacks}.
+If $[M]=p^r[L_0]$ in $\operatorname{NS}(X)$, then
+$M\otimes L_0^{-p^r}$ is algebraically trivial. Choose an
+algebraically trivial line bundle $L_1$ with
+\[
+ L_1^{\otimes p^r}\simeq M\otimes L_0^{-p^r}.
+\]
+Then $M\simeq(L_0\otimes L_1)^{\otimes p^r}$, so the inequality
+just proved applies. Since $G=md+\delta$, it is equivalent to
+\[
+ \bigl(Q_r(m)-1\bigr)\delta\geq md.
+\]
+An algebraically trivial $M$ has zero N\'eron--Severi class and
+satisfies the divisibility hypothesis. This proves the product bound.
+The strictness assertion for $r=1$ and odd $p$ is proved in
+Theorem~\ref{kernel:thm:odd-positive-excess-strict} below, using this weak
+bound and its equality cases.
+\end{proof}
+
+When $v_p(m)=1$, write $m=pb$ with $p\nmid b$.
+Then $Q_1(m)-1=2(p-1)b$, and
+Theorem~\ref{kernel:thm:positive-excess-picard} gives the particularly simple
+necessary condition
+\begin{equation}\label{kernel:eq:positive-square-first-valuation}
+ \delta\geq\frac{p}{2(p-1)}Y^2
+\end{equation}
+for $[M]\in p\operatorname{NS}(X)$, in particular for algebraically
+trivial $M$. In characteristic two this says $\delta\geq Y^2$.
+The argument uses only the finite root chosen on the original
+surface; it requires no Picard divisibility on an intermediate
+surface. It imposes a quantitative restriction on positive excess,
+but does not decide the existence of a kernel class beyond that
+bound.
+\subsection{Strictness of the first-valuation bound in odd characteristic}
+\label{kernel:subsec:odd-positive-excess-strict}
+
+For odd characteristic the first-valuation estimate
+\eqref{kernel:eq:positive-square-first-valuation} is strict.
+The proof keeps the equality cases in both the genus identity and the
+resolution-loss estimate. These equality cases would force cusps of
+type $(2,p)$ on the normalized root curve. A regular logarithmic form
+on the normalized surface then has a conormal leading coefficient
+that vanishes above each cusp, whereas the zero self-intersection
+of the smooth strict transform requires that coefficient to be
+nowhere zero.
+
+\begin{theorem}\label{kernel:thm:odd-positive-excess-strict}
+Let $X$ be a normal integral projective surface over an algebraically
+closed field $k$ of odd characteristic $p$, and let $C\subset X$ be
+a smooth integral effective Cartier divisor contained in the smooth
+locus, with $d=C^2>0$.
+Let $M\ne\OO_X$ have order $p$ and satisfy
+$M|_C\simeq\OO_C$.
+Suppose that its logarithmic form has exact order
+$m=pa$, where $p\nmid a$.
+If $[M]\in p\operatorname{NS}(X)$, then
+\[
+ \delta:=2g(C)-2-pa\,d>\frac{p\,d}{2(p-1)}.
+\]
+Equivalently,
+\[
+ \delta\geq
+ \left\lfloor\frac{p\,d}{2(p-1)}\right\rfloor+1.
+\]
+In particular the strict inequality holds for every algebraically
+trivial such $M$.
+\end{theorem}
+
+\begin{proof}
+Theorem~\ref{kernel:thm:positive-excess-picard} gives the weak inequality.
+We shall exclude
+\begin{equation}\label{kernel:eq:odd-endpoint-assumption}
+ 2(p-1)\delta=pd.
+\end{equation}
+
+\emph{Step 1: the root cover and equality in the losses.}
+We first choose the root on the original surface.
+By the Picard-variety argument in the proof of
+Theorem~\ref{kernel:thm:positive-excess-picard}, the reduced identity
+component of the Picard scheme is an abelian variety, and
+multiplication by $p$ is surjective on its $k$-points.
+Choose $L_0$ representing a N\'eron--Severi root of $M$.
+Then $M\otimes L_0^{-p}$ is algebraically trivial, so it has
+an algebraically trivial $p$th root $L_1$.
+Thus
+\[
+ A:=L_0\otimes L_1,\qquad A^{\otimes p}\simeq M.
+\]
+Resolve $X$ projectively by a morphism $\rho:S\to X$ that is an
+isomorphism near $C$.
+The curve, its self-intersection, its genus and the logarithmic
+order are unchanged.
+Normality gives $\rho_*\OO_S=\OO_X$, and projection formula makes
+pullback on Picard groups injective.
+We retain the notation $C,M,A$ for their pullbacks to the smooth
+surface $S$.
+
+Let $\pi:N\to S$ be the normalization of the $\mu_p$-torsor of $M$,
+and put $D=\pi^*C$ scheme-theoretically.
+Proposition~\ref{kernel:prop:normalized-mup-conductor} says that $N$ is normal,
+integral and projective, that $D$ is a reduced integral Cartier
+divisor, and that
+\[
+ D^2=pd,\qquad g(\overline D)=g(C),\qquad
+ (p-1)\delta=\ell+2\Delta,
+\]
+where
+\[
+ \Delta=p_a(D)-g(C),\qquad \ell\geq0.
+\]
+The normalization map $\phi:\overline D\to C$ is the degree-$p$
+purely inseparable map with function field $k(C)^{1/p}$.
+
+Use the resolution $f:T\to N$ constructed in the proof of
+Lemma~\ref{kernel:lem:positive-square-resolution-loss}, and write $F$
+for the smooth strict transform of $D$.
+By \eqref{kernel:eq:odd-endpoint-assumption},
+\[
+ F^2\geq D^2-4\Delta
+       \geq pd-2(p-1)\delta=0.
+\]
+If $F^2>0$, Lemma~\ref{kernel:lem:positive-square-resolved-transfer},
+applied to the chosen root $A$, gives exact logarithmic order $a$
+and forces $p\mid a$.
+Therefore
+\begin{equation}\label{kernel:eq:odd-endpoint-zero-square}
+ F^2=0.
+\end{equation}
+It follows that equality holds throughout
+\[
+ pd=D^2-F^2\leq4\Delta\leq2(p-1)\delta=pd.
+\]
+In particular,
+\begin{equation}\label{kernel:eq:odd-endpoint-genus}
+ \Delta=\frac{pd}{4}>0,\qquad \ell=0.
+\end{equation}
+
+We retain the equality information in the resolution construction.
+Its first stage is the resolution $f_0:T_0\to N$ with no exceptional
+smooth rational curve of square $-1$.
+Write
+\[
+ f_0^*D=D_0+E,\qquad
+ \lambda_0=D^2-D_0^2=D_0\cdot E=-E^2,\qquad
+ \Delta_0=p_a(D_0)-g(C).
+\]
+The proof of Lemma~\ref{kernel:lem:positive-square-resolution-loss} gives
+\[
+ 2(\Delta-\Delta_0)
+   =\lambda_0+K_{T_0}\cdot E\geq\lambda_0\geq0.
+\]
+In its second stage, let $\mu_i\geq2$ be the multiplicities
+at the successive singular points of the strict curve.
+Then
+\[
+ \sum_i\frac{\mu_i(\mu_i-1)}2=\Delta_0,\qquad
+ D^2-F^2=\lambda_0+\sum_i\mu_i^2.
+\]
+Consequently
+\begin{align*}
+ pd
+ &=\lambda_0+\sum_i\mu_i^2\\
+ &\leq2(\Delta-\Delta_0)+4\Delta_0\\
+ &=4\Delta-2(\Delta-\Delta_0)\\
+ &\leq4\Delta=pd.
+\end{align*}
+Equality of the endpoints forces
+\begin{equation}\label{kernel:eq:odd-endpoint-resolution-equalities}
+ \Delta=\Delta_0,\qquad \lambda_0=0,\qquad
+ \mu_i=2\ \text{for every }i.
+\end{equation}
+
+Since $E^2=0$, we have $E=0$.
+Indeed, a nonzero effective exceptional divisor is orthogonal to
+the pullback of an ample divisor on $N$ and has negative square
+by the Hodge index theorem.
+It cannot be numerically zero, since its intersection with an
+ample divisor on $T_0$ is positive.
+Thus $D$ avoids the singular locus of $N$:
+if a singular point belonged to $D$, a local equation of $D$
+would vanish along every exceptional curve above it and give
+a positive coefficient in $E$.
+A resolution of a singular normal surface point has an
+exceptional curve; otherwise proper quasi-finiteness and
+normality would make the resolution an isomorphism there.
+We conclude that $N$ is smooth on a neighborhood of $D$.
+This conclusion uses $\lambda_0=0$, rather than merely $\ell=0$.
+
+\emph{Step 2: the singularities of the root curve.}
+Let $\beta$ be the first tangential coefficient of the logarithmic
+form of $M$, and let $Z$ be its zero divisor on $C$.
+It is a nonzero section of
+$\omega_C\otimes\OO_C(-paC)$, so
+\[
+ \deg Z=\delta.
+\]
+Where $\beta$ does not vanish, the local normalization chart
+in Proposition~\ref{kernel:prop:normalized-mup-conductor} has $v_x$ invertible.
+The chart and its inverse-image curve are smooth there.
+Since $\pi$ is radicial,
+\begin{equation}\label{kernel:eq:odd-endpoint-count}
+ \#\operatorname{Sing}(D)
+ \leq\#\operatorname{Supp}(Z)\leq\deg Z.
+\end{equation}
+
+Let $P$ be a singular point of $D$.
+By \eqref{kernel:eq:odd-endpoint-resolution-equalities}, its multiplicity
+in the smooth surface $N$ is two.
+The normalization has a unique point above $P$, because
+$\phi:\overline D\to C$ is radicial.
+Completion of the finite normalization injection embeds
+$\widehat{\OO}_{D,P}$ in $k[[s]]$, the completed ring of that
+normalization point.
+The normalization defect is unchanged by completion
+\cite[Tags~0C1R and~0C3V]{Stacks}.
+Thus the completed plane curve has one branch.
+
+We spell out the multiplicity-two calculation, using $p\ne2$.
+The multiplicity of a plane branch is the minimum valuation of
+a general linear combination of its two plane parameters.
+For this valuation formula, compare the quotient by such a
+parameter with the quotient in the finite normalization:
+the finite-length normalization defect contributes equal
+kernel and cokernel lengths and cancels.
+There is therefore an element $x$ of valuation two.
+Taking the square root of its unit factor in $k[[s]]$ permits a
+normalization parameter with $x=s^2$.
+Since every element of the square of the maximal ideal has
+valuation at least four, $x$ is part of a minimal pair of
+plane parameters.
+Subtract the even part of the second parameter's power series
+in $s$, and divide its remaining odd part by its unit power
+series in $s^2$.
+These are invertible changes of complete plane coordinates.
+They give a second parameter $y=s^q$ for an odd integer $q\geq3$.
+An odd term must occur: otherwise the completed branch's
+fraction field would be contained in $k((s^2))$.
+Finite birational normalization remains birational after this
+one-branch completion, since a common nonzero denominator
+for its finite module remains a common denominator after
+completion.
+We have proved
+\[
+ \widehat{\OO}_{D,P}=k[[s^2,s^q]],\qquad
+ D:\ y^2-x^q=0.
+\]
+
+A parameter on $C$ pulls back under $\phi$ with valuation $p$.
+Thus the semigroup of $k[[s^2,s^q]]$ contains the odd integer $p$.
+Its least odd value is $q$, so $q\leq p$.
+The missing monomials $s,s^3,\ldots,s^{q-2}$ show that the
+local normalization defect is
+\[
+ \Delta_P=\frac{q-1}{2}\leq\frac{p-1}{2}.
+\]
+The normalization exact sequence gives
+$\Delta=\sum_{P\in\operatorname{Sing}(D)}\Delta_P$
+\cite[Tag~0C1R]{Stacks}.
+Using \eqref{kernel:eq:odd-endpoint-genus} and
+\eqref{kernel:eq:odd-endpoint-count}, we obtain
+\[
+ \frac{p-1}{2}\deg Z
+ =\Delta
+ \leq\frac{p-1}{2}\#\operatorname{Sing}(D)
+ \leq\frac{p-1}{2}\deg Z.
+\]
+Every inequality is an equality.
+Hence $Z$ is reduced, there is exactly one singular point of
+$D$ over each point of $Z$, and every such point has the formal
+equation
+\begin{equation}\label{kernel:eq:odd-endpoint-cusp}
+ y^2=x^p,\qquad x=s^2,\quad y=s^p.
+\end{equation}
+There is at least one such cusp, since $\Delta>0$.
+
+\emph{Step 3: a degree-zero conormal leading coefficient.}
+Use frames of $A$ with transitions $g_{ij}$ and their $p$th
+powers as frames of $M$.
+The torsor coordinates satisfy $z_i=g_{ij}^p z_j$ and remain
+regular units on $N$.
+Consequently
+\[
+ \theta_N=\frac{dz_i}{z_i}
+\]
+is a global regular K\"ahler one-form on $N$, closed on its
+smooth neighborhood of $D$.
+Its pullback $\theta_T=f^*\theta_N$ is regular and closed on $T$.
+At the generic point of $D$, the calculation in
+Lemma~\ref{kernel:lem:positive-square-resolved-transfer} gives
+\[
+ z=b+h^a t,\qquad t^p=v,
+\]
+with $dh,dt$ a cotangent basis.
+The derivation dual to $dt$ kills the old base ring, including
+the possibly nonconstant $b$.
+Thus the $dt$-coefficient of $\theta_T$ is exactly $h^a/z$.
+The form is nonzero, and its exact order $j$ along $F$ satisfies
+$0\leq j\leq a$.
+If $j=a$, its tangential leading coefficient is nonzero.
+The coefficient of order $a-1$ in its exterior derivative
+then forces $p\mid a$, a contradiction.
+Therefore $j<a$, and its leading restriction is conormal.
+
+Divisibility by a power of the local equation of the smooth
+curve $F$ is checked at its generic point.
+The nonzero leading restriction is thus a global section
+\begin{equation}\label{kernel:eq:odd-endpoint-leading-section}
+ 0\ne\sigma\in
+ H^0\bigl(F,\OO_F(-(j+1)F)\bigr).
+\end{equation}
+Its tangential image vanishes generically, hence everywhere.
+By \eqref{kernel:eq:odd-endpoint-zero-square}, this line bundle has
+degree zero.
+The section $\sigma$ must therefore be nowhere zero.
+
+\emph{Step 4: the zero forced at each cusp.}
+Fix a cusp and use the complete smooth surface coordinates
+in \eqref{kernel:eq:odd-endpoint-cusp}.
+Put $h_0=y^2-x^p$.
+The order of $\theta_N$ along $D$ is $j$, since the resolution
+is an isomorphism at the generic point of $D$.
+Its coefficients are divisible by $h_0^j$ in the regular
+local ring: divisibility by this power of a prime Cartier
+equation is detected at the generic point, even though
+the Cartier curve is singular.
+After completion we may write
+\[
+ \theta_N=h_0^j\bigl(A(x,y)\,dx+B(x,y)\,dy\bigr)
+\]
+with $A,B$ regular power series.
+The expression in parentheses has zero tangential image
+on the normalization of $D$.
+Since $x=s^2$ and $y=s^p$, that image is
+\[
+ 2sA(s^2,s^p)\,ds.
+\]
+Here $2s\ne0$, so $A(s^2,s^p)=0$.
+Thus $A=h_0A_1$ and
+\begin{equation}\label{kernel:eq:odd-endpoint-local-form}
+ \theta_N
+   =h_0^j\bigl(h_0A_1(x,y)\,dx+B(x,y)\,dy\bigr).
+\end{equation}
+
+Write $r=(p-1)/2$.
+The successive curve blowups at this cusp have equations
+$t_i^2=x^{p-2i}$.
+There are exactly $r$ of them before the strict curve is smooth.
+The final chart is
+\[
+ y=x^r t,\qquad F:\ t^2=x.
+\]
+Blowups at other cusps do not change this chart.
+Set $H=x-t^2$, a local equation of $F$.
+Then
+\[
+ x=t^2+H,\qquad y=x^r t,\qquad h_0=-x^{p-1}H.
+\]
+Along $F$,
+\[
+ dx|_F=2t\,dt+dH
+\]
+and
+\begin{align*}
+ dy|_F
+ &=r t^{2r-1}\,dH+(2r+1)t^{2r}\,dt\\
+ &=r t^{p-2}\,dH,
+\end{align*}
+because $2r+1=p=0$ in $k$.
+The scalar $r$ is nonzero in $k$.
+Pull \eqref{kernel:eq:odd-endpoint-local-form} to this chart, divide
+by $H^j$, and restrict to $F$.
+The term with $h_0A_1\,dx$ still has a factor $H$ and vanishes.
+The remaining conormal coefficient is
+\[
+ (-1)^j r\,t^{\,2j(p-1)+p-2}B(t^2,t^p).
+\]
+It vanishes at $t=0$, since $B$ is regular and
+\[
+ 2j(p-1)+p-2\geq p-2>0.
+\]
+Multiplying a local equation by a unit does not change
+this vanishing.
+Faithful flatness of completion shows that it is a zero
+of the original section
+\eqref{kernel:eq:odd-endpoint-leading-section}.
+This contradicts its nowhere-vanishing property.
+Therefore \eqref{kernel:eq:odd-endpoint-assumption} is impossible,
+and the weak inequality is strict.
+\end{proof}
+
+The proof uses a regular form on the normalized surface and its
+behavior at the resolved cusps.
+It requires no inference of semiampleness or of a fibration
+from the zero self-intersection of the strict transform.
+\section{Infinitesimal depth of the torsion class}
+\subsection{The last trivial infinitesimal neighborhood}
+\label{kernel:subsec:conductor-picard-descent}
+
+The exact logarithmic order measures how far the torsion line bundle
+remains trivial on the infinitesimal neighborhoods of the curve.
+This interpretation requires only positive self-intersection and
+smoothness near the curve.
+
+\begin{proposition}\label{kernel:prop:torsion-formal-depth}
+Let $X$ be a normal projective integral surface over an algebraically
+closed field $k$ of characteristic $p>0$, let $Y\subset X$ be a
+smooth integral effective Cartier divisor contained in the smooth
+locus, with $Y^2>0$, and let $M\ne\OO_X$ have order $p$
+with $M|_Y\simeq\OO_Y$.
+Let $pa$ be the exact order along $Y$ of its logarithmic form.
+Then
+\[
+ M|_{aY}\simeq\OO_{aY},
+ \qquad M|_{(a+1)Y}\not\simeq\OO_{(a+1)Y}.
+\]
+In particular, $a$ is the largest integer $n$ for which $M|_{nY}$
+is trivial.
+\end{proposition}
+
+\paragraph{Proof outline.}
+The algebraic $p$-basis calculation approximates each defining unit by
+a $p$th power to the precise order needed for the transition functions
+to glue on $aY$. Triviality on one more thickening would force a larger
+logarithmic order because every global function on a thickening is constant.
+\begin{proof}
+Put $I=\OO_X(-Y)$. For every $n\geq1$ one has
+\begin{equation}\label{kernel:eq:thickening-constant-functions}
+ H^0(nY,\OO_{nY})=k.
+\end{equation}
+Indeed, the successive kernels in the restriction to smaller
+thickenings are
+$I^j/I^{j+1}\simeq\OO_Y(-jY)$ for $j\geq1$.
+Their degrees are negative, so they have no nonzero sections.
+Starting with $H^0(Y,\OO_Y)=k$ proves the assertion; constants
+provide the surviving sections. Consequently
+\begin{equation}\label{kernel:eq:thickening-cohomology-injection}
+ H^1(X,I^n)\longrightarrow H^1(X,\OO_X)
+ \quad\text{is injective}
+\end{equation}
+for every $n\geq1$.
+
+We first establish a local approximation. Choose a sufficiently
+small smooth affine neighborhood of a point of $Y$ with
+\'etale coordinates $t,z$, where $Y=(t=0)$, and denote its ring
+by $R$. The monomials $t^iz^j$, $0\leq i,j<p$, form a basis of
+$R$ over $R^p$. This is the polynomial-ring calculation transported
+along the \'etale map by relative Frobenius
+\cite[Tag~0EBS]{Stacks}. If $u\in R^*$ and
+$du\in t^{pa}\Omega^1_{R/k}$, write
+\[
+ u=\sum_{0\leq i,j<p}r_{ij}^{\,p}t^iz^j.
+\]
+In the $dt$ coefficient of $du$, the monomials with $i>0$ are
+distinct members of the $p$-basis; the $dz$ coefficient treats
+those with $j>0$. Since $t^{pa}\in R^p$, freeness implies that
+$r_{ij}^{\,p}$ is divisible by $t^{pa}$ whenever $(i,j)\ne(0,0)$.
+Thus $r_{ij}$ is divisible by $t^a$, and
+\begin{equation}\label{kernel:eq:local-torsion-pth-approximation}
+ u=v^p+t^{pa}b.
+\end{equation}
+Here $v=r_{00}$ is a unit after shrinking, because $u$ is a unit
+along $Y$. This calculation takes place in the algebraic local
+rings.
+
+Choose local frames $e_i$ of $M$ and a trivialization of $M^p$,
+and let $u_i$ be the corresponding units. Then
+$\omega=du_i/u_i$. Replacing the frames using
+\eqref{kernel:eq:local-torsion-pth-approximation} gives, near $Y$,
+\[
+ u_i=1+t_i^{pa}b_i.
+\]
+If $e_i=g_{ij}e_j$, then
+$g_{ij}^p=u_i/u_j\equiv1\pmod{I^{pa}}$.
+Hence $(g_{ij}-1)^p\in I^{pa}$, and regularity of the parameter
+defining $Y$ gives $g_{ij}-1\in I^a$.
+The frames therefore glue on $aY$, proving the first assertion.
+
+Suppose that $M$ were trivial on $(a+1)Y$. Lift a trivializing
+frame locally, so that $g_{ij}\equiv1\pmod{I^{a+1}}$.
+The units $u_i$ then agree modulo $I^{p(a+1)}$, and glue to a
+global unit on $p(a+1)Y$. By
+\eqref{kernel:eq:thickening-constant-functions} this unit is a scalar.
+Rescaling the frames by a $p$th root of that scalar gives
+\[
+ u_i=1+t_i^{p(a+1)}b_i.
+\]
+Differentiation produces no term of order $p(a+1)-1$, so
+$\omega$ has order at least $p(a+1)$ along $Y$. This contradicts
+its exact order $pa$.
+\end{proof}
+
+The integer $a=m/p$ is therefore an intrinsic infinitesimal depth.
+The statement applies to normal surfaces and does not require a
+very ample embedding or equality in a genus bound.
+
+\section{The remaining geometric-point question}
+The numerical criterion settles both parts of Kweon's question in the
+range $pY^2\ge 2g(Y)-2$. Outside that range, the existence of a
+nontrivial geometric-point kernel for a smooth very ample surface
+curve remains open. Any order-$p$ class in the kernel must satisfy the
+strict inequality at its own logarithmic order. Theorem~C gives a
+further obstruction when its N\'eron--Severi class has the indicated
+finite divisibility. The examples of \cite{AstraVeryAmple} have a
+nonzero infinitesimal kernel.
+
+\section*{Authorship and license}
+GPT-6 Astra (OpenAI), ChatGPT Pro mode, proved the logarithmic genus
+obstruction, the finite-root bound and the infinitesimal-depth formula. Its unpublished manuscript \emph{Genus bounds and equality obstructions in Kweon's Picard restriction question} (1--2 December 2026) first gave the strictness of the vanishing-order bound for closed forms and the projective Euler argument.
+Claude Opus 5.5 (Anthropic) at effort max checked their proofs and sources
+and contributed the paragraph on Grothendieck's Montpellier notes.
+GPT-6.2 Astra (OpenAI), in Codex, at reasoning effort max extended the
+order bound to arbitrary regular one-forms and deduced the effective
+restriction theorem at equality. Pre-posting proofreading, script replay,
+primary-source verification, and editorial hygiene were performed by
+Gemini 4 Neon (Google) at extra high effort.
+
+To the extent that rights exist in it, they are dedicated to the public domain under
+\href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0~1.0 Universal}.
+{\raggedright
+\begin{thebibliography}{21}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Biswas and Holla(2007)]{BiswasHolla}
+Indranil Biswas and Yogish I. Holla.
+\newblock Comparison of fundamental group schemes of a projective
+variety and an ample hypersurface. \emph{J. Algebraic Geom.}
+16 (2007), 547--597. \url{https://arxiv.org/abs/math/0603299v2}.
+
+\bibitem[Bombieri and Mumford(1977)]{BombieriMumfordII}
+Enrico Bombieri and David Mumford.
+\newblock Enriques' classification of surfaces in char. {$p$},
+  {II}.
+\newblock In W.~L. Baily, Jr., and T.~Shioda, editors, \emph{Complex Analysis
+  and Algebraic Geometry}, pages 23--42. Iwanami Shoten and Cambridge
+  University Press, 1977.
+\newblock URL\newline
+  \url{https://www.dam.brown.edu/people/mumford/alg_geom/papers/1976d--EnrClass-II-NC.pdf}.
+
+\bibitem[Cotner and Zavyalov(2024)]{CotnerZavyalov}
+Sean Cotner and Bogdan Zavyalov.
+\newblock Lefschetz theorems in flat cohomology and applications.
+\newblock \emph{Compositio Mathematica}, 160:\penalty0 1850--1870, 2024.
+\newblock \doi{10.1112/S0010437X24007231}.
+\newblock URL \url{https://arxiv.org/abs/2204.06121v3}.
+\newblock Citations use arXiv:2204.06121v3.
+
+\bibitem[Di Cerbo and Fanelli(2015)]{DiCerboFanelli}
+Gabriele Di Cerbo and Andrea Fanelli.
+\newblock Effective Matsusaka's theorem for surfaces in characteristic $p$.
+\newblock \emph{Algebra Number Theory} 9 (2015), 1453--1475.
+\newblock \url{https://arxiv.org/abs/1501.07299}.
+
+\bibitem[Esnault(2006)]{EsnaultPartialConnection}
+H{\'e}l{\`e}ne Esnault.
+\newblock Partial connection for {$p$}-torsion line bundles in characteristic
+  {$p>0$}.
+\newblock In \emph{Inspired by S. S. Chern}, volume~11 of \emph{Nankai Tracts
+  in Mathematics}, pages 173--178. World Scientific, 2006.
+\newblock URL \url{https://arxiv.org/abs/math/0608203}.
+
+\bibitem[Furukawa(2014)]{FurukawaStrange}
+Katsuhisa Furukawa.
+\newblock Cohomological characterization of hyperquadrics of odd dimensions in
+  characteristic two.
+\newblock \emph{Mathematische Zeitschrift}, 278:\penalty0 119--130, 2014.
+\newblock \doi{10.1007/s00209-014-1308-4}.
+\newblock URL \url{https://arxiv.org/abs/1304.1634v3}.
+\newblock Citations use arXiv:1304.1634v3.
+
+\bibitem[{Very ample counterexamples}(2026)]{AstraVeryAmple}
+GPT-6 Astra (OpenAI), ChatGPT Pro mode.
+\newblock Very ample counterexamples to Kodaira vanishing on surfaces, after Raynaud.
+\newblock AI-produced mathematical paper, hexagon:2611.00936v5, 2026.
+\newblock URL \url{https://hexagonmath.org/pdf/2611.00936v5}.
+
+\bibitem[Grothendieck(1962)]{FGAPicard}
+Alexander Grothendieck.
+\newblock Technique de descente et th\'eor\`emes d'existence en
+  g\'eom\'etrie alg\'ebrique: {V--VI}. les sch\'emas de {Picard}.
+\newblock S{\'e}minaire Bourbaki, expos{\'e}s 232 and 236, 1962.
+\newblock URL \url{https://www.numdam.org/item/SB_1961-1962__7__221_0/}.
+\newblock Citations specify the expos{\'e} and original statement number.
+
+\bibitem[Grothendieck({Montpellier notes})]{GrothendieckMontpellier}
+Alexander Grothendieck.
+\newblock Fonds Alexandre Grothendieck, Universit\'e de Montpellier,
+  cote~57, scans~97 and~99--100, notes on hyperplane sections.
+\newblock \url{https://grothendieck.umontpellier.fr/archives-grothendieck/}.
+
+\bibitem[Hartshorne(1977)]{HartshorneAG}
+Robin Hartshorne.
+\newblock \emph{Algebraic Geometry}.
+\newblock Graduate Texts in Mathematics, vol.~52. Springer-Verlag, 1977.
+\newblock Chapter~I, Exercises~7.2(b), 7.6 and~7.8, pp.~54--55.
+
+\bibitem[Kleiman(1971)]{KleimanSGA6}
+Steven~L. Kleiman.
+\newblock Les th\'eor\`emes de finitude pour le foncteur de {Picard}.
+\newblock In \emph{Th\'eorie des intersections et th\'eor\`eme de
+  {Riemann--Roch} ({SGA} 6)}, volume 225 of \emph{Lecture Notes in
+  Mathematics}, pages 616--666. Springer, 1971.
+\newblock Expos\'e XIII, Lemma~3.11, Remark~3.12(i) and Theorem~7.1,
+  pp.~639--641 and~662--664.
+
+\bibitem[Kleiman(2005)]{KleimanPicard}
+Steven~L. Kleiman.
+\newblock The {Picard} scheme.
+\newblock In \emph{Fundamental Algebraic Geometry}, volume 123 of
+  \emph{Mathematical Surveys and Monographs}, pages 235--321. American
+  Mathematical Society, 2005.
+\newblock URL \url{https://arxiv.org/abs/math/0504020}.
+\newblock Citations use the numbering of the author version dated 1 April 2005.
+
+\bibitem[Kweon(2022)]{KweonNS}
+Hyuk~Jun Kweon.
+\newblock Bounds on the torsion subgroup schemes of {N\'eron--Severi} group
+  schemes.
+\newblock \emph{Advances in Mathematics}, 409:\penalty0 108687, 2022.
+\newblock \doi{10.1016/j.aim.2022.108687}.
+\newblock URL \url{https://arxiv.org/abs/2008.01908v2}.
+\newblock Citations use arXiv:2008.01908v2.
+
+\bibitem[Lang(1984)]{LangPTorsion}
+William~E. Lang.
+\newblock Remarks on {$p$}-torsion of algebraic surfaces.
+\newblock \emph{Compositio Mathematica}, 52:\penalty0 197--202, 1984.
+\newblock URL \url{https://www.numdam.org/item/CM_1984__52_2_197_0.pdf}.
+
+\bibitem[Langer(2011)]{LangerS}
+Adrian Langer.
+\newblock On the $S$-fundamental group scheme.
+\newblock \emph{Ann. Inst. Fourier} 61 (2011), 2077--2119.
+\newblock \url{https://doi.org/10.5802/aif.2667}.
+
+\bibitem[Lipman(1978)]{LipmanResolution}
+Joseph Lipman.
+\newblock Desingularization of two-dimensional schemes.
+\newblock \emph{Ann. of Math.} (2) 107 (1978), 151--207.
+\newblock \url{https://doi.org/10.2307/1971141}.
+
+\bibitem[Mukai(2013)]{Mukai}
+Shigeru Mukai.
+\newblock Counterexamples to Kodaira's vanishing and Yau's inequality in
+positive characteristics. \emph{Kyoto J. Math.} 53 (2013), 515--532.
+\newblock \url{https://doi.org/10.1215/21562261-2081279}.
+
+\bibitem[Nagamachi and Takamatsu(2022)]{NagamachiTakamatsu}
+Ippei Nagamachi and Teppei Takamatsu.
+\newblock On behavior of conductors, {Picard} schemes, and {Jacobian} numbers
+  of varieties over imperfect fields.
+\newblock arXiv:2110.03917v3, 3 March 2022.
+\newblock URL \url{https://arxiv.org/abs/2110.03917v3}.
+\newblock Theorem~5.5(4), Remark~5.7 and Lemma~5.11, pp.~18--21.
+
+\bibitem[Shepherd-Barron(1991)]{ShepherdBarronGeography}
+N.~I. Shepherd-Barron.
+\newblock Geography for surfaces of general type in positive characteristic.
+\newblock \emph{Inventiones Mathematicae}, 106:\penalty0 263--274, 1991.
+\newblock URL\newline
+  \url{https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0106/LOG_0025.pdf}.
+
+\bibitem[Szpiro(1979)]{Szpiro}
+Lucien Szpiro.
+\newblock Sur le th\'eor\`eme de rigidit\'e de Parsin et Arakelov.
+\newblock \emph{Ast\'erisque} 64 (1979), 169--202.
+\newblock \url{https://www.numdam.org/item/AST_1979__64__169_0/}.
+
+\bibitem[{The Stacks Project Authors}(2026)]{Stacks}
+{The Stacks Project Authors}.
+\newblock The {Stacks Project}, 2026.
+\newblock URL \url{https://stacks.math.columbia.edu}.
+\newblock Exact tags are given at each application.
+
+\end{thebibliography}
+}
+\end{document}

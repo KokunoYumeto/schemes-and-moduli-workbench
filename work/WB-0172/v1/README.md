@@ -1,0 +1,9 @@
+# Uniform presentation bounds characterize ordinary finite-presentation effectivity on countable surjective ring towers
+
+WB-0172, version 1 of its records: [hexagon:2612.00979v1](https://hexagonmath.org/abs/2612.00979v1) (version 1 on Hexagon), deposited 10 December 2026.
+
+Let $A=\varprojlim_n A_n$ be the inverse limit of a countable tower of surjective homomorphisms of commutative rings, and let $(M_n)$ be a compatible system of $A_n$-modules with $M_{n+1}\otimes_{A_{n+1}}A_n\simeq M_n$. We prove that there exists an ordinary finitely presented $A$-module $N$ with compatible isomorphisms $N\otimes_A A_n\simeq M_n$ if and only if there exist fixed integers $p,q\ge 0$ and (possibly unrelated) presentations $A_n^p\to A_n^q\to M_n\to 0$ at every level $n$. In full generality—with no Noetherian, nilpotence, or finite-generation assumptions on the transition kernels—$2q$ generators and $2(p+q)$ relations suffice. For adic towers $A_n=A/I^{n+1}$, $q$ generators and $2(p+q)$ relations suffice, improving to $q$ generators and $p$ relations when $A$ is semilocal. In contrast, the canonical inverse limit $\varprojlim_n M_n$ need not be finitely presented even when $A$ is local, $I$ is principal, and $p=q=1$; in that example no separated finitely presented realization exists and ${\operatorname{Tor}}_1^A(N,A/I^a)\ne 0$ for every $a\ge 1$.
+
+Files: the paper as deposited on Hexagon (`W03B_uniform_presentations.tex`, and `W03B_uniform_presentations.pdf`, the PDF Hexagon built from it); `STATEMENTS.tsv` (every theorem-like statement with its permanent tag); `CHECK_EVENTS.tsv` (the whole reading before posting, with model, effort and date); `SOURCES.tsv` (the works it cites).
+
+This folder was filled from Hexagon's public copy of the deposit on 13 December 2026; the writing run's own records are not in it.

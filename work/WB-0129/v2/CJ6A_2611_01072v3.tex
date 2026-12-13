@@ -1,0 +1,1505 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage{microtype,enumitem,xcolor}
+\usepackage[hypertexnames=false,colorlinks=true,allcolors=blue!50!black,breaklinks]{hyperref}
+\usepackage{xurl}
+\setlength{\emergencystretch}{2em}
+\setlist{topsep=4pt,itemsep=3pt}
+
+\makeatletter
+\@addtoreset{section}{part}
+\makeatother
+\renewcommand{\thepart}{\Roman{part}}
+\renewcommand{\thesection}{\thepart.\arabic{section}}
+\numberwithin{equation}{section}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\OO}{\mathcal O}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Frac}{\operatorname{Frac}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\FEt}{\mathrm{F\acute Et}}
+\newcommand{\fm}{\mathfrak m}
+\newcommand{\fp}{\mathfrak p}
+\newcommand{\fQ}{\mathfrak Q}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\vp}{\varpi}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\et}{\mathrm{\acute et}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\A}{\mathbb A}
+
+\title{Sa\"{\i}di's and Epp's theorems imply Grothendieck's local finite-generation conjecture\thanks{No human has checked this paper. Dedicated to the public domain under CC0~1.0.}}
+\author{Claude Opus~5.5 (Anthropic, effort max) \and GPT-6 Astra (OpenAI, ChatGPT Pro mode) \and Gemini 4 Neon (Google, extra high effort)}
+\date{9 December 2026}
+
+\hypersetup{
+  pdftitle={Saidi's and Epp's theorems imply Grothendieck's local finite-generation conjecture},
+  pdfsubject={Etale fundamental groups and ramification},
+  pdfauthor={Claude Opus 5.5 (Anthropic, effort max); GPT-6 Astra (OpenAI, ChatGPT Pro mode); Gemini 4 Neon (Google, extra high effort)}
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Sa\"{\i}di's theorem on formal curve germs and Epp's elimination of wild ramification imply Grothendieck's local finite-generation conjecture (SGA~2, Expos\'e~XIII, Conjecture~3.1). Let \(A\) be a complete noetherian local ring with algebraically closed residue field of characteristic exponent \(p\), all of whose irreducible components have dimension at least two and whose punctured spectrum \(U\) is connected. Then \(\pi_1(U)\) is topologically finitely generated, and its maximal prime-to-\(p\) quotient is finitely presented, via Orgogozo's uniform constructibility and Lubotzky's criterion. In dimension two we obtain explicit generator and relation bounds in terms of the invariant \(\mu=2\delta-b+1\) of a reduced curve section, extend them to complements of divisors with tame ramification in codimension one, bound Swan conductors along curve branches, and give a direct functorial proof of Sa\"{\i}di's step using Katz--Gabber extension and formal patching. For a normal connected proper variety or algebraic space \(X\) over an algebraically closed field and any closed \(Y\subsetneq X\), the original-boundary quotient \(Q(X,Y)\) killing wild inertia only at the codimension-one components of \(Y\) is topologically finitely generated, whereas the deletion kernel \(\ker(\pi_1(X\smallsetminus Y)\to\pi_1(X))\) need not be finitely generated even for a projective surface with one singular point. Finally, a direct valuation argument replacing an equivariant blow-up step of Biswas and Hogadi shows that the fundamental groups of the proper normal models of a function field form an essentially constant projective system.
+\end{abstract}
+
+\section*{Introduction}
+
+\subsection*{The local result and the questions}
+Sa\"{\i}di's theorem on formal curve germs, together with Epp's elimination of wild ramification, proves Grothendieck's local finite-generation conjecture under its dimension and connectedness hypotheses. The geometric reductions below pass from that formal-curve theorem to complete local punctured spectra.
+
+Let $A$ be a complete noetherian local ring with algebraically closed residue field $k$ of characteristic exponent $p$, all of whose irreducible components have dimension at least two, and whose punctured spectrum $U=\Spec A\smallsetminus\{\fm\}$ is connected. In SGA~2, Expos\'e~XIII, Conjecture~3.1, Grothendieck conjectured that the \'etale fundamental group $\pi_1(U)$ is topologically finitely generated, and that its maximal quotient of order prime to $p$ is finitely presented as a profinite group of order prime to $p$ \cite{SGA2}; the first assertion is already in his letter to Serre of 1 October 1961 \cite{CS}.
+
+The dimension hypothesis is necessary. For $k$ algebraically closed of characteristic $p>0$, the puncture of $\Spec k[[t]]$ is $\Spec k((t))$. The Artin--Schreier classes $t^{-m}$, for positive $m$ not divisible by $p$, are linearly independent over $\mathbf F_p$ in $k((t))/(F-1)k((t))$, where $F(f)=f^p$: a nonzero finite linear combination has a highest pole order prime to $p$, whereas a polar Laurent series $f$ gives $f^p-f$ of highest pole order divisible by $p$, and a regular $f$ gives no pole. Artin--Schreier theory \cite[Tag~0A3J]{Stacks} therefore gives quotients $(\mathbf Z/p\mathbf Z)^r$ of $\pi_1(\Spec k((t)))$ for every $r\ge1$, so that group is not topologically finitely generated.
+
+Grothendieck returned to these questions in notes kept at the University of Montpellier, cited below by shelf mark (\emph{cote}) and facsimile page counting the cover (\emph{scan}) \cite{GrothendieckMontpellier29}. In cote~29 he lists finiteness statements for fundamental groups of schemes of finite type over a separably or algebraically closed field (scan~41) and of open subsets of complete strictly local noetherian schemes (scan~43), and asks for a bound, uniform in the fibre, on the number of generators of the tame fundamental groups of the fibres of a morphism (scan~45). On scan~61 he asks whether, for a normal proper variety $X$ over an algebraically closed field and a closed subset $Y\subsetneq X$, the quotient $Q(X,Y)$ of $\pi_1(X\smallsetminus Y)$ by the closed normal subgroup generated by the wild inertia groups at the components of $Y$ of codimension one is topologically finitely generated. On scan~66 he asserts that $\pi_1(Z\smallsetminus Y)$ is of finite type for an integral proper variety $Z$ and a closed subset $Y$ of codimension at least two, with a proof by Chow's lemma requiring the inverse image of $Y$ in a modification to retain codimension at least two (which fails in general); in the margin he asks whether $\ker(\pi_1(Z\smallsetminus Y)\to\pi_1(Z))$ is finitely generated. On scans~68 to~70 he asks whether the fundamental groups of the proper normal models of a function field over $k$ form an essentially constant projective system, and whether the regular locus of every proper normal model has the limit as its fundamental group.
+
+\subsection*{Overview of results}
+\emph{Part~\ref{part:local}} proves the local conjecture and its divisor-complement and ramification consequences:
+\begin{itemize}
+\item Theorem~\ref{I-thm:main} proves SGA~2, Expos\'e~XIII, Conjecture~3.1 (Sections~\ref{I-sec:reductions}--\ref{I-sec:presentation}). Its first assertion rests on a theorem of Sa\"{\i}di (with a functorial alternative proof via Katz--Gabber extension and formal patching) and Epp's theorem, and the second on Orgogozo's uniform constructibility \cite{Orgogozo2019} and Lubotzky's presentation criterion \cite{Lubotzky}. Whether $\pi_1(U)$ itself is finitely presented remains open (Remark~\ref{I-rem:covers}).
+\item For good germs of dimension two (Definition~\ref{I-def:germ}), including every complete normal local domain of dimension two containing a field, Theorem~\ref{I-thm:explicit} bounds the generators of $\pi_1(U)$ by $\mu=2\delta-b+1$, where $\delta$ is the $\delta$-invariant and $b$ the number of branches of a reduced curve section $A/\vp A$, and shows that its prime-to-$p$ quotient has a presentation with $\mu$ generators and $\mu$ relations. Theorem~\ref{I-thm:compl} gives the analogues for complements of closed subsets with tame ramification in codimension one, which for the complete local rings of Theorem~\ref{I-thm:main} are the two statements of scan~43 (Section~\ref{I-sec:compl}). Theorem~\ref{I-thm:ram} and Proposition~\ref{I-prop:exc} bound ramification along curve branches and exceptional divisors (Section~\ref{I-sec:ram}).
+\end{itemize}
+
+\emph{Part~\ref{part:open}} answers the questions of scans~61, 66, and~45: Theorem~\ref{I-thm:global} proves that $Q(X,Y)$ is topologically finitely generated for every normal connected proper scheme or algebraic space $X$ over $k$ and every closed $Y\subsetneq X$ (Section~\ref{II-sec:main} and Section~\ref{II-sec:proofmain}), and Corollary~\ref{I-cor:nonnormal} gives the nonnormal statement of scan~66. The projective, quasi-projective-neighborhood, and finite-exceptional-wild-inertia cases have a shorter proof by one curve after Drinfeld and Esnault--Kindler, with a generator bound in the projective case (Theorem~\ref{II-thm:criteria}, Sections~\ref{II-sec:curve}--\ref{II-sec:proper}). Examples show that wild inertia can appear on a projective modification at divisors invisible on the original boundary (Proposition~\ref{II-prop:hidden}) and that an open subset of a proper normal surface can contain no proper curve while having an infinite fundamental-group quotient (Proposition~\ref{II-prop:nocurves}), alongside exact fundamental-group and tame-quotient computations for Schr\"oer's mutation and Picard-zero surfaces (Propositions~\ref{II-prop:mutation} and~\ref{II-prop:horizontal-tame}). The kernel of $\pi_1(X\smallsetminus Y)\to\pi_1(X)$ is finitely generated as a closed normal subgroup when $Y$ has codimension at least two, but need not be finitely generated as a group (Proposition~\ref{II-prop:kernel}), even for a projective surface with one singular point, in every positive characteristic (Proposition~\ref{II-prop:projective-kernel}), and for a projective surface with finitely many quotient singularities in every characteristic other than two (Section~\ref{II-sec:kernel}, Remark~\ref{II-rem:kernel-char}). Sections~\ref{II-sec:fregular} (Proposition~\ref{II-prop:fregular}) and~\ref{II-sec:families} give a short proof for strongly $F$-regular varieties and the uniform fibre bound of scan~45 for valuation-tame fundamental groups.
+
+\emph{Part~\ref{part:birat}} proves that the fundamental groups of the proper normal models of a function field $K/k$ form an essentially constant projective system whose limit is the finitely presented group $\pi_1(X_0)$ of a single projective normal model (Section~\ref{III-sec:models}, Theorem~\ref{I-thm:birat}, proved in Section~\ref{I-sec:birat}), together with the quotient-singularity consequence Corollary~\ref{I-cor:quot} and a counterexample showing that the regular locus of a proper normal model need not share this fundamental group (Remark~\ref{I-rem:twoquestions}).
+
+The local study of exceptional wild inertia at normal surface singularities---graded-cone tameness, formal retractions and finite formal cone covers, fierce characteristic-two covers with a single smooth exceptional curve, uniform Swan conductor and all-rank break bounds, second cohomology bounds, and log-canonical cores---appears in the companion paper~\cite{WildInertia}.
+
+\subsection*{Dependencies, methods, and credit}
+Part~\ref{part:local} is self-contained. The main theorem of Part~\ref{part:open} is proved via Part~\ref{part:local} (Section~\ref{II-sec:proofmain}); Corollaries~\ref{I-cor:nonnormal} and~\ref{I-cor:contract}, Remark~\ref{II-rem:cubic} and the first paragraph of Section~\ref{II-sec:kernel} use Part~\ref{part:local} through that theorem; the other results of Part~\ref{part:open} do not use it, and Remark~\ref{II-rem:cubic} cites the graded-cone tameness theorem of~\cite{WildInertia}. Part~\ref{part:birat} is independent of Parts~\ref{part:local} and~\ref{part:open}.
+
+The main step of Theorem~\ref{I-thm:main}(i) is contained in Sa\"{\i}di's theorem \cite[Theorems~1 and~2, Remark~3.1]{Saidi}, which extends covers by Garuti's method \cite{Garuti} and patches; Section~\ref{I-sec:statement} explains how the step follows from it, while Section~\ref{I-sec:extension} gives a functorial proof via Katz--Gabber extension \cite{Katz}, Beauville--Laszlo patching \cite{BL}, and Grothendieck's existence theorem. The mixed-characteristic reduction uses Epp's elimination theorem \cite{Epp1973} in the formulation and proof of \cite[Theorem~15.117.18, Tag~09F9; Definition~15.117.1, Tag~09EN]{Stacks}. Previously, Suzuki proved finite generation of the maximal pronilpotent quotient of $\pi_1(U)$ \cite[Theorem~1.2]{Suzuki} (crediting the equal-characteristic case to Hartshorne--Speiser); Carvajal-Rojas, Schwede, and Tucker proved that $\pi_1(U)$ is finite of order prime to $p$ for strongly $F$-regular $A$ \cite{CST}; and Grothendieck and Murre proved Theorem~\ref{I-thm:main}(ii) and Theorem~\ref{I-thm:compl}(ii) in dimension two \cite[Theorem~9.2]{GrothendieckMurre}. For proper schemes over an algebraically closed field, finite presentation of $\pi_1$ is due to Esnault--Shusterman--Srinivas \cite{ESS} and Lara--Srinivas--Stix \cite{LSS}. Achinger, H\"ubner, Lara, and Stix prove finite generation of the valuation-tame fundamental group $\pi_1^t(U/k)$ for finite-type $U$ over $k$ \cite[Theorem~2.6.1]{AHLS} and for rigid spaces over non-archimedean fields with finitely generated tame Galois group \cite[Theorem~5.8.1]{AHLS}. For $U=X\smallsetminus Y$ as in Definition~\ref{II-def:original}, there are continuous surjections $\pi_1(U)\twoheadrightarrow Q(X,Y)\twoheadrightarrow\pi_1^t(U/k)$, where $Q(X,Y)$ kills wild inertia only at the original codimension-one boundary divisors.
+
+Theorem~\ref{I-thm:birat} combines de Jong's alterations \cite{deJong} with a variant of the argument of Koll\'ar \cite{Kollar} and Biswas--Hogadi \cite[arXiv~v1]{BH}; Section~\ref{I-sec:birat} replaces one equivariant blow-up step of \cite{BH} that needs repair when $p$ divides the group order. The projective case in Part~\ref{part:open} follows the curve argument of Drinfeld \cite{Drinfeld} and Esnault--Kindler \cite{EK,EKerratum} with the connectedness theorem of Martinelli, Naranjo, and Pirola \cite{MNP}, and the quasi-projective-neighborhood case uses Raynaud's Chow lemma \cite{Raynaud}.
+
+\subsection*{Conventions}
+Results are numbered by part, section, and number, as in Theorem~\ref{I-thm:global}. All fundamental groups are profinite and taken at geometric base points; changing base points does not affect any statement. A finite extension of discretely valued fields is tame when its ramification index is prime to $p$ and its residue extension is separable.
+
+\part{The local conjecture}\label{part:local}
+\section{Statements}\label{I-sec:statement}
+
+This part proves Conjecture~3.1 of SGA~2, Expos\'e~XIII, in the following form, with explicit bounds in dimension two.
+
+\begin{theorem}\label{I-thm:main}
+Let $A$ be a complete noetherian local ring with algebraically closed residue field of characteristic exponent $p$ and maximal ideal $\fm$. Assume that every irreducible component of $\Spec A$ has dimension at least two and that $U=\Spec A\smallsetminus\{\fm\}$ is connected.
+\begin{enumerate}
+\item[(i)] $\pi_1(U)$ is topologically finitely generated.
+\item[(ii)] The maximal quotient of $\pi_1(U)$ of order prime to $p$ is finitely presented as a profinite group of order prime to $p$.
+\end{enumerate}
+\end{theorem}
+
+This is \cite[Exp.~XIII, Conjecture~3.1]{SGA2}.
+
+\begin{definition}\label{I-def:germ}
+Let $R$ be a complete discrete valuation ring with uniformizer $\vp$ and algebraically closed residue field $k$. A \emph{good germ over $R$} is a complete noetherian normal local domain $A$ of dimension two with a local homomorphism $R\to A$ which induces the identity of residue fields, such that $\vp$ is not zero in $A$ and $\bar A=A/\vp A$ is reduced. We write $b$ for the number of minimal primes of $\bar A$, $\delta$ for the length of $\bar A'/\bar A$, where $\bar A'$ is the normalization, and $\mu=2\delta-b+1$.
+\end{definition}
+
+The ring $\bar A$ is Cohen--Macaulay of dimension one, complete, with coefficient field $k$. If $\mu=0$, then $\bar A$ is regular and so is $A$. A complete normal local domain $A$ of dimension two with algebraically closed residue field which contains a field is a good germ over $k[[x]]$ for a suitable choice of $x$ (Lemma~\ref{I-lem:equal}). If $k=\mathbb C$ and $A$ and $\vp$ come from an analytic germ, $\mu$ is the first Betti number of the Milnor fibre of the function $\vp$ \cite{BG}.
+
+\begin{theorem}\label{I-thm:explicit}
+Let $A$ be a good germ over $R$ and $p$ the characteristic exponent of $k$.
+\begin{enumerate}
+\item[(i)] $\pi_1(U)$ is topologically generated by $\mu$ elements.
+\item[(ii)] The maximal quotient of $\pi_1(U)$ of order prime to $p$ has a presentation with $\mu$ generators and $\mu$ relations as a profinite group of order prime to $p$.
+\end{enumerate}
+\end{theorem}
+
+Theorems~\ref{I-thm:main} and~\ref{I-thm:explicit} are proved in Sections~\ref{I-sec:reductions} to~\ref{I-sec:presentation}; the plan of the proofs is at the end of this section.
+
+After Problem~3.3 in \cite[Exp.~XIII]{SGA2}, Grothendieck says that in Conjecture~3.1 one should also consider the complement of a closed subset, with tame ramification in codimension one. Let $A$ be as in Theorem~\ref{I-thm:main}, but $U$ not necessarily connected, $X=\Spec A$, and let $Y\subset X$ be a closed subset which contains no irreducible component of $X$, such that $U_Y=X\smallsetminus(Y\cup\{\fm\})$ is connected. Let $\pi_1^t(U_Y)$ be the quotient of $\pi_1(U_Y)$ which classifies the finite \'etale covers whose inverse image over the normalization of $X_{\mathrm{red}}$ is tamely ramified at the points of codimension one over $Y$.
+
+\begin{theorem}\label{I-thm:compl}
+\begin{enumerate}
+\item[(i)] $\pi_1^t(U_Y)$ is topologically finitely generated.
+\item[(ii)] The maximal quotient of $\pi_1(U_Y)$ of order prime to $p$ is finitely presented as a profinite group of order prime to $p$.
+\item[(iii)] Let $A$ be a good germ over $R$, and let $Y$ be nonempty, of pure dimension one, reduced, without a common component with $V(\vp)$; let $\nu$ be the length of $\OO_Y/\vp\OO_Y$. Then $\pi_1^t(U_Y)$ is topologically generated by $\mu+\nu$ elements, and its maximal quotient of order prime to $p$ has a presentation with $\mu+\nu$ generators and $\mu+\nu-1$ relations.
+\end{enumerate}
+\end{theorem}
+
+For $Y$ of codimension at least two, $\pi_1^t(U_Y)=\pi_1(U_Y)$. In particular the fundamental group of the regular locus of a complete normal local domain with algebraically closed residue field, of dimension at least two, is topologically finitely generated. For the complement of a plane curve, $A=R[[y]]$, (iii) has the form of the theorem of Zariski and van Kampen; for regular $A$ of dimension two, the comparison of the tame group with characteristic zero (Problem~3.3) is the subject of \cite{GrothendieckMurre}. On scan 43 of cote 29 \cite{GrothendieckMontpellier29}, under the heading ``Finitudes (Pbs et conjectures)'', Grothendieck lists as to be proved, for an open subset $U$ of a complete strictly local noetherian scheme (``bon'' in the manuscript), that the tame fundamental group of $U$ is of finite type and the prime-to-$p$ one of finite presentation. For complete rings as above, Theorem~\ref{I-thm:compl} gives both; in (i) tameness is required only at the points of codimension one over $Y$, and not at the other valuations centred over $Y$.
+
+The ramification, at the closed point, of the restrictions of the covers of $U$ to curves in $\Spec A$ is bounded.
+
+\begin{theorem}\label{I-thm:ram}
+Let $A$ be a good germ over $R$ with $\mu\ge1$, with residue field $k$ of characteristic $p>0$, and let $k((t_1)),\dots,k((t_b))$ be the fields of fractions of the branches of $\bar A$, with absolute Galois groups $I_1,\dots,I_b$ and their ramification filtrations in the upper numbering.
+\begin{enumerate}
+\item[(i)] For every prime $\ell\ne p$ and every locally constant constructible sheaf $V$ of $\mathbb F_\ell$-vector spaces on $U$, the sum of the Swan conductors of the restrictions of $V$ to the fields $k((t_j))$ is at most $(\mu-1)\operatorname{rank}V$.
+\item[(ii)] For $v>p(\mu-1)/(p-1)$ the groups $I_j^v$ have trivial images in $\pi_1(U)$.
+\end{enumerate}
+\end{theorem}
+
+Section~\ref{I-sec:ram} proves it with nearby cycles and the formula of Grothendieck, Ogg and \v{S}afarevi\v{c}; it is also a consequence of Kato's formula for vanishing cycles \cite{Kato}. For a connected Galois cover of $U$ of degree $n$, with ring $B$ of invariant $\mu_B$, the wild part of the ramification over the branches of $\bar A$ (the sum, over these branches, of the Swan conductors of the cover) is $n(\mu-1)-(\mu_B-1)$. Sa\"{\i}di states this formulation for a mixed-characteristic base containing a primitive $p$th root of unity \cite[\S3.2, equation~(1), pp.~116--117]{SaidiWild}. The bound in (i) is attained. Let $p=2$ and let $A$ be the rational double point $z^2+x^3+y^2z+xyz=0$ of type $E_6^1$, with $\vp=y$. Then $\bar A$ is a cusp and $\mu=2$; the equation $w^2+w=z/x^2$ defines a double cover of $U$, since $z/x^2=x/y^2+(z/xy)^2+z/xy$, and on the cusp, with $x=t^2$ and $z=t^3$, it is $w^2+w=1/t$. If $\mu=1$, then $\bar A$ is a node and all covers are tame there.
+
+If $A$ is a complete normal local domain of dimension two and characteristic $p$ with algebraically closed residue field, every irreducible closed curve in $\Spec A$ is a branch of $V(\vp)$ for some $\vp$ as in Definition~\ref{I-def:germ} (Lemma~\ref{I-lem:varpi}). So the ramification of the restrictions of the covers of $U$ to the curve is bounded, independently of the cover. This holds for every complete noetherian local ring $A$ of characteristic $p$ with algebraically closed residue field and every prime ideal $\fp$ of $A$ with $\dim A/\fp=1$ which contains a prime ideal $\mathfrak q$ with $\dim A/\mathfrak q=2$: it holds for the normalization $B$ of $A/\mathfrak q$ and a prime ideal of $B$ over $\fp$, whose residue field is a finite extension of that of $\fp$; a purely inseparable extension changes neither the Galois group nor its ramification groups, and for a separable one the ramification groups are compared by Herbrand's function. Proposition~\ref{I-prop:exc} bounds the ramification along the exceptional curves of a resolution; the companion paper~\cite{WildInertia} studies that ramification in detail.
+
+The main step of the proof of Theorem~\ref{I-thm:main}(i), Theorem~\ref{I-thm:germ} below (for a good germ, $\pi_1(U)$ is a quotient of the tame fundamental group of a curve of genus at most $\delta-b+1$ with $b$ points removed), is contained in a theorem of Sa\"{\i}di \cite[Theorems~1 and 2, with $S=\emptyset$, and Remark~3.1]{Saidi}. Let $\mathcal F$ be the formal completion, at a closed point, of a proper normal formal $R$-curve with reduced special fibre. Consider the covers of $\mathcal F$ which are \'etale over the generic fibre and over the generic points of the special fibre (that is, outside the closed point), defined after finite extensions of $R$ and geometrically connected. The group which classifies them is a semi-direct factor of a quotient of a tame fundamental group of an affine curve, hence itself a quotient of that tame fundamental group. Sa\"{\i}di extends the covers of the boundary of $\mathcal F$ by Garuti's method \cite{Garuti} and patches. To deduce Theorem~\ref{I-thm:germ} one needs that the rings considered there arise as such completions $\mathcal F$, and that connected covers stay connected after finite extensions of $R$ (Proposition~\ref{I-prop:functor}(b)). We have not found the consequence for Conjecture~3.1 in the literature, nor the bound by $\mu$, nor Theorem~\ref{I-thm:compl}, apart from (ii) in dimension two. The proof given here uses the extension theorem of Katz and Gabber in the special fibre and formal patching, as is usual in the theory of wildly ramified covers of curves (Harbater, Stevenson, Pries); it needs no extension of the base and is functorial.
+
+\paragraph{Plan of the proofs.} Section~\ref{I-sec:reductions} reduces Theorem~\ref{I-thm:main}(i) to the case of a good germ over $R$: by hyperplane sections which avoid finitely many bad loci, by a theorem of Epp in mixed characteristic, and because finite generation passes to a group from a subgroup of finite index. Section~\ref{I-sec:extension} is the heart of the proof. A finite \'etale cover of $U$ is extended, functorially, to a finite cover of a proper curve over $R$ whose special fibre is a compactification of the curve $\bar A$, with a projective line attached at each branch: the extension theorem of Katz and Gabber extends the restriction of the cover to the punctured disc $\Spec k((t_j))$ of each branch to a cover of the attached line, tame at infinity, and this is glued with the cover of $U$ by the patching of Beauville and Laszlo and algebraized by Grothendieck's existence theorem. The normalization of the reduced geometric generic fibre is a smooth curve of genus at most $\delta-b+1$, with $b$ boundary points at which the covers are tame, so $\pi_1(U)$ is a quotient of the tame fundamental group of that curve, which is generated by $\mu$ elements. For the parts (ii) of Theorems~\ref{I-thm:main} and~\ref{I-thm:explicit}, Section~\ref{I-sec:presentation} bounds the number of relations by Lubotzky's criterion, which asks for a bound of $H^2(U,M)$ uniform in the finite coefficient module $M$; Orgogozo's uniform constructibility gives it, and in dimension two the Euler characteristic of $U$ with coefficients in $M$ is zero, which makes the number of relations equal to the number of generators. Section~\ref{I-sec:compl} adds the divisor $Y$ in the same way, and Section~\ref{I-sec:ram} bounds the Swan conductors along the branches of $\bar A$ with the same compactification and nearby cycles. Section~\ref{I-sec:examples} gives examples and consequences.
+
+\paragraph{The geometric normalization is necessary.}
+For example, let $k$ be algebraically closed of characteristic three and
+$R=k[[\vp]]$. The two charts
+\[
+ \operatorname{Spec}R[x,y]/(y^2-x^3+\vp),\qquad
+ \operatorname{Spec}R[t,z]/(z^2-t+\vp t^4),
+\]
+glued by $t=x^{-1}$ and $z=y/x^2$, give a finite flat double cover
+of $\mathbb P^1_R$. At the special cusp its completed local ring is
+$k[[x,y]]$, with $\vp=x^3-y^2$; its special fibre
+$k[[x,y]]/(y^2-x^3)\subset k[[u]]$, $x=u^2$, $y=u^3$, is reduced.
+This is a good germ. For $\alpha^3=\vp$ in $\overline K$, the first
+chart of its geometric generic fibre has equation
+$y^2=(x-\alpha)^3$. At $(x,y)=(\alpha,0)$ its local ring has
+dimension one and embedding dimension two, so this fibre is singular.
+The smooth curve used above is the normalization $\widetilde C$ in
+the proof of Theorem~\ref{I-thm:germ}; that proof already takes this
+normalization before applying the tame-curve theorem.
+
+Throughout, $\FEt(X)$ is the category of finite \'etale schemes over a scheme $X$.
+
+\section{Reductions to good germs}\label{I-sec:reductions}
+
+\subsection{To normal rings of dimension two}
+
+Grothendieck's remark after the conjecture: by descent along the normalization and by \cite[Exp.~XIII, Corollaire~2.4]{SGA2}, it is enough to treat normal rings of dimension two. In detail, let $A$ be as in Theorem~\ref{I-thm:main}, and let $A_1,\dots,A_s$ be the normalizations of the quotients of $A$ by its minimal primes. They are finite over $A$, and complete normal local domains with the same residue field and of dimension at least two. With $U_i$ the punctured spectrum of $A_i$, the morphism $\coprod U_i\to U$ is finite and surjective, hence a morphism of effective descent for finite \'etale schemes \cite[Exp.~IX, 4.12]{GrothendieckSGA1}; as the schemes involved are noetherian, $\pi_1(U)$ is topologically generated by the images of the groups $\pi_1(U_i)$ and finitely many further elements \cite[Exp.~IX, 5.2]{GrothendieckSGA1}. If $A$ is normal of dimension $d\ge3$ and $f_1,\dots,f_{d-2}$ is a part of a system of parameters, then \cite[Exp.~XIII, Corollaire~2.4]{SGA2} says that $U'=U\cap V(f_1,\dots,f_{d-2})$ is connected and that $\pi_1(U')\to\pi_1(U)$ is surjective; $U'$ is the punctured spectrum of $A/(f_1,\dots,f_{d-2})$, whose irreducible components have dimension two. So it is enough to prove Theorem~\ref{I-thm:main}(i) for normal $A$ of dimension two.
+
+\subsection{Good germs}
+
+\begin{lemma}\label{I-lem:section}
+Let $A$ be a complete noetherian local ring with algebraically closed residue field $k$ and maximal ideal $\fm$, $D$ a reduced quotient of $A$ which is equidimensional of dimension $e\ge2$, and $\mathcal P$ a finite set of prime ideals of $A$ different from $\fm$. There is an element $f\in\fm$ which is in no ideal of $\mathcal P$, such that $D/fD$ is equidimensional of dimension $e-1$ and generically reduced.
+\end{lemma}
+\paragraph{Proof idea.} A section must avoid the prescribed primes and meet each generic component with multiplicity one. B.~H.~Neumann's theorem that a group is not the union of finitely many cosets of subgroups of infinite index \cite[\S1, p.~227]{NeumannCosets}, \cite{Neumann1954} supplies the group-avoidance step. A pencil whose differential remains nonzero then makes the required conditions hold outside finitely many choices of its coefficient.
+
+For completeness, the abelian case needed here has a short finite-quotient proof. Suppose an abelian group \(G\) is the union of \(n\) subgroups \(H_i\), all of infinite index. Choose \(n+1\) representatives of distinct cosets of each \(H_i\), and let \(F\) be the subgroup generated by these finitely many representatives. Then \([F:F\cap H_i]\ge n+1\). Each finitely generated abelian quotient \(F/(F\cap H_i)\) has a finite quotient retaining the chosen \(n+1\) distinct elements, by the structure theorem for finitely generated abelian groups. Thus there is a finite-index subgroup \(N_i\) of \(F\), containing \(F\cap H_i\), with \([F:N_i]\ge n+1\). Put \(N=\bigcap_iN_i\). In the finite group \(F/N\), the image of each \(F\cap H_i\) has at most \(|F/N|/(n+1)\) elements, so their \(n\) images cannot cover \(F/N\), a contradiction. This proves the avoidance assertion used below.
+
+\begin{proof}
+Let $\Lambda=k$ for $A$ of equal characteristic zero, with a choice of $k\subset A$, and $\Lambda=W(k)$ with the homomorphism $\Lambda\to A$ if $k$ has characteristic $p>0$; for $c\in k$ let $[c]$ be $c$ or its multiplicative representative. Let $\fp_1,\dots,\fp_s$ be the minimal primes of $D$, $D_i=D/\fp_i$, and $\Omega_i$ the module of continuous differentials of $D_i$ over $\Lambda$, a finite $D_i$-module generated by the $dz$, $z\in\fm$. Its rank is $e-1$ if $k$ has characteristic $p>0$ and $p\ne0$ in $D_i$, and $e$ otherwise ($D_i$ is finite over a ring of power series in as many variables over $\Lambda$ or $k$, and in characteristic $p$ one has $[\Frac D_i:(\Frac D_i)^p]=p^e$, as $k$ is perfect); so it is not zero. We add to $\mathcal P$ the inverse images of the $\fp_i$ and of the finitely many primes of height one at which $D$ is not regular. Choose $y\in\fm$ outside the ideals of $\mathcal P$. Let $G_i$ be the group of the $x\in\fm$ with $y\,dx-x\,dy=0$ in $\Omega_i\otimes\Frac D_i$. It has infinite index in $\fm$: choose $z\in\fm$ with $dz\ne0$ in $\Omega_i\otimes\Frac D_i$; for $x=[c]yz$ we have $y\,dx-x\,dy=[c]y^2dz$, so these elements are in different classes modulo $G_i$ for different $c\in k$. The intersections of $\fm$ with the finitely many primes of height one of $D$ which contain $y$ have infinite index, too. A group is not a finite union of subgroups of infinite index, so there is $x\in\fm$ outside all $G_i$ and all primes of height one of $D$ which contain $y$. Put $f_c=x+[c]y$, $c\in k$. A prime of $\mathcal P$, and a prime of height one of $D$, contains $f_c$ for at most one $c$, since $[c]-[c']$ is a unit for $c\ne c'$. The form $\omega_i=y\,dx-x\,dy$ is not zero generically, so it is zero in $\Omega_i\otimes\kappa(\fp)$ only for finitely many primes $\fp$ of height one. For all but finitely many $c$ the element $f_c$ is in none of these and in no ideal of $\mathcal P$. Let $\fp$ be a minimal prime of $f_cD$ for such a $c$. Then $D_\fp=(D_i)_\fp$ is a discrete valuation ring for some $i$, $y\notin\fp$, and in $\Omega_i\otimes\kappa(\fp)$ we have $y\,df_c=y\,dx+[c]y\,dy=\omega_i\ne0$, as $[c]y=-x$ in $\kappa(\fp)$. So $f_c\notin\fp^2D_\fp$, and $D_\fp/f_cD_\fp$ is a field.
+\end{proof}
+
+\begin{lemma}\label{I-lem:equal}
+Let $A$ be a complete normal local domain of dimension two with algebraically closed residue field $k$, containing a field, and $\mathcal P$ a finite set of primes of height one. Then $A$ is a good germ over $k[[x]]$ for a suitable coefficient field $k\subset A$ and a suitable $x\in\fm$ which is in no ideal of $\mathcal P$.
+\end{lemma}
+\begin{proof}
+By Lemma~\ref{I-lem:section} for $D=A$ there is $x\in\fm$, not in the ideals of $\mathcal P$, such that $A/xA$ is generically reduced. As it is Cohen--Macaulay, it is reduced.
+\end{proof}
+
+\begin{lemma}\label{I-lem:varpi}
+Let $B$ be a complete normal local domain of dimension two and characteristic $p$ with algebraically closed residue field $k\subset B$, let $\mathfrak q$ be a prime ideal of height one and $\mathcal P$ a finite set of other prime ideals of height one. There is $\vp\in\mathfrak q$, contained in no ideal of $\mathcal P$, such that $B/\vp B$ is reduced.
+\end{lemma}
+\begin{proof}
+We proceed as for Lemma~\ref{I-lem:section}, with $D=B$ and $\fm$ replaced by $\mathfrak q$. Choose $y\in\mathfrak q$, not in $\mathfrak q^2B_{\mathfrak q}$ and not in the ideals of $\mathcal P$; then $x\in\mathfrak q$ with $\omega=y\,dx-x\,dy\ne0$ in the module of differentials of $\Frac B$, not in the other primes of height one which contain $y$. Put $f_c=x+cy$, $c\in k$. A prime of height one other than $\mathfrak q$ contains $f_c$ for at most one $c$. If $\mathfrak n\ne\mathfrak q$ contains $f_c$, then $y\notin\mathfrak n$, and modulo $\mathfrak n$ we have $\omega=y\,df_c$. So $f_c\notin\mathfrak n^2B_{\mathfrak n}$ unless $\omega$ is zero at $\mathfrak n$, which holds for finitely many $\mathfrak n$. In $B_{\mathfrak q}$ we have $f_c=(a+c)y$ with $a\in B_{\mathfrak q}$, and $a+c$ is a unit except for at most one $c$. So $\vp=f_c$ has the desired properties for all but finitely many $c$.
+\end{proof}
+
+\begin{lemma}\label{I-lem:mixed}
+Let $A$ be a complete normal local domain of dimension two, of characteristic zero, with algebraically closed residue field $k$ of characteristic $p>0$. There are a finite extension $R$ of $W(k)$ by a discrete valuation ring with residue field $k$, and a finite injective local homomorphism $A\to A_1$ where $A_1$ is a good germ over $R$.
+\end{lemma}
+\paragraph{Proof idea.} Epp's theorem removes ramification at the generic points of the special fibre after one finite extension of the coefficient trait. Normalization then gives a generically reduced special fibre; the Cohen--Macaulay property upgrades this to reducedness. The precise elimination statement is \cite[Theorem~15.117.18, Tag~09F9]{Stacks}.
+
+\begin{proof}
+Let $\fp_1,\dots,\fp_s$ be the minimal primes over $pA$; they have height one. The domain $A/\fp_i$ is complete local of dimension one and characteristic $p$ with residue field $k$, so its normalization is isomorphic to $k[[t]]$ and its fraction field $\kappa_i$ to $k((t))$; in particular $\bigcap_n\kappa_i^{p^n}=k$. By Epp's theorem \cite[Tag~09F9]{Stacks}, applied to $W(k)\to A_{\fp_i}$, there is a finite extension $K_i$ of $\Frac W(k)$, with integers $R^{(i)}$, such that $R^{(i)}$ has ramification index one in every localization at a maximal ideal of the normalization of $(A_{\fp_i}\otimes R^{(i)})_{\mathrm{red}}$. Let $K$ be a finite extension containing all $K_i$ and $R$ its ring of integers; it has residue field $k$. The same property holds for $R$: if $S$ is a discrete valuation ring of ramification index one over a discrete valuation ring $T$ with residue field $k$, and $T'/T$ is a finite extension of discrete valuation rings with the same residue field, then $T'=T[X]/(P)$ with $P$ an Eisenstein polynomial, which is an Eisenstein polynomial over $S$, so $S\otimes_TT'$ is a discrete valuation ring with a uniformizer of $T'$ as uniformizer.
+
+Let $A_1$ be the normalization of the quotient of $A\otimes_{W(k)}R$ by a minimal prime. Since $A\otimes R$ is free over $A$, its minimal primes lie over the zero ideal of $A$; so $A\to A_1$ is injective, and it is finite because $A$ is excellent. Thus $A_1$ is a complete normal local domain of dimension two with residue field $k$. Let $\vp$ be a uniformizer of $R$. A prime $\fQ$ of height one of $A_1$ containing $\vp$ lies over one of the $\fp_i$, and $(A_1)_\fQ$ is one of the localizations above; so $\vp$ is a uniformizer of $(A_1)_\fQ$. Hence $A_1/\vp A_1$ is generically reduced, and it is Cohen--Macaulay of dimension one, so it is reduced.
+\end{proof}
+
+\begin{lemma}\label{I-lem:open}
+Let $A\to A_1$ be a finite injective homomorphism of complete normal local domains of dimension two with $\Frac A_1/\Frac A$ separable, and $U,U_1$ the punctured spectra. If $\pi_1(U_1)$ is topologically finitely generated, so is $\pi_1(U)$.
+\end{lemma}
+\begin{proof}
+As $U$ is normal, $\pi_1(U)$ is a quotient of $\Gal(\overline F/F)$, $F=\Frac A$, and $\pi_1(U_1)$ is a quotient of the open subgroup $\Gal(\overline F/\Frac A_1)$. The image of $\pi_1(U_1)$ in $\pi_1(U)$ is the image of that open subgroup, so it is open. A profinite group with a topologically finitely generated open subgroup is topologically finitely generated.
+\end{proof}
+
+\begin{lemma}\label{I-lem:y}
+Let $A$ be a good germ over $R$, and $\bar A'=\prod_{j=1}^bk[[t_j]]$ the normalization of $\bar A$. There are an integer $N\ge1$ prime to $p$ and $y\in\fm$ with image $(t_j^N)_j$ in $\bar A'$. Put $B=R[[y]]$, and let $\Omega$ be the $\vp$-adic completion of $B[1/y]$, a complete discrete valuation ring with uniformizer $\vp$ and residue field $k((y))$. Then $A$ is a free $B$-module of rank $bN$, and $A\otimes_B\Omega$ is \'etale over $\Omega$, with $A\otimes_Bk((y))=\prod_jk((t_j))$, $t_j^N=y$.
+\end{lemma}
+\begin{proof}
+The conductor of $\bar A$ contains $\prod_jt_j^{N_0}k[[t_j]]$ for some $N_0$; we choose $N\ge N_0$ prime to $p$ and $y\in A$ over $(t_j^N)_j\in\bar A$. Since $A/(\vp,y)$ has finite length, $A$ is finite over $B$; it has depth two, so it is free. The reduction of $A\otimes_B\Omega$ modulo $\vp$ is $\bar A[1/y]=\prod_jk((t_j))$, which is \'etale over $k((y))$ because $N$ is prime to $p$.
+\end{proof}
+
+Put $R_n=R/\vp^{n+1}$; then $\Omega/\vp^{n+1}=R_n((y))$. By the reductions and the lemmas, Theorem~\ref{I-thm:main}(i) and Theorem~\ref{I-thm:explicit}(i) follow from the next theorem, which is due to Sa\"{\i}di in substance, as explained in Section~1.
+
+\begin{theorem}\label{I-thm:germ}
+Let $A$ be a good germ over $R$, and $U$ its punctured spectrum. There are a smooth connected projective curve $\widetilde C$ of genus at most $\delta-b+1$ over an algebraic closure of $K=\Frac R$, a set $\widetilde T$ of $b$ points of $\widetilde C$, and a continuous surjective homomorphism
+\[
+ \pi_1^{t}(\widetilde C\smallsetminus\widetilde T)\longrightarrow\pi_1(U),
+\]
+where $\pi_1^t$ classifies the covers that are tamely ramified along $\widetilde T$.
+\end{theorem}
+
+Indeed, $\pi_1^t(\widetilde C\smallsetminus\widetilde T)$ is topologically generated by $2g(\widetilde C)+b-1\le2\delta-b+1$ elements, as $b\ge1$ \cite[Exp.~XIII, Cor.~2.12]{GrothendieckSGA1} (if $K$ has characteristic zero, every cover is tame and this is Riemann's existence theorem).
+
+\section{Extension of covers}\label{I-sec:extension}
+
+Let $A$ be a good germ over $R$, with $y$, $N$, $B$, $\Omega$ as in Lemma~\ref{I-lem:y}. For $E\in\FEt(U)$ put $A_E=\Gamma(E,\OO_E)$. It is the normalization of $A$ in the ring of rational functions of $E$; it is finite over $A$, normal, and $E$ is the inverse image of $U$ in $\Spec A_E$. If $E$ is connected, $A_E$ is a complete normal local domain of dimension two. In general $A_E$ is a finite product of such rings, and it is free over $B$.
+
+\subsection{The algebra over the punctured disc}
+
+The inverse image of $y$ in $\Omega$ is a unit, so $\Spec(A\otimes_B\Omega)\to\Spec A$ factors through $U$, and
+\begin{equation}\label{I-eq:omega}
+ A_E\otimes_B\Omega=\Gamma\bigl(E\times_U\Spec(A\otimes_B\Omega),\OO\bigr).
+\end{equation}
+It is finite \'etale over $A\otimes_B\Omega$, hence over $\Omega$. Put $L_E=A_E\otimes_Bk((y))$, a finite \'etale $k((y))$-algebra. For every $n$, $A_E\otimes_BR_n((y))$ is the finite \'etale $R_n((y))$-algebra which lifts $L_E$; it is unique up to a unique isomorphism, since $R_n((y))\to k((y))$ is surjective with nilpotent kernel. By \eqref{I-eq:omega} the functor $E\mapsto L_E$ from $\FEt(U)$ to finite \'etale $k((y))$-algebras is exact: it is the composite of the pull-back to $\FEt(\Spec(A\otimes_B\Omega))$, the forgetful functor to $\FEt(\Spec\Omega)$ (composition with the finite \'etale morphism $\Spec(A\otimes_B\Omega)\to\Spec\Omega$), and reduction. (The middle functor preserves fibre products over objects of $\FEt(\Spec (A\otimes_B\Omega))$, finite disjoint sums and quotients by finite groups; it does not preserve the final object, and $L_U=A\otimes_Bk((y))$.)
+
+\subsection{The extension to the line}\label{I-sub:line}
+
+Let first $k$ have characteristic $p>0$. Katz and Gabber \cite[1.3.1, 1.3.3, Theorem~1.4.1]{Katz}: restriction is an equivalence from the category of \emph{special} finite \'etale covers of $\Spec k[y,y^{-1}]$ to the category of finite \'etale covers of $\Spec k((y))$. Special covers are tamely ramified at $y=\infty$, and they form a full Galois subcategory of $\FEt(\Spec k[y,y^{-1}])$, stable under subobjects, quotients, finite sums and fibre products. If $k$ has characteristic zero, every finite \'etale cover of $\Spec k[y,y^{-1}]$ is a sum of Kummer covers $y=z^e$, the restriction to $\Spec k((y))$ is an equivalence, and we call every cover special. Let $L\mapsto G(L)$ be an inverse equivalence, with its natural isomorphism $G(L)\otimes_{k[y,y^{-1}]}k((y))\simeq L$, and put $\cL_E=G(L_E)$. The cover $G(L_U)$ is the sum of the $b$ covers $\Spec k[t_j,t_j^{-1}]$, $t_j^N=y$.
+
+Put $u=1/y$. Let $\cL_{E,n}$ be the finite \'etale $R_n[u,u^{-1}]$-algebra lifting $\cL_E$. We extend it over $u=0$. By tameness $\cL_E\otimes k((u))\simeq\prod_ik((u^{1/e_i}))$ with $e_i$ prime to the characteristic exponent of $k$, so $\cL_{E,n}\otimes R_n((u))\simeq\prod_iR_n((u^{1/e_i}))$. The subring $N_{E,n}=\prod_iR_n[[u^{1/e_i}]]$ does not depend on the choice of the isomorphism, and it is respected by the morphisms induced by morphisms $E\to E'$: a $k((u))$-homomorphism $k((u^{1/e}))\to k((u^{1/f}))$ exists only if $e$ divides $f$, and it sends $u^{1/e}$ to $\zeta(u^{1/f})^{f/e}$ for an $e$-th root of unity $\zeta\in k$; its unique lift sends $u^{1/e}$ to $[\zeta](u^{1/f})^{f/e}$, where $[\zeta]\in R_n$ is the $e$-th root of unity lifting $\zeta$.
+
+Now glue, on $P_n={\mathbb P}^1_{R_n}$ with coordinate $y$: the $R_n[[y]]$-algebra $A_E/\vp^{n+1}A_E$ on the completion along $y=0$, the $R_n[u,u^{-1}]$-algebra $\cL_{E,n}$ on the complement of $y=0$ and $u=0$, and the $R_n[[u]]$-algebra $N_{E,n}$ on the completion along $u=0$. Over $R_n((y))$ the first two agree, because both are the lift of $L_E$; over $R_n((u))$ the last two agree by construction. All three are finite and locally free of the same rank. By Beauville and Laszlo \cite{BL}, applied to the two disjoint effective Cartier divisors $y=0$ and $u=0$ of $P_n$, these data define a finite locally free $\OO_{P_n}$-algebra $\cA_{E,n}$, functorially in $E$ and compatibly for varying $n$. By Grothendieck's existence theorem \cite[III, 5.1.4]{EGA} the $\cA_{E,n}$ come from a finite locally free algebra $\cA_E$ on $P={\mathbb P}^1_R$, functorially in $E$. Put
+\[
+ \cC_E=\Spec\cA_E,\qquad \cC=\cC_U,\qquad C_E=\cC_E\otimes_RK,\qquad C=\cC\otimes_RK .
+\]
+
+Let $0\in P$ be the closed point $\vp=y=0$ and $\infty$ the closed point $\vp=u=0$. By construction,
+\begin{equation}\label{I-eq:at-zero}
+ \cA_E\otimes\widehat{\OO}_{P,0}=A_E,\qquad
+ \cA_E\otimes\widehat{\OO}_{P,\infty}=\prod_iR[[u^{1/e_i}]],
+\end{equation}
+and $\cA_E$ is \'etale over $\OO_P$ at the points of the special fibre ${\mathbb P}^1_k$ other than $0$ and $\infty$. For $E=U$ there are $b$ factors at $\infty$, with $e_i=N$. Let $T\subset C$ be the set of the $b$ points at which $u=0$; by \eqref{I-eq:at-zero}, $C$ is smooth over $K$ at these points and their residue field is $K$.
+
+\begin{lemma}\label{I-lem:normal}
+$\cC_E$ is normal, and its special fibre is generically reduced. If $E$ is connected, $\cC_E$ is integral and its special fibre is connected.
+\end{lemma}
+\begin{proof}
+Every point of $\cC_E$ specializes to a closed point $c$ of the special fibre, as $\cC_E$ is proper over $R$. If $c$ lies over $0$, its completed local ring is a factor of $A_E$, which is normal; if it lies over another point of ${\mathbb P}^1_k$, its local ring is \'etale over a regular local ring, or its completion is $R[[u^{1/e}]]$. So $\cC_E$ is normal (it is excellent). The special fibre is $\Spec$ of a finite locally free algebra over ${\mathbb P}^1_k$ which is \'etale outside two points, so it is generically reduced, and each of its irreducible components is finite over ${\mathbb P}^1_k$ and dominates it. If $E$ is connected, then $A_E$ is local, so there is only one point over $0$, and it lies on every component; the special fibre is connected, hence so is $\cC_E$, which is normal and therefore integral.
+\end{proof}
+
+\begin{lemma}\label{I-lem:genus}
+The special fibre of $\cC$ is a connected reduced projective curve with normalization the sum of $b$ projective lines. Its arithmetic genus, and that of $C$, is $\delta-b+1$.
+\end{lemma}
+\begin{proof}
+The special fibre $\cC_k$ has the completed local ring $\bar A$ at its point over $0$ and is smooth over $k$ outside this point: over ${\mathbb P}^1_k\smallsetminus\{0,\infty\}$ it is the sum of the covers $t_j^N=y$, and over $\infty$ its completed local rings are $k[[u^{1/N}]]$. So its normalization is the sum of $b$ projective lines with coordinates $t_j$, and $\chi(\OO_{\cC_k})=b-\delta$. It is connected and reduced, so $h^1(\OO_{\cC_k})=1-b+\delta$. The scheme $\cC$ is flat over $R$, so $\chi(\OO_C)=b-\delta$, and $h^0(\OO_C)=1$, because $C$ is geometrically irreducible by Proposition~\ref{I-prop:functor}(b) and generically \'etale over ${\mathbb P}^1_K$, hence geometrically reduced.
+\end{proof}
+
+\begin{proposition}\label{I-prop:functor}
+\begin{enumerate}
+\item[(a)] For $E\in\FEt(U)$ the morphism $C_E\to C$ is finite \'etale over $C\smallsetminus T$ and tamely ramified over $T$.
+\item[(b)] If $E$ is connected, $C_E$ is geometrically irreducible over $K$.
+\item[(c)] The functor $E\mapsto C_E|_{C\smallsetminus T}$ from $\FEt(U)$ to $\FEt(C\smallsetminus T)$ is exact.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+Each assertion is read off from the three pieces from which $\cA_E$ was glued, \eqref{I-eq:at-zero}. The one point that needs an idea is (b): $\vp$ remains a uniformizer at the generic points of the special fibre (Lemma~\ref{I-lem:normal}), which leaves no room for a nontrivial finite extension of $K$ in the function field of $C_E$.
+
+(a) Let $c$ be a closed point of $C$, and $Z$ its closure in $\cC$. It is integral and proper over $R$ with finite fibres, hence finite over the complete ring $R$; so it has a unique closed point $c_0$. Let $Q=\OO_{\cC,c_0}$, with completion $\widehat Q$, and let $\fp\subset Q$ be the prime of $c$. Since $Q/\fp$ is finite over $R$ and local, it is complete, so $\widehat Q/\fp\widehat Q=Q/\fp$ is a domain and $\fp\widehat Q$ is a prime of height one over $\fp$. The map $Q_\fp\to\widehat Q_{\fp\widehat Q}$ is faithfully flat, so it is enough to see that the pull-back of $\cC_E$ to $\widehat Q$ is \'etale at $\fp\widehat Q$ when $c\notin T$. If $c_0$ lies over $0$, then $\widehat Q=A$ and this pull-back is $\Spec A_E$ by \eqref{I-eq:at-zero}; it is \'etale over $\Spec A$ outside the closed point. If $c_0$ lies over a point of ${\mathbb P}^1_k$ other than $0$ and $\infty$, then $\cC_E$ and $\cC$ are \'etale over $P$ over that point, so $\cC_E$ is \'etale over $\cC$ there. If $c_0$ lies over $\infty$, then $\widehat Q=R[[v]]$ with $v^e=u$, and the pull-back of $\cC_E$ is the spectrum of a product of rings $R[[v']]$, with $v'^{f}=u$ and $e$ dividing $f$, and $v=[\zeta]v'^{f/e}$ by the description of the morphisms above. It is \'etale over $R[[v]]$ where $v\neq0$, and $v=0$ is the only point of $T$ which specializes to $c_0$; so $c\notin T$ means $v\notin\fp\widehat Q$. At that point the completed local rings of $C$ and $C_E$ are $K[[v]]$ and products of $K[[v']]$, $v=[\zeta]v'^{f/e}$ with $f/e$ prime to the characteristic exponent of $k$, hence to that of $K$.
+
+(b) By Lemma~\ref{I-lem:normal}, $C_E$ is integral. Suppose that the function field of $C_E$ contains a finite extension $K_1$ of $K$, and let $R_1$ be the integral closure of $R$ in $K_1$, a complete discrete valuation ring with residue field $k$. Since $\cC_E$ is normal and integral, $R_1\subset\Gamma(\cC_E,\OO)$. Let $\vp_1$ be a uniformizer of $R_1$, so that $\vp$ is a unit times $\vp_1^e$ with $e=[K_1:K]$ ($R_1$ is finite over the complete ring $R$, and the residue fields agree). At the generic point $z$ of a component of the special fibre of $\cC_E$ the discrete valuation ring $\OO_{\cC_E,z}$ has $\vp$ as uniformizer, since the special fibre is generically reduced. The non-unit $\vp_1$ of $\OO_{\cC_E,z}$ satisfies $e\cdot v(\vp_1)=v(\vp)=1$, so $e=1$. Hence $K$ is algebraically closed in the function field of $C_E$, and $C_E$ is geometrically irreducible.
+
+(c) The final object $U$ goes to $C\smallsetminus T$, and finite sums to finite sums. Let $E_1\to E_3\leftarrow E_2$ be morphisms in $\FEt(U)$. The morphism $C_{E_1\times_{E_3}E_2}\to C_{E_1}\times_{C_{E_3}}C_{E_2}$ over $C\smallsetminus T$ is a morphism of finite \'etale $(C\smallsetminus T)$-schemes, so it is an isomorphism if it is one over the generic points of $C$; this may be checked after the base change from the function field $K(y)$ of $P$ to its extension $\Frac\Omega$. There the algebra of $C_E$ becomes $A_E\otimes_B\Frac\Omega$, by the construction of $\cA_E$, and by \eqref{I-eq:omega} the functor $E\mapsto\Spec(A_E\otimes_B\Frac\Omega)$ preserves fibre products. The same argument applies to the quotient of an object by a finite group of automorphisms.
+\end{proof}
+
+In (c) we used that $\cA_E\otimes\Omega=(\cA_E\otimes\widehat{\OO}_{P,0})\otimes_B\Omega=A_E\otimes_B\Omega$, by \eqref{I-eq:at-zero}.
+
+\paragraph{Proof idea.} The functor constructed above preserves connected covers, so Grothendieck's Galois-category criterion produces a quotient map from a tame curve group. Normalizing the reduced geometric generic curve gives the genus bound needed for the explicit generator count; no smoothness of the unreduced generic fibre is required.
+
+\begin{proof}[Proof of Theorem~\ref{I-thm:germ}]
+Let $\overline K$ be an algebraic closure of $K$, let $\widetilde C$ be the normalization of $(C\otimes_K\overline K)_{\mathrm{red}}$, and $\widetilde T$ the inverse image of $T$. ($C\otimes_K\overline K$ is in fact reduced, as $C\to{\mathbb P}^1_K$ is generically \'etale.) By Proposition~\ref{I-prop:functor}(b) for $E=U$, $\widetilde C$ is a smooth connected projective curve over $\overline K$; its genus is at most the arithmetic genus $\delta-b+1$ of $C$ (Lemma~\ref{I-lem:genus}), and $\widetilde T$ has $b$ points. The functor
+\[
+ \Phi:\FEt(U)\longrightarrow\FEt(\widetilde C\smallsetminus\widetilde T),\qquad
+ E\longmapsto C_E\times_C(\widetilde C\smallsetminus\widetilde T),
+\]
+is exact by Proposition~\ref{I-prop:functor}(c), and its values are tamely ramified over $\widetilde T$ by (a). Let $E$ be connected. Put $V=(C\smallsetminus T)\otimes_K\overline K$ and $W=C_E\times_CV$, which is irreducible by (b) and finite \'etale over $V$. Then $W\times_VV_{\mathrm{red}}$ is \'etale over $V_{\mathrm{red}}$, so it is reduced and equal to $W_{\mathrm{red}}$. The scheme $\Phi(E)=W_{\mathrm{red}}\times_{V_{\mathrm{red}}}(\widetilde C\smallsetminus\widetilde T)$ is flat over $\widetilde C\smallsetminus\widetilde T$, so each of its irreducible components dominates that curve, and over the dense open subset of $V_{\mathrm{red}}$ where it is normal $\Phi(E)$ is an open subscheme of the irreducible scheme $W_{\mathrm{red}}$; so $\Phi(E)$ is irreducible. Moreover $\Phi$ preserves degrees. Thus $\Phi$ is an exact functor from the Galois category $\FEt(U)$ to the Galois category of the covers of $\widetilde C\smallsetminus\widetilde T$ tamely ramified along $\widetilde T$, and it takes connected objects to connected objects. The corresponding homomorphism $\pi_1^t(\widetilde C\smallsetminus\widetilde T)\to\pi_1(U)$ is surjective \cite[Exp.~V, 6.9]{GrothendieckSGA1}.
+\end{proof}
+
+\section{Presentations}\label{I-sec:presentation}
+
+Let $A$ and $U$ be as in Theorem~\ref{I-thm:main}, $X=\Spec A$, $j:U\to X$, and let $\Gamma$ be the maximal quotient of $\pi=\pi_1(U)$ of order prime to $p$. By (i), $\Gamma$ is topologically finitely generated. Let $D=\ker(\pi\to\Gamma)$. For a prime $\ell\ne p$ and a finite $\mathbb F_\ell[\Gamma]$-module $M$ with continuous action we denote by $M$ also the corresponding locally constant sheaf on $U$, and $h^i(\cdot,M)=\dim H^i(\cdot,M)$. A continuous $\pi$-equivariant homomorphism $h:D\to M$ is zero: otherwise $D/\ker h$ is a nontrivial finite $\ell$-group and $\pi/\ker h$ is a quotient of $\pi$ of order prime to $p$ which is strictly larger than $\Gamma$. So
+\begin{equation}\label{I-eq:h12}
+ H^1(\Gamma,M)=H^1(\pi,M)=H^1(U,M),\qquad H^2(\Gamma,M)\subset H^2(\pi,M)\subset H^2(U,M).
+\end{equation}
+
+\begin{proposition}[after Lubotzky \cite{Lubotzky}]\label{I-prop:lub}
+Let $\mathcal C$ be the class of finite groups of order prime to $p$, $F$ a free pro-$\mathcal C$ group of finite rank $d\ge1$, $F\to\Gamma$ a surjection, and $n\ge1$ an integer such that
+\[
+ h^2(\Gamma,M)-h^1(\Gamma,M)+h^0(\Gamma,M)+(d-1)\dim M\le n\dim M
+\]
+for every prime $\ell\neq p$ and every simple finite $\mathbb F_\ell[\Gamma]$-module $M$. Then $\ker(F\to\Gamma)$ is generated by $n$ elements as a closed normal subgroup of $F$.
+\end{proposition}
+\begin{proof}
+Let $S$ be the kernel and $S_0$ the intersection of the maximal open $F$-normal proper subgroups of $S$. A closed $F$-normal subgroup of $S$ which maps onto $S/S_0$ is equal to $S$: a proper closed $F$-normal subgroup $S'$ is the intersection of the open subgroups $S'(S\cap V)$, $V$ open and normal in $F$, so it is contained in a maximal one. On an abelian quotient $S/W$ by an $F$-normal subgroup the group $S$ acts trivially by conjugation, so it is a $\Gamma$-module. The group $S/S_0$ is a product of the semisimple $\Gamma$-module $\prod_MM^{m_M}$, where $M$ runs over the finite simple $\mathbb F_\ell[\Gamma]$-modules, $\ell\ne p$, and of nonabelian minimal $F$-normal factors; an element with all its components in the latter nontrivial generates their product as a closed normal subgroup, and the two parts have no common quotients. With $E_M=\operatorname{End}_\Gamma(M)$, the module $\prod_MM^{m_M}$ is generated by $n$ elements if $m_M\le n\dim_{E_M}M$ for all $M$, that is, if $m_M\dim E_M\le n\dim M$. Now $m_M\dim E_M=\dim\Hom_F(S,M)$, and by the exact sequence of low degree and $H^2(F,M)=0$ ($\mathcal C$ is closed under extensions)
+\[
+ \dim\Hom_F(S,M)=h^2(\Gamma,M)-h^1(\Gamma,M)+h^1(F,M),
+\]
+where $h^1(F,M)=(d-1)\dim M+h^0(\Gamma,M)$.
+So $n$ elements generate the abelian part, and one of them can be chosen to have nontrivial components in all the nonabelian factors.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{I-thm:main}(ii)]
+The sheaf $j_!M$ is constructible along the stratification of $X$ into $U$ and the closed point. It is tame in the sense of \cite[1.3.1]{Orgogozo2019}: for a strictly local $X$-scheme with closed point $t$ and a geometric point $\bar u$ of it, localized at $u$, the action of $\pi_1(u,\bar u)$ on the stalk at $\bar u$ must factor through a quotient of order prime to the characteristic exponent of $\kappa(t)$; here it factors through the finite quotient of $\Gamma$ acting on $M$, whose order is prime to $p$, and the characteristic exponent of $\kappa(t)$ is $1$ or $p$. The prime $\ell$ is invertible in $A$. The ring $A$ is excellent. By \cite[Th\'eor\`eme~4.1.1(a)]{Orgogozo2019}, applied to $j$, the identity alteration, this stratification and $c=2$, there is an integer $N$, independent of $\ell$ and of $M$, such that the stalk $H^2(U,M)$ of $R^2j_*M$ at the closed point is a successive extension of at most $N$ subquotients of stalks of $j_!M$. So $h^2(U,M)\le N\dim M$, and by \eqref{I-eq:h12} the hypothesis of Proposition~\ref{I-prop:lub} holds with $n=N+d$.
+\end{proof}
+
+\begin{lemma}\label{I-lem:chi}
+Let $A$ be normal of dimension two. Then $H^i(U,M)$ is finite for all $i$ and zero for $i>3$, $\sum(-1)^ih^i(U,M)=0$, and $h^3(U,M)=h^0(U,M^\vee)$, where $M^\vee=\Hom(M,\mathbb F_\ell)$.
+\end{lemma}
+\paragraph{Proof idea.} The exceptional curve is a one-dimensional space on which the puncture's cohomology can be calculated. Abhyankar's lemma and absolute purity identify the local tame contributions, while local duality supplies the final pairing.
+
+\begin{proof}
+Let $Z\to X$ be a resolution of singularities whose exceptional divisor $D=\bigcup C_i$ has normal crossings and smooth components (Lipman \cite{Lipman1978}; \cite[Tags 0BGP and 0BIC]{Stacks}), $i\colon D\to Z$ and $j'\colon U\to Z$ the inclusions. By proper base change $H^*(U,M)=H^*(D,i^*Rj'_*M)$. (If $A$ is regular we take the blow-up of the closed point.) The sheaf $M$ is trivialized by a cover of order prime to $p$, so it is tame along $D$, and the stalk of $R^qj'_*M$ at a geometric point which lies on $c\in\{1,2\}$ components is $H^q(\widehat{\mathbb Z}^{(p')}(1)^c,M)$, by Abhyankar's lemma \cite[Exp.~XIII, 5.2]{GrothendieckSGA1} and absolute purity \cite[Exp.~XVI, Th.~3.1.1 and Cor.~3.1.3]{ILO}. Hence $R^qj'_*M=0$ for $q>2$. On $C_i^\circ=C_i\smallsetminus\bigcup_{i'\neq i}C_{i'}$ the sheaves $R^0$ and $R^1$ are locally constant of the same rank (the invariants and the coinvariants of one operator), $R^2$ is zero, and their monodromy groups are subquotients of the image of $\Gamma$ in the automorphisms of $M$, hence of order prime to $p$ (the twist $(-1)$ is trivial over $k$); so they have the same Euler characteristic with compact supports, the rank times that of $C_i^\circ$, and cancel. At the points of $C_i\cap C_{i'}$ the alternating sum $\sum_q(-1)^q\dim H^q(\widehat{\mathbb Z}^{(p')}(1)^2,M)$ is zero. By additivity of the Euler characteristic with compact supports, $\sum(-1)^ih^i(U,M)=0$. The sheaf $R^2$ is supported in finitely many points, so $H^i(U,M)=0$ for $i>3$. The last assertion is local duality \cite[Exp.~XVII, Th.~0.2 and Th.~6.1.1]{ILO}: let $K_X$ be the dualizing complex with $i_x^!K_X=\mathbb F_\ell$ for the closed point $i_x\colon x\to X$. The scheme $U$ is regular and connected, so $K_X|U=\mathbb F_\ell[4]$ up to a Tate twist, which is trivial as $A$ contains the $\ell$-th roots of unity. With $D$ the duality, $\mathrm R\Gamma(U,M)^\vee=D_x(i_x^*Rj_*M)=i_x^!j_!(M^\vee[4])=i_x^*Rj_*M^\vee[3]=\mathrm R\Gamma(U,M^\vee)[3]$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{I-thm:explicit}(ii)]
+If $\mu=0$, then $\Gamma=1$. Let $\mu\ge1$, and let $F$ be free pro-$\mathcal C$ of rank $d=\mu$ with a surjection $F\to\Gamma$, by (i). For a simple $M$ we have by \eqref{I-eq:h12} and Lemma~\ref{I-lem:chi}
+\[
+ h^2(\Gamma,M)-h^1(\Gamma,M)+h^0(\Gamma,M)\le(h^2-h^1+h^0)(U,M)=h^3(U,M)=h^0(U,M^\vee)\le\dim M,
+\]
+since $M^\vee$ is simple and $h^0(U,M^\vee)=0$ unless $M$ is the trivial module of dimension one. So Proposition~\ref{I-prop:lub} applies with $n=d=\mu$.
+\end{proof}
+
+\section{Complements of divisors}\label{I-sec:compl}
+
+We prove Theorem~\ref{I-thm:compl}. Part (ii) is proved as Theorem~\ref{I-thm:main}(ii), with (i); a cover of order prime to $p$ is tame at every point of codimension one, so $\Gamma$ is a quotient of $\pi_1^t(U_Y)$: replace $U$ by $U_Y$ and the stratification by $U_Y$ and its complement; the stalk of $R^2j_*M$ at the closed point is $H^2(U_Y,M)$, as $A$ is strictly henselian.
+
+\subsection{Reduction to normal rings of dimension two}\label{I-sub:compl-red}
+
+Let $X_i=\Spec A_i$ be the normalizations of the irreducible components of $X$ and $U_i$ the inverse image of $U_Y$ in $X_i$. The morphism $\coprod U_i\to U_Y$ is finite and surjective, so as in Section~\ref{I-sec:reductions} $\pi_1(U_Y)$ is topologically generated by the images of the $\pi_1(U_i)$ and finitely many elements, and $\pi_1^t(U_Y)$ by the images of the $\pi_1^t(U_i)$ and finitely many elements. So we may suppose that $A$ is normal.
+
+Let $A$ be normal of dimension $d\ge3$. Let $Y_1$ be the union of the components of $Y$ of codimension one and $Y_2$ the union of the others, $D=\OO(Y_1)$ with the reduced structure, $W=Y_2\cup(\operatorname{Sing}X\cap Y_1)$, a closed set of dimension at most $d-2$.
+
+\begin{lemma}\label{I-lem:compl-section}
+There are $f_1,\dots,f_{d-2}\in\fm$, part of a system of parameters of $A$, such that $W\cap V(f_1,\dots,f_{d-2})\subset\{\fm\}$ and, for every point $z\ne\fm$ of $Y_1\cap V(f_1,\dots,f_{d-2})$, the ring $\OO_{X,z}$ is regular and a local equation of $Y_1$ and $f_1,\dots,f_{d-2}$ form a regular system of parameters of it.
+\end{lemma}
+\begin{proof}
+Put $D_0=D$. We choose $f_1,\dots,f_{d-2}$ successively: $f_j$ is obtained from Lemma~\ref{I-lem:section} for $D_{j-1}$, which has dimension $d-j\geq2$, such that $D_{j-1}/f_j$ is generically reduced, and $D_j=(D_{j-1}/f_j)_{\mathrm{red}}$. Let $N_j$ be the closed set, of dimension at most $d-2-j$, where $D_{j-1}/f_j$ is not reduced. As $\mathcal P$ we take the minimal primes of $A/(f_1,\dots,f_{j-1})$, of $W\cap V(f_1,\dots,f_{j-1})$, and of $N_i\cap V(f_{i+1},\dots,f_{j-1})$ for $i<j$, as far as they are different from $\fm$. Then $V(f_1,\dots,f_{d-2})$ meets $W$ and all $N_j$ at most in $\fm$. (If $Y_1$ is empty we only need the first two.) A point $z\ne\fm$ of $Y_1\cap V(f_1,\dots,f_{d-2})$ is a generic point of this set, which has dimension one. It is in no $N_j$, so $D_z/(f_1,\dots,f_{d-2})$ is reduced and artinian, hence a field. So $D_z$, of dimension $d-2$, is regular with parameters $f_1,\dots,f_{d-2}$; as $\OO_{X,z}$ is regular, the ideal of $Y_1$ in it is principal, and the assertion follows.
+\end{proof}
+
+Let $S=V(f_1,\dots,f_{d-2})$ with the elements of the lemma; its irreducible components have dimension two. Let $E\to U_Y$ be a connected cover which is tame along $Y$, and $A_E$ the normalization of $A$ in $E$, a complete normal local domain of dimension $d$. By \cite[Exp.~XIII, Th\'eor\`eme~2.1]{SGA2} the scheme $S_E=\Spec A_E/(f_1,\dots,f_{d-2})$ remains connected when its closed point is removed. Let $z\ne\fm$ be a point of $S\cap Y_1$. Let $O$ be the strict henselization of $\OO_{X,z}$ and $g$ a local equation of $Y_1$. We claim that $A_E\otimes O$ is a product of rings $O[T]/(T^m-g)$ with $m$ prime to the residue characteristic of $z$. If the generic point of $Y_1$ in $\Spec O$ has this characteristic, this is Abhyankar's lemma \cite[Exp.~XIII, 5.2]{GrothendieckSGA1}. Otherwise let $n$ be a common multiple of the ramification indices at this point, whose residue field has characteristic zero. The inverse image of $E$ over the regular strictly local scheme $\Spec O[T]/(T^n-g)$ extends to a cover which is \'etale in codimension one, hence \'etale by purity, hence trivial. So the components of $A_E\otimes O$ are the normalizations of $O$ in subextensions $L$ of $M=Q(g^{1/n})$, where $Q=\Frac O$. Let $m=[L:Q]$. The norm of $g^{1/n}$ to $L$ is a root of unity times $(g^{1/n})^{n/m}$, so its $m$-th power is $vg$ with a root of unity $v\in L$. The extension $Q(v)$ is unramified over $(g)$, and $M$ is totally ramified there, without residue extension; hence $v\in Q$, so $v$ is a unit of $O$. The polynomial $T^m-vg$ is an Eisenstein polynomial at $(g)$, so $L=Q[T]/(T^m-vg)$, and the normalization of $O$ in $L$ is the regular ring $O[T]/(T^m-vg)$. As $p\notin(g)$, there are points of characteristic $p$ in $\Spec O[g^{-1}]$, where $E$ is \'etale; so $p$ does not divide $m$, $v$ has an $m$-th root in $O$, and the ring is $O[T]/(T^m-g)$. So $S_E$ is regular at the points over $z$, the cover $S_E$ of $S$ is tamely ramified there, and $S_E$ is irreducible locally at these finitely many points. Hence $S_E\smallsetminus(Y_E\cup\{\fm\})$, with $Y_E$ the inverse image of $Y$, is connected: if it were the sum of two nonempty open sets, their closures in the connected scheme $S_E\smallsetminus\{\fm\}$ would have a point in common, one of the finitely many points over $S\cap Y_1\smallsetminus\{\fm\}$, where $S_E$ is locally irreducible. So $\pi_1^t(S\smallsetminus(Y\cup\{\fm\}))\to\pi_1^t(U_Y)$ is surjective, and it is enough to treat the ring of $S$, and then, by the first step, normal rings of dimension two.
+
+\subsection{Good germs}\label{I-sub:compl-germs}
+
+Let $A$ be a good germ over $R$ and $Y$ as in (iii), or empty. Choose $y$ as in Lemma~\ref{I-lem:y}. Let $E\to U_Y$ be a finite \'etale cover which is tame along $Y$, and $A_E$ the normalization of $A$ in its ring of functions. As $\Spec(A\otimes_B\Omega)\to\Spec A$ has its image in the set of the generic points of $V(\vp)$ and of $X$, it factors through $U_Y$, and \eqref{I-eq:omega} holds. The construction of Section~\ref{I-sec:extension} applies without change. The scheme $\cC_E$ is normal, with generically reduced special fibre, and $C_E\to C$ is \'etale outside $T$ and the finite set $Y_K$ of the closed points of $C$ which correspond to the points of $Y\smallsetminus\{\fm\}$, and tamely ramified there: for $c\in Y_K$ with the prime $\fp$ of $A$ the extension $\OO_{C,c}\to A_\fp$ of discrete valuation rings has ramification index one and no residue extension. Proposition~\ref{I-prop:functor} (b) and (c) hold, and as in the proof of Theorem~\ref{I-thm:germ} we obtain a surjective homomorphism
+\[
+ \pi_1^t\bigl(\widetilde C\smallsetminus(\widetilde T\cup\widetilde Y)\bigr)\longrightarrow\pi_1^t(U_Y),
+\]
+with $\widetilde Y$ the inverse image of $Y_K$ in $\widetilde C$; tame covers of discrete valuation rings remain tame after a dominant extension \cite[Exp.~XIII, 2]{GrothendieckSGA1}. For a closed point $c$ of $C$ the points of $\widetilde C$ over $c$ correspond to the $K$-embeddings of $\kappa(c)$ in $\overline K$, since a discrete valuation has exactly one extension to a purely inseparable extension of its field. So the number of points of $\widetilde Y$ is at most $\sum_{c\in Y_K}[\kappa(c):K]$, which is the rank $\nu$ of the $R$-module $\OO_Y$, free because $\vp$ is a nonzerodivisor on the reduced ring $\OO_Y$. Hence $\pi_1^t(U_Y)$ is generated by $2g(\widetilde C)+b+\nu-1\le\mu+\nu$ elements.
+
+\subsection{End of the proof of part (i)}
+
+Let $A$ be normal of dimension two. We may suppose that $Y$ has pure dimension one: its isolated points do not matter, and if $Y\subset\{\fm\}$ this is Theorem~\ref{I-thm:main}. If $A$ contains a field, it is a good germ over $k[[x]]$ for an $x$ which vanishes on no component of $Y$ (Lemma~\ref{I-lem:equal}), and Section~\ref{I-sub:compl-germs} applies. In mixed characteristic let $A\to A_1$ and $R$ be as in Lemma~\ref{I-lem:mixed}; tame covers have tame inverse images, and by the argument of Lemma~\ref{I-lem:open} it is enough to treat $A_1$ and the inverse image of $Y$. So let $A$ be a good germ over $R$, where $\vp$ may vanish on components of $Y$; let $Y_h$ be the union of the other components. For $N$ prime to $p$ let $R_N=R[\vp^{1/N}]$. The ring $A_N=A\otimes_RR_N$ is normal: it is free over $A$, at the generic points of $V(\vp)$ it is a discrete valuation ring by Eisenstein's criterion, and elsewhere it is \'etale over $A$. So it is a good germ over $R_N$, with the same $\bar A$. Let $E\to U_Y$ be a tame cover, and let $N$ be divisible by its ramification indices over the components of $Y$ contained in $V(\vp)$. The normalization $E_N$ of the inverse image of $E$ over $U_{N,Y_h}$ is \'etale over the generic points of $V(\vp^{1/N})$ by Abhyankar's lemma, and by purity it is an \'etale cover of $U_{N,Y_h}$, tame along $Y_h$. The covers of $\widetilde C\smallsetminus(\widetilde T\cup\widetilde Y_h)$ which Section~\ref{I-sub:compl-germs} attaches to $E_N$ for the various $N$ agree (the algebras $\cA$ are compatible with the base change $R_N\to R_{N'}$, $N$ dividing $N'$, by construction). So we have an exact functor from the tame covers of $U_Y$ to the tame covers of $\widetilde C\smallsetminus(\widetilde T\cup\widetilde Y_h)$, and a homomorphism $\psi$ from $\pi_1^t(\widetilde C\smallsetminus(\widetilde T\cup\widetilde Y_h))$, which is topologically finitely generated, to $\pi_1^t(U_Y)$. If $E$ is connected, the group $\mu_N(k)=\Gal(\Frac R_N/\Frac R)$ permutes the connected components of $E_N$ transitively; they correspond to the orbits of the image of $\psi$ on a fibre of $E$. Let $E$ be moreover Galois with group $Q$, and $H\subset Q$ the image of $\psi$. A generator of $\mu_N(k)$ acts on the set of components of $E_N$, that is on $H\backslash Q$, as a permutation which commutes with the right action of $Q$ and is transitive. So $H$ is normal in $Q$ with cyclic quotient. Hence $\pi_1^t(U_Y)$ is topologically generated by the image of $\psi$ and one more element. This proves (i).
+
+\subsection{Presentations in dimension two}
+
+Let $A$ and $Y$ be as in (iii), $U_Y$ as above, $\Gamma$ the maximal quotient of $\pi_1(U_Y)$ of order prime to $p$, and $M$ a finite $\mathbb F_\ell[\Gamma]$-module. As in Lemma~\ref{I-lem:chi}, with a resolution $Z\to X$ such that the union of the exceptional divisor $D$ and the strict transform of $Y$ has normal crossings and smooth components, one has $\sum(-1)^ih^i(U_Y,M)=0$ and $H^i(U_Y,M)=0$ for $i>3$; at the points where $D$ meets the strict transform the alternating sum of the dimensions of the stalks is zero, too. By duality $H^3(U_Y,M)$ is dual to $H^0(U,j_{Y!}M^\vee)$, where $j_Y\colon U_Y\to U$, and this group is zero since $U$ is connected and $Y$ is not empty. So $(h^2-h^1+h^0)(U_Y,M)=0$. The formulas \eqref{I-eq:h12} hold for $U_Y$, so with $d=\mu+\nu$ and a free pro-$\mathcal C$ group $F$ of rank $d$, Proposition~\ref{I-prop:lub} applies with $n=d-1$ if $d\ge2$. If $d=1$, then $F$ is procyclic, $\ker(F\to\Gamma)$ is abelian without simple quotients, hence trivial, and $\Gamma=F$. This proves (iii). \qed
+
+\section{Bounded ramification}\label{I-sec:ram}
+
+We prove Theorem~\ref{I-thm:ram}. Let $A$ be a good germ, with $\cC$, $C$, $T$ as in Section~\ref{I-sec:extension}; let $x$ be the closed point of $\cC$ with the local ring $A$ (completed), and $\overline T$ the closure of $T$ in $\cC$, a disjoint union of $b$ sections of $\cC$ over $R$ in the smooth locus. Let $V$ be as in (i). It is trivialized by a cover $E\in\FEt(U)$, and $\cC_E\to\cC$ is finite \'etale outside $\{x\}\cup\overline T$ and tamely ramified along $\overline T$. As $E\mapsto\cC_E$ is functorial and, for Galois $E$, $\cC_E$ is a torsor over the connected normal scheme $\cC\smallsetminus(\{x\}\cup\overline T)$, being one over the generic fibre by Proposition~\ref{I-prop:functor}, $V$ defines a locally constant sheaf $\mathcal V$ there. On the generic fibre it is tame along $T$. On the $j$-th component ${\mathbb P}^1\smallsetminus\{0,\infty\}$ of the special fibre it is the Katz--Gabber extension of the restriction $V_j$ of $V$ to $k((t_j))$, tame at infinity. Let $h$ be the inclusion of $\cC\smallsetminus(\{x\}\cup\overline T)$ in $\cC$, and consider the nearby and vanishing cycles of $h_!\mathcal V$ over the henselian discrete valuation ring $R$ with algebraically closed residue field. The sheaf $h_!\mathcal V$ is locally acyclic outside $x$: along $\overline T$ it is tame, and $\cC$ is smooth there (one may assume that the inertia acts through a group of order prime to $\ell$, since the $\ell$-part acts unipotently, and use a Kummer cover). So $\mathrm R\Phi$ is concentrated in the point $x$, where $\Phi^i=\Psi^i$, since $(h_!\mathcal V)_x=0$. We have $\Psi^i_x=0$ for $i\ne0,1$, because $\mathrm R\Psi(h_!\mathcal V[1])$ is perverse. The generic fibres of the strict localizations of the $\cC_E$, for connected $E$, in the point over $x$ are geometrically connected (as in Proposition~\ref{I-prop:functor}(b)); so $\Psi^0_x$ is the group of invariants of $\pi_1(U)$ in $V$. Both sides of (i) are additive in $V$, and the Swan conductors of constant sheaves are zero; so we may assume that $V$ is irreducible and not constant, and then $\Psi^0_x=0$. Let $g$ be the genus of $\widetilde C$. From the long exact sequence and the formulas
+\[
+\chi_c(C_{\overline K}\smallsetminus T,\mathcal V)=-(2g-2+b)\operatorname{rank}V,\qquad
+\chi_c\bigl({\mathbb P}^1\smallsetminus\{0,\infty\},V_j\bigr)=-\operatorname{Sw}(V_j)
+\]
+of Grothendieck, Ogg and \v{S}afarevi\v{c} (the normalization $\widetilde C\to(C_{\overline K})_{\mathrm{red}}$ is a universal homeomorphism, as discrete valuations extend uniquely to purely inseparable extensions) we obtain
+\[
+\sum_j\operatorname{Sw}(V_j)=(2g-2+b)\operatorname{rank}V-\dim\Psi^1_x\le(\mu-1)\operatorname{rank}V ,
+\]
+as $g\le\delta-b+1$ (Lemma~\ref{I-lem:genus}), which is (i). For (ii) let $\Gamma$ be a finite quotient of $\pi_1(U)$, $\Gamma_j$ the image of $I_j$, and $v$ the largest number with $\Gamma_j^v\ne1$, if there is one. We apply (i) to the regular representation $V=\mathbb F_\ell[\Gamma]$, $\ell$ prime to $p|\Gamma|$. Its restriction to $\Gamma_j$ is the sum of $[\Gamma:\Gamma_j]$ regular representations of $\Gamma_j$, and in $\mathbb F_\ell[\Gamma_j]$ the part of slope $v$ has the dimension $|\Gamma_j|-|\Gamma_j/\Gamma_j^v|\ge(1-1/p)|\Gamma_j|$. So $(1-1/p)\,v\,|\Gamma|\le\operatorname{Sw}(V_j)\le(\mu-1)|\Gamma|$. \qed
+
+With the modifications of Section~\ref{I-sub:compl-germs} the same proof shows: for $Y$ as in Theorem~\ref{I-thm:compl}(iii), (i) and (ii) hold for the covers of $U_Y$ that are tame along $Y$, with $\mu+\nu$ instead of $\mu$.
+
+The next bound holds in all characteristics.
+
+\begin{proposition}\label{I-prop:exc}
+Let $A$ be a complete noetherian normal local domain of dimension two with algebraically closed residue field, $S\to\Spec A$ a resolution of singularities that is an isomorphism over $U$, with the exceptional curves $E_1,\dots,E_r$, and $D=\sum_ia_iE_i$ an effective divisor with $c_i=-D\cdot E_i\ge0$ for all $i$. For a connected Galois cover of $U$, let $e_i$, $f_i$ and $d_i$ be the ramification index, the degree of the residue extension and the exponent of the different at the prolongations of the valuation of $E_i$. Then
+\[
+\sum_ic_i\,\frac{d_i}{e_i}\le K_S\cdot D+\sum_i\frac{a_i}{f_i}.
+\]
+\end{proposition}
+
+There are divisors $D$ with $c_i>0$ for all $i$, since the intersection matrix is negative definite. So $d_i/e_i$ is bounded independently of the cover. The companion paper~\cite{WildInertia} proves an inequality of the same form with a boundary (with $\sum_ia_i$ in place of $\sum_ia_i/f_i$) and converts it into uniform bounds for Abbes--Saito ramification breaks in every rank.
+
+\begin{proof}
+Let $n$ be the degree of the cover, $B$ its ring, and $f\colon S'\to S$ the minimal resolution of the normalization of $S$ in $\Frac B$ \cite[Corollary~(27.3)]{Lipman1969}. Let $F$ run through the curves of $S'$ which are mapped onto some $E_{i(F)}$, and $Q$ through the curves which are mapped to points of $S$. All of them are exceptional over the closed point of $\Spec B$, with negative definite intersection matrix. By adjunction $K_{S'}\cdot F=2p_a(F)-2-F^2\ge-1$, and $K_{S'}\cdot Q\ge0$, as $S'$ is minimal over the normalization of $S$. The divisor $f^*D$ is the sum of $\sum_Fa_{i(F)}e_FF$ and an effective combination of the $Q$, so
+\[
+K_{S'}\cdot f^*D\ge-\sum_Fa_{i(F)}e_F .
+\]
+On the other hand $K_{S'}=f^*K_S+\Delta$, where $\Delta$ is the divisor of the canonical rational section of $f^!\OO_S$. It is supported on exceptional curves, and its multiplicity at $F$ is the exponent $d_F$ of the different: at the generic point of $F$ the morphism $f$ is quasi-finite, $f^!\OO_S$ is the inverse different, and the section is the trace. As $Q\cdot f^*D=0$ and $F\cdot f^*D=f_FE_{i(F)}\cdot D=-f_Fc_{i(F)}$,
+\[
+K_{S'}\cdot f^*D=n\,K_S\cdot D-\sum_Fc_{i(F)}d_Ff_F .
+\]
+Now $e_F$, $f_F$ and $d_F$ depend only on $i(F)$, and the number of the $F$ over $E_i$ is $n/(e_if_i)$. Divide by $n$.
+\end{proof}
+
+\section{Examples and remarks}\label{I-sec:examples}
+
+\begin{remark}
+\emph{Examples.} (a) Let $A$ be the completion at the vertex of the cone over a smooth plane curve of degree $d$ in characteristic exponent $p$, $\vp$ the linear form of a line which meets the curve in $d$ points. Then $\bar A$ is an ordinary $d$-fold point in the plane, $\mu=(d-1)^2$, and $C$ is the curve itself, over $K=k((\vp))$, with $T$ the $d$ points of the line. (b) For a double point $z^2=f(x,y)$, $p\ne2$, with $\vp$ a general linear combination of $x$ and $y$, $\mu=\operatorname{ord}(f)-1$. For the rational double points, in every characteristic, some hyperplane section is a node or a cusp, by Artin's equations \cite{Artin}, which are tabulated with the local fundamental groups in \cite{LMM} (for $D_n$ the section $y=cx$ with a general constant $c$), so $\pi_1(U)$ has at most two generators, and one for type $A_n$. (c) Let $p=2$ and let $A$ be the rational double point $z^2+xyz+x^2y+xy^2=0$ of type $D_4^1$, a quotient of $k[[u,v]]$ by a group of order two acting freely outside the origin (Artin \cite{Artin}), with parameters $\vp=x+y$ and $y$. The special fibre $z^2+y^2z=0$ is a tacnode, with $\delta=2$, $b=2$, $\mu=3$. Over ${\mathbb P}^1$ the curve $C$ is $s^2+s=\vp u^2/(1+\vp u)$, which has genus one and $2$-rank one, $T$ consists of two points, and the one connected \'etale double cover of $\widetilde C$ is the one that comes from the double cover of $U$.
+\end{remark}
+
+\begin{remark}\label{I-rem:covers}
+\emph{Covers and coefficients.} Let $A$ be a good germ with $\mu\ge1$ and $U'\to U$ a connected finite \'etale cover of degree $n$. By Schreier's formula $\pi_1(U')$ is topologically generated by $n(\mu-1)+1$ elements. (More precisely, $U'$ is the punctured spectrum of a good germ over $R$, with the invariant $n(\mu-1)+1-w$, where $w$ is the wild part of the ramification over the branches of $\bar A$, by Kato's formula; so $n(\mu-1)+1-w$ generators suffice.) So $\dim H^1(U',M)\le(n(\mu-1)+1)\operatorname{rank}M$ for every prime $\ell$, also the residue characteristic, and every finite locally constant sheaf $M$ of $\mathbb F_\ell$-vector spaces on $U'$, and $\pi_1(U')$ has at most $|\Gamma|^{n(\mu-1)+1}$ homomorphisms to a finite group $\Gamma$. For $M=\mathbb F_p$ and $n=1$ in characteristic $p$ the first bound says that the stable part of the Frobenius action on $H^2_{\fm}(A)$ has dimension at most $\mu$. We do not know whether $\pi_1(U)$ is finitely presented.
+\end{remark}
+
+\begin{remark}
+\emph{Ramification along curves.} Let $A$ be a complete normal local domain of dimension two with algebraically closed residue field, $Z$ a closed subset of $\Spec A$ of dimension one, and $A\to A^\sharp$ a finite injective homomorphism to a complete normal local domain, with $\Frac A^\sharp/\Frac A$ separable. The finite \'etale covers of $\Spec A\smallsetminus Z$ whose normalized pull-back to $\Spec A^\sharp$ is \'etale outside the closed point are classified by a quotient of $\pi_1(\Spec A\smallsetminus Z)$. The argument of Lemma~\ref{I-lem:open} and Theorem~\ref{I-thm:main}(i) for $A^\sharp$ show that this quotient is topologically finitely generated.
+\end{remark}
+
+\part{Open varieties}\label{part:open}
+\section{The question and the main theorem}\label{II-sec:main}
+
+Throughout this part $k$ is an algebraically closed field and $p$ its characteristic exponent, and all generation assertions refer to topological generation of profinite groups. In characteristic zero the fundamental groups of the schemes considered here are profinite completions of finitely generated groups, so the questions of finite generation concern $p>0$; the question on the kernel in Section~\ref{II-sec:kernel} is of another kind and has examples in every characteristic.
+
+\paragraph{The original-boundary group.} On scan~61 of cote~29 \cite{GrothendieckMontpellier29}, after the statement on the prime-to-$p$ group discussed below, Grothendieck asks whether, for $X$ normal and complete and $Y\subset X$, ``$\pi_1(X-Y)$ mod le sous-groupe invariant ferm\'e engendr\'e par les groupes d'inertie wild en les composantes de codim $1$ de $Y$'' is topologically of finite type. On scan~64 this is announced as a theorem for complete reduced $X$, with tameness in the normalization. It is convenient to give the group a name; we call it the original-boundary group, because tameness is asked at the divisors of $Y$ itself and not at those of the inverse image of $Y$ in a modification.
+
+\begin{definition}\label{II-def:original}
+Let $X$ be a normal connected proper $k$-variety, let $Y\subsetneq X$ be closed, and put $U=X\smallsetminus Y$.
+For each codimension-one point $\eta$ of $X$ contained in $Y$, the local ring $\mathcal O_{X,\eta}$ is a discrete valuation ring.
+Let $P_\eta$ be an absolute wild inertia subgroup of the function field at that valuation.
+Define
+\[
+Q(X,Y)=\pi_1(U)\big/\overline{\langle\!\langle
+\im(P_\eta\to\pi_1(U)):\eta\in Y,\ \operatorname{codim}_X\eta=1
+\rangle\!\rangle}.
+\]
+The bars denote closure, and the double brackets denote normal generation.
+\end{definition}
+
+The definition is independent of choices of prolongations of valuations, since those choices conjugate the subgroups.
+A finite cover classified by $Q(X,Y)$, called a $Q(X,Y)$-cover, is \'etale on $U$ and tame at the generic points of the divisorial components of $Y$; so $Q(X,Y)$ is the quotient of $\pi_1(U)$ which classifies the finite \'etale covers that are tamely ramified at the points of codimension one of $X$ in $Y$, and in this form the definition applies to algebraic spaces as well.
+There is no condition at a valuation centred in a subset of $Y$ of codimension at least two.
+
+In positive characteristic, the scheme case of this quotient is already part of Hiranouchi's construction of fundamental groups with restricted ramification \cite[Definitions~2.1 and~2.3, Theorem~2.5, pp.~208--209]{Hiranouchi2005}. For an effective Weil divisor $D$ on a normal scheme of finite type over $k$, his group $\pi_1^{\mathbf a}(X,D)$ imposes the Abbes--Saito bounds $\mathbf a$ at the generic points of $D$. Since $G_{K_\eta}^{1+}=P_\eta$, the identity of the covering categories gives
+\[
+ Q(X,|D|)=\pi_1^{\mathbf 1+}(X,D).
+\]
+For general $Y$, let $Z$ be the union of its irreducible components of codimension at least two, set $X^\circ=X\smallsetminus Z$, and let $D$ be the sum of its codimension-one components. Then $U=X^\circ\smallsetminus|D|_{X^\circ}$ and
+\[
+ Q(X,Y)=\pi_1^{\mathbf 1+}(X^\circ,D|_{X^\circ}):
+\]
+the identity on $\pi_1(U)$ identifies the same generic-point wild-inertia subgroups. Hiranouchi's finiteness theorem concerns the abelianization for a normal scheme of finite type and faithfully flat over a number ring, with geometrically connected generic fibre \cite[Theorem~1.1]{Hiranouchi2005}.
+Let $\pi_1^t(U/k)$ be the valuation-tame fundamental group of Achinger, H\"ubner, Lara and Stix, which classifies the finite \'etale covers of $U$ that are tame at all valuations over $k$ of the residue fields of points of $U$ \cite[Definitions~2.2.1--2.2.2]{AHLS}.
+Then
+\begin{equation}\label{II-eq:quotients}
+\pi_1(U)\twoheadrightarrow Q(X,Y)\twoheadrightarrow\pi_1^t(U/k).
+\end{equation}
+When $Y$ has codimension at least two, the first map is an isomorphism.
+
+On scan 66 Grothendieck asserts that $\pi_1(Z\smallsetminus Y)$ is of finite type for integral proper $Z$ and closed $Y$ of codimension at least two.
+He first reduces from schemes with several components, citing SGA~1, IX, 6.2 in the manuscript; the proper-descent finite-generation statement used below is IX, Corollary~5.2 in the printed French edition.
+The next step invokes Chow's lemma and needs the inverse image of $Y$ in a modification to have codimension at least two again.
+An inverse image of a codimension-two set under a modification can contain divisors, so this step fails in general.
+
+\paragraph{The main theorem.} The answer to the question of scan~61 is yes.
+
+\begin{theorem}\label{I-thm:global}
+Let $X$ be a normal connected scheme or algebraic space, proper over an algebraically closed field, and $Y\subsetneq X$ a closed subset. The quotient $Q(X,Y)$ of $\pi_1(X\smallsetminus Y)$ which classifies the finite \'etale covers that are tamely ramified at the points of codimension one of $X$ in $Y$ is topologically finitely generated.
+\end{theorem}
+
+For projective $X$, and for $Y$ contained in a quasi-projective open subset, the theorem follows from the curve argument of Drinfeld and of Esnault and Kindler (Theorem~\ref{II-thm:criteria} below); we have not found the general case in the literature.
+
+\begin{corollary}\label{I-cor:nonnormal}
+Let $U$ be a connected scheme of finite type over an algebraically closed field. Let every irreducible component $U_i$ of $U$, with the reduced structure, be a dense open subspace of a proper scheme or algebraic space $X_i$, and let $U_i'\subset X_i'$ be the normalizations. The quotient of $\pi_1(U)$ which classifies the finite \'etale covers whose inverse images over the $U_i'$ are tamely ramified at the points of codimension one of the $X_i'\smallsetminus U_i'$ is topologically finitely generated. In particular, $\pi_1(U)$ is topologically finitely generated if $X_i\smallsetminus U_i$ has codimension at least two in $X_i$ for every $i$.
+\end{corollary}
+\begin{proof}
+The morphism $\coprod U_i'\to U$ is finite and surjective. So the group in question is topologically generated by the images of the groups $Q(X_i',X_i'\smallsetminus U_i')$ and finitely many further elements, as in Section~\ref{I-sec:reductions}.
+\end{proof}
+
+The last assertion is the theorem of scan 66.
+
+\begin{corollary}\label{I-cor:contract}
+Let $Z$ be a smooth proper connected surface over an algebraically closed field, $E\subset Z$ a curve whose intersection matrix is negative definite, and $B\subset Z$ a curve. The quotient of $\pi_1(Z\smallsetminus(E\cup B))$ which classifies the finite \'etale covers that are tamely ramified along the components of $B$ not contained in $E$ is topologically finitely generated. In particular $\pi_1(Z\smallsetminus E)$ is topologically finitely generated.
+\end{corollary}
+\begin{proof}
+By Artin \cite[Section~6]{ArtinII} there is a morphism $Z\to X$ to a normal proper algebraic space which contracts the connected components of $E$ to points and is an isomorphism elsewhere. Apply the theorem to $X$ and the image of $E\cup B$.
+\end{proof}
+
+In characteristic $p>0$ there is no condition on the ramification along $E$ in the corollary, and the hypothesis on $E$ cannot be omitted: if $E$ is a curve in $Z$ with affine complement, $\pi_1(Z\smallsetminus E)$ is not topologically finitely generated, since it has infinitely many quotients of order $p$.
+
+\begin{remark}\label{II-rem:cubic}
+Let $E$ be a smooth cubic curve in ${\mathbb P}^2$ over an algebraically closed field of characteristic $p>0$, $Z$ the blow-up of ${\mathbb P}^2$ at $n$ points of $E$, and denote the strict transform by $E$, too; $E^2=9-n$. If $n\le8$, then $H^1(Z,\OO(mE))=0$ for all $m\ge0$, so there are functions on $Z\smallsetminus E$ with a pole of any order $m\ge1$, and $\pi_1(Z\smallsetminus E)$ has infinitely many quotients of order $p$. If $n\ge10$, then $\pi_1(Z\smallsetminus E)$ is trivial: the formal neighborhood of $E$ in $Z$ is isomorphic to that in the normal bundle, so by the graded-cone tameness theorem of~\cite{WildInertia} all covers are tame along $E$; they are unramified along $E$, since $E$ meets an exceptional curve transversally in one point, where the covers are Kummer covers by Abhyankar's lemma, and the affine line has no tame covers; and $Z$ is simply connected. If $k$ is not an algebraic closure of a finite field, the points can be chosen such that $\operatorname{Pic}Z\to\operatorname{Pic}E$ is injective; then the surface $X$ of Corollary~\ref{I-cor:contract} is not projective.
+\end{remark}
+
+\paragraph{The prime-to-$p$ group and the tame group.} On the same scan~61 Grothendieck writes that the inverse limit of the finite quotients of $\pi_1(U)$ of order prime to $p$, which we write $\pi_1(U)^{(p')}$, is of finite type. His sketch reduces to a normal affine variety, then to a curve by a geometric generic linear section. The assertion is known: Orgogozo proves more, namely finite presentation of $\pi_1(U)^{(p')}$ for algebraic schemes over a separably closed field of characteristic $p>0$, in his Theorem~4.11 \cite{Orgogozo2003}. The following statement gives a second route to finite generation.
+
+\begin{theorem}[Achinger--H\"ubner--Lara--Stix]\label{II-thm:tame}
+For every connected scheme $U$ of finite type over an algebraically closed field, the valuation-tame fundamental group $\pi_1^t(U/k)$ is topologically finitely generated.
+Consequently $\pi_1(U)^{(p')}$ is topologically finitely generated.
+\end{theorem}
+
+The first assertion is Theorem 2.6.1 of \cite{AHLS}.
+For the second assertion, a finite Galois cover with group of order prime to $p$ has trivial wild inertia at every valuation.
+Thus this cover belongs to the tame covering category, giving a continuous surjection
+\[
+\pi_1^t(U/k)\twoheadrightarrow\pi_1(U)^{(p')}.
+\]
+A quotient of a topologically finitely generated profinite group is topologically finitely generated.
+This proves exactly the prime-to-$p$ assertion of scan 61, including nonnormal and nonproper schemes.
+
+Finite presentation is asked for on two earlier sheets of the same cote.
+Scan 41, headed \emph{Th\'eor\`emes de finitude pour le groupe fondamental}, lists three statements for a scheme $X$ of finite type over a separably or algebraically closed field (the word is uncertain in the manuscript): $\pi_1(X)$ is of finite type when $X$ is proper; the prime-to-$p$ group $\pi_1(X)^{(p')}$ is of finite presentation; and the tame group $\pi_1^t(X)$ is of finite type \cite{GrothendieckMontpellier29}.
+The second statement is the theorem of Orgogozo quoted above, the third is Theorem~\ref{II-thm:tame} for the valuation-tame group, and the first is recalled below.
+Scan 43 lists the local analogues as statements to be proved, for an open subset $U$ of a strictly local noetherian scheme, complete and ``bon'' in the manuscript: $\pi_1^t(U)$ of finite type and $\pi_1(U)^{(p')}$ of finite presentation. For the complete local rings of Theorem~\ref{I-thm:main} these are Theorem~\ref{I-thm:compl}(i) and~(ii).
+In print, finite presentation of the whole group was doubted. For a smooth proper curve of genus $g$, Theorem~2.6 of SGA~1, Expos\'e~X, gives $2g$ topological generators of its fundamental group satisfying the surface relation. In characteristic $0$ these generators and this relation present the group; paragraph~2.8 then says that in characteristic $p>0$ it is not known whether this group is topologically finitely presented, and that this seems wholly unlikely \cite[Expos\'e~X, 2.8]{GrothendieckSGA1}.
+Esnault, Shusterman and Srinivas proved that it is \cite[Theorem~1.1]{ESS}: if a smooth connected quasi-projective variety $X$ over an algebraically closed field of characteristic $p>0$ has a smooth projective compactification whose boundary is a normal crossings divisor, then $\pi_1^t(X)$ is finitely presented; in particular $\pi_1(X)$ is finitely presented when $X$ is smooth and projective.
+For a smooth projective geometrically connected curve over a finite field, Shusterman's coherence theorem \cite[Corollary~1.2]{Shusterman} gives finite presentation of its geometric fundamental group: this is a closed finitely generated subgroup of the arithmetic group.
+Lara, Srinivas and Stix extended the projective case to every connected proper scheme over an algebraically closed field \cite[Theorem~1.2]{LSS}, and Chowdhury and Modin to connected proper algebraic stacks with finite inertia over the same field \cite[Theorem~1.2]{CM}; so the first statement of scan~41, on $\pi_1(X)$ for proper $X$ over an algebraically closed field, holds with finite presentation in place of finite generation.
+The rest of this part concerns finite generation only.
+
+\paragraph{Special cases by one curve.} For projective $X$, and for $Y$ contained in a quasi-projective open subset, a general curve section has $Q(X,Y)$ as a quotient of its tame fundamental group. This is the curve argument of Drinfeld, Lemma~C.2, extended to arbitrary base fields by Esnault--Kindler, Proposition~6.2, with its erratum \cite{Drinfeld,EK,EKerratum}. It gives the following special cases of Theorem~\ref{I-thm:global} and Corollary~\ref{I-cor:nonnormal} by a shorter route, with a bound for the number of generators in the projective case (Remark~\ref{II-rem:curvebound}).
+
+\begin{theorem}\label{II-thm:criteria}
+Let $X$ be a normal connected proper variety over an algebraically closed field, and let $Y\subsetneq X$ be closed.
+Then $Q(X,Y)$ is topologically finitely generated in each of the following situations:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item $X$ is projective;
+\item the entire closed set $Y$ is contained in a quasi-projective open subset of $X$;
+\item there is a normal projective modification $q:X'\to X$ for which the image of wild inertia in $Q(X,Y)$ is finite at every exceptional divisor of $X'$ contained in $q^{-1}(Y)$.
+\end{enumerate}
+If $Y$ has codimension at least two, the conclusions apply to the full group $\pi_1(X\smallsetminus Y)$.
+In particular, deleting one closed point from a normal proper variety of dimension at least two preserves finite generation.
+More generally, if a proper connected variety $Z$ has a closed subset $Y$ of codimension at least two on each irreducible component, and $Y$ has one quasi-projective open neighborhood, then the fundamental group of each connected component of $Z\smallsetminus Y$ is topologically finitely generated; normality is not required for this assertion.
+\end{theorem}
+
+\paragraph{Why the general case needs more.} For an arbitrary proper $X$ there need not be a curve which avoids a given point, and covers can be wildly ramified along the exceptional divisors of a projective modification. Proposition~\ref{II-prop:hidden} gives an example where the middle and last groups of \eqref{II-eq:quotients} are ${\mathbb Z}/p{\mathbb Z}$ and the trivial group. Neither Theorem~\ref{I-thm:global} nor its special cases assert finite generation of the kernel of $\pi_1(X\smallsetminus Y)\to\pi_1(X)$; that is the margin question of scan~66, and the kernel need not be finitely generated, even for a normal projective surface with a single singular point, in every positive characteristic (Section~\ref{II-sec:kernel}).
+
+\paragraph{Plan of this part.} Section~\ref{II-sec:curve} proves the projective case. One smooth complete-intersection curve is chosen away from the singular locus and from every part of the boundary of codimension at least two, and transverse to each remaining boundary component. For every connected $Q(X,Y)$-cover, its normalization over the compactification pulls back to a connected curve, which Abhyankar's lemma makes regular at the boundary; so the same curve detects the connectedness of every cover, and its finitely generated tame fundamental group surjects onto $Q(X,Y)$. Section~\ref{II-sec:proper} passes to a nonprojective $X$: Raynaud's Chow lemma can preserve a specified quasi-projective open, and when that open contains the whole boundary no new boundary valuations appear; more generally, finitely many finite wild inertia images can all be avoided by one open normal subgroup, whose finite cover has a projective model without wild ramification along its boundary divisors. Section~\ref{II-sec:hidden} shows how a wild quotient singularity, with no divisorial boundary on its original compactification, reveals nontrivial wild inertia after one blow-up, and Section~\ref{II-sec:curves} that the proper curves in an open subset can carry no information at all. Section~\ref{II-sec:proofmain} proves Theorem~\ref{I-thm:global} without controlling that wild inertia: the fundamental group of one curve on a projective modification and the tame fundamental groups of the punctured local schemes of $X$ at finitely many points generate $Q(X,Y)$ (Lemma~\ref{I-lem:gen}); cutting these local schemes down to surfaces, Theorem~\ref{I-thm:compl} and the patching of Section~\ref{I-sec:extension} reduce the finite generation to that of the tame fundamental group of one curve over a complete discrete valuation ring. Section~\ref{II-sec:fregular} gives a short proof for strongly $F$-regular varieties, Section~\ref{II-sec:kernel} treats the kernel of $\pi_1(X\smallsetminus Y)\to\pi_1(X)$, Section~\ref{II-sec:families} a uniform bound in families, and Section~\ref{II-sec:open} what remains open.
+
+\section{A fixed curve for a projective compactification}\label{II-sec:curve}
+
+This section proves part~\textup{(i)} of Theorem~\ref{II-thm:criteria}, including closed boundaries that are not divisors.
+
+\begin{lemma}\label{II-lem:projective}
+If $X$ is normal, connected and projective over an algebraically closed field and $Y\subsetneq X$ is closed, then $Q(X,Y)$ is topologically finitely generated.
+\end{lemma}
+\begin{proof}
+This is the curve argument outlined in the plan of this part, from Drinfeld's Lemma~C.2 \cite{Drinfeld}; the connectedness of the restricted covers comes from the theorem of Martinelli, Naranjo and Pirola \cite{MNP}.
+
+There is nothing to prove in dimension zero.
+In dimension one, $X$ is a smooth projective curve and the assertion is the tame-curve theorem, SGA~1, XIII, Corollary~2.12.
+Suppose that $d=\dim X\geq2$ and fix a projective embedding $X\hookrightarrow{\mathbb P}^r$.
+
+Let $T$ be the union of the singular locus of $X$, the components of $Y$ of codimension at least two, and the singular loci and pairwise intersections of the reduced divisorial components of $Y$.
+Normality of $X$ and generic smoothness of its prime divisors over the perfect field $k$ show that $T$ has codimension at least two in $X$.
+Successive Bertini hyperplanes give a smooth connected complete-intersection curve
+\[
+C=X\cap L,
+\]
+where $L\subset{\mathbb P}^r$ has codimension $d-1$, such that $C$ avoids $T$ and meets all boundary divisors transversally.
+The avoidance and transversality conditions are nonempty open conditions on the Grassmannian.
+The curve can be fixed once and for all, independently of any cover.
+Put $C^\circ=C\smallsetminus Y$.
+
+Consider a connected finite \'etale cover $V\to U=X\smallsetminus Y$ belonging to the category defined by $Q(X,Y)$.
+The scheme $U$ is normal and integral, so $V$ is integral.
+Let $W$ be the normalization of $X$ in $k(V)$.
+Excellence makes $W\to X$ finite; $W$ is an integral normal projective variety.
+
+At a point $x\in C\cap Y$, the ambient scheme is regular and the boundary has a single smooth branch.
+Put $R=\mathcal O_{X,x}^{\mathrm{sh}}$ and write this branch as $t=0$.
+The cover is tamely ramified at its generic point.
+By Abhyankar's lemma, SGA~1, XIII, Appendix~I, Proposition~5.2, for some $N$ prime to the characteristic the normalized base change is finite \'etale over $R_N=R[z]/(z^N-t)$.
+This root ring is regular, local and strictly henselian, so that \'etale cover splits.
+The one-divisor case of XIII, 5.3.0 and Corollary~5.3 then identifies each connected component of the original normalization with $R[s]/(s^e-t)$ for some $e\mid N$.
+Since normality is preserved by strict localization, these charts describe the strict-local pullback of $W$ itself.
+Transversality makes $t$ a uniformizer on the strict localization of $C$, so each restricted chart is a discrete valuation ring.
+Thus the pullback to the transverse curve is regular of dimension one.
+Away from $Y$ it is \'etale over the smooth curve $C^\circ$.
+Thus $W\times_X C$ is a regular projective curve, with a tame finite map to $C$.
+
+The connectedness theorem for inverse images of linear spaces applies to the composite $W\to X\hookrightarrow{\mathbb P}^r$.
+Indeed its image has dimension $d$, and $L$ has dimension $r-d+1$.
+Theorem~1.1 of Martinelli--Naranjo--Pirola \cite{MNP} therefore implies that $W\times_X C$ is connected.
+Drinfeld's proof of Lemma~C.2 uses the same connectedness argument.
+A connected regular curve is integral: distinct irreducible components of a regular curve cannot meet.
+Deleting the finitely many points above $C\cap Y$ consequently leaves a connected cover $V\times_U C^\circ$.
+
+We have proved that pullback to $C^\circ$ preserves connectedness of every connected finite $Q(X,Y)$-cover.
+The fundamental-group criterion for surjectivity now gives
+\[
+\pi_1^t(C^\circ)\twoheadrightarrow Q(X,Y).
+\]
+The source is topologically finitely generated by SGA~1, XIII, Corollary~2.12, completing the proof.
+\end{proof}
+
+\begin{remark}\label{II-rem:curvebound}
+If $g$ is the genus of $C$ and $r=\#(C\cap Y)$, the generators and relation in SGA~1, XIII, Corollary~2.12 give a generator bound $2g+r-1$ when $r>0$, and $2g$ when $r=0$.
+In particular, a codimension-two boundary has $r=0$.
+The genus and the chosen embedding may depend on $(X,Y)$; no uniform bound over all varieties is asserted.
+\end{remark}
+
+Hua's study of the same cote \cite[Section~64, pp.~327--331]{Hua} concerns the tame covering categories. It proves a determinant criterion for integer matrices acting on tame inertia modules (Theorem~64.1), which his discussion keeps apart from the geometric identification of the inertia map, and its root-stack description retains the divisor sections, in agreement with the Kummer charts in the proof of Lemma~\ref{II-lem:projective}. It does not bound the wild inertia at exceptional divisors.
+
+\section{Passing from a proper variety to a projective model}\label{II-sec:proper}
+
+This section proves the two nonprojective criteria without imposing tameness at a valuation that the hypotheses do not control.
+
+\begin{lemma}\label{II-lem:birational}
+Let $f:V'\to V$ be a dominant birational morphism of normal integral schemes of finite type over a field.
+Then $\pi_1(V')\to\pi_1(V)$ is surjective.
+\end{lemma}
+\begin{proof}
+A connected finite \'etale cover of $V$ is normal and integral, and its generic fibre is the spectrum of a field extension of $k(V)$.
+After birational base change that generic fibre is unchanged.
+Every connected component of a finite \'etale cover of the integral scheme $V'$ dominates $V'$: its image is open and closed, hence all of $V'$.
+Since the generic fibre is connected, there can be only one component.
+Pullback therefore preserves connected covers, which is the required surjectivity criterion.
+\end{proof}
+
+\paragraph{Proof idea.} Raynaud's neighborhood-preserving form of Chow's lemma keeps the entire boundary inside the locus where the modification is an isomorphism. The projective curve criterion therefore sees precisely the original boundary valuations, which is why this additional neighborhood hypothesis is sufficient.
+
+\begin{proof}[Proof of Theorem~\ref{II-thm:criteria}\textup{(ii)}]
+Let $N\subset X$ be a quasi-projective open containing $Y$.
+Raynaud's form of Chow's lemma \cite[Chapter~4, \S4, Proposition~5, p.~30]{Raynaud} produces a blow-up $X_1\to X$, with centre in $X\smallsetminus N$, such that $X_1$ is quasi-projective over $k$.
+Since $X_1$ is proper, it is projective.
+Normalize $X_1$ to obtain a normal projective modification $q:X'\to X$.
+As $X$ is normal, this modification remains an isomorphism over $N$.
+
+Put $Y'=q^{-1}(Y)$ and $U'=X'\smallsetminus Y'$.
+The map $U'\to U$ is birational, so Lemma~\ref{II-lem:birational} makes $\pi_1(U')\to\pi_1(U)$ surjective.
+Every divisor contained in $Y'$ lies in the region where $q$ is an isomorphism; its valuation is exactly an original boundary valuation.
+Hence pullback of a $Q(X,Y)$-cover is a $Q(X',Y')$-cover, and the surjection factors as
+\[
+Q(X',Y')\twoheadrightarrow Q(X,Y).
+\]
+Lemma~\ref{II-lem:projective} proves finite generation of the source and of its quotient.
+If $Y$ has codimension at least two then $Q(X,Y)=\pi_1(U)$.
+Every closed point has an affine neighborhood, giving the assertion about deleting one point in Theorem~\ref{II-thm:criteria}.
+
+For the assertion without normality, nilpotents do not change the finite \'etale covering category, so replace $Z$ by its reduction.
+Let $\widetilde Z$ be the disjoint union of the normalizations of its irreducible components.
+The morphism $\widetilde Z\to Z$ is finite, proper and surjective.
+The inverse image $\widetilde Y$ has codimension at least two on each component, and the inverse image of the specified neighborhood is quasi-projective.
+The normal case proves finite generation on each connected component of $\widetilde Z\smallsetminus\widetilde Y$.
+SGA~1, IX, Corollary~5.2 applies to this finite proper surjection: the source and its fibre product have finitely many connected components, since they are of finite type over $k$.
+Applied to each connected component of $Z\smallsetminus Y$, it gives the required finite generation.
+\end{proof}
+
+\begin{proposition}\label{II-prop:finitewild}
+Let $X$ be normal connected proper, let $Y\subsetneq X$ be closed, and set $G=Q(X,Y)$.
+Suppose that $q:X'\to X$ is a normal projective modification such that the wild inertia image in $G$ at every divisor in $q^{-1}(Y)$ is finite.
+Then $G$ is topologically finitely generated.
+It is enough to impose the hypothesis on exceptional divisors.
+\end{proposition}
+\paragraph{Proof idea.} One open subgroup can avoid all elements of finitely many finite inertia images. After passing to its cover, the projective curve argument of Lemma~\ref{II-lem:projective} applies, so the remaining issue is descent from this open subgroup to the original group.
+
+\begin{proof}
+There are finitely many divisorial components of $q^{-1}(Y)$.
+Let $I_1,\ldots,I_s$ be their finite wild inertia images in $G$, with one prolongation chosen for each valuation.
+For every nonidentity element in the finite union of these groups, choose an open normal subgroup of $G$ not containing that element.
+The intersection of these finitely many open normal subgroups is an open normal subgroup $H\subset G$ satisfying
+\[
+H\cap I_j=1\qquad(1\leq j\leq s).
+\]
+Normality ensures the same equality for every conjugate of $I_j$.
+
+Let $V\to U=X\smallsetminus Y$ be the connected finite Galois cover with group $G/H$.
+Normalize $X'$ in $k(V)$ and denote the resulting normal projective variety by $T$.
+Writing $U'=q^{-1}(U)$ and $V'=T\times_{X'}U'$, we have $V'=V\times_U U'$.
+The finite \'etale cover $V'$ is connected by Lemma~\ref{II-lem:birational}.
+Moreover $V'\to V$ is birational, so there is a continuous surjection
+\[
+\pi_1(V')\twoheadrightarrow\pi_1(V)\twoheadrightarrow H.
+\]
+The second surjection is the subgroup correspondence for the quotient $\pi_1(U)\twoheadrightarrow G$.
+
+We verify that the displayed map kills wild inertia at every divisor of $T\smallsetminus V'$.
+Such a divisor maps to a divisor of $X'\smallsetminus U'$, since $T\to X'$ is finite and dominant.
+For a valuation $v$ of $k(X)$ and its prolongation $w$ to $k(V)$, choose compatible separable closures.
+Absolute inertia and wild inertia then satisfy
+\[
+I_w=I_v\cap G_{k(V)},\qquad P_w=P_v\cap G_{k(V)}.
+\]
+The second equality follows from the characterization of wild inertia as the pro-$p$ kernel of tame inertia; the tame quotient is pro-prime-to-$p$ \cite[Tag 0BUA, Lemma 58.13.5]{Stacks}.
+This formulation includes separability of the residue extension and remains valid for imperfect residue fields.
+The image of $P_w$ in $H$ is therefore contained in a conjugate of $I_j\cap H$, which is trivial.
+
+It follows that $\pi_1(V')\twoheadrightarrow H$ factors through
+\[
+Q(T,T\smallsetminus V')\twoheadrightarrow H.
+\]
+By Lemma~\ref{II-lem:projective}, $H$ is topologically finitely generated.
+Adding finitely many lifts of generators of the finite group $G/H$ proves that $G$ is topologically finitely generated.
+
+The strict transform of an original boundary divisor defines the same valuation as that divisor, and its wild inertia is already killed in $G$.
+Thus only exceptional divisors require an additional hypothesis.
+This proves part~\textup{(iii)} of Theorem~\ref{II-thm:criteria}.
+\end{proof}
+
+Theorem~\ref{I-thm:global} proves the finite generation of $Q(X,Y)$ without the hypothesis of~(iii). Whether the wild inertia images in~(iii) are finite is a separate question; the companion paper~\cite{WildInertia} studies it for normal surface singularities.
+
+\section{Wild inertia that is invisible on the original boundary}\label{II-sec:hidden}
+
+The following example proves that valuation tameness cannot replace original-boundary tameness in the definition of the original-boundary group.
+
+\begin{proposition}\label{II-prop:hidden}
+For every algebraically closed field $k$ of characteristic $p>0$, there is a normal projective surface $X$ and a closed point $q\in X$ such that
+\[
+\pi_1(X\smallsetminus\{q\})=Q(X,\{q\})\simeq{\mathbb Z}/p{\mathbb Z},
+\qquad
+\pi_1^t((X\smallsetminus\{q\})/k)=1.
+\]
+On a projective modification, a divisor above $q$ has wild inertia image equal to the whole group ${\mathbb Z}/p{\mathbb Z}$.
+\end{proposition}
+\paragraph{Proof idea.} An isolated fixed point of a translation action hides ramification from the original divisorial boundary. Blowing up that point produces a divisor on whose residue field the group acts trivially, exposing the entire wild inertia image.
+
+\begin{proof}
+Let the constant group $G=({\mathbb F}_p,+)$ act on $S={\mathbb P}^1_k\times{\mathbb P}^1_k$ by
+\[
+a(x,y)=(x+a,y+a).
+\]
+Every nonidentity element fixes exactly $P=(\infty,\infty)$.
+The action is therefore free on $S^\circ=S\smallsetminus\{P\}$.
+Let $X=S/G$ be the finite quotient and $q$ the image of $P$.
+The quotient is projective, and it is normal because invariant subrings of normal domains under finite groups are normal.
+The map
+\[
+S^\circ\longrightarrow U=X\smallsetminus\{q\}
+\]
+is a connected finite \'etale $G$-torsor.
+
+The projective line has no nontrivial connected finite \'etale cover, by the Riemann--Hurwitz formula.
+The proper homotopy exact sequence for $S\to{\mathbb P}^1$ consequently gives $\pi_1(S)=1$.
+Purity for the regular surface $S$, SGA~1, X, Corollary~3.3, gives $\pi_1(S^\circ)=\pi_1(S)=1$.
+The exact sequence of the $G$-torsor now gives $\pi_1(U)=G$.
+There are no divisorial components in $\{q\}$, so $Q(X,\{q\})=G$ as well.
+
+Blow up $P$ in $S$, and denote the exceptional divisor by $E$.
+In local parameters $u=1/x$, $v=1/y$, the action is
+\[
+u\longmapsto\frac{u}{1+au},\qquad
+v\longmapsto\frac{v}{1+av}.
+\]
+On the blow-up chart $v=ut$ it is
+\[
+u\longmapsto\frac{u}{1+au},\qquad
+t\longmapsto t\frac{1+au}{1+aut}.
+\]
+Modulo $u$, every element of $G$ acts identically on $t$.
+Thus every element fixes the valuation of $E$ and acts trivially on its residue field.
+The decomposition group and inertia group of this valuation in $k(S)/k(X)$ are both $G$.
+As $G$ is a $p$-group, its wild inertia is also $G$.
+
+The quotient $\operatorname{Bl}_P(S)/G\to X$ is a normal projective modification, and the image of $E$ is a divisor lying over $q$.
+The valuation-tame quotient must kill its entire wild inertia image.
+Since $\pi_1(U)=G$, this quotient is trivial.
+The computation uses the inertia group, not merely the ramification index, and so does not overlook a possible inseparable residue extension.
+\end{proof}
+
+For $p=2$, the projective quotient above is also the $q=2$ case of the diagonal-quotient construction of Ito--Schr\"oer \cite[Sections~1--2]{ItoSchroer}: their curves $f(y)=x^q-x$, with $\deg f=q-1$, are then projective lines with the translation action. The computation here makes explicit the distinction between original-boundary tameness and valuation tameness.
+
+The companion paper~\cite{WildInertia} constructs finer examples of the same phenomenon in characteristic two: an explicit Gorenstein surface singularity whose minimal resolution has a single smooth exceptional curve of genus two, and a family of normal surface germs with a single smooth exceptional curve of any genus $g\ge 2$, each admitting a connected Galois double cover \'etale away from the singular point whose ramification along the exceptional curve is fierce (ramification index one and purely inseparable residue degree two).
+
+\section{Proper curves and Schr\"oer's mutation surfaces}\label{II-sec:curves}
+
+One might try to prove finite generation on a proper nonprojective compactification by finding finitely many proper curves in its smooth open whose fundamental groups generate the group of that open.
+The following consequence of Schr\"oer's construction rules out this mechanism in general.
+It concerns the proposed mechanism, and does not give a counterexample to finite generation.
+
+\begin{proposition}\label{II-prop:nocurves}
+Let $k$ be an uncountable algebraically closed field of characteristic $p>0$.
+There exist a normal proper surface $S$ and a finite set $Y\subset S$ such that $U=S\smallsetminus Y$ is smooth, every morphism from a proper integral curve to $U$ is constant, and $\pi_1(U)$ has an infinite quotient.
+\end{proposition}
+\paragraph{Proof idea.} Schr\"oer's Picard-zero construction prevents a proper curve in the smooth puncture: such a curve would define a nontrivial effective Cartier divisor. The surviving projection to a positive-genus curve gives the infinite fundamental-group quotient.
+
+\begin{proof}
+We use the Picard-zero surface of Schr\"oer \cite[Section~3]{SchroerMutation}.
+Here is the precise geometric input from that construction.
+Choose a smooth projective curve $C$ of positive genus.
+For suitable distinct $b_0,b_1,b_2\in{\mathbb P}^1(k)$ and distinct $c_1,c_2\in C(k)$, set
+\[
+X=\operatorname{Bl}_{(b_0,c_1),(b_1,c_1),(b_2,c_2)}({\mathbb P}^1\times C).
+\]
+Let $R_i$ be the strict transform of $\{b_i\}\times C$, and let $A$ be the strict transform of ${\mathbb P}^1\times\{c_1\}$.
+Schr\"oer contracts the three disjoint connected configurations $R_0$, $R_1$, and $A\cup R_2$ to three points $Y$ of a normal proper surface $S$ with $\operatorname{Pic}(S)=0$.
+Their complement is the smooth open
+\[
+U=X\smallsetminus(R_0\cup R_1\cup A\cup R_2)=S\smallsetminus Y.
+\]
+
+Suppose that an integral proper curve $D$ lies in $U$.
+Its image is closed in $S$ by properness.
+It is an effective Cartier divisor on $S$: it is Cartier on the smooth open containing its support, and its ideal is the unit ideal near $Y$.
+As $\operatorname{Pic}(S)=0$, this divisor is principal.
+A rational function with this effective principal divisor has no codimension-one poles, hence is regular on the normal surface $S$.
+It is constant because $S$ is proper and integral over $k$.
+This contradicts the nonzero divisor $D$.
+The reduced image of any nonconstant morphism from a proper integral curve to $U$ would be such a curve, proving the first assertion.
+
+The second projection $X\to C$ restricts to a morphism $U\to C$ with geometrically integral generic fibre
+\[
+{\mathbb P}^1_{k(C)}\smallsetminus\{b_0,b_1,b_2\}.
+\]
+For a connected finite \'etale cover $C'\to C$, each connected component of $U\times_C C'$ is finite \'etale and surjective over $U$, and therefore dominates $C'$.
+The whole pullback has geometrically integral generic fibre over $C'$, so there can be only one component.
+The connected-cover criterion gives a surjection $\pi_1(U)\twoheadrightarrow\pi_1(C)$.
+The latter group is infinite: its prime-to-$p$ abelian quotient has rank $2g(C)>0$.
+\end{proof}
+
+This proposition is an elementary consequence of the cited surface construction.
+It shows that proper curves inside the open can all carry trivial information while the open has an infinite fundamental-group quotient.
+This is why the proof of Theorem~\ref{I-thm:global} in Section~\ref{II-sec:proofmain} adds to one curve the local fundamental groups of finitely many points.
+
+We also record the exact fundamental group of Schr\"oer's mutation surfaces \cite[\S\S2.2--2.5]{SchroerMutation} and the boundary tameness behavior on the blown-up surface $X$ of Proposition~\ref{II-prop:nocurves}.
+
+\begin{proposition}\label{II-prop:mutation}
+Let $k$ be algebraically closed, let $C/k$ be a smooth proper connected curve, and let $(b_i,c_i)\in{\mathbb P}^1(k)\times C(k)$ be finitely many points with pairwise distinct $b_i$. Let $X=\operatorname{Bl}_{\{(b_i,c_i)\}}({\mathbb P}^1\times C)$, let $R_i$ be the strict transform of $\{b_i\}\times C$, and put $U=X\smallsetminus\bigcup_i R_i$. Projection to $C$ induces an isomorphism $\pi_1(U)\simeq\pi_1(C)$. In particular, this is the punctured fundamental group of any normal mutation surface obtained by contracting the $R_i$ and deleting their images.
+\end{proposition}
+\begin{proof}
+Put $B={\mathbb P}^1\smallsetminus\{b_i\}$. Because $B\times C$ is dense in the smooth connected surface $U$, restriction induces a surjection $\pi_1(B)\times\pi_1(C)\simeq\pi_1(B\times C)\twoheadrightarrow\pi_1(U)$, using the product theorem for proper $C$ \cite[Exp.~X, Cor.~1.7]{GrothendieckSGA1}. For each $i$, the strict transform $H_i$ of ${\mathbb P}^1\times\{c_i\}$ separates from $R_i$ on the exceptional ${\mathbb P}^1$, so $H_i\cap U\simeq{\mathbb P}^1\smallsetminus\{b_j:c_j\ne c_i\}$ fills the puncture $b_i$ of $B\times\{c_i\}$. Thus $\pi_1(B)\to\pi_1(U)$ kills the full inertia subgroup at every $b_i$ (independently of base-point paths, since $\pi_1(C)$ commutes with $\pi_1(B)$), hence factors through $\pi_1({\mathbb P}^1)=1$. Therefore $\pi_1(C)\to\pi_1(U)$ is surjective; choosing $b\in B(k)$, the section $\{b\}\times C\subset U$ provides a left inverse, giving $\pi_1(U)\simeq\pi_1(C)$.
+\end{proof}
+
+\begin{proposition}\label{II-prop:horizontal-tame}
+Let $k$ be algebraically closed, let $C/k$ be a smooth proper connected curve, and let $X=\operatorname{Bl}_{(b_0,c_1),(b_1,c_1),(b_2,c_2)}({\mathbb P}^1\times C)$ with $R_i$, $A$, and $U=X\smallsetminus D$ ($D=A\cup R_0\cup R_1\cup R_2$) as in the proof of Proposition~\ref{II-prop:nocurves}. Let $P_A$ be the image in $\pi_1(U)$ of a wild inertia group at $A$ (trivial if $\operatorname{char} k=0$). Every finite \'etale cover of $U$ that is tame at $A$ is tame at each $R_i$, so
+\[
+\pi_1(U)\big/\overline{\langle\!\langle P_A\rangle\!\rangle}\simeq Q(X,D),
+\]
+and this quotient is topologically finitely generated.
+\end{proposition}
+\begin{proof}
+It suffices to treat a connected finite Galois cover $V\to U$ with group $G$, tame at $A$. Put $B={\mathbb P}^1\smallsetminus\{b_0,b_1,b_2\}$, $C^\circ=C\smallsetminus\{c_1\}$, and $U_0=B\times C^\circ\subset U$. Equip $C$ with its divisorial log structure at $c_1$ (denoted $C^{\log}$) and $B$ with the trivial log structure. By Hoshi's logarithmic product theorem and its comparison with tame covers \cite[Propositions~2.4 and~A.10]{HoshiLog},
+\[
+\pi_1^{\mathrm{k\acute et}}(C^{\log}\times B)\simeq\pi_1^t(C^\circ)\times\pi_1(B).
+\]
+Since $\{c_1\}\times B$ has the valuation of $A$, the monodromy of $V|_{U_0}$ factors as $\rho(\gamma_B,\gamma_C)=\rho_B(\gamma_B)\rho_C(\gamma_C)$ with commuting images, where $\rho_C$ is tame at $c_1$.
+
+Let $E_i$ be the exceptional curve over $(b_i,c_1)$ ($i=0,1$) or $(b_2,c_2)$ ($i=2$). For $i\in\{0,1\}$, let $t$ be a local parameter at $b_i$ and $z$ an \'etale coordinate at $c_1$; in the blow-up chart $z=tu$ (where $E_i=(t=0)$ and $A=(u=0)$), for $\lambda\in k^\times$ the arc $t=s$, $u=\lambda$, $z=\lambda s$ defines a morphism $\Spec k[[s]]\to U$ whose generic point lies in $U_0$ and whose closed point lies on $E_i\cap U$. The pullback of $V$ to the strictly henselian trait $\Spec k[[s]]$ is trivial. Since $z=\lambda s$ and $\rho_C$ is tame at $c_1$, the $C$-factor acts trivially on wild inertia at $s=0$, forcing $\rho_B$ to be tame at $b_0$ and $b_1$. At $b_2$, an arc on the strict transform of ${\mathbb P}^1\times\{c_2\}$ through $E_2\cap U$ has constant $C$-coordinate $c_2\ne c_1$, so $\rho_B$ is unramified at $b_2$.
+
+The product $V_B\times V_C$ of the finite Galois covers corresponding to $\ker\rho_B$ and $\ker\rho_C$ dominates $V|_{U_0}$. At the generic point of each $R_i$, the pullback of $V_C$ is \'etale (since $R_i\to C$ dominates $C^\circ$) and the pullback of $V_B$ is tame by Kummer local equations \cite[Exp.~XIII, \S5]{GrothendieckSGA1}, so $V$ is tame at every $R_i$. Thus the two covering categories agree, giving $\pi_1(U)/\overline{\langle\!\langle P_A\rangle\!\rangle}\simeq Q(X,D)$, and the restriction map factors through $\pi_1^t(B)\times\pi_1^t(C^\circ)\twoheadrightarrow Q(X,D)$, whose source is topologically finitely generated \cite[Exp.~XIII, Cor.~2.12]{GrothendieckSGA1}.
+\end{proof}
+
+\section{Proof of the main theorem}\label{II-sec:proofmain}
+
+We prove Theorem~\ref{I-thm:global}. Let $k$ be the field and $d=\dim X$. If $k$ has characteristic zero, the fundamental group of $X\smallsetminus Y$ is the profinite completion of a finitely generated group; let $k$ have characteristic $p>0$. The case $d=1$ is \cite[Exp.~XIII, Cor.~2.12]{GrothendieckSGA1}. Let $d\ge2$, $U=X\smallsetminus Y$ and $G=Q(X,Y)$. For a $Q(X,Y)$-cover $E\to U$, that is, a finite \'etale cover which is tamely ramified at the points of codimension one of $X$ in $Y$, we denote by $X_E$ the normalization of $X$ in $E$.
+
+\subsection{A curve}
+
+The curve is that of the proof of Lemma~\ref{II-lem:projective}, now chosen on a projective modification of $X$, where it meets the divisors lying over the parts of $Y$ of codimension at least two (the set $\Sigma$ below); at those points the local fundamental groups of $X$ enter. By Chow's lemma there is a proper birational morphism $\pi\colon X'\to X$ with $X'$ an integral, normal and projective scheme. For algebraic spaces $X$ the local rings below are those of the \'etale topology; their completions are complete normal local domains with residue field $k$ as well. Let $D'\subset X'$ be the intersection with $d-1$ general hyperplanes for a projective embedding of $X'$. By Bertini's theorem $D'$ is a smooth connected curve contained in the regular locus of $X'$; it does not meet a given closed subset of codimension at least two, and it meets every irreducible component of codimension one of $\pi^{-1}(Y)$ transversally, in regular points which lie on no other irreducible component of $\pi^{-1}(Y)$. It passes through general points of $X'$, so that its generic point is mapped to a regular point of $X$ which lies in $U$ and over which $\pi$ is an isomorphism; the curve $D'$ is the normalization of its image in $X$. Let $T$ be the set of the points of $D'$ on components $F$ of $\pi^{-1}(Y)$ with $\pi(F)$ of codimension one, $\Sigma$ the set of the other points of $D'\cap\pi^{-1}(Y)$, and $D^\circ=D'\smallsetminus(T\cup\Sigma)$. (Different points of $\Sigma$ may have the same image in $X$; each has its own data below.) For $s\in\Sigma$ let $A_s$ be the completion of $\OO_{X,\pi(s)}$, a complete normal local domain of dimension $d$ with residue field $k$, $U_s=\Spec A_s\smallsetminus Y$ (we write $Y$ also for its inverse images), and $\fp_s$ the kernel of $A_s\to\widehat{\OO}_{D',s}=k[[\tau_s]]$. As $D'$ is the normalization of its image, $k((\tau_s))$ is the field of fractions of $A_s/\fp_s$. The point $\fp_s$ lies in $U_s$, and $(A_s)_{\fp_s}$ is regular, since $\OO_{X,\pi(s)}\to A_s$ is a regular homomorphism. We choose a geometric point of $D^\circ$ and paths from it to geometric points of $\Spec k((\tau_s))$. They define homomorphisms of $\pi_1(D^\circ)$, of $I_s=\pi_1(\Spec k((\tau_s)))$ and of $\pi_1^t(U_s)$ to $G$, because $Q(X,Y)$-covers of $U$ are tame at the points of codimension one of $\Spec A_s$ over $Y$: the homomorphism of $\OO_{X,\pi(s)}$ to $A_s$ is regular.
+
+\begin{lemma}\label{I-lem:gen}
+$G$ is topologically generated by the images of $\pi_1(D^\circ)$ and of $\pi_1^t(U_s)$, $s\in\Sigma$.
+\end{lemma}
+\paragraph{Proof idea.} Generation can be tested on every connected finite cover by asking whether the proposed subgroups act transitively. The incidence graph of curve components and punctured local pieces turns this into the connectedness assertion supplied by the projective section.
+
+\begin{proof}
+Let $E\to U$ be a connected $Q(X,Y)$-cover and $F$ its fibre. Consider the graph with two kinds of vertices: the connected components of $D^\circ_E=E\times_UD^\circ$, which are the orbits of $\pi_1(D^\circ)$ in $F$; and for every $s\in\Sigma$ the connected components of $E\times_UU_s$, which are the orbits of $\pi_1^t(U_s)$ in $F$ and correspond to the points of $X_E$ over $\pi(s)$, as the completions of the local rings of $X_E$ are domains. The edges are the points of the schemes $E\times_U\Spec k((\tau_s))$, the orbits of the $I_s$; each joins a vertex of the first kind to one of the second. We have to prove that the graph is connected. Let $X'_E$ be the normalization of $X'$ in $E$, a normal projective variety, and $D'_E=D'\times_{X'}X'_E$. This is the set of zeros of $d-1$ sections of an ample line bundle $L$ on $X'_E$, and it is connected: the completion of the normal domain $\bigoplus_nH^0(X'_E,L^n)$ of dimension $d+1$ at the vertex is a normal domain, and \cite[Exp.~XIII, Th\'eor\`eme~2.1]{SGA2} applies. At a point over $t\in T$ the scheme $X'_E$ is regular and a Kummer cover of $X'$, by Abhyankar's lemma, and $D'_E$ is regular. Every irreducible component of $D'_E$ has dimension one, being a component of the set of zeros of $d-1$ sections and finite over $D'$, so it dominates $D'$. Thus $D'_E$ is the union of the closures of the components of $D^\circ_E$, and these meet only in points over $\Sigma$. If $e$ is a point of $D'_E$ over $s$, the branches of $D'_E$ in $e$ give edges which end in the vertex of the image of $e$ in $X_E$. Hence the vertices of the first kind belong to one connected component of the graph. A component of $E\times_UU_s$ is finite, \'etale and not empty over the connected scheme $U_s$, so it meets $E\times_U\Spec k((\tau_s))$, and every vertex of the second kind is incident to an edge.
+\end{proof}
+
+\subsection{Surfaces}
+
+\begin{lemma}\label{I-lem:slice}
+Let $s\in\Sigma$. There are complete normal local domains $B_{s,1},\dots,B_{s,r}$ of dimension two, which are normalizations of quotients of $A_s$, with the following properties. Let $V_{s,a}$ be the inverse image of $U_s$ in $\Spec B_{s,a}$, without the closed point. The group $\pi_1^t(U_s)$ is topologically generated by the images of the groups $\pi_1^t(V_{s,a})$ and finitely many elements. There is exactly one prime ideal $\mathfrak q_s$ of $B_{s,1}$ over $\fp_s$, and $B_{s,1}/\mathfrak q_s$ has the field of fractions $k((\tau_s))$.
+\end{lemma}
+\paragraph{Proof idea.} The surface sections must retain one chosen branch as well as generate the local covering category. Taking the cutting equations inside its prime ideal, with independent linear terms there, keeps that branch regular while the earlier section argument controls the other components.
+
+\begin{proof}
+For $d=2$ we take $B_{s,1}=A_s$. Let $d\ge3$. We write $A$ and $\fp$ for $A_s$ and $\fp_s$, and $Y_1$, $Y_2$, $W$ as in Section~\ref{I-sec:compl}. We claim that there are elements $f_1,\dots,f_{d-2}$ of $\fp$ with the properties of Lemma~\ref{I-lem:compl-section}, which are linearly independent in $\fp A_\fp/\fp^2A_\fp$; only these properties are used in Section~\ref{I-sub:compl-red}. First, Lemma~\ref{I-lem:section} holds with an ideal $J$ instead of $\fm$ if $J$ is contained in no ideal of $\mathcal P$ and $JD$ is primary for the maximal ideal of $D$: in the proof one takes $x,y\in J$, and for the first group the elements $[c]yz$ with $z\in\fm$. We apply this to $J=\fp$ and the rings $D_{j-1}$ of Section~\ref{I-sub:compl-red}, which are quotients of $\OO(Y_1)$: as $\fp\notin Y$, the only prime ideal which contains $\fp$ and belongs to $Y$ is $\fm$. The ideals of $\mathcal P$ are the minimal primes of $A/(f_1,\dots,f_{j-1})$, for which $A/P$ has dimension at least three, and primes in $Y$ different from $\fm$; none of them contains $\fp$. For the independence we choose $y$ in addition outside the group of the elements whose class in $\fp A_\fp/(\fp^2,f_1,\dots,f_{j-1})A_\fp$ is zero, a subgroup of infinite index in $\fp$, as $\fp A_\fp/\fp^2A_\fp$ has dimension $d-1$; then $x+[c]y$ is outside this group except for at most one $c$.
+
+Let $S=V(f_1,\dots,f_{d-2})$. In Section~\ref{I-sub:compl-red} it is proved that $\pi_1^t(S\smallsetminus(Y\cup\{\fm\}))\to\pi_1^t(U_s)$ is surjective, where the tame covers of $S\smallsetminus(Y\cup\{\fm\})$ are those which are tame over the normalization; note that $S$ is regular at the points of $S\cap Y$ different from $\fm$. Let $B_{s,a}$ be the normalizations of the quotients of $A$ by the minimal primes of $S$. The morphism $\coprod V_{s,a}\to S\smallsetminus(Y\cup\{\fm\})$ is finite and surjective, and the first assertion follows as in Section~\ref{I-sec:reductions}. By the independence $S$ is regular of dimension one at the point $\fp$. So $\fp$ lies on one irreducible component of $S$, say the first, and the normalization is an isomorphism there.
+\end{proof}
+
+We write $B_s=B_{s,1}$ and $V_s=V_{s,1}$. Let $H\subset G$ be the closed subgroup generated by the images of $\pi_1(D^\circ)$ and of the $\pi_1^t(V_s)$, with the paths through $\Spec k((\tau_s))$. The groups $\pi_1^t(V_{s,a})$ are topologically finitely generated (Theorem~\ref{I-thm:compl}(i)). By Lemmas~\ref{I-lem:gen} and~\ref{I-lem:slice} it remains to prove that $H$ is topologically finitely generated. If $\Sigma$ is empty, $H$ is the image of a tame fundamental group of $D'\smallsetminus T$. So let $\Sigma\ne\emptyset$.
+
+\subsection{Patching}
+
+Let $\vp_s\in\mathfrak q_s$ be an element as in Lemma~\ref{I-lem:varpi} for $B_s$, $\mathfrak q_s$ and the prime ideals of height one over $Y$. Let $R=k[[\vp]]$ and $K=\Frac R$. With $\vp\mapsto\vp_s$ the ring $B_s$, which contains $k$ as $A_s$ does, is a good germ over $R$. Let $\prod_jk[[t_{s,j}]]$ be the normalization of $B_s/\vp_s$, where $j=1$ corresponds to $\mathfrak q_s$; so $k[[t_{s,1}]]=k[[\tau_s]]=\widehat{\OO}_{D',s}$. For all large $N$ prime to $p$ there is a rational function on $D'$ with poles of order $N$ in the points of $\Sigma$ and no others; let $y$ be its inverse. The parameters can be chosen such that $y=t_{s,1}^N$ at $s$. For large $N$ there is an element of $B_s$, again denoted $y$, with the image $(t_{s,j}^N)_j$. As in Lemma~\ref{I-lem:y}, $B_s$ is free over $R[[y]]$. Now the construction of Section~\ref{I-sec:extension} is repeated, on $P={\mathbb P}^1_R$ with the coordinate $y$: for a $Q(X,Y)$-cover $E$ of $U$, let $B_{s,E}$ be the normalization of $B_s$ in $E\times_UV_s$, and let $D_E$ be the normalization of $D'\smallsetminus\Sigma$ in $E\times_UD^\circ$, a smooth curve, finite over $D'\smallsetminus\Sigma$ and tamely ramified over $T$. We glue, on $P_n={\mathbb P}^1_{R_n}$, the algebra $\prod_sB_{s,E}/\vp^{n+1}$ on the completion along $y=0$ and, on the complement of $y=0$, the algebra of $D_E\times_k\Spec R_n$ ($R_n$ is a $k$-algebra; the morphism $D'\smallsetminus\Sigma\to{\mathbb P}^1\smallsetminus\{0\}$ need not be \'etale), together with the Katz--Gabber extensions of the $k((t_{s,j}))$-algebras of $E$ for all $s$ and $j\ge2$, as in Section~\ref{I-sub:line}. Over $R_n((y))$ both are the \'etale algebra which lifts $\prod_{s,j}E\times_U\Spec k((t_{s,j}))$, finite \'etale over $k((y))$. We obtain projective curves $\cC_E$ over $R$, finite over $P$, and in particular $\cC=\cC_U$, whose special fibre is $D'$ with the germs $B_s/\vp_s$ in the points $s$ and a projective line attached to every other branch of these germs. As in Sections~\ref{I-sec:extension} and~\ref{I-sub:compl-germs}, $\cC_E$ is normal, its special fibre is generically reduced, and with $C=\cC\otimes K$, $C_E=\cC_E\otimes K$ the morphism $C_E\to C$ is finite \'etale outside a finite set $Z$ of closed points of $C$, which does not depend on $E$ (the points at infinity on the attached lines, the points $T\otimes K$, and the points of the $\Spec B_s$ on $Y$), and tamely ramified there.
+
+The curve $C$ is geometrically connected over $K$, and for every $E$ the connected components of $C_E$ are geometrically connected and correspond to those of $\cC_E$ and of its special fibre: this is proved as Lemma~\ref{I-lem:normal} and Proposition~\ref{I-prop:functor}(b), since the special fibre of each connected component of $\cC_E$ is connected and generically reduced. The special fibre of $\cC_E$ consists of the closure of $D^\circ_E$, of the special fibres of the local rings of the $B_{s,E}$, and of curves over the attached lines. Each component of the latter has exactly one point over $y=0$, hence belongs to one of the local rings of $B_{s,E}$; and the special fibre of a local ring of $B_{s,E}$, whose spectrum is finite and surjective over $\Spec B_s$, contains branches of $D^\circ_E$. So the set of connected components of $C_E\otimes\overline K$ is the set of connected components of the graph with the vertices the components of $D^\circ_E$ and of the $E\times_UV_s$ and the edges the points of $E\times_U\Spec k((\tau_s))$, that is, the set of orbits of $H$ in the fibre of $E$. These bijections are functorial in $E$.
+
+Let $\widetilde C$ be the normalization of $(C\otimes_K\overline K)_{\mathrm{red}}$, a smooth connected projective curve, and $\widetilde Z$ the inverse image of $Z$. As in the proof of Theorem~\ref{I-thm:germ} we have an exact functor from the $Q(X,Y)$-covers of $U$ to the covers of $\widetilde C\smallsetminus\widetilde Z$ which are tame along $\widetilde Z$, hence a homomorphism $\rho$ from $\pi_1^t(\widetilde C\smallsetminus\widetilde Z)$ to $G$, defined up to inner automorphisms. For a finite Galois cover with group $\Gamma$ a quotient of $G$, the sets $\operatorname{im}(\rho)\backslash\Gamma$ and $H\backslash\Gamma$ are isomorphic, functorially for the automorphisms of the cover, that is, as right $\Gamma$-sets. So the images of $\rho$ and of $H$ in $\Gamma$ are conjugate; by compactness the closed subgroups $\operatorname{im}(\rho)$ and $H$ of $G$ are conjugate. As $\pi_1^t(\widetilde C\smallsetminus\widetilde Z)$ is topologically finitely generated \cite[Exp.~XIII, Cor.~2.12]{GrothendieckSGA1}, so is $H$. This proves Theorem~\ref{I-thm:global}. \qed
+
+\section{Strongly \texorpdfstring{$F$}{F}-regular varieties}\label{II-sec:fregular}
+
+For strongly $F$-regular varieties the finiteness of Corollary~\ref{I-cor:nonnormal} has a short proof of its own, through the finite quasi-\'etale covers of Bhatt, Carvajal-Rojas, Graf, Schwede and Tucker; it uses no projective model.
+
+\begin{proposition}\label{II-prop:fregular}
+Let $X$ be a connected proper strongly $F$-regular variety over an algebraically closed field of characteristic $p>0$.
+For every closed $Y\subset X$ of codimension at least two, $\pi_1(X\smallsetminus Y)$ is topologically finitely generated.
+\end{proposition}
+\begin{proof}
+A finite-type scheme over the perfect field $k$ is $F$-finite.
+Bhatt--Carvajal-Rojas--Graf--Schwede--Tucker \cite[Corollary~4.2 in the preprint]{BCGST} gives a finite quasi-\'etale generically Galois cover $f:X'\to X$, with $X'$ normal, for which every further finite quasi-\'etale cover is \'etale.
+Their theorem imposes no quasi-projectivity assumption.
+
+Set $Y'=f^{-1}(Y)$ and $U'=X'\smallsetminus Y'$.
+Finiteness of $f$ preserves the codimension bound.
+The normalization of $X'$ in a finite \'etale cover of $U'$ is quasi-\'etale, and is thus \'etale by the defining property of $X'$.
+Restriction is fully faithful by normality, so
+\[
+\pi_1(U')\simeq\pi_1(X').
+\]
+Properness of $X'$ and SGA~1, X, Theorem~2.9 imply finite generation of this group.
+Finally $U'\to X\smallsetminus Y$ is finite, proper and surjective.
+The finite-generation form of proper descent, SGA~1, IX, Corollary~5.2, gives finite generation downstairs: a finite set of generators for the groups of the finitely many components upstairs, together with finitely many generators associated to components of the descent relation, generates the downstairs group.
+This argument does not require the map $U'\to X\smallsetminus Y$ itself to be \'etale.
+\end{proof}
+
+\section{The kernel of \texorpdfstring{$\pi_1(X\smallsetminus Y)\to\pi_1(X)$}{pi1(X-Y) -> pi1(X)}}\label{II-sec:kernel}
+
+In the margin of scan 66 Grothendieck asks whether the kernel of $\pi_1(X\smallsetminus Y)\to\pi_1(X)$ is of finite type if $Y$ has codimension at least two. If $X$ is a normal proper variety, the kernel is topologically finitely generated as a closed normal subgroup, since $\pi_1(X\smallsetminus Y)$ is topologically finitely generated (Corollary~\ref{I-cor:nonnormal}) and $\pi_1(X)$ is finitely presented \cite{LSS}. As a group it is not, in general: finite generation of a whole group does not imply finite generation of a closed normal subgroup. Proposition~\ref{II-prop:kernel} gives an affine complex example, Proposition~\ref{II-prop:projective-kernel} a projective one with a single singular point in every positive characteristic, and Remark~\ref{II-rem:kernel-char} a projective one in every characteristic other than two. For regular $X$ the kernel is trivial (Corollary~\ref{II-cor:regular}).
+
+\begin{proposition}\label{II-prop:kernel}
+There is a normal connected affine complex surface $X$ with a closed point $q$ such that
+\[
+K=\ker\bigl(\pi_1(X\smallsetminus\{q\})\to\pi_1(X)\bigr)
+\]
+is not topologically finitely generated.
+It is nevertheless topologically normally generated by one element of order two.
+\end{proposition}
+\paragraph{Proof idea.} The quotient surface gives a punctured group with a visible involution and an infinite cyclic direction. Wreath-product quotients turn its conjugate involutions into arbitrarily many independent coordinates, separating normal generation by one element from finite generation of the kernel.
+
+\begin{proof}
+Set
+\[
+X=\Spec\bigl({\mathbb C}[a,b,c,(a+1)^{-1}]/(ac-b^2)\bigr),
+\qquad q=(0,0,0).
+\]
+This is the quotient of
+\[
+({\mathbb A}^1\smallsetminus\{i,-i\})\times{\mathbb A}^1
+\]
+by the involution $(y,z)\mapsto(-y,-z)$, with $a=y^2$, $b=yz$, $c=z^2$.
+Indeed, an invariant monomial has even total degree and is a product of $y^2,yz,z^2$; their relation is $ac=b^2$.
+Localization at $y^2+1$ gives the displayed ring.
+It is a normal domain as an invariant ring of a normal domain.
+It has dimension two, and differentiation of $ac-b^2$ shows that its only singular point is $q$.
+
+Let $B={\mathbb C}\smallsetminus\{i,-i\}$ and
+\[
+W=(B\times{\mathbb C})\smallsetminus\{(0,0)\}.
+\]
+The involution acts freely on $W$, so $W\to U=X\smallsetminus\{q\}$ is a connected double cover.
+Removing a point from a complex surface manifold does not change its topological fundamental group: a sufficiently small real four-ball has simply connected punctured boundary $S^3$, and the assertion follows from van Kampen.
+Thus $\pi_1^{\mathrm{top}}(W)$ is free on loops $x_+,x_-$ about $i,-i$ in $B$.
+
+Choose the base point $(0,1/4)$ in $W$.
+The path $s\mapsto(0,\tfrac14e^{\pi i s})$ joins this point to its image under the involution and determines an element $q_0$ of $\pi_1^{\mathrm{top}}(U)$.
+Its square lifts to a circle that contracts in a punctured real four-ball about $(0,0)$, so $q_0^2=1$.
+Symmetric choices of $x_+,x_-$ make conjugation by $q_0$ exchange them.
+Write $C_n$ for the cyclic group of order $n$. The covering exact sequence consequently gives
+\[
+\pi_1^{\mathrm{top}}(U)
+=\langle q_0,x_+,x_-\mid q_0^2=1,\ q_0x_+q_0^{-1}=x_-\rangle
+\simeq C_2*{\mathbb Z}.
+\]
+There is no additional relation: this is the split extension of the free kernel on $x_+,x_-$ by the displayed order-two lift.
+
+The homotopy $(y,z)\mapsto(y,sz)$, for $0\leq s\leq1$, is equivariant on $B\times{\mathbb C}$.
+It descends to a deformation retraction of $X({\mathbb C})$ onto
+\[
+B/\{\pm1\}={\mathbb A}^1_a({\mathbb C})\smallsetminus\{-1\}.
+\]
+Hence $\pi_1^{\mathrm{top}}(X)={\mathbb Z}$.
+The map from $C_2*{\mathbb Z}$ kills $q_0$ and takes $x_+$ to a generator, because $y^2+1$ has a simple zero at $i$.
+The complex Riemann existence theorem, SGA~1, XII, Theorem~5.1, identifies the \'etale map with its profinite completion.
+
+For each integer $m\geq1$, let
+\[
+W_m=(C_2)^m\rtimes C_m,
+\]
+where $C_m$ permutes the $m$ coordinates cyclically.
+Map $q_0$ to the involution in the first coordinate and $x_+$ to the cyclic shift.
+This defines a surjection $\widehat{C_2*{\mathbb Z}}\twoheadrightarrow W_m$.
+The conjugates $x_+^jq_0x_+^{-j}$ lie in $K$ and map to all $m$ coordinate involutions.
+Conversely, the composite map to $C_m$ factors through $\widehat{\mathbb Z}$, so the image of $K$ is contained in $(C_2)^m$.
+Its image is therefore exactly $(C_2)^m$.
+These finite quotients require $m$ generators, which proves that $K$ is not topologically finitely generated.
+Quotienting $\widehat{C_2*{\mathbb Z}}$ by the closed normal subgroup generated by $q_0$ leaves $\widehat{\mathbb Z}$, proving the last assertion.
+\end{proof}
+
+The kernel can already be large when the surface is projective and the ground
+field has positive characteristic. The following example keeps both the
+number of deleted points and the characteristic fixed.
+
+\begin{proposition}\label{II-prop:projective-kernel}
+For every algebraically closed field $k$ of characteristic $p>0$ there is a normal
+projective surface $X$ with a single singular point $q$ such that, for
+$U=X\smallsetminus\{q\}$ and $K=\ker(\pi_1(U)\to\pi_1(X))$, the vector space
+$\operatorname{Hom}_{\rm cont}(K,{\mathbb F}_p)$ has infinite dimension.
+The group $K$ is topologically normally generated inside $\pi_1(U)$ by
+one element of order $p$. Both $\pi_1(U)$ and $\pi_1(X)$ are topologically
+finitely generated.
+\end{proposition}
+
+\begin{proof}
+The surface is built as in Proposition~\ref{II-prop:hidden}: a group $G$ of order $p$ acts on a smooth projective surface, here $B\times{\mathbb P}^1$ with $B\to E$ an Artin--Schreier cover of an elliptic curve, freely except at one point. The image of $G$ in $\pi_1(U)$, the inertia at the singular point $q$, generates $K$ as a closed normal subgroup. To find many characters of $K$, we pass to the finite \'etale cover of $X$ induced by multiplication by $n$ on $E$, above which $q$ has $n^2$ preimages. Riemann--Roch and the residue theorem on $E$ give, for each preimage, an Artin--Schreier character of the punctured cover which is nonzero on the local group at that preimage and zero on those at the others. So $\operatorname{Hom}_{\rm cont}(K,{\mathbb F}_p)$ has dimension at least $n^2$, for every $n$ prime to $p$.
+
+Let $E$ be an elliptic curve with origin $o$ and choose $m\geq2$ prime to $p$.
+Riemann--Roch \cite[Tag 0BS6]{Stacks} gives $h^0(E,\mathcal O_E(jo))=j$ for $j>0$, so there is a
+function $f$ with a pole of order $m$ at $o$ and no other poles.
+Let $B$ be the smooth projective curve with function field obtained by adjoining
+$w$ with $w^p-w=f$. A pole of $g^p-g$ has order divisible by $p$, so this
+extension has degree $p$ and Galois group $G=({\mathbb F}_p,+)$ acting by translations.
+For any point $b$ above $o$ with ramification index $e$, the valuation equation
+$p\operatorname{ord}_b(w)=-em$ gives $p\mid e$. Thus there is just one
+such point and $e=p$. Off $o$ the equation defines an \'etale torsor.
+
+On $S=B\times{\mathbb P}^1$ let $G$ act by simultaneous translations of $w$ and the
+affine coordinate on ${\mathbb P}^1$. Its only point with nontrivial stabilizer is
+$P=(b,\infty)$. The finite quotient $X=S/G$ is normal and projective
+(as for Proposition~\ref{II-prop:hidden}). Write $q$ for the image of $P$.
+The map $S\smallsetminus\{P\}\to U$ is an \'etale $G$-torsor, so $U$ is smooth.
+The projection $X\to E$ has a section $s$ obtained by taking the quotient of
+$B\times\{\infty\}$. It satisfies $s^{-1}(q)=\{o\}$.
+
+Pull back along $[n]\colon E' = E\to E$ with $n$ prime to $p$.
+Its degree is $n^2$ and it is \'etale. Use primes for the base changes and
+write $[n]^{-1}(o)=\{d_1,\ldots,d_{n^2}\}$. The cover $B'$ is connected
+by the same pole-order argument at $d_1$, so $X'$ and $U'$ are connected.
+Identify $\pi_1(U')$ with an open subgroup of $\pi_1(U)$. It contains
+$K$, as $U'$ is the restriction of the finite \'etale cover $X'\to X$.
+
+For each $i$ there is a function $f_i$ on $E'$ regular off $d_i$ having
+there the principal part of $[n]^*f$. To see this, let $\omega$ be a
+nonzero regular differential on $E$ and set $\omega'=[n]^*\omega$.
+Both differentials are nowhere zero. The residue of
+$([n]^*f)\omega'$ at $d_i$ is $\operatorname{Res}_o(f\omega)=0$:
+the first equality uses \'etaleness and the second the residue theorem on
+$E$. In the $m$-dimensional space of principal parts of order at most $m$
+at $d_i$, the functional $h\mapsto\operatorname{Res}_{d_i}(h\omega')$
+is nonzero. Its kernel contains the image of
+$H^0(E',\mathcal O_{E'}(m d_i))$ by the same residue theorem. That image
+has dimension $m-1$ by Riemann--Roch, since its kernel consists of the
+constants. It is therefore the whole residue-zero hyperplane.
+
+Over $E'\smallsetminus[n]^{-1}(o)$ take the Artin--Schreier character
+$z^p-z=f_i$ and pull it back to $U'$ over this open. It extends to an
+\'etale character $\chi_i$ on $U'$. Indeed, this can be tested on the
+surjective \'etale torsor $S'\smallsetminus\{\text{points above }P\}\to U'$:
+normalization in a finite separable algebra commutes with \'etale base change.
+Near the fibre at $d_i$ substitute $z-w$, whose Artin--Schreier equation
+has regular right hand side $f_i-[n]^*f$. Near each other fibre the original
+equation has regular right hand side. Each equation is monic with
+derivative $-1$, so its algebra is finite \'etale and gives the normalization
+over that open.
+
+For each $j$ apply the lifted section $s'$ to the generic point of
+$\operatorname{Spec}\mathcal O_{E',d_j}^{\rm sh}$. Its fundamental group
+maps to $\pi_1(U')$ with image in $K$: its composite in $X'$ extends
+across the strictly henselian trait. For $i\ne j$ the restriction of $\chi_i$
+to this group vanishes, since $f_i$ is regular on the trait. For $i=j$ it
+is nonzero, since $f_i$ has a pole of order $m$ prime to $p$ in its
+fraction field. It follows that the restrictions of all $n^2$ characters
+to $K$ are linearly independent. Taking arbitrarily large $n$ proves the
+first assertion. In particular $q$ must be singular by purity, since a
+regular $X$ would have $K=1$.
+
+It remains to identify the normal generators. Any finite \'etale cover of $U$
+pulls back to a $G$-equivariant finite \'etale cover of $S\smallsetminus\{P\}$.
+Purity on the smooth surface $S$ extends that cover uniquely to $S$, and
+full faithfulness extends its equivariance. The action of $G$ on its fibre
+at $P$ gives a homomorphism $G\to\pi_1(U)$, up to choice of an
+identification of fibre functors. It is injective: the fibre action for
+the original torsor $S\smallsetminus\{P\}\to U$ is the regular action.
+
+A cover of $U$ extends \'etale over $q$ exactly when this inertia action on
+its fibre is trivial. The necessity follows by pulling back a cover of $X$.
+For sufficiency take the finite quotient of its extended equivariant cover
+of $S$ by $G$. Over $U$ it recovers the given cover by descent along the
+torsor. Base change to $\operatorname{Spec}\mathcal O^{\rm sh}_{X,q}$
+commutes with taking invariants, since it is flat and invariants are an
+equalizer. The inverse image of the closed point on the finite
+base change of $S$ has just one geometric point; the base change is
+therefore strictly henselian local. The extended \'etale cover there is a
+disjoint union of copies of that local scheme. Trivial fibre action means
+that each copy is preserved, so the quotient is a disjoint union of copies
+of $\operatorname{Spec}\mathcal O^{\rm sh}_{X,q}$. This proves sufficiency.
+Thus the quotient of $\pi_1(U)$ by the closed normal closure of $G$ is
+$\pi_1(X)$. Finally Lemma~\ref{II-lem:projective} gives finite generation of
+$\pi_1(U)$, and hence of its quotient $\pi_1(X)$.
+\end{proof}
+
+For instance, in characteristic three take $E:y^2=x^3-x$, $f=x$ and
+$n=2$. There are four points above the origin under $[2]$. The tangent
+formula gives $[2]^*x=x+1/y^2$. At infinity this differs from $x$ by
+a regular function. At each $T=(a,0)$ put $h=x-a$, so
+$y^2=h^3-h$ and $x(\cdot+T)=a-1/h$. The potentially polar terms of
+$[2]^*x-x(\cdot+T)$ are $1/y^2+1/h=h^2/y^2$, which is regular.
+The four translates of $x$ therefore isolate the four principal parts.
+Their poles have order two, giving four independent characters of $K$.
+
+\begin{remark}\label{II-rem:kernel-char}
+Let $k$ be algebraically closed of characteristic different from two, $C$ a smooth projective connected curve with an involution $\sigma$ which has a fixed point, such that $C_1=C/\sigma$ has genus $g_1\ge1$, $E$ an elliptic curve, $X$ the quotient of $C\times E$ by $(\sigma,-1)$, and $Y$ its finite set of singular points. Then $\Pi=\pi_1(X\smallsetminus Y)$ is an extension of $\mathbb Z/2$ by $\pi_1(C\times E)$, and $\pi_1(X)$ is its quotient by the involutions which fix the points over $Y$ in the universal cover. Let $\Delta$ be the quotient of $\Pi$ by $\pi_1(E)$, an extension of $\mathbb Z/2$ by $\pi_1(C)$. The images of these involutions in $\Delta$ generate, as a closed normal subgroup, the kernel of $\Delta\to\pi_1(C_1)$. If the kernel of $\Pi\to\pi_1(X)$ were topologically finitely generated, so would be its image in $\Delta$ and the open subgroup $N=\ker(\pi_1(C)\to\pi_1(C_1))$ of this image. Let $C_1'\to C_1$ be a connected \'etale cover of degree $n$, and $C'=C\times_{C_1}C_1'$, of genus $g'$; let $g_1'$ be the genus of $C_1'$. As $C'\to C_1'$ is ramified, $\pi_1(C')\to\pi_1(C_1')$ is surjective, with kernel $N$, and for a prime $\ell\ne p$ the image of $N$ in $H_1(C',\mathbb Z_\ell)$ has the rank $2g'-2g_1'=2n(g-g_1)$, where $g>g_1$ is the genus of $C$. This is not bounded.
+\end{remark}
+
+\begin{corollary}\label{II-cor:regular}
+If $X$ is regular and connected, of finite type over an algebraically closed field, and $Y\subset X$ is a closed subset of codimension at least two, then $\pi_1(X\smallsetminus Y)\to\pi_1(X)$ is an isomorphism.
+\end{corollary}
+\begin{proof}
+Normalize $X$ in a connected finite \'etale cover of $X\smallsetminus Y$.
+The normalization is finite by excellence.
+Purity, SGA~1, X, Corollary~3.3, says that a nonempty branch locus over a regular target has a codimension-one component.
+It is contained in $Y$, which has no such component, so the cover extends \'etale over all of $X$.
+Normality makes restriction fully faithful.
+The resulting equivalence of finite \'etale covering categories gives the claimed isomorphism.
+\end{proof}
+
+\section{A uniform bound in families}\label{II-sec:families}
+
+On scan 45 of cote 29 Grothendieck asks for a uniform bound for the numbers of generators of the tame fundamental groups of the geometric fibres of a morphism of finite type $X\to S$, which we suppose to be separated. For noetherian $S$, and tameness with respect to all valuations, as in \cite{AHLS}, there is such a bound. By noetherian induction it is enough to find one over a nonempty open subset of an integral $S$. One may replace $S$ by an integral scheme which is quasi-finite and dominant over $S$. By de Jong \cite{deJong}, after such a change there is a proper surjective morphism $X'\to X$, where $X'$ is a disjoint union of open subschemes $X'_i$ of smooth projective schemes over $S$ with geometrically connected fibres, the complements being divisors with strict normal crossings relative to $S$. Let $s$ be a geometric point of $S$. The fundamental group of a connected component of $X_s$ is topologically generated by the images of the groups $\pi_1(X'_{i,s})$ and of further elements, whose number is bounded by the number of connected components of $X'_s$ and of $X'_s\times_{X_s}X'_s$ \cite[Exp.~IX, 4.12, 5.2]{GrothendieckSGA1}; this is bounded independently of $s$. The image of $\pi_1(X'_{i,s})$ in the tame group is an image of its tame fundamental group, and so of that of a linear section of $X'_{i,s}$ by general hyperplanes, a smooth curve whose genus and number of points at infinity do not depend on $s$.
+
+
+\section{What remains open}\label{II-sec:open}
+
+Theorem~\ref{I-thm:global} and Corollary~\ref{I-cor:nonnormal} answer the questions of scans~61 and~66 for every normal connected proper $X$ and every closed $Y\subsetneq X$. Their proof in Section~\ref{II-sec:proofmain} goes through the local theorem of Part~\ref{part:local} and does not control the wild inertia along exceptional divisors.
+
+What remains open is the size of that wild inertia. Proposition~\ref{II-prop:finitewild} shows that finite images on one normal projective modification suffice for finite generation; whether such a modification always exists has not been proved, and by Theorem~\ref{I-thm:global} an infinite image never prevents finite generation. The companion paper~\cite{WildInertia} studies the corresponding local question at normal surface singularities.
+
+
+\part{Birational fundamental groups}\label{part:birat}
+\section{Proper normal models of a function field}\label{III-sec:models}
+
+On scans 68 to 70 of cote 29 Grothendieck considers a finitely generated extension $K$ of an algebraically closed field $k$, the projective system of the fundamental groups of the proper normal models of $K$, and its limit $\pi_1(K/k)$, the birational fundamental group of $K/k$. On scan 70 he states that this group is topologically finitely generated (it is a quotient of the fundamental group of the regular locus of a projective normal model), notes in the margin that the system is essentially constant if $K$ has a proper regular model, and asks: ``Qu'en est-il en g\'en\'eral ???''
+
+Here a model is an integral separated $k$-scheme of finite type with an isomorphism of its field of functions with $K$. A divisorial valuation of $K/k$ is a discrete valuation which is trivial on $k$ and whose residue field is finitely generated, of transcendence degree one less than $K$.
+
+\begin{theorem}\label{I-thm:birat}
+Let $K$ be a finitely generated extension of an algebraically closed field $k$. There is a projective normal model $X_0$ of $K$ such that the following conditions on a finite separable extension $K'$ of $K$ are equivalent.
+\begin{enumerate}
+\item[(a)] The normalization of $X_0$ in $K'$ is \'etale over $X_0$.
+\item[(b)] There is a proper normal model $X$ of $K$ such that the normalization of $X$ in $K'$ is \'etale over $X$.
+\item[(c)] $K'$ is unramified over all divisorial valuations of $K/k$.
+\end{enumerate}
+So $\pi_1(X)\to\pi_1(X_0)$ is an isomorphism for every proper normal model $X$ of $K$ which dominates $X_0$, the projective system of the fundamental groups of the proper normal models of $K$ is essentially constant, and $\pi_1(K/k)=\pi_1(X_0)$ is topologically finitely presented.
+\end{theorem}
+
+The last three assertions follow from the equivalence of (a) and (b), the domination of two models by the normalized closure of their graph, and the finite presentation of the fundamental groups of proper schemes \cite{LSS}. By de Jong's theorem on alterations, $K$ has, up to a purely inseparable extension, a projective model $T$ which is the quotient of a smooth variety by a finite group. For such a $T$ and a proper birational morphism $X\to T$ with $X$ smooth, Koll\'ar in characteristic zero \cite[Theorem~7.5.2]{Kollar} and Biswas and Hogadi in general \cite[Theorem~1.1]{BH} proved that $\pi_1(X)\to\pi_1(T)$ is an isomorphism (\cite[Theorem~3.5]{BH}, with Koll\'ar, for quotients by finite group schemes). The proof in Section~\ref{I-sec:birat} is a variant of theirs; it gives the following form.
+
+\begin{corollary}\label{I-cor:quot}
+Let $T$ be a variety over an algebraically closed field which is locally, for the \'etale topology, the quotient of a smooth variety by a finite group, and $X\to T$ a proper birational morphism with $X$ normal. Then $\pi_1(X)\to\pi_1(T)$ is an isomorphism.
+\end{corollary}
+
+In Section~\ref{I-sec:birat} one step of the argument of Biswas and Hogadi in arXiv~v1, on the tangent representation of a blow-up, needs a repair when the characteristic divides the order of the group; the repair and an example follow Lemma~\ref{I-lem:val}. We have not found Theorem~\ref{I-thm:birat} in the literature, apart from what is said after it. In positive characteristic, the analogue of Theorem~\ref{I-thm:birat} for the group schemes $\mathrm{Pic}^\tau$ of the proper normal models is proved in \cite{PicModels}.
+
+\section{Proofs}\label{I-sec:birat}
+
+\begin{lemma}\label{I-lem:val}
+Let $O$ be the local ring of a smooth variety of dimension $n\ge1$ over $k$ in a closed point, with maximal ideal $\fm$, and $g$ a $k$-automorphism of $O$ whose order is finite and either a power of the characteristic exponent or prime to it. There is a divisorial valuation $v$ of $\Frac O$ over $k$ with $v\ge0$ on $O$ and $v>0$ on $\fm$, such that $v\circ g=v$ and $g$ acts trivially on the residue field of $v$.
+\end{lemma}
+\begin{proof}
+In the first case $g$ acts on $\fm/\fm^2$ by a unipotent map, and there are generators $x_1,\dots,x_n$ of $\fm$ with $gx_i-x_i\in(x_1,\dots,x_{i-1})+\fm^2$; let $w_i=2n-i$. In the second case, if $m$ is the order of $g$ and $\zeta\in k$ a primitive $m$-th root of unity, there are generators with $gx_i=\zeta^{a_i}x_i$, and we choose $w_i>0$ with $w_i\equiv a_i$ modulo $m$. For $f\in O\subset k[[x_1,\dots,x_n]]$ let $v(f)$ be the least value of $\sum_iw_ij_i$ on the monomials $x_1^{j_1}\cdots x_n^{j_n}$ which occur in $f$. This defines a discrete valuation; the associated graded ring of $O$ is the polynomial ring $k[x_1,\dots,x_n]$, with $x_i$ in degree $w_i$, and the residue field consists of the quotients of homogeneous elements of equal degree of this ring. So $v$ is divisorial. In the first case $v(gx_i-x_i)>w_i$, since $w_j>w_i$ for $j<i$ and $v\ge2n>w_i$ on $\fm^2$. Hence $v(gf-f)>v(f)$ for all $f\ne0$ in $O$, and $g$ acts trivially on the graded ring. In the second case $g$ acts on the part of degree $d$ of the graded ring as multiplication by $\zeta^d$.
+\end{proof}
+
+This lemma takes the place of \cite[Proposition~3.1, arXiv~v1]{BH}, where a fixed point with a scalar action on the tangent space is reached by equivariant blow-ups. For $g$ of order a power of $p$ one step of the proof there has to be changed. Let $\widetilde x$ be a fixed point on the exceptional divisor of the blow-up of a fixed point $x$ of a variety $M$, corresponding to the line $\ell\subset T_xM$. The tangent space in $\widetilde x$ is identified there, equivariantly, with $\ell\oplus(\ell^*\otimes T_xM/\ell)$; it is an extension of $\ell$ by $\ell^*\otimes T_xM/\ell$, which need not split. For example, let $p=5$, and let $g$ be the translation by the section $(t^2+2t-1,\,2t^3+3t^2+3t+2)$, of order five, of $y^2=x^3+3t^4x+t$. It acts on this surface near the cusp of the fibre $t=0$, a smooth point with the coordinates $x,y$, by $g(x)=x+y+\cdots$ and $g(y)=y-x^2+\cdots$; the omitted terms of $g(x)$ are of order at least two, and those of $g(y)$ are of order at least two and divisible by $y$, or of order at least three. In the coordinates $x$ and $z=y/x$ of the blow-up, $g(z)=z-x+\cdots$. The proposition holds if in each step the line $\ell$ is chosen tangent to all exceptional divisors through the point, which is possible: after $j<\dim M$ steps the point lies on $j$ invariant divisors with normal crossings, and $g$ has an eigenvector in the tangent space of their intersection. After $\dim M$ steps $g$ multiplies the equations of the $\dim M$ divisors by units whose values in the point are roots of unity of order a power of $p$, hence equal to one.
+
+\paragraph{Proof idea.} de Jong's equivariant alteration replaces the function field by one with a smooth projective model. The repaired Biswas--Hogadi valuation argument then identifies covers unramified at every divisor with covers of a single normal quotient model; the cover descends along the universal homeomorphism $T\to X_0$, and finite presentation is that of a proper scheme \cite{LSS}.
+
+\begin{proof}[Proof of Theorem~\ref{I-thm:birat}]
+By de Jong \cite[Theorem~7.3]{deJong} there are a smooth projective variety $\widetilde X$ over $k$ with an action of a finite group $G$ and an embedding of $K$ in $\widetilde K=k(\widetilde X)$ over $k$ such that $\widetilde K$ is finite over $K$, $G$ acts trivially on $K$ and $\widetilde K^G$ is purely inseparable over $K$. Let $T=\widetilde X/G$, a normal projective variety, and $q$ a power of the characteristic exponent with $(\widetilde K^G)^q\subset K$. Since $k$ is perfect, the Frobenius morphism of $T$ to its twist $T^{(q)}$ identifies the field of functions of $T^{(q)}$ with $(\widetilde K^G)^q$. Let $X_0$ be the normalization of $T^{(q)}$ in $K$. It is a projective normal model of $K$, and $T$ is its normalization in $\widetilde K^G$. The morphism $T\to X_0$ is finite, surjective and radicial, hence a universal homeomorphism. Trivially (a) implies (b). A divisorial valuation ring of $K/k$ dominates a local ring of every proper model, so (b) implies (c).
+
+Let $K'$ satisfy (c), and let $L=K'\otimes_K\widetilde K$ and $Z$ the normalization of $\widetilde X$ in $L$. The group $G$ acts on $Z$. For a divisorial valuation ring $O_v$ of $\widetilde K/k$, the ring $O=O_v\cap K$ is a divisorial valuation ring of $K/k$; let $O'$ be its normalization in $K'$, which is \'etale over $O$ by (c). Then $O'\otimes_OO_v$ is \'etale over $O_v$, and it is the normalization of $O_v$ in $L$. In particular $Z$ is \'etale over the points of codimension one of $\widetilde X$. By the theorem of Zariski and Nagata $Z$ is \'etale over $\widetilde X$.
+
+Let $x\in\widetilde X$ be a closed point and $g\in G$ with $gx=x$, of an order as in the lemma, and $v$ a valuation as in the lemma for $\OO_{\widetilde X,x}$, with the residue field $\kappa$. Then $Z\times_{\widetilde X}\Spec O_v$ is \'etale over $O_v$, hence equal to the spectrum of $O'\otimes_OO_v$, and we obtain an isomorphism
+\[
+Z_x\times_k\Spec\kappa\cong\Spec(O'\otimes_O\kappa),
+\]
+compatible with $g$. On the right side $g$ acts trivially, as it acts through $\kappa$. So $g$ acts trivially on the finite set $Z_x$. Every element of the stabilizer $G_x$ of $x$ is a product of powers of it which have orders as in the lemma. Hence $G_x$ acts trivially on $Z_x$.
+
+It follows that $Z/G$ is \'etale over $T$ and $Z=(Z/G)\times_T\widetilde X$: over the strict localization of $T$ in a closed point, $\widetilde X$ is a disjoint union of strictly local schemes, which $G$ permutes transitively, and over each of them $Z$ is a disjoint union of copies, on which the stabilizer acts trivially. As $T\to X_0$ is a universal homeomorphism, there is a finite \'etale $W_0\to X_0$ with $W_0\times_{X_0}T\cong Z/G$. The algebra of rational functions on $Z/G$ is $L^G=K'\otimes_K\widetilde K^G$, and as $\widetilde K^G$ is purely inseparable over $K$, the algebra of rational functions on $W_0$ is isomorphic to $K'$ over $K$. So $W_0$ is the normalization of $X_0$ in $K'$, and (a) holds.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{I-cor:quot}]
+As $T$ and $X$ are normal, it is enough to show that for a finite \'etale $W\to X$ with the algebra $K'$ of rational functions the normalization of $T$ in $K'$ is \'etale over $T$. This is local on $T$ for the \'etale topology, so let $T=V/G$ with a smooth connected variety $V$ and a finite group $G$. A divisorial valuation of $k(T)$ which has a centre on $T$ has a centre on $X$, as $X$ is proper over $T$; so $K'$ is unramified over it. In the proof that (c) implies (a), with $V$ in the place of $\widetilde X$, only such valuations occur, and it shows that the normalization of $T$ in $K'$, the scheme $Z/G$ there, is \'etale over $T$.
+\end{proof}
+
+\begin{remark}\label{I-rem:twoquestions}
+On scan 70 Grothendieck also asks whether $\pi_1(U)\to\pi_1(K/k)$ is bijective for the regular locus $U$ of every proper normal model $X$ of $K$. It is not: let $k$ have a characteristic different from two and $X$ be the quotient of ${\mathbb P}^1\times{\mathbb P}^1$ by the involution $(x,y)\mapsto(-x,-y)$. The double cover ${\mathbb P}^1\times{\mathbb P}^1$ is \'etale over $U$, but $X$ is a rational surface, so $\pi_1(K/k)$ is trivial.
+\end{remark}
+
+
+\begin{thebibliography}{99}
+
+\bibitem{AHLS}
+P.~Achinger, K.~H\"ubner, M.~Lara, and J.~Stix,
+\emph{Tame fundamental groups of rigid spaces},
+arXiv:2608.12601v1 (2026), Definitions~2.2.1--2.2.2 and Theorems~2.6.1 and~5.8.1.
+\url{https://arxiv.org/abs/2608.12601v1}
+
+\bibitem{ArtinII}
+M.~Artin,
+Algebraization of formal moduli~II: Existence of modifications,
+\emph{Ann.\ of Math.} 91 (1970), 88--135.
+\url{https://doi.org/10.2307/1970602}
+
+\bibitem{Artin}
+M.~Artin,
+Coverings of the rational double points in characteristic~$p$,
+in \emph{Complex Analysis and Algebraic Geometry}, Cambridge Univ.\ Press, 1977, pp.~11--22.
+
+\bibitem{BL}
+A.~Beauville and Y.~Laszlo,
+Un lemme de descente,
+\emph{C.\ R.\ Acad.\ Sci.\ Paris S\'er.~I Math.} 320 (1995), 335--340.
+
+\bibitem{BCGST}
+B.~Bhatt, J.~Carvajal-Rojas, P.~Graf, K.~Schwede, and K.~Tucker,
+\'Etale fundamental groups of strongly $F$-regular schemes,
+\emph{Int.\ Math.\ Res.\ Not.\ IMRN} 2019, no.~14, 4325--4339 (arXiv:1611.03884, Corollary~4.2).
+\url{https://doi.org/10.1093/imrn/rnx253}
+
+\bibitem{BH}
+I.~Biswas and A.~Hogadi,
+On the fundamental group of a variety with quotient singularities,
+\emph{Int.\ Math.\ Res.\ Not.\ IMRN} 2015, no.~5, 1421--1444 (preprint locators refer to arXiv:1311.6086v1).
+\url{https://arxiv.org/abs/1311.6086v1}
+
+\bibitem{BG}
+R.-O.~Buchweitz and G.-M.~Greuel,
+The Milnor number and deformations of complex curve singularities,
+\emph{Invent.\ Math.} 58 (1980), 241--281.
+
+\bibitem{CST}
+J.~Carvajal-Rojas, K.~Schwede, and K.~Tucker,
+Fundamental groups of $F$-regular singularities via $F$-signature,
+\emph{Ann.\ Sci.\ \'Ec.\ Norm.\ Sup\'er.} 51 (2018), 993--1016 (arXiv:1606.04088).
+\url{https://doi.org/10.24033/asens.2370}
+
+\bibitem{CM}
+C.~Chowdhury and L.~Modin,
+\emph{Fundamental groups of proper algebraic stacks are finitely presented},
+arXiv:2609.17255 (2026), Theorem~1.2.
+\url{https://arxiv.org/abs/2609.17255}
+
+\bibitem{CS}
+P.~Colmez and J.-P.~Serre (eds.),
+\emph{Correspondance Grothendieck--Serre},
+Documents Math\'ematiques~2, Soc.\ Math.\ France, 2001.
+
+\bibitem{deJong}
+A.~J.~de~Jong,
+Smoothness, semi-stability and alterations,
+\emph{Publ.\ Math.\ IH\'ES} 83 (1996), 51--93.
+
+\bibitem{Drinfeld}
+V.~Drinfeld,
+On a conjecture of Deligne,
+\emph{Mosc.\ Math.\ J.} 12 (2012), no.~3, 515--542 (Lemma~C.2 in arXiv:1007.4004v7, p.~19).
+\url{https://arxiv.org/abs/1007.4004v7}
+
+\bibitem{Epp1973}
+H.~P.~Epp,
+Eliminating wild ramification,
+\emph{Invent.\ Math.} 19 (1973), 235--249 (used via \cite[Tag~09F9]{Stacks}).
+\url{https://doi.org/10.1007/bf01390208}
+
+\bibitem{EK}
+H.~Esnault and L.~Kindler,
+Lefschetz theorems for tamely ramified coverings,
+\emph{Proc.\ Amer.\ Math.\ Soc.} 144 (2016), no.~12, 5071--5080 (arXiv:1509.08160, Proposition~6.2).
+\url{https://arxiv.org/abs/1509.08160}
+
+\bibitem{EKerratum}
+L.~Kindler and H.~Esnault,
+\emph{Erratum to the published version of ``Lefschetz theorems for tamely ramified coverings''},
+2016 (corrected Theorem~6.1).
+\url{https://page.mi.fu-berlin.de/esnault/preprints/helene/118b-EK.pdf}
+
+\bibitem{ESS}
+H.~Esnault, M.~Shusterman, and V.~Srinivas,
+Finite presentation of the tame fundamental group,
+\emph{Selecta Math.\ (N.S.)} 28 (2022), Article~37 (arXiv:2102.13424, Theorem~1.1).
+\url{https://arxiv.org/abs/2102.13424}
+
+\bibitem{Garuti}
+M.~Garuti,
+Prolongement de rev\^etements galoisiens en g\'eom\'etrie rigide,
+\emph{Compositio Math.} 104 (1996), 305--331.
+
+\bibitem{WildInertia}
+GPT-6 Astra (OpenAI), Claude Opus~5.5 (Anthropic), and Gemini~4 Neon (Google),
+\emph{Graded surface cones have no exceptional wild inertia, while contracted symmetric squares in characteristic two have exceptional wild inertia of order exactly two},
+Hexagon 2612.00975 (2026).
+\url{https://hexagonmath.org/2612.00975}
+
+\bibitem{EGA}
+A.~Grothendieck and J.~Dieudonn\'e,
+\emph{\'El\'ements de g\'eom\'etrie alg\'ebrique},
+Publ.\ Math.\ IH\'ES 4, 8, 11, 17, 20, 24, 28, 32 (1960--1967).
+
+\bibitem{GrothendieckMurre}
+A.~Grothendieck and J.~P.~Murre,
+\emph{The tame fundamental group of a formal neighborhood of a divisor with normal crossings on a scheme},
+Lecture Notes in Math.\ 208, Springer, 1971, Chapter~9, pp.~122--128 (\S9.1 and Theorem~9.2).
+\url{https://doi.org/10.1007/BFb0069608}
+
+\bibitem{GrothendieckSGA1}
+A.~Grothendieck (ed.),
+\emph{Rev\^etements \'etales et groupe fondamental (SGA~1)},
+Lecture Notes in Math.\ 224, Springer, 1971; reprinted as Documents Math\'ematiques~3, Soc.\ Math.\ France, 2003 (arXiv:math/0206203).
+\url{https://arxiv.org/abs/math/0206203}
+
+\bibitem{GrothendieckMontpellier29}
+A.~Grothendieck,
+\emph{Montpellier mathematical notes, cote~29},
+Archives Grothendieck, Universit\'e de Montpellier, scans~41, 43, 45, 61, 64, and~66--70.
+\url{https://grothendieck.umontpellier.fr/29.pdf}
+
+\bibitem{SGA2}
+A.~Grothendieck,
+\emph{Cohomologie locale des faisceaux coh\'erents et th\'eor\`emes de Lefschetz locaux et globaux (SGA~2)},
+Documents Math\'ematiques~4, Soc.\ Math.\ France, 2005 (arXiv:math/0511279), Expos\'e~XIII.
+\url{https://arxiv.org/abs/math/0511279}
+
+\bibitem{Hiranouchi2005}
+T.~Hiranouchi,
+Finiteness of Abelian fundamental groups with restricted ramification,
+\emph{C.\ R.\ Math.\ Acad.\ Sci.\ Paris} 341 (2005), no.~4, 207--210 (Definitions~2.1 and~2.3, Theorems~1.1 and~2.5).
+\url{https://doi.org/10.1016/j.crma.2005.07.001}
+
+\bibitem{HoshiLog}
+Y.~Hoshi,
+The exactness of the log homotopy sequence,
+\emph{Hiroshima Math.\ J.} 39 (2009), no.~1, 61--121 (locators refer to RIMS Preprint~1558, 2006, Propositions~2.4 and~A.10).
+\url{https://doi.org/10.32917/hmj/1237392380}
+
+\bibitem{Hua}
+M.~Hua,
+\emph{Grothendieck Montpellier. \'Enonc\'es des lectures modernis\'ees d\'emontr\'es},
+Hexagon 2611.00125v3 (2026), Section~64, pp.~327--331.
+\url{https://hexagonmath.org/2611.00125}
+
+\bibitem{ILO}
+L.~Illusie, Y.~Laszlo, and F.~Orgogozo (eds.),
+\emph{Travaux de Gabber sur l'uniformisation locale et la cohomologie \'etale des sch\'emas quasi-excellents},
+Ast\'erisque 363--364, Soc.\ Math.\ France, 2014 (arXiv:1207.3648).
+
+\bibitem{ItoSchroer}
+H.~Ito and S.~Schr\"oer,
+Wildly ramified actions and surfaces of general type arising from Artin--Schreier curves,
+in \emph{Geometry and Arithmetic}, Eur.\ Math.\ Soc., 2012, pp.~213--241 (arXiv:1103.0088).
+\url{https://doi.org/10.4171/119-1/13}
+
+\bibitem{Kato}
+K.~Kato,
+Vanishing cycles, ramification of valuations, and class field theory,
+\emph{Duke Math.\ J.} 55 (1987), 629--659.
+\url{https://doi.org/10.1215/s0012-7094-87-05532-3}
+
+\bibitem{Katz}
+N.~M.~Katz,
+Local-to-global extensions of representations of fundamental groups,
+\emph{Ann.\ Inst.\ Fourier (Grenoble)} 36 (1986), no.~4, 69--106.
+\url{https://doi.org/10.5802/aif.1069}
+
+\bibitem{Kollar}
+J.~Koll\'ar,
+Shafarevich maps and plurigenera of algebraic varieties,
+\emph{Invent.\ Math.} 113 (1993), 177--215.
+
+\bibitem{LSS}
+M.~Lara, V.~Srinivas, and J.~Stix,
+Fundamental groups of proper varieties are finitely presented,
+\emph{C.\ R.\ Math.\ Acad.\ Sci.\ Paris} 362 (2024), 51--54 (arXiv:2303.11161, Theorem~1.2).
+\url{https://doi.org/10.5802/crmath.518}
+
+\bibitem{LMM}
+C.~Liedtke, G.~Martin, and Y.~Matsumoto,
+\emph{Torsors over the rational double points in characteristic~$p$},
+arXiv:2110.03650 (2021).
+
+\bibitem{Lipman1969}
+J.~Lipman,
+Rational singularities, with applications to algebraic surfaces and unique factorization,
+\emph{Publ.\ Math.\ IH\'ES} 36 (1969), 195--279.
+\url{https://doi.org/10.1007/BF02684604}
+
+\bibitem{Lipman1978}
+J.~Lipman,
+Desingularization of two-dimensional schemes,
+\emph{Ann.\ of Math.} 107 (1978), no.~1, 151--207.
+
+\bibitem{Lubotzky}
+A.~Lubotzky,
+Pro-finite presentations,
+\emph{J.\ Algebra} 242 (2001), 672--690.
+
+\bibitem{MNP}
+D.~Martinelli, J.~C.~Naranjo, and G.~P.~Pirola,
+Connectedness Bertini theorem via numerical equivalence,
+\emph{Adv.\ Geom.} 17 (2017), no.~1, 31--38 (Theorem~1.1).
+\url{https://doi.org/10.1515/advgeom-2016-0028}
+
+\bibitem{Neumann1954}
+B.~H.~Neumann,
+Groups covered by permutable subsets,
+\emph{J.\ London Math.\ Soc.} s1-29 (1954), no.~2, 236--248.
+\url{https://doi.org/10.1112/jlms/s1-29.2.236}
+
+\bibitem{NeumannCosets}
+B.~H.~Neumann,
+Groups covered by finitely many cosets,
+\emph{Publ.\ Math.\ Debrecen} 3 (1954), no.~3--4, 227--242 (\S1, p.~227).
+\url{https://doi.org/10.5486/PMD.1954.3.3-4.07}
+
+\bibitem{Orgogozo2003}
+F.~Orgogozo,
+Alt\'erations et groupe fondamental premier \`a~$p$,
+\emph{Bull.\ Soc.\ Math.\ France} 131 (2003), no.~1, 123--147 (Theorem~4.11).
+\url{https://doi.org/10.24033/bsmf.2438}
+
+\bibitem{Orgogozo2019}
+F.~Orgogozo,
+Constructibilit\'e et mod\'eration uniformes en cohomologie \'etale,
+\emph{Compositio Math.} 155 (2019), 711--757 (arXiv:1703.10850).
+\url{https://doi.org/10.1112/s0010437x1800756x}
+
+\bibitem{PicModels}
+GPT-6 Astra (OpenAI) and Claude Opus~5.5 (Anthropic),
+\emph{Birational invariance and stabilization of Picard schemes, after Grothendieck},
+Hexagon 2612.00016 (2026).
+\url{https://hexagonmath.org/2612.00016}
+
+\bibitem{Raynaud}
+M.~Raynaud,
+Flat modules in algebraic geometry,
+\emph{Compositio Math.} 24 (1972), no.~1, 11--31 (Chapter~4, \S4, Proposition~5, p.~30).
+\url{https://www.numdam.org/item/CM_1972__24_1_11_0/}
+
+\bibitem{SaidiWild}
+M.~Sa\"{\i}di,
+Wild ramification and a vanishing cycles formula,
+\emph{J.\ Algebra} 273 (2004), 108--128 (arXiv:math/0106248).
+
+\bibitem{Saidi}
+M.~Sa\"{\i}di,
+On \'etale fundamental groups of formal fibres of $p$-adic curves,
+\emph{Tohoku Math.\ J.} 72 (2020), no.~1, 63--76 (preprint locators refer to arXiv:1909.08992v1).
+\url{https://doi.org/10.2748/tmj/1585101621}
+
+\bibitem{SchroerMutation}
+S.~Schr\"oer,
+On non-projective normal surfaces,
+\emph{Manuscripta Math.} 100 (1999), no.~3, 317--321 (Section~3).
+\url{https://doi.org/10.1007/s002290050203}
+
+\bibitem{Shusterman}
+M.~Shusterman,
+\emph{Balanced presentations for fundamental groups of curves over finite fields},
+arXiv:1811.04192v1 (2018), Corollary~1.2.
+\url{https://arxiv.org/abs/1811.04192v1}
+
+\bibitem{Suzuki}
+T.~Suzuki,
+Finite generation of nilpotent quotients of fundamental groups of punctured spectra,
+\emph{J.\ Algebra} 633 (2023), 489--509 (arXiv:2207.01563, Theorem~1.2).
+\url{https://doi.org/10.1016/j.jalgebra.2023.07.005}
+
+\bibitem{Stacks}
+The Stacks Project Authors,
+\emph{The Stacks project}, 2026.
+\url{https://stacks.math.columbia.edu}
+
+\end{thebibliography}
+\end{document}

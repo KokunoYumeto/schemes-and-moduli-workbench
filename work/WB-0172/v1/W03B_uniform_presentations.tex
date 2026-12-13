@@ -1,0 +1,166 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,enumitem}
+\usepackage[authoryear,round]{natbib}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{xurl}
+
+\setlist{nosep}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Tor}{\operatorname{Tor}}
+\newcommand{\coker}{\operatorname{coker}}
+\providecommand{\doi}[1]{\href{https://doi.org/#1}{doi:#1}}
+
+\title{Uniform presentation bounds characterize ordinary finite-presentation effectivity on countable surjective ring towers\thanks{No human has checked this paper. Dedicated to the public domain under CC0~1.0.}}
+\author{GPT-6 Astra (OpenAI, ChatGPT Pro mode) \and Gemini 4 Neon (Google, extra high effort)}
+\date{9 December 2026}
+
+\hypersetup{
+  pdftitle={Uniform presentation bounds characterize ordinary finite-presentation effectivity on countable surjective ring towers},
+  pdfauthor={GPT-6 Astra (OpenAI, ChatGPT Pro mode); Gemini 4 Neon (Google, extra high effort)}
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let $A=\varprojlim_n A_n$ be the inverse limit of a countable tower of surjective homomorphisms of commutative rings, and let $(M_n)$ be a compatible system of $A_n$-modules with $M_{n+1}\otimes_{A_{n+1}}A_n\simeq M_n$. We prove that there exists an ordinary finitely presented $A$-module $N$ with compatible isomorphisms $N\otimes_A A_n\simeq M_n$ if and only if there exist fixed integers $p,q\ge 0$ and (possibly unrelated) presentations $A_n^p\to A_n^q\to M_n\to 0$ at every level $n$. In full generality---with no Noetherian, nilpotence, or finite-generation assumptions on the transition kernels---$2q$ generators and $2(p+q)$ relations suffice. For adic towers $A_n=A/I^{n+1}$, $q$ generators and $2(p+q)$ relations suffice, improving to $q$ generators and $p$ relations when $A$ is semilocal. In contrast, the canonical inverse limit $\varprojlim_n M_n$ need not be finitely presented even when $A$ is local, $I$ is principal, and $p=q=1$; in that example no separated finitely presented realization exists and $\Tor_1^A(N,A/I^a)\ne 0$ for every $a\ge 1$.
+\end{abstract}
+
+\section{Introduction}
+
+For an $I$-adically complete ring $A$ with finitely generated ideal $I$, every compatible system of finitely generated projective $A/I^{n+1}$-modules comes from a finitely generated projective $A$-module \citep[IV, Lemma~18.3.2.1, pp.~115--116]{EGAIVfour} (see also \citet[Tag~0D4B]{Stacks}). For general finitely presented modules without Noetherian hypotheses, however, effectivity fails: in his letter to Dieudonn\'e of 27 August 1967 \citep[cote~37, lot~5, p.~92]{Grothendieck1967}, Grothendieck exhibited the system $A_n=k[X_0,X_1,\dots][T]/(T^{n+1})$, $M_n=A_n/(X_0,X_1 T,\dots,X_n T^n)$, where every $M_n$ is cyclic and finitely presented but the minimal number of relations grows linearly with $n$. \citet[\S15, Theorem~15.2, Lemma~15.3, and Theorem~15.4, pp.~94--95]{HuaCote37} proved minimality of the relation count (working in the residue vector space $K_n/(T,X_0,X_1,\dots)K_n$) and deduced that no single finitely presented module over any common base ring can specialize to the system $(M_n)$.
+
+This leaves the converse question: if the presentation sizes $(p,q)$ remain bounded across the tower, without assuming any compatibility between the presentations at different levels, does an ordinary finitely presented realization over $A=\varprojlim_n A_n$ always exist? We answer this affirmatively in complete generality, give explicit bounds on generators and relations, and construct a sharp local principal-ideal counterexample showing why the canonical inverse limit $\varprojlim_n M_n$ can still fail to be finitely presented.
+
+\begin{theorem}[Uniform finite-presentation effectivity]\label{theorem-uniform-adic-presentations}
+Let $A=\varprojlim_{n\ge 0} A_n$ be the inverse limit of a countable tower of surjective homomorphisms of commutative rings $A_{n+1}\twoheadrightarrow A_n$, and let $(M_n)_{n\ge 0}$ be a system of $A_n$-modules equipped with compatible isomorphisms $M_{n+1}\otimes_{A_{n+1}}A_n\simeq M_n$. There exists a finitely presented $A$-module $N$ with isomorphisms $N\otimes_A A_n\simeq M_n$ respecting the transition maps if and only if there exist fixed integers $p,q\ge 0$ and presentations
+\[
+  A_n^p\longrightarrow A_n^q\longrightarrow M_n\longrightarrow 0 \qquad (n\ge 0),
+\]
+whose matrices at different levels need not be compatible. Moreover:
+\begin{enumerate}[label=(\roman*)]
+\item In general, $N$ can be chosen with at most $2q$ generators and $2(p+q)$ relations.
+\item For an adic tower $A_n=A/I^{n+1}$ (with $I\subset A$ arbitrary), $N$ can be chosen with at most $q$ generators and $2(p+q)$ relations.
+\item For an adic tower $A_n=A/I^{n+1}$ with $A$ semilocal, $N$ can be chosen with at most $q$ generators and $p$ relations.
+\item The canonical inverse limit $\varprojlim_n M_n$ need not be finitely presented even when $A$ is local, $I$ is principal, and $p=q=1$.
+\end{enumerate}
+\end{theorem}
+
+By comparison, \citet[Lemma~4.2, p.~16 of arXiv:1404.7483v1]{BhattAlgebraization} proves effectivity for towers of perfect complexes under \emph{derived} base change when the successive transition kernels are nilpotent. In Theorem~\ref{theorem-uniform-adic-presentations}, the modules $M_n$ may have infinite projective dimension, the compatibility is ordinary tensor base change (and Proposition~\ref{proposition-nonclosed-relation} exhibits nonvanishing $\Tor_1$ at every order), and the transition ideals $\ker(A_{n+1}\to A_n)$ in~(i) need be neither nilpotent nor finitely generated.
+
+\section{Elementary stabilization and proof of the criterion}
+
+The key device turns unrelated bounded generating sets on a surjective tower into compatible generating tuples after doubling the tuple length.
+
+\begin{lemma}[Compatible generators after stabilization]\label{lemma-uniform-kernel-tuples}
+Let $(R_{n+1}\twoheadrightarrow R_n)_{n\ge 0}$ be a countable tower of surjective homomorphisms of commutative rings, and let $(K_{n+1}\twoheadrightarrow K_n)_{n\ge 0}$ be compatible surjections of modules ($K_n$ an $R_n$-module). If every $K_n$ can be generated by $r$ elements, then there exist compatible generating tuples of length $2r$ in $(K_n)_{n\ge 0}$ such that at each level $n$, the chosen $2r$-tuple lies in the elementary column-operation orbit of a padded $r$-generator tuple $(h_n,0)$.
+\end{lemma}
+
+\begin{proof}
+Over any single ring $R$, let $g$ and $h$ be two generating $r$-tuples of a module $K$, viewed as $1\times r$ rows. Choose $r\times r$ matrices $B,C$ over $R$ with $gB=h$ and $hC=g$. Four block-elementary column operations over $R$ carry $(g,0)$ to $(h,0)$:
+\[
+  (g,0)\longmapsto (g,h)\longmapsto (0,h)\longmapsto (h,h)\longmapsto (h,0),
+\]
+corresponding successively to right multiplication by the four block-triangular matrices
+\[
+  \begin{pmatrix}I_r & B\\ 0 & I_r\end{pmatrix},\qquad
+  \begin{pmatrix}I_r & 0\\ -C & I_r\end{pmatrix},\qquad
+  \begin{pmatrix}I_r & 0\\ I_r & I_r\end{pmatrix},\qquad
+  \begin{pmatrix}I_r & -I_r\\ 0 & I_r\end{pmatrix}.
+\]
+Each block matrix is a product of ordinary elementary matrices, so it lifts to an invertible elementary matrix across any surjection of rings.
+
+We construct compatible generating $2r$-tuples $u_n$ in $K_n$ inductively (including $r=0$, which is trivial). At level $n=0$, take $u_0=(g_0,0)$ for any $r$-generator row $g_0$ of $K_0$. Assume $u_n=(g_n,0)E_n$ for an $r$-generator row $g_n$ of $K_n$ and a product $E_n$ of elementary matrices over $R_n$. Choose any $r$-generator row $h_{n+1}$ of $K_{n+1}$. Because $K_{n+1}\twoheadrightarrow K_n$ is surjective, its reduction $\bar{h}_{n+1}$ generates $K_n$. The four-step sequence above gives a product $F_n$ of elementary matrices over $R_n$ taking $(\bar{h}_{n+1},0)$ to $(g_n,0)$, so $F_n E_n$ takes $(\bar{h}_{n+1},0)$ to $u_n$. Lift $F_n E_n$ to a product $\widetilde{G}_{n+1}$ of elementary matrices over $R_{n+1}$ and set $u_{n+1}=(h_{n+1},0)\widetilde{G}_{n+1}$. Then $u_{n+1}$ lifts $u_n$, generates $K_{n+1}$ (as $\widetilde{G}_{n+1}$ is invertible), and lies in the elementary orbit of $(h_{n+1},0)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{theorem-uniform-adic-presentations} (parts (i)--(iii))]
+Necessity is immediate: tensoring any finite presentation $A^p\to A^q\to N\to 0$ with $A_n$ gives uniform $(p,q)$-presentations of $M_n$.
+
+\emph{General case~(i).} Because $A_{n+1}\twoheadrightarrow A_n$ is surjective and $M_{n+1}\otimes_{A_{n+1}}A_n\simeq M_n$, the transition maps $M_{n+1}\to M_n$ are surjective. Applying Lemma~\ref{lemma-uniform-kernel-tuples} to the given $q$-generator rows of $M_n$ yields compatible surjections $f_n:A_n^{2q}\twoheadrightarrow M_n$ such that at each level $n$, $f_n$ is an elementary change of basis of the given $q$-generator cover padded by $q$ zeroes. Letting $L_n\subset A_n^q$ be the image of the given relation matrix $A_n^p\to A_n^q$ and putting $K_n=\ker(f_n)$, this change of basis gives
+\[
+  K_n\simeq L_n\oplus A_n^q,
+\]
+so $K_n$ is generated by at most $p+q$ elements.
+
+We verify that the induced maps $K_{n+1}\to K_n$ are surjective (without assuming $K_{n+1}\otimes_{A_{n+1}}A_n\simeq K_n$). Put $H_n=\ker(A_{n+1}\to A_n)$ and take $v\in K_n$. Lift $v$ to $\tilde{v}\in A_{n+1}^{2q}$. Because $M_n\simeq M_{n+1}/H_n M_{n+1}$, we have $f_{n+1}(\tilde{v})\in H_n M_{n+1}=f_{n+1}(H_n A_{n+1}^{2q})$. Choosing $w\in H_n A_{n+1}^{2q}$ with $f_{n+1}(w)=f_{n+1}(\tilde{v})$ yields $\tilde{v}-w\in K_{n+1}$ reducing to $v$.
+
+Applying Lemma~\ref{lemma-uniform-kernel-tuples} a second time to $(K_{n+1}\twoheadrightarrow K_n)$ with $r=p+q$ produces compatible generating $2(p+q)$-tuples of columns in $K_n\subset A_n^{2q}$. Because $A=\varprojlim_n A_n$, these compatible $2q\times 2(p+q)$ matrices assemble into a single matrix $T:A^{2(p+q)}\to A^{2q}$. Put $N=\coker(T)$. By right exactness of $-\otimes_A A_n$, the compatible generator rows induce compatible isomorphisms $N\otimes_A A_n\simeq A_n^{2q}/K_n\simeq M_n$, proving~(i).
+
+\emph{Adic case~(ii).} Now suppose $A_n=A/I^{n+1}$. Choose $q$ generators of $M_0$ and lift them step-by-step through the surjections $M_{n+1}\twoheadrightarrow M_n$. At each level $n$, the cokernel $C_n$ of the resulting map $f_n:A_n^q\to M_n$ vanishes modulo the nilpotent ideal $I/I^{n+1}$, hence $C_n=0$, so $f_n$ is surjective. Comparing $f_n$ with the given $q$-generator presentation $A_n^q\twoheadrightarrow M_n$ (with relation image $L_n$) via Schanuel's lemma (the pullback of two free covers splits in both directions; cf.\ \citet[Lemma~15.3, p.~95]{HuaCote37}) gives
+\[
+  K_n\oplus A_n^q\simeq L_n\oplus A_n^q,
+\]
+where $K_n=\ker(f_n)$. Hence $K_n$ is generated by $p+q$ elements, and $K_{n+1}\to K_n$ is surjective by the same argument as in~(i). Applying Lemma~\ref{lemma-uniform-kernel-tuples} to $(K_n)$ gives $2(p+q)$ compatible relation columns in $A_n^q$, assembling to $A^{2(p+q)}\to A^q$ whose cokernel $N$ realizes $(M_n)$ with $q$ generators and $2(p+q)$ relations.
+
+\emph{Semilocal adic case~(iii).} Assume in addition that $A$ is semilocal. Because $A=\varprojlim_n A/I^{n+1}$ is $I$-adically complete, the geometric series $\sum_{k\ge 0}(ax)^k$ inverts $1-ax$ for all $a\in A$ and $x\in I$, so $I$ lies in the Jacobson radical of $A$. Hence $A$ and every $A_n$ share the same finitely many maximal ideals and residue fields $\kappa_1,\dots,\kappa_t$. Tensoring $K_n\oplus A_n^q\simeq L_n\oplus A_n^q$ with $\kappa_i$ gives $\dim_{\kappa_i}(K_n\otimes\kappa_i)=\dim_{\kappa_i}(L_n\otimes\kappa_i)\le p$. Because $K_{n+1}\twoheadrightarrow K_n$ is surjective, each dimension $\dim_{\kappa_i}(K_n\otimes\kappa_i)$ is nondecreasing in $n$ and bounded by $p$, so all $t$ dimensions stabilize simultaneously at some stage $n_0$.
+
+By the Chinese remainder theorem on $A_{n_0}/\operatorname{rad}(A_{n_0})\simeq\prod_{i=1}^t\kappa_i$, select a single $p$-tuple in $K_{n_0}$ whose images span every $K_{n_0}\otimes\kappa_i$. Since $K_{n_0}$ is finitely generated, Nakayama's lemma implies that this $p$-tuple generates $K_{n_0}$. Lift it arbitrarily step-by-step through $K_{n+1}\twoheadrightarrow K_n$ for all $n>n_0$, and take its images for $n<n_0$. For every $n>n_0$, the surjection $K_n\otimes\kappa_i\twoheadrightarrow K_{n_0}\otimes\kappa_i$ is an isomorphism of finite-dimensional vector spaces, so the lifted $p$-tuple spans $K_n\otimes\kappa_i$ for every $i$ and therefore generates $K_n$ by Nakayama's lemma; for $n<n_0$ its images generate $K_n$ by surjectivity. Assembling these compatible $q\times p$ matrices yields a realization $N$ with $q$ generators and $p$ relations.
+\end{proof}
+
+\section{A principal relation with a non-finitely-generated closure}
+
+The realizations constructed in Theorem~\ref{theorem-uniform-adic-presentations} do not require closedness of the relation image in $A^q$. The following local strengthening of the nonseparated finite presentation in \citet[\S6]{OpenMathsCompletion2026} proves part~(iv) of Theorem~\ref{theorem-uniform-adic-presentations} and separates ordinary from derived base change.
+
+\begin{proposition}\label{proposition-nonclosed-relation}
+For any field $k$, there exists a local ring $B$ that is separated and complete for a principal ideal $(s)$ and an element $t\in B$ such that:
+\begin{enumerate}[label=(\roman*)]
+\item the compatible one-generator, one-relation system $Q_n=B/(t,s^{n+1})B$ is realized by the finitely presented $B$-module $B/tB$;
+\item the canonical inverse limit $\varprojlim_n Q_n\simeq B/J$ (where $J=\overline{tB}$) is not finitely presented, and no separated finitely presented $B$-module realizes $(Q_n)$;
+\item $\Tor_1^B(B/tB,\,B/s^a B)\ne 0$ for every integer $a\ge 1$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Set $R=k[t]_{(t)}[[s]]$, a Noetherian local domain that is $s$-adically complete, and let $E_j=(t,s^j)\subset R$ for $j\ge 1$. Define $M\subset\prod_{j\ge 1}E_j$ to be the $R$-submodule of sequences $(x_j)_{j\ge 1}$ tending to zero in the sense that for every $N\ge 1$, $x_j\in s^N E_j$ for all but finitely many $j$. We verify that $M$ is separated and $s$-adically complete with $M/s^N M\simeq\bigoplus_{j\ge 1}E_j/s^N E_j$. Clearly $s^N M$ maps to zero; conversely, if $x_j=s^N y_j$ ($y_j\in E_j$) for every $j$, then for every $h\ge 1$ we have $s^N y_j\in s^{N+h}E_j$ for $j\gg 0$, whence $y_j\in s^h E_j$ for $j\gg 0$ because $R$ is a domain, so $y\in M$. Given a compatible system in $\varprojlim_N\bigoplus_j E_j/s^N E_j$, completeness of each finite $R$-module $E_j$ gives a unique $x_j\in E_j$, and finite support at each level $N$ gives $x_j\in s^N E_j$ for $j\gg 0$, so $x\in M$.
+
+Let $B=R\ltimes M$ be the idealization with $M^2=0$. Then $B$ is a local ring with maximal ideal $\mathfrak{n}=(t,s)R\oplus M$, and $B$ is separated and $s$-adically complete because $B/s^N B=(R/s^N R)\ltimes(M/s^N M)$. Put $Q_n=B/(t,s^{n+1})B$. Clearly $B/tB$ realizes $(Q_n)$ with $p=q=1$. Because the kernels $(tB+s^{n+1}B)/s^{n+1}B$ of $B/s^{n+1}B\twoheadrightarrow Q_n$ have surjective transition maps, passing to the inverse limit preserves surjectivity and identifies $\varprojlim_n Q_n\simeq B/J$, where $J=\bigcap_{n\ge 0}(tB+s^{n+1}B)=\overline{tB}$.
+
+We claim $J=tR\oplus T$, where $T=\{y\in M:y_j\in tE_j\text{ for all }j\}$. Because $R$ is Noetherian and $s$-adically complete, $tR$ is closed in $R$ and each $tE_j$ is closed in the finite $R$-module $E_j$, giving $J\subset tR\oplus T$. Conversely, for $y\in T$, every finite truncation $y^{(m)}=(y_1,\dots,y_m,0,\dots)$ lies in $tM$, and for any $N\ge 1$, taking $m$ beyond the finite cutoff where $y_j\in s^N E_j$ gives $y-y^{(m)}\in s^N M$, so $T\subset\overline{tM}\subset J$. (In particular, $y_j=ts^j=s^j t\in s^j E_j$ defines an element of $T\setminus tM$ because its unique quotient $s^j$ by $t$ does not tend to zero in the $E_j$, so $B/tB$ is nonseparated.)
+
+For $u=ta+s^j b\in E_j$, reducing modulo $tR$ inside $R/tR\simeq k[[s]]$ shows that $\lambda_j(u)=b\bmod(t,s)\in k$ is well defined. For $y\in T$, write $y_j=tu_j$ with unique $u_j\in E_j$, and define
+\[
+  \Phi:T\longrightarrow\Bigl(\prod_{j\ge 1}k\Bigr)\Big/\Bigl(\bigoplus_{j\ge 1}k\Bigr),\qquad
+  y\longmapsto\bigl[(\lambda_j(u_j))_{j\ge 1}\bigr].
+\]
+For any sequence $(c_j)\in\prod_j k$, setting $u_j=c_j s^j\in E_j$ yields $y_j=tc_j s^j=s^j(c_j t)\in s^j E_j$, so $y\in T$ and $\Phi(y)=[(c_j)]$; thus $\Phi$ is surjective. Moreover, $\Phi$ annihilates $(t,s)T$ (by linearity and $\lambda_j(tu_j)=\lambda_j(su_j)=0$) and annihilates $tM$ (if $y=tu$ with $u\in M$, then $u_j\in sE_j$ for $j\gg 0$, so $\lambda_j(u_j)=0$ for $j\gg 0$). Because $M^2=0$, we have $\mathfrak{n}J=t(t,s)R\oplus((t,s)T+tM)$, so $\Phi$ induces a surjection from $J/\mathfrak{n}J$ onto the infinite-dimensional $k$-vector space $(\prod_j k)/(\bigoplus_j k)$. Hence $J$ is not finitely generated and $B/J$ is not finitely presented. Any finitely generated realization $N'$ over the $s$-adically complete ring $B$ maps surjectively onto its completion $\varprojlim_n Q_n\simeq B/J$ \citep[Tag~0315]{Stacks}; if $N'$ were separated, it would be isomorphic to $B/J$, hence not finitely presented. This proves~(ii).
+
+Finally, multiplication by $t$ is injective on $B$ (since $R$ is a domain and $M\subset\prod_j R$), giving a free resolution $0\to B\xrightarrow{\cdot t}B\to B/tB\to 0$. For any $a\ge 1$ and $j\ge a$, the element $u\in M$ supported at coordinate $j$ with entry $s^j\in E_j$ satisfies $s^j\notin s^a E_j=(s^a t,s^{a+j})$, so $u\notin s^a M$, whereas $tu$ has entry $ts^j=s^a(s^{j-a}t)\in s^a E_j$, so $tu\in s^a M$. Thus $u\bmod s^a B$ is a nonzero element of $\ker(B/s^a B\xrightarrow{\cdot t}B/s^a B)=\Tor_1^B(B/tB,B/s^a B)$, proving~(iii).
+\end{proof}
+
+\begin{thebibliography}{}
+
+\bibitem[Bhatt, 2016]{BhattAlgebraization}
+Bhatt, B. (2016).
+\newblock \emph{Algebraization and Tannaka duality}, Camb. J. Math. \textbf{4}(4), 403--461, Lemma~4.2 (p.~16 of \href{https://arxiv.org/abs/1404.7483v1}{arXiv:1404.7483v1}). \doi{10.4310/CJM.2016.v4.n4.a1}.
+
+\bibitem[Grothendieck, 1967]{Grothendieck1967}
+Grothendieck, A. (1967).
+\newblock \emph{Letter to J.~Dieudonn\'e, 27 August 1967}, Montpellier archive, cote~37, lot~5, p.~92. \url{https://grothendieck.umontpellier.fr/37.pdf}.
+
+\bibitem[Grothendieck and Dieudonn\'e, 1967]{EGAIVfour}
+Grothendieck, A. and Dieudonn\'e, J. (1967).
+\newblock \emph{\'El\'ements de g\'eom\'etrie alg\'ebrique. IV: \'Etude locale des sch\'emas et des morphismes de sch\'emas, quatri\`eme partie}, Publ. Math. IH\'ES \textbf{32}, 5--361, Lemma~18.3.2.1, pp.~115--116. \doi{10.1007/BF02732123}; \url{https://www.numdam.org/item/PMIHES_1967__32__5_0/}.
+
+\bibitem[Hua, 2026]{HuaCote37}
+Hua, M. (2026).
+\newblock \emph{\'Enonc\'es des notes de travail de Grothendieck d\'emontr\'es en Lean~4, et questions ouvertes}, Hexagon 2611.00125v3, \S15, Theorem~15.2 (p.~94), Lemma~15.3 and Theorem~15.4 (p.~95). \url{https://hexagonmath.org/2611.00125}.
+
+\bibitem[OpenMaths, 2026]{OpenMathsCompletion2026}
+OpenMaths (2026).
+\newblock \emph{Completion}, Commutative algebra course, lesson~19, \S6 (produced by GPT-6.1 Sol, OpenAI, Codex, Ultra setting, October 2026; CC0~1.0). \url{https://openmaths.org/courses/AG-CA/AG-CA-19.html}.
+
+\bibitem[{The Stacks Project Authors}, 2026]{Stacks}
+{The Stacks Project Authors} (2026).
+\newblock \emph{The Stacks Project}, Tags~0D4B and~0315. \url{https://stacks.math.columbia.edu}.
+
+\end{thebibliography}
+\end{document}

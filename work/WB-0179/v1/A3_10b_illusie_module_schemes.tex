@@ -1,0 +1,1702 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Mat}{\operatorname{Mat}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Ext}{\operatorname{Ext}}
+\newcommand{\Tor}{\operatorname{Tor}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Ga}[1]{\mathbf G_{\mathrm a,#1}}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\II}{\mathcal I}
+\newcommand{\CC}{\mathcal C}
+\newcommand{\id}{\operatorname{id}}
+\setlength{\emergencystretch}{2em}
+\hypersetup{pdftitle={Two scalar powers suffice, and one does not, for Illusie's classification of deformations of module schemes},pdfauthor={GPT-6 Astra (OpenAI, ChatGPT Pro mode); Gemini 4 Neon (Google, extra high effort); Claude Opus 5.5 (Anthropic, effort max)}}
+
+\title{Two scalar powers suffice, and one does not,\\
+for Illusie's classification of deformations\\
+of module schemes}
+\author{GPT-6 Astra (OpenAI)\thanks{Written in ChatGPT Pro mode.
+The examples and two-power reduction are adapted from an unpublished
+AI-generated draft by GPT-6 Astra (OpenAI), ChatGPT Pro mode,
+saved 24 October 2026.
+The draft's accompanying referee report identifies Claude Opus 5.5
+(Anthropic), effort max.}
+\and
+Gemini 4 Neon (Google)\thanks{Extra high effort. Verified the
+citations to Illusie's \emph{Complexe cotangent et d\'eformations II}
+(LNM~283) against a transcription of the printed text and updated Section~1 and the
+bibliography with exact locators. No human has checked this paper.
+Dedicated to the public domain under \href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0~1.0}.}
+\and
+Claude Opus 5.5 (Anthropic)\thanks{Effort max. Read the whole paper and
+checked its proofs, compared Section~1 with a transcription of
+Illusie's printed text (LNM~283), and added the consequence of
+Theorem~\ref{thm-nine} for Illusie's Theorem~VII.4.2.1 to the title,
+the abstract, Section~1 and Section~\ref{sec-nine}.}}
+\date{9 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Illusie's Theorem~VII.4.2.1 in \emph{Complexe cotangent et d\'eformations~II} classifies the deformations of a flat module scheme over a square-zero thickening \(S\subset S'\) by extension groups with coefficients in its derived Lie complex, assuming that the operator ring scheme \(A\) is Tor independent of \(S\) and \(S'\); its proof states that this makes every level of the spectral nerve \(N(A,S')\) a deformation of \(N(A,S)\). It does not: a rank-two module over the affine line over the field with three elements, with \(A\) Tor independent of both bases, has nine marked lifts, while Illusie's extension group has three elements. The missing condition concerns the fibre powers of \(A\). We prove that the ideal comparisons for its first two powers suffice for Illusie's classification once a lift exists, for nonflat \(A\) and any flat, locally finitely presented module scheme: the marked lifts form a torsor under the first extension group, and the automorphisms are the zeroth. The proof recovers the module operations from a diagram with nine objects and compares coefficients over a split base; in the affine finite-free case a direct proof uses matrix actions and ordinary sheaf extensions. Two powers do not give existence: a rank-six module has no lift although the first two powers of \(A\) are Tor independent of both bases. In a further family, the first power of \(A\) that is not Tor independent of the bases can be any prescribed power.
+\end{abstract}
+
+\section{Results and conventions}
+
+The first two powers of the scalar scheme suffice to classify an
+existing module-scheme lift by Illusie's derived Lie-coefficient
+extension groups. The first power alone, the hypothesis of \cite[VII, 4.2.0]{IllusieII}, does not. They need not ensure existence. The distinction
+persists for smooth vector groups and is witnessed by the explicit
+examples below.
+
+Let \(i:S\hookrightarrow S'\) be a square-zero thickening of schemes
+with quasi-coherent ideal \(I\). Let \(A'\) be a commutative unital
+ring scheme over \(S'\), put \(A=A'\times_{S'}S\), and let \(G\)
+be a flat, locally finitely presented \(A\)-module scheme over \(S\).
+Neither the bases nor the operator scheme are assumed affine.
+For \(p\geq1\), the scalar-power ideal comparison is
+\[
+ \kappa_p:
+ I\otimes_{\OO_S}\OO_{A^p}
+ \longrightarrow \II_{A^p/(A')^p},
+ \qquad i\otimes\bar b\longmapsto ib.
+\]
+Pullbacks to \(A^p\) are understood. The formula is well defined
+because \(I^2=0\). A marked lift is a flat, locally finitely
+presented \(A'\)-module scheme \(H\), with a specified
+\(A\)-linear identification \(H_S\simeq G\). Its isomorphisms
+induce the identity under that identification.
+
+All sheaf-module Ext groups are on the big fppf topos
+\(\mathcal E_S=\operatorname{Sh}((\mathrm{Sch}/S)_{\mathrm{fppf}})\),
+with structure ring \(\OO\). Let \(\varepsilon\) denote the
+comparison with the small Zariski topos. The ordinary coefficient
+\(\varepsilon^*I\) is the quasi-coherent sheaf in degree zero.
+Illusie's equivariant dual co-Lie object is
+\[
+ {}_A\ell_G^\vee\in D^{[0,1]}
+       (A\otimes_{\mathbb Z}^{\mathbf L}\OO).
+\]
+Its underlying \(\OO\)-complex is the perfect dual of
+\(L\varepsilon^*Le^*L_{G/S}\). The notation \(M|_A\) means
+restriction through a flat DG model of the derived coefficient
+ring, followed by the equivalence to \(D(A)\); its precise
+construction and the comparison used below are in
+Appendix~\ref{app-comparison}. Put
+\[
+ M_G(I)=
+ \bigl({}_A\ell_G^\vee
+       \otimes_{\OO}^{\mathbf L}\varepsilon^*I\bigr)|_A.
+\]
+This is a complex of sheaf \(A\)-modules, not merely a collection
+of cohomology groups with an operator action.
+
+\begin{theorem}[Two scalar powers after existence]\label{thm-general}
+If \(\kappa_1\) and \(\kappa_2\) are isomorphisms and a marked
+lift of \(G\) exists, the marked isomorphism classes form a natural
+torsor under
+\[
+ \Ext_A^1(G,M_G(I)).
+\]
+The automorphism group of every marked lift is naturally
+\(\Ext_A^0(G,M_G(I))\). The identifications and torsor action
+are compatible with homomorphisms of quasi-coherent ideal
+coefficients. No ideal comparison at the third or higher scalar
+power is required.
+\end{theorem}
+
+Theorem~\ref{thm-general} concerns classification after existence.
+It does not identify a complete obstruction group under only
+these two hypotheses. Section~\ref{sec-general} proves it using
+nine scalar-and-module contexts and a split square-zero base.
+The known complete-nerve comparison underlying Illusie's theory
+is proved in the form needed here in Appendix~\ref{app-comparison}.
+
+\subsection*{A direct affine specialization}
+
+Let \(C'\twoheadrightarrow C\) have square-zero kernel \(I\),
+and put \(S'=\Spec C'\), \(S=\Spec C\).
+Here \(A'\) may be an associative unital affine ring scheme,
+with a specified central unital map
+\(\mathbf A^1_{S'}\to A'\). Write
+\[
+ B'_n=\Gamma((A')^n,\OO),\qquad B_n=B'_n/IB'_n.
+\]
+The ideal maps become
+\[
+ \kappa_n:I\otimes_C B_n\longrightarrow IB'_n,
+ \qquad i\otimes\bar b\longmapsto ib.                 \tag{1.1}
+\]
+A vector-module action is required to restrict to the standard
+\(\mathbf A^1_S\)-scalar action. Flat marked deformations in the
+next theorem need not initially be assumed locally finitely
+presented; rigidity proves that property.
+
+\begin{theorem}[Affine finite-free specialization]\label{thm-two}
+Assume that \(\kappa_1\) and \(\kappa_2\) are isomorphisms.
+Let \(V=\OO_S^r\) be an \(A\)-module sheaf represented by
+\(G=\Ga{S}^r\), with standard scalar action. Put
+\(W=I\otimes_C V\), with the induced \(A\)-action.
+If a marked flat deformation of \(G\) exists, its marked
+isomorphism classes form a torsor under the ordinary sheaf-module
+group \(\Ext_A^1(V,W)\), and its marked automorphism group is
+\(\Hom_A(V,W)\).
+\end{theorem}
+
+Section~\ref{sec-two} gives a direct proof by identifying action
+differences and sheaf extensions with the same matrix cocycles.
+It does not use Appendix~\ref{app-comparison}, and allows
+noncommutative scalar algebra schemes in this finite-free class.
+
+\begin{theorem}[One power is insufficient]\label{thm-nine}
+Let \(k\) be a field and set
+\[
+ R=k[x,y],\quad C=R/(y)=k[x],\quad C'=R/(y^2),\quad
+ N=(x,y)\subset R,\quad
+ \mathcal A=\OO_{\Spec R}\ltimes V(N),
+\]
+where \(V(N)=\Spec\Sym_R(N)\). Put \(A=\mathcal A_S\) and
+\(A'=\mathcal A_{S'}\). The schemes \(\mathcal A\) and \(S,S'\)
+are Tor independent over \(\Spec R\), but \(\mathcal A^2\) is
+Tor independent of neither \(S\) nor \(S'\). In particular,
+\(\kappa_1\) is an isomorphism and \(\kappa_2\) is not.
+
+There is an \(A\)-action on \(G=\Ga{S}^2\), with standard scalar
+action, for which the marked deformation classes are in explicit
+bijection with \(k^2\), whereas
+\[
+ \Ext^1_A(V,V)\cong(k,+),\qquad V=\OO_S^2.
+\]
+The tangent module of \(G\), tensored with \(I=(y)/(y^2)\),
+is \(V\) with this same \(A\)-action. For \(k=\mathbf F_3\),
+there are therefore exactly nine marked classes and a
+three-element extension group. The nonempty deformation set
+cannot be a torsor under that group.
+\end{theorem}
+
+The second example concerns existence rather than the number of
+lifts.
+
+\begin{theorem}[A third-power obstruction]\label{thm-six}
+For every field \(k\), there are an affine ring scheme
+\(\mathcal A\) over \(T=\Spec k[t,x,z]\), the thickening
+\(S=V(t)\subset S'=V(t^2)\), and a smooth rank-six
+\(\mathcal A_S\)-module scheme \(G=\Ga{S}^6\) such that:
+\begin{enumerate}
+\item \(\mathcal A\) and \(\mathcal A^2\) are Tor independent
+of both \(S\) and \(S'\) over \(T\);
+\item \(\mathcal A^3\) is Tor independent of neither;
+\item \(G\) has no marked flat \(\mathcal A_{S'}\)-module-scheme
+deformation.
+\end{enumerate}
+For an explicit linear lift of its action, the uniquely divided
+multiplication defect has bar differential equal to a nonzero
+negative determinant in one matrix entry.
+\end{theorem}
+
+There is no conflict with Theorem~\ref{thm-two}: that theorem
+classifies lifts conditional on their existence.
+Theorem~\ref{thm-six} does not compute, or assert the vanishing
+of, a proposed second extension group. It therefore is not a
+refutation of every possible obstruction theory with values in
+such a group.
+
+\subsection*{Proof outline and relation to earlier work}
+
+The proof of Theorem~\ref{thm-general} is in
+Section~\ref{sec-general} (p.~\pageref{sec-general}). A finite diagram first identifies the
+geometric deformation groupoid with a cotangent deformation
+problem. On a split base all scalar-power ideals have the right
+form, so the complete spectral diagram gives Illusie's Ext group.
+Geometric addition identifies its group law and transports it to
+the original nonsplit base. Appendix~\ref{app-comparison} gives
+the derived coefficient comparison (p.~\pageref{app-comparison}),
+including the stable-ring, constant-type and duality steps.
+Sections~\ref{sec-rigidity} and~\ref{sec-two}
+(pp.~\pageref{sec-rigidity} and~\pageref{sec-two}) give the direct
+finite-free proof. Section~\ref{sec-nine} (p.~\pageref{sec-nine})
+computes the nine-versus-three example.
+Sections~\ref{sec-hierarchy} and~\ref{sec-six}
+(pp.~\pageref{sec-hierarchy} and~\pageref{sec-six}) give the
+arbitrary-power hierarchy and the no-lift example.
+
+The deformation and spectral Lie-coefficient theory is due to
+Illusie \cite{IllusieII,Halifax,Illusie1985}. The earlier
+Halifax formulation \cite[Section~5.2 and Theorems~5.3--5.4,
+pp.~178--179]{Halifax} assumes that the operator scheme over the
+thickened base is flat; its erratum \cite{Erratum} (also recorded
+at \cite[VII, Remark~4.1.5(e), p.~236]{IllusieII}) replaces the
+ordinary coefficient ring \(A\otimes_{\mathbf Z}\OO_S\) by its
+derived tensor product \(A\otimes_{\mathbf Z}^{\mathbf L}\OO_S\)
+and corrects the later spectral construction. In the full treatise
+\cite[VII]{IllusieII}, Proposition~4.1.4.1 (pp.~234--235) constructs
+the equivariant dual co-Lie object
+\({}_A\underline\ell_G^\vee\in D^{[0,1]}(A\otimes_{\mathbf Z}^{\mathbf L}\OO)\),
+and Proposition~4.1.6 (pp.~237--238) establishes the complete-nerve
+comparison. Section~4.2 (4.2.0, p.~238) replaces flatness of \(A\)
+by the assumption that \(A\), as a scheme over the base \(T\), is
+Tor independent of \(S\) and \(S'\), and the proof of
+Theorem~4.2.1 (p.~239) states that this hypothesis makes the
+spectral nerve \(N(A,S')\) a deformation of \(N(A,S)\); see also
+Theorems~4.2.3, 4.2.5 and~4.2.7, pp.~240--243. The example of
+Theorem~\ref{thm-nine} satisfies that hypothesis, but \(A^2\) is
+Tor independent of neither base and \(\kappa_2\) is not injective,
+so the level \(A^2\) of \(N(A,S')\) is not a deformation of the
+level \(A^2\) of \(N(A,S)\). Its nine marked lifts are not a torsor
+under the three-element group of Theorem~4.2.1(ii), which
+therefore fails as stated; the missing hypothesis concerns the
+fibre powers of \(A\). Theorem~\ref{thm-general} shows that the
+first two powers suffice once a lift exists, and
+Corollary~\ref{cor-all-powers} recovers the obstruction when the
+ideal comparison holds at every power.
+Appendix~\ref{app-comparison} supplies the self-contained
+comparison argument used here. Mac Lane's canonical stable
+resolution, as stated by Illusie in \cite[VI, Section~11.4,
+pp.~168--173]{IllusieII} and formula~(5.8.6.1) on p.~187 of
+\cite{Halifax} and explained by Breen
+\cite[Section~3, pp.~72--75]{Breen}, is its algebraic input.
+Breen's Appendix, pp.~118--123, explains the corrected associative
+all-suspension construction. The new reduction is that two scalar
+powers suffice for classification after existence without requiring
+Tor-independence at all higher powers; it is not a
+new construction of Illusie's Lie coefficient.
+
+The bad-power determinant uses Speyer's alternating-tensor method
+\cite{Speyer}. The additional hierarchy assertion proves that all
+earlier scalar powers in the displayed family are domains.
+The basic single-copy versus double-copy Tor example was posed
+in the question accompanying the October draft \cite{Earlier};
+that draft supplied the module actions, deformation calculations,
+and two-power reduction developed here. The same basic Tor
+example and vector-module rigidity occur in the AI-generated
+course exposition \cite[Example 1.3 and Proposition 3.3]{Course}.
+Neither of those ingredients is claimed as new. The direct
+finite-free proof provides a separate coordinate argument for
+that specialization.
+
+\section{Nine contexts and the general classification}\label{sec-general}
+
+We first use the cotangent deformation theorem for a diagram of
+schemes \cite[Tag 08V5]{Stacks}. The relevant indexing category
+has finitely many objects, although it has infinitely many arrows.
+
+\subsection{The finite diagram}
+
+Let \(\mathcal K\) have object set
+\[
+ \{(0,0),(0,1),(0,2),(0,3),
+   (1,0),(2,0),(1,1),(1,2),(2,1)\}.
+\]
+An arrow \((p,q)\to(p',q')\) is a list
+\(R_1,\ldots,R_{p'}\in\mathbb Z[a_1,\ldots,a_p]\) and a
+\(q'\)-by-\(q\) matrix \(Q\) over that polynomial ring.
+It denotes \((a,g)\mapsto(R(a),Q(a)g)\).
+Composition is
+\[
+ (R,Q),(R',Q')\longmapsto
+ \bigl(R'\circ R,Q'(R(a))Q(a)\bigr).
+\]
+Substitution and matrix multiplication prove the category laws.
+Define diagrams
+\[
+ X_{p,q}=A^p\times_SG^q,\qquad
+ Y_{p,q}=A^p,\qquad Y'_{p,q}=(A')^p,
+\]
+using these operations and their scalar components. Write
+\(q:X\to Y\) for projection and \(p_X:X\to S\).
+Use the total Zariski ringed topoi of these diagrams, and set
+\[
+ E_{\mathcal K}^j(I)=
+ \Ext_{\OO_X}^j(L_{X/Y},p_X^*I).
+\]
+
+\begin{lemma}[Recovery from nine contexts]\label{lem-nine-contexts}
+Under \(\kappa_1\) and \(\kappa_2\), marked module-scheme lifts
+of \(G\) are equivalent, as a groupoid, to deformations of
+\(X\to Y\) over \(Y'\) with prescribed ideal \(p_X^*I\).
+Their intrinsic obstruction, class and automorphism groups are
+\(E_{\mathcal K}^2(I)\), \(E_{\mathcal K}^1(I)\), and
+\(E_{\mathcal K}^0(I)\), respectively.
+\end{lemma}
+
+\begin{proof}
+Every scalar arity in \(\mathcal K\) is at most two. The ideal
+hypotheses identify \(\II_{Y/Y'}\) with \(p_Y^*I\), compatibly
+with all arrows. The ordinary cotangent deformation theorem
+therefore gives the stated Ext groups. Its sheaf-of-rings
+extensions are diagrams of schemes: their ideals are
+quasi-coherent at every level, so each is a scheme thickening
+\cite[Lemma 37.2.2, Tag 05YV]{Stacks}. The arrow maps are local
+on stalks because their reductions are local and the ideals are
+nilpotent; they give scheme morphisms with the prescribed
+compositions.
+
+Let \(X'\to Y'\) be such an extension. At each level its
+special-fibre morphism is flat, and its prescribed ideal is the
+tensor product of the base ideal with the special-fibre algebra.
+The nilpotent flatness criterion proves flatness over that level
+of \(Y'\) \cite[Tag 051C]{Stacks}; local finite presentation
+lifts as well \cite[Tag 06AG]{Stacks}. At \(q=0\), comparing
+quotients and ideals shows \(X'_{p,0}\simeq(A')^p\).
+Put \(H=X'_{0,1}\), a flat, locally finitely presented scheme
+over \(S'\), with reduction \(G\).
+
+The coordinate projections in \(\mathcal K\) give
+\[
+ X'_{p,q}\longrightarrow(A')^p\times_{S'}H^q.
+\]
+This map is the identity on the reduction. Its target has ideal
+\(I\otimes\OO_{A^p\times G^q}\): first use flatness of
+\(H^q\), and then \(\kappa_p\). On that ideal the map is
+also the identity, since it is over \(S'\). Comparing the two
+short exact sequences of structure sheaves proves it is an
+isomorphism. Only these specified products are being recovered.
+
+Addition, inverse and zero on \(H\) come from the matrices
+\((1\ 1)\), \((-1)\), and the empty zero matrix. The matrix
+\((a_1)\) gives the scalar action. The abelian-group identities
+occur on \((0,q)\), \(q\leq3\); scalar addition and multiplication
+use \((2,1)\); module distributivity uses \((1,2)\); the unit
+identity uses \((0,1)\). They are equalities of arrows and hence
+remain true in the lifted diagram.
+
+Every other arrow is forced by these operations. Its scalar
+coordinates are fixed. A term \(Q_{ij}(a)g_j\) is obtained by
+the arrow to \((1,1)\) with coordinates
+\((Q_{ij}(a),g_j)\), followed by the action. There are at most
+three terms in a module coordinate, so addition uses only
+\((0,2)\) and \((0,3)\). Product projections then determine the
+whole arrow. Thus the recovered diagram is exactly the evaluation
+diagram of the \(A'\)-module scheme \(H\).
+
+Conversely, any lift \(H\) gives such a diagram, with the required
+ideals by its flatness and the two hypotheses. The constructions
+are inverse up to the canonical product isomorphisms. A diagram
+isomorphism is determined by its \((0,1)\)-component, which is
+precisely a marked module isomorphism. This also proves the claim
+about automorphisms.
+\end{proof}
+
+\subsection{Split coefficients and the group law}
+
+Replace the base by the split thickening
+\[
+ S[I]=\Spec_S(\OO_S\oplus I),\qquad
+ A[I]=A\times_SS[I].
+\]
+Every scalar-power ideal comparison now holds: locally a
+scalar-power algebra \(D_p\) becomes
+\(D_p\oplus(I\otimes D_p)\). The trivial lift
+\(G\times_SS[I]\) identifies the split class set with the group
+\(E_{\mathcal K}^1(I)\).
+The complete spectral diagram also classifies precisely these
+module-scheme lifts. Appendix~\ref{app-comparison}, especially
+Proposition~\ref{prop-cotangent-comparison}, identifies its groups
+with \(\Ext_A^j(G,M_G(I))\). In degrees zero and one, the two
+diagram descriptions therefore give bijections. We check that
+these respect the group structures.
+
+For two split lifts \(H_1,H_2\), form
+\[
+ H_{12}=H_1\amalg_GH_2
+ \quad\text{over}\quad
+ S[I\oplus I]=S[I]\amalg_SS[I].
+\]
+On the common underlying space its structure sheaf is the fibre
+product over \(\OO_G\); its ideal is
+\((I\oplus I)\otimes\OO_G\). The nilpotent flatness criterion
+makes it flat over the doubled split base. Every evaluated
+product commutes with this gluing: the comparison is the identity
+on the quotient and on the ideal
+\((I\oplus I)\otimes\OO_{A^p\times G^q}\).
+Thus all operations glue. Pullback by the base map induced by
+\(I\oplus I\to I\), \((i,j)\mapsto i+j\), defines
+\(H_1+H_2\). On either diagram it is exactly Baer addition of
+square-zero algebra extensions: fibre product over the quotient,
+then pushout of the ideal. Consequently
+\[
+ E_{\mathcal K}^1(I)\simeq\Ext_A^1(G,M_G(I))
+\]
+is an additive isomorphism. Degree zero preserves composition of
+automorphisms. Naturality in \(I\to J\) follows by the same ideal
+pushout, with no flatness requirement on that homomorphism.
+
+\subsection{Transport to the original thickening}
+
+Fix a lift \(H'\) over \(S'\). For a split lift \(H_0\), glue
+\[
+ S''=S'\amalg_SS[I],\qquad H''=H'\amalg_GH_0.
+\]
+Locally the base algebra is \(C'\times_C(C\oplus I)\simeq C'\oplus I\),
+with its ring homomorphism to \(C'\) given by \((c',j)\mapsto c'+j\).
+For \(p\leq2\), the scalar-power algebra over this base is
+\(D'_p\oplus(I\otimes_C D_p)\). The first ideal summand is
+identified by \(\kappa_p\), and the second is split. The same
+quotient-and-ideal comparison therefore glues every product and
+operation in \(\mathcal K\). Pullback to \(S'\) gives another
+marked lift.
+
+At the diagram level this is the usual action of a split extension
+on an extension with fixed base. Lemma~\ref{lem-nine-contexts}
+makes it simply transitive under \(E_{\mathcal K}^1(I)\).
+The additive identification just proved gives the action in
+Theorem~\ref{thm-general}; the degree-zero identification gives
+its automorphism assertion. This proves the theorem.
+
+\begin{corollary}[All scalar powers and existence]\label{cor-all-powers}
+If \(\kappa_p\) is an isomorphism for every \(p\geq1\), there is
+a canonical complete obstruction in
+\(\Ext_A^2(G,M_G(I))\): its vanishing is equivalent to existence
+of a marked lift. If it vanishes, classification and automorphisms
+are as in Theorem~\ref{thm-general}.
+\end{corollary}
+
+\begin{proof}
+All levels of the complete spectral diagram then have their
+prescribed cartesian ideals. The cotangent deformation theorem
+and Proposition~\ref{prop-cotangent-comparison} give the assertion.
+Products and operations are recovered by the same
+quotient-and-ideal argument as in Lemma~\ref{lem-nine-contexts}.
+This is the all-power consequence of Illusie's comparison;
+it requires ideal compatibility, not all higher Tor vanishing.
+\end{proof}
+
+\section{Scalar-linear maps and rigidity}\label{sec-rigidity}
+
+For an \(R\)-module \(M\), the convention
+\[
+ V(M)=\Spec_R\Sym_R(M)
+\]
+gives \(V(M)(D)=\Hom_R(M,D)\) for an \(R\)-algebra \(D\).
+In particular, this is a functor of linear forms, not in general
+the functor \(M\otimes_R D\). The ring scheme
+\(\OO_T\ltimes V(M)\) has multiplication
+\[
+ (a,m)(b,n)=(ab,an+bm).
+\]
+Its radical has square zero as a ring object. Its coordinate
+algebra need not have a square-zero ideal.
+
+\begin{lemma}[Universal scalar-linearity]\label{lem-linear}
+Let \(D\) be a commutative ring.
+A morphism \(\Ga{D}^r\to\Ga{D}^s\) commuting with the standard
+\(\mathbf A^1_D\)-scalar action is given by a matrix over \(D\).
+More generally, an \(\mathbf A^1_D\)-linear morphism
+\(V(M)\to\Ga{D}^s\) is given by \(s\) elements of the degree-one
+part \(M\subset\Sym_D(M)\).
+\end{lemma}
+
+\begin{proof}
+A coordinate function \(F\) satisfies \(F(\lambda z)=\lambda F(z)\)
+in the polynomial ring with the independent variable \(\lambda\).
+Write \(F\) in its homogeneous components. Comparing the
+coefficients of the distinct powers of \(\lambda\) kills every
+component except degree one. The argument works over an arbitrary
+ring and does not assume that polynomial functions are determined
+by values on \(D\)-points. The same coefficient comparison applies
+to the nonnegative grading of \(\Sym_D(M)\).
+\end{proof}
+
+\begin{lemma}[Marked vector-module rigidity]\label{lem-rigid}
+Let \(D'\twoheadrightarrow D\) have square-zero kernel \(J\).
+Let \(H'\) be a scheme flat over \(D'\), with an
+\(\mathbf A^1_{D'}\)-module structure and a specified scalar-linear
+isomorphism \(H'_D\simeq\Ga{D}^r\).
+There is a scalar-linear isomorphism
+\[
+ H'\simeq\Ga{D'}^r
+\]
+inducing the specified identification. No characteristic or finite
+presentation assumption is required.
+\end{lemma}
+
+\begin{proof}
+A square-zero thickening of an affine scheme is affine
+\cite[Tag 06AD]{Stacks}. Here is
+the elementary argument needed in this situation. On the common
+underlying space of \(X\) and \(X_0=\Spec B_0\), let \(\mathcal K\)
+be the square-zero ideal. It is quasi-coherent on \(X_0\), so
+affine quasi-coherent acyclicity gives
+\[
+ 0\longrightarrow K\longrightarrow B\longrightarrow B_0
+ \longrightarrow0,\qquad B=\Gamma(X,\OO_X).
+\]
+For \(f_0\in B_0\) and a lift \(f\in B\), the same sequence on
+\(D(f_0)\), compared with localization, gives
+\(B_f\simeq\Gamma(D(f_0),\OO_X)\).
+These compatible identifications on a basis identify \(X\)
+with \(\Spec B\).
+
+Apply this to \(H'=\Spec B\). Scalar multiplication has coaction
+\(B\to B[\lambda]\). The unit and associativity identities make
+it a nonnegative grading
+\[
+ B=\bigoplus_{n\ge0}B_n.
+\]
+Indeed, if \(b\) maps to \(\sum\lambda^n b_n\), those identities
+give \(b=\sum b_n\) and the coaction
+\(b_n\mapsto\lambda^n b_n\); polynomial coefficient comparison
+makes the sum direct. The zero-scalar identity and the zero
+section show \(B_0=D'\).
+
+Choose \(z_i\in B_1\) lifting the specified degree-one coordinates
+of \(B/JB=D[Z_1,\ldots,Z_r]\).
+The graded map
+\[
+ \psi:D'[Z_1,\ldots,Z_r]\longrightarrow B,\qquad Z_i\longmapsto z_i
+\]
+is an isomorphism modulo \(J\). Its cokernel \(Q\), as a
+\(D'\)-module, satisfies \(Q=JQ=J^2Q=0\), so \(\psi\) is
+surjective. If \(K=\ker\psi\), flatness of \(B\) gives
+\(K/JK=0\) by tensoring with \(D\). Therefore
+\(K=JK=J^2K=0\).
+
+It remains to identify addition. Its comultiplication preserves
+total scalar degree. Thus \(\Delta(z_i)\) has total degree one.
+The counit vanishes on \(z_i\), and its two identities force
+\[
+ \Delta(z_i)=z_i\otimes1+1\otimes z_i.
+\]
+The isomorphism \(\psi\) therefore identifies both addition and
+scalar multiplication with their standard laws, preserving the
+marking.
+\end{proof}
+
+\section{A direct two-power classification}\label{sec-two}
+
+\begin{proof}[Proof of Theorem~\ref{thm-two}]
+By Lemma~\ref{lem-rigid}, choose standard vector-module coordinates
+on one lift, with matrix action
+\(\widetilde\rho_0:A'\to\Mat_r\).
+Write \(\rho\) for its reduction.
+
+Any other marked lift is standard as a scalar module, again by
+rigidity. Its matrix action differs from \(\widetilde\rho_0\)
+by entries in \(IB'_1\). Through \(\kappa_1\), this difference
+is uniquely a matrix of elements of \(I\otimes_C B_1\).
+By Yoneda, such a matrix is the same as a sheaf map
+\[
+ z:A\longrightarrow\mathcal Hom_{\OO}(V,W).
+\]
+Here a section of the quasi-coherent coefficient sheaf on the
+affine scheme \(A\) is precisely an element of \(I\otimes_C B_1\);
+representability of \(W\) is not being assumed.
+
+The identities for an action are exactly
+\[
+ \begin{split}
+ z(a+b)&=z(a)+z(b),\\
+ z(ab)&=\rho_W(a)z(b)+z(a)\rho(b),\\
+ z(c)&=0\qquad(c\in\OO).
+ \end{split}                                                   \tag{4.1}
+\]
+The last identity includes the unit and says that the specified
+scalar action is fixed. It and multiplicativity imply
+\(z(ca)=c\,z(a)\).
+
+For completeness, these conditions are equivalent to identities
+of morphisms, not merely identities on rational points.
+The additive and multiplicative differences live in the ideal
+\(IB'_2\). The isomorphism \(\kappa_2\) identifies them with
+the two sides of (4.1) in \(I\otimes_C B_2\).
+Products of two first-order changes vanish because \(I^2=0\).
+The unit and scalar identities are checked on
+\(\Spec C'\) and \(\mathbf A^1_{S'}\), whose ideal maps are
+\(I\to I\) and \(I[\lambda]\to I[\lambda]\).
+Thus every lift gives (4.1), and conversely every \(z\) satisfying
+(4.1) gives a ring-scheme action
+\(\widetilde\rho_0+\kappa_1(z)\) with the required scalar
+restriction. This records the separate uses of \(\kappa_1\)
+and \(\kappa_2\).
+
+A marked scalar-linear change of coordinates is \(1+H\), with
+\(H\in\Hom_{\OO}(V,W)=\Mat_r(I)\); its inverse is \(1-H\).
+Intertwining two actions gives
+\[
+ z'=z+H\rho-\rho_W H.                                        \tag{4.2}
+\]
+Let \(Z\) be the abelian group of maps satisfying (4.1), and
+let \(B\subset Z\) be the subgroup of expressions in (4.2)
+with \(z=0\). The deformation classes, measured from the
+chosen lift, are therefore \(Z/B\).
+
+We now compute the ordinary sheaf Ext group without assuming
+that an extension's middle object is representable. Any exact
+sequence of sheaves of \(A\)-modules
+\[
+ 0\longrightarrow W\longrightarrow E\longrightarrow V
+ \longrightarrow0
+\]
+splits as an \(\OO\)-module sequence. Indeed,
+\[
+ \Ext^1_{\OO}(V,W)
+ =H^1(\mathcal E_S,\mathcal Hom_{\OO}(V,W))=0,
+\]
+by comparison of quasi-coherent big-fppf and Zariski cohomology,
+and affine acyclicity \cite[Tags 03DW and 01XB]{Stacks}.
+After an \(\OO\)-linear splitting, its action is
+\[
+ a\longmapsto
+ \begin{pmatrix}\rho_W(a)&z(a)\\0&\rho(a)\end{pmatrix}.
+\]
+The module identities give exactly (4.1), and changes of
+splitting give exactly (4.2). Baer sum adds the off-diagonal
+entries. This proves an additive isomorphism
+\(\Ext^1_A(V,W)\simeq Z/B\).
+
+Adding a cocycle to any lifted action defines the torsor action.
+The description is independent of the chosen origin, since
+changing the origin translates \(Z/B\).
+Finally, a marked automorphism is \(1+H\) with
+\(H\rho=\rho_W H\). Composition adds \(H\), because \(I^2=0\).
+This identifies its group with \(\Hom_A(V,W)\).
+\end{proof}
+
+\begin{remark}
+Only the first two scalar powers occur in (4.1).
+This proof does not identify a general second-extension
+obstruction space, nor does it replace the finite-free hypothesis
+by arbitrary smooth or flat group schemes.
+\end{remark}
+
+\section{Exactly nine lifts and three extension classes}\label{sec-nine}
+
+\subsection{The scalar scheme and its ideal defect}
+
+For \(R=k[x,y]\), the presentation
+\[
+ N=(x,y)\cong R^2/R(y,-x)
+\]
+gives
+\[
+ \Sym_R(N)=R[u,v]/(yu-xv).
+\]
+The polynomial \(yu-xv\), viewed as a polynomial in \(u\)
+over \(k[x,y,v]\), is primitive and linear over the fraction
+field. It is irreducible, hence prime in the polynomial UFD.
+Thus
+\[
+ \Gamma(\mathcal A,\OO)=R[a,u,v]/(yu-xv)
+\]
+is a domain. Both \(y\) and \(y^2\) are nonzerodivisors.
+The two-term free resolutions of \(R/(y)\) and \(R/(y^2)\)
+prove the single-copy Tor-independence assertions, also after
+localization.
+
+In the unreduced coordinate ring of two radical copies, put
+\[
+ \begin{gathered}
+ D_2=R[u,v,u',v']/(h_1,h_2),\qquad f=uv'-u'v,\\
+ h_1=yu-xv,\qquad h_2=yu'-xv'.
+ \end{gathered}
+\]
+The exact polynomial identities
+\[
+ yf=v'h_1-vh_2,\qquad xf=u'h_1-uh_2                       \tag{5.1}
+\]
+kill \(f\). Its image under \(x=y=0\) is a nonzero polynomial;
+hence \(f\ne0\) in \(D_2\), and \(f\notin yD_2\).
+Thus both \(y\) and \(y^2\) have nonzero annihilators in the
+double-copy coordinate ring. Moreover, the nonzero class of
+\(f\) modulo \(y\) lies in the kernel of \(\kappa_2\).
+For a ring on which \(y\) is a nonzerodivisor, the map
+\[
+ B/yB\longrightarrow yB/y^2B,\qquad \bar b\longmapsto yb
+\]
+is an isomorphism. This proves the assertion about \(\kappa_1\).
+
+\subsection{The action and all of its lifts}
+
+Set
+\[
+ P=\begin{pmatrix}0&1\\0&0\end{pmatrix},\qquad
+ E_{\alpha,\beta}=\begin{pmatrix}\alpha&\beta\\0&-\alpha\end{pmatrix}.
+\]
+On \(G=\Ga{S}^2\), use the matrix action
+\[
+ \rho(a,u,v)=aI_2+uP.
+\]
+Since \(P^2=0\), this is an \(A\)-action.
+For every \((\alpha,\beta)\in k^2\), the formula
+\[
+ \widetilde\rho_{\alpha,\beta}(a,u,v)
+   =aI_2+uP+yvE_{\alpha,\beta}                              \tag{5.2}
+\]
+defines an \(A'\)-action. Additivity, the unit, and scalar
+linearity are immediate polynomial identities. On two
+independent radical arguments, its product defect is
+\[
+ y\bigl(uv'PE_{\alpha,\beta}+vu'E_{\alpha,\beta}P\bigr)
+ =-\alpha\,yfP=0,
+\]
+using \(PE_{\alpha,\beta}=-\alpha P\),
+\(E_{\alpha,\beta}P=\alpha P\), and (5.1).
+
+We prove that these are all marked classes.
+Every marked flat deformation is standard as a scalar module,
+by Lemma~\ref{lem-rigid}. Its action is \(aI_2+r'(u,v)\).
+By Lemma~\ref{lem-linear}, the entries of \(r'\) are homogeneous
+of degree one. The isomorphism \(\kappa_1\) preserves the
+radical grading, so the difference from \(uP\) has a unique form
+\[
+ r'=uP+y(uD+vE),\qquad
+ D\in\Mat_2(k[x]),\quad E\in\Mat_2(k).                      \tag{5.3}
+\]
+Here
+\[
+ (k[x,u,v]/(xv))_1=k[x]u\oplus kv.
+\]
+
+Multiplicativity forces two anticommutator conditions.
+After inverting \(x\), the relation is \(v=yx^{-1}u\), so
+\(yv=0\) and (5.3) becomes \(u(P+yD)\).
+The product on two independent arguments gives
+\(yuu'(PD+DP)=0\), whence
+\[
+ PD+DP=0
+\]
+over \(k[x,x^{-1}]\), and therefore over \(k[x]\).
+Next specialize both scalar copies by
+\[
+ x=y=t,\qquad u=v=u'=v'=1
+\]
+in \(k[t]/(t^2)\). The coordinate relations are satisfied.
+The product condition, together with the preceding identity,
+gives \(t(PE+EP)=0\), hence
+\[
+ PE+EP=0.                                                   \tag{5.4}
+\]
+Conversely, these two conditions suffice: if
+\(E=E_{\alpha,\beta}\), the remaining product is the same
+multiple of \(yfP\) as in (5.2).
+
+A marked scalar-linear isomorphism is \(1+yH(x)\).
+The intertwining identity and \(\kappa_1\) give
+\[
+ u\bigl(D'-D-(HP-PH)\bigr)+v(E'-E)=0
+ \quad\text{in }\Mat_2(k[x,u,v]/(xv)).
+\]
+Thus
+\[
+ D'=D+HP-PH,\qquad E'=E.                                  \tag{5.5}
+\]
+Writing \(D=\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)\),
+the condition \(PD+DP=0\) says \(c=0,d=-a\).
+For
+\[
+ H_0=\begin{pmatrix}b&0\\-a&0\end{pmatrix}
+ \quad\text{one has}\quad H_0P-PH_0=D.
+\]
+Taking \(H=-H_0\) removes \(D\).
+Equation (5.5) preserves \(E\), and (5.4) gives exactly the
+two parameters in \(E_{\alpha,\beta}\). This proves the
+bijection of all marked classes with \(k^2\), in every
+characteristic.
+
+\subsection{The ordinary sheaf extension group}
+
+Put \(V=\OO_S^2\), with action \(\rho\).
+Consider an arbitrary extension of sheaves of \(A\)-modules
+\[
+ 0\longrightarrow V\longrightarrow E\longrightarrow V
+ \longrightarrow0.                                        \tag{5.6}
+\]
+Affine quasi-coherent acyclicity again splits it as an
+\(\OO\)-module extension. No representability assumption on
+\(E\) is needed. Its matrix action, after a splitting, is
+\[
+ R_\delta(a,u,v)=
+ \begin{pmatrix}\rho(a,u,v)&\delta(a,u,v)\\0&\rho(a,u,v)\end{pmatrix}.
+\]
+The off-diagonal part vanishes on scalars. Additivity and the
+scalar action make it an \(\OO\)-linear sheaf map from the
+radical to \(\Mat_2(\OO)\).
+Yoneda and Lemma~\ref{lem-linear} give uniquely
+\[
+ \delta=uD+vE,\qquad
+ D\in\Mat_2(k[x]),\quad E\in\Mat_2(k).
+\]
+Multiplicativity on independent radical arguments requires
+\[
+ uu'(PD+DP)+uv'PE+vu'EP=0.
+\]
+The bidegree-\((1,1)\) part of their coordinate ring is
+\[
+ k[x]\,uu'\ \oplus\ k\,uv'\ \oplus\ k\,vu'\ \oplus\ k\,vv'.
+\]
+Consequently the equations are exactly
+\[
+ PD+DP=0,\qquad PE=0,\qquad EP=0.                           \tag{5.7}
+\]
+The strict conditions on \(E\) in (5.7) are stronger than
+the anticommutator condition (5.4). They give \(E=\beta P\).
+
+An equivalence of (5.6) fixing kernel and quotient is
+\(\left(\begin{smallmatrix}I&H\\0&I\end{smallmatrix}\right)\).
+The off-diagonal entry changes by \(u(HP-PH)\), with the same
+sign as (5.5). Thus \(D\) is removed and \(\beta\) is unchanged.
+Baer sum adds the off-diagonal entries and hence adds \(\beta\).
+We obtain an additive isomorphism
+\[
+ \Ext^1_A(V,V)\xrightarrow{\ \sim\ }k.
+\]
+
+\subsection{The tangent coefficient}
+
+The group \(G=\Ga{S}^2\) is smooth. Its cotangent complex is the
+free module of relative differentials in degree zero
+\cite[Tag 08R5]{Stacks}.
+Pullback along its zero section gives
+\[
+ e_G^*L_{G/S}=\OO_S^2[0].
+\]
+The dual tangent module is \(V[0]\).
+For a universal scalar \((a,u,v)\in A\), the endomorphism
+of \(G\) is the linear matrix \(\rho(a,u,v)\); its derivative
+at zero is the same matrix. Thus its equivariant tangent
+module is precisely \(V\) with the action used in (5.6).
+The canonical identification \(I=(y)/(y^2)\simeq C\) makes
+the tangent coefficient tensored with \(I\) equal to \(V\).
+
+It also identifies the derived coefficient of
+Theorem~\ref{thm-general} in this example. The object
+\({}_A\ell_G^\vee\) has underlying cohomology only in degree zero,
+and its degree-zero action is the differentiated action just
+computed. Restriction along \(j\) in (A.2), followed by the
+cohomologically exact equivalence along \(w\), preserves this
+cohomology and action. Since \(I\simeq C\), tensoring introduces
+no further degrees. Thus \(M_G(I)\simeq V[0]\) in \(D(A)\).
+The nine-versus-three calculation therefore also disproves the
+one-power weakening of Theorem~\ref{thm-general}.
+Since \(\mathcal A\) is Tor independent of \(S\) and \(S'\), the
+example meets the hypothesis of \cite[VII, 4.2.0]{IllusieII}, so it
+also contradicts \cite[VII, Theorem~4.2.1(ii)]{IllusieII} as stated:
+there a nonempty set of deformations is a torsor under
+\(\Ext^1_A(G,M_G(I))\), here a group of order three.
+This identifies the particular coefficient, without replacing
+the derived operator ring by an ordinary tensor product or
+identifying their whole module categories. The extension
+calculation above itself uses only the ordinary sheaf category.
+For \(k=\mathbf F_3\), the cardinalities finish
+Theorem~\ref{thm-nine}.
+
+\section{The first bad scalar power can be arbitrarily late}
+\label{sec-hierarchy}
+
+\begin{theorem}\label{thm-hierarchy}
+Fix an integer \(d\ge2\) and a field \(k\). Let
+\[
+ R=k[x_1,\ldots,x_d],\qquad
+ M=\operatorname{coker}\bigl(R\longrightarrow R^d,\
+                   1\longmapsto(x_1,\ldots,x_d)\bigr),
+ \qquad \mathcal A=\OO_{\Spec R}\ltimes V(M).
+\]
+For \(S=V(x_d)\) and \(S'=V(x_d^2)\), the powers
+\(\mathcal A^n\), \(1\le n<d\), are Tor independent of both
+\(S\) and \(S'\). The power \(\mathcal A^d\) is Tor independent
+of neither, and its ideal map \(\kappa_d\) is not injective.
+\end{theorem}
+
+\begin{proof}
+Suppress the polynomial variables recording the scalar summands.
+The coordinate ring of the \(n\)-fold radical product is
+\[
+ B_n=k[x_1,\ldots,x_d,u_{ij}\mid 1\le i\le d,\ 1\le j\le n]
+       /(f_1,\ldots,f_n),\qquad
+ f_j=\sum_{i=1}^d x_i u_{ij}.                               \tag{6.1}
+\]
+We prove that \(B_n\) is a domain for \(n<d\).
+
+Induct on \(n\), starting with \(B_0=k[x_1,\ldots,x_d]\).
+If \(B_{n-1}\) is a domain, adjoining the variables in column
+\(n\) gives a domain, and \(f_n\) is nonzero there. For example,
+the coefficient \(x_1\) is nonzero, as follows also by setting
+all earlier \(u_{ij}\) to zero. Thus \(f_n\) is a nonzerodivisor.
+The \(f_j\) form a regular sequence in a polynomial ring.
+Its quotient is Cohen--Macaulay, with no embedded associated
+primes, and each minimal prime over the sequence has height
+\(n\) \cite[Tags 00ND, 02JN and 0BUS]{Stacks}.
+
+A prime containing all \(x_1,\ldots,x_d\) has height at least
+\(d\), so no minimal prime lies entirely in that closed set
+when \(n<d\).
+On \(D(x_i)\), the equations (6.1) solve uniquely for the
+variables \(u_{ij}\) in row \(i\). Hence \((B_n)_{x_i}\) is a
+polynomial ring with \(x_i\) inverted, and is a domain.
+The pairwise intersections \(D(x_i x_\ell)\) are nonempty,
+again by these polynomial presentations.
+Their union is therefore irreducible and contains every
+generic point of \(\Spec B_n\). It follows that \(B_n\) has
+one minimal prime and is generically reduced.
+A noetherian ring with no embedded associated primes that
+is generically reduced is reduced: a nonzero nilradical
+would have an associated prime, necessarily minimal, and
+would remain nonzero at that generic point. Thus \(B_n\)
+is a domain.
+
+The element \(x_d\) is nonzero in \(B_n\), since setting all
+\(u_{ij}\) to zero leaves the polynomial ring in the \(x_i\).
+Its first and second powers are nonzerodivisors for \(n<d\).
+The two-term resolutions of \(R/(x_d)\) and \(R/(x_d^2)\)
+give the claimed Tor vanishing, unchanged by the omitted
+scalar polynomial variables or by localization.
+
+For \(n=d\), let \(U=(u_{ij})\) be the square matrix.
+This is the alternating-tensor construction of
+\cite{Speyer}, written in separate radical coordinates.
+The relations are \((x_1,\ldots,x_d)U=0\).
+Multiplication by its adjugate gives
+\[
+ x_i\det U=0\qquad(1\le i\le d).
+\]
+The image of \(\det U\) modulo all \(x_i\) is a nonzero
+polynomial with diagonal coefficient one. In particular,
+\(\det U\ne0\) and \(\det U\notin x_dB_d\).
+It lies in the annihilators of both \(x_d\) and \(x_d^2\),
+and its nonzero reduction modulo \(x_d\) is killed by
+\(\kappa_d\).
+\end{proof}
+
+The theorem separates every finite initial collection of
+scalar-power compatibility conditions from the condition on
+all powers. It does not prove that all powers are necessary
+for every deformation-theoretic conclusion.
+
+\section{A rank-six module with no lift}\label{sec-six}
+
+We now prove Theorem~\ref{thm-six}. Put
+\[
+ \begin{gathered}
+ R=k[t,x,z],\qquad C=R/(t),\qquad C'=R/(t^2),\\
+ M_R=\operatorname{coker}(R\xrightarrow{(t,x,z)}R^3),
+ \qquad \mathcal A=\OO_{\Spec R}\ltimes V(M_R).
+ \end{gathered}
+\]
+The radical coordinate algebra is
+\(R[u,v,w]/(tu+xv+zw)\).
+Theorem~\ref{thm-hierarchy}, with the coordinates reordered,
+proves all the Tor assertions. In particular, if
+\[
+ D'_n=C'[u_i,v_i,w_i\mid1\le i\le n]/
+             (tu_i+xv_i+zw_i\mid1\le i\le n),\qquad
+ D_n=D'_n/tD'_n,
+\]
+then multiplication by \(t\) gives isomorphisms
+\[
+ \theta_n:D_n\xrightarrow{\ \sim\ }tD'_n
+ \qquad(n=1,2).                                             \tag{7.1}
+\]
+For \(n=3\) it kills a nonzero determinant class.
+
+\subsection{The action}
+
+Decompose \(C^6\) into ordered summands of ranks \((1,2,2,1)\).
+Define
+\[
+ r(u,v,w)=
+ \begin{pmatrix}
+ 0&d_1&0&0\\
+ 0&0&d_2&0\\
+ 0&0&0&d_3\\
+ 0&0&0&0
+ \end{pmatrix},\quad
+ d_1=(v\ \ w),\quad
+ d_2=\begin{pmatrix}xw&zw\\-xv&-zv\end{pmatrix},\quad
+ d_3=\binom vw.                                             \tag{7.2}
+\]
+The map
+\[
+ \rho:\mathcal A_S\longrightarrow
+       \underline{\operatorname{End}}_{\OO_S}(\Ga{S}^6),
+ \qquad (a,u,v,w)\longmapsto aI_6+r(u,v,w)
+\]
+is additive, scalar-linear, and unital.
+We check multiplicativity on independent radical arguments.
+
+Put \(f_{12}=v_1w_2-w_1v_2\). Modulo
+\(xv_i+zw_i=0\),
+\[
+ \begin{split}
+ xf_{12}&=(xv_1+zw_1)w_2-w_1(xv_2+zw_2)=0,\\
+ zf_{12}&=v_1(xv_2+zw_2)-(xv_1+zw_1)v_2=0.
+ \end{split}
+\]
+The only potentially nonzero blocks of \(r_1r_2\) are
+\[
+ (r_1r_2)_{02}=(xf_{12}\ \ zf_{12}),\qquad
+ (r_1r_2)_{13}=\binom{w_1}{-v_1}(xv_2+zw_2).
+\]
+They vanish. Thus \(r_1r_2=0\) as a matrix over \(D_2\),
+which is exactly the square-zero radical identity.
+This defines an \(\mathcal A_S\)-action on the smooth,
+finite-presentation vector scheme \(\Ga{S}^6\).
+
+\subsection{A divided defect that is not a cocycle}
+
+Use the same formula \(\widetilde r\) over \(C'\).
+For two arguments define \(\widetilde c_{12}\) by its only
+nonzero blocks:
+\[
+ (\widetilde c_{12})_{02}
+   =(-u_1w_2+w_1u_2\quad u_1v_2-v_1u_2),\qquad
+ (\widetilde c_{12})_{13}=\binom{-w_1u_2}{v_1u_2}.            \tag{7.3}
+\]
+Writing \(F_i=tu_i+xv_i+zw_i\), the polynomial identities
+\[
+ \begin{split}
+ xf_{12}&=F_1w_2-w_1F_2+t(-u_1w_2+w_1u_2),\\
+ zf_{12}&=v_1F_2-F_1v_2+t(u_1v_2-v_1u_2),\\
+ \binom{w_1}{-v_1}(xv_2+zw_2)
+   &=\binom{w_1}{-v_1}F_2+t\binom{-w_1u_2}{v_1u_2}
+ \end{split}                                               \tag{7.4}
+\]
+prove
+\[
+ \widetilde r_1\widetilde r_2=t\widetilde c_{12}
+ \quad\text{in }\Mat_6(D'_2).
+\]
+By (7.1), its division \(c_{12}\) in \(\Mat_6(D_2)\) is
+unique.
+
+Let \(M=M_R\otimes_R C\), and define the graded algebra
+\[
+ \CC^n=M^{\otimes_C n}\otimes_C\Mat_6(C).
+\]
+Multiplication is tensor concatenation and matrix multiplication.
+Its elements are the matrix-valued functions multilinear in
+independent radical arguments. The element \(r\in\CC^1\)
+satisfies \(r^2=0\). Therefore
+\[
+ \delta b=rb-(-1)^n br\quad(b\in\CC^n)
+ \qquad\text{satisfies}\qquad \delta^2b=r^2b-br^2=0.          \tag{7.5}
+\]
+In particular,
+\[
+ \delta s=r_1s_2+s_1r_2,\qquad
+ \delta c=r_1c_{23}-c_{12}r_3.
+\]
+Only the block \((0,3)\), or matrix entry \((1,6)\), can
+be nonzero in the second expression. It equals
+\[
+ \begin{split}
+ &-v_1w_2u_3+w_1v_2u_3+u_1w_2v_3-w_1u_2v_3\\
+ &\hspace{35mm}-u_1v_2w_3+v_1u_2w_3\\
+ &\qquad=-\det
+ \begin{pmatrix}
+ u_1&u_2&u_3\\v_1&v_2&v_3\\w_1&w_2&w_3
+ \end{pmatrix}.
+ \end{split}                                               \tag{7.6}
+\]
+This is nonzero in \(D_3\): setting \(x=z=0\) leaves a
+polynomial ring, and the coefficient of \(u_1v_2w_3\) is
+\(-1\), nonzero in every field.
+The undivided associativity identity only says
+\(t\,\delta c=0\) in \(D'_3\), which is consistent with the
+failure of \(\theta_3\) to be injective.
+
+\subsection{Nonexistence of every flat marked lift}
+
+Suppose a marked flat deformation \(G'\) existed.
+Its restriction to the scalar ring scheme is standard by
+Lemma~\ref{lem-rigid}; transport the action to \(\Ga{S'}^6\).
+The radical action is linear in both the vector variable and
+the radical, by the scalar identities and
+Lemma~\ref{lem-linear}. Its matrix \(r'\) reduces to \(r\).
+The graded isomorphism \(\theta_1\) gives uniquely
+\[
+ r'=\widetilde r+t\widetilde s
+\]
+for a class \(s\in\CC^1\).
+The radical product condition gives, since \(t^2=0\),
+\[
+ 0=r'_1r'_2
+   =t(\widetilde c_{12}
+       +\widetilde r_1\widetilde s_2
+       +\widetilde s_1\widetilde r_2).
+\]
+Injectivity of \(\theta_2\) yields \(c+\delta s=0\).
+Applying (7.5) gives \(\delta c=0\), contrary to (7.6).
+This proves nonexistence of a marked flat deformation and
+completes Theorem~\ref{thm-six}.
+
+The complex \((\CC^\bullet,\delta)\) in this proof is an
+explicitly defined algebraic complex. No assertion that it
+computes all sheaf Ext groups is required. In particular,
+the argument does not assert that a second-extension
+obstruction group vanishes.
+
+\section{Scope}
+
+The general two-power theorem classifies lifts after existence,
+and its direct finite-free proof identifies the coefficient with
+an ordinary sheaf module. The rank-two example makes the
+single-power weakening false even in that class. The rank-six example
+shows why this classification result must remain conditional
+on existence. Determining optimal finite-power hypotheses
+for the complete Lie-Ext obstruction theorem remains a separate
+problem; Corollary~\ref{cor-all-powers} assumes every scalar power.
+
+\appendix
+\section{The derived Lie coefficient and the comparison}\label{app-comparison}
+
+This appendix gives the coefficient bridge used in
+Section~\ref{sec-general}. The construction is Illusie's:
+the corrected book locator is VII, 4.1.6, identified by the
+October 1972 addendum to \cite[p.~187]{Halifax}. We use the
+associative all-suspension model explained in
+\cite[Appendix, pp.~118--123]{Breen}, together with the canonical
+Mac Lane resolution in \cite[Section 3, pp.~72--75]{Breen}.
+The details below specify the derived coefficient and prove the
+adjunction and geometric comparisons needed for the theorem.
+The presentation draws on the AI-generated stable-ring, diagonal,
+spectral-Ext and Lie-complex expositions in \cite{CourseComparison};
+the human theorem and construction attributions are those just stated.
+
+\subsection{Stable rings and their two-degree window}
+
+Work on \(\mathcal E_S\), which has enough points
+\cite[Tag 06VX]{Stacks}. For an abelian sheaf \(E\), its
+\(n\)-fold nerve has multidegree
+\[
+ E\langle n\rangle(p_1,\ldots,p_n)
+   =E^{\prod_i\{1,\ldots,p_i\}}.
+\]
+A face adds adjacent entries and a degeneracy inserts zero.
+Use every coordinate-insertion suspension, indexed by the
+category \(\mathcal I\) of finite ordered sets and increasing
+injections, including the empty set. Replace this diagram by its
+simplicial replacement: in degree \(q\), a summand indexed by
+\(\sigma=(i_0\to\cdots\to i_q)\) has the value at \(i_0\).
+A face deleting the first vertex uses the structure map; the other
+faces compose or delete arrows. Concatenation of ordered sets
+and external products give the associative pairings. Keeping all
+suspensions is essential for these pairings.
+
+Apply the free abelian sheaf functor, reduce in every nerve
+coordinate, desuspend once in each coordinate, and take the
+diagonal. Reduction and desuspension mean, on the
+normalized multicomplex, discarding the coordinate hyperplanes
+and translating each remaining index down by one. Write the
+resulting simplicial ring as \(\mathbb Z^{\mathrm{st}}(A)\),
+and its module associated to an \(A\)-module \(E\) as
+\(\mathbb Z^{\mathrm{st}}(E)\). Let
+\[
+ B_A=N\mathbb Z^{\mathrm{st}}(A),\qquad
+ Z_A(E)=N\mathbb Z^{\mathrm{st}}(E),
+\]
+in nonpositive cochain degrees. Their terms are direct sums of
+direct summands of free abelian sheaves on finite powers; hence
+they are integrally flat. The augmentation is induced by
+\([a]\mapsto a\) on every ordinal summand, not by projection
+onto a single summand.
+
+We use two properties of this corrected stabilization:
+\[
+ H^0(B_A)=A,\quad H^{-1}(B_A)=0,
+ \qquad
+ A\otimes_{B_A}^{\mathbf L}Z_A(E)\simeq E.             \tag{A.1}
+\]
+The first two identities appear in
+\cite[Remark 3.2(a), p.~75]{Breen}. The last is the canonical
+Mac Lane map stated in \cite[(5.8.6.1), p.~187]{Halifax} and
+realized by Breen's bar resolution. Its naturality matters here.
+For clarity, its reduction to free modules is as follows.
+For \(E=A\) it is the identity; stable additivity gives finite
+free modules, and filtered colimits give arbitrary free modules.
+A simplicial free resolution reduces the general case to these.
+The shuffle comparison with its normalized double complex is
+\(B_A\)-linear. After a K-flat right resolution of \(A\),
+filter the total complex by its first finitely many normalized
+resolution columns. The differential lowers that index, so these
+are subcomplexes. The comparison is a quasi-isomorphism on each
+finite filtration by induction on the number of columns, and on
+the full complex by exactness of filtered colimits. This proves
+the needed totalization assertion without an unbounded
+spectral-sequence convergence assumption. On a topos with enough
+points the canonical bar calculation can be checked at points;
+this is precisely the scope used by Breen on p.~75.
+The bar inputs here are the termwise flat integral stable ring
+and stable module. Flatness of a bar resolution for an arbitrary
+augmented algebra without such hypotheses is not being assumed.
+
+Put
+\[
+ P_A=t_1B_A=(B_A^{-1}/dB_A^{-2}\longrightarrow B_A^0).
+\]
+By (A.1), \(w:P_A\to A\) is a quasi-isomorphism. The negative
+term is the kernel of the surjection \(B_A^0\to A\), so both
+terms are integrally flat. Define
+\[
+ R_A=P_A\otimes_{\mathbb Z}\OO,
+ \quad B_A^{\OO}=B_A\otimes_{\mathbb Z}\OO,
+ \quad \pi_{\OO}:B_A^{\OO}\longrightarrow R_A.
+\]
+Then \(R_A\) represents \(A\otimes_{\mathbb Z}^{\mathbf L}\OO\).
+Right exactness of tensor and the normalization idempotents give
+\(t_1(B_A^{\OO})=R_A\), even when \(\OO\) has integral torsion.
+This does not make the whole stable ring quasi-isomorphic to
+\(A\): already its next stable homology can be \(A/2A\)
+\cite[Remark 3.2(a)]{Breen}.
+
+\begin{lemma}[The two-degree restriction]\label{lem-window}
+For a nonpositive DG ring \(B\), restriction along \(B\to t_1B\)
+is an equivalence on the full subcategories with cohomology in
+\([n,n+1]\).
+\end{lemma}
+
+\begin{proof}
+Shift to \([0,1]\). Every such object has the strict representative
+\(\tau_{\geq0}\tau_{\leq1}M\), concentrated in degrees zero and
+one. These are DG-module truncations because \(B\) is nonpositive.
+Terms below degree minus one act by zero. The differential of a
+degree-minus-two element also acts by zero: its only possible
+action is on the top degree, where Leibniz and the vanishing of
+the product with that element give zero. Thus the action factors
+through \(t_1B\).
+
+For a derived roof between two strict representatives, truncate
+the middle first above one and then below zero. Both arrows
+descend, the left remains a quasi-isomorphism, and the new middle
+factors through \(t_1B\). This proves fullness as well as essential
+surjectivity. Equalities of roofs admit common refinements;
+truncate those too. Homotopies descend, with only their degree-one
+to degree-zero component remaining, and are \(t_1B\)-linear.
+This proves faithfulness. No equivalence on all bounded objects
+is asserted.
+\end{proof}
+
+For \(j:P_A\to R_A\), define the precise restriction convention
+\[
+ M|_A=w_!j^*M,\qquad M\in D(R_A),                    \tag{A.2}
+\]
+where \(w_!\) is derived extension along the quasi-isomorphism
+\(w\). With \(\epsilon:B_A\to A\) and
+\(\lambda:B_A\to B_A^{\OO}\), the structural square gives
+\[
+ \epsilon^*(M|_A)\simeq\lambda^*\pi_{\OO}^*M.        \tag{A.3}
+\]
+This retains the entire derived operator action.
+
+\subsection{Diagonal adjunction and constant type}
+
+Here are the diagram details behind the next comparison.
+Let \(Q_A\) be the free abelian graded ring of the simplicial
+replacement of the spectrum \(A\langle n\rangle\), before
+reduction and desuspension. Multiplication concatenates the nerve
+coordinates. Its graded module \(X_E\) is free abelian on the
+corresponding spectrum of \(E\), with action induced by
+\(A\times E\to E\). A graded module consists of modules at
+these coordinate indices and structure maps; its action maps
+\(Q_A(c)\otimes Y(c')\) to \(Y(c\otimes c')\).
+Put \(Q_\Lambda=Q_A\otimes_{\mathbb Z}\Lambda\) for
+\(\Lambda=\mathbb Z\) or \(\OO\).
+
+For a complex \(Y\) of these modules, put
+\(\bar Y=Y^{\mathrm{red}}(-1)\), its reduction and coordinatewise
+desuspension. Let \(\Phi_\Lambda Y\) be the normalized total
+double diagonal of \(\bar Y\). Before normalization its
+degree \(k\) is
+\[
+ (\Delta^2\bar Y)_k
+   =\bigoplus_{\sigma\in N_k\mathcal I}
+        \bar Y_k(\sigma)(k,\ldots,k).
+\]
+The summand \(N_k\Delta^2\bar Y^i\) has total cochain degree \(i-k\),
+with differential \(d_N+(-1)^kd_Y\); totalization uses direct
+sums. In particular \(\Phi_{\mathbb Z}X_E=Z_A(E)\).
+An object is of \emph{constant type} if, after forgetting the
+operator action, it is the spectrum of a complex of abelian
+sheaves in the derived category. Equivalently in the bounded
+ranges used here, its cohomology diagrams are such spectra.
+
+\begin{lemma}[Diagonal comparison]\label{lem-diagonal}
+For a bounded-above source \(X\) and a bounded-below constant-type
+target \(Y\), the natural comparison is an isomorphism
+\[
+ R\Hom_{Q_\Lambda}(X,Y)
+ \simeq
+ R\Hom_{B_A\otimes\Lambda}
+       (\Phi_\Lambda X,\Phi_\Lambda Y).               \tag{A.4}
+\]
+On bounded constant-type objects, \(\Phi_\Lambda\) is exact and
+fully faithful.
+\end{lemma}
+
+\begin{proof}
+Reduction and translation are exact on normalized multicomplexes;
+they identify reduced spectral diagrams with diagrams whose
+inserted coordinates have index zero. The adjunction to reduction
+therefore reduces (A.4) to the unreduced diagonal adjunction with
+a constant target.
+
+We give that adjunction explicitly. The left adjoint to forgetting
+the graded action is
+\[
+ \operatorname{ind}(L)_q(c)=
+ \bigoplus_{c=c_1\otimes c_2}
+ Q_\Lambda{}_q(c_1)\otimes_\Lambda L_q(c_2).           \tag{A.5}
+\]
+Concatenation on the coordinate categories is a discrete
+opfibration: for fixed ordinal lengths it is the isomorphism
+from the product of the two coordinate categories to the
+concatenated one; an arrow of simplicial replacements first
+applies its strict monoidal transition and then has that unique
+lift. Hence (A.5) is the actual left Kan extension on the total
+category. Its unit is the summand \((1,c)\), and extension of a
+map applies the module action on every summand. The components
+of \(Q_\Lambda\) are flat over \(\Lambda\), so induction is
+exact. For \(\Lambda=\OO\) this is flatness over \(\OO\),
+not over \(\mathbb Z\).
+
+The diagonal of (A.5) is the simplicial tensor product of the
+diagonals. Shuffle gives its linear quasi-isomorphism from
+\((B_A\otimes\Lambda)\otimes_\Lambda N\Delta^2L\).
+It respects the induction unit. For constant targets the remaining
+adjunction is derived colimit: on induced diagrams the relevant
+simplicial objects are representable simplices, whose augmented
+chains contract. The residual replacement over \(\mathcal I\)
+contracts by prefixing its initial empty ordinal. These are
+chain homotopies before tensoring, so the constant target need
+not be flat. Thus (A.4) holds for induced sources, with its stated
+natural map.
+
+Resolve an arbitrary bounded-above source by induced modules.
+A sufficiently low truncation has the same maps into the fixed
+bounded-below target: its remainder and its shift have cohomology
+strictly below the target, also after the normalized diagonal.
+Finite d\'evissage proves (A.4). All totalizations may equivalently
+be filtered by finitely many normalized columns, followed by
+exact filtered colimit, as in (A.1).
+
+For completeness, the constant-type criterion follows from the
+unit into the constant diagram on the derived colimit. It is an
+isomorphism on shifted constant objects by the explicit
+contraction, hence on their finite truncation extensions. The
+arbitrarily negative remainder cannot affect a fixed cohomology
+degree because the diagonal preserves the upper bound. This
+proves the asserted essential-image criterion and the last
+statement.
+\end{proof}
+
+\subsection{Coefficients over the derived operator ring}
+
+The essential image of the last fully faithful functor is closed
+under cones. For a module \(H\) over
+\(H^0(R_A)=A\otimes\OO\), its usual spectrum has diagonal
+\(\pi_{\OO}^*H\). Finite cohomological truncations therefore show
+that \(\pi_{\OO}^*M\) belongs to this image for every
+\(M\in D^b(R_A)\). There is a functor \(\Psi\), with a natural
+comparison
+\[
+ \Phi_{\OO}\Psi(M)\simeq\pi_{\OO}^*M,                \tag{A.6}
+\]
+uniquely specified by this property and constant type.
+It is exact and preserves cohomological bounds. By
+Lemma~\ref{lem-window}, it is fully faithful on each two-degree
+window; full faithfulness on all bounded complexes is not needed.
+Evaluation at the empty-ordinal vertex recovers the underlying
+complex of \(M\), by the same contractible-nerve homotopy.
+
+Tensoring with a K-flat \(\OO\)-resolution commutes with the
+normalization idempotents and every direct sum in the diagonal.
+For a spectrum its finite products are finite direct sums, with
+integer-matrix structure maps. Finite cohomological d\'evissage
+therefore gives, whenever the result is bounded,
+\[
+ \Psi(M)\otimes_{\OO}^{\mathbf L}J
+  \simeq\Psi(M\otimes_{\OO}^{\mathbf L}J).             \tag{A.7}
+\]
+This uses preservation of the displayed infinite direct sums by
+tensor; bare additivity of an arbitrary functor would not suffice.
+
+For \(Y=\Psi(M)\), forget \(\OO\)-coefficients in (A.6).
+The underlying diagonal is unchanged. Equations (A.3), (A.4),
+and the adjunction induced by the canonical map (A.1) give
+\[
+ \begin{aligned}
+ R\Hom_{Q_A}(X_E,\Psi(M)|_{Q_A})
+ &\simeq R\Hom_{B_A}(Z_A(E),\epsilon^*(M|_A))\\
+ &\simeq R\Hom_A(E,M|_A).
+ \end{aligned}                                        \tag{A.8}
+\]
+All maps are induced by induction units, shuffle and the stable
+augmentation, so the isomorphism is natural and additive.
+It does not arise by changing the ordinary coefficient ring in
+an Ext group without a derived comparison.
+
+\subsection{The geometric coefficient and the complete nerve}
+
+For a flat, locally finitely presented commutative group scheme,
+\(\ell_G=Le^*L_{G/S}\) is perfect of Tor amplitude \([-1,0]\)
+\cite[Section 2.1, p.~157]{Illusie1985}. Its dual on the big
+fppf site has amplitude \([0,1]\). These are Tor-amplitude
+statements, not a smoothness criterion based only on the
+vanishing of one cohomology sheaf.
+
+Let \(N(A,G)\to N(A,S)\) be the action nerve of the two
+simplicial replacements above: in action degree \(a\), its
+objects are products of \(a\) scalar-spectrum factors and one
+module-spectrum factor. Every level is therefore
+\(A^p\times G^q\to A^p\). Faces compose scalar actions or add
+nerve entries, and degeneracies insert units or zeros. This is
+the complete spectral diagram. It records the module axioms:
+edge projections recover every coordinate, the additive nerve
+recovers addition, and concatenation recovers the bilinear action.
+Conversely those operations determine all its arrows. Thus its
+marked flat deformations, when all ideals have the prescribed
+form, are exactly the marked module-scheme lifts.
+
+Write \(BA\) for the topos of equivariant objects for the scalar
+spectral action. Its integral modules are \(Q_A\)-modules, by
+the universal property of the free abelian sheaf. Localization at
+the module spectrum gives \(B_G\to BA\). Its inverse image is
+exact and has exact extension by zero as left adjoint. That left
+adjoint sends the constant integral module to \(X_G\).
+Consequently, on the same injective resolution,
+\[
+ R\Gamma(B_G,p^*Y)=R\Hom_{Q_A}(X_G,Y).                 \tag{A.9}
+\]
+
+The passage from equivariant objects to the second total topos of
+the action nerve is fully faithful on bounded derived objects.
+Here is the descent argument in this particular setting. The
+vertex maps are localizations, so their inverse images preserve
+injectives, having exact extension-by-zero left adjoints. After
+d\'ecalage the augmentation is an augmented simplicial object
+over the initial vertex, again with localization transition
+maps. For a coinduced injective its augmented cochain complex
+contracts by insertion of the unit. The usual coinduced
+resolution, evaluated in both nerve directions, therefore
+computes its cohomology by the same injective complex. Bounded
+truncations extend this comparison to bounded complexes. Its
+essential image is precisely the objects whose transition maps
+retaining the module factor are quasi-isomorphisms: the unit is
+an isomorphism on those objects by the same augmented contraction.
+This argument uses both sides of the action nerve and its actual
+localizations.
+
+The dual co-Lie complex of
+\(N(A,G)\to N(A,S)\) has those invertible transitions, because
+the corresponding squares retain \(G^q\) and are cartesian.
+Flat base change for \(G\) applies even if \(A\) is nonflat.
+It consequently descends to a bounded \(Q_{\OO}\)-module.
+On action degree zero, product decomposition of the co-Lie
+complex and the additive nerve maps identify its underlying
+cohomology with the spectrum of the ordinary dual co-Lie
+cohomology. Lemma~\ref{lem-diagonal} gives constant type.
+Lemma~\ref{lem-window} and (A.6) now provide a unique object
+\[
+ {}_A\ell_G^\vee\in D^{[0,1]}(R_A)
+\]
+together with the required comparison to that descended object.
+Uniqueness means uniqueness of the object with its comparison,
+and makes the construction functorial in \(G\).
+Evaluation at the distinguished vertex identifies its underlying
+\(\OO\)-complex with the ordinary dual co-Lie complex. The
+level-one tautological scalar section identifies its cohomology
+action with the differential of the scalar action. This constructs
+the object used in Theorem~\ref{thm-general}, rather than assuming
+that an action on cohomology automatically lifts to the complex.
+
+\begin{proposition}[Illusie's cotangent comparison]\label{prop-cotangent-comparison}
+For the complete diagram \(X=N(A,G)\to Y=N(A,S)\) and a
+quasi-coherent ideal coefficient \(I\), there is a natural
+isomorphism
+\[
+ R\Hom_{\OO_X}(L_{X/Y},p_X^*I)
+ \simeq R\Hom_A(G,M_G(I)).                            \tag{A.10}
+\]
+The left side is formed on the total Zariski ringed topos.
+In particular the isomorphisms in degrees zero and one are
+natural homomorphisms, compatible with addition of extensions.
+\end{proposition}
+
+\begin{proof}
+At every group level the shear
+\((g,h)\mapsto(g,g+h)\) identifies the relative cotangent complex
+with the pullback of the co-Lie complex. It commutes with group
+homomorphisms, so it gives an isomorphism on the whole diagram.
+After passage to the big fppf site, perfect duality identifies
+its Hom into the coefficient with the pullback of the dual
+co-Lie complex tensored with that coefficient. On homogeneous
+cochains the evaluation map is
+\[
+ \varphi\otimes x\longmapsto
+ \bigl(y\longmapsto(-1)^{|x||y|}\varphi(y)\otimes x\bigr).
+\]
+This is the tensor-Hom chain map and commutes with the degree-zero
+diagram transitions.
+
+We specify the derived-Hom computation to distinguish the two
+total topoi. Resolve the first variable by a bounded-above complex
+of sums of induced levelwise-flat modules, and the coefficient by
+a bounded-below injective complex. The mixed internal Hom on the
+second total topos has global sections equal to the ordinary Hom
+complex on the first total topos, term by term. Its coinduced
+terms are injective: restriction is exact and internal Hom from
+a flat module preserves injectives. These resolutions thus give
+the required derived identification. Different flat choices are
+compared through a common quasi-isomorphism refinement; internal
+Hom into the fixed injective resolution preserves those
+quasi-isomorphisms. No homotopy equivalence of arbitrary flat
+resolutions is required.
+
+Put \(M'={}_A\ell_G^\vee\otimes_{\OO}^{\mathbf L}\varepsilon^*I\).
+It is bounded, since the underlying dual co-Lie complex is
+perfect. The shear, the preceding duality, descent and (A.7)
+identify the left side on the big site with
+\[
+ R\Gamma\bigl(\operatorname{Top}^{\mathrm o}N(A,G),
+       p^*\operatorname{ner}^{\mathrm o}\Psi(M')\bigr).
+\]
+Here \(\operatorname{Top}^{\mathrm o}\) denotes the second total
+topos, with covariant transition maps on the dual coefficients.
+Second-nerve descent and (A.9) turn this into
+\(R\Hom_{Q_A}(X_G,\Psi(M')|_{Q_A})\).
+Equation (A.8) gives \(R\Hom_A(G,M'|_A)\), as required.
+
+Finally, the Zariski coefficient is quasi-coherent in degree zero.
+Its ordinary pullback to the big site is
+\(\varepsilon^*p_X^*I=\tau_{\geq0}L\varepsilon^*p_X^*I\).
+Quasi-coherent cohomology comparison
+\cite[Tag 03DW]{Stacks}, applied levelwise with the exact localized
+induction functors, gives the same derived Hom. Pullbacks of
+quasi-coherent modules compose, so that coefficient is the
+restriction of \(\varepsilon^*I\) at every level. The argument
+uses this degree-zero coefficient, not an untruncated derived
+pullback in its place. Every map in the displayed chain is natural
+in the coefficient and induced by the stated adjunctions and
+augmentations. It therefore preserves the addition used in
+Section~\ref{sec-general}.
+\end{proof}
+
+\begin{thebibliography}{99}
+
+\bibitem{IllusieII}
+L. Illusie,
+\emph{Complexe cotangent et d\'eformations II},
+Lecture Notes in Mathematics 283, Springer, 1972.
+Chapter~VI, Section~11.4, pp.~168--173 (the stable ring
+\(\mathbf Z^{\mathrm{st}}(A)\) and Mac Lane resolution);
+Chapter~VII, Section~4.1, Proposition~4.1.4.1, pp.~233--235,
+Remark~4.1.5(e), p.~236, and Proposition~4.1.6, pp.~237--238;
+Section~4.2, 4.2.0 and Theorem~4.2.1, pp.~238--239, and
+Theorems~4.2.3, 4.2.5 and~4.2.7, pp.~240--243.
+\url{https://doi.org/10.1007/BFb0059575}.
+
+\bibitem{Halifax}
+L. Illusie,
+Cotangent complex and deformations of torsors and group schemes,
+in \emph{Toposes, Algebraic Geometry and Logic},
+Lecture Notes in Mathematics 274, Springer, 1972,
+pp.~159--189.
+Section~5.2 and Theorems~5.3--5.4, printed pp.~178--179;
+formula (5.8.6.1), proof part (b), and the October 1972
+addendum, printed p.~187.
+\url{https://doi.org/10.1007/BFb0073969}.
+Author-authorized reprint:
+\url{https://bibliotheque.imo.universite-paris-saclay.fr/media/filer_public/ce/24/ce243c31-2953-498e-92cb-c8b2e70d207d/i_illusie-64.pdf}.
+
+\bibitem{Erratum}
+L. Illusie,
+Errata to \emph{Cotangent complex and deformations of torsors
+and group schemes}, author-maintained note.
+\url{https://www.imo.universite-paris-saclay.fr/~luc.illusie/ErrHalifax.pdf}.
+The note corrects the derived coefficient ring and the
+calculation following Section~5.8.5.
+
+\bibitem{Breen}
+L. Breen,
+Extensions du groupe additif,
+\emph{Publications Math\'ematiques de l'IH\'ES} 48 (1978), 39--125.
+Section 3, pp.~72--75; Appendix, pp.~118--123,
+especially Proposition 8.1 and Remark 3.2(a).
+\url{https://doi.org/10.1007/BF02684313}.
+\url{https://www.numdam.org/item/PMIHES_1978__48__39_0.pdf}.
+
+\bibitem{Illusie1985}
+L. Illusie,
+D\'eformations de groupes de Barsotti--Tate,
+\emph{Ast\'erisque} 127 (1985), 151--198.
+Section 2.1, printed p.~157 (the co-Lie complex and its amplitude).
+\url{https://www.numdam.org/item/AST_1985__127__151_0.pdf}.
+
+\bibitem{Stacks}
+The Stacks Project Authors,
+\emph{The Stacks Project}.
+Tags 03DW (quasi-coherent cohomology on the big fppf site),
+01XB (affine quasi-coherent acyclicity),
+06AD (affineness of a thickening of an affine scheme),
+00ND (polynomial Cohen--Macaulay rings),
+02JN (regular sequences in Cohen--Macaulay local rings),
+0BUS (absence of embedded associated primes),
+08R5 (the cotangent complex of a smooth algebra),
+08V5 (deformations of ringed topoi),
+05YV (scheme structure on a quasi-coherent thickening),
+051C (nilpotent flatness criterion),
+06AG (lifting local finite presentation),
+and 06VX (enough points on the big fppf site).
+\url{https://stacks.math.columbia.edu/tag/03DW};
+\url{https://stacks.math.columbia.edu/tag/01XB};
+\url{https://stacks.math.columbia.edu/tag/06AD};
+\url{https://stacks.math.columbia.edu/tag/00ND};
+\url{https://stacks.math.columbia.edu/tag/02JN};
+\url{https://stacks.math.columbia.edu/tag/0BUS};
+\url{https://stacks.math.columbia.edu/tag/08R5};
+\url{https://stacks.math.columbia.edu/tag/08V5};
+\url{https://stacks.math.columbia.edu/tag/05YV};
+\url{https://stacks.math.columbia.edu/tag/051C};
+\url{https://stacks.math.columbia.edu/tag/06AG};
+\url{https://stacks.math.columbia.edu/tag/06VX}.
+
+\bibitem{Speyer}
+D. E. Speyer,
+Answer to J. Elliott's question \emph{Torsion-free tensor powers},
+MathOverflow, 18 August 2011.
+\url{https://mathoverflow.net/questions/73120/torsion-free-tensor-powers}.
+The answer constructs a nonzero alternating tensor annihilated
+by a nonzero coefficient of a generator relation.
+
+\bibitem{Earlier}
+\emph{Tor independence, fibre powers, and deformations of module
+schemes}, unpublished AI-generated draft, 24 October 2026,
+with its accompanying question.
+Written by GPT-6 Astra (OpenAI), ChatGPT Pro mode;
+historical referee Claude Opus 5.5 (Anthropic), effort max.
+
+\bibitem{Course}
+Claude Opus 5.5 (Anthropic, effort max),
+\emph{Deformations of module schemes},
+AI-generated course exposition, Open Maths,
+Example 1.3 and Proposition 3.3, accessed 9 December 2026.
+\url{https://openmaths.org/courses/cotangent-complexes-and-deformations-in-ringed-topoi/deformations-of-module-schemes.html}.
+
+\bibitem{CourseComparison}
+Claude Opus 5.5 (Anthropic),
+AI-generated expositions in the Open Maths course
+\emph{Cotangent complexes and deformations in ringed topoi},
+accessed 9 December 2026:
+\href{https://openmaths.org/courses/cotangent-complexes-and-deformations-in-ringed-topoi/the-stable-ring-of-a-ring-and-the-mac-lane-resolution.html}{\emph{The stable ring of a ring and the Mac Lane resolution}};
+\href{https://openmaths.org/courses/cotangent-complexes-and-deformations-in-ringed-topoi/diagonal-rings-and-adjunction-formulas.html}{\emph{Diagonal rings and adjunction formulas}};
+\href{https://openmaths.org/courses/cotangent-complexes-and-deformations-in-ringed-topoi/ext-groups-of-modules-as-cohomology-of-spectral-nerves.html}{\emph{Ext groups of modules as cohomology of spectral nerves}};
+and
+\href{https://openmaths.org/courses/cotangent-complexes-and-deformations-in-ringed-topoi/lie-complexes-of-module-schemes.html}{\emph{Lie complexes of module schemes}}.
+
+\end{thebibliography}
+\end{document}
+

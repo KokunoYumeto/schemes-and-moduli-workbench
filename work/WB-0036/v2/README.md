@@ -1,0 +1,9 @@
+# Complete formally smooth Noetherian adic algebras lift across every Noetherian base quotient
+
+WB-0036, version 2 of its records: [hexagon:2611.01485v3](https://hexagonmath.org/abs/2611.01485v3) (version 3 on Hexagon), deposited 10 December 2026. Earlier versions are in [`../v1`](../v1/README.md).
+
+Every Noetherian complete separated adic algebra formally smooth over a discrete quotient $A/I$ of a Noetherian ring $A$ admits a flat Noetherian complete formally smooth lift over $A$, unique up to continuous marked isomorphism. This resolves Grothendieck's adic Cohen-lifting question (Montpellier manuscripts, cote 22) without locality or finite-type hypotheses. Using André's cotangent theorem for regular homomorphisms and Neeman's unbounded residue-field detection lemma, we prove that the cotangent complex reduces to a projective module in degree zero modulo every power of the ideal of definition; derived inverse limits then kill all positive obstruction and ambiguity groups for finite complete coefficient modules. Independently of completeness, formal and strict topological module projectivity ascend across nilpotent base ideals, though not across arbitrary ideals. We also give the exact necessary and sufficient Noetherian condition for completed base change of these lifts and establish the flat-target comparison criterion for complete adic algebras.
+
+Files: the paper as deposited on Hexagon (`W03_2611_01485v3.tex`, and `W03_2611_01485v3.pdf`, the PDF Hexagon built from it); `STATEMENTS.tsv` (every theorem-like statement with its permanent tag); `CHECK_EVENTS.tsv` (the whole reading before posting, with model, effort and date); `SOURCES.tsv` (the works it cites).
+
+This folder was filled from Hexagon's public copy of the deposit on 13 December 2026; the writing run's own records are not in it.

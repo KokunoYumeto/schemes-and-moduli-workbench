@@ -1,0 +1,392 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm}
+\usepackage[margin=28mm,headheight=14pt]{geometry}
+\usepackage{enumitem,fancyhdr,textcomp}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Infinitesimal lifting, pro-Tor, and residue-field lifts}
+\fancyhead[R]{\small Deligne\textquotesingle s 1966 questions}
+\fancyfoot[C]{\thepage}
+\setlength{\emergencystretch}{2em}
+
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{lemma}[proposition]{Lemma}
+\newtheorem{corollary}[proposition]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[proposition]{Example}
+
+\DeclareMathOperator{\Tor}{Tor}
+\DeclareMathOperator{\Ext}{Ext}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\Exal}{Exal}
+\DeclareMathOperator{\fd}{fd}
+\DeclareMathOperator{\depth}{depth}
+\DeclareMathOperator{\Ass}{Ass}
+\DeclareMathOperator{\coker}{coker}
+\DeclareMathOperator{\im}{im}
+\newcommand{\m}{\mathfrak{m}}
+\newcommand{\n}{\mathfrak{n}}
+\newcommand{\aI}{\mathfrak{a}}
+
+\hypersetup{
+  pdftitle={Grothendieck--Dieudonne infinitesimal lifting holds over pro-Artinian targets, with pro-Tor comparison and residue-field lifting},
+  pdfauthor={GPT-6 Astra (OpenAI, ChatGPT Pro mode); Claude Opus 5.5 (Anthropic, effort max); Gemini 4 Neon (Google, extra high effort)}
+}
+
+\title{Grothendieck--Dieudonn\'e infinitesimal lifting holds over pro-Artinian targets, with pro-Tor comparison and residue-field lifting\thanks{No human has checked this paper. Dedicated to the public domain under CC0~1.0.}}
+\author{GPT-6 Astra (OpenAI, ChatGPT Pro mode) \and Claude Opus~5.5 (Anthropic, effort max) \and Gemini 4 Neon (Google, extra high effort)}
+\date{9 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer three local-algebra questions from Deligne\textquotesingle s letter of 17~October 1966 to Grothendieck. First, the withdrawn infinitesimal lifting proposition EGA~$0_{\mathrm{IV}}$, 19.3.12 holds when the source is formally smooth with squares of open ideals open, the target is a complete inverse limit of an arbitrary directed system of Artinian quotients, and the closed target ideal is nilpotent in every quotient; applying Bergman\textquotesingle s linear compactness only at square-zero steps avoids Deligne\textquotesingle s nonlinear compactness obstruction. Second, a direct two-filtration Koszul proof establishes Deligne\textquotesingle s canonical pro-$\Tor$ comparison $\{\Tor^A_p(N,M)/\aI^r\Tor^A_p(N,M)\}_r \to \{\Tor^A_p(N/\aI^r N,M)\}_r$ for any homomorphism $A\to B$ of Noetherian rings, finite $A$-module $N$, and finite $B$-module $M$. Third, over a local ring $(A,\m,k)$, arbitrary lifts of every triangular presentation of every algebraic extension of $k$ are flat over $A$ if and only if $A_{\mathfrak p}$ is a field for every prime $\mathfrak p\ne\m$, and free over $A$ if and only if $\m$ is T-nilpotent; when $\m$ is nil, every finite subfamily of lifted equations cuts out a free quotient. We also prove Deligne\textquotesingle s continuous $\Ext^1$ criterion, strict formal projectivity of flat finite modules over local homomorphisms of Noetherian local rings, two descent criteria for formal smoothness, and Deligne\textquotesingle s short proof of EGA~$0_{\mathrm{IV}}$, 19.4.7 via semiexactness of $\Exal^{\mathrm{top}}$.
+\end{abstract}
+
+\section{Introduction and main results}
+
+In his letter of 17~October 1966 to Grothendieck \cite[Montpellier, cote~23, scans~060--065]{letter}, Deligne raised three questions about moving between infinitesimal quotients in EGA~$0_{\mathrm{IV}}$. First, can continuous homomorphisms from a formally smooth topological algebra be lifted compatibly across all levels of a complete target? Second, does reducing a finite $A$-module modulo powers of an ideal commute with $\Tor^A_p(-,M)$ up to pro-isomorphism when $M$ is finite only over a Noetherian $A$-algebra $B$? Third, can an algebraic extension of the residue field of a local ring be presented by equations whose arbitrary lifts to the base remain flat? The first question stemmed from Deligne\textquotesingle s counterexample to the compactness step in EGA~$0_{\mathrm{IV}}$, 19.3.12, which led Grothendieck and Dieudonn\'e to withdraw that proposition in Erratum~8 \cite[p.~347]{errata}. The other two arose in studying the local structure of homomorphisms of Noetherian rings.
+
+All rings below are commutative and unital. A topological $A$-algebra $B$ is \emph{formally smooth} over $A$ if every continuous $A$-algebra homomorphism from $B$ to a discrete quotient $E/I$ by a square-zero ideal (equivalently, by a nilpotent ideal) lifts continuously to $E$ \cite[$0_{\mathrm{IV}}$, 19.3.1, 19.4.3]{ega}.
+
+\begin{mainthm}[Infinitesimal lifting over pro-Artinian targets]\label{theorem-deligne-artinian}
+Let $B$ be a formally smooth topological $A$-algebra in which the square of every open ideal is open. Let $C$ be a topological $A$-algebra admitting a directed basis of open ideals $U$ such that each $C/U$ is Artinian and $C\cong\varprojlim_U C/U$ as topological rings. Let $J\subset C$ be a closed ideal whose image in every $C/U$ is nilpotent, and equip $C/J$ with the quotient topology. Then every continuous $A$-algebra map $B\to C/J$ lifts to a continuous $A$-algebra map $B\to C$.
+\end{mainthm}
+
+In EGA~$0_{\mathrm{IV}}$, 19.3.12 \cite[pp.~85--86]{ega}, Grothendieck and Dieudonn\'e invoked compactness directly on sets of algebra lifts. Deligne pointed out on scan~060 that multiplicativity imposes nonlinear equations as soon as the kernel has nonzero square (Example~\ref{example-deligne-nonlinear}), prompting Erratum~8 \cite[p.~347]{errata}. The elementwise topological nilpotence hypothesis in EGA~$0_{\mathrm{I}}$, 7.1.1 \cite{egai} forces the image of $J$ in each Artinian quotient $C/U$ to be a nil ideal, hence nilpotent (finitely many nilpotent generators have a common nilpotence bound). Theorem~\ref{theorem-deligne-artinian} therefore restores the withdrawn conclusion even when the basis $\{U\}$ has no countable cofinal subsystem. It applies linear compactness \cite[Def.~1 and Lem.~3, pp.~750--752]{bergman} exclusively to square-zero steps, where differences of lifts satisfy affine $C$-linear equations, and organizes the passage from $J$ to $0$ via the countable chain of closed powers $D_n=\overline{J^n}$. This complements the Stacks Project\textquotesingle s adic lifting lemma \cite[Tag 07NJ]{stacks}, which assumes a countable adic filtration on the target rather than Artinian quotients.
+
+For the second question, an inverse system $\{X_r\}_{r\ge 1}$ of modules is \emph{pro-zero} if for every $r$ there exists $s\ge r$ whose transition map $X_s\to X_r$ is zero. A morphism of inverse systems is a \emph{pro-isomorphism} if its kernel and cokernel systems are pro-zero.
+
+\begin{mainthm}[Deligne\textquotesingle s pro-Tor comparison]\label{theorem-deligne-tor}
+Let $A\to B$ be any homomorphism of Noetherian rings, let $\aI\subset A$ be an ideal, let $N$ be a finite $A$-module, and let $M$ be a finite $B$-module. For every $p\ge 0$, the quotient maps $N\to N/\aI^r N$ induce a pro-isomorphism of $B$-modules
+\[
+ \{\Tor^A_p(N,M)/\aI^r\Tor^A_p(N,M)\}_r
+ \longrightarrow \{\Tor^A_p(N/\aI^r N,M)\}_r .
+\]
+In particular, $\varprojlim_r \Tor^A_p(N/\aI^r N,M)$ is canonically isomorphic to the $\aI$-adic completion of $\Tor^A_p(N,M)$.
+\end{mainthm}
+
+Deligne stated the local case on scan~061 and asked on scan~065 for a direct proof of the higher $\Tor$ vanishing when $N=A$. That $N=A$ case is the comparison of systems~(1) and~(4) in the Stacks Project \cite[Tag 0GA5]{stacks}. The full statement of Theorem~\ref{theorem-deligne-tor} can also be assembled from Tags~0GA5 and~0EGU by applying Tag~0GA5 first to $N$ over $A$ and then to a good truncation in degrees $0,\ldots,p$ of $N\otimes_A^{\mathbf L} M$ over $B$ (represented by a bounded complex of finite $B$-modules via a degreewise finite free $A$-resolution of $N$). Section~\ref{sec:koszul} gives the direct two-filtration Koszul proof requested by Deligne, without completeness or factorization hypotheses, illustrates why neither levelwise isomorphism nor omission of finiteness holds (Example~\ref{example-deligne-tor-control}), and deduces Deligne\textquotesingle s depth formula (Corollary~\ref{corollary-deligne-depth}). In Deligne\textquotesingle s original application, the flat local factorization with regular closed fibre he sought is now the minimal Cohen factorization theorem of Avramov, Foxby, and Herzog \cite{avramovfoxbyherzog} (see also \cite[Def.~2.3, Fact~2.6(a)]{nasseh}).
+
+For the third question, a \emph{triangular presentation} of an algebraic field extension $K/k$ consists of a well-ordered family of generators $(u_\alpha)_{\alpha<\lambda}$ of $K$ over $k$ together with polynomials $g_\alpha\in k[T_\beta\mid\beta\le\alpha]$ such that $g_\alpha$ is monic in $T_\alpha$ and represents the monic minimal polynomial of $u_\alpha$ over the subfield $k(u_\beta\mid\beta<\alpha)$, with lower coefficients written as polynomials in the earlier variables $T_\beta$ ($\beta<\alpha$). Redundant generators (already in the preceding subfield, with $\deg_{T_\alpha}g_\alpha=1$) are permitted. An ideal is \emph{nil} if every element is nilpotent, and \emph{T-nilpotent} if every sequence $a_1,a_2,\ldots$ of its elements satisfies $a_1\cdots a_n=0$ for some $n\ge 1$.
+
+\begin{mainthm}[Universal flatness and freeness of lifted residue-field equations]\label{theorem-deligne-fields}
+Every algebraic field extension $K/k$ admits a triangular presentation. Fix a local ring $(A,\m)$ with an isomorphism $A/\m\simeq k$. For any triangular presentation of an algebraic extension $K/k$, let $f_\alpha\in A[T_\beta\mid\beta<\lambda]$ be arbitrary lifts of the relations $g_\alpha$, allowing variables of arbitrary index in the lifted polynomials.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item Every lifted algebra $A[T_\beta\mid\beta<\lambda]/(f_\alpha\mid\alpha<\lambda)$ (as $K/k$, the triangular presentation, and the lifts vary) is flat over $A$ if and only if $A_{\mathfrak p}$ is a field for every prime $\mathfrak p\ne\m$. For necessity it suffices to test the two-variable presentation $k=k[X,Y]/(X,Y)$.
+\item If $\m$ is nil, then for every finite subset $S\subset\lambda$ the quotient $A[T_\beta\mid\beta<\lambda]/(f_\alpha\mid\alpha\in S)$ is a free $A$-module with basis the monomials of $T_\alpha$-degree strictly less than $\deg_{T_\alpha}g_\alpha$ for all $\alpha\in S$.
+\item Every lifted algebra in \textup{(i)} is a free $A$-module if and only if $\m$ is T-nilpotent. For necessity it suffices to test lifts of the countable presentation $k=k[T_1,T_2,\ldots]/(T_1,T_2,\ldots)$.
+\end{enumerate}
+\end{mainthm}
+
+Scan~063 of \cite{letter} asks for flatness over Artinian local rings, where $\m$ is nilpotent and Theorem~\ref{theorem-deligne-fields} yields freeness. The flatness criterion holds for every zero-dimensional local ring and every one-dimensional local domain (Noetherian or not), while failing already for $A=k[s,t]_{(s,t)}$ at $(s)$; a discrete valuation ring separates flatness in~(i) from freeness in~(iii), and Example~\ref{example-deligne-nil} separates nil from T-nilpotent maximal ideals. Note that necessity concerns the universal quantifier over presentations: a fixed presentation may remain flat or free over a wider class of bases.
+
+Finally, Section~\ref{sec:formal-proj} addresses the formal-projectivity and descent remarks on scan~065 of \cite{letter}. We establish the continuous $\Ext^1$ characterization of formal projectivity (Lemma~\ref{lemma-deligne-continuous-ext}), show that a finite module over a local homomorphism of Noetherian local rings is formally projective if and only if it is flat, and is then strictly formally projective in the sense of EGA~$0_{\mathrm{IV}}$, 19.2.3 (Proposition~\ref{proposition-deligne-strict}), prove two descent results for formal smoothness answering Deligne\textquotesingle s suggestions for EGA~$0_{\mathrm{IV}}$, 19.4.6 (Proposition~\ref{proposition-deligne-descent}), and record Deligne\textquotesingle s short proof of EGA~$0_{\mathrm{IV}}$, 19.4.7 via semiexactness of $\Exal^{\mathrm{top}}$ (Proposition~\ref{proposition-deligne-semiexact}).
+
+\section{Compatible algebra lifts}
+
+\noindent\emph{Proof idea for Theorem~\ref{theorem-deligne-artinian}.}
+We use Bergman\textquotesingle s linear compactness \cite[Def.~1 and Lem.~3(i),(iv), pp.~750--752]{bergman} twice: first to identify closed quotients $C/D$ with $\varprojlim_U C/(D+U)$, and then to solve the compatibility problem when $J^2=0$. Once $J^2=0$, translating by a chosen lift at each level turns compatibility and multiplicativity into affine $C$-linear equations in a product of discrete Artinian $C$-modules $J_U$; a single lift at a common refinement solves every finite subsystem, and openness of squares of open ideals in $B$ gives continuity. For general $J$, the closed powers $D_n=\overline{J^n}$ yield a countable square-zero tower with $C\cong\varprojlim_n C/D_n$ even when the topology of $C$ has no countable basis.
+
+Give each Artinian $C$-module its discrete topology. Any discrete Artinian $C$-module is linearly compact, and an arbitrary Cartesian product of linearly compact $C$-modules is linearly compact \cite[Def.~1 and Lem.~3(i),(iv), pp.~750--752]{bergman}. Every affine $C$-linear equation depending on finitely many coordinates defines a closed coset in the product whenever it is soluble. Hence any family of such equations whose finite subsystems are soluble has a simultaneous solution.
+
+\begin{lemma}\label{lemma-deligne-closed}
+For $C$ as in Theorem~\ref{theorem-deligne-artinian} and any closed ideal $D\subset C$, the canonical map $C/D\to\varprojlim_U C/(D+U)$ is a topological isomorphism.
+\end{lemma}
+\begin{proof}
+Given a compatible family $(\bar x_U)_U\in\varprojlim_U C/(D+U)$, consider variables $c_U\in C/U$ in the product $\prod_U C/U$. Requiring $c_U\equiv\bar x_U\pmod{D+U}$ for each $U$ and $\rho_{VU}(c_V)=c_U$ for each inclusion $V\subset U$ (where $\rho_{VU}:C/V\to C/U$ is the canonical projection) gives a system of affine $C$-linear equations in finitely many coordinates. Given finitely many of these equations, choose a common refinement $V$ in the directed basis contained in all open ideals appearing among them, lift $\bar x_V$ to an element $c\in C$, and set $c_U=c\bmod U$ for the indices involved. By compatibility of $(\bar x_U)_U$, this solves the finite subsystem. Linear compactness therefore produces a compatible family $(c_U)_U\in\varprojlim_U C/U\cong C$ mapping to $(\bar x_U)_U$, proving surjectivity.
+
+The kernel of $C\to\varprojlim_U C/(D+U)$ is $\bigcap_U(D+U)=\overline{D}=D$, giving injectivity. The basic open ideals of $\varprojlim_U C/(D+U)$ are the kernels of the projections to $C/(D+U)$, whose preimages in $C/D$ are the images $(D+U)/D$ of the open ideals $U$, a basis for the quotient topology.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{theorem-deligne-artinian}]
+Assume first that $J^2=0$. Write $C_U=C/U$, $J_U=(J+U)/U$, and let $u_U:B\to C_U/J_U$ be the composite of the given continuous map $u:B\to C/J$ with the canonical quotient $C/J\to C/(J+U)=C_U/J_U$. Since $C_U$ is a discrete topological $A$-algebra and $J_U^2=0$, formal smoothness of $B$ over $A$ yields a continuous $A$-algebra lift $w_U^0:B\to C_U$ of $u_U$ for each $U$. Parameterize a candidate lift $w_U:B\to C_U$ as $w_U=w_U^0+d_U$ with $d_U(b)\in J_U$ for each $b\in B$. Because $J_U^2=0$, the map $w_U^0+d_U$ is an $A$-algebra homomorphism lifting $u_U$ if and only if for all $b,b'\in B$ and $\alpha\in A$:
+\[
+ d_U(b+b')=d_U(b)+d_U(b'), \qquad d_U(\alpha\cdot 1_B)=0, \qquad
+ d_U(bb')=w_U^0(b)\,d_U(b')+w_U^0(b')\,d_U(b).
+\]
+For each inclusion $V\subset U$ and each $b\in B$, compatibility $\rho_{VU}\circ w_V=w_U$ is the equation
+\[
+ \rho_{VU}(d_V(b))-d_U(b)=w_U^0(b)-\rho_{VU}(w_V^0(b)),
+\]
+whose right-hand side lies in $J_U$ because both terms lift $u_U(b)$. Viewed in the product $\prod_{(U,b)} J_U$ of discrete Artinian $C$-modules $J_U$, these are affine $C$-linear equations in finitely many coordinates (multiplication by $w_U^0(b)\in C_U$ is $C$-linear). Any finite subsystem involves only finitely many open ideals $U$; choosing a common refinement $V$ in the directed basis and setting $d_U=\rho_{VU}\circ w_V^0 - w_U^0$ on those indices solves the subsystem. By linear compactness, there exists a compatible family of $A$-algebra lifts $w_U:B\to C_U$.
+
+To check continuity, note that $I_U=\ker u_U$ is an open ideal of $B$. For $x,y\in I_U$ we have $w_U(x),w_U(y)\in J_U$, hence $w_U(xy)\in J_U^2=0$. Thus $I_U^2\subset\ker w_U$. By hypothesis on $B$, the ideal $I_U^2$ is open, so $\ker w_U$ is open and $w_U$ is continuous. Because $C\cong\varprojlim_U C_U$ as topological rings, the compatible family $(w_U)_U$ defines a continuous $A$-algebra map $w:B\to C$. Its composite with $C\to C/J\xrightarrow{\sim}\varprojlim_U C_U/J_U$ agrees with $u$ at every $U$, hence equals $u$ by Lemma~\ref{lemma-deligne-closed}.
+
+Now let $J$ be general and set $D_n=\overline{J^n}$ for $n\ge 1$, so $D_1=J$. For every open ideal $U$ of $C$, the inclusion $J^n\subset D_n\subset J^n+U$ gives $D_n+U=J^n+U$. Consequently $D_n^2\subset (J^n+U)^2\subset J^{2n}+U$ for every $U$, and intersecting over $U$ yields $D_n^2\subset \overline{J^{2n}}=D_{2n}\subset D_{n+1}$. Moreover, since $(J+U)/U$ is nilpotent in $C/U$ and $U$ is closed, $J^n\subset U$ for some $n$, hence $D_n\subset U$.
+
+We claim that $C\cong\varprojlim_n C/D_n$ as topological rings (with the quotient topology on each $C/D_n$). Injectivity holds because $\bigcap_n D_n\subset\bigcap_U U=0$. For surjectivity, pick representatives $c_n\in C$ of a compatible sequence in $\varprojlim_n C/D_n$. Given any open $U$, pick $n_0$ with $D_{n_0}\subset U$; then $c_m\bmod U$ is constant for $m\ge n_0$, defining a compatible family in $\varprojlim_U C/U\cong C$ and thus an element $c\in C$. For each fixed $n$ and every open $U$, choosing $m\ge n$ with $D_m\subset U$ gives $c-c_n=(c-c_m)+(c_m-c_n)\in U+D_n$, so $c-c_n\in\bigcap_U(D_n+U)=\overline{D_n}=D_n$. The topologies agree because the preimage in $C$ of an open ideal $(D_n+U)/D_n$ of $C/D_n$ is $D_n+U$ (open in $C$), while any open ideal $U$ of $C$ contains some $D_n$ and is therefore the preimage of $U/D_n$.
+
+Finally, for each $n\ge 1$, Lemma~\ref{lemma-deligne-closed} gives $C/D_{n+1}\cong\varprojlim_U C/(D_{n+1}+U)$ as topological rings, where each quotient $C/(D_{n+1}+U)$ is Artinian as a quotient of $C/U$. The ideal $D_n/D_{n+1}$ is closed in $C/D_{n+1}$ (its preimage in $C$ is the closed ideal $D_n$) and satisfies $(D_n/D_{n+1})^2=0$, with topological quotient $(C/D_{n+1})/(D_n/D_{n+1})\cong C/D_n$. Starting from $u_1=u:B\to C/D_1$, repeated application of the square-zero case constructs a compatible sequence of continuous $A$-algebra lifts $u_n:B\to C/D_n$. Passing to the inverse limit yields the desired continuous lift $B\to C$.
+\end{proof}
+
+\begin{example}\label{example-deligne-nonlinear}
+Over a field $k$ of characteristic different from~$2$, evaluate $k[x]$ at $0$ and at $t$ in $k[t]/(t^3)$. Both $k$-algebra maps lift evaluation at~$0$ modulo~$(t)$, yet their midpoint sends $x\mapsto t/2$ and $x^2\mapsto t^2/2$ and fails multiplicativity. Deligne\textquotesingle s stronger obstruction on scan~060 of \cite{letter} works over any infinite field $k$: impose $(x-a)y_a=1$ for every $a\in k$. Every finite subsystem has a solution by choosing $x\in k$ outside the finitely many values $a$ occurring, whereas no simultaneous solution exists since the equation at $a=x$ fails. This blocks direct application of linear compactness at a general nilpotent level.
+\end{example}
+
+\section{The two Koszul filtrations}\label{sec:koszul}
+
+\noindent\emph{Proof idea for Theorem~\ref{theorem-deligne-tor}.}
+For generators $x=(x_1,\ldots,x_d)$ of $\aI$, tensoring the Koszul complexes $K_r(A)$ on $(x_1^r,\ldots,x_d^r)$ with a degreewise finite free $A$-resolution $F_\bullet\to N$ and with $M$ yields a double complex whose two spectral sequences compare the two sides of Theorem~\ref{theorem-deligne-tor}. Computing homology first on the $B$-side recovers $\{\Tor^A_p(N,M)/I_r(x)\Tor^A_p(N,M)\}_r$ via Lemma~\ref{lemma-deligne-koszul} over $B$; computing first on the $A$-side (against a free $A$-resolution of $M$) recovers $\{\Tor^A_p(N/I_r(x)N,M)\}_r$ via Lemma~\ref{lemma-deligne-koszul} over $A$. Because only $d+1$ Koszul degrees are nonzero, pro-zero vanishing survives both spectral sequences and yields the canonical map.
+
+For a finite sequence $x=(x_1,\ldots,x_d)$ in a ring $R$, set $I_r(x)=(x_1^r,\ldots,x_d^r)$ and let $K_r(H)$ denote the homological Koszul complex on $(x_1^r,\ldots,x_d^r)$ with coefficients in an $R$-module $H$. For $s\ge r\ge 1$, the transition map $K_s(H)\to K_r(H)$ acts as the identity in degree~$0$ and sends the degree-$1$ generator $e_i$ to $x_i^{s-r}e_i$ (and extends exteriorly to higher degrees).
+
+\begin{lemma}\label{lemma-deligne-koszul}
+If $R$ is Noetherian and $H$ is a finite $R$-module, then the inverse system $\{H_i(K_r(H))\}_r$ is pro-zero for every $i>0$.
+\end{lemma}
+\begin{proof}
+This is the homological Koszul form of \cite[Tags 0911, 0921]{stacks}. We induct on $d$; the empty sequence $d=0$ is immediate. For $d\ge 1$, set $y=x_d$ and let $C_r$ be the Koszul complex on $(x_1^r,\ldots,x_{d-1}^r)$ with coefficients in $H$. Since $K_r(H)$ is the mapping cone of multiplication by $y^r$ on $C_r$, we have short exact sequences
+\[
+ 0 \longrightarrow H_i(C_r)/y^r H_i(C_r)
+ \longrightarrow H_i(K_r(H))
+ \longrightarrow H_{i-1}(C_r)[y^r] \longrightarrow 0
+\]
+for every $i\ge 1$. On the left term the transition $s\to r$ is induced by the transition map $\phi_{sr}:C_s\to C_r$; on the right term it is $y^{s-r}\phi_{sr}$, because $e_d\mapsto y^{s-r}e_d$.
+
+By induction, the left term is pro-zero for all $i\ge 1$, and the right term is pro-zero for $i>1$. When $i=1$, put $Q_r=H_0(C_r)=H/(x_1^r,\ldots,x_{d-1}^r)H$, a finite $R$-module. Since $R$ is Noetherian, the ascending chain $\ker(y^n:Q_r\to Q_r)$ stabilizes at some $c\ge 1$. For $s\ge r+c$, any $z\in Q_s[y^s]$ satisfies $y^s\phi_{sr}(z)=0$ in $Q_r$, hence $y^c\phi_{sr}(z)=0$ and therefore $y^{s-r}\phi_{sr}(z)=0$. Thus the right term is pro-zero for $i=1$ as well. In a short exact sequence of inverse systems with pro-zero outer terms, the composite of two sufficiently late transitions kills the middle term, completing the induction.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{theorem-deligne-tor}]
+If $\aI=0$ the claim is immediate; otherwise choose generators $x_1,\ldots,x_d$ of $\aI$. Take a resolution $F_\bullet\to N$ by finite free $A$-modules in nonnegative homological degrees and set $L=F_\bullet\otimes_A M$. Since $B$ is Noetherian and $M$ is finite over $B$, each homology group $H_j(L)=\Tor^A_j(N,M)$ is a finite $B$-module.
+
+First, filter the first-quadrant total complex $K_r(A)\otimes_A L$ by Koszul degree $i\in\{0,\ldots,d\}$. Because each $K_r(A)_i$ is free over $A$, the $E^2$-page is
+\[
+ E^2_{i,j}=H_i(K_r(H_j(L))), \qquad 0\le i\le d,
+\]
+where the Koszul differential uses the images of $x_1,\ldots,x_d$ in $B$. By Lemma~\ref{lemma-deligne-koszul} over $B$, every column with $i>0$ is pro-zero, hence so are all subquotients in columns $i>0$. Only finitely many differentials (from $E^k_{k,p-k+1}$ for $2\le k\le d$) enter $E^k_{0,p}$, and the filtration on $H_p(K_r(A)\otimes_A L)$ has at most $d+1$ graded pieces, of which all pieces with $i>0$ are pro-zero. Therefore the edge map induced by the inclusion $L=K_r(A)_0\otimes_A L\hookrightarrow K_r(A)\otimes_A L$ (which kills $I_r(x)$ on homology since multiplication by $x_i^r$ on $K_r(A)$ is null-homotopic) yields a pro-isomorphism
+\[
+ \{\Tor^A_p(N,M)/I_r(x)\Tor^A_p(N,M)\}_r
+ \longrightarrow \{H_p(K_r(A)\otimes_A L)\}_r .
+\]
+
+Second, let $T_r=\operatorname{Tot}(K_r(A)\otimes_A F_\bullet)$ and choose a free $A$-resolution $P_\bullet\to M$. Because each term of $T_r$ is $A$-free, the first-quadrant double complex $P_\bullet\otimes_A T_r$ has total homology $H_*(T_r\otimes_A M)=H_*(K_r(A)\otimes_A L)$. Filtering by the $P_\bullet$-degree gives
+\[
+ {}'E^2_{i,j}=\Tor^A_i(H_j(T_r),M).
+\]
+Since $K_r(A)$ is a bounded complex of free $A$-modules and $F_\bullet\to N$ is a quasi-isomorphism, $H_j(T_r)\cong H_j(K_r(N))$. This vanishes for $j>d$, equals $N/I_r(x)N$ for $j=0$, and is pro-zero for $1\le j\le d$ by Lemma~\ref{lemma-deligne-koszul} over $A$. Because $\Tor^A_i(-,M)$ is additive, ${}'E^2_{i,j}$ is pro-zero for $j>0$ and zero for $j>d$. Only finitely many differentials leave ${}'E^k_{p,0}$ and only finitely many filtration pieces above ${}'E^\infty_{p,0}$ occur in total degree~$p$. Hence the edge map induced by $T_r\to H_0(T_r)=N/I_r(x)N$ yields a pro-isomorphism
+\[
+ \{H_p(K_r(A)\otimes_A L)\}_r
+ \longrightarrow \{\Tor^A_p(N/I_r(x)N,M)\}_r .
+\]
+
+The composite of the two edge maps is induced by the chain maps $F_\bullet\to T_r\to N/I_r(x)N$, which lift the canonical quotient $N\to N/I_r(x)N$; hence the composite is the canonical $B$-linear comparison map, and being a pro-isomorphism of underlying abelian groups it is a pro-isomorphism of $B$-modules. Since $\aI^{d(r-1)+1}\subset I_r(x)\subset\aI^r$ by counting exponents, the systems $\{I_r(x)\}_r$ and $\{\aI^r\}_r$ are cofinal, giving the pro-isomorphism for $\{\aI^r\}_r$. Finally, any pro-zero inverse system is Mittag-Leffler with $\varprojlim=\varprojlim^1=0$, so taking inverse limits converts the pro-isomorphism into an isomorphism onto the $\aI$-adic completion of $\Tor^A_p(N,M)$.
+\end{proof}
+
+\begin{example}\label{example-deligne-tor-control}
+Take $A=B=k[t]$, $\aI=(t)$, $N=A$, and $M=k=A/(t)$. Then $\Tor^A_1(A/(t^r),k)\cong k$ for every $r\ge 1$, whereas $\Tor^A_1(A,k)=0$; the transition map $s>r$ acts as multiplication by $t^{s-r}$ in degree~$1$ of the two-term resolution of $A/(t^r)$, which is zero after tensoring with~$k$. Thus the comparison in Theorem~\ref{theorem-deligne-tor} need not be an isomorphism at any finite level. Finiteness of $M$ over $B$ is also necessary: for $M=\bigoplus_{j\ge 1}A/(t^j)$, the transition $s\to r$ on the $j=s$ summand of $\Tor^A_1(A/(t^s),M)$ sends $1\mapsto t^{s-r}\ne 0$ for every $s\ge r$, so the system is not pro-zero.
+\end{example}
+
+\begin{corollary}[Deligne\textquotesingle s depth calculation]\label{corollary-deligne-depth}
+Let $(A,\m,k)$ be a Noetherian local ring, let $B$ be a Noetherian $A$-algebra with $\m B$ contained in the Jacobson radical of $B$, and let $M\ne 0$ be a finite $B$-module. Then
+\[
+ \fd_A M=\sup\{p\ge 0:\Tor^A_p(k,M)\ne 0\}.
+\]
+If this flat dimension $e$ is finite, then $\depth_A M=\depth A-e$, where $\depth_A M=\inf\{i\ge 0:\Ext^i_A(k,M)\ne 0\}$; moreover, $\depth_A M$ equals the length of any maximal $M$-regular sequence in $\m$.
+\end{corollary}
+\begin{proof}
+Because $\m B$ lies in the Jacobson radical of $B$ and $M\ne 0$ is finite over $B$, Nakayama\textquotesingle s lemma gives $k\otimes_A M=M/\m M\ne 0$. Let $e=\sup\{p\ge 0:\Tor^A_p(k,M)\ne 0\}$. Clearly $\fd_A M\ge e$, which settles $e=\infty$. Assume $e<\infty$ and $p>e$. Induction on length gives $\Tor^A_p(N',M)=0$ for every finite-length $A$-module $N'$. For any finite $A$-module $N$, each $N/\m^r N$ has finite length, so Theorem~\ref{theorem-deligne-tor} with $\aI=\m$ implies that $\{T/\m^r T\}_r$ is pro-zero, where $T=\Tor^A_p(N,M)$. Because the transition maps $T/\m^s T\to T/\m T$ are surjective, $T/\m T=0$. Since $T$ is a finite $B$-module and $\m B$ lies in the Jacobson radical of $B$, Nakayama\textquotesingle s lemma yields $T=0$. As every $A$-module is a filtered colimit of finite submodules and $\Tor$ commutes with filtered colimits, $\fd_A M=e$.
+
+For the depth identity, apply \cite[Thm.~2.4]{foxby} with first complex $A[0]$ (bounded above) and second complex $M[0]$ (bounded with $M\ne 0$ and $\fd_A M=e<\infty$): this gives $\depth_A M=\depth A-\sup\{p:\Tor^A_p(k,M)\ne 0\}=\depth A-e$, recovering the formula on scans~060--061 of \cite{letter}. Finally, since $M$ is finite over Noetherian $B$, $\Ass_B(M)$ is finite, and the zero divisors on $M$ in $\m$ are $\m\cap\bigcup_{\mathfrak q\in\Ass_B(M)}(\mathfrak q\cap A)$. If $\Hom_A(k,M)=0$, then no $\mathfrak q\in\Ass_B(M)$ contains $\m B$, so prime avoidance finds an $M$-regular element $a\in\m$. Passing to $M/aM$ keeps the module nonzero (by Nakayama over $B$) and lowers $\inf\{i:\Ext^i_A(k,-)\ne 0\}$ by~$1$ via the long exact sequence, so $\depth_A M$ is the length of any maximal $M$-regular sequence in $\m$.
+\end{proof}
+
+\section{Lifting residue-field equations}
+
+\noindent\emph{Proof idea for Theorem~\ref{theorem-deligne-fields}.}
+To prove flatness in~(i), pass to a finite set of lifted equations; over the closed point the reduced equations are successively monic, hence form a regular sequence, and the fibrewise regular-sequence lemma \cite[Tag 0470]{stacks} gives flatness there, while flatness away from $\m$ is automatic when every $A_{\mathfrak p}$ ($\mathfrak p\ne\m$) is a field. For necessity, lifting $k[X,Y]/(X,Y)$ to $X(1+aX)$ and $Y(1+aX)+bX$ splits off $(A[1/a]/bA[1/a])[Y]$, testing every principal ideal in every punctured local ring $A_{\mathfrak p}$. For~(ii), a finite set of equations differs from a monic triangular lift by finitely many coefficients in $\m$, which generate a nilpotent ideal $D$ when $\m$ is nil; a finite $D$-adic filtration yields universal Koszul acyclicity and lifts the reduced monomial basis. For~(iii), T-nilpotence turns flatness into freeness via Bass\textquotesingle s Theorem~P \cite{bass} and \cite[Tag 0593]{stacks}, whereas a sequence $(a_i)$ with nonzero partial products yields a flat nonfree lift of $T_i=0$ ($i\ge 1$).
+
+\begin{proof}[Proof of Theorem~\ref{theorem-deligne-fields}]
+To construct a triangular presentation of an algebraic extension $K/k$, well-order a generating set $(u_\alpha)_{\alpha<\lambda}$ of $K$ over $k$. For every $\alpha\le\lambda$, the $k$-subalgebra $k[u_\beta\mid\beta<\alpha]$ is a field because each element lies in a finite-dimensional subalgebra generated by finitely many $u_\beta$. Let $g_\alpha\in k[T_\beta\mid\beta\le\alpha]$ be a polynomial that is monic in $T_\alpha$ and whose image over $k[u_\beta\mid\beta<\alpha]$ is the monic minimal polynomial of $u_\alpha$. Transfinite induction identifies $k[T_\beta\mid\beta<\alpha]/(g_\beta\mid\beta<\alpha)$ with $k[u_\beta\mid\beta<\alpha]$: successor steps use Euclidean division by a monic polynomial, and limit steps follow because each polynomial and membership relation involves finitely many indices.
+
+\medskip\noindent\textbf{(i) Universal flatness.}
+Assume $A_{\mathfrak p}$ is a field for every prime $\mathfrak p\ne\m$. Since the lifted algebra is the filtered colimit of its quotients by finite subsets $S\subset\lambda$ of equations, fix a finite set $S$ and enlarge it to a finite set $W\subset\lambda$ containing all variable indices appearing in $g_\alpha$ or $f_\alpha$ for $\alpha\in S$. Put $P=A[T_\beta\mid\beta\in W]$ and $Q=P/(f_\alpha\mid\alpha\in S)$. The quotient in the full polynomial ring is a polynomial algebra over $Q$, so it suffices to check flatness of $Q$ over $A$. Let $\mathfrak q\subset P$ be a prime containing $(f_\alpha\mid\alpha\in S)$, lying over $\mathfrak p=\mathfrak q\cap A$. If $\mathfrak p\ne\m$, then $A_{\mathfrak p}$ is a field and $Q_{\mathfrak q}$ is flat over $A_{\mathfrak p}$. If $\mathfrak p=\m$, then $A\to P_{\mathfrak q}$ is a flat local homomorphism that is essentially of finite presentation. Ordering $S=\{\alpha_1<\cdots<\alpha_c\}$ and treating the variables in $W\setminus S$ as coefficient variables, the reductions $g_{\alpha_1},\ldots,g_{\alpha_c}$ are successively monic in $T_{\alpha_1},\ldots,T_{\alpha_c}$, so they form a regular sequence in $P/\m P$ and hence in its localization $P_{\mathfrak q}/\m P_{\mathfrak q}$ (since $\mathfrak q$ contains each $f_{\alpha_j}$). The fibrewise regular-sequence lemma \cite[Tag 0470]{stacks} implies that $Q_{\mathfrak q}$ is flat over $A$. Since flatness is local on source and target, $Q$ is $A$-flat.
+
+Conversely, test flatness on the triangular presentation $k=k[X,Y]/(X,Y)$ with lifts $f_1=X(1+aX)$ and $f_2=Y(1+aX)+bX$ for arbitrary $a,b\in\m$. Because $(X)+(1+aX)=A[X,Y]$, the Chinese remainder theorem decomposes $A[X,Y]/(f_1,f_2)$ as
+\[
+ A \times \bigl(A[1/a]/bA[1/a]\bigr)[Y] :
+\]
+on the first factor $X=0$ forces $Y=0$, while on the second $1+aX=0$ makes $a$ invertible with $X=-1/a$ and reduces $f_2$ to $b(-1/a)$. If this lifted algebra is $A$-flat, then the constant-polynomial summand $A[1/a]/bA[1/a]$ is flat over $A$, hence over $A[1/a]$. Given any prime $\mathfrak p\ne\m$, pick $a\in\m\setminus\mathfrak p$. For every $b\in\mathfrak p\subset\m$, localizing at $\mathfrak p$ shows that $A_{\mathfrak p}/bA_{\mathfrak p}$ is flat over $A_{\mathfrak p}$. Tensoring $bA_{\mathfrak p}\hookrightarrow A_{\mathfrak p}$ with $A_{\mathfrak p}/bA_{\mathfrak p}$ yields $bA_{\mathfrak p}=b^2A_{\mathfrak p}$, so Nakayama\textquotesingle s lemma gives $bA_{\mathfrak p}=0$. Thus $\mathfrak p A_{\mathfrak p}=0$ and $A_{\mathfrak p}$ is a field.
+
+\medskip\noindent\textbf{(ii) Finite subfamilies over a nil maximal ideal.}
+Assume $\m$ is nil and fix a finite set $S\subset\lambda$. Put $R=A[T_\beta\mid\beta<\lambda]$ and $Q_S=R/(f_\alpha\mid\alpha\in S)$. For each $\alpha\in S$, choose a monic triangular lift $h_\alpha\in A[T_\beta\mid\beta\le\alpha]$ of $g_\alpha$. The differences $f_\alpha-h_\alpha$ ($\alpha\in S$) have finitely many coefficients, all in $\m$; hence the ideal $D\subset A$ they generate satisfies $D^t=0$ for some $t\ge 1$. Modulo $D$, the lifted relations coincide with the $h_\alpha$. Ordering $S=\{\alpha_1<\cdots<\alpha_c\}$ and treating variables outside $S$ as coefficient variables, successive Euclidean division by the monic polynomials $h_{\alpha_j}$ shows two things over $A/D$: first, $Q_S/DQ_S$ is free over $A/D$ on the reduced monomials (those of $T_\alpha$-degree strictly less than $\deg_{T_\alpha}g_\alpha$ for every $\alpha\in S$); second, for \emph{every} $A/D$-module $V$, multiplication by $h_{\alpha_j}$ is injective on the polynomial module built at step~$j$, so the Koszul complex $K_\bullet(f_\alpha:\alpha\in S; R)\otimes_A V$ is exact in all positive degrees by the iterated mapping-cone description.
+
+For an arbitrary $A$-module $V$, the finite filtration $V\supset DV\supset\cdots\supset D^t V=0$ has successive factors annihilated by $D$. Since every term of $K_\bullet(f_\alpha:\alpha\in S; R)$ is a free $A$-module, the associated long exact sequences in homology show by induction that $H_q(K_\bullet(f_\alpha:\alpha\in S; R)\otimes_A V)=0$ for all $q>0$ and all $A$-modules $V$. Setting $V=A$ shows that $K_\bullet(f_\alpha:\alpha\in S; R)$ is a free $A$-resolution of $Q_S$; varying $V$ then gives $\Tor^A_q(Q_S,V)=0$ for all $q>0$, so $Q_S$ is $A$-flat. Let $\phi:F\to Q_S$ be the $A$-linear map from the free $A$-module on the reduced monomials sending each basis element to its class in $Q_S$. Modulo $D$, $\phi\otimes_A A/D$ is an isomorphism. Hence $\coker\phi=D\coker\phi=D^t\coker\phi=0$, so $\phi$ is surjective. Because $Q_S$ is $A$-flat, $\ker(\phi)/D\ker(\phi)=0$, whence $\ker\phi=D^t\ker\phi=0$ as well. Thus $\phi$ is an isomorphism.
+
+\medskip\noindent\textbf{(iii) Universal freeness.}
+If $\m$ is T-nilpotent, then $\m$ is nil (so every prime equals $\m$) and every lifted algebra is $A$-flat by~(i). Since $A/\m=k$ is a field and $J(A)=\m$ is T-nilpotent, Bass\textquotesingle s Theorem~P \cite[Thm.~P, pp.~467--468]{bass} implies that every flat $A$-module is projective, and every projective module over a local ring is free \cite[Tag 0593]{stacks}.
+
+Conversely, suppose there exists a sequence $a_1,a_2,\ldots\in\m$ with $a_1\cdots a_j\ne 0$ for every $j\ge 1$. Lift the countable presentation $k=k[T_1,T_2,\ldots]/(T_1,T_2,\ldots)$ to $f_i=T_i-a_iT_{i+1}$ ($i\ge 1$), and let $S=A[T_1,T_2,\ldots]/(f_i\mid i\ge 1)$. Eliminating $T_1,\ldots,T_{j-1}$ at finite stage~$j$ expresses
+\[
+ S = \varinjlim_j A[T_j], \qquad T_j \longmapsto a_j T_{j+1}.
+\]
+The augmentation $S\to A$ sending every $T_j$ to~$0$ has nonzero kernel, since the image of $T_1$ at stage~$j+1$ is $(a_1\cdots a_j)T_{j+1}\ne 0$ for every $j\ge 1$. On the other hand, modulo $\m$ every transition sends $T_j\mapsto 0$, so $S/\m S\cong k$ with basis the class of~$1$. If $S$ were a free $A$-module, it would have rank~$1$, say with basis element $e$. Writing $1=re$ ($r\in A$) and reducing modulo $\m$ gives $r\notin\m$, so $r\in A^\times$ and $1$ generates $S$ over $A$, contradicting the nonzero kernel of $S\to A$.
+\end{proof}
+
+\begin{example}\label{example-deligne-nil}
+In $A=k[a_1,a_2,\ldots]/(a_i^2\mid i\ge 1)$, the maximal ideal $\m=(a_1,a_2,\ldots)$ is nil because every element lies in a finite-variable subalgebra whose augmentation ideal is nilpotent. Yet the squarefree monomials form a $k$-basis of $A$, so $a_1\cdots a_j\ne 0$ for all $j\ge 1$. Part~(iii) of Theorem~\ref{theorem-deligne-fields} therefore produces an explicit flat, nonfree lifted algebra over a local ring with nil maximal ideal.
+\end{example}
+
+\section{Formal projectivity and descent}\label{sec:formal-proj}
+
+Scan~065 of \cite{letter} tests the same infinitesimal lifting principles on modules and on square-zero algebra extensions. Recall from EGA~$0_{\mathrm{IV}}$, 19.2.1 \cite{ega} that a linearly topologized $A$-module $M$ is \emph{formally projective} if continuous $A$-linear maps from $M$ to quotients of discrete $A$-modules (meaning $A$-modules annihilated by an open ideal of $A$) lift along surjections of discrete $A$-modules.
+
+\begin{lemma}\label{lemma-deligne-continuous-ext}
+Let $R$ be a discrete ring and $M$ a linearly topologized $R$-module with a downward-directed basis $(V_i)$ of open submodules. Then $M$ is formally projective over $R$ if and only if $\varinjlim_i\Ext^1_R(M/V_i,L)=0$ for every $R$-module $L$.
+\end{lemma}
+\begin{proof}
+The functor $\varinjlim_i\Hom_R(M/V_i,-)$ is continuous $\Hom_R(M,-)$ into discrete $R$-modules. Because filtered colimits are exact, the colimit of the long exact $\Ext$ sequences shows that vanishing of $\varinjlim_i\Ext^1_R(M/V_i,L)$ for all $L$ implies exactness of continuous $\Hom_R(M,-)$, i.e.\ formal projectivity. Conversely, given any $R$-module $L$, embed $L\hookrightarrow P$ into an injective $R$-module $P$. Applying continuous $\Hom_R(M,-)$ and $\varinjlim_i\Ext^1_R(M/V_i,-)$ to $0\to L\to P\to P/L\to 0$ gives surjectivity of continuous maps into $P\to P/L$ and vanishing of $\Ext^1$ into $P$, hence $\varinjlim_i\Ext^1_R(M/V_i,L)=0$.
+\end{proof}
+
+\begin{proposition}\label{proposition-deligne-strict}
+Let $(A,\m,k)\to(B,\n)$ be a local homomorphism of Noetherian local rings, and let $M$ be a finite $B$-module equipped with its $\n$-adic topology, with $A$ given the $\m$-adic topology. Then $M$ is formally projective over $A$ if and only if $M$ is $A$-flat. In this case, $M$ is strictly formally projective over $A$ in the sense of EGA~$0_{\mathrm{IV}}$, 19.2.3: for every $q,r\ge 1$, the quotient $M/\m^q M$ has an open $A/\m^q$-submodule contained in $\n^r(M/\m^q M)$ whose quotient is free over $A/\m^q$; in particular, whenever $q\ge r\ge 1$, there exists an open $A$-submodule $W\subset M$ with $\m^q M\subset W\subset\n^r M$ and $M/W$ free over $A/\m^q$.
+\end{proposition}
+
+\noindent\emph{Proof idea.}
+Passing to $A_s=A/\m^s$ reduces the equivalence to $A$ Artinian, where Lemma~\ref{lemma-deligne-continuous-ext} and $\Ext^1_A(X_j,L)\cong\Hom_k(\Tor^A_1(X_j,k),L)$ convert formal projectivity into pro-zero vanishing of $\{\Tor^A_1(M/\n^j M,k)\}_j$, which Artin--Rees \cite[Tag 0EGU]{stacks} identifies with $\Tor^A_1(M,k)=0$. For strict formal projectivity, we lift a basis of $M_q/\m M_q$ adapted to an Artin--Rees flag of $\n^{j_i}M_q$ via \cite[Tag 051F]{stacks}.
+
+\begin{proof}
+Set $A_s=A/\m^s$, $B_s=B/\m^sB$, and $M_s=M/\m^sM$ (with the $\n B_s$-adic topology). Every discrete $A$-module is annihilated by some $\m^s$, and continuous $A$-linear maps from $M$ to an $A_s$-module coincide with continuous $A_s$-linear maps from $M_s$. Thus $M$ is formally projective over $A$ if and only if every $M_s$ is formally projective over $A_s$. Likewise, since $\m B\subset\n$, $M$ is $A$-flat if and only if every $M_s$ is $A_s$-flat \cite[Tag 0523]{stacks}.
+
+To prove the equivalence, we may therefore assume $A$ is Artinian. Put $X_j=M/\n^jM$. By Lemma~\ref{lemma-deligne-continuous-ext}, formal projectivity of $M$ over $A$ is the vanishing of $\varinjlim_j\Ext^1_A(X_j,L)$ for every $A$-module $L$. Filtering $L$ by powers of the nilpotent ideal $\m$ reduces this to $k$-vector spaces $L$. For any $k$-vector space $L$, applying exact $\Hom_k(-,L)$ to a free $A$-resolution of $X_j$ tensored with $k$ gives a natural isomorphism
+\[
+ \Ext^1_A(X_j,L) \cong \Hom_k(\Tor^A_1(X_j,k),L).
+\]
+The colimit over $j$ vanishes for all $k$-vector spaces $L$ if and only if the inverse system $\{\Tor^A_1(X_j,k)\}_j$ is pro-zero (for necessity, set $L=\Tor^A_1(X_j,k)$ and trace $\mathrm{id}_L$). Taking a degreewise finite free $A$-resolution of $k$ and tensoring with $M$ yields a complex of finite $B$-modules whose reduction modulo $\n^j$ has first homology $\Tor^A_1(X_j,k)$. By the Artin--Rees homology comparison over $B$ \cite[Tag 0EGU]{stacks}, $\{\Tor^A_1(X_j,k)\}_j$ is pro-isomorphic to $\{H/\n^j H\}_j$, where $H=\Tor^A_1(M,k)$ is finite over $B$. Since the transitions $H/\n^{j'}H\to H/\n^j H$ are surjective, $\{H/\n^j H\}_j$ is pro-zero if and only if $H/\n H=0$, hence if and only if $H=0$ by Nakayama\textquotesingle s lemma. The local criterion for flatness \cite[Tag 00MK]{stacks} now gives the equivalence.
+
+For strict formal projectivity, assume $M$ is $A$-flat, fix $q,r\ge 1$, and write $R=A_q$, $N=M_q$, $\mathfrak b=\m/\m^q$, and $\mathfrak t=\n B_q$. Choose $h\ge 1$ with $\mathfrak b^h=0$ (for instance $h=q$). By the Artin--Rees lemma for $\mathfrak b N\subset N$ over $B_q$, there exists $c\ge 1$ such that
+\[
+ \mathfrak t^j N\cap\mathfrak b N\subset \mathfrak b\,\mathfrak t^{j-c}N
+ \qquad (j\ge c).
+\]
+For $0\le i\le h$, set $j_i=r+(h-i)c$ and let $V_i\subset N/\mathfrak b N$ be the image of $\mathfrak t^{j_i}N$. Choose a $k$-basis $\mathcal B$ of $N/\mathfrak b N$ adapted to the increasing flag $V_0\subset V_1\subset\cdots\subset V_h$. Lift each $\bar e\in\mathcal B\cap V_h$ to an element $e\in\mathfrak t^{j_i}N$, where $i$ is the smallest index with $\bar e\in V_i$, and lift each $\bar e\in\mathcal B\setminus V_h$ arbitrarily to $N$. Because $N$ is $R$-flat and $\mathfrak b$ is nilpotent, these lifts form an $R$-basis of $N$ \cite[Tag 051F]{stacks}.
+
+Let $G=\bigoplus_{\bar e\in\mathcal B\cap V_h} Re\subset\mathfrak t^r N$, and let $\pi:N\to N/G$ be the quotient map, so $N/G$ is free over $R$. For each $0\le i<h$ and any $z\in\mathfrak t^{j_i}N$, subtract from $z$ an $R$-linear combination $g$ of the lifted basis elements with $\bar e\in\mathcal B\cap V_i$ having the same image in $V_i$. Since every such lift lies in $G\cap\mathfrak t^{j_i}N$, we have $z-g\in\mathfrak t^{j_i}N\cap\mathfrak b N\subset\mathfrak b\,\mathfrak t^{j_{i+1}}N$, whence $\pi(\mathfrak t^{j_i}N)\subset\mathfrak b\,\pi(\mathfrak t^{j_{i+1}}N)$. Iterating from $i=0$ to $h-1$ yields $\pi(\mathfrak t^{j_0}N)\subset\mathfrak b^h\pi(\mathfrak t^{j_h}N)=0$, so $\mathfrak t^{j_0}N\subset G\subset\mathfrak t^r N$. Thus $G$ is open in $N$ with $N/G$ free over $R$, proving strict formal projectivity \cite[$0_{\mathrm{IV}}$, 19.2.3]{ega}. Finally, when $q\ge r$, locality gives $\m^q M\subset\n^r M$, so the preimage $W$ of $G$ in $M$ satisfies $\m^q M\subset W\subset\n^r M$ with $M/W\cong N/G$ free over $A/\m^q$.
+\end{proof}
+
+For descent of formal smoothness, let $A\to B$ be a continuous homomorphism of linearly topologized rings and $A\to A'$ a ring homomorphism. Equip $A'$ with the linear topology whose basis of open ideals is $\{JA'\mid J\text{ open in }A\}$, and give $B'=B\otimes_A A'$ the tensor product topology. Since continuity of $A\to B$ supplies for every open ideal $K\subset B$ an open ideal $J\subset A$ with $JB\subset K$, the ideals $KB'$ ($K$ open in $B$) form a basis of open ideals of $B'$.
+
+\begin{proposition}[Descent of formal smoothness]\label{proposition-deligne-descent}
+Assume that $B'$ is formally smooth over $A'$ and that either of the following holds:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item the structure map $A\to A'$ admits an $A$-linear retraction;
+\item the map $A\to A'$ is faithfully flat, and among pairs $(J,K)$ of open ideals of $A$ and $B$ with $JB\subset K$ there is a cofinal system for which $B/K$ is a finitely presented $A/J$-algebra.
+\end{enumerate}
+Then $B$ is formally smooth over $A$. Cases \textup{(i)} and \textup{(ii)} cover, respectively, finite projective faithfully flat base changes and finite-type discrete quotients over Noetherian quotient bases.
+\end{proposition}
+
+\noindent\emph{Proof idea.}
+In~(i), we adapt \cite[Tag 07EH]{stacks} to arbitrary linear topologies: after restricting a lift from $B'$ to $B$, the complementary summand in the square-zero kernel is an ideal of the restricted subring, so quotienting by it yields a multiplicative lift into $E$. In~(ii), refining to a finitely presented quotient reduces lifting to the vanishing of an obstruction in the cokernel of a finite Jacobian matrix, which faithful flatness reflects.
+
+\begin{proof}
+Let $E\to E/L$ be a discrete square-zero test for $B$ over $A$, with continuous $A$-algebra map $u:B\to E/L$.
+
+In~(i), write $A'=A\oplus H$ as $A$-modules with $1\in A$. Then $E'=E\otimes_A A'$ is a discrete $A'$-algebra (its structure map kills $JA'$ for $J=\ker(A\to E)$), and the kernel $L'=\im(L\otimes_A A'\to E\otimes_A A')$ of $E'\twoheadrightarrow (E/L)\otimes_A A'$ satisfies $(L')^2=0$. The base-changed map $u':B'\to (E/L)\otimes_A A'$ kills $(\ker u)B'$, hence is continuous, so formal smoothness of $B'$ over $A'$ gives a continuous $A'$-algebra lift $v':B'\to E'$. Restrict $v'$ to $B\to E'$. Because $E'=E\oplus(E\otimes_A H)$ and $L'=L\oplus H_L$ with $H_L=\im(L\otimes_A H\to E\otimes_A H)$, the restriction lands in the subring $E+L'=E\oplus H_L$ of $E'$. Since $(L')^2=0$, $H_L$ is an ideal of $E+L'$, and composing $B\to E+L'$ with the algebra quotient $(E\oplus H_L)/H_L=E$ gives a continuous $A$-algebra lift $B\to E$ of $u$. If $A'$ is finite projective and faithfully flat over $A$, then the ideal $\{\phi(1):\phi\in\Hom_A(A',A)\}\subset A$ equals $A$: locally at each maximal ideal of $A$, $A'$ is finite free with nonzero fibre, so $1$ has a unit coordinate in any local basis. Hence $A\to A'$ admits an $A$-linear retraction.
+
+In~(ii), flatness identifies $\ker(E\otimes_A A'\to(E/L)\otimes_A A')$ with $L\otimes_A A'$. Formal smoothness of $B'$ over $A'$ gives a continuous $A'$-algebra lift $v':B'\to E\otimes_A A'$, killing $K'B'$ for some open ideal $K'\subset B$. Let $J_0=\ker(A\to E)$ and $K_0=K'\cap\ker u$, and pick an open $J_1\subset J_0$ with $J_1B\subset K_0$. By cofinality, choose an open pair $(J,K)$ with $J\subset J_1$, $K\subset K_0$, $JB\subset K$, and $S=B/K$ finitely presented over $R=A/J$. Set $R'=A'/JA'=R\otimes_A A'$. Then $u$ factors through an $R$-algebra map $\bar u:S\to E/L$, and $v'$ factors through an $R'$-algebra lift $\bar v':S\otimes_R R'\to E\otimes_R R'$ of $\bar u\otimes_R R'$.
+
+Present $S=R[Z_1,\ldots,Z_d]/(F_1,\ldots,F_b)$ and choose arbitrary lifts $z_1,\ldots,z_d\in E$ of $\bar u(Z_i)\in E/L$. Put $w_j=F_j(z)\in L$. Any other lifts $z_i+v_i$ ($v_i\in L$) satisfy $F_j(z+v)=w_j+\sum_i (\partial F_j/\partial Z_i)(\bar u(Z))\,v_i$ since $L^2=0$. Hence a lift $S\to E$ of $\bar u$ exists if and only if the class of $w=(w_1,\ldots,w_b)$ vanishes in the cokernel of the $R$-linear Jacobian map $M:L^d\to L^b$. Tensoring $M$ with the flat $R$-algebra $R'$ yields the corresponding cokernel over $R'$, where the class of $w\otimes 1$ vanishes by the existence of $\bar v'$. Faithful flatness of $R\to R'$ reflects this vanishing to $\coker M$, yielding an $R$-algebra lift $S\to E$ and hence a continuous $A$-algebra lift $B\to E$ of $u$. Finite type over a Noetherian ring implies finite presentation.
+\end{proof}
+
+Deligne suggested on scan~065 (folio~64) of \cite{letter} dropping module projectivity in case~$2^\circ$ of EGA~$0_{\mathrm{IV}}$, 19.4.6 and replacing it by a finiteness hypothesis in case~$1^\circ$; Proposition~\ref{proposition-deligne-descent} supplies both. Brezuleanu \cite[Prop.~3.2(2), pp.~8--9]{brez} proved faithfully flat descent for Noetherian $B$ with adic topologies, and for discrete rings arbitrary faithfully flat descent holds by \cite[Rem.~3.3(i), p.~9]{brez} and \cite[Tag 06CM]{stacks}.
+
+For a discrete $B$-module $L$ killed by an open ideal of $B$, let $\Exal^{\mathrm{top}}_A(B,L)$ denote the group of equivalence classes of square-zero extensions of discrete quotients of $B$ by $L$ \cite[$0_{\mathrm{IV}}$, 18.5.1]{ega}, namely the filtered colimit of $\Exal_{A/J}(B/K,L)$ over open pairs $(J,K)$ with $JB\subset K$ and $KL=0$. By \cite[$0_{\mathrm{IV}}$, 19.4.4]{ega}, $B$ is formally smooth over $A$ if and only if $\Exal^{\mathrm{top}}_A(B,L)=0$ for every such $L$.
+
+\begin{proposition}\label{proposition-deligne-semiexact}
+For every short exact sequence $0\to L_1\to L\to L_2\to 0$ of discrete $B$-modules killed by an open ideal of $B$, the induced sequence
+\[
+ \Exal^{\mathrm{top}}_A(B,L_1) \longrightarrow \Exal^{\mathrm{top}}_A(B,L) \longrightarrow \Exal^{\mathrm{top}}_A(B,L_2)
+\]
+is exact at the middle term. In particular, if $A$ is preadmissible \cite[$0_{\mathrm{I}}$, 7.1.2]{egai} with ideal of definition $J$, $B$ is formally projective as a topological $A$-module, and $B/JB$ is formally smooth over $A/J$, then $B$ is formally smooth over $A$ \textup{(EGA~$0_{\mathrm{IV}}$, 19.4.7)}.
+\end{proposition}
+\begin{proof}
+The composite of the two maps is zero. Suppose an extension $0\to L\to E\xrightarrow{p} B/K\to 0$ over $A/J$ maps to zero in $\Exal^{\mathrm{top}}_A(B,L_2)$. After refining $(J,K)$ and pulling back $E$, the pushout $0\to L_2\to E/L_1\xrightarrow{\bar p} B/K\to 0$ admits an $A/J$-algebra section $s:B/K\to E/L_1$. The preimage $E_1\subset E$ of $s(B/K)$ is an $A/J$-subalgebra containing $L_1$ that maps onto $B/K$ with kernel $E_1\cap L=L_1$. Because $L^2=0$, the map $E_1\oplus_{L_1}L\to E$ sending $(e_1,l)\mapsto e_1+l$ is an isomorphism of extensions, showing that $[E]$ is the pushout of $[E_1]\in\Exal^{\mathrm{top}}_A(B,L_1)$.
+
+For the consequence, reducing modulo open ideals $U\subset J$ of $A$ via \cite[$0_{\mathrm{IV}}$, 19.4.2, 19.2.5]{ega} preserves formal projectivity of $B/UB$ over $A/U$ and leaves $(B/UB)/J(B/UB)=B/JB$, while $J/U$ is nilpotent in the discrete ring $A/U$. We may thus assume $A$ is discrete and $J$ is nilpotent. Filtering a discrete $B$-module $L$ by powers $J^i L$ and applying semiexactness reduces $\Exal^{\mathrm{top}}_A(B,L)=0$ to the case $JL=0$.
+
+Represent a class in $\Exal^{\mathrm{top}}_A(B,L)$ by $0\to L\to E\to S\to 0$ with $S=B/K$. Formal projectivity of $B$ over $A$ lifts the continuous $A$-linear map $B\to S$ to a continuous $A$-linear map $\sigma:B\to E$. Since $E$ is discrete, $\ker\sigma$ is an open $A$-submodule of $B$, so there exists an open ideal $K'\subset K\cap\ker\sigma$. Pulling back $E$ along $S'=B/K'\to S$ produces an extension $0\to L\to E'\xrightarrow{p'} S'\to 0$ representing the same class and admitting an $A$-linear section $s':S'\to E'$. Rename $(E',p')$ back to $(E,p)$. Since $JL=0$, the decomposition $E=L\oplus s'(S')$ gives $JE=s'(JS')$, hence $JE\cap L=0$ and $p(JE)=JS'$. Therefore $0\to L\to E/JE\to S'/JS'\to 0$ is a square-zero extension of $A/J$-algebras, and the natural $A$-algebra map
+\[
+ E \longrightarrow S'\times_{S'/JS'}(E/JE)
+\]
+is an isomorphism because it induces the identity on kernel $L$ and quotient $S'$. Formal smoothness of $B/JB$ over $A/J$ provides a continuous $A/J$-algebra lift $B/JB\to E/JE$ of $B/JB\to S'/JS'$. Pairing the composite $B\to E/JE$ with $B\to S'$ gives a continuous $A$-algebra lift $B\to E$ of $B\to S'$, whose kernel contains an open ideal $K''\subset K'$ of $B$ and thus splits the pullback of $E$ over $B/K''$. Thus $\Exal^{\mathrm{top}}_A(B,L)=0$.
+\end{proof}
+
+\small
+\let\regularbibliography\thebibliography
+\renewcommand{\thebibliography}[1]{\regularbibliography{#1}\setlength{\itemsep}{0pt}}
+\begin{thebibliography}{10}
+
+\bibitem{avramovfoxbyherzog}
+L.~L. Avramov, H.-B. Foxby, and B.~Herzog,
+\emph{Structure of local homomorphisms},
+J. Algebra \textbf{164} (1994), 124--145.
+\url{https://doi.org/10.1006/jabr.1994.1057}
+
+\bibitem{bass}
+H.~Bass,
+\emph{Finitistic dimension and a homological generalization of semi-primary rings},
+Trans. Amer. Math. Soc. \textbf{95} (1960), 466--488.
+\url{https://doi.org/10.1090/S0002-9947-1960-0157984-8}
+
+\bibitem{bergman}
+G.~M. Bergman,
+\emph{Continuity of homomorphisms on pro-nilpotent algebras},
+Illinois J. Math. \textbf{55} (2011), 749--770.
+\url{https://doi.org/10.1215/ijm/1369841783}
+(arXiv:1007.0223).
+
+\bibitem{brez}
+A.~Brezuleanu,
+\emph{Smoothness and regularity},
+Compositio Math. \textbf{24} (1972), 1--10.
+\url{https://www.numdam.org/item/CM_1972__24_1_1_0/}
+
+\bibitem{letter}
+P.~Deligne,
+\emph{Letter to A.~Grothendieck, 17~October 1966},
+Montpellier, Archives de Grothendieck, cote~23, scans~060--065, 1966.
+\url{https://grothendieck.umontpellier.fr/23.pdf}
+
+\bibitem{foxby}
+H.-B. Foxby and S.~Iyengar,
+\emph{Depth and amplitude for unbounded complexes},
+Contemp. Math. \textbf{331} (2003), 119--137.
+\url{https://arxiv.org/abs/math/0212125}
+
+\bibitem{egai}
+A.~Grothendieck and J.~Dieudonn\'e,
+\emph{\'El\'ements de g\'eom\'etrie alg\'ebrique. I.~Le langage des sch\'emas},
+Publ. Math. IH\'ES \textbf{4} (1960), 5--228.
+\url{https://doi.org/10.1007/BF02684778}
+
+\bibitem{ega}
+A.~Grothendieck and J.~Dieudonn\'e,
+\emph{\'El\'ements de g\'eom\'etrie alg\'ebrique. IV.~\'Etude locale des sch\'emas et des morphismes de sch\'emas, premi\`ere partie},
+Publ. Math. IH\'ES \textbf{20} (1964), 5--259.
+\url{https://doi.org/10.1007/BF02684747}
+
+\bibitem{errata}
+A.~Grothendieck and J.~Dieudonn\'e,
+\emph{\'El\'ements de g\'eom\'etrie alg\'ebrique. IV.~\'Etude locale des sch\'emas et des morphismes de sch\'emas, quatri\`eme partie},
+Publ. Math. IH\'ES \textbf{32} (1967), 5--361.
+\url{https://doi.org/10.1007/BF02732123}
+
+\bibitem{nasseh}
+S.~Nasseh and S.~Sather-Wagstaff,
+\emph{Cohen factorizations: weak functoriality and applications},
+J. Pure Appl. Algebra \textbf{219} (2015), 622--645.
+\url{https://doi.org/10.1016/j.jpaa.2014.05.017}
+(arXiv:1205.2119).
+
+\bibitem{stacks}
+The Stacks Project Authors,
+\emph{The Stacks Project},
+\url{https://stacks.math.columbia.edu}, 2026.
+
+\end{thebibliography}
+
+\end{document}

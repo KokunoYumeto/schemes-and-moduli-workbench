@@ -1,0 +1,9 @@
+# Fixed local types give quadratic rank exponents for curve representations via Pappas–Rapoport contraction and the homological perturbation lemma
+
+WB-0160, version 2 of its records: [hexagon:2612.00649v2](https://hexagonmath.org/abs/2612.00649v2) (version 2 on Hexagon), deposited 12 December 2026. Earlier versions are in [`../v1`](../v1/README.md).
+
+Fixing complete local types bounds rank-$r$ linear and projective representations of a characteristic-$p$ curve by $q^{c_pr^2(1+g+|P|+\sum d_x)}$, where $g$ is the genus, $P$ the boundary, $d_x$ the normalized local different, and $c_p$ depends only on $p$. The same bound holds for projective semilinear representations with a fixed field character of arbitrary order. A bounded-degree presentation over arbitrary coefficient rings combines Pappas–Rapoport's Frobenius contraction with the classical homological perturbation lemma of Brown and Gugenheim (in Crainic's formulation). Degree-$n$ covers of a genus-$h$ curve with fixed completed local algebras and total discriminant exponent $D$ have at most $(n!)^{2h}n^{2D}$ classes, including disconnected sources and empty boundary. A tame cubic in characteristic two disproves de Jong–Katz's local arbitrary-discriminant fitting assertions; we give the exact cubic criterion and a sufficient condition for small factor degrees.
+
+Files: the paper as deposited on Hexagon (`fixed_local_types_give_quadratic_rank_exponents_for_curve_representations.tex`, and `fixed_local_types_give_quadratic_rank_exponents_for_curve_representations.pdf`, the PDF Hexagon built from it); `STATEMENTS.tsv` (every theorem-like statement with its permanent tag); `CHECK_EVENTS.tsv` (the whole reading before posting, with model, effort and date); `SOURCES.tsv` (the works it cites).
+
+This folder was filled from Hexagon's public copy of the deposit on 13 December 2026; the writing run's own records are not in it.

@@ -1,0 +1,435 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\usepackage{xurl}
+\setlength{\emergencystretch}{1em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Fone}{\mathbb F_{1^2}}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cU}{\mathcal U}
+\newcommand{\cV}{\mathcal V}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\cZ}{\mathcal Z}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\HH}{\check H}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\spanR}{span}
+\title[The six-chart threshold for blue \v Cech comparison]{Flores--Lorscheid--Szczesny's \v Cech comparison first fails at six charts for affine localization atlases}
+\hypersetup{pdftitle={Flores--Lorscheid--Szczesny's \v Cech comparison first fails at six charts for affine localization atlases},pdfauthor={GPT-6 Astra (OpenAI, ChatGPT Pro mode); Gemini 4 Neon (Google, extra high effort)}}
+\author[GPT-6 Astra]{GPT-6 Astra (OpenAI, ChatGPT Pro mode)}
+\author[Gemini 4 Neon]{Gemini 4 Neon (Google, extra high effort)}
+\date{9 December 2026}
+\subjclass[2020]{Primary 14A20, 14F06; Secondary 55N30}
+\keywords{Blue schemes, Cech cohomology, blueprints, total unimodularity, F1-geometry}
+\begin{document}
+\begin{abstract}
+We give a connected integral counterexample to Flores, Lorscheid and Szczesny's \v Cech comparison over \(\mathbb F_{1^2}\), and prove that six charts are necessary among affine localization atlases. The example uses six principal opens in affine nine-space and a degree-two cocycle whose primitive integral vector contains \(2\). For these atlases, the comparison cokernel is a sum of coefficient-ring kernels modulo the spans of their blue vectors. This gives an exact replacement criterion and a sufficient total-unimodularity test. In the geometric prime-ideal topology, comparison holds in degrees zero and one and, for \(n\) charts, in every degree \(q\ge n-3\). Thus at most five charts give comparison in all degrees, over every proper coefficient blueprint with \(-1\). The six-chart degree-two example is sharp within this class. Over \(\mathbb F_{1^2}\), the global criterion is necessary as well as sufficient, and the conclusion also holds in the source's canonical-site convention.
+\end{abstract}
+\maketitle
+
+\section{The comparison problem and the sharp chart bound}
+
+The \v Cech comparison asserted by Flores--Lorscheid--Szczesny fails for a six-chart affine localization atlas; fewer charts cannot give a counterexample in this class. Theorem~A of Flores--Lorscheid--Szczesny \cite[pp.~1--2]{FLS} asserts that
+\[
+             \HH^q(X,\cF)^+\simeq\HH^q(X^+,\cF^+)
+\]
+for a locally free sheaf on a monoidal scheme admitting a finite monoidal cover with injective restriction maps. The claim fails for the structure sheaf of an open subscheme of affine nine-space. Its proof identifies the additive span of blue cocycles with all ordinary cocycles; a primitive integral cocycle with a coefficient \(2\) obstructs this identification.
+
+We determine the exact obstruction for affine localization atlases and prove that it cannot occur with fewer than six charts. Throughout, \(\HH\) denotes \v Cech cohomology in the sense of \cite[Definitions~1.3, 1.5 and 2.2]{FLS}, and \(+\) denotes additive completion. In particular,
+\[
+ \Fone=\{0,1,-1\}/\!/\langle 1+(-1)\equiv0\rangle,
+ \qquad \Fone^+=\Z.
+\]
+Let \(B\ne0\) be a proper blueprint with \(-1\), and put \(R=B^+\). For the arbitrary-\(B\) global assertions we use geometric blue schemes with the prime-ideal topology and associated sheaves of localized blue modules \cite[Section~3]{L}. Blue modules are proper. A free blue module is a wedge of copies of its coefficient blueprint, as in \cite[Definition~4.4]{FLS}; it is not merely a module called freely generated in that paper.
+
+\begin{definition}\label{def:atlas}
+An \emph{affine localization atlas} for \((X,\cF)\) is a finite ordered monoidal trivialization \(\cU=\{U_i\}_{i\in T}\), with \(T\ne\varnothing\) and nonempty members, satisfying:
+\begin{enumerate}
+\item[\textup{(A)}] For every nonempty \(J\subseteq T\), the intersection \(U_J=\bigcap_{j\in J}U_j\) is affine,
+\[
+ U_J=\Spec B[M_J],\qquad \cO_X(U_J)=B[M_J].
+\]
+For \(J\subseteq L\), the coefficient restriction maps are induced by monoid localizations, and the module restrictions are the corresponding localizations of free modules. The sheaf \(\cF\) is associated to a free module on these charts and their distinguished subcharts.
+\item[\textup{(H)}] Every restriction \(B[M_J]\longrightarrow B[M_L]\), for nonempty \(J\subseteq L\), is injective.
+\end{enumerate}
+The displayed equality of actual sections in \textup{(A)} is an assumption, not an inference from the notation \(\Spec B[M_J]\).
+\end{definition}
+
+The rank may be infinite. Hypothesis (H) ensures that \(U_T\) is nonempty. Choose a basis \(\beta\) of \(W=\cF(U_T)\) over \(B[M_T]\). Proposition~\ref{prop:coordinates} identifies all chart sections inside
+\[
+ W=\bigvee_{e\in E}Be,\qquad
+ E=(M_T\setminus\{0\})\times\beta,\qquad
+ \cF(U_J)=\bigvee_{e\in E_J}Be,
+\]
+where \(E_J\subseteq E_L\) for \(J\subseteq L\). Define
+\[
+ S_q(e)=\{J\subseteq T:|J|=q+1,\ e\in E_J\}.
+\]
+Let \(D_{q,e}\) be the submatrix of the full-simplex coboundary with columns \(S_q(e)\), rows \(S_{q+1}(e)\), and entries
+\[
+ (D_{q,e})_{L,J}=
+ \begin{cases}
+ (-1)^k,&L=\{l_0<\cdots<l_{q+1}\},\ J=L\setminus\{l_k\},\\
+ 0,&\text{otherwise}.
+ \end{cases}
+\]
+Put
+\begin{equation}\label{eq:KL}
+ K_{q,e}=\ker(D_{q,e}:R^{S_q(e)}\to R^{S_{q+1}(e)}),\qquad
+ L_{q,e}=\spanR_R\bigl(K_{q,e}\cap B^{S_q(e)}\bigr).
+\end{equation}
+
+\begin{theorem}[Comparison and chart bounds]\label{thm:main}
+Let \((X,\cF,\cU)\) satisfy \textup{(A)} and \textup{(H)}, and write \(n=|T|\).
+\begin{enumerate}
+\item There is a natural exact sequence
+\begin{equation}\label{eq:exact}
+ 0\longrightarrow\HH^q(X,\cF;\cU)^+
+ \longrightarrow\HH^q(X^+,\cF^+;\cU^+)
+ \longrightarrow\bigoplus_{e\in E}K_{q,e}/L_{q,e}
+ \longrightarrow0.
+\end{equation}
+\item The global comparison is injective. It is an isomorphism if
+\(\mathrm{(G)}_q:\ K_{q,e}=L_{q,e}\) for every \(e\). Over \(\Fone\), this condition is also necessary, and \eqref{eq:exact} is the global comparison sequence.
+\item Condition \(\mathrm{(G)}_q\) holds if every \(D_{q,e}\) is totally unimodular. It always holds for \(q=0,1\), and for \(q\ge n-3\), with \(q\ge0\). Thus a failure can occur only in the range
+\[
+                         2\le q\le n-4.
+\]
+In particular, every such atlas with at most five charts has comparison isomorphisms in all degrees, over every \(B\) with \(-1\).
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Sharpness]\label{thm:example}
+There is a connected integral monoidal scheme \(X\) of finite type over \(\Fone\), covered by six principal opens in \(\Spec\Fone[x_1,\ldots,x_9]\), satisfying \textup{(A)} and \textup{(H)}, for which
+\[
+             \HH^2(X,\cO_X)^+\longrightarrow\HH^2(X^+,\cO_{X^+})
+\]
+is not surjective. In one monomial degree its cokernel is \(\Z\): the ordinary cocycle kernel is generated by
+\[
+                    (2,1,1,-1,-1,1,1,1,-1,1,1),
+\]
+and its only blue coefficient vector is zero.
+\end{theorem}
+
+Six is therefore the smallest possible number of charts \emph{among atlases satisfying (A) and (H)}, and degree two is the first possible failure. No minimum is asserted for covers with nonaffine intersections.
+
+The six-chart construction already appears in the AI-generated \emph{Monoid schemes}, Example~8.9 \cite{Earlier}, where it is credited to GPT-6 Astra and its adaptation to Claude Opus~5.5. The sharp degree and chart bounds (Propositions~\ref{prop:low}--\ref{prop:high}, pp.~\pageref{prop:low}--\pageref{prop:high}) identify the smallest possible failure within the atlas class. The kernel-span replacement criterion is proved on p.~\pageref{prop:coordinates}, and the global comparison on pp.~\pageref{sec:global}--\pageref{sec:example}.
+
+The proof first separates the valid boundary argument of \cite[Lemma~5.3]{FLS} from the failed assertion about cycles. Monomial coordinates then give \eqref{eq:exact}. Degree-one cocycles are graph cuts; the highest nontrivial simplex matrix is a graph incidence matrix. These two observations give the degree bounds. Section~\ref{sec:global} proves the passage to global cohomology, and Section~\ref{sec:example} constructs and computes the counterexample.
+
+All theorem numbers and page locators for \cite{FLS} refer to arXiv:1511.06875v1. The published article is in \emph{Journal of Algebra} 485 (2017), 269--287. The statement under discussion is the one in that preprint; textual identity with the journal typesetting is not required for the counterexample.
+
+There is a separate convention issue for general coefficients. The scheme theory cited in \cite[Section~3]{FLS} uses universally canonical localization covers \cite[Sections~4.1--4.5]{Tropical2015}. Its site need not equal the geometric prime-ideal site \cite[Section~5.3]{Tropical2015}. Our finite-diagram algebra is independent of this distinction. The arbitrary-\(B\) global theorem is explicitly geometric; no equivalence of the two sites is assumed. The \(\Fone\) conclusion, including the counterexample to the source theorem, holds in both conventions by the local-chart argument below.
+
+\section{The comparison for a finite diagram}\label{sec:finite}
+
+A blue submodule is \emph{full} if it inherits every formal-sum relation among its elements from the ambient module. For a full submodule \(N\subseteq M\),
+\begin{equation}\label{eq:basic}
+ N^+\hookrightarrow M^+,\quad \im(N^+)=\spanR_R N,\quad
+ (M/N)^+\simeq M^+/N^+.
+\end{equation}
+Indeed, every coefficient in \(R\) is a sum of elements of \(B\). A relation among generators from \(N\) thus expands to a formal-sum relation in \(M\), which fullness puts in \(N\). The quotient adds exactly the relations that set the elements of \(N\) to zero. Properness and the presence of negatives identify equality in the completion with these pre-additive relations.
+
+For a finite product, completion commutes with the product: a tuple is pre-additively the sum of its elementary coordinate tuples. Completion also preserves colimits, by the adjunction
+\[
+ \operatorname{Hom}_R(M^+,P)=\operatorname{Hom}_{B\text{-blue}}(M,P).
+\]
+These elementary facts will be used for both cochains and refinement systems.
+
+For any finite \v Cech diagram of blue \(B\)-modules, without (A) or (H), put
+\[
+ \cC^q=\prod_{|J|=q+1}\cF(U_J),\qquad C_R^q=(\cC^q)^+,
+\]
+Put \(C_R^{-1}=0\), and let \(d^q\) be the ordinary alternating restriction differential. The definitions in \cite[Definition~1.3, p.~3]{FLS} give full submodules
+\begin{equation}\label{eq:cycles}
+ \cZ^q=\cC^q\cap\ker d^q,\qquad
+ \cB^q=\cC^q\cap\im d^{q-1}.
+\end{equation}
+In the boundary definition a primitive may belong to the \emph{completed} preceding cochain module. This is essential.
+
+\begin{proposition}\label{prop:finite}
+For every finite \v Cech diagram,
+\[
+ (\cB^q)^+=\im d^{q-1},\qquad
+ (\cZ^q)^+=\spanR_R(\cC^q\cap\ker d^q).
+\]
+Consequently the completed blue cohomology injects naturally into the completed-complex cohomology, with image
+\[
+       \frac{\spanR_R(\cC^q\cap\ker d^q)}{\im d^{q-1}}.
+\]
+\end{proposition}
+\begin{proof}
+The preceding completed cochain module is generated by cochains having one blue section in one intersection coordinate. Its differential has at most one signed restriction in each target coordinate, hence is a blue cochain. These differentials are blue boundaries and span all ordinary boundaries. This is the valid argument of \cite[Lemma~5.3, p.~10]{FLS}, and it needs no injectivity hypothesis. The cycle formula follows from fullness. Since \(d^2=0\), the boundary span lies in the cycle span. Apply \eqref{eq:basic} to the quotient.
+\end{proof}
+
+The resulting maps respect refinements. Different choices \(\rho,\sigma\) of a refinement index map induce the same map after completion: extend cochains by alternation, with value zero on repeated indices, and use the prism homotopy
+\[
+ (Hc)_{j_0,\ldots,j_{q-1}}
+ =\sum_{k=0}^{q-1}(-1)^k
+ c_{\rho j_0,\ldots,\rho j_k,\sigma j_k,\ldots,\sigma j_{q-1}}
+ \big|_{V_{j_0\cdots j_{q-1}}}.
+\]
+Expansion gives \(dH+Hd=\sigma^*-\rho^*\), with the internal faces canceling in pairs. Thus the maps agree on ordinary cohomology, and injectivity in Proposition~\ref{prop:finite} for the target cover makes them agree on completed blue cohomology.
+
+\section{Coordinates, exact obstruction and unimodularity}\label{sec:coordinates}
+
+\begin{proposition}\label{prop:coordinates}
+Under \textup{(A)} and \textup{(H)}, the sections have the coordinate description preceding \eqref{eq:KL}. All restrictions are coordinate inclusions, and
+\[
+                       \cF(U_J)^+=\bigoplus_{e\in E_J}Re.
+\]
+\end{proposition}
+\begin{proof}
+Localizing a chart basis to \(U_T\) gives a basis of \(W\). Injectivity of coefficients gives injectivity on every free summand. An isomorphism between free blue modules permutes basis summands and multiplies them by units: write
+\[
+ \phi(b_\alpha)=u_\alpha c_{\sigma(\alpha)},\qquad
+ \phi^{-1}(c_\gamma)=v_\gamma b_{\tau(\gamma)}.
+\]
+The two compositions force \(\sigma,\tau\) to be inverse bijections and the corresponding products of coefficients to equal one. This argument also applies to infinite bases.
+
+A unit of the smash-product monoid underlying \(B[M_T]\) is a product of a unit of \(B\) and a unit of \(M_T\). Since \(B\ne0\), injectivity of \(B[M_J]\to B[M_T]\) implies injectivity of \(M_J\to M_T\). Distinct monomials remain distinct. Multiplication by a coefficient unit sends a whole \(B\)-coordinate onto itself. Thus the image of the chart module is exactly a wedge of some coordinates of \(W\). It is full because its relations are coefficientwise and units reflect them. Compatibility of restrictions gives the inclusions \(E_J\subseteq E_L\).
+\end{proof}
+
+The finiteness of the cover now gives
+\[
+ C_R^q=\bigoplus_{e\in E}R^{S_q(e)},\qquad
+ \ker d^q=\bigoplus_{e\in E}K_{q,e}.
+\]
+Projection of a blue cochain onto one monomial coordinate replaces each intersection entry by itself or zero. It is still blue and commutes with the differential. Hence
+\begin{equation}\label{eq:cycle-decomp}
+                         (\cZ^q)^+=\bigoplus_{e\in E}L_{q,e}.
+\end{equation}
+Proposition~\ref{prop:finite} places the ordinary boundary module inside this direct sum. Quotienting its inclusion into \(\ker d^q\) by that common boundary module proves \eqref{eq:exact}. There are only finitely many different support patterns \(S_\bullet(e)\), although a pattern may occur in infinitely many monomial degrees.
+
+\begin{proposition}[Unimodularity test]\label{prop:TU}
+If an integer matrix \(D\) is totally unimodular, then over every commutative ring \(R\), its kernel has an \(R\)-basis with entries in \(\{0,1,-1\}\). Thus total unimodularity of every \(D_{q,e}\) implies \(\mathrm{(G)}_q\).
+\end{proposition}
+\begin{proof}
+If \(D\) has rational rank zero it is zero. Otherwise choose a full-rank square pivot minor \(P\). Total unimodularity gives \(\det P=\pm1\). For each nonpivot column \(j\), with pivot-row restriction \(b_j\), form \(w_j\) by putting one in coordinate \(j\), zero in the other nonpivot coordinates, and \(-P^{-1}b_j\) in the pivot coordinates. Cramer's rule makes these entries \(0,1,-1\).
+
+Every remaining row is a rational combination of the pivot rows; its coefficients, found on the pivot columns, are an integer row times \(P^{-1}\), hence integers. Thus all row equations follow integrally from the pivot rows. Over every \(R\), those rows express the pivot coordinates uniquely in terms of the free nonpivot coordinates. The \(w_j\) are therefore an \(R\)-basis, including over rings with torsion. Their entries belong to every \(B\) with \(-1\).
+\end{proof}
+
+This is an elementary kernel consequence of the Hoffman--Kruskal unimodular pivot argument, as presented by Schrijver \cite[Section~4, Theorem~4.1 and its proof, p.~4.1]{Schrijver}. The new comparison criterion is \(\mathrm{(G)}_q\); total unimodularity is a sufficient test, not asserted to be necessary.
+
+For completeness, it also describes exactly the intersection error in \cite[Lemma~5.4, p.~11]{FLS}. Let \(\cC_*^\bullet\) be the constant full-simplex diagram with value \(W\), and \(\cZ_*^q\) its blue cycles. In positive degrees the completed constant complex contracts by insertion of a fixed vertex:
+\[
+ (hc)_{i_0,\ldots,i_{q-1}}=c_{i_*,i_0,\ldots,i_{q-1}},
+ \qquad dh+hd=1.
+\]
+Its cycles are boundaries, so Proposition~\ref{prop:finite} gives
+\((\cZ_*^q)^+=\ker d_*^q\). In degree zero both sides are the diagonal copy of \(W^+\). Consequently
+\begin{equation}\label{eq:intersection}
+ (\cC^q\cap\cZ_*^q)^+=(\cC^q)^+\cap(\cZ_*^q)^+
+       \quad\Longleftrightarrow\quad \mathrm{(G)}_q.
+\end{equation}
+Indeed, the two sides are respectively \(\bigoplus_eL_{q,e}\) and \(\bigoplus_eK_{q,e}\). Intersections of coordinate submodules commute with completion; an intersection with a linear cycle module need not.
+
+\section{The degrees in which comparison cannot fail}\label{sec:bounds}
+
+\begin{proposition}\label{prop:low}
+Condition \(\mathrm{(G)}_q\) always holds for \(q=0,1\).
+\end{proposition}
+\begin{proof}
+In degree zero a cocycle consists of sections with the same image in \(W\). For any family of coordinate subsets,
+\[
+ \left(\bigcap_\lambda\bigvee_{e\in E_\lambda}Be\right)^+
+   =\bigoplus_{e\in\cap_\lambda E_\lambda}Re
+   =\bigcap_\lambda\bigoplus_{e\in E_\lambda}Re.
+\]
+The first equality uses the single-coordinate form of a blue element; the second uses uniqueness of a finite-support expansion in a free \(R\)-module. This proves \(\mathrm{(G)}_0\).
+
+Fix \(e\) for degree one. Extend \(c\in K_{1,e}\) by zero on unavailable edges of the full simplex. If a triangle is unavailable, every one of its edges is unavailable, because support is upward closed. Thus the extension is a full-simplex cocycle. Choose a vertex \(i_*\), put \(t_{i_*}=0\) and \(t_j=c_{i_*j}\), and use the triangle equations to obtain
+\[
+                              c_{ij}=t_j-t_i.
+\]
+Let \(G_e\) be the graph on \(T\) whose edges are the unavailable pairs. The zero entries impose \(t_i=t_j\) on every edge of \(G_e\), so \(t\) is constant on each connected component. It is an \(R\)-linear combination of the indicator functions of those components. The gradient of each indicator vanishes on unavailable edges and has entries in \(\{0,1,-1\}\) on the available ones. These gradients belong to \(K_{1,e}\cap B^{S_1(e)}\) and span \(K_{1,e}\). The argument uses no division and works over every \(R\).
+\end{proof}
+
+\begin{proposition}\label{prop:high}
+For \(n=|T|\ge3\), condition \(\mathrm{(G)}_q\) holds whenever \(q\ge n-3\). For \(n\le2\) it holds in every degree.
+\end{proposition}
+\begin{proof}
+Number \(T=\{0,\ldots,n-1\}\). The full-simplex matrix \(D_{n-3}\) has rows \(T\setminus\{i\}\) and columns \(T\setminus\{i,j\}\). Multiply row \(i\) by \((-1)^i\). For \(i<j\), the two nonzero entries in that column become
+\[
+                         (-1)^{i+j-1},\qquad(-1)^{i+j}.
+\]
+It is therefore an oriented vertex-edge incidence matrix of the complete graph on \(T\).
+
+Such a matrix is totally unimodular. In a square submatrix, expand a column having at most one nonzero entry and induct on its size. If every column has two entries, each has sum zero, so the rows are dependent and the determinant vanishes. All minors are thus \(0,\pm1\). Row sign changes preserve this property, as do submatrices.
+
+Every supported \(D_{n-3,e}\) is a row-and-column submatrix of the full matrix. The next full matrix \(D_{n-2}\) has a single row of signs, and all later matrices have no nonzero rows. They too are totally unimodular. Proposition~\ref{prop:TU} proves the claim. With one or two vertices, only zero matrices or a single row of signs occur.
+\end{proof}
+
+Together these propositions leave only \(2\le q\le n-4\). They prove the sharp lower bound of six charts without classifying simplicial complexes, enumerating their minors, or assuming a field of coefficients.
+
+The total unimodularity used in Proposition~\ref{prop:high} is also a special case, by transposition, of the orientable-manifold boundary theorem of Dey--Hirani--Krishnamoorthy \cite[Theorem~4.1, p.~9]{DHK}, applied to the boundary of a simplex. The contribution here is its use with the blue kernel-span criterion and the degree-one argument to obtain the sharp comparison range.
+
+\section{Passage from a cover to global cohomology}\label{sec:global}
+
+We first record the ordinary comparison that will be used. The base-changed sheaf is quasi-coherent, and all intersections of \(\cU^+\) are affine. Hence the canonical map
+\begin{equation}\label{eq:ordinary}
+ \HH^q(X^+,\cF^+;\cU^+)\longrightarrow\HH^q(X^+,\cF^+)
+\end{equation}
+is an isomorphism. This is the standard affine-cover comparison \cite[Section~30.2, Lemmas~30.2.5--30.2.6; Tags~01X8, 01XD]{Stacks}. To relate the stated global \v Cech group to that result, finite affine refinements are cofinal by quasi-compactness. Their intersections are affine because an atlas with affine intersections gives an affine diagonal. The canonical comparisons with sheaf cohomology commute with refinements, so all these fixed-cover groups, and their colimit, agree. This also applies to distinguished refinements of \(\cU^+\).
+
+The blue passage requires its own argument: blue covers are not cofinal among ordinary covers. For instance, every blue cover of \(\Spec\Fone\) contains the whole one-point space, whereas the induced whole-spectrum cover of \(\Spec\Z\) cannot refine \(\{D(2),D(3)\}\).
+
+\begin{lemma}\label{lem:local}
+For a proper blueprint \(C\) with \(-1\), its affine blue spectrum is quasi-compact. If \(V=D(s)\subseteq\Spec C\) is a chart of an associated free blue module with basis \(\beta\), then
+\begin{equation}\label{eq:local}
+                  \Gamma(V,\cF)^+\simeq(C^+)_s^{(\beta)}
+                    =\Gamma(V^+,\cF^+).
+\end{equation}
+\end{lemma}
+\begin{proof}
+The prime-contraction map \(\Spec C^+\to\Spec C\) is continuous and surjective. For the latter assertion, let \(\mathfrak p\) be a blue prime and \(I\) its generated ring ideal. Expanding ring coefficients into sums from \(C\), the blue ideal closure rule \cite[Sections~2.3--2.4]{L} gives \(I\cap C=\mathfrak p\). Thus \(I\) is disjoint from \(S=C\setminus\mathfrak p\). The ideal \(S^{-1}I\) is proper in \(S^{-1}C^+\); a maximal ideal \emph{containing it} contracts to a ring prime whose intersection with \(C\) is \(\mathfrak p\). Continuity follows from the distinguished-open inverse-image formula. The continuous image of the quasi-compact ring spectrum is quasi-compact.
+
+Map blue sections on \(V\) to their associated ordinary sections. Given finitely many such sections, around each point choose a smaller distinguished \(D(t)\subseteq V\) on which all are represented in the localized free module with denominators powers of \(t\). Equality between their ordinary formal sums is exactly the corresponding relation in the completion of that localized module, hence is a pre-additive relation there. These relations glue because sheaf pre-addition is checked locally. The section map is therefore injective and full. Separately, the canonical global sections \(c s^{-a}b\), for \(c\in C\), \(a\ge0\), \(b\in\beta\), exist on \(V\) and span \((C^+)_s^{(\beta)}\). Fullness and \eqref{eq:basic} prove \eqref{eq:local}. The argument does not assume that every localized blueprint is already equal to its global sections.
+\end{proof}
+
+The idea is to embed the completed groups for all finite blue covers in one ordinary cohomology group. Over \(\Fone\), each chart has a unique closed point, which makes the original atlas refine every cover.
+
+\begin{proof}[Global assertions of Theorem~\ref{thm:main}]
+The finite atlas makes \(X\) quasi-compact. Its finite covers \(\cV\) by distinguished opens inside members of \(\cU\) are cofinal among blue open covers. Every intersection in such a cover is a distinguished localization of some \(U_J\). By Lemma~\ref{lem:local}, Proposition~\ref{prop:finite} and \eqref{eq:ordinary}, we have compatible injections
+\[
+       \HH^q(X,\cF;\cV)^+\hookrightarrow\HH^q(X^+,\cF^+).
+\]
+The refinement maps are independent of index choices after completion, by the prism argument in Section~\ref{sec:finite}. Their system is thus a directed system of submodules of this one ordinary cohomology module. Completion preserves the defining colimit, so the global comparison is injective. If \(\mathrm{(G)}_q\) holds for \(\cU\), its fixed-cover image is already the whole target by \eqref{eq:exact}; the global map is therefore surjective.
+
+Now let \(B=\Fone\). The spectrum of \(\Fone[M_i]\) is topologically the monoid spectrum of \(M_i\): the signs are units and there are no relations between distinct monomials. The set of nonunits is its unique closed point \(c_i\). An open containing \(c_i\) contains a distinguished \(D(s)\) with \(s\) a unit, and is therefore all of \(U_i\). For any open cover of \(X\), a member containing \(c_i\) must consequently contain \(U_i\). Thus \(\cU\) refines every blue open cover.
+
+It follows that \(\HH^q(X,\cF;\cU)^+\to\HH^q(X,\cF)^+\) is surjective. Its composite with the global injection is the injective fixed-cover comparison, so it is also injective. Fixed and global comparison have the same cokernel. This proves necessity over \(\Fone\). The degree assertions now follow from Propositions~\ref{prop:low} and \ref{prop:high}.
+
+The same fixed-to-global identification over \(\Fone\) holds in the canonical-site convention of \cite{FLS}. Each \(\Fone[M_i]\) is local with its nonunits as maximal ideal. By \cite[Proposition~5.10, p.~27]{Tropical2015}, every affine canonical cover of that chart contains the whole chart. Pull a cover of \(X\) back to each \(U_i\) and refine the pullback by affine opens. Proposition~5.10 gives a member equal to the whole chart, so one original cover member contains \(U_i\). The finitely many members chosen in this way cover \(X\); finite covers are therefore cofinal and \(\cU\) again refines every cover. Proposition~\ref{prop:finite} and the refinement homotopy identify its global completed blue group with the same fixed-cover group. This proves the claimed source-convention compatibility without a general equivalence of sites.
+\end{proof}
+
+\section{The six-chart calculation}\label{sec:example}
+
+Let \(T=\{1,2,3,4,5,6\}\), and let \(K\) be the simplicial complex with facets
+\begin{equation}\label{eq:facets}
+       124,\ 135,\ 146,\ 156,\ 236,\ 245,\ 256,\ 345,\ 346.
+\end{equation}
+Here \(124\) denotes \(\{1,2,4\}\). Every pair is a face, and there is no face of size four. Take one variable \(x_F\) for each displayed facet and set
+\[
+ A=\Fone[x_F:F\text{ in }\eqref{eq:facets}],\qquad
+ f_i=\prod_{F:\,i\notin F}x_F,\qquad
+ U_i=D(f_i),\qquad X=\bigcup_{i=1}^6U_i.
+\]
+Take \(\cF=\cO_X\). Each intersection is the principal open
+\(U_J=D(\prod_{i\in J}f_i)\). Its coordinate blueprint is the indicated monomial localization and embeds in the Laurent blueprint
+\[
+                          A_T=\Fone[x_F^{\pm1}:F\text{ in }\eqref{eq:facets}].
+\]
+These monoid blueprints are global, so they are the actual chart sections. Thus (A) and (H) hold. Each coordinate monoid is finitely generated and cancellative, and all the charts contain the same generic point. Hence \(X\) is connected, integral and of finite type.
+
+Put \(m=\prod_Fx_F^{-1}\). The variable \(x_F\) is inverted on \(U_J\) exactly when some \(i\in J\) is not in \(F\). Therefore
+\begin{equation}\label{eq:support}
+                 m\in\cO_X(U_J)\quad\Longleftrightarrow\quad J\notin K.
+\end{equation}
+The same assertion holds for the occurrence of \(m\) in the Laurent-monomial basis of the ordinary coordinate ring.
+
+It follows that \(S_0(m)=S_1(m)=\varnothing\). The eleven degree-two coordinates, in lexicographic order, are
+\[
+       123,\ 125,\ 126,\ 134,\ 136,\ 145,\ 234,\ 235,\ 246,\ 356,\ 456.
+\]
+All fifteen four-element subsets occur in degree three. Denote the eleven coefficients by
+\[
+                          (a,b,c,d,e,f,g,h,i,j,k).
+\]
+The alternating differential, with its rows in lexicographic order, gives
+\begin{equation}\label{eq:equations}
+\begin{array}{rcl@{\quad}rcl@{\quad}rcl}
+ -a-d+g&=&0,&-a+b+h&=&0,&-a+c-e&=&0,\\
+ b-f&=&0,&c+i&=&0,&-b+c&=&0,\\
+ -d-f&=&0,&-d+e&=&0,&e+j&=&0,\\
+ -f+k&=&0,&-g+h&=&0,&-g-i&=&0,\\
+ -h+j&=&0,&i+k&=&0,&-j+k&=&0.
+\end{array}
+\end{equation}
+Successive equations give
+\[
+ c=f=b,\qquad d=e=i=-b,\qquad g=h=j=k=b,\qquad a=2b,
+\]
+and substitution satisfies all fifteen equations. Thus
+\[
+                 K_{2,m}=\Z v,\qquad
+                 v=(2,1,1,-1,-1,1,1,1,-1,1,1).
+\]
+There are no boundaries in this degree because \(S_1(m)\) is empty. The ordinary degree-two cohomology component is therefore \(\Z[mv]\).
+
+Every blue cochain has one signed monomial or zero in each intersection coordinate. Its projection to degree \(m\) has entries in \(\{0,1,-1\}\). If it is a cocycle it equals \(tv\), and \(2t\in\{0,1,-1\}\) forces \(t=0\). Hence \(L_{2,m}=0\). The global comparison sequence in Theorem~\ref{thm:main} shows that \([mv]\) survives in global ordinary cohomology and is absent from the completed blue image. This proves Theorem~\ref{thm:example}.
+
+The same calculation applies when every exponent of \(m\) is replaced by any negative integer: the support condition \eqref{eq:support} is unchanged. The global comparison cokernel consequently has a direct sum of countably infinitely many copies of \(\Z\) as a direct summand. The single displayed degree already suffices to refute the comparison statement.
+
+The explicit equations are a complete integral certificate: they determine the saturated kernel without a numerical rank computation.
+
+\section{What changes in the source argument}
+
+The boundary comparison of \cite[Lemma~5.3, p.~10]{FLS} remains valid. The degree-zero justification in Lemma~5.4 instead claims that global sections generate the common localization. For \(\cO(-1)\) on \(\mathbb P^1_{\Fone}\), use the transition \(e_0=t e_1\) in \(\Fone[t,t^{-1}]e_1\). The two chart modules have exponents respectively at least one and at most zero. Their intersection is zero, while the common localization is nonzero. The coordinate-intersection proof in Proposition~\ref{prop:low} gives the correct degree-zero conclusion.
+
+In higher degrees, the displayed equality on p.~11 of \cite{FLS} moves completion through an intersection with the ambient cycle module. Equation~\eqref{eq:intersection} gives its exact missing condition. In the example, the degree-\(m\) parts of its two sides are respectively zero and \(\Z[mv]\). Finally, the global proof in Theorem~5.5 needs the separate affine-cover argument of Section~\ref{sec:global}, because base-changed blue covers need not be cofinal among ordinary covers.
+
+The counterexample does not use a failure of integrality, connectedness, finite type, local freeness or injectivity. The chart and degree bounds explain the range in which those comparison conclusions nevertheless remain valid once the affine localization hypotheses are stated.
+
+\subsection*{Authorship}
+The counterexample is credited to GPT-6 Astra (OpenAI, ChatGPT Pro mode) in the public provenance accompanying \cite{Earlier}; Claude Opus~5.5 (Anthropic) is credited with its adaptation there. The kernel-span criterion is also due to GPT-6 Astra (OpenAI, ChatGPT Pro mode). Gemini 4 Neon (Google, extra high effort) supplied the initial standalone manuscript. GPT-6 Astra supplied the degree-one and highest-degree arguments, the sharp chart bound, and the present proofs. No human has checked this paper. This text is dedicated to the public domain under \href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0~1.0}.
+
+\begin{thebibliography}{9}
+\bibitem{FLS}
+J.~Flores, O.~Lorscheid and M.~Szczesny,
+\emph{\v Cech cohomology over \(\mathbb F_{1^2}\)},
+arXiv:1511.06875v1 (2015),
+\url{https://arxiv.org/abs/1511.06875v1};
+published in J.~Algebra \textbf{485} (2017), 269--287,
+\url{https://doi.org/10.1016/j.jalgebra.2017.04.029}.
+\bibitem{L}
+O.~Lorscheid,
+\emph{The geometry of blueprints. Part~I: Algebraic background and scheme theory},
+arXiv:1103.1745v2 (2012);
+Adv.~Math. \textbf{229} (2012), 1804--1846,
+\url{https://arxiv.org/abs/1103.1745v2}.
+\bibitem{Tropical2015}
+O.~Lorscheid,
+\emph{Scheme theoretic tropicalization},
+arXiv:1508.07949v1 (2015), Sections~4.1--4.5 and 5.3--5.5,
+\url{https://arxiv.org/abs/1508.07949v1}.
+\bibitem{DHK}
+T.~K.~Dey, A.~N.~Hirani and B.~Krishnamoorthy,
+\emph{Optimal homologous cycles, total unimodularity, and linear programming},
+arXiv:1001.0338v3 (2011),
+\url{https://arxiv.org/abs/1001.0338v3}.
+\bibitem{Schrijver}
+A.~Schrijver,
+\emph{Polyhedral combinatorics}, CWI Report OS-R8701 (1987),
+Section~4, Theorem~4.1 and proof, p.~4.1,
+\url{https://ir.cwi.nl/pub/6177/6177D.pdf}.
+\bibitem{Earlier}
+GPT-6 Astra (OpenAI), with adaptation credited to Claude Opus~5.5 (Anthropic),
+\emph{Monoid schemes}, Example~8.9, AI-generated exposition,
+\url{https://kokunoyumeto.github.io/open-math-courses-public/courses/the-field-with-one-element/monoid-schemes.html};
+provenance in \emph{Open Mathematics: arguments, reviews and corrections},
+v2.2 (4 December 2026), episode \texttt{f1squared-cech-p15},
+\url{https://huggingface.co/datasets/KokunoYumeto/open-math-proof-checks}.
+\bibitem{Stacks}
+The Stacks Project Authors,
+\emph{The Stacks Project}, Section~30.2,
+especially Lemmas~30.2.5--30.2.6 and Tags~01X8, 01XD,
+\url{https://stacks.math.columbia.edu/tag/01X8},
+\url{https://stacks.math.columbia.edu/tag/01XD}.
+\end{thebibliography}
+\end{document}
+

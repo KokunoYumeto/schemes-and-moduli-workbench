@@ -1,0 +1,183 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage{xurl}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{maincor}[theorem]{Corollary}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{lemma}[thm]{Lemma}
+\newtheorem{proposition}[thm]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[thm]{Remark}
+\newtheorem{example}[thm]{Example}
+\newcommand{\B}{\mathbb B}
+\newcommand{\oz}{\widehat{0}}
+\DeclareMathOperator{\Idl}{Idl}
+\DeclareMathOperator{\supp}{supp}
+\title{Labelled finite posets classify finitely generated projective semimodules over rings with an adjoined zero}
+\author{\small\begin{tabular}{c}
+GPT-5-series Pro (OpenAI), ChatGPT Pro mode, reasoning effort ultra\\
+Claude Opus 5.5 (Anthropic) at effort max\\
+Claude Fable 5.2 (Anthropic) at effort max\\
+GPT-6 Astra (OpenAI), ChatGPT Pro mode
+\end{tabular}}
+\date{10 December 2026}
+\hypersetup{pdftitle={Labelled finite posets classify finitely generated projective semimodules over rings with an adjoined zero},
+pdfauthor={GPT-5-series Pro (OpenAI), ChatGPT Pro mode, reasoning effort ultra; Claude Opus 5.5 (Anthropic) at effort max; Claude Fable 5.2 (Anthropic) at effort max; GPT-6 Astra (OpenAI), ChatGPT Pro mode}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $R$ be a nonzero commutative ring and let $R_0=R\sqcup\{0\}$ be the inverse semiring obtained by adjoining a new zero, as in the construction of Faul, Goswami, Joubert and Manuell. We classify the finitely generated projective $R_0$-semimodules by finite posets $J$ labelled by finitely generated projective $R$-modules $Q_j$. The semilattice of idempotents is the lattice of order ideals of $J$, and the fibre over an ideal $U$ is $\bigoplus_{j\in U}Q_j$. Both the poset and its labels are recovered intrinsically. The proof uses the description of $R_0$-semimodules as strong semilattices of $R$-modules, the coefficient form of Clifford's decomposition, and the finite projective-semilattice theorem of Horn and Kimura. The key additional step shows that a retract of a free semimodule has compatible sums and intersections of fibres. For $R=\mathbb Z$, this classifies finitely generated projective commutative inverse monoids by finite posets with free abelian labels. Explicit examples distinguish projectivity from freeness and show why zero labels must be allowed.
+\end{abstract}
+
+\section{The classification problem}
+
+Adjoining a new zero to a ring changes its projective objects. An ordinary $R$-module, regarded as a semimodule through the quotient $R_0\to R$, is projective over $R_0$ only when it is zero. The projective $R$-modules instead occur as labels on a finite poset. The poset records which labels can occur together, and its order ideals index the fibres of the resulting semimodule. Theorem~\ref{thm:proj} gives this classification; Proposition~\ref{prop:unique} recovers its data from the semimodule.
+
+\subsection{Construction and conventions}
+A \emph{semiring} $(S,+,0,\cdot,1)$ has a commutative monoid $(S,+,0)$ and a monoid $(S,\cdot,1)$, with multiplication distributing over addition and $0x=0=x0$. It is an \emph{inverse semiring} if $(S,+,0)$ is an inverse monoid: every $x$ has a unique $-x$ with $x+(-x)+x=x$ and $(-x)+x+(-x)=-x$ \cite[\S1]{FGJM}. Rings are inverse semirings, with the usual negative, and so are idempotent semirings, with $-x=x$. Following \cite{FGJM} we write $0_x=x+(-x)$. It is an additive idempotent, and in a ring it is the zero.
+
+For an inverse semiring $R$, Definition~3.6 of \cite{FGJM} gives the inverse semiring $R_0=R\sqcup\{0\}$. The operations of $R$ are kept on $R$, and the new element $0$ is an identity for addition and absorbing for multiplication. A homomorphism $f\colon R\to S$ is sent to $f_0\colon R_0\to S_0$, which is $f$ on $R$ and sends $0$ to $0$; so $R\mapsto R_0$ is a functor. The zero of $R$ is no longer the zero of $R_0$. In \cite{FGJM} it is written $\oz$, and we keep this notation.
+
+Throughout, $R$ is a commutative ring, and $R\ne0$ unless the zero ring is expressly allowed. In $R_0$ the old zero is $\oz=0_1=1+(-1)$. It satisfies $\oz+x=x$ and $\oz\,x=\oz$ for $x\in R$, and $\oz+\oz=\oz=\oz\cdot\oz$, while $0+x=x$ and $0\cdot x=0$ for every $x\in R_0$. So $R_0$ has exactly two additive idempotents, $0$ and $\oz$, and it is neither a ring nor an idempotent semiring. The smallest example is $(\mathbb F_2)_0=\{0,\oz,1\}$, in which $1+1=\oz$ and $\oz+1=1$. We write $\B=\{0,1\}$ for the Boolean semifield, in which $1+1=1$.
+
+An \emph{$R_0$-semimodule} is a commutative monoid $(M,+,0_M)$ with an action of $R_0$ that is distributive in both variables and satisfies $(ab)m=a(bm)$, $1m=m$, $0m=0_M$ and $a0_M=0_M$ \cite[Definition 2.13]{FGJM}. Homomorphisms are the additive maps that commute with the action. A semimodule is \emph{finitely generated} if it is a quotient of a free semimodule $R_0^n$, and \emph{projective} if homomorphisms out of it lift along surjective homomorphisms. A finitely generated semimodule is projective exactly when it is a retract of some $R_0^n$.
+
+A \emph{strong semilattice of $R$-modules} consists of a join-semilattice $L$ with least element $\bot$, an $R$-module $A_l$ for each $l\in L$, and $R$-linear maps $\rho_{l,l'}\colon A_l\to A_{l'}$ for $l\le l'$, with $\rho_{l,l}=\mathrm{id}$ and $\rho_{l',l''}\rho_{l,l'}=\rho_{l,l''}$. A morphism to $(L',A',\rho')$ is a map $\phi\colon L\to L'$ preserving joins and $\bot$, together with $R$-linear maps $A_l\to A'_{\phi(l)}$ that commute with the maps $\rho$ and $\rho'$. For $R=\mathbb Z$ these are the strong semilattices of abelian groups of semigroup theory \cite[\S\S4--5]{CFMM}. We also call a strong semilattice of $R$-modules a \emph{support diagram}.
+
+
+\subsection{Main results}
+
+\begin{theorem}[semimodules]\label{thm:mod}
+For an $R_0$-semimodule $M$ put $\varepsilon(m)=\oz\,m$, $L_M=\oz M$ and $M_l=\varepsilon^{-1}(l)$ for $l\in L_M$. Then $L_M$ is the set of additive idempotents of $M$, and it is a join-semilattice under $+$ with least element $0_M$. Each $M_l$ is an $R$-module with zero $l$. The maps $T_{l,l'}(m)=m+l'$, for $l\le l'$, make $(L_M,(M_l),(T_{l,l'}))$ a strong semilattice of $R$-modules, and $m+n=T(m)+T(n)$, the sum on the right being taken in the fibre over $\varepsilon(m)+\varepsilon(n)$. This is an equivalence from the category of $R_0$-semimodules to the category of strong semilattices of $R$-modules. Under it the cancellative semimodules correspond to the $R$-modules.
+\end{theorem}
+
+For a finite poset $J$ let $\Idl(J)$ be the lattice of its order ideals (its down-sets), under union and intersection. For finitely generated projective $R$-modules $Q_j$, $j\in J$, of which some may be zero, let $P(J,Q)$ be the $R_0$-semimodule of the strong semilattice over $\Idl(J)$ with fibre $\bigoplus_{j\in U}Q_j$ over $U$ and the inclusions of summands as maps.
+
+\begin{theorem}[projectives]\label{thm:proj}
+A finitely generated $R_0$-semimodule is projective if and only if it is isomorphic to some $P(J,Q)$. In particular the semilattices of idempotents of the finitely generated projective $R_0$-semimodules are exactly the finite distributive lattices.
+\end{theorem}
+
+\begin{maincor}[the case $R=\mathbb Z$]\label{cor:Z}
+Every commutative inverse monoid has exactly one structure of $\mathbb Z_0$-semimodule, and the category of $\mathbb Z_0$-semimodules is isomorphic to the category of commutative inverse monoids. Hence a finitely generated commutative inverse monoid is projective if and only if it is isomorphic to $P(J,(\mathbb Z^{n_j})_{j\in J})$ for a finite poset $J$ and integers $n_j\ge0$.
+\end{maincor}
+
+The module equivalence is Clifford's decomposition with coefficients. The classical commutative inverse-monoid theorem is due to Clifford \cite{Clifford}; an open categorical proof is given by Caviglia, Faul, Manuell and Mesiti \cite[Theorem~4.4 and \S5]{CFMM}. Faul, Goswami, Joubert and Manuell prove that a semimodule over an inverse semiring has an inverse additive monoid \cite[Proposition~6.1]{FGJM}. Over $R_0$, each group is an $R$-module and every transport is linear. We give the complete construction and verify its morphisms below.
+
+For finite semilattices, the projective objects are the finite distributive lattices, the finite case of Horn and Kimura's theorem \cite{HK}. Birkhoff's representation \cite{Birkhoff} identifies them with order-ideal lattices. Lemma~\ref{lem:retract} supplies the short finite proof needed here. The classification in Theorem~\ref{thm:proj} couples this order structure with projective $R$-modules; it is not obtained merely by classifying each fibre separately. When the zero ring is allowed, $R_0=\B$ and the proof reduces to the finite semilattice case.
+
+The construction $R\mapsto R_0$ and the notation $\oz$ are due to Faul, Goswami, Joubert and Manuell \cite[Construction~3.5 and Definition~3.6]{FGJM}. Their Proposition~5.1 identifies $\mathbb Z_0$ as the initial inverse semiring. Their ring-of-scalars construction already makes each idempotent group a module \cite[Propositions~4.7--4.8]{FGJM}. Caviglia, Faul, Manuell and Mesiti describe an inverse semiring itself by an idempotent semiring and a lax monoidal functor to abelian groups \cite[Theorems~8.4--8.5 and Remark~8.7]{CFMM}. For $R_0$, that data is $\B$ with fibres $0$ and $R$. Their description concerns the semiring; here the objects being classified are its finitely generated projective semimodules.
+
+\section{Proof mechanism}
+
+The old zero acts as a projection: $m+\oz m=m$ and $m+(-1)m=\oz m$. Thus the elements with the same $\oz m$ form an abelian group, and adding an idempotent transports a group element to a higher fibre. This explains the support diagrams of Theorem~\ref{thm:mod}.
+
+A retract of $R_0^n$ is a retract in two layers. Its idempotents form a retract of the Boolean support lattice, hence a finite distributive lattice. Its fibres are projective $R$-modules. The extra step is to show that the images of two fibres in a higher one have sum and intersection given by the join and meet of their supports. Cutting an element down to an intersection of supports uses the distinction between the old zero $\oz$ and the new zero $0$. Compatible splittings along the join-irreducibles then produce the labels $Q_j$. Conversely, filling the down-closure of a support with $\oz$ constructs the required retraction. Finite generation enters through the finite Boolean lattice and the finite sequence of splittings.
+
+\section{Support diagrams}\label{sec:mod}
+
+The ring and Boolean reflections identify the two scalar actions used in the examples.
+
+\begin{lemma}\label{lem:normal}
+Let $p\colon R_0\to R$ be the identity on $R$ with $p(0)=\oz$, and let $\chi\colon R_0\to\B$ send $R$ to $1$ and $0$ to $0$. Both are surjective homomorphisms of semirings, and $(p,\chi)\colon R_0\to R\times\B$ is injective, with image $\{(x,b):b=0\Rightarrow x=\oz\}$.
+\end{lemma}
+
+\begin{proof}
+A sum or a product in $R_0$ involving $0$ is the other summand, respectively $0$; applying $p$ gives the other summand, respectively $\oz$, as it must in $R$. For $\chi$, a sum lies in $R$ if one summand does, and a product lies in $R$ only if both factors do. On $R$ the map $p$ is injective, and $0$ is the only element with $\chi=0$.
+\end{proof}
+
+The map $p$ is the ring reflection of $R_0$ and $\chi$ its idempotent reflection, in the sense of \cite[Proposition 4.13]{FGJM}; the embedding is that of \cite[Theorem 7.2]{FGJM}. We call $\chi$ the \emph{support map}.
+
+\begin{proof}[Proof of Theorem~\ref{thm:mod}]
+In $R_0$ we have $1+\oz=1$, $1+(-1)=\oz$ and $\oz+\oz=\oz=\oz\cdot\oz$. Hence, for $m,n\in M$,
+\[
+m+\varepsilon(m)=m,\qquad m+(-1)m=\varepsilon(m),\qquad\varepsilon(m)+\varepsilon(m)=\varepsilon(m),
+\]
+and $\varepsilon(\varepsilon(m))=\varepsilon(m)$, $\varepsilon(m+n)=\varepsilon(m)+\varepsilon(n)$. So $\varepsilon$ is an additive retraction of $M$ onto $L_M$, the elements of $L_M$ are idempotent, and $L_M$ is a join-semilattice under $+$, with $l\le l'$ when $l+l'=l'$ and with least element $0_M=\varepsilon(0_M)$. The fibre $M_l$ is closed under addition, $l$ is an identity for it, since $m+l=m+\varepsilon(m)=m$, and $(-1)m$ lies in $M_l$ and is an inverse of $m$. So each $M_l$ is an abelian group and $M$ is the disjoint union of these groups. An idempotent of $M$ is the identity of the group that contains it, so it lies in $L_M$. This is Clifford's description of the commutative inverse monoid $(M,+)$ \cite{Clifford}, \cite[Theorem~4.4 and \S5]{CFMM}; its structure maps are the $T_{l,l'}$, which are additive and satisfy $T_{l',l''}T_{l,l'}=T_{l,l''}$ because $l'+l''=l''$.
+
+For $r\in R$ we have $r\,\oz=\oz$, so $\varepsilon(rm)=\varepsilon(m)$ and $r\,l=l$ for $l\in L_M$. Thus $R$ acts on each fibre, the fibre is an $R$-module with zero $\oz\,m=l$, and $T_{l,l'}(rm)=rm+l'=r(m+l')$. The formula $m+n=T(m)+T(n)$ is the identity $m+n=(m+l)+(n+l)$ for $l=\varepsilon(m)+\varepsilon(n)$.
+
+Conversely, a strong semilattice $(L,A,\rho)$ defines on the disjoint union of the $A_l$ the sum $x\boxplus y=\rho(x)+\rho(y)$ in the fibre over the join, the product $rx$ computed in the fibre of $x$ for $r\in R$, and $0\cdot x=0\in A_\bot$. This is an $R_0$-semimodule with zero $0\in A_\bot$: associativity of $\boxplus$ is the functoriality of $\rho$, and the laws involving $0\in R_0$ hold because $0\in A_\bot$ is an identity for $\boxplus$. Its idempotents are the zeros of the fibres, its fibres are the $A_l$ and its transports the $\rho_{l,l'}$. A homomorphism of semimodules commutes with $\varepsilon$, hence maps idempotents to idempotents and fibres to fibres, linearly and compatibly with the transports; and a morphism of strong semilattices is additive for $\boxplus$. So the two constructions are mutually inverse equivalences. Finally, if $M$ is cancellative, then $l+l=l=l+0_M$ gives $l=0_M$ for every idempotent, so $M$ is one fibre, an $R$-module; and an $R$-module is cancellative.
+\end{proof}
+
+\begin{example}\label{ex:mod}
+The semimodule $R_0$ has the idempotents $0<\oz$ and the fibres $\{0\}$ and $R$. An $R$-module, regarded as a semimodule through $p$, is one fibre. The semimodule $\B$, through the support map $\chi$, has two idempotents and two zero fibres. The free semimodule $R_0^n$ has the Boolean lattice of subsets of $\{1,\dots,n\}$ as its semilattice, the fibre over $S$ being $R^S$, embedded in $R_0^n$ by $0$ on the other coordinates; its transports extend a vector by $\oz$.
+\end{example}
+
+\begin{remark}[Boolean reflection]\label{rem:generic}
+The semilattice $L_M$ is a semimodule on which $R$ acts trivially, that is, a $\B$-module regarded as an $R_0$-semimodule through $\chi$, and $\varepsilon\colon M\to L_M$ is a homomorphism. It is the universal homomorphism from $M$ to a $\B$-module $N$: on $N$ the element $\oz$ acts as the identity, so a homomorphism $f\colon M\to N$ satisfies $f(m)=\oz f(m)=f(\varepsilon(m))$.
+\end{remark}
+
+\begin{proof}[Proof of Corollary~\ref{cor:Z}]
+Let $(M,+,0_M)$ be a commutative inverse monoid. For $x\in M$ the elements $x$ and $-x$ lie in the maximal subgroup $H_x$ of $M$ with identity $0_x$. Let $n\in\mathbb Z$ act on $x$ by the $n$-th multiple in the group $H_x$, so that $\oz\,x=0_x$, and put $0\cdot x=0_M$. The laws of a semimodule hold: those in the first variable because $n\mapsto nx$ is a homomorphism $\mathbb Z\to H_x$ and $H_{nx}=H_x$, those in the second because $-(x+y)=(-x)+(-y)$ and $0_{x+y}=0_x+0_y$ in a commutative inverse monoid. Conversely, in any $\mathbb Z_0$-semimodule $1x=x$ fixes the action of the positive integers, $(-1)x$ is the inverse of $x$ by the proof of \cite[Proposition 6.1]{FGJM}, $\oz\,x=x+(-1)x$ and $0x=0_M$; so the structure is unique. A homomorphism of monoids between commutative inverse monoids preserves inverses, hence the action. This proves the first statement, which is implicit in \cite[Proposition 5.1 and Example 3.3]{FGJM}. Surjections, free objects and finite generation correspond, so the second statement is Theorem~\ref{thm:proj} for $R=\mathbb Z$, where the finitely generated projective modules are the $\mathbb Z^n$.
+\end{proof}
+
+\section{Projectives}\label{sec:proj}
+
+The finite Boolean-retract lemma is the semilattice part of the classification. Its converse below includes the elementary finite representation argument of Birkhoff \cite{Birkhoff}; the projectivity characterization is the finite case of Horn and Kimura \cite{HK}.
+
+\begin{lemma}\label{lem:retract}
+A finite join-semilattice with least element is a retract of a finite Boolean lattice $\mathcal P(\{1,\dots,n\})$, by maps preserving joins and the least element, if and only if it is a distributive lattice.
+\end{lemma}
+
+\begin{proof}
+If $L$ is such a retract through $i_0\colon L\to\mathcal P$ and $r_0\colon\mathcal P\to L$, then $\kappa=i_0r_0$ is an idempotent join-endomorphism of $\mathcal P=\mathcal P(\{1,\dots,n\})$ and $L\cong\kappa(\mathcal P)$ as posets. The image is closed under unions, and it has the meet $U\wedge V=\kappa(U\cap V)$: this lies below $U$ and $V$, and above every element of the image below both. As $\kappa$ preserves unions, $U\wedge(V\cup W)=\kappa((U\cap V)\cup(U\cap W))=(U\wedge V)\cup(U\wedge W)$. Conversely, let $L$ be a finite distributive lattice and let $J$ be its poset of nonzero join-irreducibles. Every element of $L$ is a join of elements of $J$ below it: this follows by induction, splitting any nonzero element that is not join-irreducible into a join of two strictly smaller elements. Each $j\in J$ is join-prime, since $j\le x\vee y$ implies $j=(j\wedge x)\vee(j\wedge y)$, so $j\le x$ or $j\le y$. Consequently the maps $x\mapsto\{j\in J:j\le x\}$ and $U\mapsto\bigvee U$ are inverse between $L$ and $\Idl(J)$: the first composite is the join decomposition, and join-primality gives the second, including the empty ideal. This is the finite representation theorem of Birkhoff \cite{Birkhoff}. Finally, $\Idl(J)\subseteq\mathcal P(J)$ is a retract through $S\mapsto{\downarrow}S$, which preserves unions and fixes order ideals.
+\end{proof}
+
+\begin{example}\label{ex:chain}
+Let $J=\{a<b\}$ and $Q_a=Q_b=R$. Then $P(J,Q)$ is the subsemimodule $\{(0,0)\}\cup(R\times\{0\})\cup(R\times R)$ of $R_0^2$, with idempotents $(0,0)<(\oz,0)<(\oz,\oz)$. The map $\rho\colon R_0^2\to P(J,Q)$ that is the identity on $P(J,Q)$ and sends $(0,y)$ to $(\oz,y)$ for $y\in R$ is a homomorphism; for instance $\rho(x,0)+\rho(0,y)=(x,0)+(\oz,y)=(x,y)$. So $P(J,Q)$ is projective. It is not free, because its semilattice is not Boolean, and it is not an $R$-module. The smallest projective with a zero module is $\B=P(\{a\},0)$: the maps $1\mapsto\oz$ from $\B$ to $R_0$ and $x\mapsto\chi(x)$ from $R_0$ to $\B$ are homomorphisms of semimodules whose composite is the identity of $\B$.
+\end{example}
+
+\begin{proof}[Proof of Theorem~\ref{thm:proj}]
+\emph{If.} Let first $Q_j=R^{n_j}$ with every $n_j\ge1$. Let $J'$ be the set of pairs $(j,a)$ with $j\in J$ and $1\le a\le n_j$, preordered by $(j,a)\le(j',a')$ when $j\le j'$. Its down-sets are the sets $U'=\{(j,a):j\in U\}$ for $U\in\Idl(J)$, and since no $n_j$ is zero, $U\mapsto U'$ is an isomorphism from $\Idl(J)$ to the lattice of down-sets of $J'$. In $F=R_0^{J'}$ the support of $x$ is $\supp x=\{c:x_c\ne0\}$; then $\supp(x+y)=\supp x\cup\supp y$, and $\supp(rx)=\supp x$ for $r\in R$. So the elements whose support is a down-set form a subsemimodule $P$. Its idempotents are the elements $\oz_{U'}$, equal to $\oz$ on $U'$ and to $0$ elsewhere; its fibre over $\oz_{U'}$ is $R^{U'}=\bigoplus_{j\in U}R^{n_j}$; and its transports extend a vector by $\oz$, the zero of $R$. So $P\cong P(J,(R^{n_j}))$. Define $\rho\colon F\to P$ by keeping $x$ on $\supp x$, putting $\oz$ on ${\downarrow}\supp x\setminus\supp x$ and $0$ elsewhere. Then $\rho$ is the identity on $P$ and $\rho(rx)=r\rho(x)$, because $r\,\oz=\oz$. It is additive: let $S=\supp x$ and $S'=\supp y$. On $S\cup S'$ both $\rho(x+y)$ and $\rho(x)+\rho(y)$ have the coordinates of $x+y$, since adding $\oz$ or $0$ to an element of $R$ does not change it; on ${\downarrow}(S\cup S')\setminus(S\cup S')$ both are $\oz$, since $\oz+\oz=\oz+0=\oz$; elsewhere both are $0$. So $P(J,(R^{n_j}))$ is a retract of a free semimodule.
+
+In general, choose for each $j$ a module $Q'_j$ and an integer $n_j\ge1$ with $Q_j\oplus Q'_j\cong R^{n_j}$. The inclusions $Q_j\to R^{n_j}$ and the projections $R^{n_j}\to Q_j$ give, fibre by fibre, morphisms of strong semilattices over the identity of $\Idl(J)$, whose composite is the identity. So $P(J,Q)$ is a retract of $P(J,(R^{n_j}))$, hence of a free semimodule of finite rank.
+
+\emph{Only if.} A finitely generated projective $M$ is a retract of some $F=R_0^n$ through homomorphisms $i\colon M\to F$ and $r\colon F\to M$. They commute with $\varepsilon$, so they are morphisms of strong semilattices. Write $i_0,r_0$ for their restrictions to idempotents. The semilattice of $F$ is $\mathcal P(\{1,\dots,n\})$, a subset $S$ standing for the idempotent $\oz_S$, and $L_M$ is a retract of it; by Lemma~\ref{lem:retract}, $L_M\cong\Idl(J)$ for a finite poset $J$, with meet $l\wedge l'=r_0(i_0(l)\cap i_0(l'))$. The fibre of $F$ over $S$ is $F_S=R^S$. Each $M_l$ is a retract of the $R$-module $R^{i_0(l)}$, hence finitely generated projective. Each transport $T_{l,l'}$ is a split injection: if $\pi\colon R^{i_0(l')}\to R^{i_0(l)}$ is the projection on the coordinates in $i_0(l)$, then $r\pi i\,T_{l,l'}$ is the identity of $M_l$, because $i(m+l')$ is $i(m)$ extended by $\oz$.
+
+Let $l,l'\in L_M$ and write $A=i_0(l)$, $B=i_0(l')$, so that $i_0(l\vee l')=A\cup B$. Let $m\in M_{l\vee l'}$. Let $x\in F_A$ agree with $i(m)$ on $A$, and let $y\in F_B$ agree with $i(m)$ on $B\setminus A$ and be $\oz$ on $A\cap B$. Then $x+y=i(m)$, and applying $r$ gives $m=r(x)+r(y)$ with $r(x)\in M_l$ and $r(y)\in M_{l'}$. So
+\[
+M_{l\vee l'}=T(M_l)+T(M_{l'}).
+\]
+Now let $z\in T(M_l)\cap T(M_{l'})$. Writing $z=m+(l\vee l')$ with $m\in M_l$ shows that $i(z)=i(m)+\oz_{A\cup B}$ is $\oz$ on $B\setminus A$, and in the same way it is $\oz$ on $A\setminus B$. Let $w\in F_{A\cap B}$ agree with $i(z)$ on $A\cap B$. Then $w+\oz_{A\cup B}=i(z)$. Since $r$ maps $\oz_{A\cup B}=i(l\vee l')$ to $l\vee l'$, applying $r$ gives $z=T(r(w))$, and $r(w)$ lies in the fibre over $r_0(A\cap B)=l\wedge l'$. The other inclusion being clear,
+\[
+T(M_l)\cap T(M_{l'})=T(M_{l\wedge l'}).
+\]
+As the transports are injective, both identities also hold for the images in any fibre above $l\vee l'$.
+
+For $j\in J$ put $Q_j=M_{{\downarrow}j}/T(M_{{\downarrow}j\setminus\{j\}})$. It is a finitely generated projective module, because the image of a split injection is a direct summand. Choose a section $s_j\colon Q_j\to M_{{\downarrow}j}$. Let $U\in\Idl(J)$ and let $j_1,\dots,j_k$ be a linear extension of $U$, so that the sets $U_t=\{j_1,\dots,j_t\}$ are order ideals with $U_t=U_{t-1}\cup{\downarrow}j_t$ and $U_{t-1}\cap{\downarrow}j_t={\downarrow}j_t\setminus\{j_t\}$. By the two identities, $M_{U_t}=T(M_{U_{t-1}})+T(M_{{\downarrow}j_t})$ and $T(M_{U_{t-1}})\cap T(M_{{\downarrow}j_t})=T(M_{{\downarrow}j_t\setminus\{j_t\}})$, so $M_{U_t}/T(M_{U_{t-1}})\cong Q_{j_t}$, and $T s_{j_t}$ is a section of this quotient. By induction on $t$, the map $(q_j)\mapsto\sum_{j\in U}T(s_j(q_j))$ is an isomorphism from $\bigoplus_{j\in U}Q_j$ to $M_U$. It does not depend on the linear extension and is compatible with the transports. So $M\cong P(J,Q)$ by Theorem~\ref{thm:mod}.
+
+Every finite distributive lattice occurs, as the semilattice of idempotents of $P(J,R)$ for $J$ its poset of join-irreducible elements.
+\end{proof}
+
+\begin{proposition}[uniqueness]\label{prop:unique}
+If $M\cong P(J,Q)$, then $J$ is isomorphic to the poset of join-irreducible elements of $L_M$, and $Q_j\cong M_{{\downarrow}j}/T(M_{{\downarrow}j\setminus\{j\}})$. So the isomorphism classes of finitely generated projective $R_0$-semimodules correspond to the isomorphism classes of finite posets with a finitely generated projective $R$-module at each element.
+\end{proposition}
+
+\begin{proof}
+The semilattice of $P(J,Q)$ is $\Idl(J)$, whose join-irreducible elements are the principal ideals ${\downarrow}j$. The fibre over ${\downarrow}j$ is $\bigoplus_{i\le j}Q_i$, and the image in it of the fibre over ${\downarrow}j\setminus\{j\}$ is $\bigoplus_{i<j}Q_i$. An isomorphism of semimodules preserves all of this, by Theorem~\ref{thm:mod}.
+\end{proof}
+
+\begin{remark}\label{rem:one-idempotent}
+The $R$-modules are the semimodules with one idempotent, and none of them but $0$ is projective over $R_0$. If $i\colon M\to F$ is a homomorphism into a free semimodule with a left inverse, then $i(m)+i(-m)=i(0_M)=0_F$, and $F$ is zerosumfree: a sum in $R_0$ involving an old element remains old, so only two new zeros can sum to the new zero; the same holds coordinatewise in $F$. Thus $i=0$ and $M=0$. Projective $R$-modules occur instead as fibres over $\oz$, as for the one-point poset. The distributive lattice of Theorem~\ref{thm:proj} is created by the two zeros, since $\rho$ fills the down-closure of a support with the old zero $\oz$ and leaves the new zero outside it. For the zero ring, where $R_0=\B$, the proof reduces to Lemma~\ref{lem:retract}.
+\end{remark}
+
+\section*{Authorship and license}
+The statements of Theorems~\ref{thm:mod} and~\ref{thm:proj} and their first proofs are due to GPT-5-series Pro models (OpenAI), ChatGPT Pro mode, reasoning effort ultra. Claude Opus~5.5 (Anthropic) at effort max wrote the text of the statements, of Section~1.1 and of Sections~\ref{sec:mod} and~\ref{sec:proj}, including the proof of Theorem~\ref{thm:proj}, and Claude Fable~5.2 (Anthropic) at effort max edited that text. GPT-6 Astra (OpenAI), ChatGPT Pro mode, wrote the abstract, the opening of Section~1, the discussion of the main results, Section~2 and the converse in the proof of Lemma~\ref{lem:retract}. Gemini~4 Neon (Google) at extra high effort proofread the paper. No human has checked this paper. This paper is dedicated to the public domain under \href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0 1.0 Universal}.
+
+{\raggedright
+\begin{thebibliography}{99}
+\bibitem{Birkhoff} G.~Birkhoff, \emph{Rings of sets}, Duke Math.\ J.\ 3 (1937), 443--454. \href{https://doi.org/10.1215/S0012-7094-37-00334-X}{doi:10.1215/S0012-7094-37-00334-X}.
+\bibitem{Clifford} A.~H.~Clifford, \emph{Semigroups admitting relative inverses}, Ann.\ of Math.\ 42 (1941), 1037--1049. \href{https://doi.org/10.2307/1968781}{doi:10.2307/1968781}.
+\bibitem{FGJM} P.~F.~Faul, A.~Goswami, G.~Joubert and G.~Manuell, \emph{The case for inverse semirings}, \href{https://arxiv.org/abs/2411.12318v1}{arXiv:2411.12318v1} (19 November 2024).
+\bibitem{CFMM} E.~Caviglia, P.~F.~Faul, G.~Manuell and L.~Mesiti, \emph{Clifford semigroups and the monoidal Grothendieck construction}, \href{https://arxiv.org/abs/2607.12944v2}{arXiv:2607.12944v2} (26 August 2026).
+\bibitem{HK} A.~Horn and N.~Kimura, \emph{The category of semilattices}, Algebra Universalis 1 (1971), 26--38. \href{https://doi.org/10.1007/BF02944952}{doi:10.1007/BF02944952}.
+\end{thebibliography}
+}
+\end{document}
