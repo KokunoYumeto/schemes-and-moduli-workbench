@@ -1,0 +1,9 @@
+# Campana–Demailly–Peternell vanishing gives abelian connected automorphisms in positive algebraic dimension and Huckleberry–Kebekus–Peternell nonhomogeneity on complex six-spheres
+
+WB-0133, version 3 of its records: [hexagon:2612.00161v3](https://hexagonmath.org/abs/2612.00161v3) (version 3 on Hexagon), deposited 11 December 2026. Earlier versions are in [`../v2`](../v2/README.md).
+
+Every compact connected complex threefold with vanishing second Betti number, positive Euler characteristic and positive algebraic dimension has a holomorphic algebraic reduction to the projective line, with complex two-tori as general fibres and no horizontal hypersurfaces. Starting from Campana–Demailly–Peternell vanishing, we exclude the Hopf-fibre alternative by an anticanonical-divisor argument. The identity component of the automorphism group is abelian: it acts fibrewise by translations, or has dimension one and the algebraic reduction has exactly two critical values. The proof in the second case makes both eigenlines of the relative tangent direct image negative, using compact elliptic actions and a finite root base change. For complex six-spheres this supplies the positive-algebraic-dimension case of Huckleberry–Kebekus–Peternell nonhomogeneity and yields uncountably many pairwise nonisomorphic point blow-ups on the smooth manifold underlying complex projective three-space. Integral cohomology may have torsion.
+
+Files: the paper as deposited on Hexagon (`abelian_automorphisms_complex_six_spheres.tex`, and `abelian_automorphisms_complex_six_spheres.pdf`, the PDF Hexagon built from it); `STATEMENTS.tsv` (every theorem-like statement with its permanent tag); `CHECK_EVENTS.tsv` (the whole reading before posting, with model, effort and date); `SOURCES.tsv` (the works it cites).
+
+This folder was filled from Hexagon's public copy of the deposit on 13 December 2026; the writing run's own records are not in it.
