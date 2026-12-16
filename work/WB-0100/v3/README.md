@@ -1,0 +1,9 @@
+# Grothendieck's weak-formal site recovers rigid cohomology in degree one with rational, but not with integral, coefficients
+
+WB-0100, version 3: [hexagon:2612.00012v3](https://hexagonmath.org/2612.00012v3), deposited 16 December 2026. Earlier versions are in [`../v2`](../v2/README.md).
+
+For the flat weak-formal site suggested by Grothendieck, we identify the first cohomology of the rational structure sheaf with rigid cohomology on every smooth separated scheme of finite type over a perfect field of positive characteristic. Integral first cohomology is finite free over the Witt ring and injects into rational cohomology. On smooth proper schemes it embeds in crystalline cohomology and is the inverse limit of the ordinary infinitesimal groups with reduced coefficients. Removing a divisor with smooth reduced components preserves integral first cohomology. On the affine line integral first cohomology vanishes, while integral second cohomology contains a countable direct sum of copies of the Witt fraction field modulo the Witt ring. The multiplicative group and a supersingular elliptic curve distinguish rationalizing coefficients from rationalizing cohomology.
+
+Version 3 states the main result in its title, adds a comparison with M. D'Addezio's edged crystalline sites to the discussion of related work, and removes three alternative proofs (by finite Artin tests, by convergent isocrystals and by alterations) and three shorter alternative arguments, each a second proof of something already proved. The theorems and their main proofs are unchanged.
+
+Files: the paper (`integral_and_rational_cohomology_of_grothendiecks_weak_formal_site.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); records of the writing run for the paper in `checks/`.
