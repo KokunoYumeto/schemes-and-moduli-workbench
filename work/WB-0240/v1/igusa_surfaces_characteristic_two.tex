@@ -1,0 +1,2623 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+ pdftitle={Classical Igusa surfaces in characteristic two have miniversal deformation ring W[[t,s,u,v]]/(s^2+2s) or W[[t,s,u,v]]/(s^4-ts^2-2s), and Grothendieck's canonical abelian subscheme of the Picard scheme exists exactly on s=0},
+ pdfauthor={GPT-6 Astra (OpenAI, ChatGPT Pro mode), Claude Opus 5.6 (Anthropic, effort max) and Claude Fable 5.2 (Anthropic, effort max)}}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\sourcecredit}[1]{\par\smallskip\noindent\textit{Sources.} #1\par\smallskip}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\Pic}{Pic}
+\DeclareMathOperator{\Lie}{Lie}
+\DeclareMathOperator{\coker}{coker}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\ZZ}{\mathbf Z}
+
+\title{Classical Igusa surfaces in characteristic two have miniversal
+deformation ring \(W[[t,s,u,v]]/(s^2+2s)\) or
+\(W[[t,s,u,v]]/(s^4-ts^2-2s)\), and Grothendieck's canonical
+abelian subscheme of the Picard scheme exists exactly on \(s=0\)\thanks{This
+paper was written by the AI systems named as its authors; the last section says
+which system contributed what.  No human has checked the proofs.  The text is
+dedicated to the public domain under CC0~1.0.}}
+\author{GPT-6 Astra (OpenAI, ChatGPT Pro mode)\\
+Claude Opus 5.6 (Anthropic, effort max)\\
+Claude Fable 5.2 (Anthropic, effort max)}
+\date{{\small Generated under the coordination of Floris Alderliefste}\\[1ex] 23 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let \(k\) be an algebraically closed field of characteristic two, \(W\) its
+ring of Witt vectors, \(E_0\) and \(F_0\) elliptic curves over \(k\) with
+\(F_0\) ordinary, \(P\) the point of order two of \(F_0\), and
+\(X_0=(E_0\times F_0)/\langle(e,f)\mapsto(-e,f+P)\rangle\) the classical Igusa
+surface.  We determine the deformations of \(X_0\) over Artinian local
+\(W\)-algebras.  Their miniversal ring is \(W[[t,s,u,v]]/(s^2+2s)\) when
+\(E_0\) is ordinary and \(W[[t,s,u,v]]/(s^4-ts^2-2s)\) when \(E_0\) is
+supersingular, and the miniversal family comes from a smooth projective scheme
+over this ring.  Thus \(X_0\) lifts to \(W\), while its deformations are
+obstructed, over \(W\) and over \(k\).  For every deformation the torsion
+Picard scheme is flat: it is finite locally free of rank eight over an elliptic
+curve, through two explicit torsors.  The canonical abelian subscheme of the
+Picard scheme, in the sense of Grothendieck, exists if and only if \(s=0\), and
+if and only if the Albanese fibration lifts.  This proves an assertion of
+Grothendieck on the first-order deformation of Igusa's surface and says for
+which deformations it holds.  Over every complete discrete valuation ring with
+residue field \(k\), of characteristic zero or two, we give a smooth projective
+surface with flat torsion Picard scheme and no canonical abelian subscheme; in
+mixed characteristic the first examples, of higher dimension, are Raynaud's.
+When \(E_0\) and \(F_0\) are ordinary, \(X_0\) is an ordinary variety with
+trivial tangent bundle and degenerate Hodge to de Rham spectral sequence, so it
+is a counterexample in dimension two to a conjecture of Achinger and Zdanowicz
+and a variety of the kind Brantner and Taelman asked for.  Ward gave a
+threefold in characteristic three with both properties, and Zock had stated
+that the surface of an ordinary curve with itself is a variety of that kind.
+Finally, for a proper flat commutative group scheme over a complete discrete
+valuation ring of mixed characteristic with algebraically closed residue field
+and absolute ramification index \(e\le p-1\), we describe the closure of the neutral
+component of the generic fiber: its closed fiber is an extension of a group
+scheme of multiplicative type killed by \(p\) by an abelian variety, and the
+former vanishes for \(e<p-1\).  This is the form in which a statement of
+Schr\"oer holds for \(e=p-1\), and his criterion for non-liftability to \(W\)
+follows from it.
+\end{abstract}
+
+\section{Introduction}
+\label{igusa:statements}
+
+Throughout, \(k\) is an algebraically closed field of characteristic two and
+\(W=W(k)\) is its ring of Witt vectors.
+
+\subsection{Igusa's surface and two remarks of Grothendieck}
+
+Let \(E_0\) and \(F_0\) be elliptic curves over \(k\), with \(F_0\) ordinary,
+and let \(P\) be the point of order two of \(F_0(k)\).  We set
+\[
+ A_0=E_0\times F_0,\qquad
+ \tau_0(e,f)=(-e,f+P),\qquad
+ X_0=A_0/\langle\tau_0\rangle .
+\]
+The involution \(\tau_0\) has no fixed point, so \(X_0\) is a smooth projective
+surface.  Surfaces of this kind were introduced by Igusa \cite{picard:Igusa};
+we allow two different curves, as in \cite[\S1]{picard:Chai}, and call \(X_0\)
+the classical Igusa surface of \(E_0\) and \(F_0\).  In characteristic two
+\(\tau_0\) acts trivially on the invariant differentials of \(A_0\), so the
+cotangent bundle of \(X_0\) is trivial.  The second projection induces the
+Albanese fibration \(X_0\to F_0/\langle P\rangle\).  The Picard variety of
+\(X_0\) is therefore an elliptic curve, whereas \(h^1(X_0,\OO_{X_0})=2\): the
+Picard scheme of \(X_0\) is not reduced
+(Proposition~\ref{igusa:hodge-de-rham} and the proof of
+Theorem~\ref{igusa:infinitesimal-obstruction}).  Among the bielliptic surfaces
+\(X_0\) is the case \(p=d=2\) of \cite[\S6]{picard:Partsch}.
+
+In his Bourbaki talk of 1962 on the general properties of Picard schemes,
+Grothendieck uses infinitesimal variations of this surface twice.  He reports
+that Mumford had constructed, by varying the surface of Igusa infinitesimally,
+an example over an Artinian base \(S\) in which \(\Pic^\tau_{X/S}\) is not flat
+over \(S\) \cite[Remarque~2.9, p.~235]{picard:FGA}.  Later in the talk he takes
+a proper flat \(f:X\to S\) with \(f_*\OO_X=\OO_S\) whose Picard scheme exists
+and for which \(\Pic^0_{X/S}\), the union of the neutral components of the
+fibers, is proper over \(S\), and considers an abelian subscheme of
+\(\Pic_{X/S}\) with this underlying set.  He states, with a sketch of the
+proof, that it is unique, that its existence can be tested over the Artinian
+local schemes over \(S\) when an open subscheme of \(\Pic_{X/S}\) containing
+\(\Pic^0_{X/S}\) is quasi-projective over \(S\), and that when it exists a
+torsor under its dual abelian
+scheme receives a universal morphism from \(X\) to torsors under abelian
+schemes, that is, a relative Albanese map
+\cite[Th\'eor\`eme~3.3, p.~237]{picard:FGA}.  He writes \(\Pic^{00}_{X/S}\) for
+this canonical abelian subscheme and states that it does not always exist, as
+one sees on the first-order modular deformation of the surface of Igusa; he
+then asks whether it exists when \(S\) is reduced, which comes to the case of a
+discrete valuation ring \cite[Remarques~3.4, p.~238]{picard:FGA}.  The talk
+gives no details on either variation.
+
+The question for discrete valuation rings was answered by Raynaud.  For a
+proper flat scheme over a complete discrete valuation ring of mixed
+characteristic with algebraically closed residue field and absolute
+ramification index \(e\), the canonical abelian subscheme exists when
+\(e<p-1\) and the special fiber is normal, and for every prime \(p\) and every
+\(e\ge p-1\) there are smooth proper schemes for which it does not exist
+\cite[Th\'eor\`eme~4.1.3, Remarque~4.1.4 and \S4.3, pp.~133--135 and
+139--142]{degree:Raynaud}.  The deformations of \(X_0\) themselves were taken
+up by Chai, who proposed the first-order universal deformation of \(X_0\) as a
+reconstruction of Mumford's example \cite{picard:Chai}, and by Partsch, whose
+classification of the deformations of bielliptic surfaces in positive
+characteristic includes \(X_0\) \cite[\S6]{picard:Partsch}.  This paper
+determines the deformations of \(X_0\) over Artinian local \(W\)-algebras,
+together with their torsion Picard schemes.  Section~\ref{igusa:literature-boundaries} says how the result
+refines the statements of \cite{picard:Chai} and \cite{picard:Partsch}.
+
+\subsection{The structure of a deformation}
+
+Let \(R\) be an Artinian local \(W\)-algebra with residue field \(k\).  A
+deformation of \(X_0\) over \(R\), also called a marked deformation, is a
+smooth proper \(R\)-scheme \(X\) with an identification of its special fiber
+with \(X_0\).  The \'etale double cover
+\(A_0\to X_0\) lifts uniquely to \(A\to X\).  After the choice of an origin,
+\(A\) is an abelian scheme and the covering involution has the form
+\(\tau=t_c\sigma\), where \(\sigma\) is an involution of the abelian scheme and
+\(c\in A(R)\) is a point with \((1+\sigma)c=0\) (Lemma~\ref{igusa:cover}).  The
+first result is that \(\sigma\) fixes a unique elliptic subscheme
+\(F\subset A\) lifting \(F_0\); the quotient \(E=A/F\) lifts \(E_0\), and
+\(\sigma\) induces \(-1\) on it (Proposition~\ref{igusa:fixed-elliptic}).  The
+abelian scheme \(A\) need not be the product of \(E\) and \(F\).  It is
+\[
+ A=(E\times F)/\operatorname{graph}(h_Q),\qquad
+ h_Q:E[2]\longrightarrow F[2]^0\simeq\mu_2,
+\]
+where \(h_Q\) corresponds by Cartier duality to a point
+\(Q\in E^\vee[2](R)\) that reduces to zero
+(Proposition~\ref{igusa:graph}).  So a deformation of \(X_0\) is given by
+deformations \(E\) and \(F\) of the two curves, the point \(Q\), and the
+translation \(c\).  The point \(Q\) is the parameter that the product
+\(A_0=E_0\times F_0\) hides.  It can be different from zero because
+\(E^\vee[2]\) is not \'etale along the origin: its neutral component is
+\(\mu_2\) when \(E_0\) is ordinary, and all of \(E^\vee[2]\) when \(E_0\) is
+supersingular.  All the results below come from this description.
+
+We use \(\Pic^\tau\) for the relative fppf Picard sheaf whose geometric fibers
+consist of the classes with torsion N\'eron--Severi class.  A superscript
+denoting fixed points always means the entire scheme theoretic kernel.  In the
+unpointed deformation problem no origin on the double cover is part of the
+data.
+
+\subsection{The torsion Picard scheme}
+
+\begin{theorem}[Flat torsion Picard scheme]
+\label{igusa:flat-picard}
+
+Let \(X/R\) be a marked smooth proper deformation of \(X_0\).
+Its marked étale double cover lifts uniquely to \(A\to X\).
+After choosing an origin on \(A\) lifting that of \(A_0\), write its
+involution as
+\[
+ \tau=t_c\sigma,\qquad \sigma^2=1,\qquad (1+\sigma)c=0 .
+\]
+There is a unique elliptic subgroup \(F\subset A\) lifting \(F_0\) on
+which \(\sigma\) acts identically.  The quotient \(E=A/F\) is elliptic
+and \(\sigma\) induces \(-1\) on it.  There are exact sequences of
+fppf sheaves
+\[
+ 0\longrightarrow E^\vee[2]\longrightarrow
+ (A^\vee)^\sigma\longrightarrow F^\vee\longrightarrow0,
+ \qquad
+ 0\longrightarrow\mu_2\longrightarrow
+ \Pic^\tau_{X/R}\longrightarrow(A^\vee)^\sigma
+ \longrightarrow0 .
+\]
+The resulting morphism
+\(\Pic^\tau_{X/R}\to F^\vee\) is finite locally free of rank eight.
+In particular \(\Pic^\tau_{X/R}\) is a flat group scheme over \(R\).
+This holds for ordinary and supersingular \(E_0\).
+\end{theorem}
+\sourcecredit{The proof combines Serre--Tate deformation theory \cite[Theorem~1.2.1, pp.~143--146]{picard:Katz}, pointed abelian structure \cite[Proposition~4.3 and Corollaries~4.4--4.6, pp.~13--14]{picard:LaurentSchroer}, and the finite descent and duality inputs identified in Lemmas~\ref{igusa:dual-fixed} and~\ref{igusa:picard-descent}.}
+
+That \(\Pic^\tau_{X/R}\) is flat also follows from a criterion of Ekedahl,
+Hyland and Shepherd-Barron: for a smooth proper family the Picard scheme is
+flat when \(h^2(\OO)=h^1(\OO)-b_1/2\) on every geometric fiber
+\cite[Proposition~4.2]{picard:EHSB},
+\cite[Proposition~2.3(iii)]{picard:LaurentSchroer}; here \(h^1(\OO)=2\),
+\(h^2(\OO)=1\) and \(b_1=2\).  What the theorem adds is the structure: the
+fixed elliptic subgroup, the two exact sequences and the rank eight.  Thus
+\(\Pic^\tau_{X/R}\) is obtained from the elliptic curve \(F^\vee\) by a torsor
+under \(E^\vee[2]\) followed by a torsor under \(\mu_2\).  These torsors need
+not have sections over \(R\), and that is what the computation of
+\cite{picard:Chai} detects: when \(E_0\) is ordinary, the component of
+\(\Pic^\tau\) away from \(\Pic^0\) has no section over the base of the
+universal first-order deformation, while \(\Pic^\tau\) is flat
+(Section~\ref{igusa:literature-boundaries}).  By
+Theorem~\ref{igusa:flat-picard}, an example of a torsion Picard scheme that is
+not flat cannot be obtained from a deformation of \(X_0\) over an Artinian
+local \(W\)-algebra with residue field \(k\); we do not know what Mumford's
+example was.  Remarque~2.9 says only that it was obtained by varying the surface of Igusa
+infinitesimally, over an Artinian ring, and that the point concerned lay in
+\(\Pic^\rho_{X/S}\), the part of \(\Pic^\tau_{X/S}\) whose image in the group of
+components has order a power of \(p\); Grothendieck's letter to Mumford of
+31 March 1962 implies that it lay outside the neutral component
+\cite[p.~27]{picard:Letters}.  Over a discrete valuation ring with \(e\ge p-1\), smooth
+projective surfaces whose torsion Picard scheme is finite and not flat were
+given by Raynaud \cite[Proposition~4.2.4, p.~138]{degree:Raynaud}.
+
+\subsection{The deformation ring}
+
+\begin{theorem}[Complete local hulls]
+\label{igusa:hulls}
+
+The marked unpointed deformation functor of \(X_0\) has a miniversal
+hull
+\[
+ \begin{cases}
+ W[[t,s,u,v]]/(s^2+2s),&E_0\ \text{ordinary},\\[2pt]
+ W[[t,s,u,v]]/(s^4-ts^2-2s),&E_0\ \text{supersingular}.
+ \end{cases}
+\]
+In each case a smooth projective family on the entire spectrum of
+the displayed complete ring induces the hull.  The assertion is
+miniversality of the unpointed problem; it does not assert that this
+functor is represented by its hull.
+\end{theorem}
+\sourcecredit{Katz's deformation coordinates \cite[Theorems~1.2.1 and~2.1, pp.~143 and~148--149]{picard:Katz} and the Weierstrass charts \cite[Tags~072S--072T]{picard:Stacks} are the inputs.  The equations, the passage to the unpointed functor and the projective family are proved in Section~\ref{igusa:hull-section}.  For the deformations with \(s=0\) the hull is that of Partsch \cite[Theorem~4.3 and Proposition~6.2]{picard:Partsch}, who also algebraizes their versal family \cite[Proposition~6.8]{picard:Partsch}; see Remark~\ref{igusa:partsch-count}.}
+
+In these rings \(t\) is the parameter of \(E\), and \(s\) is the coordinate of
+\(Q\) in the formal group of \(E^\vee\), whose two-torsion has the displayed
+equation; in the ordinary case \(1+s\) is a point of \(\mu_2\)
+(Lemma~\ref{igusa:two-torsion}).  The variables \(u\) and \(v\) parametrize
+\(F\) and \(c\) (Proposition~\ref{igusa:affine-hull}).  Three consequences can
+be read off.  Setting \(s=0\) gives a smooth projective family over
+\(W[[t,u,v]]\), so \(X_0\) lifts to \(W\).  The hull is not a ring of power
+series over \(W\), and its reduction modulo two is not reduced, so the
+deformations of \(X_0\) are obstructed, over \(W\) and over \(k\)
+(Theorem~\ref{igusa:obstructed}).  If \(E_0\) is ordinary, a deformation
+over \(k[\epsilon]/(\epsilon^2)\) with \(Q\ne0\) does not extend over
+\(k[\epsilon]/(\epsilon^3)\).
+
+Partsch determined the deformations of \(X_0\) that keep the Albanese
+fibration: those with a section have the hull
+\(W[[t_E]]\otimes W[[q-1]][\sqrt q\,]\), and the fibrations without section add
+one parameter \cite[Proposition~6.2 and Theorem~4.3]{picard:Partsch}.  In our
+coordinates these are the deformations with \(s=0\)
+(Theorem~\ref{igusa:criterion}).  The variable \(s\) is new; it is the
+direction in which the Albanese fibration does not lift.
+
+\subsection{The canonical abelian subscheme}
+
+For a deformation \(X/R\) of \(X_0\) the canonical abelian subscheme
+\(\Pic^{00}_{X/R}\), if it exists, is an abelian subscheme of
+\(\Pic^\tau_{X/R}\) that lifts the elliptic curve
+\((\Pic^0_{X_0/k})_{\mathrm{red}}\), the dual of \(F_0/\langle P\rangle\).
+Theorem~\ref{igusa:criterion} says when it exists.  The following conditions
+on \(X/R\) are equivalent: the canonical abelian subscheme exists; the
+Albanese fibration \(X_0\to F_0/\langle P\rangle\) lifts to a morphism from
+\(X\) to a smooth proper curve over \(R\); the point \(Q\) is zero, that is,
+\(A=E\times F\).  In the hulls of Theorem~\ref{igusa:hulls} this is the locus
+\(s=0\).  So Grothendieck's assertion holds: the canonical abelian subscheme
+does not exist for the universal first-order deformation, and among the
+first-order deformations it exists exactly for those in the hyperplane \(s=0\)
+of the tangent space.  The next two theorems give explicit deformations
+without it, over the dual numbers and over \(W\).
+
+\begin{theorem}[An infinitesimal Albanese obstruction]
+\label{igusa:infinitesimal-obstruction}
+
+Put \(k=\overline{\mathbf F}_2\), \(R=k[\epsilon]/(\epsilon^2)\),
+and take labeled copies
+\[
+ E_0=F_0:\ y^2+xy=x^3+1,\qquad P=(0,1).
+\]
+There is a smooth projective deformation \(X/R\) of \(X_0\) with
+flat \(\Pic^\tau_{X/R}\) such that no homomorphism from an abelian
+\(R\)-scheme to \(\Pic^\tau_{X/R}\) lifts the canonical inclusion
+\[
+ (\Pic^0_{X_0/k})_{\mathrm{red}}\longrightarrow\Pic^\tau_{X_0/k},
+\]
+where the source on the special fiber is identified with
+\((\Pic^0_{X_0/k})_{\mathrm{red}}\).
+The Albanese fibration \(X_0\to F_0/\langle P\rangle\) does not
+lift to a morphism from \(X\) to a smooth proper curve over \(R\).
+\end{theorem}
+\sourcecredit{The off-diagonal deformation uses Katz's lifting criterion \cite[Theorem~2.1, pp.~148--149]{picard:Katz}.}
+
+\begin{theorem}[Failure of a relative reduced Picard variety]
+\label{igusa:trait-obstruction}
+
+For every algebraically closed field \(k\) of characteristic two
+there is a smooth projective family \(\mathcal X/W(k)\) with
+ordinary classical Igusa special fiber and flat
+\(\Pic^\tau_{\mathcal X/W(k)}\), but with no abelian subscheme
+whose geometric fibers are the reduced neutral Picard varieties.
+There is an elliptic scheme \(F/W(k)\) and a morphism
+\(f:F\to\mathcal X\) for which restriction to these Picard varieties
+has degree four on the geometric generic fiber and degree two on
+the special fiber.
+\end{theorem}
+\sourcecredit{Katz's deformation theory \cite[Theorem~2.1, pp.~148--149]{picard:Katz}, Picard descent \cite[Theorem~2.1, p.~205; Remark~2.14, p.~209]{picard:Jensen}, and abelian duality \cite[Chapter~VII, pp.~98--112]{picard:AbelianVarieties} supply components of the explicit family and of the degree comparison.}
+
+Theorem~\ref{igusa:trait-obstruction} is not the first example over a discrete
+valuation ring: those are Raynaud's, recalled above.  For smooth proper formal
+schemes with a section, Li and Liu obtain Raynaud's theorem again by prismatic
+cohomology, in terms of the homomorphism from the Albanese variety of the
+closed fiber to the reduction of the Albanese variety of the generic fiber, and
+they note that for \(p=2\) and \(e=1\) this homomorphism is the relative
+Frobenius of an ordinary elliptic curve in an example of Bhatt, Morrow and
+Scholze \cite[Corollary~4.6 with the paragraph after it, and
+Remark~4.8]{picard:LiLiu}.  When that homomorphism is not an isomorphism there
+is no canonical abelian subscheme: such a subscheme would be the abelian scheme
+whose generic fiber is the Picard variety of the generic fiber, its closed
+fiber would be the reduced Picard variety of the closed fiber, and the dual
+homomorphism would be an isomorphism.  So this example, which we know only
+through their description, is another one for \(p=2\) over an unramified ring.
+Theorem~\ref{igusa:trait-obstruction} gives one over
+\(W\), where \(e=1=p-1\), by a surface with explicit equations whose torsion
+Picard scheme is flat.  Corollary~\ref{igusa:every-trait} gives such a surface
+over every complete discrete valuation ring that is a \(W\)-algebra with
+residue field \(k\), including the rings of characteristic two, for which the
+supersingular curve is needed.
+
+\subsection{Varieties with trivial canonical bundle}
+
+Achinger and Zdanowicz conjectured that a smooth projective variety of
+dimension \(d\) with trivial canonical class on which Frobenius is bijective on
+\(H^d(X,\OO_X)\) has unobstructed deformations over \(W\)
+\cite[Conjecture~1.1.1]{picard:AZ}.  Brantner and Taelman proved that a smooth
+proper variety with trivial canonical bundle has unobstructed deformations over
+\(W\) when its Hodge to de Rham spectral sequence degenerates and its
+crystalline cohomology is torsion-free, and wrote that they knew no variety
+with trivial canonical bundle, degenerate Hodge to de Rham spectral sequence
+and obstructed deformations
+\cite[Theorem~A and the remark after it]{picard:BT}.  Ward refuted the
+conjecture and gave such a variety, a Calabi--Yau threefold in characteristic
+three \cite[Theorem~B and Appendix~A]{picard:Ward}.  Zock had stated that the
+classical Igusa surface of an ordinary curve with itself is such a variety
+\cite[Corollary~3.5]{picard:Zock}; his argument is described after
+Theorem~\ref{igusa:obstructed}.  That the Hodge to de Rham spectral sequence of
+a classical Igusa surface degenerates is known
+\cite[Proposition~1.5]{picard:Chai}; see Proposition~\ref{igusa:hodge-de-rham}.  When
+\(E_0\) and \(F_0\) are ordinary, \(X_0\) is indeed such a variety, and a
+counterexample to the conjecture in dimension two, the smallest possible
+(Proposition~\ref{igusa:hodge-de-rham}, Theorem~\ref{igusa:obstructed} and
+Section~\ref{igusa:two-questions}).  Its deformations over \(k\) alone are
+obstructed, and the obstruction is met at the first step.  The surface is
+ordinary with trivial tangent bundle, so it has the canonical lifting of Nori
+and Srinivas \cite[Appendix, Theorem~1, p.~206]{picard:MS}; its hull, the ring
+of the formal group \(\widehat{\mathbf G}_m^{\,3}\times\mu_2\), shows that the
+deformation space of such a variety need not be a formal torus, as it is for
+an ordinary abelian variety; compare the summary of the theory of Serre and
+Tate in \cite[\S1.2]{picard:AZ}, which includes these varieties.
+
+\subsection{Closures in proper flat group schemes}
+
+Over a discrete valuation ring the only candidate for the canonical abelian
+subscheme is the closure \(\mathfrak A\) of the neutral component of the
+generic fiber of the Picard scheme.
+Section~\ref{igusa:closures} studies this closure for an arbitrary commutative
+group scheme \(\mathfrak G\), proper and flat over a complete discrete
+valuation ring of mixed characteristic with algebraically closed residue field
+and \(e\le p-1\), whose closed fiber is connected.
+Proposition~\ref{igusa:closure} shows that the abelian scheme \(\mathfrak A'\)
+with the same generic fiber maps onto \(\mathfrak A\) by a finite
+homomorphism, whose kernel \(N\) on the closed fiber is \'etale and killed by
+\(p\); that the closed fiber of \(\mathfrak A\) modulo its reduction is of
+multiplicative type, killed by \(p\), of the order of \(N\); and that
+\(\mathfrak G/\mathfrak A\) is finite and flat.  For \(e<p-1\) the group \(N\)
+vanishes and \(\mathfrak A\) is an abelian scheme, which for Picard schemes is
+Raynaud's theorem.  For \(e=p-1\) it need not be, as
+Theorem~\ref{igusa:trait-obstruction} shows.  A proposition of Schr\"oer
+states for all \(e\) that \(\mathfrak A\) is an abelian scheme
+\cite[Proposition~4.1]{picard:Schroeer}; Proposition~\ref{igusa:closure} is
+the form in which it holds for \(e=p-1\), and it suffices for his criterion of
+non-liftability to \(W\) and for its application to quasi-bielliptic surfaces
+\cite[Theorems~4.3 and~8.4]{picard:Schroeer}.
+
+\subsection{The method}
+\label{igusa:methods}
+
+The method is that of Serre and Tate, in Katz's formulation: over an Artinian
+base, abelian schemes and their homomorphisms are determined by their special
+fibers and their two-divisible groups, and homomorphisms of two-divisible
+groups are rigid
+\cite[Lemmas~1.1.1--1.1.3, Theorem~1.2.1 and Remark~1.3,
+pp.~141--146]{picard:Katz}.  For ordinary abelian varieties we use the
+bilinear coordinates and the homomorphism criterion of
+\cite[Theorem~2.1 and its proof, pp.~148--158]{picard:Katz}.  Partsch uses the
+same theory for bielliptic surfaces; the lifting of the double cover with its
+involution, and the study of the trace \(1+\sigma\) on the two-divisible
+group, appear in his proof of \cite[Proposition~6.6]{picard:Partsch}.  The
+proofs are arranged as follows.
+\begin{enumerate}
+\item We lift the double cover and keep the affine relation
+      \((1+\sigma)c=0\) (Lemma~\ref{igusa:cover}).  The passage from a pointed
+      smooth proper deformation of an abelian variety to an abelian scheme is
+      \cite[Proposition~4.3 and Corollaries~4.4--4.6]{picard:LaurentSchroer},
+      and the invariance of the small \'etale site under nilpotent thickening
+      is \cite[Tag~04DZ]{picard:Stacks}; projectivity of \(X/R\) is not
+      assumed.
+\item We use that relation on the two-divisible group to construct the fixed
+      elliptic subgroup \(F\) (Proposition~\ref{igusa:fixed-elliptic}).  This
+      is the step that needs care.  The involution \(\sigma\) alone does not
+      force \(F_0\) to lift inside \(A\): in ordinary Serre--Tate coordinates
+      the obstruction is a point of \(\mu_2\).  It vanishes because \(c\)
+      reduces to \((0,P)\), a point whose class generates the two-torsion of
+      the \'etale quotient belonging to \(F_0\).
+\item We compute the fixed points of \(\sigma^\vee\) on \(A^\vee\) and
+      descend invariant line bundles (Lemmas~\ref{igusa:dual-fixed}
+      and~\ref{igusa:picard-descent}).  These two steps work over an arbitrary
+      base once the extension of \(E\) by \(F\) is given.  We use duality as
+      in \cite[Expos\'e~VIII, \S\S3.1--3.2 and Proposition~3.3.1,
+      pp.~254--258]{picard:SGA7} and
+      \cite[Chapter~VII, Propositions~7.2, 7.4 and~7.34,
+      pp.~98--112]{picard:AbelianVarieties}; the exact dual sequence is
+      proved over a locally noetherian base in
+      \cite[Lemma~1.3, pp.~6--7]{picard:ACM}.  The descent of line bundles
+      uses the mechanism of Jensen
+      \cite[Theorem~2.1, Example~2.2, Lemmas~2.11--2.12 and Remark~2.14,
+      pp.~205--209]{picard:Jensen} and fppf Kummer theory
+      \cite[Tag~03PK]{picard:Stacks}.
+\item We describe \(A\) as a quotient of \(E\times F\) by the graph of a
+      homomorphism of two-torsion, then calculate the hull and its projective
+      family (Section~\ref{igusa:hull-section}).  Quotients by finite locally
+      free group schemes are taken as in \cite[Tag~07S7]{picard:Stacks}.
+\item We apply the homomorphism criterion in ordinary Serre--Tate coordinates,
+      and the constancy of the degree of an isogeny, to obtain the two
+      explicit obstructions (Sections~\ref{igusa:infinitesimal-section}
+      and~\ref{igusa:trait-section}).  The general criterion
+      (Theorem~\ref{igusa:criterion}) follows from rigidity of homomorphisms
+      to \'etale group schemes.  With the hulls it gives the examples over
+      all complete discrete valuation rings and the obstructed deformations
+      (Section~\ref{igusa:complements}).
+\end{enumerate}
+Section~\ref{igusa:boundary-examples} contains three examples of finite flat
+group schemes and torsors over Artinian rings,
+Section~\ref{igusa:complements} the criterion, its consequences and the
+proposition on closures, and Section~\ref{igusa:literature-boundaries} the
+comparison with \cite{picard:Chai} and \cite{picard:Partsch}.
+
+These results are also Chapter~3 of the book \cite{picard:Tome}, with the same
+numbering: statement \(n\) here is statement~3.\(n\) there.  The present paper
+gives them on their own.
+
+\section{The double cover and its fixed elliptic subgroup}
+\label{igusa:cover-section}
+
+\begin{lemma}[Lifting the affine involution]
+\label{igusa:cover}
+
+For a marked smooth proper deformation \(X/R\) of \(X_0\), the
+cover \(A_0\to X_0\) lifts uniquely as a marked finite étale double
+cover \(A\to X\).  An origin on \(A\) lifting that on \(A_0\)
+gives \(A\) a unique abelian scheme structure.  Its deck involution
+has a unique expression
+\[
+ \tau=t_c\sigma,\qquad
+ \sigma^2=1,\qquad (1+\sigma)c=0,\qquad
+ \sigma_k=(-1,1),\qquad c_k=(0,P).
+\]
+Conversely such an affine involution, free on \(A\), has a smooth
+proper quotient deforming \(X_0\).
+\end{lemma}
+\sourcecredit{The cover-lifting input is topological invariance of the small étale site \cite[Tag~04DZ]{picard:Stacks}; pointed abelian structure is supplied by \cite[Proposition~4.3 and Corollaries~4.4--4.6, pp.~13--14]{picard:LaurentSchroer}. The affine decomposition and descent are given in the proof.}
+
+
+\begin{proof}
+We apply topological invariance of the étale site to the
+nilpotent immersion of the special fiber.  It lifts the cover, its
+action, and its marking.  The covering scheme is smooth and proper
+over \(R\).  Smoothness lifts its origin, and the pointed
+deformation result recalled in \S\ref{igusa:methods} supplies the
+abelian group law.  Put \(c=\tau(0)\).  Then
+\(\sigma=t_{-c}\tau\) fixes the origin and is a group
+automorphism.  Evaluating \(\tau^2=1\) at the origin gives
+\((1+\sigma)c=0\), after which the linear part gives
+\(\sigma^2=1\).
+
+For the converse the free constant group of order two has its
+fppf quotient, and the cover of that quotient is finite étale.
+Properness and smoothness descend.  The relation
+\((1+\sigma)c=0\) is weaker than the pair of conditions \(2c=0\)
+and \(\sigma(c)=c\), which need not hold; the next proposition
+uses only the relation.
+\end{proof}
+
+\begin{remark}[Canonical multiples, after Katz]
+\label{igusa:canonical-multiples}
+For an abelian scheme \(B/R\), a sufficiently large power of two
+annihilates \(\ker(B(R)\to B(k))\).  Consequently, if \(x\in B(k)\)
+and \(\widetilde x\) is a lift, the point
+\([2^N]\widetilde x\) is independent of that lift once \(N\) is
+large enough.  These canonical multiples commute with
+homomorphisms and with changes of Artinian base, after choosing
+an exponent large enough for the bases being compared.
+\end{remark}
+\sourcecredit{Katz gives the annihilation and canonical-multiple construction with its functoriality \cite[Lemmas~1.1.1--1.1.3 and Remark~1.3, pp.~141--146]{picard:Katz}. This remark presents the stated Artinian specialization.}
+
+
+\begin{proof}
+Filter the nilpotent maximal ideal by its powers.  The successive
+kernels in the formal group are subquotients of additive
+\(k\)-vector groups, each killed by two.  A sufficiently large
+power of two kills their finite extension.  The difference of two
+lifts is in this kernel.  The two functorialities follow by applying
+the same multiplication to compatible lifts.  This is the
+Artinian case of Katz's Lemmas 1.1.1--1.1.3 and
+Remark 1.3 \cite[pp.~141--146]{picard:Katz}; the exponent depends
+on \(R\).
+\end{proof}
+
+\begin{proposition}[The fixed elliptic subgroup]
+\label{igusa:fixed-elliptic}
+
+For the affine data of Lemma~\ref{igusa:cover} there is a unique
+elliptic subgroup \(F\subset A\), lifting \(F_0\), on which
+\(\sigma\) is the identity.  The quotient is an elliptic scheme
+\(E\) lifting \(E_0\), and
+\[
+ 0\longrightarrow F\longrightarrow A\longrightarrow E
+ \longrightarrow0,\qquad \sigma_F=1,\quad \sigma_E=-1.
+\]
+\end{proposition}
+\sourcecredit{Katz's Serre--Tate equivalence and ordinary lifting criterion \cite[Theorems~1.2.1 and~2.1, pp.~143 and~148--149]{picard:Katz}, with pointed abelian structure \cite[Proposition~4.3, p.~13]{picard:LaurentSchroer}, supply the inputs. The norm constraint and divisible subgroup are constructed here.}
+
+
+The idea is to find \(F\) on the two-divisible group
+\(G=A[2^\infty]\) and to return to \(A\) by the theorem of Serre and
+Tate.  The multiplicative part \(M\) of \(F_0[2^\infty]\) lifts to \(G\)
+without choice.  What has to be shown is that the \'etale part \(T\) of
+\(F_0[2^\infty]\) lifts to a subgroup of \(G/M\) fixed by \(\sigma\),
+that is, that the projection \(\pi\) of \(G/M\) onto \(T\) has a section
+\(j\).  The norm \(1+\sigma\) factors through \(\pi\) as \(\delta\pi\),
+and \(\delta=j\circ[2]\) for such a section \(j\) as soon as \(\delta\)
+vanishes on \(T[2]\).  That vanishing is the relation
+\((1+\sigma)c=0\), because the image of \(c\) generates \(T[2]\).
+
+\begin{proof}[Proof by a splitting of two-divisible groups]
+Set \(G=A[2^\infty]\).  The étale quotient of a two-divisible
+group lifts uniquely over our strictly henselian Artinian base.
+Dualizing the factor of the étale quotient of \(G^\vee\)
+coming from \(F_0^\vee\), we obtain
+\[
+ M\simeq\mu_{2^\infty}\subset G.
+\]
+This uses the specified \(F_0\) factor even when \(E_0\) is
+ordinary.  The subgroup is preserved by \(\sigma\), which acts
+identically on it by rigidity.
+
+In \(\overline G=G/M\), take the étale quotient corresponding
+to the \(F_0\) factor.  We obtain
+\[
+ 0\longrightarrow H\longrightarrow\overline G
+ \xrightarrow{\pi}T\longrightarrow0,\qquad
+ T=(\mathbb Q_2/\mathbb Z_2)_R .
+\]
+Here \(H\) deforms \(E_0[2^\infty]\).  Rigidity identifies the
+actions of \(\sigma\) on \(H\) and \(T\) with \(-1\) and \(1\).
+Therefore
+\[
+ 1+\sigma=\delta\pi,\qquad
+ \delta:T\longrightarrow\overline G,\qquad
+ \pi\delta=[2].
+\]
+The point \(c\) is in \(G(R)\): its double reduces to zero,
+and Remark~\ref{igusa:canonical-multiples} kills a further
+power of two.  Its image \(\overline c\) in \(\overline G\)
+projects to the nonzero element of \(T[2]\).  The affine relation
+gives
+\[
+ \delta(1/2)=(1+\sigma)\overline c=0.
+\]
+Since \(T[2]\) is constant of order two, \(\delta\) kills this
+whole subgroup sheaf.  It consequently factors uniquely through
+the quotient \([2]:T\to T\):
+\[
+ \delta=j[2],\qquad \pi j=1,\qquad \sigma j=j .
+\]
+The last two equalities follow after composing with the fppf
+surjection \([2]\).  The special fiber of \(j\) is the given
+inclusion of \(T\), for the same reason.
+
+Let \(G_F\) be the inverse image of \(j(T)\) in \(G\).  It is a
+two-divisible group in an exact sequence
+\[
+ 0\longrightarrow M\longrightarrow G_F\longrightarrow T
+ \longrightarrow0,
+\]
+and it deforms \(F_0[2^\infty]\).  We have \(G/G_F=H\).
+Rigidity gives \(\sigma|_{G_F}=1\).
+Serre--Tate full faithfulness and effectivity now yield elliptic
+schemes and homomorphisms
+\[
+ F\xrightarrow{i}A\xrightarrow{q}E
+\]
+lifting the special inclusion and projection.  The kernel of
+\(i\) is finite: it is proper and its only geometric fiber is
+zero-dimensional.  Its augmented finite algebra has special fiber
+\(k\); Nakayama's lemma applied to the augmentation kernel makes
+it \(R\).  Thus \(i\) is a proper monomorphism and hence a closed
+immersion.  The morphism \(q\) is smooth and surjective by the
+fiberwise criterion, and its kernel is \(F\).  The assertions
+about \(\sigma\) follow from the corresponding assertions on
+the two-divisible groups.
+
+If \(F'\) is another fixed elliptic subgroup lifting \(F_0\), its
+multiplicative part is the same \(M\), and \(F'[2^\infty]/M\)
+gives another section of \(\pi\) lifting the given special
+section.  The difference of the two sections is a homomorphism
+of two-divisible groups which vanishes on the special fiber.
+Rigidity makes it zero.  Serre--Tate full faithfulness then
+identifies \(F'\) and its inclusion with \(F\) and its inclusion.
+\end{proof}
+
+\subsection{A second construction by canonical division points}
+\label{igusa:second-fixed-proof}
+
+We give a second proof, because it makes the constraint imposed
+by the affine translation visible in ordinary coordinates and
+gives a different construction in the supersingular case.
+Choose compatible points \(P_n\in F_0[2^n](k)\) with
+\(P_1=P\) and \(2P_{n+1}=P_n\).
+
+Suppose first that \(E_0\) is ordinary.  Write the Serre--Tate
+matrix of \(A\) as \((q_{ij})\), with rows indexed by the
+étale Tate modules of \(E_0,F_0\), and columns by those of
+their duals.  The endomorphism \((-1,1)\) lifts exactly when
+\[
+ q_{12}^{\,2}=q_{21}^{\,2}=1 .
+\]
+On the formal group its action is
+\((z_1,z_2)\mapsto(z_1^{-1},z_2)\).
+The canonical point
+\(c_0=[2^N]\widetilde P_{N+1}\) is fixed by \(\sigma\),
+and the canonical-division-point description of the ordinary
+extension gives
+\[
+ 2c_0=(q_{21},q_{22}).
+\]
+This is Katz's pushout construction in
+\cite[proof of Theorem 2.1, pp.~150--152]{picard:Katz},
+with the row and column convention just stated.
+Write \(c=c_0+z\), where \(z\) is formal.  The norm relation
+becomes
+\[
+ q_{21}=1,\qquad q_{22}z_2^2=1.
+\]
+The first equality is exactly the homomorphism criterion lifting
+the inclusion of \(F_0\) and the projection onto \(E_0\).
+Their Serre--Tate parameters are \(q_{22}\) and \(q_{11}\).
+The lifted projection is smooth and has elliptic kernel.  Its
+inclusion is the required \(F\), and rigidity proves uniqueness.
+
+Now suppose that \(E_0\) is supersingular.  Write \(D=G^0\),
+let \(M\subset D\) be its multiplicative part coming from \(F_0\),
+and write \(T=G/D=(\mathbb Q_2/\mathbb Z_2)_R\).
+Then \(D/M\) deforms \(E_0[2^\infty]\), and the actions of
+\(\sigma\) on \(M,D/M,T\) are \(1,-1,1\).
+Canonical multiples define a homomorphism of constant fppf sheaves
+\[
+ j:\mathbb Z[1/2]\longrightarrow G,\qquad
+ j(2^{-r})=[2^N]\widetilde P_{N+r}.
+\]
+For each \(r\) the value is independent of a sufficiently large
+\(N\) and of the lift; the identities between the \(P_n\) give
+compatibility.  Put \(\kappa=j(1)\) and \(c_0=j(1/2)\).
+These points are fixed by \(\sigma\), and \(2c_0=\kappa\).
+Since \(c-c_0\in D(R)\),
+\[
+ \kappa=-(1+\sigma)(c-c_0)\in M(R).
+\]
+The last inclusion follows because \(1+\sigma\) vanishes on
+\(D/M\).  As fppf sheaves,
+\[
+ G=(D\oplus\mathbb Z[1/2])/
+       \{(-n\kappa,n):n\in\mathbb Z\}.
+\]
+Indeed the map sends \((d,a)\) to \(d+j(a)\); its quotient on
+\(G/D\) is the usual map
+\(\mathbb Z[1/2]\to\mathbb Q_2/\mathbb Z_2\), so its kernel
+is exactly the displayed relation.  The subgroup
+\[
+ G_F=(M\oplus\mathbb Z[1/2])/
+       \{(-n\kappa,n):n\in\mathbb Z\}
+\]
+has quotient \(G/G_F=D/M\).
+At level \(2^n\) it is an extension of the constant group
+\(\mathbb Z/2^n\) by \(\mu_{2^n}\); surjectivity onto the
+constant factor follows fppf locally from divisibility of \(M\).
+It is finite locally free of rank \(2^{2n}\) at this level,
+and the levels form an ordinary two-divisible group.
+Serre--Tate theory therefore constructs \(F\) and \(E\) as
+before.  A second fixed elliptic subgroup contains \(M\) and
+all the canonical division points, and hence contains \(G_F\)
+on its two-divisible group.  Equality at each finite level and
+full faithfulness give uniqueness.
+
+\section{Duality and descent of line bundles}
+\label{igusa:duality-section}
+
+\begin{lemma}[The full dual fixed group]
+\label{igusa:dual-fixed}
+
+Let \(S\) be any scheme and let
+\[
+ 0\longrightarrow F\longrightarrow A\longrightarrow E
+ \longrightarrow0
+\]
+be an exact sequence of abelian schemes, with \(E,F\) elliptic.
+Suppose that an involution \(\sigma\) acts as \(1\) on \(F\)
+and as \(-1\) on \(E\).  Then
+\[
+ 0\longrightarrow E^\vee[2]\longrightarrow
+ \ker(1-\sigma^\vee:A^\vee\to A^\vee)
+ \longrightarrow F^\vee\longrightarrow0
+\]
+is fppf exact.  The last map is an \(E^\vee[2]\)-torsor and is
+finite locally free of rank four.
+\end{lemma}
+\sourcecredit{Relative Cartier duality is used in Grothendieck's form \cite[Exposé~VIII, Proposition~3.3.1, pp.~254--258]{picard:SGA7}; abelian duality is described in \cite[Chapter~VII, pp.~98--112]{picard:AbelianVarieties} and \cite[Lemma~1.3, pp.~6--7]{picard:ACM}. The involution calculation and arbitrary-base argument are given below.}
+
+
+\begin{proof}
+We first justify the exact dual sequence over this \(S\).
+Formation of abelian duals and of the dual morphisms commutes
+with base change.  On every geometric fiber duality gives the
+exact sequence
+\(0\to E_s^\vee\to A_s^\vee\to F_s^\vee\to0\).
+The fiber morphisms of \(f:A^\vee\to F^\vee\) are smooth and
+surjective.  The source is flat and locally of finite presentation
+over \(S\), and the target is locally of finite type over \(S\).
+The fiberwise flatness criterion
+\cite[Tag 039E]{picard:Stacks} makes \(f\) flat.  It is locally
+of finite presentation, so its smooth geometric fibers make it
+smooth \cite[Tag 01V8]{picard:Stacks}.  It is surjective.
+Thus \(K=\ker f\) is smooth and proper over \(S\).
+
+The induced map \(E^\vee\to K\) is an isomorphism on every
+geometric fiber.  Applying the same flatness criterion, and then
+the étale fiber criterion \cite[Tag 02GU]{picard:Stacks},
+shows that it is étale.  Its fibers also make it universally
+injective and surjective.  An étale universally injective
+morphism is an open immersion
+\cite[Tag 025G]{picard:Stacks}, so this one is an isomorphism.
+We have proved the required exact dual sequence without a
+noetherian assumption on \(S\).
+
+The endomorphism \(1-\sigma^\vee\) has image in \(E^\vee\);
+call the resulting map \(d:A^\vee\to E^\vee\).  Its restriction
+to \(E^\vee\) is multiplication by two.  For a section of
+\(F^\vee\), lift it fppf locally to \(a\in A^\vee\).  Lift
+\(d(a)\) through the fppf isogeny \([2]:E^\vee\to E^\vee\).
+Subtracting this lift from \(a\) gives a fixed section.  The
+kernel of the map from the fixed group is exactly \(E^\vee[2]\).
+The exact sequence is therefore a torsor sequence under a finite
+locally free group of rank four.
+\end{proof}
+
+\begin{lemma}[Picard descent for the affine quotient]
+\label{igusa:picard-descent}
+
+Let \(S\) be any scheme, let \(A/S\) be an abelian scheme, and
+let \(\tau=t_c\sigma\) be a free involution.  Put
+\(X=A/\langle\tau\rangle\).  Then pullback gives an exact
+sequence of fppf sheaves
+\[
+ 0\longrightarrow\mu_2\longrightarrow\Pic^\tau_{X/S}
+ \longrightarrow
+ \ker(1-\sigma^\vee:A^\vee\to A^\vee)
+ \longrightarrow0 .
+\]
+The map onto the kernel is a \(\mu_2\)-torsor.
+\end{lemma}
+\sourcecredit{Jensen supplies finite quotient Picard descent with its stated relative hypotheses \cite[Theorem~2.1, p.~205; Remark~2.14, p.~209]{picard:Jensen}. The cyclic linearization and norm proof here use Cartier duality \cite[Exposé~VIII, Proposition~3.3.1, pp.~254--258]{picard:SGA7} and finite locally free quotients \cite[Tag~07S7]{picard:Stacks} to establish this precise arbitrary-base statement.}
+
+
+\begin{proof}
+An invariant relative line bundle class can be represented,
+fppf locally on the base, by a line bundle \(L\) and an
+isomorphism \(\alpha:\tau^*L\to L\).  Since an abelian scheme
+has universally only the functions of its base,
+\(\alpha\,\tau^*\alpha\) is multiplication by a unit of the
+base.  Adjoining a square root of its inverse is a finite
+faithfully flat cover.  Rescaling \(\alpha\) on this cover
+gives the cocycle condition, so \(L\) descends to \(X\).
+Linearizations of the trivial bundle are the characters of the
+constant group of order two, namely \(\mu_2\).  These observations
+give the asserted kernel and local surjectivity on invariant
+relative Picard classes.
+
+We must identify the part of the Picard sheaf in this argument.
+Translations act trivially on \(A^\vee\), so the invariant
+subsheaf there is \(\ker(1-\sigma^\vee)\).
+On each geometric fiber the N\'eron--Severi group of an abelian
+variety is torsion-free.  Pullback therefore takes
+\(\Pic^\tau_X\) into \(A^\vee\).
+Conversely, suppose that a descended line bundle \(N\) pulls
+back to an algebraically trivial line bundle on \(A\).
+For the finite locally free double cover \(p:A\to X\),
+\[
+ \operatorname{Nm}_p(p^*N)=N^{\otimes2}.
+\]
+The norm takes the identity component into the identity
+component.  Thus twice the N\'eron--Severi class of \(N\)
+vanishes on every geometric fiber.  It belongs to
+\(\Pic^\tau_X\), as required.  This reasoning is compatible
+with arbitrary base change.  The local surjectivity and the
+character kernel identify the last map with a
+\(\mu_2\)-torsor, not merely a map with two geometric points
+in each fiber.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{igusa:flat-picard}]
+Lemma~\ref{igusa:cover} and
+Proposition~\ref{igusa:fixed-elliptic} provide the abelian
+extension and its involution.  Lemmas~\ref{igusa:dual-fixed}
+and \ref{igusa:picard-descent} give the two displayed exact
+sequences.  Their right maps are finite locally free of ranks
+four and two.  The composite to \(F^\vee\) is therefore finite
+locally free of rank eight.
+
+For completeness, the relative torsion Picard functor is
+represented by an algebraic space of finite presentation in this
+setting \cite[Theorem 2.1]{picard:LaurentSchroer}.
+Its degree-zero cohomological flatness hypothesis follows
+universally from descent of functions along \(A\to X\) and
+the equality of the functions of \(A\) with those of the base.
+A finite algebraic space over the scheme \(F^\vee\) is a scheme.
+The finite locally free morphism to the smooth \(R\)-scheme
+\(F^\vee\) proves the claimed flatness.
+\end{proof}
+
+\section{Graph quotients and complete deformation rings}
+\label{igusa:hull-section}
+
+\begin{proposition}[Classification of the linear data]
+\label{igusa:graph}
+
+Fix a compatible étale basis for \(F_0^\vee[2^\infty]\).
+The marked data \((A,\sigma,F)\) of
+Proposition~\ref{igusa:fixed-elliptic} are equivalent to
+elliptic deformations \(E,F\) of \(E_0,F_0\), together with
+\[
+ Q\in E^\vee[2](R),\qquad Q_k=0.
+\]
+Under Cartier duality \(Q\) corresponds to a homomorphism
+\[
+ h_Q:E[2]\longrightarrow F[2]^0\simeq\mu_2.
+\]
+The corresponding abelian surface and involution are
+\[
+ A=(E\times F)/\operatorname{graph}(h_Q),
+ \qquad \sigma\ \text{induced by }(-1,1).
+\]
+The special marking of the quotient is induced by
+\((e,f)\mapsto(2e,f)\).  To obtain an affine involution lifting
+\(\tau_0\), one must still choose \(c\) reducing to \((0,P)\)
+and satisfying \((1+\sigma)c=0\).
+\end{proposition}
+\sourcecredit{The deformation input is Katz's \cite[Theorems~1.2.1 and~2.1, pp.~143 and~148--149]{picard:Katz}; finite duality and quotients are supplied by \cite[Exposé~VIII, Proposition~3.3.1, pp.~254--258]{picard:SGA7} and \cite[Tag~07S7]{picard:Stacks}. The graph description is proved here.}
+
+
+\begin{proof}
+Let \(\rho:A\to E=A/F\).  Since \(1-\sigma\) vanishes on
+\(F\), it factors uniquely as \(a\rho\), with
+\[
+ a:E\longrightarrow A,\qquad \rho a=[2].
+\]
+Consider
+\[
+ \Phi:E\times F\longrightarrow A,\qquad
+ (e,f)\longmapsto a(e)+f.
+\]
+It is fppf surjective: lift a point of \(E\) through \([2]\),
+and then correct by a point of \(F\).  Its kernel is the graph
+of \(h=-a|_{E[2]}\), viewed in \(F[2]\).
+On the special fiber \(a(e)=(2e,0)\), so \(h_k=0\).
+The composite from \(E[2]\) to the étale quotient of \(F[2]\)
+vanishes, since a morphism to an étale group over a nilpotent
+thickening is determined by its reduction.  Hence \(h\) lands
+in \(F[2]^0\).
+
+The chosen basis identifies \(F[2]^0\) with \(\mu_2\).
+Cartier duality identifies
+\(\Hom(E[2],\mu_2)\) with \(E^\vee[2](R)\); the vanishing of
+the special homomorphism is precisely \(Q_k=0\).
+This constructs the data in the statement.
+
+Conversely, the graph is finite locally free, and its quotient
+in the product of elliptic schemes is an abelian scheme.
+The involution \((-1,1)\) preserves the graph, because
+\(-e=e\) and \(2h_Q(e)=0\) on \(E[2]\).
+It fixes the image of \(F\) and induces \(-1\) on the
+quotient \(E\), where the quotient map is induced by
+\((e,f)\mapsto2e\).  The graph has trivial intersection with
+\(0\times F\), so \(F\) embeds.  The formula for the special
+marking follows from \(h_{Q,k}=0\).  The two constructions are
+inverse, including their markings.
+\end{proof}
+
+\begin{lemma}[Formal two-torsion]
+\label{igusa:two-torsion}
+
+The deformation of an elliptic curve \(E_0\), together with a
+point of \(E^\vee[2]\) reducing to zero, has complete local
+parameter ring
+\[
+ D_{\mathrm{ord}}=W[[t,s]]/(s^2+2s)
+\]
+in the ordinary case, and
+\[
+ D_{\mathrm{ss}}=W[[t,s]]/(s^4-ts^2-2s)
+\]
+in the supersingular case.
+In the second case we may use
+\[
+ E_t:\ y^2+txy+y=x^3,\qquad s=X/Y
+\]
+in the chart of the origin of its projective Weierstrass model.
+\end{lemma}
+\sourcecredit{The ordinary deformation coordinate is Katz's \cite[Theorem~2.1, pp.~148--149]{picard:Katz}, and the Weierstrass framework is \cite[Tags~072S--072T]{picard:Stacks}. The inversion and exact quadratic and quartic equations are the calculations below.}
+
+
+\begin{proof}
+We identify an elliptic curve with its dual by its canonical
+principal polarization.  Its marked deformation space is a
+formal disc over \(W\).  In the ordinary case the connected
+formal two-divisible group is identified with
+\(\widehat{\mathbb G}_m\) after a Tate basis is fixed.
+Writing its point as \(1+s\), the two-torsion equation is
+\((1+s)^2=1\), which gives \(D_{\mathrm{ord}}\).
+
+Over our algebraically closed field a supersingular elliptic
+curve is isomorphic to \(y^2+y=x^3\).  The displayed family
+has discriminant \(t^3-27\), a unit.  We recall why it is a
+versal Weierstrass chart, rather than assume that a one-parameter
+family is automatically versal.  Starting with a lifted
+Weierstrass equation, use the usual changes
+\[
+ x=\lambda^2 x'+r,\qquad
+ y=\lambda^3 y'+b x'+d .
+\]
+At the given special equation the Jacobian for eliminating
+\((a_2,a_3-1,a_4,a_6)\), in the variables
+\((r,\lambda-1,b,d)\), is
+\[
+ \begin{pmatrix}
+ 3&0&0&0\\
+ 0&-3&0&2\\
+ 0&0&-1&0\\
+ 0&0&0&-1
+ \end{pmatrix}.
+\]
+Its determinant is \(-9\), a unit.  The formal implicit
+function theorem therefore normalizes those four coefficients,
+leaving \(a_1=t\).
+The marked elliptic curve has no infinitesimal automorphism
+fixing its origin.  This gives the asserted formal
+one-parameter chart; the general Weierstrass presentation is
+\cite[Tags 072S and 072T]{picard:Stacks}.
+
+In the chart \(Y\ne0\) set \(w=Z/Y\).  The equation is
+\[
+ w(1+ts+w)=s^3.
+\]
+It determines a unique \(w=w(t,s)\in s^3W[[t,s]]\).
+Inversion sends
+\[
+ (s,w)\longmapsto
+ \left(-\frac{s}{1+ts+w},-\frac{w}{1+ts+w}\right).
+\]
+The fixed locus in the formal curve has equation
+\(s(2+ts+w)=0\).  The second coordinate equation is redundant
+because \(w\) is divisible by \(s\).  In its coordinate ring
+we have the integral identity
+\[
+ (w-1)s(2+ts+w)=s^4-ts^2-2s.
+\]
+Since \(w-1\) is a unit, this is exactly the fixed ideal.
+It proves the claimed two-torsion equation with its sign
+over \(W\), before reduction modulo two.
+\end{proof}
+
+\begin{proposition}[The affine parameter and the unpointed hull]
+\label{igusa:affine-hull}
+
+The marked data \((A,0,\sigma,c)\), with
+\(\tau=t_c\sigma\) lifting \(\tau_0\) and \(\tau^2=1\),
+are represented by \(D[[u,v]]\), where \(D\) is the ring of
+Lemma~\ref{igusa:two-torsion}.  Forgetting the origin gives a
+formally smooth transformation to the marked unpointed
+deformation functor of \(X_0\), and it induces an isomorphism
+on tangent spaces.  Thus \(D[[u,v]]\) is a miniversal hull of
+that unpointed functor.
+\end{proposition}
+\sourcecredit{Katz's deformation-coordinate framework \cite[Theorem~2.1, pp.~148--149]{picard:Katz} and Kummer theory \cite[Tag~03PK]{picard:Stacks} are used. The norm calculation and the distinction between pointed representation and the unpointed hull are proved here.}
+
+
+The data \((E,Q,F)\) are parametrized by \(D[[q_F-1]]\), where
+\(q_F\) is the Serre--Tate parameter of \(F\).  The point \(c\) has to
+reduce to \((0,P)\) and to satisfy the norm relation, which confines it
+to a \(\mu_2\)-torsor over \(E\).  We write that torsor by a Kummer
+equation over the formal neighbourhood of the origin of \(E\).  Solving
+the equation for \(q_F\) trades the parameter of \(F\) for the two free
+parameters \(u\) and \(v\) of \(c\).  Forgetting the origin of \(A\) does
+not change the tangent space, because in characteristic two the
+translations by first-order points commute with \(\tau\).
+
+\begin{proof}[Proof by a Kummer equation]
+Proposition~\ref{igusa:graph} identifies the linear data with
+\((E,Q,F)\).  Write \(q_F\) for the ordinary Serre--Tate
+parameter of \(F\), normalized so that the component of \(F[2]\)
+reducing to \(P\) is the \(\mu_2\)-torsor of square roots of
+\(q_F\).  The parameter ring before choosing \(c\) is
+\(D[[q_F-1]]\).
+
+On the graph quotient the norm \(1+\sigma\) is induced by
+\((e,f)\mapsto2f\).  Its part reducing to \((0,P)\) is
+\[
+ K_P=(E\times F[2]_P)/\operatorname{graph}(h_Q).
+\]
+The map \(K_P\to E\), induced by \([2]\) on the first factor,
+is a \(\mu_2\)-torsor.  It is the contracted product of the
+constant torsor \(F[2]_P\) and the torsor obtained by pushing
+out \([2]:E\to E\) along \(h_Q\).  The latter depends only
+on \((E,Q)\) and has a canonical trivialization over the
+origin of \(E\).
+
+Let \(v\) be a formal coordinate of \(E\) at the origin.
+Over the local ring \(D[[v]]\), every line bundle is trivial;
+the fppf Kummer description therefore writes this latter
+torsor as
+\[
+ z^2=b(t,s,v),\qquad
+ b\in D[[v]]^\times,\qquad b(t,s,0)=1 .
+\]
+The normalized value follows from its trivialization at the
+origin.  Hence a point \(c\) is specified by \(v\) and a
+square root reducing to one in
+\[
+ z^2=q_F b(t,s,v).
+\]
+Write \(z=1+u\).  We solve for the elliptic deformation
+parameter, not for an unchosen square root:
+\[
+ q_F=\frac{(1+u)^2}{b(t,s,v)} .
+\]
+Thus the pointed affine data are represented by \(D[[u,v]]\).
+Rigidity of homomorphisms reducing to the identity ensures
+that this describes the marked isomorphism classes with an
+origin, with no additional infinitesimal group automorphisms.
+
+Forgetting the origin is formally smooth.  Indeed a lifting of
+the surface lifts its étale cover, and a given origin on a
+smaller Artinian quotient lifts by smoothness.  Over the dual
+numbers, two origins differ by
+\(d\in\epsilon\Lie(A_0)\).  The differential of
+\(\sigma_0=(-1,1)\) is the identity in characteristic two,
+so \(\sigma(d)=d\).  Translation by \(d\) commutes with the
+affine involution and descends to a marked automorphism of the
+surface.  The two origin choices therefore determine the
+same tangent vector in the pointed description up to the
+required isomorphism.  The forgetful map is bijective on
+tangent spaces.  Formal smoothness and this tangent
+isomorphism are exactly the hull assertion.
+\end{proof}
+
+\subsection{An equivalent calculation by the norm map}
+\label{igusa:norm-hull-proof}
+
+We can also obtain the two free parameters directly from the
+formal norm equation.  This records the role of the affine
+relation without choosing a Kummer presentation.
+Over \(D[[q_F-1]]\), let \(c_0\in F\) be the canonical
+division point reducing to \(P\).  In multiplicative formal
+coordinates \(2c_0=q_F\).  Since the formal projection
+\(\widehat A\to\widehat E\) is smooth, choose a formal
+scheme section \(b(u)\) with \(b(0)=0\).
+Every displacement of \(c_0\) has a unique expression
+\[
+ b(u)+(1+v)
+\]
+using the formal group of \(F\) for the second term.
+The value \((1+\sigma)b(u)\) lies in \(F\); denote its
+multiplicative coordinate by \(n(t,s,q_F,u)\).
+It is one at \(u=0\).  The equation for \(c\) is then
+\[
+ q_F\,n(t,s,q_F,u)(1+v)^2=1.
+\]
+The derivative of its left side with respect to \(q_F-1\)
+at the origin is one: \(n-1\) is divisible by \(u\).
+The formal implicit function theorem eliminates \(q_F-1\),
+again leaving \(D[[u,v]]\).  The tangent and origin argument
+of Proposition~\ref{igusa:affine-hull} applies unchanged.
+
+\begin{proposition}[Effectivity on the complete base]
+\label{igusa:effectivity}
+
+The formal families attached to the two rings in
+Theorem~\ref{igusa:hulls} are induced by smooth projective
+families over the entire spectra of those rings.
+\end{proposition}
+\sourcecredit{The finite-quotient and Weierstrass inputs are \cite[Tags~07S7 and~072S--072T]{picard:Stacks}, together with the duality framework \cite[Lemma~1.3, pp.~6--7]{picard:ACM}. The explicit construction gives effectivity; for the deformations with \(s=0\) Partsch obtains it from a relatively ample divisor and Grothendieck's existence theorem \cite[Proposition~6.8]{picard:Partsch}.}
+
+
+\begin{proof}
+Let \(C=D[[u,v]]\) be either complete ring.
+We take the elliptic family \(E\) in a Weierstrass chart.
+In the supersingular case it is the displayed \(E_t\).
+In the ordinary case a chart \(y^2+xy=x^3+a\), with \(a\)
+a unit, is versal: its \(j\)-invariant has nonzero derivative
+at the ordinary special curve.  Reparametrizing it by the
+Serre--Tate coordinate gives an elliptic scheme on the
+complete ring, not merely on its successive quotients.
+The same construction gives the ordinary family \(F\).
+The formula for \(q_F\) in the previous proof is a genuine
+map of complete local rings and hence a base change of that
+family.
+
+The formal two-torsion point \(Q\) is an actual point of
+\(E^\vee[2](C)\).  Equivalently its compatible finite-level
+coordinates give a map to the finite coordinate algebra.
+In the supersingular chart it is visibly
+\([s:1:w(t,s)]\).  Cartier duality therefore gives an actual
+graph subgroup, and
+\[
+ A=(E\times F)/\operatorname{graph}(h_Q)
+\]
+is an abelian scheme over \(\Spec C\).
+The finite Kummer torsor above the formal point \(v\)
+has the effective section \(z=1+u\); it supplies an actual
+point \(c\in A(C)\).  One can equally take compatible
+coordinates of \(c\) in an affine neighborhood of its
+special point and use completeness of \(C\).
+Thus \(\tau=t_c\sigma\) is an actual involution.
+
+We spell out the projectivity needed for the quotient.
+The kernel of \(E\times F\to A\) is killed by two.
+Consequently multiplication by two factors through an
+isogeny \(g:A\to E\times F\).  Pullback by \(g\) of a
+product polarization is ample on \(A\).
+If \(L\) is this line bundle, then
+\(L\otimes\tau^*L\) is ample and has its canonical
+linearization under \(\tau\).
+
+The fixed locus of \(\tau\) is closed in the proper
+\(C\)-scheme \(A\), and its special fiber is empty.
+A nonempty closed subset of the spectrum of a local ring
+contains the closed point.  Properness therefore makes the
+whole fixed locus empty.  Finite quotient descent now gives
+a projective scheme \(X=A/\langle\tau\rangle\), with the
+ample descended line bundle.  The cover \(A\to X\) is
+étale, so \(X/C\) is smooth.  Its completion is the
+formal family constructed above.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{igusa:hulls}]
+Lemma~\ref{igusa:two-torsion} computes \(D\);
+Proposition~\ref{igusa:affine-hull} supplies its two formal
+variables and the unpointed miniversality statement;
+Proposition~\ref{igusa:effectivity} supplies the projective
+family on the complete spectrum.  No assertion of
+prorepresentability of the unpointed functor is used.
+\end{proof}
+
+\section{The infinitesimal obstruction}
+\label{igusa:infinitesimal-section}
+
+\begin{proposition}[An off-diagonal ordinary deformation]
+\label{igusa:off-diagonal}
+
+For the curves and the dual-number ring of
+Theorem~\ref{igusa:infinitesimal-obstruction}, choose étale
+Tate bases and use the convention that the rows of a
+Serre--Tate matrix index the abelian variety and the columns
+index its dual.  There is an abelian surface \(A/R\) with
+\[
+ q_A=
+ \begin{pmatrix}
+ 1&1+\epsilon\\
+ 1&1
+ \end{pmatrix}.
+\]
+The endomorphism \((-1,1)\) lifts to an involution \(\sigma\).
+There is a point \(c_0\) lifting \((0,P)\) with
+\(2c_0=0\) and \(\sigma(c_0)=c_0\).
+The affine involution \(t_{c_0}\sigma\) is free and its
+quotient \(X/R\) is smooth and projective.
+\end{proposition}
+\sourcecredit{Katz gives the ordinary matrix deformation and homomorphism-lifting criterion \cite[Theorem~2.1, pp.~148--149]{picard:Katz}. The chosen matrix, affine norm solution and quotient calculation are supplied here.}
+
+
+\begin{proof}
+The curve \(y^2+xy=x^3+1\) has invertible discriminant in
+characteristic two and nonzero Hasse invariant \(a_1=1\).
+Its inverse map is \((x,y)\mapsto(x,y+x)\), so \(P=(0,1)\)
+is the nonzero rational point of order two.
+
+The ordinary Serre--Tate theorem constructs \(A\) from the
+displayed matrix.  The homomorphism criterion for
+\((-1,1)\) imposes the squares of the two off-diagonal
+parameters to be one.  This is satisfied because
+\((1+\epsilon)^2=1\).  Rigidity makes its lift an involution.
+The second row is \((1,1)\), so the inclusion of \(F_0\)
+lifts to its constant ordinary deformation, with parameter
+\(q_F=1\).  The point \(P\) therefore lifts inside this
+subgroup with order two and remains fixed by \(\sigma\).
+Its image is \(c_0\).
+
+The affine involution is free on the special fiber.  Its
+fixed locus is proper and empty there, so it is empty.
+The graph description of Proposition~\ref{igusa:graph}
+gives a projective covering abelian scheme.  The quotient is
+projective by finite quotient descent and smooth because its
+cover is étale.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{igusa:infinitesimal-obstruction}]
+Take the surface of Proposition~\ref{igusa:off-diagonal}.
+Its torsion Picard scheme is flat by
+Theorem~\ref{igusa:flat-picard}.
+Write
+\[
+ \varphi:F_0\longrightarrow Y_0=F_0/\langle P\rangle .
+\]
+The projection to \(Y_0\) descends from \(A_0\) to \(X_0\);
+it has geometrically connected elliptic fibers and a section
+induced by \(\{0\}\times F_0\).  Pullback embeds
+\(Y_0^\vee\) in \(\Pic^0_{X_0/k}\).  The two Picard
+sequences above show that the latter has dimension one, so
+\[
+ Y_0^\vee=(\Pic^0_{X_0/k})_{\mathrm{red}} .
+\]
+Pullback to the covering abelian surface is the homomorphism
+\[
+ h_0:Y_0^\vee\xrightarrow{\varphi^\vee}F_0^\vee
+ \longrightarrow E_0^\vee\times F_0^\vee .
+\]
+The isogeny \(\varphi\) is étale of degree two.  Its dual
+has kernel \(\mu_2\), and it is an isomorphism on the
+étale two-adic Tate modules.
+
+Suppose an abelian scheme \(B/R\), with special fiber
+identified with \(Y_0^\vee\), maps to \(\Pic^\tau_{X/R}\)
+as in the theorem.  Its composite to \(A^\vee\) lifts
+\(h_0\).  The scheme \(B\) is ordinary elliptic, but we
+impose no condition on its deformation parameter.
+Choose a generator \(b\) of its étale Tate module whose
+image is the chosen generator of the \(F_0^\vee\) factor,
+and let \(e\) be the generator in the \(E_0\) factor of
+the Tate module of \(A_0^{\vee\vee}\).
+Katz's homomorphism criterion would require
+\[
+ q_B(b,h_0^\vee e)=q_{A^\vee}(h_0b,e).
+\]
+The left side is one because \(h_0^\vee e=0\).
+Duality of the Serre--Tate pairing identifies the right
+side with
+\[
+ q_A(e,F_0^\vee)=1+\epsilon\ne1,
+\]
+a contradiction.  Changing the chosen generators by odd
+two-adic units leaves this nontrivial value nontrivial.
+The argument excludes all choices of the abelian source
+\(B\), not only a fixed proposed deformation.
+
+If the Albanese fibration lifted to a smooth proper curve
+\(C/R\), smoothness would lift a point of \(Y_0\) to \(C\).
+The pointed curve \(C\) would be elliptic, and pullback
+would give
+\[
+ C^\vee\longrightarrow\Pic^\tau_{X/R}
+\]
+with special fiber the excluded inclusion.  Such a
+fibration therefore does not lift.
+\end{proof}
+
+\section{A degree jump over a Witt trait}
+\label{igusa:trait-section}
+
+\begin{proof}[Proof of Theorem~\ref{igusa:trait-obstruction}]
+We take \(\mathcal X=(E\times F)/\Gamma\), where
+\(\Gamma\simeq(\ZZ/2)^2\) is generated by \(\tau\) and by the translation
+\(h\) by a point of order two whose \(F\)-component \(Q_F\) is nonzero on
+the generic fiber and zero on the special fiber.  The Albanese variety of
+a fiber is then the quotient of \(F\) by the group generated by \(P_F\)
+and \(Q_F\), which has order four on the generic fiber and two on the
+special fiber.  An abelian subscheme with the required fibers would map
+to \(F^\vee\) by an isogeny whose degree is four at one point of the base
+and two at the other.
+
+Put \(R=W(k)\), and take two labeled copies \(E,F\) of
+the elliptic curve
+\[
+ Y^2Z+XYZ=X^3+XZ^2,\qquad O=[0:1:0],\quad P=[0:0:1].
+\]
+Its Weierstrass invariants are
+\[
+ b_2=1,\qquad b_4=2,\qquad b_6=0,\qquad b_8=-1,
+ \qquad \Delta=-63.
+\]
+The discriminant is a unit, and its special fiber is
+ordinary.  Inversion is
+\([X:Y:Z]\mapsto[X:-Y-X:Z]\), which fixes \(P\).
+
+Let \(w\in\mathbb Z_2\subset W(k)\) be the unique root
+reducing to zero of
+\[
+ 2w^2-w+8=0.
+\]
+Hensel's lemma applies because \(4w-1\) is odd.
+The identity \(w=8+2w^2\) gives \(v_2(w)=3\).
+The point
+\[
+ Q=[-2:1:w]
+\]
+is on the curve: substituting in its equation gives
+\(-w=-8-2w^2\).  Inversion fixes \(Q\), so it is a
+two-torsion point.  It reduces to \(O\) and is nonzero on
+the generic fiber.
+
+On \(E\times F\) define
+\[
+ h(x,y)=(x+P_E,y+Q_F),\qquad
+ \tau(x,y)=(-x,y+P_F).
+\]
+They are commuting involutions.  The element \(h\) is
+free because of \(P_E\); \(\tau\) is free because of
+\(P_F\); and \(h\tau\) is free because of \(P_F+Q_F\).
+The last point is nonzero on both geometric fibers, since
+on the special fiber it is \(P_F\), and \(P_F,Q_F\) are
+distinct on the generic fiber.  Thus the constant group
+\(\Gamma=(\mathbb Z/2)^2\) acts freely.
+The quotient
+\[
+ \mathcal X=(E\times F)/\Gamma
+\]
+is smooth and projective over \(R\).
+After quotienting first by \(h\), its special cover is
+\[
+ A_k=(E_k/\langle P_E\rangle)\times F_k
+\]
+with remaining involution \((-1,t_{P_F})\).  This is the
+required ordinary classical Igusa special fiber.
+
+Let \(A=(E\times F)/\langle h\rangle\).
+The map \(F\to A\), \(y\mapsto[(0,y)]\), is an elliptic
+subgroup: the graph of \((P_E,Q_F)\) meets \(0\times F\)
+trivially.  Its quotient is \(E/\langle P_E\rangle\).
+The linear involution induced by \((-1,1)\) is \(1\)
+on \(F\) and \(-1\) on this quotient.  The two descent
+lemmas apply over \(R\) itself, rather than merely over
+its Artinian quotients.  They make
+\[
+ \Pic^\tau_{\mathcal X/R}\longrightarrow F^\vee
+\]
+finite locally free of rank eight.  This proves the asserted
+flatness.
+
+We compute the reduced Picard varieties through the Albanese
+universal property on each geometric fiber.  A pointed map
+from \(E\times F\) to an abelian variety is a sum of
+homomorphisms from \(E\) and \(F\).
+Invariance under \(\tau\) forces the homomorphism from \(E\)
+to be killed by two, and hence to be zero: an abelian
+variety cannot have a nonzero homomorphic image contained
+in a finite group scheme.  The homomorphism from \(F\)
+must kill \(P_F\), and invariance under \(h\) further
+requires it to kill \(Q_F\).
+Conversely these conditions suffice for descent.  Therefore
+the Albanese variety of the fiber is
+\[
+ F/\langle P_F,Q_F\rangle .
+\]
+For \(f:F\to\mathcal X\), \(y\mapsto[(0,y)]\), the
+composite with the Albanese morphism is this quotient
+isogeny.
+
+On the geometric generic fiber the two distinct nonzero
+two-torsion points generate \(F[2]\), of order four.
+On the special fiber \(Q_F=0\) and \(P_F\) generates
+an étale subgroup of order two.  Dualizing the quotient
+isogenies gives the restriction degrees
+\[
+ \deg f_{\overline\eta}^{\,*}=4,\qquad
+ \deg f_k^{\,*}=2
+\]
+on the reduced neutral Picard varieties.
+
+If an abelian subscheme \(B\subset\Pic^\tau_{\mathcal X/R}\)
+had these varieties as all of its geometric fibers, it
+would be elliptic.  Its composite to \(F^\vee\) would be
+an isogeny on every geometric fiber.  It is proper and
+quasi-finite, hence finite, and is an isogeny of abelian
+schemes, hence locally free.  Alternatively, its source
+and target are regular schemes smooth over the regular
+trait, and finite equidimensionality gives flatness.
+The rank of a finite locally free morphism is constant
+on the connected target.  The two different degrees
+contradict this constancy.
+\end{proof}
+
+\section{Three examples over Artinian rings}
+\label{igusa:boundary-examples}
+
+The following examples show how finite flat group schemes and
+their torsors over an Artinian ring can behave in ways that the
+special fiber and the tangent spaces do not detect.  They are used
+in Remark~\ref{igusa:partsch-count} and in
+Section~\ref{igusa:chai}.
+
+\begin{example}[Finite groups do not have two-divisible rigidity]
+\label{igusa:finite-group-rigidity}
+Over \(R=k[\epsilon]/(\epsilon^2)\), the map
+\[
+ (\mathbb Z/2)_R\longrightarrow\mu_{2,R},
+ \qquad 1\longmapsto1+\epsilon
+\]
+is a nonzero homomorphism whose special fiber is zero.
+\end{example}
+\sourcecredit{Katz's rigidity statements concern the full two-divisible groups \cite[Lemmas~1.1.1--1.1.3, pp.~141--143]{picard:Katz}.  The example shows that they have no analogue at a finite level.}
+
+
+\begin{proof}
+The equality \((1+\epsilon)^2=1\) verifies the group law,
+and \(1+\epsilon\ne1\) verifies nonvanishing.  Reduction
+sets \(\epsilon\) to zero.  Thus the rigidity used for
+two-divisible groups cannot be transferred to one finite
+torsion level.
+\end{proof}
+
+\begin{example}[A flat Kummer torsor with a smaller tangent image]
+\label{igusa:flat-torsor}
+Let
+\[
+ R=k[e_1,e_2,e_3,e_4]/(e_i e_j:1\le i,j\le4),\qquad
+ T=\Spec R[z]/(z^2-e_1).
+\]
+Then \(T\to\Spec R\) is a \(\mu_2\)-torsor, finite locally
+free of rank two, with no section over \(R\).
+Its absolute tangent space at the closed point has dimension
+four, whereas that of the trivial torsor has dimension five.
+Its tangent image in the tangent space of \(\Spec R\) is
+the three-dimensional hyperplane on which the \(e_1\)
+coordinate is zero.  Nevertheless \(T\to\Spec R\) does
+not factor through that proper closed subscheme.
+\end{example}
+\sourcecredit{The torsor is a Kummer torsor \cite[Tag~03PK]{picard:Stacks}.}
+
+
+\begin{proof}
+The algebra is free on \(1,z\).  Put \(v=1+z\); then
+\(v^2=1+e_1\) is a unit.  Thus we have a Kummer torsor
+on the unit \(v\), with coaction
+\[
+ v\longmapsto v\otimes u,\qquad
+ z\longmapsto (1+z)\otimes u-1
+\]
+for the coordinate \(u\) of \(\mu_2\).
+The ratio of the two units \(v\) on the fiber product
+constructs the inverse of its torsor isomorphism.
+In the coordinate \(u=1+y\), the action is
+\(z\mapsto z+y+zy\).
+
+In the maximal ideal of \(R[z]/(z^2-e_1)\) the element
+\(e_1=z^2\) vanishes modulo the square.  A basis of the
+cotangent space is
+\[
+ \overline z,\ \overline e_2,\ \overline e_3,\ \overline e_4 .
+\]
+For the trivial torsor \(R[z]/(z^2)\), the additional
+class \(\overline e_1\) survives.  The description of the
+tangent image follows by dualizing the induced cotangent
+map.  On the other hand \(R\to R[z]/(z^2-e_1)\) is
+injective, since the target is free with basis \(1,z\).
+It cannot factor through \(R/(e_1)\).
+Finally an element of \(R\) reducing to zero has square
+zero, so it cannot square to \(e_1\).  A section would
+give precisely such an element.
+\end{proof}
+
+\begin{example}[An ordinary two-torsion component without a section]
+\label{igusa:elliptic-tangent}
+Over \(R=k[\epsilon]/(\epsilon^2)\), the smooth ordinary
+elliptic curve
+\[
+ E_\epsilon:\ y^2+xy=x^3+1+\epsilon
+\]
+has a nonidentity component of its two-torsion given by
+\[
+ x=0,\qquad (y-1)^2=\epsilon .
+\]
+This component is finite locally free of rank two over
+\(R\) and has no \(R\)-section.
+\end{example}
+\sourcecredit{The Weierstrass framework is \cite[Tags~072S--072T]{picard:Stacks}.}
+
+
+\begin{proof}
+The discriminant is a unit and \(a_1=1\), which prove
+smoothness and ordinarity.  Inversion is
+\((x,y)\mapsto(x,y+x)\).  On the affine chart its fixed
+locus has \(x=0\), after which the equation is
+\(y^2=1+\epsilon\).
+Writing \(a=y-1\) gives \(a^2=\epsilon\), with basis
+\(1,a\) for its coordinate algebra.
+Every element \(b+c\epsilon\) of \(R\) has square \(b^2\),
+so this equation has no solution in \(R\).
+\end{proof}
+
+\section{The canonical abelian subscheme and obstructed deformations}
+\label{igusa:complements}
+
+Recall from the introduction the canonical abelian subscheme
+\(\Pic^{00}_{X/S}\) of Grothendieck, whose dual carries the relative
+Albanese map
+\cite[Th\'eor\`eme~3.3 and Remarques~3.4, pp.~237--239]{picard:FGA}.
+Laurent and Schr\"oer prove that a relative Albanese map exists if
+and only if \(\Pic^\tau_{X/S}\) contains a family of maximal abelian
+subvarieties
+\cite[Definition~10.1 and Theorem~10.2]{picard:LaurentSchroer}.
+For the deformations of a classical Igusa surface we now say exactly when
+this happens.  The answer gives examples over every complete discrete
+valuation ring of residue characteristic two.  We then read off from the
+hulls of Theorem~\ref{igusa:hulls} that these surfaces have obstructed
+deformations.  The last subsection describes, for every proper flat
+commutative group scheme over a complete discrete valuation ring with
+\(e\le p-1\), the closure of the neutral component of the generic fiber.
+
+\begin{theorem}[When the Albanese fibration lifts]
+\label{igusa:criterion}
+
+Let \(X/R\) be a marked smooth proper deformation of \(X_0\) over an
+Artinian local \(W\)-algebra \(R\) with residue field \(k\), and let
+\((E,F,Q)\) be the data attached to its double cover by
+Proposition~\ref{igusa:graph}.  The following conditions are equivalent.
+\begin{enumerate}
+\item[(a)] There are an abelian \(R\)-scheme \(B\) and a homomorphism
+      \(B\to\Pic^\tau_{X/R}\) whose special fiber is the inclusion of
+      \((\Pic^0_{X_0/k})_{\mathrm{red}}\).
+\item[(b)] The Albanese fibration \(X_0\to F_0/\langle P\rangle\) lifts
+      to a morphism from \(X\) to a smooth proper curve over \(R\).
+\item[(c)] \(Q=0\).  Equivalently, \(A=E\times F\) with
+      \(\sigma=(-1,1)\).
+\end{enumerate}
+Condition (a) holds if and only if the canonical abelian subscheme
+\(\Pic^{00}_{X/R}\) exists.  A local homomorphism from one of the hulls
+of Theorem~\ref{igusa:hulls} to \(R\) induces a deformation with these
+properties if and only if it sends \(s\) to zero.  These deformations
+are thus parametrized by \(W[[t,u,v]]\).
+\end{theorem}
+\sourcecredit{The equivalence of (a) and (b) is a case of Grothendieck's correspondence between morphisms to torsors under abelian schemes and homomorphisms from the dual abelian scheme to the Picard scheme \cite[Th\'eor\`eme~3.3(iii) and its proof, pp.~237--238]{picard:FGA}, and of \cite[Theorem~10.2]{picard:LaurentSchroer}. That they hold exactly when \(Q=0\) is proved here. The deformations with (b) are the fibered deformations of Partsch \cite[\S6]{picard:Partsch}; see Remark~\ref{igusa:partsch-count}.}
+
+
+The implications from (c) to (b) and from (b) to (a) are
+constructions.  For the implication from (a) to (c) we dualize the
+homomorphism of (a) to a homomorphism \(g:A\to C\) of abelian schemes and
+show by rigidity that it kills the image of \(1-\sigma\).  The kernel of
+\(g\) on \(F\) is then an \'etale group scheme which contains the image
+of \(h_Q\), and a homomorphism to an \'etale group scheme that vanishes
+on the special fiber vanishes.
+
+\begin{proof}
+Suppose (c).  Then the graph of \(h_Q\) is \(E[2]\times0\), and
+\((e,f)\mapsto(2e,f)\) identifies \(A\) with \(E\times F\) and
+\(\sigma\) with \((-1,1)\); conversely this form of \((A,\sigma)\) gives
+\(h_Q=0\).  Write \(c=(c_E,c_F)\).  Then
+\((1+\sigma)c=(0,2c_F)\), so \(2c_F=0\).  Since \(c_F\) reduces to
+\(P\ne0\), the sections \(0\) and \(c_F\) are disjoint, and
+\(\langle c_F\rangle\subset F\) is a finite étale subgroup of order two.
+The morphism
+\[
+ E\times F\longrightarrow F/\langle c_F\rangle,\qquad (e,f)\longmapsto[f],
+\]
+is invariant under \(\tau(e,f)=(-e+c_E,f+c_F)\).  It descends to \(X\)
+and lifts the Albanese fibration.  This is (b).
+
+That (b) implies (a) was shown at the end of the proof of
+Theorem~\ref{igusa:infinitesimal-obstruction}: a section makes the curve
+\(C\) elliptic, and pullback of line bundles is a homomorphism
+\(C^\vee\to\Pic^\tau_{X/R}\) with the required special fiber.
+
+Suppose (a).  Compose \(B\to\Pic^\tau_{X/R}\) with pullback to the double
+cover, \(\Pic^\tau_{X/R}\to A^\vee\), and dualize.  This gives a
+homomorphism of abelian schemes
+\[
+ g:A\longrightarrow C=B^\vee,\qquad g_k(e,f)=\varphi(f),
+\]
+where \(\varphi:F_0\to F_0/\langle P\rangle\) is the quotient isogeny;
+the special fiber is the dual of the map \(h_0\) in the proof of
+Theorem~\ref{igusa:infinitesimal-obstruction}.  The homomorphisms
+\(g\sigma\) and \(g\) have the same special fiber, so they are equal by
+rigidity \cite[Lemma~1.1.3, part~2), pp.~141--142]{picard:Katz}.
+Recall from the proof of Proposition~\ref{igusa:graph} that
+\(1-\sigma=a\rho\), where \(\rho:A\to E\) is the quotient map and
+\(a:E\to A\) satisfies \(\rho a=[2]\).  From \(g(1-\sigma)=0\), and
+because \(\rho\) is an epimorphism of fppf sheaves, we get \(ga=0\).
+
+The restriction \(g|_F:F\to C\) lifts \(\varphi\).  It is a homomorphism
+of elliptic curves over \(R\) whose special fiber is finite and flat of
+degree two.  By the fiberwise criterion of flatness it is flat, and
+being proper and quasi-finite it is finite.  Its kernel \(N\) is a
+finite locally free group scheme of rank two with special fiber
+\(\langle P\rangle\), which is étale.  So \(N\) is étale over \(R\).
+
+Let \(e\) be a point of \(E[2]\).  Then \(\rho a(e)=2e=0\), so \(a(e)\)
+lies in \(F\), and \(g(a(e))=0\), so \(a(e)\) lies in \(N\).  Hence
+\(h=-a|_{E[2]}\) is a homomorphism \(E[2]\to N\).  Its special fiber is
+zero, because \(a_k(e)=(2e,0)\).  A morphism from an \(R\)-scheme to an
+étale \(R\)-scheme is determined by its special fiber.  So \(h=0\), which
+is (c).
+
+A homomorphism as in (a) is proper, and its special fiber is a
+closed immersion.  So it is finite, and the cokernel of the map it
+induces on structure sheaves is a coherent sheaf which vanishes modulo
+the maximal ideal of \(R\), hence vanishes.  Thus the homomorphism is a
+closed immersion.  Its image is an abelian subscheme of \(\Pic_{X/R}\)
+whose underlying space is the neutral component of the fiber, that is,
+the canonical abelian subscheme.  Conversely the inclusion of
+\(\Pic^{00}_{X/R}\) is a homomorphism as in (a).
+
+In both rings of Lemma~\ref{igusa:two-torsion} the point \(Q\) is the
+point of the formal group with coordinate \(s\): it is \(1+s\) in
+\(\mu_2\) in the ordinary case, and \(s=X/Y\) in the supersingular case.
+So \(Q=0\) means \(s=0\), and the quotient of either hull by \(s\) is
+\(W[[t,u,v]]\).
+\end{proof}
+
+\begin{remark}[The count of tangent directions]
+\label{igusa:partsch-count}
+Theorem~\ref{igusa:criterion} identifies the deformations with \(Q=0\)
+with the fibered deformations of \cite[\S6]{picard:Partsch}, and it
+accounts for a count made there.  Partsch gives
+\(W[[t_E]]\otimes W[[q-1]][\sqrt q\,]\) as the hull of the Jacobian
+deformations for \(p=d=2\) \cite[Proposition~6.2]{picard:Partsch}.
+With \(x=\sqrt q-1\) we have \(q-1=2x+x^2\), so
+\(W[[q-1]][\sqrt q\,]=W[[x]]\): this hull is \(W[[t_E,x]]\), and its
+tangent space has dimension two.  The fibered deformations have
+\(h^1(C_0,\Lie(X_0/C_0))=1\) more tangent directions, where
+\(C_0=F_0/\langle P\rangle\)
+\cite[Theorem~4.3 and Proposition~6.1]{picard:Partsch}.
+That makes three, in agreement with \(W[[t,u,v]]\), whereas
+\(h^1(X_0,\Theta_{X_0})=4\).  So in the equality
+\(h^1(\Theta)-\dim\mathrm{Jac}(k[\epsilon])=h^1(C_0,\Lie(X_0/C_0))\),
+stated after \cite[Proposition~6.2]{picard:Partsch} for all cases and
+used to compare fibered and arbitrary deformations, the left side is two
+and the right side is one when \(p=d=2\): the fourth direction is \(s\).
+Accordingly the statement that the
+Albanese fibration extends to every deformation
+\cite[Proposition~6.6]{picard:Partsch} holds for the deformations with
+\(Q=0\).  Its proof reduces the extension to the vanishing of the trace
+\(1+\sigma\) on \(A[2]\) and deduces that vanishing from the special
+fiber.  On \(A[2]\) the trace is \(h_Q\rho\), a homomorphism to
+\(\mu_2\) that vanishes on the special fiber.  Such a homomorphism need
+not vanish, as in Example~\ref{igusa:finite-group-rigidity}, and this
+one vanishes exactly when \(Q=0\).
+
+The same count applies when \((p,d)\) is \((3,3)\) or \((2,4)\), the
+other cases in which \(d\) is a power of \(p\).  There too
+\(h^1(\Theta)=4\) and \(h^1(C_0,\Lie(X_0/C_0))=1\)
+\cite[Proposition~6.1]{picard:Partsch}, and the hulls
+\(W[\pi]\otimes W[[q-1]][\sqrt[3]{q}\,]\) with \(\pi^2=3\) and
+\(W[i]\otimes W[[q-1]][\sqrt[4]{q}\,]\) of the Jacobian deformations
+\cite[Proposition~6.2]{picard:Partsch} have tangent spaces of dimension
+two, because \(W[[q-1]][\sqrt[d]{q}\,]\) is the ring of power series in
+\(\sqrt[d]{q}-1\), and \(W[\pi]\) and \(W[i]\) are generated over \(W\) by
+one element of their maximal ideal.  The text after
+\cite[Proposition~6.2]{picard:Partsch} gives the dimension three for
+\(p=d=3\); since \(q-1=(\sqrt[3]{q}\,)^3-1\), the second factor has one
+tangent direction, and the first has one.  So in these two cases the
+fibered deformations again span three of the four tangent directions.  We
+have not determined the remaining deformations of these surfaces.
+\end{remark}
+
+\begin{corollary}[Every complete discrete valuation ring]
+\label{igusa:every-trait}
+
+Let \(R\) be a complete discrete valuation ring which is a
+\(W\)-algebra with residue field \(k\); its characteristic may be zero
+or two.  There is a smooth projective \(R\)-scheme \(\mathcal X\) whose
+special fiber is a classical Igusa surface, such that
+\(\Pic^\tau_{\mathcal X/R}\) is flat over \(R\), while
+\(\Pic_{\mathcal X/R}\) has no abelian subscheme whose geometric fibers
+are the reduced neutral components of the fibers of
+\(\Pic_{\mathcal X/R}\).
+\end{corollary}
+\sourcecredit{Raynaud proved that such an abelian subscheme exists whenever the absolute ramification index satisfies \(e<p-1\) and the special fiber is normal, and gave for every \(p\) and every \(e\ge p-1\) a smooth proper scheme for which it does not exist; its relative dimension is \(p+1\) in the simplest case \cite[Th\'eor\`eme~4.1.3, Remarque~4.1.4 and \S4.3, pp.~133--135 and 139--142]{degree:Raynaud}. His rings have characteristic zero. The corollary gives surfaces for \(p=2\), where every \(e\) is at least \(p-1\), and includes the rings of characteristic two.}
+
+
+\begin{proof}
+Suppose first that \(R\) has characteristic zero.  Take the base change
+to \(R\) of the family \(\mathcal X/W\) of
+Theorem~\ref{igusa:trait-obstruction}.  Flatness of the torsion Picard
+scheme is preserved.  The proof of that theorem uses only that the base
+is connected and that the restriction degrees on the geometric generic
+fiber and on the special fiber are four and two; both remain true
+over \(R\).
+
+Suppose now that \(R\) has characteristic two, and let \(\pi\) be a
+uniformizer.  Let \(E/R\) be the curve \(E_t\) of
+Lemma~\ref{igusa:two-torsion} at \(t=\pi^2\),
+\[
+ E:\ y^2+\pi^2xy+y=x^3,\qquad Q=[\pi:1:\pi^3].
+\]
+Its discriminant \(\pi^6-27\) is a unit, and its special fiber is the
+supersingular curve \(y^2+y=x^3\).  The point \(Q\) is the point
+\(s=\pi\) of the formal group: in characteristic two
+\(w=\pi^3\) solves \(w(1+ts+w)=s^3\), and
+\(s^4-ts^2-2s=\pi^4-\pi^4=0\).  So \(Q\) is a point of \(E[2](R)\), it
+reduces to the origin, and it is not zero.  Let \(F=F_0\otimes_kR\) with
+its point \(P\), for an ordinary elliptic curve \(F_0\) over \(k\).
+Identify \(E\) with its dual, and let \((A,\sigma)\) be the abelian
+scheme with involution attached to \((E,F,Q)\) in
+Proposition~\ref{igusa:graph}; the construction of the graph quotient
+there works over any base.  Let \(c\) be the image of \((0,P)\).  Then
+\(2c=0\) and \(\sigma(c)=c\), so \(\tau=t_c\sigma\) is an involution.
+Its fixed locus is closed in the proper \(R\)-scheme \(A\) and has
+empty special fiber, so \(\tau\) is free.  As in the proof of
+Proposition~\ref{igusa:effectivity}, the quotient
+\(\mathcal X=A/\langle\tau\rangle\) is smooth and projective over \(R\).
+Its special fiber is the classical Igusa surface of \(E_k\), \(F_0\) and
+\(P\), since \(Q_k=0\).  Lemmas~\ref{igusa:dual-fixed} and
+\ref{igusa:picard-descent} hold over \(R\) and show that
+\(\Pic^\tau_{\mathcal X/R}\to F^\vee\) is finite locally free of rank
+eight.
+
+Let \(B\subset\Pic_{\mathcal X/R}\) be an abelian subscheme whose
+geometric fibers are the reduced neutral components.  For every
+\(n\ge1\) the reduction of \(\mathcal X\) modulo \(\pi^n\) is a marked
+deformation of its special fiber with data \((E,F,Q)\) modulo \(\pi^n\),
+and the reduction of \(B\) satisfies (a) of
+Theorem~\ref{igusa:criterion}.  Hence \(Q\) vanishes modulo \(\pi^n\)
+for every \(n\), and \(Q=0\).  This is a contradiction.
+\end{proof}
+
+In characteristic two the supersingular curve is needed.  Let \(R\) be a
+complete discrete valuation ring of characteristic two and \(X/R\) a
+smooth proper scheme whose special fiber is a classical Igusa surface
+with \(E_0\) ordinary.  The points \(Q\) of its reductions modulo the
+powers of \(\pi\) form a point of \(\mu_2\) with values in the reduced
+ring \(R\), which is \(1\).  So the conditions of
+Theorem~\ref{igusa:criterion} hold modulo every power of \(\pi\).
+Hence the canonical abelian subscheme exists over \(R\).  Indeed, the
+canonical abelian subschemes \(B_n\) of the reductions modulo \(\pi^n\)
+are unique, hence compatible.  They are elliptic curves, and the origin
+is an ample divisor, so they are the reductions of an elliptic curve
+\(B\) over \(R\).  As \(k\) is algebraically closed, \(X\) has a section,
+and the inclusions of the \(B_n\) are given by compatible rigidified line
+bundles on the reductions of \(X\times_RB\).  By Grothendieck's existence
+theorem these come from a line bundle on \(X\times_RB\), that is, from a
+morphism \(B\to\Pic_{X/R}\).  It is a homomorphism and a closed immersion,
+because it is so modulo every power of \(\pi\), \(B\) is proper over
+\(R\) and \(\Pic_{X/R}\) is separated.  Its closed fiber is the reduced neutral component, and so is its
+generic fiber, because the Picard variety of the generic fiber has
+dimension one, half the first Betti number.
+
+\begin{proposition}[Hodge numbers and de Rham cohomology]
+\label{igusa:hodge-de-rham}
+
+Let \(X_0\) be a classical Igusa surface, with \(E_0\) ordinary or
+supersingular.  Then \(\Omega^1_{X_0/k}\) is free of rank two, and
+\[
+ h^{10}=h^{01}=2,\qquad h^{20}=h^{02}=1,\qquad h^{11}=4 .
+\]
+The other Hodge numbers follow by Serre duality.  The de Rham
+cohomology has dimensions \(1,4,6,4,1\), and the Hodge to de Rham
+spectral sequence of \(X_0\) degenerates at \(E_1\).
+\end{proposition}
+\sourcecredit{That the tangent bundle is trivial goes back to Igusa; see the introduction of \cite[p.~191]{picard:MS}. The numbers \(h^0(\Omega^1)=2\), \(h^1(\Omega^1)=4\) and \(h^1_{\mathrm{dR}}=4\) are in Lang's table for the hyperelliptic surfaces in characteristic two \cite[Theorem~4.11, p.~497]{picard:Lang79}. The proposition, with \(E_0\) arbitrary, is \cite[Propositions~1.2 and~1.5]{picard:Chai}, with the proof given below; for \(E_0=F_0\) ordinary it is also \cite[Propositions~2.1 and~2.2]{picard:Zock}. In Kroon's classification these are the bielliptic surfaces of type (a1) with smooth Albanese map \cite[Remark~7.2.4 and Corollary~7.2.7]{picard:Kroon}.}
+
+
+\begin{proof}
+The sheaf \(\Omega^1_{A_0/k}\) is free on the invariant forms
+\(\omega_E,\omega_F\).  Translations fix them, and
+\((-1)^*\omega_E=-\omega_E=\omega_E\) in characteristic two.  Both forms
+are invariant under the free involution \(\tau_0\) and descend, so
+\(\Omega^1_{X_0/k}\simeq\OO^2\) and \(\omega_{X_0}\simeq\OO\).  Thus
+\(h^{10}=2\) and \(h^{20}=1\), Serre duality gives \(h^{02}=1\), the
+equality \(\chi(\OO_{X_0})=\chi(\OO_{A_0})/2=0\) gives \(h^{01}=2\), and
+\(h^{11}=2h^{01}=4\).
+
+Let \(G=\langle\tau_0\rangle\).  The cover \(A_0\to X_0\) is an étale
+\(G\)-torsor, which gives a spectral sequence
+\[
+ E_2^{ij}=H^i\bigl(G,H^j_{\mathrm{dR}}(A_0/k)\bigr)\Longrightarrow
+ H^{i+j}_{\mathrm{dR}}(X_0/k).
+\]
+Translations act trivially on the de Rham cohomology of \(A_0\), since
+a morphism from the proper connected variety \(A_0\) to a linear group
+is constant, and \(-1\) acts on \(H^1_{\mathrm{dR}}(E_0/k)\) as
+\(-1=1\).  So \(G\) acts trivially on \(H^1_{\mathrm{dR}}(A_0/k)\), of
+dimension four, and
+\[
+ E_2^{01}=k^4,\qquad E_2^{10}=H^1(G,k)=k,\qquad E_2^{20}=H^2(G,k)=k .
+\]
+The term \(E_2^{10}\) survives, and the kernel of
+\(E_2^{01}\to E_2^{20}\) has dimension at least three, hence
+\(h^1_{\mathrm{dR}}(X_0)\ge4\).  The Hodge spectral sequence gives
+\(h^1_{\mathrm{dR}}\le h^{10}+h^{01}=4\).  So \(h^1_{\mathrm{dR}}=4\),
+and \(h^3_{\mathrm{dR}}=4\) by duality.  The alternating sum of the
+\(h^n_{\mathrm{dR}}\) equals that of the Hodge numbers, which is zero,
+so \(h^2_{\mathrm{dR}}=6=h^{20}+h^{11}+h^{02}\).  Equality in every
+degree is degeneration at \(E_1\).
+\end{proof}
+
+\begin{theorem}[Obstructed deformations]
+\label{igusa:obstructed}
+
+Let \(X_0\) be a classical Igusa surface.
+\begin{enumerate}
+\item The functor of marked deformations of \(X_0\) over Artinian local
+      \(W\)-algebras with residue field \(k\) is not formally smooth.
+      Neither is its restriction to \(k\)-algebras.
+\item If \(E_0\) is ordinary, a deformation of \(X_0\) over
+      \(k[\epsilon]/(\epsilon^2)\) with \(Q\ne0\) does not extend over
+      \(k[\epsilon]/(\epsilon^3)\).  The surface of
+      Theorem~\ref{igusa:infinitesimal-obstruction} is one.
+\item If \(E_0\) and \(F_0\) are ordinary, then Frobenius is bijective
+      on \(H^2(X_0,\OO_{X_0})\), and \(H^j(X_0,B^i)=0\) for all \(i\) and
+      \(j\), where \(B^i\subset\Omega^i_{X_0/k}\) is the sheaf of exact
+      forms.
+\end{enumerate}
+\end{theorem}
+\sourcecredit{Zock stated (1) for \(E_0=F_0\) ordinary \cite[Corollary~3.5]{picard:Zock}.  His argument identifies all deformations with the fibered ones through \cite[Proposition~6.6]{picard:Partsch} and uses the ring \(W[[q-1]][\sqrt q\,]\).  By Theorem~\ref{igusa:criterion} and Remark~\ref{igusa:partsch-count} the fibered deformations are unobstructed, with ring \(W[[t,u,v]]\), and the obstruction lies in the direction \(s\) transverse to them.  His conclusion holds, by Theorem~\ref{igusa:hulls}. Part (3) uses \cite[Lemma~1.1, pp.~193--194]{picard:MS}; the surface is the example of the introduction of that paper. For \(E_0\) ordinary, that Frobenius is bijective on \(H^i(X_0,\OO)\) for every \(i\) is \cite[Proposition~1.6(i)]{picard:Chai}.}
+
+
+\begin{proof}
+Let \(H\) be the hull of Theorem~\ref{igusa:hulls}, so that
+\(\Hom_W(H,-)\) maps to the deformation functor by a formally smooth
+transformation which is bijective on tangent spaces.  If the deformation
+functor were formally smooth, \(\Hom_W(H,-)\) would be too, and \(H\)
+would be a ring of power series over \(W\).  Then \(H/2H\) would be a
+ring of power series over \(k\).  But \(H/2H\) is
+\(k[[t,s,u,v]]/(s^2)\) or \(k[[t,s,u,v]]/(s^4-ts^2)\), and neither is
+reduced.  The ring \(H/2H\) is a hull for the restriction to
+\(k\)-algebras, which gives the second sentence of (1).
+
+For (2), let \(\xi\) be the deformation, induced by
+\(\phi:H\to k[\epsilon]/(\epsilon^2)\).  By
+Theorem~\ref{igusa:criterion}, \(\phi(s)=b\epsilon\) with \(b\ne0\).
+If \(\xi\) extended over \(k[\epsilon]/(\epsilon^3)\), formal smoothness
+of the transformation would give a lift
+\(\phi':H\to k[\epsilon]/(\epsilon^3)\) of \(\phi\).  But
+\(\phi'(s)=b\epsilon+a\epsilon^2\) has
+\(\phi'(s)^2+2\phi'(s)=b^2\epsilon^2\ne0\).  For the surface of
+Theorem~\ref{igusa:infinitesimal-obstruction} condition (a) of
+Theorem~\ref{igusa:criterion} fails, hence \(Q\ne0\).
+
+For (3), the trace \(a\mapsto a+\tau_0^*a\) from the functions of
+\(A_0\) to those of \(X_0\) commutes with squaring.  The map it induces
+from \(H^2(A_0,\OO)\) to \(H^2(X_0,\OO)\) therefore commutes with
+Frobenius, and it is dual to the pullback
+\(H^0(X_0,\omega)\to H^0(A_0,\omega)\), an isomorphism of lines.
+Frobenius is bijective on
+\(H^2(A_0,\OO)=H^1(E_0,\OO)\otimes H^1(F_0,\OO)\) because both curves are
+ordinary.  So it is bijective on \(H^2(X_0,\OO)\).  For a smooth
+projective variety with trivial cotangent bundle this is equivalent to
+the vanishing of all \(H^j(X_0,B^i)\)
+\cite[Lemma~1.1, pp.~193--194]{picard:MS}.
+\end{proof}
+
+\subsection{Two questions on varieties with trivial canonical bundle}
+\label{igusa:two-questions}
+
+We return to the conjecture of Achinger and Zdanowicz and to the
+question of Brantner and Taelman recalled in the introduction.  Ward's
+counterexample is the Calabi--Yau threefold of Addington and Bragg in
+characteristic three \cite{picard:AB}: some of its lifts over \(W_2(k)\)
+do not extend over \(W_3(k)\)
+\cite[Theorem~B and Appendix~A]{picard:Ward}.
+
+By Proposition~\ref{igusa:hodge-de-rham} and
+Theorem~\ref{igusa:obstructed}, the classical Igusa surface of two
+ordinary curves is a counterexample to the conjecture in dimension two,
+with residue characteristic two, and it is a variety of the kind
+Brantner and Taelman asked for.  It is even ordinary in the sense of
+Bloch and Kato \cite{picard:BK}, its deformations over \(k\) alone are obstructed, and by
+Theorem~\ref{igusa:obstructed}(2) the obstruction is met at the first
+step.  A counterexample cannot have smaller dimension, since curves have
+unobstructed deformations.
+
+In the ordinary case the hull \(W[[t,s,u,v]]/(s^2+2s)\) is the ring of
+the formal group \(\widehat{\mathbf G}_m^{\,3}\times\mu_2\), with
+\(1+s\) the coordinate of \(\mu_2\).  This is the shape of the
+deformation space in the theorem of Brantner and Taelman on
+Serre--Tate coordinates \cite[Theorem~B]{picard:BT}, whose hypothesis
+that \(H^d(X_{\bar k},\ZZ_p)\) be torsion-free does not hold here.
+Indeed \(H^1(X_0,\ZZ/2)\) has order four, because it is the part of the
+two-dimensional space \(H^1(X_0,\OO)\) fixed by Frobenius, which is
+bijective there \cite[proof of Lemma~1.5, p.~196]{picard:MS}.  But
+\(H^1(X_0,\ZZ_2)\) has rank one: a homomorphism from the fundamental
+group of \(X_0\) to \(\ZZ_2\) is determined by its restriction to that
+of \(A_0\), which must be invariant under \(\tau_0\), hence zero on the
+Tate module of \(E_0\).  So \(H^2(X_0,\ZZ_2)\) has torsion.  Nori and Srinivas showed that an
+ordinary variety with trivial tangent bundle has a canonical lifting to
+\(W(k)\) \cite[Appendix, Theorem~1, p.~206]{picard:MS}.  The Igusa
+surface shows that its deformation space need not be a formal torus,
+as it is for an ordinary abelian variety; compare the summary of the
+theory of Serre and Tate in \cite[\S1.2]{picard:AZ}, which includes
+the ordinary varieties with trivial tangent bundle.
+
+\subsection{Related work}
+\label{igusa:related}
+
+For the classical Igusa surface the scheme \(\Pic^\tau_{X_0/k}\) was
+determined by Jensen: it is the product of
+\((F_0/\langle P\rangle)^\vee\) and \(E_0^\vee[2]\)
+\cite[Example~2.2, p.~205]{picard:Jensen}; see also
+\cite[Proposition~4.1, p.~496]{picard:Lang79},
+\cite[Propositions~1.3 and~1.4]{picard:Chai} and
+\cite[\S3.9(i)--(iii), p.~35]{picard:ChaiOort}.  Fong, Maccan and Modin
+determine the infinitesimal part of \(\Pic^0\) for all bielliptic and
+quasi-bielliptic surfaces over an algebraically closed field
+\cite[Theorem~F and \S5.3]{picard:FMM}; compare
+\cite[Table~7.1]{picard:Kroon}.  The special fiber of the two exact
+sequences of Theorem~\ref{igusa:flat-picard} agrees with these
+descriptions.
+R\"ossler and Schr\"oer study varieties with free tangent sheaf and note
+that for them the existence of a relative Albanese map is unclear in
+positive characteristic; they extend the Albanese map of the generic
+fiber over the complement of a closed set of codimension two
+\cite[Introduction and \S4]{picard:RS}.  For the family of
+Theorem~\ref{igusa:trait-obstruction} that extension is defined over all
+of \(\Spec W\): it is the morphism \(\mathcal X\to F/F[2]\) induced by
+the second projection.  On the special fiber it is the Albanese map
+followed by the quotient by \(\mu_2\), an inseparable isogeny of degree
+two, so it is not an Albanese map there.
+
+For Picard schemes, R\"ossler and Schr\"oer prove that the reduced closed
+fiber of the closure \(\mathfrak A\) of Section~\ref{igusa:closures} is the
+maximal abelian subvariety of the closed fiber, and that a relative
+Albanese map exists when the fibers of the closure are reduced; they
+write that it is unclear whether the closure is a family of subgroup
+schemes, let alone of abelian varieties
+\cite[Lemma~4.1(iii), Theorem~4.2 and the text before them]{picard:RS}.
+For the family of Theorem~\ref{igusa:trait-obstruction} the closure is a
+flat subgroup scheme, and it is not a family of abelian varieties.
+
+By a theorem of Schr\"oer the quasi-bielliptic surfaces
+\((E\times C)/\alpha_2\) in characteristic two, where \(C\) is the
+cuspidal rational curve, do not lift to \(W(k)\)
+\cite[Theorem~8.4]{picard:Schroeer}.  This is an application of a
+criterion: a smooth proper \(Y\) over a perfect field \(k\) with
+\(h^0(\OO_Y)=1\) and \(b_1=2(h^1(\OO_Y)-h^2(\OO_Y))\) does not lift to
+\(W(k)\) when the group scheme
+\(\Pic^0_{Y/k}/(\Pic^0_{Y/k})_{\mathrm{red}}\) has a direct summand
+\(\alpha_{p^n}\) \cite[Theorem~4.3]{picard:Schroeer}.  Classical Igusa
+surfaces are of a different kind.  Each of them lifts to \(W(k)\), by
+Theorem~\ref{igusa:hulls} with \(s=0\), and that group scheme is
+\(\mu_2\) when \(E_0\) is ordinary and \(E_0[2]\) when \(E_0\) is
+supersingular.  The proof of the criterion uses a statement on closures
+in proper flat group schemes
+\cite[Proposition~4.1]{picard:Schroeer}, to which
+Theorem~\ref{igusa:trait-obstruction} is an exception with \(e=p-1\).
+Section~\ref{igusa:closures} gives the form in which the statement holds
+for \(e\le p-1\), and that form suffices for the criterion.
+
+\subsection{The closure of an abelian variety in a proper flat group scheme}
+\label{igusa:closures}
+
+Let \(R\) be a complete discrete valuation ring whose fraction field
+\(K\) has characteristic zero and whose residue field \(k\) is
+algebraically closed of characteristic \(p\), and let \(e\) be its
+absolute ramification index.  Let \(\mathfrak G\) be a commutative group
+scheme, proper and flat over \(R\), with connected closed fiber.  The
+neutral component of \(\mathfrak G_K\) is an abelian variety.  Let
+\(\mathfrak A\subset\mathfrak G\) be its closure, a closed subgroup
+scheme which is proper and flat over \(R\).  The reduced closed fiber
+\(\mathfrak G_{k,\mathrm{red}}\) is an abelian variety, and
+\(L=\mathfrak G_k/\mathfrak G_{k,\mathrm{red}}\) is an infinitesimal
+group scheme.  The case in view is a smooth proper \(R\)-scheme \(X\)
+whose torsion Picard scheme is flat over \(R\), with \(\mathfrak G\) the
+open and closed subgroup scheme of \(\Pic^\tau_{X/R}\) whose closed fiber
+is the neutral component.  Then the canonical abelian subscheme of
+\(\Pic_{X/R}\) exists if and only if \(\mathfrak A\) is an abelian
+scheme, and it is then \(\mathfrak A\): an abelian subscheme with the
+required fibers is flat and closed in \(\mathfrak G\) with generic fiber
+\(\mathfrak A_K\), and an abelian scheme \(\mathfrak A\) has closed fiber
+\(\mathfrak G_{k,\mathrm{red}}\) by dimension.
+
+Raynaud proved that in this case \(\Pic^\tau_{X/R}\) is flat and
+\(\mathfrak A\) is an abelian scheme with closed fiber
+\(\mathfrak G_{k,\mathrm{red}}\) when \(e<p-1\)
+\cite[Th\'eor\`eme~1, p.~88, and Th\'eor\`eme~4.1.3, p.~134]{degree:Raynaud}.
+Schr\"oer states this for every \(\mathfrak G\) as above, over an
+arbitrary discrete valuation ring for which the reduced parts of the
+fibers are geometrically reduced, and adds that \(L\) is the closed
+fiber of the finite flat group scheme
+\(\Spec\Gamma(\mathfrak G,\OO_{\mathfrak G})\)
+\cite[Proposition~4.1]{picard:Schroeer}.  For \(e\ge p-1\) this needs a
+further hypothesis.  In Theorem~\ref{igusa:trait-obstruction}, where
+\(e=1=p-1\), let \(\mathfrak G\) be the open and closed subgroup scheme
+of \(\Pic^\tau_{\mathcal X/W}\) whose closed fiber is
+\(\Pic^0_{X_0/k}\).  It is proper and flat over \(W\) with connected
+closed fiber, and if \(\mathfrak A\) were an abelian scheme, it would be
+the abelian subscheme that the theorem excludes.  Raynaud's examples
+\cite[\S4.3]{degree:Raynaud} show the same.  The simplest example is the
+following.  Let \(B/W\) be the canonical lift of an ordinary elliptic
+curve in characteristic two, so that \(B[2]=\mu_2\times\ZZ/2\), and let
+\(T=(1,1)\) and \(S=(-1,1)\), two points of order two with the same
+nonzero reduction.  Then
+\[
+ \mathfrak G=(B/\langle T\rangle)\times_{B/B[2]}(B/\langle S\rangle)
+\]
+is the kernel of the surjective homomorphism \((a,b)\mapsto a-b\) from
+\((B/\langle T\rangle)\times(B/\langle S\rangle)\) to \(B/B[2]\), so it
+is a commutative group scheme, proper and flat over \(W\).  On the
+generic fiber \(x\mapsto(x,x)\) is an isomorphism from \(B\) to
+\(\mathfrak G\): it is injective because
+\(\langle T\rangle\cap\langle S\rangle=0\) there, and both sides have
+degree two over \(B/\langle T\rangle\).  On the closed fiber the two
+factors and the two maps to \(B_0/B_0[2]\) coincide, and
+\(\mathfrak G_k=\{(a,b):a-b\in\mu_2\}\) is isomorphic to
+\((B_0/\langle T\rangle)\times\mu_2\), which is connected and not
+reduced.  As \(\mathfrak G\) is flat, it is the closure of its generic
+fiber.  So \(\mathfrak A=\mathfrak G\) is not an abelian scheme, and
+\(\Gamma(\mathfrak G,\OO_{\mathfrak G})=W\) while \(L=\mu_2\).
+
+The proof of \cite[Proposition~4.1]{picard:Schroeer} first shows that
+\(\mathfrak A_K\) has good reduction; this part is used below.  It then
+compares \(\mathfrak A\) with the abelian scheme \(\mathfrak A'\) that
+has the same generic fiber, and concludes that \(\mathfrak A_k\) is
+generically reduced because the two closed fibers have the same strict
+transform in a common modification.  In the example \(\mathfrak A'=B\),
+and the closed fiber of \(B\) maps onto the reduced closed fiber of
+\(\mathfrak A\) with degree two, its kernel being \(\langle T\rangle\).
+The strict transforms agree, and \(\mathfrak A_k\) is not reduced.  The
+next proposition says what holds for \(e\le p-1\), hence over \(W(k)\)
+for every \(p\).
+
+\begin{proposition}[The closure for \(e\le p-1\)]
+\label{igusa:closure}
+
+Let \(R\), \(\mathfrak G\), \(\mathfrak A\) and \(L\) be as above, and
+suppose that \(e\le p-1\).
+\begin{enumerate}
+\item The abelian variety \(\mathfrak A_K\) has good reduction.  If
+\(\mathfrak A'\) is the abelian scheme over \(R\) with generic fiber
+\(\mathfrak A_K\), the identity of \(\mathfrak A_K\) extends to a finite
+surjective homomorphism \(h:\mathfrak A'\to\mathfrak A\), and
+\(h_k\) maps \(\mathfrak A'_k\) onto \(\mathfrak G_{k,\mathrm{red}}\).
+
+\item The kernel \(N\) of \(h_k\) is \'etale and killed by \(p\).  It is
+zero when \(e<p-1\).
+
+\item The quotient \(\mathfrak A_k/\mathfrak G_{k,\mathrm{red}}\) is a
+group scheme of multiplicative type, killed by \(p\), of the same order
+as \(N\).  Thus \(\mathfrak A\) is an abelian scheme if and only if
+\(N=0\), and then \(h\) is an isomorphism.
+
+\item The quotient \(\mathfrak G/\mathfrak A\) is a finite flat group
+scheme over \(R\).  Its closed fiber is the quotient of \(L\) by the
+subgroup scheme \(\mathfrak A_k/\mathfrak G_{k,\mathrm{red}}\) of
+multiplicative type, and so it has the same unipotent part as \(L\).
+\end{enumerate}
+\end{proposition}
+\sourcecredit{For the Picard scheme of a smooth proper scheme over a discrete valuation ring, Grothendieck states, without proof, that the identity of the generic fiber extends to a homomorphism from the abelian scheme \(\mathfrak A'\), that its closed fiber is surjective onto the reduced neutral component with kernel a finite \(p\)-group, and that the canonical abelian subscheme exists if and only if this closed fiber is an isomorphism \cite[Remarques~3.4, pp.~238--239]{picard:FGA}. For the Picard scheme of a proper flat scheme with normal special fiber, the homomorphism \(h\) and statement (2) are in Raynaud's theorem and its proof \cite[Th\'eor\`eme~4.1.3, 2) and 3), pp.~133--134]{degree:Raynaud}, where the kernel is treated by a lemma on finite flat group schemes \cite[Lemme~3.3.6, p.~130]{degree:Raynaud}; part 2) of that lemma is the nearest statement in print to the multiplicative type in (3). The proof of (2) below uses his criterion \cite[Proposition~3.3.5, pp.~128--129]{degree:Raynaud}. For smooth proper formal schemes with a section, (2) is also \cite[Corollary~4.6 and Remark~4.8]{picard:LiLiu}, stated for the dual isogeny of Albanese varieties, whose kernel is the Cartier dual of \(N\). Good reduction is proved as in \cite[Proposition~4.1]{picard:Schroeer}. For \(e<p-1\) the proposition gives the first assertion of that statement. We know no reference for the description of \(\mathfrak A_k/\mathfrak G_{k,\mathrm{red}}\) in (3), or for (4), when \(e=p-1\).}
+
+
+We compare \(\mathfrak A\) with the abelian scheme \(\mathfrak A'\)
+through the homomorphism \(h\) of (1), which Grothendieck and Raynaud use
+for Picard schemes.  Raynaud's criterion for homomorphisms of finite flat
+group schemes that are isomorphisms on the generic fiber, applied to the
+torsion subgroups, gives (2).  For (3) we show that \(\mathfrak A\) is the
+quotient of \(\mathfrak A'\times C\) by \(\mathfrak A'[p]\), where \(C\) is
+the closure of the \(p\)-torsion of the generic fiber.  The non-reduced
+part of \(\mathfrak A_k\) is then the cokernel of
+\(\mathfrak A'_k[p]\to C_k\), and Cartier duality turns the statement on
+the kernel into a statement on this cokernel.  Part (4) is formal.
+
+\begin{proof}
+Write \(g=\dim\mathfrak A_K\).  As \(\mathfrak G\) and \(\mathfrak A\)
+are flat over \(R\), their closed fibers have pure dimension \(g\).  So
+\(\mathfrak G_{k,\mathrm{red}}\) is an abelian variety of dimension
+\(g\).  The reduced closed fiber of \(\mathfrak A\) is a closed subset of
+it of the same dimension, so the two are equal.
+
+(1) Choose a prime \(\ell\ne p\) that does not divide the order of
+\(\mathfrak G_K/\mathfrak A_K\).  The kernel \(\mathfrak G[\ell^n]\) of
+multiplication by \(\ell^n\) is proper over \(R\) with finite fibers,
+hence finite.  Both fibers have order \(\ell^{2ng}\): the generic one is
+\(\mathfrak A_K[\ell^n]\), and the closed one is
+\(\mathfrak G_{k,\mathrm{red}}[\ell^n]\), because \(L\) is killed by a
+power of \(p\).  So \(\mathfrak G[\ell^n]\) is flat over \(R\), hence
+\'etale, and constant because \(R\) is strictly henselian.  Thus all
+points of \(\mathfrak A_K\) of order a power of \(\ell\) are rational
+over \(K\), and \(\mathfrak A_K\) has good reduction by the criterion of
+N\'eron, Ogg and Shafarevich.  This is the argument of
+\cite[Proposition~4.1]{picard:Schroeer}, where the criterion is quoted
+from the book of Bosch, L\"utkebohmert and Raynaud on N\'eron models
+\cite[Section~7.4, Theorem~5]{picard:BLR}.
+
+Let \(\Gamma\subset\mathfrak A'\times_R\mathfrak G\) be the closure of
+the graph of the inclusion of \(\mathfrak A'_K=\mathfrak A_K\) in
+\(\mathfrak G_K\).  It is an integral closed subgroup scheme, flat over
+\(R\), and its closed fiber has pure dimension \(g\).  The projection
+\(\Gamma\to\mathfrak A'\) is proper and an isomorphism on generic
+fibers, hence surjective.  On closed fibers it is a surjective
+homomorphism of group schemes of dimension \(g\), so its kernel is
+finite.  Thus \(\Gamma\to\mathfrak A'\) is finite and birational, and it
+is an isomorphism because \(\mathfrak A'\) is normal.  The second
+projection now gives a homomorphism \(h:\mathfrak A'\to\mathfrak G\).
+It factors through \(\mathfrak A\), because \(\mathfrak A'\) is flat
+over \(R\) and \(h_K\) does.  Its image is closed and contains
+\(\mathfrak A_K\), so it is \(\mathfrak A\).  Hence \(h_k\) maps
+\(\mathfrak A'_k\) onto the reduced closed fiber
+\(\mathfrak G_{k,\mathrm{red}}\) of \(\mathfrak A\).  Both have
+dimension \(g\), so \(N\) is finite, and \(h\), being proper with finite
+fibers, is finite.
+
+(2) Let \(\ell\ne p\) be any prime.  The closure of
+\(\mathfrak A_K[\ell^n]\) in \(\mathfrak G\) is a finite flat group
+scheme of order prime to \(p\), hence \'etale and constant, and \(h\)
+maps the constant group scheme \(\mathfrak A'[\ell^n]\) to it by an
+isomorphism on generic fibers, hence by an isomorphism.  So \(N\) has no
+points of order prime to \(p\), and \(N\subset\mathfrak A'_k[p^n]\) for
+some \(n\).  Let \(C_n\subset\mathfrak A\) be the closure of
+\(\mathfrak A_K[p^n]\), a finite flat group scheme, and let
+\(u_n:\mathfrak A'[p^n]\to C_n\) be the homomorphism induced by \(h\).
+It is an isomorphism on generic fibers, and \(N\) is the kernel of its
+closed fiber.  A finite flat commutative group scheme is a closed
+subgroup scheme of a smooth affine group scheme, namely of the Weil
+restriction of the multiplicative group from its Cartier dual.  So
+Raynaud's criterion \cite[Proposition~3.3.5]{degree:Raynaud} applies to
+\(u_n\), whose kernel has fibers of dimension zero.  If \(e<p-1\) the
+kernel of \(u_n\) is flat over \(R\), hence zero.  If \(e=p-1\) its
+closed fiber is an \'etale group scheme killed by \(p\).
+
+(3) By (2) we have \(N\subset\mathfrak A'_k[p]\).  Put \(C=C_1\) and
+\(u=u_1:\mathfrak A'[p]\to C\).  We first show that
+\begin{equation}\label{igusa:closure:intersection}
+ C_k\cap\mathfrak G_{k,\mathrm{red}}=u(\mathfrak A'_k[p]).
+\end{equation}
+The right side is contained in the left.  Since \(C\) is flat over
+\(R\), every \(k\)-point of \(C_k\) is the specialization of a point of
+\(C\) with values in the ring of integers \(R'\) of a finite extension
+of \(K\).  The generic fiber of that point lies in \(\mathfrak A_K[p]\),
+and it extends to an \(R'\)-point of the finite group scheme
+\(\mathfrak A'[p]\).  So every \(k\)-point of \(C_k\) lies in
+\(u(\mathfrak A'_k[p])\), and the reduced subgroup scheme of \(C_k\) is
+contained in it.  Now \(C_k\) is the product of its neutral component
+\(C_k^0\) and its reduced subgroup scheme, so it remains to treat
+\(C_k^0\cap\mathfrak G_{k,\mathrm{red}}\).  This is an infinitesimal
+subgroup scheme of \(\mathfrak G_{k,\mathrm{red}}\) killed by \(p\).
+The isogeny \(h_k:\mathfrak A'_k\to\mathfrak G_{k,\mathrm{red}}\) has
+\'etale kernel, so it is \'etale and identifies the infinitesimal
+neighborhoods of the two origins.  A point \(x\) of such a neighborhood
+with \(p\,h_k(x)=0\) has \(px\in N\), and \(px\) is infinitesimally near
+the origin, so \(px=0\).  Hence \(h_k\) maps the neutral component of
+\(\mathfrak A'_k[p]\) onto the largest infinitesimal subgroup scheme of
+\(\mathfrak G_{k,\mathrm{red}}\) killed by \(p\), which proves
+\eqref{igusa:closure:intersection}.
+
+Consider the homomorphism
+\[
+ \psi:\mathfrak A'\times_R C\longrightarrow\mathfrak A,\qquad
+ (x,c)\longmapsto h(x)+c .
+\]
+Its kernel contains the finite flat subgroup scheme
+\(P=\{(x,-u(x)):x\in\mathfrak A'[p]\}\), and the two have the same
+generic fiber.  Let \((x,c)\) be a point of the kernel of \(\psi_k\)
+with values in a \(k\)-scheme.  Then \(h(x)=-c\) lies in
+\(C_k\cap\mathfrak G_{k,\mathrm{red}}\), so by
+\eqref{igusa:closure:intersection} there is, locally for the flat
+topology, a point \(y\) of \(\mathfrak A'_k[p]\) with \(h(y)=h(x)\).
+Then \(x-y\) lies in \(N\subset\mathfrak A'_k[p]\), so \(px=0\) and
+\(c=-u(x)\).  Hence the kernel of \(\psi_k\) is \(P_k\).  The kernel of
+\(\psi\) is finite over \(R\), and \(P\) is a closed subscheme of it
+which is flat over \(R\) and has the same closed fiber, so the two are
+equal by Nakayama's lemma.  Therefore the quotient
+\((\mathfrak A'\times_R C)/P\), which is proper over \(R\), maps to
+\(\mathfrak A\) by a proper monomorphism, that is, by a closed
+immersion.  It is an isomorphism on generic fibers, and \(\mathfrak A\)
+is the closure of its generic fiber, so
+\[
+ \mathfrak A=(\mathfrak A'\times_R C)/P .
+\]
+On closed fibers the image of \(\mathfrak A'_k\) is
+\(\mathfrak G_{k,\mathrm{red}}\), and therefore
+\[
+ \mathfrak A_k/\mathfrak G_{k,\mathrm{red}}=C_k/u(\mathfrak A'_k[p])
+ =\coker(u_k).
+\]
+The Cartier dual of \(u\) is again a homomorphism of finite flat group
+schemes which is an isomorphism on generic fibers.  By the criterion
+used in (2), the kernel of its closed fiber is \'etale and killed by
+\(p\).  That kernel is the Cartier dual of \(\coker(u_k)\), which is
+therefore of multiplicative type and killed by \(p\).  Its order is that
+of \(\ker(u_k)=N\), because \(\mathfrak A'_k[p]\) and \(C_k\) have the
+same order.  If \(N=0\), then \(\mathfrak A_k=\mathfrak G_{k,\mathrm{red}}\)
+is smooth, so \(\mathfrak A\) is an abelian scheme, and the finite
+birational morphism \(h\) is an isomorphism.  If \(\mathfrak A\) is an
+abelian scheme, its closed fiber is reduced, so the quotient above is
+trivial and \(N=0\).
+
+(4) The quotient of \(\mathfrak G\) by the closed subgroup scheme
+\(\mathfrak A\), which is proper and flat over \(R\), is an algebraic
+space, proper and flat over \(R\), and its formation commutes with base
+change.  Its fibers are finite, so it is a finite flat group scheme.
+Its closed fiber is \(\mathfrak G_k/\mathfrak A_k\), the quotient of
+\(L\) by \(\mathfrak A_k/\mathfrak G_{k,\mathrm{red}}\).  Since \(k\) is
+perfect, \(L\) is the product of its part of multiplicative type and its
+unipotent part, and a subgroup scheme of multiplicative type lies in the
+first factor.
+\end{proof}
+
+In Theorem~\ref{igusa:trait-obstruction} the group \(N\) has order two
+and \(\mathfrak A=\mathfrak G\): the degree four on the generic fiber is
+the product of the order of \(N\) and the degree two on the special
+fiber.  In the example above \(N=\langle T\rangle\), the group scheme
+\(C\) is the closure of \(B_K[2]\), with closed fiber
+\(\mu_2\times\mu_2\), and \(\mathfrak G=(B\times C)/B[2]\).
+
+With (4) the criterion \cite[Theorem~4.3]{picard:Schroeer} follows as in
+its proof.  Let \(Y\) be as there, and suppose that it lifts to a proper
+flat \(\mathfrak Y\) over \(W(k)\); we may extend scalars to an
+algebraic closure of \(k\).  As in that proof, the part \(\mathfrak G\)
+of \(\Pic^\tau_{\mathfrak Y/W}\) over \(\Pic^0_{Y/k}\) is a commutative
+group scheme, proper and flat over \(W\).  By (4) the group scheme
+\((\mathfrak G/\mathfrak A)\otimes W_2\) lifts an infinitesimal group
+scheme whose unipotent part is that of
+\(\Pic^0_{Y/k}/(\Pic^0_{Y/k})_{\mathrm{red}}\), and so has
+\(\alpha_{p^n}\) as a direct summand.  This is excluded by the first
+assertion of \cite[Proposition~4.2]{picard:Schroeer}, whose proof does
+not use the statement on closures.  So the criterion holds as stated,
+and with it its application \cite[Theorem~8.4]{picard:Schroeer}.
+
+\section{Comparison with earlier statements on these deformations}
+\label{igusa:literature-boundaries}
+
+\subsection{The torsion Picard scheme of the universal first-order deformation}
+\label{igusa:chai}
+
+Chai \cite[\S2]{picard:Chai} takes \(E_0\) and \(F_0\) ordinary and considers
+the universal first-order deformation of \(X_0\) in characteristic two,
+\[
+ X_1\longrightarrow S_1=\Spec(k\oplus I_1),\qquad I_1^2=0,
+\]
+where \(I_1\) is the dual of \(H^1(X_0,\Theta_{X_0})\).  For a point \(x\) of
+\(\Pic^\tau_{X_0/k}\) he gives the obstruction to extending along \(X_1\) the
+universal line bundle on the first-order neighbourhood of \(x\) as a cup
+product \cite[Theorem~2.4(i)]{picard:Chai}, and shows that it vanishes
+exactly when \(x\) lies in \(\Pic^0_{X_0/k}\)
+\cite[Theorem~2.4(ii)]{picard:Chai}.  In the proof he finds that the tangent
+space of \(\Pic^\tau_{X_1/S_1}\) at \(x\) has dimension six and maps onto the
+tangent space of \(S_1\) when \(x\) lies in \(\Pic^0_{X_0/k}\), and has
+dimension five and does not map onto it when \(x\) lies in the other
+component \(P'\).  Part~(iii) of the theorem concludes that
+\(\Pic^\tau_{X_1/S_1}\) is not flat over \(S_1\): if it were, \(P'\) would be a
+torsor under the open subgroup scheme \(G\) with underlying space
+\(\Pic^0_{X_0/k}\), and the two tangent spaces are taken to behave alike.  The
+conclusion is stated again, for an arbitrary \(E_0\), in
+\cite[\S3.9(iv), p.~35]{picard:ChaiOort}, and, for ordinary \(E_0\), in the
+editorial note to Grothendieck's letter to Mumford of 31 March 1962
+\cite[p.~27, note~1]{picard:Letters}, which adds that \(P'\to S_1\) factors
+through a closed subscheme of \(S_1\) defined by a non-zero ideal.
+
+By Theorem~\ref{igusa:flat-picard}, \(\Pic^\tau_{X_1/S_1}\) is flat over
+\(S_1\).  Parts (i) and (ii) and the two counts are compatible with this, and
+they say something precise about \(P'\).  It is a torsor under the flat group
+scheme \(G\), but \(G\) is not smooth over \(S_1\), and a torsor under such a
+group scheme need not have a section over an Artinian base.  For a scheme
+\(Z\) over \(S_1\) and a point \(z\in Z(k)\), a section of \(Z\to S_1\)
+through \(z\) is a local homomorphism \(\OO_{Z,z}\to k\oplus I_1\) of
+\((k\oplus I_1)\)-algebras.  Since \(I_1^2=0\), it is a \(k\)-linear map
+from the cotangent space of \(Z\) at \(z\) to \(I_1\) whose composite with
+the cotangent map of \(Z\to S_1\) is the identity of \(I_1\).  Such a map
+exists if and only if the cotangent map is injective.  So a section through
+\(z\) exists if and only if the tangent space of \(Z\) at \(z\) maps onto
+that of \(S_1\).  The count at the points of \(P'\) therefore says that
+\(P'\) has no section over \(S_1\), and this does not contradict flatness.
+Example~\ref{igusa:flat-torsor} shows the same for a torsor under \(\mu_2\):
+it is finite locally free, its tangent space is smaller than that of the
+trivial torsor, and the image of its tangent space in that of the base is a
+hyperplane, although the torsor does not factor through the corresponding
+closed subscheme of the base.  By Theorem~\ref{igusa:flat-picard} the
+morphism \(P'\to S_1\) is likewise faithfully flat and does not factor
+through a proper closed subscheme of \(S_1\); compare Remark~(1) after
+\cite[Theorem~2.4]{picard:Chai} and the editorial note cited above.
+
+That \(P'\) has no section can also be read off from
+Theorem~\ref{igusa:flat-picard}.  Let \(T\subset S_1\) be the closed
+subscheme, isomorphic to \(\Spec k[t]/(t^2)\), over which only \(E\) varies;
+in the coordinates of Theorem~\ref{igusa:hulls} it is \(s=u=v=0\).  Over
+\(T\) we have \(Q=0\), hence \(A=E\times F\) with \(\sigma=(-1,1)\), and the
+fixed group of \(\sigma^\vee\) on \(A^\vee\) is \(E^\vee[2]\times F^\vee\).
+The composite
+\[
+ \Pic^\tau_{X/T}\longrightarrow E^\vee[2]\times F^\vee
+ \longrightarrow E^\vee[2]
+\]
+is a homomorphism.  The inverse image of the neutral component \(\mu_2\) of
+\(E^\vee[2]\) is a torsor under \(\mu_2\) over \(\mu_2\times F^\vee\), hence
+connected, and it contains the origin.  So it is the open subscheme with
+underlying space \(\Pic^0_{X_0/k}\), and \(P'\) lies over the other component
+of \(E^\vee[2]\).  In the Serre--Tate description of the two-torsion of an
+ordinary elliptic curve, that component is the \(\mu_2\)-torsor of square
+roots of the parameter \(q_E\)
+\cite[proof of Theorem~2.1, pp.~150--152]{picard:Katz}, as for \(F\) in the
+proof of Proposition~\ref{igusa:affine-hull}.  Over \(T\) the
+element \(q_E-1\) is a nonzero multiple of \(t\), and \(1+at\) with
+\(a\ne0\) is not a square in \(k[t]/(t^2)\), where every square lies in
+\(k\).  So this component has no point with values in \(T\), and neither has
+\(P'\).  Example~\ref{igusa:elliptic-tangent} is an instance with an explicit
+curve.
+
+Grothendieck adds to his report of Mumford's example that the question is
+linked to the fixed points of a finite group of automorphisms of an abelian
+scheme \cite[Remarque~2.9]{picard:FGA}.  He explains the link in a letter to
+Tate of 5 February 1962 \cite[pp.~21--25]{picard:Letters}: if a finite group
+\(G\) acts on an abelian scheme \(A/S\), and freely on a smooth projective
+\(g:B\to S\) with \(g_*\OO_B=\OO_S\), then \(X=B\times^GA^\vee\) is an abelian
+scheme over \(B/G\) and
+\(\Pic^\tau_{X/S}=\Pic^\tau_{(B/G)/S}\times_SA^G\).  The deformations of \(X_0\)
+with \(Q=0\) whose translation part \(c\) lies in \(F\) are of this form, with
+\(B=F\), \(A=E^\vee\) and \(A^G=E^\vee[2]\).  In general the link is
+Lemma~\ref{igusa:picard-descent}: \(\Pic^\tau_{X/R}\) is a torsor under
+\(\mu_2\) over the fixed points of \(\sigma^\vee\) on \(A^\vee\).  These are
+flat by Lemma~\ref{igusa:dual-fixed}, because \(\sigma\) fixes the elliptic
+subscheme \(F\); and \(F\) exists because the covering involution has a
+translation part \(c\) with \((1+\sigma)c=0\)
+(Proposition~\ref{igusa:fixed-elliptic}).
+
+\subsection{The classification of the deformations of bielliptic surfaces}
+\label{igusa:partsch}
+
+Partsch studies the deformations of bielliptic surfaces.  Those whose
+Albanese fibration has a section are the quotients \((E\times F)/G\), where
+\(G=\ZZ/d\) acts on \(E\) by automorphisms fixing the origin and on \(F\) by
+translations, and \(X_0\) is the case \(p=d=2\)
+\cite[\S6]{picard:Partsch}.  For this case his results and ours fit together
+as follows.
+
+The deformations that keep the Albanese fibration, with or without a
+section, are described by
+\cite[Theorem~4.3 and Proposition~6.2]{picard:Partsch}.  By
+Theorem~\ref{igusa:criterion} they are the deformations with \(Q=0\), and
+their hull is \(W[[t,u,v]]\) (Remark~\ref{igusa:partsch-count}).
+
+According to \cite[Proposition~6.6 and Theorem~6.7]{picard:Partsch} the
+Albanese fibration extends to every deformation.
+Theorem~\ref{igusa:criterion} gives the condition under which this holds: the
+fibration extends exactly to the deformations with \(Q=0\).
+Theorem~\ref{igusa:infinitesimal-obstruction} gives a first-order
+deformation to which it does not extend; there the Albanese fibration of
+\(X_0\) has a section.  Remark~\ref{igusa:partsch-count} names the step of
+the proof at which the condition \(Q=0\) enters.  What every deformation
+does carry is the morphism
+\[
+ \nu:X\longrightarrow F
+\]
+induced by the trace \(1+\sigma:A\to F\), which is invariant under
+\(\tau=t_c\sigma\) because \((1+\sigma)c=0\).  On the special fiber \(\nu\)
+is \([(e,f)]\mapsto2f\), the Albanese fibration followed by the isogeny
+\(F_0/\langle P\rangle\to F_0\) induced by multiplication by two.  This
+isogeny has kernel \(F_0[2]/\langle P\rangle\simeq\mu_2\), so it is purely
+inseparable of degree two.
+
+The second elliptic fibration of \(X_0\), over the projective line
+\(E_0/\langle-1\rangle\), extends to every deformation, as stated in
+\cite[Proposition~6.9]{picard:Partsch}.  Indeed the quotient map
+\(\rho:A\to E\) satisfies \(\rho\tau=\iota\rho\) with
+\(\iota(e)=\rho(c)-e\), so it induces a morphism from \(X\) to the quotient
+of \(E\) by the involution \(\iota\).  After a finite flat extension of \(R\)
+over which \(\rho(c)\) is divisible by two, \(\iota\) is conjugate to \(-1\)
+by a translation.  The quotient of an elliptic curve by \(-1\) is the
+projective line, through the coordinate \(x\) of a Weierstrass equation
+\(y^2+a_1xy+a_3y=x^3+a_2x^2+a_4x+a_6\): a function \(a+by\), with \(a,b\)
+functions of \(x\), is invariant under \((x,y)\mapsto(x,-y-a_1x-a_3)\) only
+if \(2b=0\) and \(b(a_1x+a_3)=0\), and \(a_1x+a_3\) is not a zero divisor,
+since \(a_1\) and \(a_3\) do not both vanish on the special fiber of a
+smooth curve in residue characteristic two; the same computation applies in
+the chart at infinity.  The formation of the quotient commutes with flat
+base change.  Hence
+\(E/\langle\iota\rangle\) is smooth and proper over \(R\) with special fiber
+the projective line, and it is the projective line over \(R\).
+
+The versal family of the deformations with \(Q=0\) is algebraized in
+\cite[Proposition~6.8]{picard:Partsch} by a relatively ample divisor and
+Grothendieck's existence theorem.
+Proposition~\ref{igusa:effectivity} gives a projective family over the whole
+hull by a direct construction.
+
+The other bielliptic surfaces are outside the scope of this paper, apart
+from the count in Remark~\ref{igusa:partsch-count} for \((p,d)=(3,3)\) and
+\((2,4)\).
+
+\section*{Authorship}
+
+Theorems~\ref{igusa:flat-picard} to~\ref{igusa:trait-obstruction} and
+Sections~\ref{igusa:cover-section} to~\ref{igusa:boundary-examples}, with all
+their statements and proofs, are due to GPT-6 Astra (OpenAI, ChatGPT Pro
+mode).  Theorem~\ref{igusa:criterion}, the count of
+Remark~\ref{igusa:partsch-count} for \(p=d=2\),
+Corollary~\ref{igusa:every-trait},
+Theorem~\ref{igusa:obstructed} and its application to the conjecture of
+Achinger and Zdanowicz and to the question of Brantner and Taelman were
+found, with first proofs, by Claude Opus~5.6 (Anthropic, effort max).  Claude
+Fable~5.2 (Anthropic, effort max) proved these statements again and wrote
+Section~\ref{igusa:complements}, found and proved
+Proposition~\ref{igusa:closure} with the examples before it, and wrote the
+introduction, Section~\ref{igusa:literature-boundaries} and the second
+paragraph of Remark~\ref{igusa:partsch-count}.
+
+\begin{thebibliography}{99}
+
+\bibitem{picard:AZ}
+P.~Achinger and M.~Zdanowicz,
+\emph{Serre--Tate theory for Calabi--Yau varieties},
+J.~reine angew. Math. \textbf{780} (2021), 139--196;
+arXiv:1807.11295v2, whose numbering is used.
+
+\bibitem{picard:ACM}
+J.~D.~Achter and S.~Casalaina-Martin,
+\emph{Putting the \(p\) back in Prym},
+manuscript, 18 December 2024,
+\url{https://www.math.colostate.edu/~achter/math/prym1224.pdf}.
+
+\bibitem{picard:AB}
+N.~Addington and D.~Bragg,
+\emph{Hodge numbers are not derived invariants in positive characteristic},
+with an appendix by A.~Petrov,
+Math. Ann. \textbf{387} (2023), 847--878.
+Not seen by us; cited after \cite{picard:Ward}.
+
+\bibitem{picard:BK}
+S.~Bloch and K.~Kato,
+\emph{\(p\)-adic \'etale cohomology},
+Inst. Hautes \'Etudes Sci. Publ. Math. \textbf{63} (1986), 107--152.
+Not seen by us; the definition is taken from \cite[\S1]{picard:AZ}.
+
+\bibitem{picard:BLR}
+S.~Bosch, W.~L\"utkebohmert and M.~Raynaud,
+\emph{N\'eron models},
+Ergebnisse der Mathematik und ihrer Grenzgebiete (3)~21, Springer, 1990.
+Not seen by us; cited after \cite[Proposition~4.1]{picard:Schroeer}.
+
+\bibitem{picard:BT}
+L.~Brantner and L.~Taelman,
+\emph{Deformations and lifts of Calabi--Yau varieties in characteristic \(p\)},
+arXiv:2407.09256.
+
+\bibitem{picard:Chai}
+C.-L.~Chai,
+\emph{Mumford's example of non-flat \(\operatorname{Pic}^{\tau}\)},
+manuscript, 6 March 2008,
+\url{https://www2.math.upenn.edu/~chai/papers_pdf/mumford_ex_v2.pdf}.
+
+\bibitem{picard:ChaiOort}
+C.-L.~Chai and F.~Oort,
+\emph{Life and work of Alexander Grothendieck},
+Notices of the International Consortium of Chinese Mathematicians
+\textbf{5} (2017), no.~1, 22--50.
+
+\bibitem{picard:AbelianVarieties}
+B.~Edixhoven, G.~van der Geer and B.~Moonen,
+\emph{Abelian Varieties}, Chapter~VII: Duality,
+draft of a book, 15 September 2011,
+\url{https://www.math.ru.nl/~bmoonen/BookAV/DualAV2.pdf}.
+
+\bibitem{picard:EHSB}
+T.~Ekedahl, J.~M.~E.~Hyland and N.~I.~Shepherd-Barron,
+\emph{Moduli and periods of simply connected Enriques surfaces},
+arXiv:1210.0342.
+
+\bibitem{picard:FMM}
+P.~Fong, M.~Maccan and L.~Modin,
+\emph{Generalizations of Igusa surfaces},
+arXiv:2611.12201.
+
+\bibitem{picard:Tome}
+GPT-6 Astra (OpenAI, ChatGPT Pro mode), with additions by Claude Opus~5.6 and
+Claude Fable~5.2 (Anthropic, effort max),
+\emph{The algebraic geometry of Alexander Grothendieck and its development.
+Book~I, Tome~B: Through the Trenches of the Elements.  Group schemes, torsors,
+Picard schemes, Jacobians and abelian schemes},
+Chapter~3, version of 23 December 2026, hexagon:2612.01820.
+
+\bibitem{picard:FGA}
+A.~Grothendieck,
+\emph{Technique de descente et th\'eor\`emes d'existence en g\'eom\'etrie
+alg\'ebrique.  VI.  Les sch\'emas de Picard: propri\'et\'es g\'en\'erales},
+S\'eminaire Bourbaki, expos\'e~236 (1962), 221--243.
+
+\bibitem{picard:Letters}
+\begingroup\raggedright
+A.~Grothendieck and D.~Mumford,
+correspondence, with editorial notes;
+file of 182 pages on the site of the Grothendieck Circle, whose page numbers
+are used,
+\url{https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/Letters/AGMumford.pdf}.
+The letters are printed in D.~Mumford, \emph{Selected papers, Volume~II},
+edited by C.-L.~Chai, A.~Neeman and T.~Shiota, Springer, 2010, which we have
+not seen.\par\endgroup
+
+\bibitem{picard:SGA7}
+A.~Grothendieck (ed.),
+\emph{Groupes de monodromie en g\'eom\'etrie alg\'ebrique} (SGA~7~I),
+Expos\'e~VIII,
+Lecture Notes in Mathematics~288, Springer, 1972.
+
+\bibitem{picard:Igusa}
+J.-I.~Igusa,
+\emph{On some problems in abstract algebraic geometry},
+Proc. Nat. Acad. Sci. USA \textbf{41} (1955), 964--967.
+Not seen by us; cited after \cite[p.~191]{picard:MS} and
+\cite[\S1]{picard:Chai}.
+
+\bibitem{picard:Jensen}
+S.~T.~Jensen,
+\emph{Picard schemes of quotients by finite commutative group schemes},
+Math. Scand. \textbf{42} (1978), 197--210.
+
+\bibitem{picard:Katz}
+N.~M.~Katz,
+\emph{Serre--Tate local moduli},
+in: Surfaces alg\'ebriques (Orsay, 1976--78),
+Lecture Notes in Mathematics~868, Springer, 1981, 138--202.
+
+\bibitem{picard:Kroon}
+\begingroup\raggedright
+I.~D.~Kroon,
+\emph{Bielliptic surfaces over arbitrary ground fields},
+Inaugural-Dissertation, Heinrich-Heine-Universit\"at D\"usseldorf, February 2025,
+\url{https://d-nb.info/1375603507/34}.\par\endgroup
+
+\bibitem{picard:Lang79}
+W.~E.~Lang,
+\emph{Quasi-elliptic surfaces in characteristic three},
+Ann. Sci. \'Ecole Norm. Sup. (4) \textbf{12} (1979), 473--500.
+
+\bibitem{picard:LaurentSchroer}
+B.~Laurent and S.~Schr\"oer,
+\emph{Para-abelian varieties and Albanese maps},
+Bull. Braz. Math. Soc. (N.S.) \textbf{55} (2024), Paper No.~4;
+arXiv:2101.10829v3, whose numbering and pages are used.
+
+\bibitem{picard:LiLiu}
+\begingroup\raggedright
+S.~Li and T.~Liu,
+\emph{On the \(u^\infty\)-torsion submodule of prismatic cohomology},
+arXiv:2204.03411v1.\par\endgroup
+
+\bibitem{picard:MS}
+V.~B.~Mehta and V.~Srinivas,
+\emph{Varieties in positive characteristic with trivial tangent bundle},
+with an appendix by M.~V.~Nori and V.~Srinivas,
+Compositio Math. \textbf{64} (1987), 191--212.
+
+\bibitem{picard:Partsch}
+H.~Partsch,
+\emph{Deformations of elliptic fiber bundles in positive characteristic},
+Nagoya Math.~J. \textbf{211} (2013), 79--108;
+arXiv:1005.2142v3, whose numbering is used.
+
+\bibitem{degree:Raynaud}
+M.~Raynaud,
+\emph{\guillemotleft\,\(p\)-torsion\,\guillemotright\ du sch\'ema de Picard},
+Ast\'erisque \textbf{64} (1979), 87--148.
+
+\bibitem{picard:RS}
+D.~R\"ossler and S.~Schr\"oer,
+\emph{Varieties with free tangent sheaves},
+Nagoya Math.~J. \textbf{261} (2026), Paper No.~e37, doi:10.1017/nmj.2026.10121;
+arXiv:2503.12585, whose numbering is used.
+
+\bibitem{picard:Schroeer}
+S.~Schr\"oer,
+\emph{The Deligne--Illusie theorem and exceptional Enriques surfaces},
+Eur. J.~Math. \textbf{7} (2021), 489--525;
+arXiv:1906.04616v2, whose numbering is used.
+
+\bibitem{picard:Stacks}
+The Stacks Project Authors,
+\emph{The Stacks Project},
+\url{https://stacks.math.columbia.edu}, 2026.
+
+\bibitem{picard:Ward}
+M.~Ward,
+\emph{All strict Calabi--Yau threefolds of height one lift to
+characteristic~0},
+arXiv:2610.37075.
+
+\bibitem{picard:Zock}
+H.~Zock,
+\emph{A variety with trivial canonical bundle, degenerate Hodge-to-de Rham
+spectral sequence, and obstructed deformations},
+manuscript, 31 March 2025,
+\url{https://www.math.uni-duesseldorf.de/~zock/igusa.pdf}.
+
+\end{thebibliography}
+
+\end{document}

@@ -47,6 +47,7 @@ Grothendieck and his school.
 | [WB-0179](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0179.md) | [Two scalar powers suffice, and one does not, for Illusie's classification of deformations of module schemes](https://hexagonmath.org/2612.01163) | deposited, version 1 | [`work/WB-0179/v1`](work/WB-0179/v1/README.md) |
 | [WB-0185](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0185.md) | [Flores–Lorscheid–Szczesny's Čech comparison first fails at six charts for affine localization atlases](https://hexagonmath.org/2612.01181) | deposited, version 1 | [`work/WB-0185/v1`](work/WB-0185/v1/README.md) |
 | [WB-0192](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0192.md) | [A regular one-form vanishing to order $m$ along a smooth very ample curve $Y$ on a smooth surface is zero when $mY^2\ge 2g(Y)-2$, so restriction of numerically trivial line bundles to $Y$ is a closed immersion when $pY^2\ge 2g(Y)-2$](https://hexagonmath.org/2612.01325) | deposited, version 1 | [`work/WB-0192/v1`](work/WB-0192/v1/README.md) |
+| [WB-0240](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0240.md) | [Classical Igusa surfaces in characteristic two have miniversal deformation ring W[[t,s,u,v]]/(s^2+2s) or W[[t,s,u,v]]/(s^4-ts^2-2s), and Grothendieck's canonical abelian subscheme of the Picard scheme exists exactly on s=0](https://hexagonmath.org/2612.06636) | deposited, version 1 | [`work/WB-0240/v1`](work/WB-0240/v1/README.md) |
 
 ## How this repository works
 
